@@ -19,6 +19,9 @@ def members(folder):
 def build(name, root=ROOT):
     folder = os.path.join(root, "umf", name)
     target = os.path.join(root, "umf", name + ".zip")
+    # Checked before opening the zip: a typo must not replace a packed fighter with an empty archive.
+    if not os.path.isdir(folder):
+        raise FileNotFoundError(folder)
     with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as zf:
         for arc, full in members(folder):
             info = zipfile.ZipInfo(arc, STAMP)
