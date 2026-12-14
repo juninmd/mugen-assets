@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mugen-assets · galeria</title>
+<meta name="description" content="Personagens, stages e lutadores UMF do mugen-assets, com busca e filtros.">
+<style>
+:root{color-scheme:dark;--bg:#120b1c;--panel:#22173a;--ink:#f3eefc;--mut:#b9add6;--line:rgb(255 255 255/.14);--acc:#c6ff3d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header,main{max-width:1240px;margin:auto;padding:16px max(4vw,16px)}
+h1{font-size:clamp(26px,4vw,40px);margin:8px 0 4px}
+.mut{color:var(--mut)}
+input[type=search]{width:100%;min-height:44px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chips button{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;padding:0;list-style:none}
+.card{width:100%;display:grid;gap:6px;text-align:left;padding:8px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit;cursor:pointer}
+.card:hover{border-color:var(--acc)}
+.card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#0c0714;border-radius:8px}
+.card b{font-size:14px;overflow-wrap:anywhere}
+.card small{color:var(--mut);font-size:13px}
+.badge{display:inline-block;background:var(--acc);color:var(--bg);font-size:12px;font-weight:700;border-radius:6px;padding:1px 6px}
+dialog{max-width:min(640px,94vw);border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink);padding:20px}
+dialog::backdrop{background:rgb(0 0 0/.6)}
+dialog img{width:100%;border-radius:10px;background:#0c0714}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 12px;font-size:14px}
+dt{color:var(--mut)}dd{margin:0;overflow-wrap:anywhere}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.btn{min-height:44px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:none;color:inherit;font:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.btn.pri{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:700}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<h1>mugen-assets</h1>
+<p class="mut">Personagens, stages e lutadores UMF para o <a href="https://github.com/juninmd/ultimate-mugen">ultimate-mugen</a>. Dados de <a href="catalog.json">catalog.json</a>, gerado dos zips.</p>
+<label class="mut" for="q">Buscar por nome, autor ou pack</label>
+<input type="search" id="q" autocomplete="off" placeholder="Ex.: Goku, Choujin, Pokemon">
+<div class="chips" role="group" aria-label="Tipo" id="kinds"></div>
+<div class="chips" role="group" aria-label="Pack de origem" id="packs"></div>
+<p class="mut" id="count" aria-live="polite">Carregando…</p>
+</header>
+<main><ul class="grid" id="grid"></ul></main>
+<dialog id="det" aria-labelledby="det-t"><div id="det-body"></div><div class="row"><a class="btn pri" id="det-dl" href="#">Baixar zip</a><button type="button" class="btn" id="det-x">Fechar</button></div></dialog>
+<script>
+{
+const REPO = "https://github.com/juninmd/mugen-assets";
+const KINDS = [["chars", "Personagens"], ["stages", "Stages"], ["umf", "UMF"], ["music", "Com música"]];
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const mb = (b) => (b / 1048576).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + " MB";
+const $ = (id) => document.getElementById(id);
+let items = [], shortName = {}, kind = "", pack = "", q = "";
+
+const chips = (el, list, current) => {
+  el.innerHTML = list.map(([v, l]) => `<button type="button" data-v="${esc(v)}" aria-pressed="${v === current}">${esc(l)}</button>`).join("");
+};
+const matches = (it) => (!kind || (kind === "music" ? !!it.music : it.kind === kind)) && (!pack || it.pack === pack) &&
+  (!q || [it.name, it.title, it.author, it.pack].join(" ").toLowerCase().includes(q));
+const card = (it, i) => `<li><button type="button" class="card" data-i="${i}">` +
+  `<img src="${esc(it.preview)}" alt="" loading="lazy" width="480" height="270"><b>${esc(it.name)}</b>` +
+  `<small>${esc(shortName[it.pack] || it.pack)} · ${mb(it.bytes)}</small>` +
+  (it.parity ? `<span><span class="badge">paridade ${esc(it.parity.moves)}</span></span>` : "") + `</button></li>`;
+
+function render() {
+  chips($("kinds"), KINDS, kind);
+  const packs = [...new Set(items.map((it) => it.pack))];
+  chips($("packs"), packs.map((p) => [p, shortName[p] || p]), pack);
+  const shown = items.map((it, i) => [it, i]).filter(([it]) => matches(it));
+  $("count").textContent = `${shown.length} de ${items.length}`;
+  $("grid").innerHTML = shown.map(([it, i]) => card(it, i)).join("") || '<li class="mut">Nada encontrado.</li>';
+}
+
+function open(i) {
+  const it = items[i];
+  const rows = [["Tipo", { chars: "Personagem", stages: "Stage", umf: "Lutador UMF" }[it.kind]], ["Título", it.title],
+    ["Autor", it.author || "não informado"], ["Pack", it.pack], ["Tamanho", mb(it.bytes)], ["SHA-256", it.sha256]];
+  if (it.kind === "stages") rows.push(["Música", it.music || "sem música"]);
+  if (it.parity) rows.push(["Paridade", `${it.parity.result}: golpes ${it.parity.moves}, dados ${it.parity.data}`]);
+  $("det-body").innerHTML = `<h2 id="det-t">${esc(it.name)}</h2><img src="${esc(it.preview)}" alt="Prévia de ${esc(it.name)}">` +
+    `<dl>${rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
+  $("det-dl").href = `${REPO}/raw/main/${it.zip.split("/").map(encodeURIComponent).join("/")}`;
+  $("det").showModal();
+}
+
+$("q").addEventListener("input", (e) => { q = e.target.value.trim().toLowerCase(); render(); });
+$("kinds").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { kind = kind === b.dataset.v ? "" : b.dataset.v; render(); $("kinds").querySelector(`[data-v="${CSS.escape(b.dataset.v)}"]`).focus(); } });
+$("packs").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { pack = pack === b.dataset.v ? "" : b.dataset.v; render(); $("packs").querySelector(`[data-v="${CSS.escape(b.dataset.v)}"]`).focus(); } });
+$("grid").addEventListener("click", (e) => { const b = e.target.closest(".card"); if (b) open(+b.dataset.i); });
+$("det-x").addEventListener("click", () => $("det").close());
+
+Promise.all([fetch("catalog.json").then((r) => r.json()), fetch("packs.json").then((r) => r.json()).catch(() => [])])
+  .then(([cat, packs]) => {
+    items = cat;
+    shortName = Object.fromEntries(packs.map((p) => [p.name, p.short || p.name]));
+    render();
+  })
+  .catch(() => { $("count").textContent = "Não foi possível carregar o catalog.json."; });
+}
+</script>
+</body>
+</html>

@@ -10,10 +10,11 @@ MUGEN characters and stages packed as `.zip` files for [ultimate-mugen](https://
 ## Commands
 
 ```bash
-pip install pillow numpy                                  # preview deps
+pip install -r tools/requirements.txt                     # preview deps (pinned)
 python tools/preview.py chars/NovoChar.zip stages/NovoStage.zip   # generate previews
 python tools/pack_umf.py <Nome>                           # rebuild umf/<Nome>.zip from umf/<Nome>/
-python tools/check_previews.py                            # CI gate: preview per zip, zip layout
+python tools/check_previews.py                            # CI gate: preview per zip, layout, .def refs, 50 MB
+python tools/catalog.py                                   # regenerate catalog.json and README galleries (--check in CI)
 python -m unittest discover -s tools -p "test_*.py"       # CI: tests for the checker and preview
 ```
 
@@ -23,15 +24,19 @@ python -m unittest discover -s tools -p "test_*.py"       # CI: tests for the ch
 - `stages/` - stage zips with paths relative to the MUGEN root (`stages/`, `sound/`)
 - `umf/` - UMF 2 fighters: `<Nome>.zip`; the `<Nome>/` source folder is optional (legacy packs keep it)
 - `previews/<chars|stages|umf>/` - one PNG per zip, same name
-- `tools/` - packer, preview generator, `.sff` reader, checker and tests
-- `.github/workflows/` - previews (PR and push), SAST (semgrep), gitleaks
+- `tools/` - packer, preview generator, `.sff`/`.def` readers, checker, catalog generator and tests
+- `tools/packs.json` - pack of origin for every zip (names or fnmatch patterns); credits come from here
+- `catalog.json` - generated: one record per zip (author, pack, size, sha256, music, UMF parity)
+- `site/` - static gallery deployed to GitHub Pages by `pages.yml` from `catalog.json` and `previews/`
+- `.github/workflows/` - previews (PR and push), pages (gallery), SAST (semgrep), gitleaks
 
 ## Conventions
 
 - Every `chars/`, `stages/` or `umf/` zip needs a matching preview in `previews/`. `check_previews.py` fails the PR otherwise.
 - Zip layout must not contain absolute paths or `..` entries.
 - `pack_umf.py` uses fixed timestamps for reproducible zips; keep it that way.
-- Credit: each pack's author is listed in `README.md`; keep that table when adding content.
+- Credit: every zip needs its pack in `tools/packs.json`; `catalog.py --check` fails otherwise.
+- The README from `<!-- catalog:start -->` down is generated: edit `tools/catalog.py` or `tools/packs.json`, never the tables.
 - Zip only: upload each character as one whole `.zip`. Do not also commit an extracted folder duplicating the zip's content; the zip keeps the repo organized and grouped. Existing folders are not deleted without an explicit request.
 - `check_previews.py` compares a `umf/<Nome>.zip` with `umf/<Nome>/` only when that folder exists; zip-only UMF packs are valid.
 
