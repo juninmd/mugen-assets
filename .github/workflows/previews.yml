@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
-      - name: Every char/stage zip has a preview
+      - name: Every zip has a preview and packs what its .def references
         run: python tools/check_previews.py
       - name: Install preview dependencies
         run: pip install numpy pillow

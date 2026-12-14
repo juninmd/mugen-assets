@@ -14,6 +14,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from mugen_def import parse_def  # noqa: E402
 from sff import SFF, read_act  # noqa: E402
 
 CARD = (480, 270)
@@ -48,21 +49,6 @@ class Pack:
 
     def __exit__(self, *exc):
         self.close()
-
-
-def parse_def(text):
-    """Return list of (section, {key: value}) preserving order."""
-    out, cur = [], None
-    for line in text.splitlines():
-        line = line.split(";")[0].strip()
-        m = re.match(r"\[(.+?)\]", line)
-        if m:
-            cur = {}
-            out.append((m.group(1).strip().lower(), cur))
-        elif cur is not None and "=" in line:
-            k, v = line.split("=", 1)
-            cur[k.strip().lower()] = v.strip().strip('"')
-    return out
 
 
 def nums(v, default):
