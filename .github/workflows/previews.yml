@@ -19,7 +19,9 @@ jobs:
           python-version: "3.12"
       - name: Every zip has a preview and packs what its .def references
         run: python tools/check_previews.py
+      - name: README galleries and catalog.json match the zips
+        run: python tools/catalog.py --check
       - name: Install preview dependencies
-        run: pip install numpy pillow
+        run: pip install -r tools/requirements.txt
       - name: Unit tests for the checker
         run: python -m unittest discover -s tools -p "test_*.py"
