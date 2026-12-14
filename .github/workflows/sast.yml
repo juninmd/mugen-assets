@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   sast:
-    uses: juninmd/base-actions/.github/workflows/reusable-sast.yml@main
+    uses: juninmd/base-actions/.github/workflows/reusable-sast.yml@fa85ab59e54f28c61bae0a592f1c72be27aa0954 # main
     with:
       # Relatorio no primeiro ciclo; aperte para true depois do triage.
       fail-semgrep: true
