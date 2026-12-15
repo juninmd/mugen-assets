@@ -50,6 +50,53 @@ class CheckZips(unittest.TestCase):
             self.assertTrue(any("unreadable zip" in p for p in check_previews.problems(root)))
 
 
+def make_with(root, kind, name, members):
+    """Like make, with file contents (dict name -> text)."""
+    make(root, kind, name, [])
+    with zipfile.ZipFile(os.path.join(root, kind, name + ".zip"), "w") as zf:
+        for m, data in members.items():
+            zf.writestr(m, data)
+
+
+class CheckDefReferences(unittest.TestCase):
+    def check(self, kind, name, members):
+        with tempfile.TemporaryDirectory() as root:
+            for k in ("chars", "stages"):
+                os.makedirs(os.path.join(root, k), exist_ok=True)
+            make_with(root, kind, name, members)
+            warnings = []
+            return check_previews.problems(root, warnings), warnings
+
+    def test_char_missing_sprite_fails_the_pr(self):
+        probs, _ = self.check("chars", "Ken", {"Ken/Ken.def": "[Files]\nsprite = ken.sff\ncmd = ken.cmd\n", "Ken/ken.cmd": ""})
+        self.assertEqual(probs, ["missing file: chars/Ken.zip lacks sprite=ken.sff from Ken.def"])
+
+    def test_char_files_resolve_case_insensitively_and_from_engine(self):
+        defs = "[Files]\nsprite = KEN.SFF\nst = states\\ken.cns\nstcommon = common1.cns\npal.defaults = 1\n"
+        probs, _ = self.check("chars", "Ken", {"Ken/Ken.def": defs, "Ken/ken.sff": "", "Ken/states/ken.cns": ""})
+        self.assertEqual(probs, [])
+
+    def test_stage_missing_sprite_fails(self):
+        probs, _ = self.check("stages", "Dojo", {"stages/Dojo.def": "[BGdef]\nspr = dojo.sff\n"})
+        self.assertTrue(any("lacks spr=dojo.sff" in p for p in probs))
+
+    def test_stage_missing_music_only_warns(self):
+        defs = "[Music]\nbgmusic = sound/dojo.mp3\n[BGdef]\nspr = stages/dojo.sff\n"
+        probs, warnings = self.check("stages", "Dojo", {"stages/Dojo.def": defs, "stages/dojo.sff": ""})
+        self.assertEqual(probs, [])
+        self.assertEqual(len(warnings), 1)
+        self.assertIn("bgmusic=sound/dojo.mp3", warnings[0])
+
+    def test_zip_over_size_limit_fails(self):
+        old = check_previews.MAX_ZIP_BYTES
+        check_previews.MAX_ZIP_BYTES = 10
+        try:
+            probs, _ = self.check("chars", "Ken", {"Ken/Ken.def": "x" * 100})
+        finally:
+            check_previews.MAX_ZIP_BYTES = old
+        self.assertTrue(any(p.startswith("too big: chars/Ken.zip") for p in probs))
+
+
 class CheckUmf(unittest.TestCase):
     def build(self, root, zip_members, folder_files):
         os.makedirs(os.path.join(root, "umf", "Hero"), exist_ok=True)

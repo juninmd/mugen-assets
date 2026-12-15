@@ -17,9 +17,11 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
-      - name: Every char/stage zip has a preview
+      - name: Every zip has a preview and packs what its .def references
         run: python tools/check_previews.py
+      - name: README galleries and catalog.json match the zips
+        run: python tools/catalog.py --check
       - name: Install preview dependencies
-        run: pip install numpy pillow
+        run: pip install -r tools/requirements.txt
       - name: Unit tests for the checker
         run: python -m unittest discover -s tools -p "test_*.py"
