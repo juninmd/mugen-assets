@@ -10,4 +10,4 @@ permissions:
 
 jobs:
   gitleaks:
-    uses: juninmd/base-actions/.github/workflows/reusable-security-scan.yml@fa85ab59e54f28c61bae0a592f1c72be27aa0954 # main
+    uses: juninmd/base-actions/.github/workflows/reusable-security-scan.yml@main # main
