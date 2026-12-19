@@ -193,7 +193,7 @@ class SFF:
                 return _apply(np.array(img), pal)
             return np.array(img.convert("RGBA"))
         dec = {0: lambda b, m: b[:m], 2: _rle8, 3: _rle5, 4: _lz5}[sprite.fmt]
-        buf = bytes(dec(sprite.data if sprite.fmt == 0 else src, n))
+        buf = bytes(dec(src, n))
         buf = buf.ljust(n, b"\0")[:n]
         px = np.frombuffer(buf, np.uint8).reshape(sprite.h, sprite.w)
         return _apply(px, palette or self.palettes[sprite.pal_index])

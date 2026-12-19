@@ -9,12 +9,14 @@ import json
 import os
 import sys
 import zipfile
+import zlib
 
 from mugen_def import char_missing, stage_refs
 
 PNG_SIG = b"\x89PNG\r\n\x1a\n"
 # GitHub warns above 50 MB and rejects pushes above 100 MB.
 MAX_ZIP_BYTES = 50 * 1024 * 1024
+ZIP_ERRORS = (zipfile.BadZipFile, OSError, RuntimeError, zlib.error)
 
 
 def zip_problems(path, kind, name, warnings=None):
@@ -22,7 +24,7 @@ def zip_problems(path, kind, name, warnings=None):
         with zipfile.ZipFile(path) as zf:
             names = zf.namelist()
             out = def_problems(zf, names, kind, name, warnings if warnings is not None else [])
-    except (zipfile.BadZipFile, OSError) as e:
+    except ZIP_ERRORS as e:
         return [f"unreadable zip: {kind}/{name}.zip ({e})"]
     size = os.path.getsize(path)
     if size > MAX_ZIP_BYTES:
@@ -59,19 +61,26 @@ def def_problems(zf, names, kind, name, warnings):
 def umf_problems(path, name, names):
     out = []
     folder = os.path.join(os.path.dirname(path), name)
-    with zipfile.ZipFile(path) as zf:
-        packed = {n: zf.read(n) for n in names if not n.endswith("/")}
-    jsons = [n for n in packed if n.count("/") == 1 and n.startswith(name + "/") and n.endswith(".json")]
+    try:
+        with zipfile.ZipFile(path) as zf:
+            packed = {n: zf.read(n) for n in names if not n.endswith("/")}
+    except ZIP_ERRORS as e:
+        return [f"unreadable zip: umf/{name}.zip ({e})"]
+    lower = {n.replace("\\", "/").lower(): n for n in packed}
+    jsons = [k for k in lower if k.count("/") == 1 and k.startswith(name.lower() + "/") and k.endswith(".json")]
     if len(jsons) != 1:
         out.append(f"layout: umf/{name}.zip needs exactly one {name}/<id>.json")
     else:
+        arc = lower[jsons[0]]
         try:
-            fighter = json.loads(packed[jsons[0]])
+            fighter = json.loads(packed[arc])
         except ValueError as e:
-            return out + [f"invalid json: {jsons[0]} ({e})"]
+            return out + [f"invalid json: {arc} ({e})"]
+        if not isinstance(fighter, dict):
+            return out + [f"invalid json: {arc} (expected an object)"]
         if not str(fighter.get("format", "")).startswith("umf/"):
-            out.append(f"layout: {jsons[0]} is not a umf fighter")
-    if f"{name}/sprites/01_idle.png" not in packed and f"{name}/sprites/meta.json" not in packed:
+            out.append(f"layout: {arc} is not a umf fighter")
+    if f"{name}/sprites/01_idle.png".lower() not in lower and f"{name}/sprites/meta.json".lower() not in lower:
         out.append(f"layout: umf/{name}.zip has no {name}/sprites/01_idle.png (or sprites/meta.json for an exact M.U.G.E.N pack)")
     if not os.path.isdir(folder):
         return out
