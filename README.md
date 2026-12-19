@@ -1,29 +1,50 @@
 # mugen-assets
 
-Personagens e stages MUGEN empacotados em `.zip` para o [ultimate-mugen](https://github.com/juninmd/ultimate-mugen).
+Personagens, stages e lutadores UMF empacotados em `.zip` para o [ultimate-mugen](https://github.com/juninmd/ultimate-mugen). Conteúdo apenas: ferramentas Python geram prévias, catálogo e a galeria estática.
 
 ## Layout
 
-- `chars/<Nome>.zip` contém `<Nome>/<Nome>.def` e os arquivos do personagem.
-- `stages/<Nome>.zip` usa caminhos relativos à raiz do MUGEN: `stages/*.def`, `stages/*.sff` e `sound/*` (música, quando existe).
+- `chars/<Nome>.zip` — `<Nome>/<Nome>.def` e os arquivos do personagem.
+- `stages/<Nome>.zip` — caminhos relativos à raiz do MUGEN: `stages/*.def`, `stages/*.sff` e `sound/*` (música, quando existe).
+- `umf/<Nome>.zip` — lutador `umf/2` do ultimate-mugen: `<id>.json` e `sprites/` (`01_idle.png` ou `meta.json` + imagens). A pasta `umf/<Nome>/` é opcional; quando existe, o zip é gerado a partir dela por `python tools/pack_umf.py <Nome>` e o CI confere que os dois batem.
+- `previews/<chars|stages|umf>/<Nome>.png` — uma prévia por zip, mesmo nome.
+- `tools/` — gerador de prévias, empacotador UMF, leitor de `.sff`/`.def`, verificador, gerador do catálogo e testes.
+- `tools/packs.json` — pack de origem de cada zip (nomes exatos ou padrões `fnmatch`), com créditos.
+- `catalog.json` — gerado: autor, pack, tamanho, sha256, música e paridade UMF de cada zip.
+- `site/index.html` — galeria estática publicada no GitHub Pages por `.github/workflows/pages.yml`.
 
-- `umf/<Nome>/` é um lutador `umf/2` do ultimate-mugen: `<id>.json` mais `sprites/*.png` (poses, `meta.json` e `01_idle.png`). `umf/<Nome>.zip` é gerado por `python tools/pack_umf.py <Nome>` e o CI confere que o zip bate com a pasta.
+## Requisitos
 
-## Adicionar conteúdo
+- Python 3.12+
+- Dependências de prévia: `pip install -r tools/requirements.txt` (Pillow e NumPy fixados). `check_previews.py` e `catalog.py` usam só a biblioteca padrão.
 
-Todo zip em `chars/`, `stages/` ou `umf/` precisa de uma print em `previews/<chars|stages|umf>/<mesmo nome>.png` e de uma linha em `tools/packs.json` com o pack de origem (nome exato ou padrão como `Buckus_*`). O CI bloqueia o PR se:
-
-- faltar print, o zip estiver corrompido, não seguir o layout acima, tiver caminhos absolutos/`..` ou passar de 50 MB (`tools/check_previews.py`);
-- o `.def` citar um arquivo que não está no zip (`[Files]` do personagem, `spr` do stage). Arquivos do motor, como `common1.cns`, são aceitos. Música de stage ausente só gera aviso;
-- o README ou o `catalog.json` não baterem com os zips (`tools/catalog.py --check`).
+## Comandos
 
 ```bash
 pip install -r tools/requirements.txt
-python tools/preview.py chars/NovoChar.zip stages/NovoStage.zip
-python tools/catalog.py        # regenera catalog.json e as galerias abaixo
+python tools/preview.py chars/NovoChar.zip stages/NovoStage.zip   # gera prévias
+python tools/pack_umf.py <Nome>                                   # reconstrói umf/<Nome>.zip a partir da pasta
+python tools/check_previews.py                                    # confere zips, prévias, layout e .def
+python tools/catalog.py                                           # regenera catalog.json e as galerias abaixo
+python tools/catalog.py --check                                   # CI: falha se algo estiver desatualizado
+python -m unittest discover -s tools -p "test_*.py"               # testes das ferramentas
 ```
 
-O gerador lê o `.sff` (v1 e v2): personagem mostra retrato (9000,1) e pose parada (0,0); stage monta as camadas do `[BGdef]`.
+O gerador de prévias lê `.sff` (v1 e v2): personagem mostra retrato `(9000,1)` e pose parada `(0,0)`; stage monta as camadas do `[BGdef]`.
+
+## Adicionar conteúdo
+
+Todo zip em `chars/`, `stages/` ou `umf/` precisa de uma print em `previews/<chars|stages|umf>/<mesmo nome>.png` e de uma entrada em `tools/packs.json` com o pack de origem (nome exato ou padrão como `Buckus_*`). O CI bloqueia o PR se:
+
+- faltar print, o zip estiver corrompido, não seguir o layout acima, tiver caminhos absolutos/`..` ou passar de 50 MB (`tools/check_previews.py`);
+- o `.def` citar um arquivo que não está no zip (`[Files]` do personagem, `spr` do stage). Arquivos do motor, como `common1.cns`, são aceitos. Música de stage ausente só gera aviso;
+- o README ou o `catalog.json` não baterem com os zips (`tools/catalog.py --check`);
+- os testes falharem (`python -m unittest discover -s tools -p "test_*.py"`).
+
+## CI e publicação
+
+- `.github/workflows/previews.yml` roda em PRs e pushes na `main`: `check_previews.py`, `catalog.py --check` e a suíte de testes.
+- `.github/workflows/pages.yml` monta e publica a galeria em https://juninmd.github.io/mugen-assets/ a partir de `site/`, `catalog.json`, `tools/packs.json` e `previews/`.
 
 <!-- catalog:start -->
 <!-- Gerado por tools/catalog.py a partir dos zips e de tools/packs.json. Não edite à mão. -->
