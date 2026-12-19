@@ -1,5 +1,6 @@
 import os
 import shutil
+import struct
 import tempfile
 import unittest
 import zipfile
@@ -7,6 +8,17 @@ import zipfile
 import check_previews
 
 PNG = b"\x89PNG\r\n\x1a\n"
+
+
+def corrupt_first_deflate_member(path):
+    with open(path, "rb") as f:
+        data = bytearray(f.read())
+    fnlen, exlen = struct.unpack_from("<HH", data, 26)
+    start = 30 + fnlen + exlen
+    for i in range(start, start + 4):
+        data[i] ^= 0xFF
+    with open(path, "wb") as f:
+        f.write(data)
 
 
 def make(root, kind, name, members):
@@ -48,6 +60,18 @@ class CheckZips(unittest.TestCase):
             with open(os.path.join(root, "chars", "Ken.zip"), "wb") as f:
                 f.write(b"not a zip")
             self.assertTrue(any("unreadable zip" in p for p in check_previews.problems(root)))
+
+    def test_corrupt_deflate_member_is_reported(self):
+        with tempfile.TemporaryDirectory() as root:
+            for k in ("chars", "stages", "previews/chars"):
+                os.makedirs(os.path.join(root, k), exist_ok=True)
+            with zipfile.ZipFile(os.path.join(root, "chars", "Ken.zip"), "w", zipfile.ZIP_DEFLATED) as zf:
+                zf.writestr("Ken/Ken.def", "[Files]\nsprite = ken.sff\n" * 20)
+            corrupt_first_deflate_member(os.path.join(root, "chars", "Ken.zip"))
+            with open(os.path.join(root, "previews", "chars", "Ken.png"), "wb") as f:
+                f.write(PNG)
+            probs = check_previews.problems(root)
+            self.assertTrue(any("unreadable zip: chars/Ken.zip" in p for p in probs))
 
 
 def make_with(root, kind, name, members):
@@ -156,6 +180,24 @@ class CheckUmf(unittest.TestCase):
         with tempfile.TemporaryDirectory() as root:
             probs = self.build(root, {"Hero/hero.json": files["hero.json"]}, files)
             self.assertTrue(any("01_idle.png" in p for p in probs))
+
+    def test_layout_checks_umf_paths_case_insensitively(self):
+        with tempfile.TemporaryDirectory() as root:
+            probs = self.build(root, {"Hero/Hero.JSON": b'{"format":"umf/2"}', "Hero/Sprites/01_IDLE.PNG": b"png"}, {})
+            shutil.rmtree(os.path.join(root, "umf", "Hero"))
+            self.assertEqual(probs, [])
+
+    def test_non_object_json_is_reported_instead_of_crashing(self):
+        with tempfile.TemporaryDirectory() as root:
+            probs = self.build(root, {"Hero/hero.json": b"[]"}, {})
+            self.assertTrue(any("invalid json: Hero/hero.json (expected an object)" in p for p in probs))
+
+    def test_corrupt_deflate_member_is_reported(self):
+        with tempfile.TemporaryDirectory() as root:
+            self.build(root, {"Hero/hero.json": b'{"format":"umf/2"}', "Hero/sprites/01_idle.png": b"png"}, {})
+            corrupt_first_deflate_member(os.path.join(root, "umf", "Hero.zip"))
+            probs = check_previews.problems(root)
+            self.assertTrue(any("unreadable zip: umf/Hero.zip" in p for p in probs))
 
 
 if __name__ == "__main__":

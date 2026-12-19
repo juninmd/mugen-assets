@@ -1,6 +1,7 @@
 """Build umf/<Name>.zip from the umf/<Name>/ folder (stable order and timestamps)."""
 import os
 import sys
+import tempfile
 import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -22,12 +23,22 @@ def build(name, root=ROOT):
     # Checked before opening the zip: a typo must not replace a packed fighter with an empty archive.
     if not os.path.isdir(folder):
         raise FileNotFoundError(folder)
-    with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as zf:
-        for arc, full in members(folder):
-            info = zipfile.ZipInfo(arc, STAMP)
-            info.compress_type = zipfile.ZIP_DEFLATED
-            with open(full, "rb") as fh:
-                zf.writestr(info, fh.read())
+    fd, tmp = tempfile.mkstemp(dir=os.path.dirname(target), prefix=name + ".", suffix=".tmp.zip")
+    os.close(fd)
+    try:
+        with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zf:
+            for arc, full in members(folder):
+                info = zipfile.ZipInfo(arc, STAMP)
+                info.compress_type = zipfile.ZIP_DEFLATED
+                with open(full, "rb") as fh:
+                    zf.writestr(info, fh.read())
+        os.replace(tmp, target)
+    except BaseException:
+        try:
+            os.unlink(tmp)
+        except FileNotFoundError:
+            pass
+        raise
     return target
 
 
