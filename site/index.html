@@ -25,7 +25,7 @@ input[type=search]{width:100%;min-height:44px;padding:10px 14px;border-radius:12
 .card b{font-size:14px;overflow-wrap:anywhere}
 .card small{color:var(--mut);font-size:13px}
 .badge{display:inline-block;background:var(--acc);color:var(--bg);font-size:12px;font-weight:700;border-radius:6px;padding:1px 6px}
-dialog{max-width:min(640px,94vw);border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink);padding:20px}
+dialog{max-width:min(640px,94vw);max-height:min(90vh,900px);overflow:auto;border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink);padding:20px}
 dialog::backdrop{background:rgb(0 0 0/.6)}
 dialog img{width:100%;border-radius:10px;background:#0c0714}
 dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 12px;font-size:14px}
@@ -57,23 +57,32 @@ const mb = (b) => (b / 1048576).toLocaleString("pt-BR", { maximumFractionDigits:
 const $ = (id) => document.getElementById(id);
 let items = [], shortName = {}, kind = "", pack = "", q = "";
 
-const chips = (el, list, current) => {
-  el.innerHTML = list.map(([v, l]) => `<button type="button" data-v="${esc(v)}" aria-pressed="${v === current}">${esc(l)}</button>`).join("");
+const chips = (el, list) => {
+  el.innerHTML = list.map(([v, l]) => `<button type="button" data-v="${esc(v)}" aria-pressed="false">${esc(l)}</button>`).join("");
+};
+const syncChips = () => {
+  for (const [id, cur] of [["kinds", kind], ["packs", pack]]) {
+    for (const b of $(id).children) b.setAttribute("aria-pressed", String(b.dataset.v === cur));
+  }
 };
 const matches = (it) => (!kind || (kind === "music" ? !!it.music : it.kind === kind)) && (!pack || it.pack === pack) &&
   (!q || [it.name, it.title, it.author, it.pack].join(" ").toLowerCase().includes(q));
 const card = (it, i) => `<li><button type="button" class="card" data-i="${i}">` +
-  `<img src="${esc(it.preview)}" alt="" loading="lazy" width="480" height="270"><b>${esc(it.name)}</b>` +
+  `<img src="${esc(it.preview)}" alt="" loading="lazy" decoding="async" width="480" height="270"><b>${esc(it.name)}</b>` +
   `<small>${esc(shortName[it.pack] || it.pack)} · ${mb(it.bytes)}</small>` +
   (it.parity ? `<span><span class="badge">paridade ${esc(it.parity.moves)}</span></span>` : "") + `</button></li>`;
 
-function render() {
-  chips($("kinds"), KINDS, kind);
-  const packs = [...new Set(items.map((it) => it.pack))];
-  chips($("packs"), packs.map((p) => [p, shortName[p] || p]), pack);
+function renderGrid() {
   const shown = items.map((it, i) => [it, i]).filter(([it]) => matches(it));
   $("count").textContent = `${shown.length} de ${items.length}`;
   $("grid").innerHTML = shown.map(([it, i]) => card(it, i)).join("") || '<li class="mut">Nada encontrado.</li>';
+}
+
+function render() {
+  chips($("kinds"), KINDS);
+  chips($("packs"), [...new Set(items.map((it) => it.pack))].map((p) => [p, shortName[p] || p]));
+  syncChips();
+  renderGrid();
 }
 
 function open(i) {
@@ -88,11 +97,12 @@ function open(i) {
   $("det").showModal();
 }
 
-$("q").addEventListener("input", (e) => { q = e.target.value.trim().toLowerCase(); render(); });
-$("kinds").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { kind = kind === b.dataset.v ? "" : b.dataset.v; render(); $("kinds").querySelector(`[data-v="${CSS.escape(b.dataset.v)}"]`).focus(); } });
-$("packs").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { pack = pack === b.dataset.v ? "" : b.dataset.v; render(); $("packs").querySelector(`[data-v="${CSS.escape(b.dataset.v)}"]`).focus(); } });
+$("q").addEventListener("input", (e) => { q = e.target.value.trim().toLowerCase(); renderGrid(); });
+$("kinds").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { kind = kind === b.dataset.v ? "" : b.dataset.v; syncChips(); renderGrid(); } });
+$("packs").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { pack = pack === b.dataset.v ? "" : b.dataset.v; syncChips(); renderGrid(); } });
 $("grid").addEventListener("click", (e) => { const b = e.target.closest(".card"); if (b) open(+b.dataset.i); });
 $("det-x").addEventListener("click", () => $("det").close());
+$("det").addEventListener("click", (e) => { if (e.target === $("det")) $("det").close(); });
 
 Promise.all([fetch("catalog.json").then((r) => r.json()), fetch("packs.json").then((r) => r.json()).catch(() => [])])
   .then(([cat, packs]) => {
