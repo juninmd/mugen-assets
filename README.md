@@ -44,6 +44,8 @@ Todo zip em `chars/`, `stages/` ou `umf/` precisa de uma print em `previews/<cha
 ## CI e publicação
 
 - `.github/workflows/previews.yml` roda em PRs e pushes na `main`: `check_previews.py`, `catalog.py --check` e a suíte de testes.
+- `.github/workflows/validate.yml` chama o `reusable-validate.yml` do `juninmd/base-actions` em PRs, rodando validação e auditoria do repositório.
+- `.github/workflows/security.yml`, `sast.yml` e `comments-scan.yml` chamam os guardrails de segurança do `juninmd/base-actions` (histórico git, filesystem e comentários/issues).
 - `.github/workflows/pages.yml` monta e publica a galeria em https://juninmd.github.io/mugen-assets/ a partir de `site/`, `catalog.json`, `tools/packs.json` e `previews/`.
 
 <!-- catalog:start -->
