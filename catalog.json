@@ -1827,8 +1827,8 @@
   "author": "Ultimate MUGEN",
   "title": "Ichigo Kurosaki",
   "parity": null,
-  "bytes": 870505,
-  "sha256": "3ca75dd1c33d2db96a3a0427f42214200a69d35407a85e17602246f4037b2dc3",
+  "bytes": 663756,
+  "sha256": "b049a7b8786f9b163a9177795c12b4727f81505ac9f5ce5b7236ae5980033e40",
   "zip": "umf/Ichigo3D_UMF.zip",
   "preview": "previews/umf/Ichigo3D_UMF.png"
  },
