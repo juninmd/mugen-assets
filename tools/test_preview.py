@@ -40,6 +40,17 @@ class NativeUmf(unittest.TestCase):
         self.assertEqual(card.size, preview.CARD)
         self.assertEqual(card.getpixel((332, 120))[:3], (255, 0, 0))
 
+    def test_3d_fighter_without_sprites_uses_its_model_portrait(self):
+        png = io.BytesIO()
+        Image.new("RGBA", (400, 400), (0, 0, 255, 255)).save(png, "PNG")
+        pack = pack_with({
+            "Bar_UMF/bar.json": '{"name": "Bar"}',
+            "Bar_UMF/sprites/meta.json": "{}",
+            "Bar_UMF/sprites/model_portrait.png": png.getvalue(),
+        })
+        card = preview.umf_card(pack, "Bar_UMF.zip")
+        self.assertEqual(card.getpixel((332, 120))[:3], (0, 0, 255))
+
 
 if __name__ == "__main__":
     unittest.main()

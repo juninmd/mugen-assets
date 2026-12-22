@@ -47,7 +47,8 @@ python -m unittest discover -s tools -p "test_*.py"       # CI: tests for the ch
 
 ## Gotchas
 
-- The 22 original Ultimate MUGEN fighters are zip only and this repo is their source of truth. ultimate-mugen builds fetch them at the commit pinned in its `fighters.lock.json`: after changing one, run `node scripts/fetch-fighters.mjs --pin <commit>` there.
+- The 23 original Ultimate MUGEN fighters are zip only and this repo is their source of truth. ultimate-mugen builds fetch them at the commit pinned in its `fighters.lock.json`: after changing one, run `node scripts/fetch-fighters.mjs --pin <commit>` there.
+- A fighter zip is complete: besides the JSON and the sprites, `sprites/voice.json` + `sprites/voice.ogg` hold its move voices and `sprites/model.json` + `sprites/model*.glb` + `sprites/model_portrait.png` make it a 3D fighter. Keep the JSON in the layout written by `scripts/umf2-migrate.mjs` in ultimate-mugen.
 - If `umf/<Nome>/` exists, `umf/<Nome>.zip` is generated from it: edit the folder, then run `pack_umf.py`; do not edit the zip by hand.
 - Do not commit `__pycache__/` (already in `.gitignore`).
 - Repo is about 1 GB of binary assets. Use shallow or sparse clones.

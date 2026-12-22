@@ -133,6 +133,8 @@ def umf_card(pack, zip_name):
         title = json.loads(pack.read(names[0])).get("name", name)
     idle_raw, portrait_raw = exact_sprites(pack, name)
     if idle_raw is None:
+        idle_raw = portrait_raw = pack.read(f"{name}/sprites/model_portrait.png")
+    if idle_raw is None:
         idle_raw = pack.require("idle sprite", f"{name}/sprites/01_idle.png")
         portrait_raw = pack.read(f"{name}/sprites/portrait.png")
     idle = trimmed(Image.open(io.BytesIO(idle_raw)).convert("RGBA"))
