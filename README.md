@@ -7,6 +7,7 @@ Personagens, stages e lutadores UMF empacotados em `.zip` para o [ultimate-mugen
 - `chars/<Nome>.zip` — `<Nome>/<Nome>.def` e os arquivos do personagem.
 - `stages/<Nome>.zip` — caminhos relativos à raiz do MUGEN: `stages/*.def`, `stages/*.sff` e `sound/*` (música, quando existe).
 - `umf/<Nome>.zip` — lutador `umf/2` do ultimate-mugen: `<id>.json` e `sprites/` (`01_idle.png` ou `meta.json` + imagens). A pasta `umf/<Nome>/` é opcional; quando existe, o zip é gerado a partir dela por `python tools/pack_umf.py <Nome>` e o CI confere que os dois batem.
+- Os 22 lutadores originais do Ultimate MUGEN (pack "Lutadores originais do Ultimate MUGEN" em `tools/packs.json`) moram aqui em `umf/`. O build do jogo baixa esses zips no commit fixado em `fighters.lock.json` do ultimate-mugen; quem quer só personagens M.U.G.E.N compila sem eles.
 - `previews/<chars|stages|umf>/<Nome>.png` — uma prévia por zip, mesmo nome.
 - `tools/` — gerador de prévias, empacotador UMF, leitor de `.sff`/`.def`, verificador, gerador do catálogo e testes.
 - `tools/packs.json` — pack de origem de cada zip (nomes exatos ou padrões `fnmatch`), com créditos.
@@ -66,6 +67,7 @@ Pack de origem de cada zip (mapa em `tools/packs.json`):
 | [Pokemon Type Stage (MUGEN)](https://archive.org/details/pokemon-type-stage_202508) | 13 stages (13 com música) |
 | Stages avulsos no archive.org | 8 stages (5 com música) |
 | Goku SSJ4 por _Vision (enviado pelo dono do repositório) | 1 chars |
+| [Lutadores originais do Ultimate MUGEN](https://github.com/juninmd/ultimate-mugen) | 22 lutadores UMF |
 | [Conversões umf/2 com mugen2umf (ultimate-mugen)](https://github.com/juninmd/ultimate-mugen) | 3 lutadores UMF |
 
 Personagens e stages pertencem aos seus autores originais (veja o readme dentro de cada zip). Franquias são marcas de seus donos; uso pessoal, não comercial.
@@ -124,9 +126,17 @@ Galeria com busca e filtros: https://juninmd.github.io/mugen-assets/ · catálog
 <tr><td align="center"><img src="previews/stages/tenkaichiHR.png" width="260"><br><sub>tenkaichiHR</sub></td><td align="center"><img src="previews/stages/WayneManorRuins_1.1Zoom.png" width="260"><br><sub>WayneManorRuins_1.1Zoom</sub></td><td align="center"><img src="previews/stages/xmagneto.png" width="260"><br><sub>xmagneto</sub></td></tr>
 </table>
 
-## Lutadores UMF (3)
+## Lutadores UMF (25)
 
 <table>
-<tr><td align="center"><img src="previews/umf/BlackWidow_UMF.png" width="260"><br><sub>BlackWidow_UMF<br>paridade IDENTICAL · 43/43 golpes</sub></td><td align="center"><img src="previews/umf/Goku_SSJ4_UMF.png" width="260"><br><sub>Goku_SSJ4_UMF<br>paridade IDENTICAL · 20/20 golpes</sub></td><td align="center"><img src="previews/umf/Goku_SSJ4_Vision_UMF.png" width="260"><br><sub>Goku_SSJ4_Vision_UMF<br>paridade IDENTICAL · 61/61 golpes</sub></td></tr>
+<tr><td align="center"><img src="previews/umf/Akio_UMF.png" width="260"><br><sub>Akio_UMF</sub></td><td align="center"><img src="previews/umf/BlackWidow_UMF.png" width="260"><br><sub>BlackWidow_UMF<br>paridade IDENTICAL · 43/43 golpes</sub></td><td align="center"><img src="previews/umf/Bruno_UMF.png" width="260"><br><sub>Bruno_UMF</sub></td></tr>
+<tr><td align="center"><img src="previews/umf/Byakuren_UMF.png" width="260"><br><sub>Byakuren_UMF</sub></td><td align="center"><img src="previews/umf/Daichi_UMF.png" width="260"><br><sub>Daichi_UMF</sub></td><td align="center"><img src="previews/umf/Garan_UMF.png" width="260"><br><sub>Garan_UMF</sub></td></tr>
+<tr><td align="center"><img src="previews/umf/Goku_SSJ4_UMF.png" width="260"><br><sub>Goku_SSJ4_UMF<br>paridade IDENTICAL · 20/20 golpes</sub></td><td align="center"><img src="previews/umf/Goku_SSJ4_Vision_UMF.png" width="260"><br><sub>Goku_SSJ4_Vision_UMF<br>paridade IDENTICAL · 61/61 golpes</sub></td><td align="center"><img src="previews/umf/Haruki_UMF.png" width="260"><br><sub>Haruki_UMF</sub></td></tr>
+<tr><td align="center"><img src="previews/umf/Jin_UMF.png" width="260"><br><sub>Jin_UMF</sub></td><td align="center"><img src="previews/umf/Kaito_UMF.png" width="260"><br><sub>Kaito_UMF</sub></td><td align="center"><img src="previews/umf/Kaname_UMF.png" width="260"><br><sub>Kaname_UMF</sub></td></tr>
+<tr><td align="center"><img src="previews/umf/Lian_UMF.png" width="260"><br><sub>Lian_UMF</sub></td><td align="center"><img src="previews/umf/Marlow_UMF.png" width="260"><br><sub>Marlow_UMF</sub></td><td align="center"><img src="previews/umf/NPC_Brute_UMF.png" width="260"><br><sub>NPC_Brute_UMF</sub></td></tr>
+<tr><td align="center"><img src="previews/umf/NPC_Colossus_UMF.png" width="260"><br><sub>NPC_Colossus_UMF</sub></td><td align="center"><img src="previews/umf/NPC_Phantom_UMF.png" width="260"><br><sub>NPC_Phantom_UMF</sub></td><td align="center"><img src="previews/umf/NPC_Razor_UMF.png" width="260"><br><sub>NPC_Razor_UMF</sub></td></tr>
+<tr><td align="center"><img src="previews/umf/NPC_Spitfire_UMF.png" width="260"><br><sub>NPC_Spitfire_UMF</sub></td><td align="center"><img src="previews/umf/Oboro_UMF.png" width="260"><br><sub>Oboro_UMF</sub></td><td align="center"><img src="previews/umf/Shion_UMF.png" width="260"><br><sub>Shion_UMF</sub></td></tr>
+<tr><td align="center"><img src="previews/umf/Suzume_UMF.png" width="260"><br><sub>Suzume_UMF</sub></td><td align="center"><img src="previews/umf/Sylene_UMF.png" width="260"><br><sub>Sylene_UMF</sub></td><td align="center"><img src="previews/umf/Valdric_UMF.png" width="260"><br><sub>Valdric_UMF</sub></td></tr>
+<tr><td align="center"><img src="previews/umf/Volta_UMF.png" width="260"><br><sub>Volta_UMF</sub></td></tr>
 </table>
 <!-- catalog:end -->

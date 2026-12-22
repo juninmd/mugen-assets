@@ -2,6 +2,8 @@ import io
 import unittest
 import zipfile
 
+from PIL import Image
+
 import preview
 
 
@@ -23,6 +25,20 @@ class MissingSprite(unittest.TestCase):
         pack = pack_with({"stages/Bar.def": "[BGdef]\nspr = bar.sff\n"})
         with self.assertRaisesRegex(ValueError, "missing stage sprite file: bar.sff"):
             preview.stage_card(pack, "Bar.zip")
+
+
+class NativeUmf(unittest.TestCase):
+    def test_frame_metadata_without_sff_falls_back_to_the_idle_pose(self):
+        png = io.BytesIO()
+        Image.new("RGBA", (400, 400), (255, 0, 0, 255)).save(png, "PNG")
+        pack = pack_with({
+            "Foo_UMF/foo.json": '{"name": "Foo"}',
+            "Foo_UMF/sprites/meta.json": '{"frames": {}}',
+            "Foo_UMF/sprites/01_idle.png": png.getvalue(),
+        })
+        card = preview.umf_card(pack, "Foo_UMF.zip")
+        self.assertEqual(card.size, preview.CARD)
+        self.assertEqual(card.getpixel((332, 120))[:3], (255, 0, 0))
 
 
 if __name__ == "__main__":

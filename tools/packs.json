@@ -198,6 +198,37 @@
   "umf": []
  },
  {
+  "name": "Lutadores originais do Ultimate MUGEN",
+  "short": "Ultimate MUGEN",
+  "url": "https://github.com/juninmd/ultimate-mugen",
+  "umf": [
+   "Akio_UMF",
+   "Bruno_UMF",
+   "Byakuren_UMF",
+   "Daichi_UMF",
+   "Garan_UMF",
+   "Haruki_UMF",
+   "Jin_UMF",
+   "Kaito_UMF",
+   "Kaname_UMF",
+   "Lian_UMF",
+   "Marlow_UMF",
+   "NPC_Brute_UMF",
+   "NPC_Colossus_UMF",
+   "NPC_Phantom_UMF",
+   "NPC_Razor_UMF",
+   "NPC_Spitfire_UMF",
+   "Oboro_UMF",
+   "Shion_UMF",
+   "Suzume_UMF",
+   "Sylene_UMF",
+   "Valdric_UMF",
+   "Volta_UMF"
+  ],
+  "chars": [],
+  "stages": []
+ },
+ {
   "name": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
   "short": "UMF",
   "url": "https://github.com/juninmd/ultimate-mugen",

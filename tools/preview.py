@@ -67,7 +67,13 @@ def fit(img, box):
     s = min(box[0] / img.width, box[1] / img.height, 3)
     if s <= 0:
         return img
-    return img.resize((max(1, int(img.width * s)), max(1, int(img.height * s))), Image.NEAREST)
+    size = (max(1, int(img.width * s)), max(1, int(img.height * s)))
+    return img.resize(size, Image.NEAREST if s >= 1 else Image.LANCZOS)
+
+
+def trimmed(img):
+    box = img.getchannel("A").getbbox()
+    return img.crop(box) if box else img
 
 
 def char_card(pack, zip_name):
@@ -111,7 +117,10 @@ def exact_sprites(pack, name):
     meta = pack.read(f"{name}/sprites/meta.json")
     if not meta:
         return None, None
-    files = {(s["g"], s["i"]): s["file"] for s in json.loads(meta)["sff"]["sprites"] if s.get("file")}
+    sff = json.loads(meta).get("sff")
+    if not sff:
+        return None, None
+    files = {(s["g"], s["i"]): s["file"] for s in sff["sprites"] if s.get("file")}
     read = lambda key: pack.read(f"{name}/sprites/{files[key]}") if key in files else None
     return read((0, 0)), read((9000, 1)) or read((9000, 0))
 
@@ -126,7 +135,7 @@ def umf_card(pack, zip_name):
     if idle_raw is None:
         idle_raw = pack.require("idle sprite", f"{name}/sprites/01_idle.png")
         portrait_raw = pack.read(f"{name}/sprites/portrait.png")
-    idle = Image.open(io.BytesIO(idle_raw)).convert("RGBA")
+    idle = trimmed(Image.open(io.BytesIO(idle_raw)).convert("RGBA"))
     card = Image.new("RGBA", CARD, (18, 20, 32, 255))
     grad = np.linspace(40, 10, CARD[1], dtype=np.uint8)[:, None]
     card.paste(Image.fromarray(np.dstack([grad.repeat(CARD[0], 1)] * 3 + [np.full((CARD[1], CARD[0]), 255, np.uint8)])))
