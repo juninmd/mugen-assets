@@ -7,6 +7,7 @@ UMF layer on top (ultimate-mugen tools/mugen2umf/overlays, goku_ssj4_extra.json)
 - Ki Blast and Energy Blast fly across the map and climb to a foe on a platform. The Energy Blast homes in.
 - Ryu Ken dragon homes in on the nearest living foe in 2D at any distance, turns around when the foe is behind and slows on contact. Needs the engine NearestFoe redirection.
 - Explosive Wave and Ki Liberation reach further, Taiyoken stuns the whole map and Shunkan Ido appears beside the foe at any distance.
+- Charged Shunkan Ido: hold x+y to concentrate, aim with the direction and let go. A longer hold goes farther, up to the whole map. It spends no meter. The original ~D,DB,B,b version still appears beside the foe.
 - New routes: Kamehameha x10, Energy Blast and Ki Blast in the air, cancels after a hit, and an AI that uses the long-range moves.
 - Skill afterimage trails through Statedef -2.
 - The beam pieces (mugenCrops) are crops of the pack's own sprites. No new art was drawn.
