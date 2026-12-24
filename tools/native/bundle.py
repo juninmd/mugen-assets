@@ -89,7 +89,7 @@ def cancels(kit_moves):
     return "\n".join(out)
 
 
-def extra(spec, folder, base):
+def native_layer(spec, folder, base):
     mugen = base["mugen"]
     with open(os.path.join(folder, "sprites", "meta.json")) as fh:
         meta = json.load(fh)

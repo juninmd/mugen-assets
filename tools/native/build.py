@@ -14,7 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.dirname(HERE)]
-from bundle import LEXICON, extra, read_toml  # noqa: E402
+from bundle import LEXICON, native_layer, read_toml  # noqa: E402
 from pack_umf import STAMP  # noqa: E402
 from readme import readme  # noqa: E402
 from sounds import add_bank, compress  # noqa: E402
@@ -67,7 +67,7 @@ def build(name, out, plain=None):
             base = json.load(fh)
         layer = os.path.join(tmp, "extra.json")
         with open(layer, "w", encoding="utf-8") as fh:
-            json.dump(extra(spec, folder, base), fh, ensure_ascii=False)
+            json.dump(native_layer(spec, folder, base), fh, ensure_ascii=False)
         convert(name, out, spec["name"], layer)
     fighter = os.path.join(out, f"{name.lower()}_umf.json")
     with open(fighter, "rb") as fh:
