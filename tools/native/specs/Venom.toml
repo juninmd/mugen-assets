@@ -1,0 +1,31 @@
+name = "Venom"
+series = "Marvel Comics"
+nation = "us"
+team = "none"
+style = "symbiote"
+align = "anti-hero"
+tags = ["brawler", "grappler", "mixup"]
+title = ["The Lethal Protector", "O Protetor Letal", "El Protector Letal"]
+bio = [
+  "An alien rejected by Spider-Man met a reporter ruined by him. Eddie Brock and the symbiote share a body, a grudge and an appetite.",
+  "Um alienígena rejeitado pelo Homem-Aranha encontrou um repórter arruinado por ele. Eddie Brock e o simbionte dividem corpo, rancor e fome.",
+  "Un alienígena rechazado por Spider-Man encontró a un reportero arruinado por él. Eddie Brock y el simbionte comparten cuerpo, rencor y apetito.",
+]
+quotes = ["We are Venom!", "Eyes, lungs, pancreas... so many snacks.", "We protect our city."]
+element = "dark"
+weak = "lightning"
+color = "#8a8ac8"
+accent = "#ffffff"
+emblem = "oni"
+form = "King in Black"
+passive = "regen"
+height = 128
+scale = 1.098
+attack = 1.6
+specials = [
+  { do = "rush", name = "Tendril Lash", pose = [1000, 220], speed = 5.5 },
+  { do = "throw", name = "Hungry Embrace", pose = 1020, toss = 1011, drain = 70 },
+  { do = "pillar", name = "Symbiote Spikes", pose = 1030, size = 24 },
+]
+super = { do = "pillar", name = "Klyntar Hive", pose = 3000, n = 5, size = 28 }
+ultimate = { do = "rush", name = "Death Bite Frenzy", pose = [200, 210, 230, 1000, 1005, 1011, 3010], speed = 6.5 }

@@ -1,0 +1,33 @@
+name = "Wolverine"
+series = "Marvel Comics"
+nation = "ca"
+team = "x_men"
+style = "claws"
+align = "anti-hero"
+tags = ["rushdown", "combo", "brawler"]
+title = ["The Best There Is", "O Melhor no que Faz", "El Mejor en lo que Hace"]
+bio = [
+  "James 'Logan' Howlett: adamantium bones, a healing factor and claws that cut anything. The best there is at what he does.",
+  "James 'Logan' Howlett: ossos de adamantium, fator de cura e garras que cortam tudo. O melhor no que faz.",
+  "James 'Logan' Howlett: huesos de adamantium, factor de curación y garras que cortan todo. El mejor en lo que hace.",
+]
+quotes = ["I'm the best there is at what I do, bub.", "That all you got, bub?", "You'll live. Maybe."]
+element = "earth"
+blade = true
+fx = "light"
+weak = "lightning"
+color = "#ffd23a"
+accent = "#3a6cff"
+emblem = "crescents"
+form = "Berserker"
+passive = "healing"
+height = 98
+scale = 1.241
+attack = 1.75
+specials = [
+  { do = "rush", name = "Feral Flurry", pose = [1000, 800, 3000], speed = 5 },
+  { do = "blink", name = "Predator Step", pose = 3204 },
+  { do = "heal", name = "Healing Factor", pose = 3400, amount = 170 },
+]
+super = { do = "rush", name = "Adamantium Cyclone", pose = [1000, 3204, 800, 1000, 3204, 3010], speed = 5 }
+ultimate = { do = "rush", name = "Weapon X Unleashed", pose = [1000, 800, 3204, 3000, 1000, 3204, 800, 3010], speed = 6 }

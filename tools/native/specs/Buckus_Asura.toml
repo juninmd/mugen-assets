@@ -1,0 +1,31 @@
+name = "Asura"
+series = "Capcom / Buckus"
+nation = "jp"
+team = "none"
+style = "street"
+align = "anti-hero"
+tags = ["rushdown", "combo", "power"]
+title = ["Fist of Wrath", "Punho da Ira", "Puño de la Ira"]
+bio = [
+  "A wandering fighter who left his dojo after losing control of his own rage. Every strike burns with it, and he is still learning to aim it.",
+  "Lutador errante que deixou o dojo depois de perder o controle da própria ira. Cada golpe queima com ela, e ele ainda aprende a mirá-la.",
+  "Luchador errante que dejó su dojo tras perder el control de su propia ira. Cada golpe arde con ella, y aún aprende a dirigirla.",
+]
+quotes = ["Don't make me angry.", "Is that all your rage?", "My fists have gone quiet."]
+element = "fire"
+weak = "water"
+color = "#ff5a2a"
+accent = "#ffd86a"
+emblem = "oni"
+form = "Wrath"
+passive = "rage"
+height = 118
+scale = 0.952
+attack = 0.8
+specials = [
+  { do = "wave", name = "Raging Embers", pose = 1000, size = 36 },
+  { do = "rise", name = "Six-Arm Upper", pose = 1150 },
+  { do = "rush", name = "Mantra Barrage", pose = [1200, 1250, 230], speed = 5.5 },
+]
+super = { do = "rush", name = "Wrath Combo", pose = [3070, 200, 220, 3150], speed = 5 }
+ultimate = { do = "nova", name = "Destructor Form", pose = 3000, size = 70 }

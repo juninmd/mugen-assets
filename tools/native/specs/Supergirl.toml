@@ -1,0 +1,32 @@
+name = "Supergirl"
+series = "DC Comics"
+nation = "krypton"
+team = "justice_league"
+style = "flying"
+align = "hero"
+tags = ["aerial", "beam", "rushdown"]
+title = ["The Girl of Steel", "A Garota de Aço", "La Chica de Acero"]
+bio = [
+  "Kara Zor-El remembers Krypton: its streets, its songs, its last day. She was sent to protect her baby cousin and arrived too late to babysit.",
+  "Kara Zor-El se lembra de Krypton: as ruas, as canções, o último dia. Foi enviada para proteger o primo bebê e chegou tarde demais.",
+  "Kara Zor-El recuerda Krypton: sus calles, sus canciones, su último día. La enviaron a proteger a su primo bebé y llegó demasiado tarde.",
+]
+quotes = ["Hope, help and compassion for all.", "I'm older than my cousin, you know.", "Up, up and home!"]
+feminine = true
+element = "fire"
+weak = "earth"
+color = "#ff5a4a"
+accent = "#4a8aff"
+emblem = "star"
+form = "Red Daughter"
+passive = "energy"
+height = 108
+scale = 0.908
+attack = 1.19
+specials = [
+  { do = "shot", name = "Freeze Breath", pose = 1000, element = "ice", color = "#a8e8ff", shape = "crescent", size = 22, speed = 5 },
+  { do = "rush", name = "Kryptonian Dash", pose = [1100, 200, 240], speed = 7.5 },
+  { do = "rise", name = "Skyward Punch", pose = 655, speed = 9 },
+]
+super = { do = "beam", name = "Heat Vision Max", pose = 1025, size = 15 }
+ultimate = { do = "rush", name = "Solar Meteor", pose = [200, 210, 1100, 1104, 1150, 3203], speed = 8 }

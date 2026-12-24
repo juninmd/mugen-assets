@@ -1,0 +1,31 @@
+name = "Doctor Doom"
+series = "Marvel Comics"
+nation = "latveria"
+team = "own_empire"
+style = "tech"
+align = "villain"
+tags = ["zoner", "power", "armor"]
+title = ["Monarch of Latveria", "Monarca da Latvéria", "Monarca de Latveria"]
+bio = [
+  "Victor von Doom mastered science and sorcery to prove he is the greatest mind alive. His people are safe, his enemies are not, and Richards will pay.",
+  "Victor von Doom dominou ciência e feitiçaria para provar ser a maior mente viva. Seu povo está seguro, seus inimigos não, e Richards pagará.",
+  "Victor von Doom dominó ciencia y hechicería para probar que es la mayor mente viva. Su pueblo está a salvo, sus enemigos no, y Richards pagará.",
+]
+quotes = ["Kneel before Doom!", "Doom does not repeat himself.", "Doom's victory was never in question."]
+element = "lightning"
+weak = "fire"
+color = "#6aff8a"
+accent = "#c8d0d8"
+emblem = "helm"
+form = "God Emperor"
+passive = "wall"
+height = 120
+scale = 0.96
+attack = 0.8
+specials = [
+  { do = "bolt", name = "Latverian Lightning", pose = 1120, size = 18 },
+  { do = "counter", name = "Doom's Contempt", pose = 220, stance = 500 },
+  { do = "nova", name = "Force Field Burst", pose = 1900, size = 46 },
+]
+super = { do = "beam", name = "Photon Array", pose = 3000, size = 16 }
+ultimate = { do = "rain", name = "Doom's Time", pose = 3200, n = 12, shape = "bolt", size = 18 }

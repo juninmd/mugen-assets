@@ -1,0 +1,32 @@
+name = "Super Trunks"
+series = "Dragon Ball Z"
+nation = "earthling"
+team = "z_fighters"
+style = "ki_sword"
+align = "hero"
+tags = ["sword", "rushdown", "ki"]
+title = ["Hope of the Future", "A Esperança do Futuro", "La Esperanza del Futuro"]
+bio = [
+  "In his time everyone is gone. With golden hair and his mother's machine, he cut Frieza to pieces and asked the past to be better than his future.",
+  "No seu tempo todos se foram. Com cabelo dourado e a máquina da mãe, fatiou Freeza e pediu ao passado que fosse melhor que o futuro.",
+  "En su tiempo ya no queda nadie. Con el pelo dorado y la máquina de su madre, cortó a Freezer y pidió al pasado que fuera mejor que el futuro.",
+]
+quotes = ["You won't take this future too!", "That's for Gohan!", "Mother, we did it."]
+element = "light"
+blade = true
+weak = "earth"
+color = "#ffe04a"
+accent = "#8ac8ff"
+emblem = "hourglass"
+form = "Super Saiyan Rage"
+passive = "limitless"
+height = 107
+scale = 1.85
+attack = 2
+specials = [
+  { do = "rush", name = "Slicing Tempest", pose = [300, 310, 610], speed = 7 },
+  { do = "shot", name = "Burning Attack Mk II", pose = 1000, size = 18, speed = 7, element = "fire", color = "#ffb03a" },
+  { do = "blink", name = "Time Slip", pose = 210 },
+]
+super = { do = "rush", name = "Shining Sword Attack", pose = [300, 310, 610, 200, 3001], speed = 6.5 }
+ultimate = { do = "beam", name = "Galick Gun of Hope", pose = 1400, size = 20, color = "#c88aff" }

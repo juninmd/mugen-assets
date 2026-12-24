@@ -1,0 +1,31 @@
+name = "Spider-Man"
+series = "Marvel Comics"
+nation = "us"
+team = "avengers"
+style = "web"
+align = "hero"
+tags = ["aerial", "trapper", "rushdown"]
+title = ["The Friendly Neighbor", "O Amigão da Vizinhança", "El Vecino Amistoso"]
+bio = [
+  "Peter Parker learned the hardest way that great power brings great responsibility. Rent is late, homework is late, and he is still saving Queens.",
+  "Peter Parker aprendeu do pior jeito que grandes poderes trazem grandes responsabilidades. O aluguel atrasa, a lição atrasa, e ele salva o Queens.",
+  "Peter Parker aprendió de la peor manera que un gran poder conlleva una gran responsabilidad. El alquiler se atrasa, y él sigue salvando Queens.",
+]
+quotes = ["Your friendly neighborhood Spider-Man!", "My spider-sense saw that coming!", "Tell your friends about me!"]
+element = "wind"
+weak = "fire"
+color = "#ff3a4a"
+accent = "#e8f0ff"
+emblem = "crescents"
+form = "Iron Spider"
+passive = "haste"
+height = 104
+scale = 1.224
+attack = 1.33
+specials = [
+  { do = "shot", name = "Impact Webbing", pose = 1000, size = 16, speed = 7, color = "#f0f4ff" },
+  { do = "counter", name = "Parker Luck", pose = 1200, stance = 1900 },
+  { do = "rush", name = "Web Swing Kicks", pose = [1480, 1500], speed = 7 },
+]
+super = { do = "rain", name = "Web Bomb Barrage", pose = 1700, n = 9, size = 15, color = "#f0f4ff" }
+ultimate = { do = "rush", name = "Great Responsibility", pose = [200, 210, 220, 1200, 1210, 1480, 1500, 1600], speed = 8 }

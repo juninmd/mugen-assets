@@ -1,0 +1,30 @@
+name = "Hawkeye"
+series = "Marvel Comics"
+nation = "us"
+team = "avengers"
+style = "archery"
+align = "hero"
+tags = ["zoner", "trapper", "tactician"]
+title = ["The Marksman", "O Atirador", "El Tirador"]
+bio = [
+  "Clint Barton learned the bow in a circus and stands beside gods with nothing but aim. He has an arrow for everything and never misses.",
+  "Clint Barton aprendeu arco num circo e fica ao lado de deuses só com a mira. Tem flecha para tudo e nunca erra.",
+  "Clint Barton aprendió el arco en un circo y está junto a dioses solo con su puntería. Tiene una flecha para todo y nunca falla.",
+]
+quotes = ["I never miss.", "You never saw that coming?", "That's a gold medal shot."]
+element = "lightning"
+weak = "fire"
+color = "#b06aff"
+accent = "#ffd23a"
+emblem = "star"
+form = "Ronin"
+passive = "focus"
+height = 114
+scale = 1
+specials = [
+  { do = "shot", name = "Split Arrow", pose = 1010, body = 9121, n = 3, speed = 9, fan = 1.6 },
+  { do = "bolt", name = "Shock Arrow", pose = 1050, size = 16 },
+  { do = "wave", name = "Freeze Arrow", pose = 1100, size = 34, element = "ice", color = "#8ae0ff" },
+]
+super = { do = "rain", name = "Gimlet Barrage", pose = 3000, n = 8, shape = "bolt", size = 14, damage = 310 }
+ultimate = { do = "rush", name = "Ronin's Path", pose = [200, 210, 220, 240, 1200, 1300, 1302], speed = 6, damage = 375 }

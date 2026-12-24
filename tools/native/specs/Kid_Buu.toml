@@ -1,0 +1,31 @@
+name = "Kid Buu"
+series = "Dragon Ball Z"
+nation = "cosmos"
+team = "none"
+style = "ki"
+align = "villain"
+tags = ["mixup", "rushdown", "demon"]
+title = ["The Purest Evil", "O Mal Mais Puro", "El Mal Más Puro"]
+bio = [
+  "The original Majin, before kindness was ever absorbed. No plan, no speech, no mercy: he blew up the Earth simply because it was there.",
+  "O Majin original, antes de absorver qualquer bondade. Sem plano, sem discurso, sem piedade: explodiu a Terra só porque ela estava ali.",
+  "El Majin original, antes de absorber cualquier bondad. Sin plan, sin discurso, sin piedad: voló la Tierra solo porque estaba ahí.",
+]
+quotes = ["Buuuu!", "Hee hee hee hee!", "Buu bored. Next planet."]
+element = "dark"
+weak = "ice"
+color = "#ff6ac8"
+accent = "#ffe04a"
+emblem = "pinwheel"
+form = "Pure Evil"
+passive = "healing"
+height = 80
+scale = 1.85
+attack = 2
+specials = [
+  { do = "rush", name = "Rubber Rampage", pose = [300, 310, 200], speed = 6 },
+  { do = "heal", name = "Majin Regeneration", pose = 1000, amount = 170 },
+  { do = "shot", name = "Candy Beam", pose = 1300, shape = "bolt", size = 14, speed = 7 },
+]
+super = { do = "rain", name = "Mystic Ball Tantrum", pose = 1100, n = 9, size = 16 }
+ultimate = { do = "rain", name = "Planet Burst", pose = 1500, n = 1, size = 80 }

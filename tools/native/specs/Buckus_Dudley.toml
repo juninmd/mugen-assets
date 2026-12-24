@@ -1,0 +1,30 @@
+name = "Dudley"
+series = "Street Fighter III"
+nation = "gb"
+team = "street_fighter"
+style = "boxing"
+align = "hero"
+tags = ["rushdown", "counter", "combo"]
+title = ["The Gentleman Boxer", "O Boxeador Cavalheiro", "El Boxeador Caballero"]
+bio = [
+  "Heavyweight champion of Britain. He fights to win back his father's Jaguar and never forgets his manners, his roses or his tea.",
+  "Campeão peso-pesado da Grã-Bretanha. Luta para recuperar o Jaguar do pai e nunca esquece os modos, as rosas nem o chá.",
+  "Campeón de peso pesado de Gran Bretaña. Lucha por recuperar el Jaguar de su padre y jamás olvida los modales, las rosas ni el té.",
+]
+quotes = ["Shall we? Mind the gloves.", "A touch more elegance, please.", "Time for tea."]
+element = "wind"
+weak = "fire"
+color = "#ff8ad0"
+accent = "#ffe08a"
+emblem = "crown"
+form = "Royal Round"
+passive = "haste"
+height = 112
+scale = 1.109
+specials = [
+  { do = "shot", name = "Rose Toss", pose = 1000, shape = "crescent", size = 12, rise = -1.5, drop = 0.12 },
+  { do = "blink", name = "Ducking Slip", pose = 1050 },
+  { do = "counter", name = "Queensberry Counter", pose = 1100, stance = 1150 },
+]
+super = { do = "rush", name = "Queensberry Express", pose = [200, 210, 1050, 1100, 3010], speed = 5 }
+ultimate = { do = "rush", name = "Corkscrew Championship", pose = [200, 210, 220, 1000, 1050, 1100, 3050], speed = 5.5 }

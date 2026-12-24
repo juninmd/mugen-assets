@@ -1,0 +1,32 @@
+name = "Darkseid"
+series = "DC Comics"
+nation = "cosmos"
+team = "own_empire"
+style = "cosmic"
+align = "villain"
+tags = ["power", "zoner", "boss"]
+title = ["Lord of Apokolips", "Senhor de Apokolips", "Señor de Apokolips"]
+bio = [
+  "Uxas, ruler of Apokolips, hunts the Anti-Life Equation to end free will. His Omega Beams turn corners and never lose a target.",
+  "Uxas, senhor de Apokolips, caça a Equação Antivida para acabar com o livre-arbítrio. Seus Raios Ômega fazem curvas e nunca perdem o alvo.",
+  "Uxas, señor de Apokolips, busca la Ecuación Antivida para acabar con el libre albedrío. Sus Rayos Omega doblan esquinas y nunca pierden el blanco.",
+]
+quotes = ["Darkseid is.", "Your will is already mine.", "There was never a choice."]
+element = "dark"
+weak = "lightning"
+color = "#ff2a2a"
+accent = "#5a6cff"
+emblem = "eclipse"
+form = "God of Tyranny"
+passive = "wall"
+height = 158
+scale = 0.863
+attack = 0.8
+credit = "Buyog2099"
+specials = [
+  { do = "blink", name = "Boom Tube", pose = 210 },
+  { do = "wave", name = "Apokolips Tremor", pose = 220, size = 46 },
+  { do = "shot", name = "Omega Discharge", pose = 1000, n = 2, size = 15, speed = 6, fan = 1 },
+]
+super = { do = "pillar", name = "Fire Pits of Apokolips", pose = 3000, n = 4, size = 30 }
+ultimate = { do = "beam", name = "Omega Sanction", pose = 3000, size = 18 }

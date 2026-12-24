@@ -45,7 +45,37 @@
    "dbz_kame_house",
    "tenkaichiHR"
   ],
-  "umf": []
+  "umf": [
+   "Cell_Perfect_Form_UMF",
+   "Freezer_4_Form_UMF",
+   "Future_Trunks_UMF",
+   "Gohan_Teen_SS2_UMF",
+   "Gohan_Ultimate_UMF",
+   "Goku_Base_UMF",
+   "Goku_SS_UMF",
+   "Goku_SS2_UMF",
+   "Goku_SS3_UMF",
+   "Kid_Buu_UMF",
+   "Krilin_UMF",
+   "Piccolo_UMF",
+   "Trunks_Future_SS_UMF",
+   "Vegeta_Majin_UMF",
+   "Deidara_UMF",
+   "Hashirama_UMF",
+   "Hiruzen_UMF",
+   "Itachi_UMF",
+   "Jiraiya_UMF",
+   "Madara_Revived_UMF",
+   "Minato_UMF",
+   "Naruto_Sennin_UMF",
+   "Naruto_Start_UMF",
+   "Obito_UMF",
+   "Orochimaru_UMF",
+   "Pain_UMF",
+   "Sasuke_Akatsuki_UMF",
+   "Tobirama_UMF",
+   "Tsunade_UMF"
+  ]
  },
  {
   "name": "DC Comics Mugenation Project",
@@ -80,7 +110,24 @@
    "LTDsLexcorpDemolished",
    "WayneManorRuins_1.1Zoom"
   ],
-  "umf": []
+  "umf": [
+   "Aquaman_UMF",
+   "Batman_Rebirth_UMF",
+   "Darkseid_UMF",
+   "GreenArrow_G_UMF",
+   "JohnStewartwil_UMF",
+   "MvC2_Cyborg_UMF",
+   "MvC_DeathstrokeEO_UMF",
+   "MvC_Harley_Quinn_UMF",
+   "Nightwing_MvC_UMF",
+   "Shazam_G_UMF",
+   "Supergirl_UMF",
+   "TheFlashnew52_UMF",
+   "The_Joker_UMF",
+   "bane_UMF",
+   "blackadam_UMF",
+   "doomsday_UMF"
+  ]
  },
  {
   "name": "Marvel Mugenation Project 2021",
@@ -115,7 +162,26 @@
    "OscorpLab_1.1Zoom",
    "xmagneto"
   ],
-  "umf": []
+  "umf": [
+   "BlackPanther_UMF",
+   "CaptainAmerica_UMF",
+   "Cyclops_UMF",
+   "Deadpool_UMF",
+   "DoctorStrange_UMF",
+   "Doctor_Doom_UMF",
+   "Ghost_Rider_UMF",
+   "Hawkeye_UMF",
+   "IncredibleHulk_UMF",
+   "Ironman_UMF",
+   "Loki_UMF",
+   "Magneto_UMF",
+   "Silver_surfer_UMF",
+   "Spiderman_UMF",
+   "Storm_UMF",
+   "Thanos_UMF",
+   "Venom_UMF",
+   "Wolverine_UMF"
+  ]
  },
  {
   "name": "Ferchogt X's Mugen Characters",
@@ -126,7 +192,10 @@
    "MvC2_Sonson"
   ],
   "stages": [],
-  "umf": []
+  "umf": [
+   "MvC2_Iori_UMF",
+   "MvC2_Sonson_UMF"
+  ]
  },
  {
   "name": "Buckus's Mugen Characters",
@@ -136,7 +205,9 @@
    "Buckus_*"
   ],
   "stages": [],
-  "umf": []
+  "umf": [
+   "Buckus_*_UMF"
+  ]
  },
  {
   "name": "Rikard's Mugen Characters",
@@ -146,7 +217,9 @@
    "Rikard_*"
   ],
   "stages": [],
-  "umf": []
+  "umf": [
+   "Rikard_*_UMF"
+  ]
  },
  {
   "name": "Choujin's Mugen Stuff",
@@ -158,7 +231,9 @@
   "stages": [
    "Choujin_*"
   ],
-  "umf": []
+  "umf": [
+   "Choujin_*_UMF"
+  ]
  },
  {
   "name": "Pokemon Type Stage (MUGEN)",

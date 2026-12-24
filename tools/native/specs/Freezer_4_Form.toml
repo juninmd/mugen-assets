@@ -1,0 +1,31 @@
+name = "Frieza"
+series = "Dragon Ball Z"
+nation = "cosmos"
+team = "own_empire"
+style = "ki"
+align = "villain"
+tags = ["zoner", "ki", "combo"]
+title = ["Emperor of the Universe", "Imperador do Universo", "Emperador del Universo"]
+bio = [
+  "The tyrant who sold planets and burned the Saiyan homeworld out of fear of a legend. In his final form he fights with one finger, and smiles.",
+  "O tirano que vendia planetas e queimou o mundo Saiyajin por medo de uma lenda. Na forma final luta com um dedo, e sorri.",
+  "El tirano que vendía planetas y quemó el mundo Saiyajin por miedo a una leyenda. En su forma final lucha con un dedo, y sonríe.",
+]
+quotes = ["Would you like to see hell?", "I've used one finger so far.", "Fireworks. How lovely."]
+element = "dark"
+weak = "lightning"
+color = "#c86aff"
+accent = "#ffffff"
+emblem = "crown"
+form = "100% Full Power"
+passive = "energy"
+height = 85
+scale = 1.85
+attack = 2
+specials = [
+  { do = "shot", name = "Death Beam Barrage", pose = 1000, n = 4, shape = "bolt", size = 7, speed = 9, fan = 0.8 },
+  { do = "shot", name = "Death Saucer", pose = 1200, shape = "crescent", size = 20, speed = 6 },
+  { do = "blink", name = "Emperor's Whim", pose = 210 },
+]
+super = { do = "pillar", name = "Nova Strike Eruption", pose = 1500, n = 4, size = 26 }
+ultimate = { do = "rain", name = "End of Planet Namek", pose = 1500, n = 1, size = 76 }

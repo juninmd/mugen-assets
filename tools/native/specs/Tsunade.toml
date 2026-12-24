@@ -1,0 +1,33 @@
+name = "Tsunade"
+series = "Naruto"
+nation = "leaf"
+team = "konoha"
+style = "ninjutsu"
+align = "hero"
+tags = ["power", "balanced", "brawler"]
+title = ["The Slug Princess", "A Princesa das Lesmas", "La Princesa de las Babosas"]
+bio = [
+  "Fifth Hokage, greatest medic of the ninja world and worst gambler in history. Her fists break mountains; her hands mend what war broke.",
+  "Quinta Hokage, maior médica do mundo ninja e pior jogadora da história. Seus punhos quebram montanhas; suas mãos curam o que a guerra partiu.",
+  "Quinta Hokage, la mejor médica del mundo ninja y la peor apostadora de la historia. Sus puños rompen montañas; sus manos curan lo que la guerra partió.",
+]
+quotes = ["I bet everything on this punch.", "Need a doctor?", "Finally, I win a bet."]
+feminine = true
+element = "earth"
+fx = "light"
+weak = "wind"
+color = "#ffd86a"
+accent = "#6ae08a"
+emblem = "seal"
+form = "Strength of a Hundred"
+passive = "healing"
+height = 95
+scale = 1.65
+attack = 2.5
+specials = [
+  { do = "wave", name = "Heel Drop Quake", pose = 1000, size = 44, element = "earth", color = "#c8a06a" },
+  { do = "heal", name = "Creation Rebirth", pose = 800, amount = 190 },
+  { do = "rush", name = "Slug Princess Combo", pose = [200, 210, 300], speed = 6 },
+]
+super = { do = "pillar", name = "Mountain Breaker", pose = 1400, n = 4, size = 32, element = "earth", color = "#c8a06a" }
+ultimate = { do = "rush", name = "One Hundred Healings Fist", pose = [200, 210, 220, 300, 310, 1100, 1500], speed = 6.5 }

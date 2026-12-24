@@ -1,0 +1,42 @@
+name = "Biohazard Horde"
+series = "Capcom"
+nation = "unknown"
+team = "none"
+style = "undead"
+align = "villain"
+tags = ["trapper", "zoner", "mixup"]
+title = ["The Raccoon City Outbreak", "O Surto de Raccoon City", "El Brote de Raccoon City"]
+bio = [
+  "Nobody is holding the controller: it is the T-Virus itself. Zombies, Cerberus, crows and a Tyrant fight in its name until nothing is left.",
+  "Ninguém segura o controle: é o próprio T-Virus. Zumbis, Cerberus, corvos e um Tyrant lutam em seu nome até não sobrar nada.",
+  "Nadie sostiene el mando: es el propio T-Virus. Zombis, Cerberus, cuervos y un Tyrant luchan en su nombre hasta que no quede nada.",
+]
+quotes = ["Biohazard warning. Evacuate the city.", "The infection is spreading.", "No survivors detected."]
+element = "dark"
+weak = "lightning"
+color = "#8aff5a"
+accent = "#ff3a3a"
+emblem = "eclipse"
+form = "T-Virus Outbreak"
+passive = "regen"
+height = 100
+scale = 1
+script = '''
+[State -2, the horde has no body and counts as lying: stand up for the new orders]
+type = StateTypeSet
+triggerall = !IsHelper && ctrl && Life > 0
+trigger1 = command = "m_ult_tyrant_unleashed"
+trigger2 = command = "m_undead_march"
+trigger3 = command = "m_cerberus_pack"
+trigger4 = command = "m_crow_flock"
+trigger5 = command = "m_virus_leak"
+statetype = S
+ignorehitpause = 1
+'''
+specials = [
+  { do = "clones", name = "Cerberus Pack", pose = "none", body = 1120, n = 2, speed = 6, from = "back", time = 90 },
+  { do = "shot", name = "Crow Flock", pose = "none", body = 1220, n = 3, speed = 6, fan = 1.2, from = "back" },
+  { do = "pillar", name = "Virus Leak", pose = "none", size = 26 },
+]
+super = { do = "clones", name = "Undead March", pose = "none", body = 1010, n = 5, speed = 3, from = "back", time = 150 }
+ultimate = { do = "clones", name = "Tyrant Unleashed", pose = "none", body = 1310, n = 3, speed = 5, from = "back", time = 110 }

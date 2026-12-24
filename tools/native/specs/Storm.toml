@@ -1,0 +1,32 @@
+name = "Storm"
+series = "Marvel Comics"
+nation = "kenya"
+team = "x_men"
+style = "weather"
+align = "hero"
+tags = ["zoner", "aerial", "trapper"]
+title = ["Mistress of the Elements", "Senhora dos Elementos", "Señora de los Elementos"]
+bio = [
+  "Ororo Munroe was a thief in Cairo, a goddess on the Serengeti and a leader of the X-Men. The sky has always taken her side.",
+  "Ororo Munroe foi ladra no Cairo, deusa no Serengeti e líder dos X-Men. O céu sempre esteve do lado dela.",
+  "Ororo Munroe fue ladrona en El Cairo, diosa en el Serengueti y líder de los X-Men. El cielo siempre ha estado de su lado.",
+]
+quotes = ["The winds obey me.", "You should have brought an umbrella.", "The storm has passed."]
+feminine = true
+element = "lightning"
+weak = "earth"
+color = "#8ad8ff"
+accent = "#ffffff"
+emblem = "cyclone"
+form = "Omega Tempest"
+passive = "energy"
+height = 112
+scale = 0.911
+attack = 1.2
+specials = [
+  { do = "shot", name = "Gale Cutter", pose = 1000, shape = "vortex", size = 18, element = "wind", color = "#c8f0ff", speed = 6 },
+  { do = "bolt", name = "Thunder Judgment", pose = 1500, size = 18 },
+  { do = "wave", name = "Frost Front", pose = 1100, size = 38, element = "ice", color = "#a8e8ff" },
+]
+super = { do = "rain", name = "Hailstorm Fury", pose = 3000, n = 11, size = 15, element = "ice", color = "#a8e8ff", damage = 365 }
+ultimate = { do = "bolt", name = "Goddess of the Tempest", pose = 3100, n = 7, size = 26, damage = 400 }

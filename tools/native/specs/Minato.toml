@@ -1,0 +1,31 @@
+name = "Minato Namikaze"
+series = "Naruto"
+nation = "leaf"
+team = "konoha"
+style = "ninjutsu"
+align = "hero"
+tags = ["super-speed", "teleport", "rushdown"]
+title = ["The Yellow Flash", "O Relâmpago Amarelo", "El Relámpago Amarillo"]
+bio = [
+  "Fourth Hokage, so fast that enemy armies had orders to flee on sight. He gave his life to seal the Nine-Tails, and left a son and a dream.",
+  "Quarto Hokage, tão rápido que exércitos inimigos tinham ordem de fugir ao vê-lo. Deu a vida para selar a Raposa e deixou um filho e um sonho.",
+  "Cuarto Hokage, tan rápido que los ejércitos enemigos tenían orden de huir al verlo. Dio la vida para sellar al Zorro y dejó un hijo y un sueño.",
+]
+quotes = ["You blinked.", "I'm already behind you.", "I leave the rest to you, Naruto."]
+element = "wind"
+weak = "fire"
+color = "#ffe04a"
+accent = "#4ab8ff"
+emblem = "cyclone"
+form = "Nine-Tails Chakra"
+passive = "haste"
+height = 106
+scale = 1.65
+attack = 2.5
+specials = [
+  { do = "shot", name = "Marked Kunai", pose = 1300, body = 1250, n = 3, fan = 1.4, speed = 9 },
+  { do = "blink", name = "Flying Thunder God", pose = 1000 },
+  { do = "rush", name = "Flash Combo", pose = [200, 300, 400], speed = 8 },
+]
+super = { do = "nova", name = "Teleporting Rasengan", pose = 1002, size = 52, color = "#6ac8ff" }
+ultimate = { do = "rush", name = "Guiding Thunder", pose = [200, 210, 300, 310, 400, 410, 1002], speed = 9 }

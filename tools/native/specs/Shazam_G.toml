@@ -1,0 +1,30 @@
+name = "Shazam"
+series = "DC Comics"
+nation = "us"
+team = "justice_league"
+style = "flying"
+align = "hero"
+tags = ["power", "balanced", "aerial"]
+title = ["Earth's Mightiest Mortal", "O Mortal Mais Poderoso da Terra", "El Mortal Más Poderoso de la Tierra"]
+bio = [
+  "Billy Batson is a kid who says one word and becomes a hero with the wisdom of Solomon and the power of Zeus. He still has homework.",
+  "Billy Batson é um garoto que diz uma palavra e vira herói com a sabedoria de Salomão e o poder de Zeus. Ainda tem lição de casa.",
+  "Billy Batson es un chico que dice una palabra y se vuelve héroe con la sabiduría de Salomón y el poder de Zeus. Aún tiene deberes.",
+]
+quotes = ["Shazam!", "Holy moley!", "Can we get pizza now?"]
+element = "lightning"
+weak = "earth"
+color = "#ffe04a"
+accent = "#ff4a3a"
+emblem = "star"
+form = "Living Lightning"
+passive = "energy"
+height = 124
+scale = 1
+specials = [
+  { do = "bolt", name = "Say the Word", pose = 1400, size = 18 },
+  { do = "rush", name = "Speed of Mercury", pose = [200, 210, 240], speed = 7 },
+  { do = "rise", name = "Strength of Atlas", pose = 420 },
+]
+super = { do = "rush", name = "Fists of Hercules", pose = [200, 210, 230, 250, 1102], speed = 6 }
+ultimate = { do = "bolt", name = "Wrath of Zeus", pose = 3500, n = 7, size = 26 }

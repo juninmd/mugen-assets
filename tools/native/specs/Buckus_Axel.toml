@@ -1,0 +1,31 @@
+name = "Axel Stone"
+series = "Streets of Rage"
+nation = "us"
+team = "none"
+style = "street"
+align = "hero"
+tags = ["rushdown", "brawler", "power"]
+title = ["Street Cleaner", "O Limpa-Ruas", "El Limpiacalles"]
+bio = [
+  "Former cop who quit a corrupt force to clean the city with his own fists. The Syndicate still remembers the sound of his Grand Upper.",
+  "Ex-policial que largou uma corporação corrupta para limpar a cidade com os punhos. O Sindicato ainda lembra do som do Grand Upper.",
+  "Expolicía que dejó un cuerpo corrupto para limpiar la ciudad a puñetazos. El Sindicato aún recuerda el sonido del Grand Upper.",
+]
+quotes = ["These streets are mine to clean.", "Grand Upper's coming.", "Case closed."]
+element = "fire"
+weak = "water"
+color = "#ff8a1e"
+accent = "#4a9aff"
+emblem = "star"
+form = "Grand Upper"
+passive = "rage"
+height = 114
+scale = 1.115
+attack = 1.14
+specials = [
+  { do = "wave", name = "Dragon Wave", pose = 1050, size = 34 },
+  { do = "rise", name = "Grand Rising", pose = 1112, speed = 8 },
+  { do = "rush", name = "Street Combo", pose = [200, 210, 230], speed = 4.5 },
+]
+super = { do = "rush", name = "Dragon Smash", pose = [200, 210, 230, 1000, 1112], speed = 5 }
+ultimate = { do = "pillar", name = "Rage of the Streets", pose = 3000, n = 5 }

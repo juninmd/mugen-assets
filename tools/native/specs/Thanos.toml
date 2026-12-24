@@ -1,0 +1,31 @@
+name = "Thanos"
+series = "Marvel Comics"
+nation = "cosmos"
+team = "own_empire"
+style = "cosmic"
+align = "villain"
+tags = ["power", "boss", "zoner"]
+title = ["The Mad Titan", "O Titã Louco", "El Titán Loco"]
+bio = [
+  "Born on Titan and in love with Death herself, he searched the stars for six stones and the power to balance the universe with one gesture.",
+  "Nascido em Titã e apaixonado pela própria Morte, buscou nas estrelas seis pedras e o poder de equilibrar o universo com um gesto.",
+  "Nacido en Titán y enamorado de la propia Muerte, buscó en las estrellas seis gemas y el poder de equilibrar el universo con un gesto.",
+]
+quotes = ["I am inevitable.", "All that, for a drop of blood.", "Perfectly balanced."]
+element = "dark"
+weak = "lightning"
+color = "#a86aff"
+accent = "#ffd23a"
+emblem = "crown"
+form = "Infinity Gauntlet"
+passive = "wall"
+height = 141
+scale = 1
+attack = 0.8
+specials = [
+  { do = "nova", name = "Power Stone Pulse", pose = 1000, size = 48, color = "#c86aff" },
+  { do = "blink", name = "Space Stone Step", pose = 1103, color = "#4a8aff" },
+  { do = "heal", name = "Time Stone Rewind", pose = 1010, amount = 140, color = "#4aff7a" },
+]
+super = { do = "rain", name = "Moon of Titan", pose = 1020, n = 6, size = 34, element = "earth", color = "#b08ac8" }
+ultimate = { do = "nova", name = "The Snap", pose = 3000, size = 88, color = "#ffd86a" }

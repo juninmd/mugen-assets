@@ -1,0 +1,31 @@
+name = "Magneto"
+series = "Marvel Comics"
+nation = "de"
+team = "brotherhood"
+style = "magnetism"
+align = "villain"
+tags = ["zoner", "trapper", "power"]
+title = ["Master of Magnetism", "O Mestre do Magnetismo", "El Amo del Magnetismo"]
+bio = [
+  "Max Eisenhardt survived the worst of mankind as a child and swore his people would never kneel. All metal on Earth answers to his hand.",
+  "Max Eisenhardt sobreviveu ao pior da humanidade ainda criança e jurou que seu povo nunca se ajoelharia. Todo metal da Terra obedece à sua mão.",
+  "Max Eisenhardt sobrevivió de niño a lo peor de la humanidad y juró que su pueblo jamás se arrodillaría. Todo el metal de la Tierra obedece a su mano.",
+]
+quotes = ["Peace was never an option.", "Your weapons belong to me.", "Homo superior."]
+element = "lightning"
+weak = "fire"
+color = "#c86aff"
+accent = "#ff4a4a"
+emblem = "helm"
+form = "Master of Metal"
+passive = "energy"
+height = 122
+scale = 0.968
+attack = 1.28
+specials = [
+  { do = "shot", name = "Shrapnel Fan", pose = 1240, n = 4, shape = "bolt", size = 9, fan = 1.2, color = "#c8c8d8" },
+  { do = "nova", name = "Repulsion Field", pose = 1200, size = 46 },
+  { do = "pillar", name = "Polar Spike", pose = 1360, size = 22 },
+]
+super = { do = "beam", name = "Electromagnetic Rail", pose = 1270, size = 17, damage = 380 }
+ultimate = { do = "rain", name = "Asteroid M", pose = 3500, n = 8, size = 30, element = "earth", color = "#a88ac8", damage = 395 }

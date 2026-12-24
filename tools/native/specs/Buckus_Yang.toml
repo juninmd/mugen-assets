@@ -1,0 +1,31 @@
+name = "Yang Lee"
+series = "Street Fighter III"
+nation = "cn"
+team = "street_fighter"
+style = "kungfu"
+align = "hero"
+tags = ["rushdown", "combo", "mixup"]
+title = ["The Mantis Twin", "O Gêmeo Louva-a-Deus", "El Gemelo Mantis"]
+bio = [
+  "The calm half of the Lee twins, young guardians of Hong Kong. His mantis hands cut what his brother only knocks down.",
+  "A metade calma dos gêmeos Lee, jovens guardiões de Hong Kong. Suas mãos de louva-a-deus cortam o que o irmão só derruba.",
+  "La mitad serena de los gemelos Lee, jóvenes guardianes de Hong Kong. Sus manos de mantis cortan lo que su hermano solo derriba.",
+]
+quotes = ["Try to keep up.", "Yun hits harder. I hit first.", "Too loud, too slow."]
+element = "wind"
+blade = true
+weak = "fire"
+color = "#8af0a0"
+accent = "#ffffff"
+emblem = "crescents"
+form = "Mantis Sage"
+passive = "haste"
+height = 108
+scale = 1.241
+specials = [
+  { do = "rush", name = "Mantis Slashes", pose = [1000, 1003, 1007], speed = 5.5 },
+  { do = "blink", name = "Cloud Step", pose = 1100 },
+  { do = "shot", name = "White Tiger Palm", pose = 1300, shape = "crescent", size = 20 },
+]
+super = { do = "rush", name = "Seven Mantis Stars", pose = [1000, 1003, 1007, 1100, 3000], speed = 5.5 }
+ultimate = { do = "clones", name = "Shadow of the Mantis", pose = 3000, body = 100, n = 5 }

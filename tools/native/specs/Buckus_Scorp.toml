@@ -1,0 +1,31 @@
+name = "Scorp"
+series = "Capcom / Buckus"
+nation = "br"
+team = "none"
+style = "taekwondo"
+align = "neutral"
+tags = ["kicker", "rushdown", "mixup"]
+title = ["The Scorpion Kick", "O Chute Escorpião", "La Patada Escorpión"]
+bio = [
+  "A capoeira prodigy who learned to fight upside down on the beach. Her heel arrives like a scorpion's tail, from where nobody looks.",
+  "Prodígio da capoeira que aprendeu a lutar de cabeça para baixo na praia. Seu calcanhar chega como cauda de escorpião, de onde ninguém olha.",
+  "Prodigio de la capoeira que aprendió a luchar cabeza abajo en la playa. Su talón llega como cola de escorpión, desde donde nadie mira.",
+]
+quotes = ["Mind the sting.", "Dizzy yet?", "One sting was enough."]
+feminine = true
+element = "earth"
+weak = "ice"
+color = "#d8b04a"
+accent = "#7ad04a"
+emblem = "pinwheel"
+form = "Desert Sting"
+passive = "haste"
+height = 108
+scale = 1.241
+specials = [
+  { do = "wave", name = "Dune Sweep", pose = 1050, size = 32 },
+  { do = "rush", name = "Roda Rush", pose = [1151, 1101, 240], speed = 5 },
+  { do = "counter", name = "Venom Riposte", pose = 1000, stance = 1200 },
+]
+super = { do = "rush", name = "Sandstorm Roda", pose = [1151, 1101, 1000, 1151, 1250], speed = 5 }
+ultimate = { do = "pillar", name = "Desert Mirage", pose = 3000, n = 5, size = 26 }

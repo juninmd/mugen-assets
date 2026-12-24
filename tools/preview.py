@@ -118,7 +118,7 @@ def char_card(pack, zip_name):
     return card
 
 
-def exact_sprites(pack, name):
+def exact_sprites(pack, name, fighter):
     meta = pack.read(f"{name}/sprites/meta.json")
     if not meta:
         return None, None
@@ -127,16 +127,31 @@ def exact_sprites(pack, name):
         return None, None
     files = {(s["g"], s["i"]): s["file"] for s in sff["sprites"] if s.get("file")}
     read = lambda key: pack.read(f"{name}/sprites/{files[key]}") if key in files else None
-    return read((0, 0)), read((9000, 1)) or read((9000, 0))
+    act = pack.read(f"{name}/sprites/pal1.act") if sff.get("version") == 1 else None
+    standing = fighter.get("mugen", {}).get("anims", {}).get("0", {}).get("frames", [])
+    idle = next((key for key in ((f["g"], f["i"]) for f in standing) if key in files), (0, 0))
+    return in_colors(read(idle), act), read((9000, 1)) or read((9000, 0))
+
+
+def in_colors(raw, act):
+    """SFF v1 fighters are drawn with their first ACT; the palette inside the picture is often a black placeholder."""
+    if raw is None or act is None:
+        return raw
+    img = Image.open(io.BytesIO(raw))
+    if img.mode != "P":
+        return raw
+    img.putpalette(read_act(act))
+    out = io.BytesIO()
+    img.save(out, "PNG")
+    return out.getvalue()
 
 
 def umf_card(pack, zip_name):
     name = os.path.splitext(zip_name)[0]
     names = [n for n in pack.names if n.startswith(name.lower() + "/") and n.count("/") == 1 and n.endswith(".json")]
-    title = name
-    if names:
-        title = json.loads(pack.read(names[0])).get("name", name)
-    idle_raw, portrait_raw = exact_sprites(pack, name)
+    fighter = json.loads(pack.read(names[0])) if names else {}
+    title = fighter.get("name", name)
+    idle_raw, portrait_raw = exact_sprites(pack, name, fighter)
     if idle_raw is None:
         idle_raw = portrait_raw = pack.read(f"{name}/sprites/model_portrait.png")
     if idle_raw is None:

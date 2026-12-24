@@ -1,0 +1,30 @@
+name = "Cyclops (SF3)"
+series = "Marvel Comics"
+nation = "us"
+team = "x_men"
+style = "optic"
+align = "hero"
+tags = ["zoner", "balanced", "beam"]
+title = ["Leader of the X-Men", "Líder dos X-Men", "Líder de los X-Men"]
+bio = [
+  "Scott Summers, first student of Charles Xavier. His eyes never stop firing, so he learned to aim, to plan and to lead.",
+  "Scott Summers, primeiro aluno de Charles Xavier. Seus olhos nunca param de disparar, então aprendeu a mirar, planejar e liderar.",
+  "Scott Summers, primer alumno de Charles Xavier. Sus ojos nunca dejan de disparar, así que aprendió a apuntar, planear y liderar.",
+]
+quotes = ["X-Men, follow my lead.", "Every angle is covered.", "Class dismissed."]
+element = "fire"
+weak = "water"
+color = "#ff3a4a"
+accent = "#ffd23a"
+emblem = "star"
+form = "Optic Overload"
+passive = "energy"
+height = 115
+scale = 1.055
+specials = [
+  { do = "beam", name = "Ricochet Blast", pose = 1000, size = 10 },
+  { do = "rise", name = "Gene Splice Upper", pose = 1101 },
+  { do = "rush", name = "Danger Room Drill", pose = [1300, 1151], speed = 5.5 },
+]
+super = { do = "beam", name = "Wide-Angle Blast", pose = 3000, size = 16 }
+ultimate = { do = "rain", name = "Phoenix Barrage", pose = 3060, n = 10, size = 22 }

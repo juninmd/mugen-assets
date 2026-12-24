@@ -1,0 +1,31 @@
+name = "Doctor Strange"
+series = "Marvel Comics"
+nation = "us"
+team = "avengers"
+style = "magic"
+align = "hero"
+tags = ["zoner", "trapper", "teleport"]
+title = ["Sorcerer Supreme", "Mago Supremo", "Hechicero Supremo"]
+bio = [
+  "Stephen Strange lost his surgeon's hands and found the mystic arts. He guards our dimension with ancient words, a cloak with opinions and an Eye.",
+  "Stephen Strange perdeu as mãos de cirurgião e achou as artes místicas. Guarda nossa dimensão com palavras antigas, uma capa teimosa e um Olho.",
+  "Stephen Strange perdió sus manos de cirujano y halló las artes místicas. Protege nuestra dimensión con palabras antiguas, una capa terca y un Ojo.",
+]
+quotes = ["By the Vishanti!", "I've seen how this ends.", "The bill comes due."]
+element = "light"
+weak = "earth"
+color = "#ffa03a"
+accent = "#5affa0"
+emblem = "seal"
+form = "Eye of Agamotto"
+passive = "focus"
+height = 120
+scale = 0.888
+attack = 1.92
+specials = [
+  { do = "shot", name = "Seven Suns of Cinnibus", pose = 1000, n = 3, size = 11, color = "#5affa0", fan = 1.2 },
+  { do = "counter", name = "Shield of the Seraphim", pose = 1100, stance = 1500 },
+  { do = "blink", name = "Sling Ring", pose = 210 },
+]
+super = { do = "pillar", name = "Crimson Bands of Cyttorak", pose = 3000, n = 4, color = "#ff3a3a", size = 26 }
+ultimate = { do = "clones", name = "Images of Ikonn", pose = 3100, body = 20, n = 6 }

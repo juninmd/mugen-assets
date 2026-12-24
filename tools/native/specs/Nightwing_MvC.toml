@@ -1,0 +1,31 @@
+name = "Nightwing"
+series = "DC Comics"
+nation = "us"
+team = "bat_family"
+style = "kobudo"
+align = "hero"
+tags = ["rushdown", "combo", "aerial"]
+title = ["Blüdhaven's Guardian", "O Guardião de Blüdhaven", "El Guardián de Blüdhaven"]
+bio = [
+  "Dick Grayson, the last Flying Grayson and the first Robin. He left the Bat's shadow, moved to Blüdhaven and kept the jokes.",
+  "Dick Grayson, o último dos Graysons Voadores e o primeiro Robin. Saiu da sombra do Morcego, mudou-se para Blüdhaven e manteve as piadas.",
+  "Dick Grayson, el último de los Graysons Voladores y el primer Robin. Salió de la sombra del Murciélago, se mudó a Blüdhaven y conservó las bromas.",
+]
+quotes = ["No net tonight.", "Circus rules: smile and hit first.", "And he sticks the landing!"]
+element = "lightning"
+weak = "earth"
+color = "#3a9aff"
+accent = "#ffffff"
+emblem = "crescents"
+form = "Escrima Overcharge"
+passive = "haste"
+height = 112
+scale = 1.067
+attack = 1.37
+specials = [
+  { do = "rush", name = "Escrima Flurry", pose = [800, 1000, 240], speed = 6 },
+  { do = "bolt", name = "Taser Sticks", pose = 1500, size = 15 },
+  { do = "rise", name = "Flying Grayson", pose = 1100, speed = 9 },
+]
+super = { do = "rush", name = "Trapeze Combo", pose = [200, 210, 1010, 1080, 1400, 1710], speed = 6 }
+ultimate = { do = "rush", name = "Blüdhaven Blackout", pose = [200, 210, 230, 800, 1000, 1010, 1500, 3001], speed = 7 }

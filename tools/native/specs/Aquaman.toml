@@ -1,0 +1,30 @@
+name = "Aquaman"
+series = "DC Comics"
+nation = "atlantis"
+team = "justice_league"
+style = "trident"
+align = "hero"
+tags = ["balanced", "trapper", "power"]
+title = ["King of the Seven Seas", "Rei dos Sete Mares", "Rey de los Siete Mares"]
+bio = [
+  "Arthur Curry, son of a lighthouse keeper and the queen of Atlantis. He rules the oceans, speaks to every creature in them and wields Neptune's trident.",
+  "Arthur Curry, filho de um faroleiro e da rainha de Atlântida. Governa os oceanos, fala com toda criatura deles e empunha o tridente de Netuno.",
+  "Arthur Curry, hijo de un farero y de la reina de Atlántida. Gobierna los océanos, habla con todas sus criaturas y empuña el tridente de Neptuno.",
+]
+quotes = ["The tide answers to me.", "You're far from shore.", "The sea always wins."]
+element = "water"
+weak = "lightning"
+color = "#2fb4e8"
+accent = "#ffb347"
+emblem = "cyclone"
+form = "Lord of the Deep"
+passive = "wall"
+height = 122
+scale = 0.897
+specials = [
+  { do = "wave", name = "Tidal Crash", pose = 1300, size = 44 },
+  { do = "pillar", name = "Neptune's Geyser", pose = 1400, size = 26 },
+  { do = "rush", name = "Atlantean Charge", pose = [1200, 240], speed = 6 },
+]
+super = { do = "pillar", name = "Call of the Deep", pose = 3000, n = 4 }
+ultimate = { do = "wave", name = "Wrath of the Seven Seas", pose = 3500, n = 3, size = 58, speed = 6 }

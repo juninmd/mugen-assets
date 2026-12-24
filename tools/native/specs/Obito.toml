@@ -1,0 +1,31 @@
+name = "Obito Uchiha"
+series = "Naruto"
+nation = "leaf"
+team = "akatsuki"
+style = "ninjutsu"
+align = "villain"
+tags = ["teleport", "trapper", "counter"]
+title = ["The Masked Man", "O Homem da Máscara", "El Hombre de la Máscara"]
+bio = [
+  "Crushed by a boulder, saved in the dark and broken by what he saw next. Behind the mask he fought for a world where Rin is alive.",
+  "Esmagado por uma rocha, salvo no escuro e quebrado pelo que viu depois. Atrás da máscara lutou por um mundo onde Rin vive.",
+  "Aplastado por una roca, salvado en la oscuridad y roto por lo que vio después. Tras la máscara luchó por un mundo donde Rin vive.",
+]
+quotes = ["I am no one. I don't want to be anyone.", "You can't touch me.", "This world is worthless."]
+element = "dark"
+weak = "lightning"
+color = "#ff7a2a"
+accent = "#8a5aff"
+emblem = "eclipse"
+form = "Ten-Tails Jinchuriki"
+passive = "focus"
+height = 107
+scale = 1.65
+attack = 2.5
+specials = [
+  { do = "counter", name = "Kamui Phase", pose = 200, stance = 1400 },
+  { do = "blink", name = "Kamui Warp", pose = 300 },
+  { do = "shot", name = "Black Receiver", pose = 300, body = 325, n = 3, fan = 1.2, speed = 8 },
+]
+super = { do = "pillar", name = "Wood Cutting Jutsu", pose = 310, n = 5, size = 26, element = "earth", color = "#a88a5a" }
+ultimate = { do = "wave", name = "Uchiha Flame Formation", pose = 1100, n = 4, size = 54, element = "fire", color = "#ff5a2a" }

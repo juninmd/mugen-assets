@@ -1,0 +1,32 @@
+name = "Orochimaru"
+series = "Naruto"
+nation = "leaf"
+team = "none"
+style = "ninjutsu"
+align = "villain"
+tags = ["mixup", "trapper", "zoner"]
+title = ["The White Snake", "A Serpente Branca", "La Serpiente Blanca"]
+bio = [
+  "One of the Legendary Sannin, he wanted every jutsu in the world and found one life too short. So he stopped using only one.",
+  "Um dos Sannin Lendários, queria todos os jutsus do mundo e achou uma vida curta demais. Então parou de usar uma só.",
+  "Uno de los Sannin Legendarios, quería todos los jutsus del mundo y una vida le pareció corta. Así que dejó de usar solo una.",
+]
+quotes = ["Your body interests me.", "Kukuku...", "Shed your skin and try again."]
+element = "wind"
+fx = "dark"
+weak = "fire"
+color = "#a86aff"
+accent = "#6ae04a"
+emblem = "dragon"
+form = "Eight Branches"
+passive = "healing"
+height = 84
+scale = 1.65
+attack = 2.5
+specials = [
+  { do = "shot", name = "Striking Snakes", pose = 200, n = 3, shape = "crescent", size = 13, fan = 1, color = "#6ae04a" },
+  { do = "blink", name = "Mud Substitution", pose = 210 },
+  { do = "heal", name = "Living Corpse Molt", pose = 1200, amount = 170 },
+]
+super = { do = "pillar", name = "Ten Thousand Snakes", pose = 1100, n = 5, size = 26, color = "#6ae04a", element = "earth" }
+ultimate = { do = "rush", name = "Kusanagi Unsheathed", pose = [200, 210, 220, 300, 320, 400, 1000], speed = 6 }

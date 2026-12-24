@@ -1,0 +1,30 @@
+name = "Iori Yagami"
+series = "The King of Fighters"
+nation = "jp"
+team = "none"
+style = "yagami"
+align = "anti-hero"
+tags = ["rushdown", "combo", "power"]
+title = ["Crimson Moon", "Lua Carmesim", "Luna Carmesí"]
+bio = [
+  "Heir of the Yagami clan, whose flames turned purple from a pact with Orochi. He lives for music, his cat and the death of Kyo Kusanagi.",
+  "Herdeiro do clã Yagami, cujas chamas ficaram púrpuras num pacto com Orochi. Vive pela música, pelo gato e pela morte de Kyo Kusanagi.",
+  "Heredero del clan Yagami, cuyas llamas se volvieron púrpuras por un pacto con Orochi. Vive por la música, su gato y la muerte de Kyo Kusanagi.",
+]
+quotes = ["I'll kill you soon.", "Hmph. Is that all?", "As the moon waits for the dead of night, so I await your end."]
+element = "fire"
+weak = "lightning"
+color = "#c84aff"
+accent = "#ff3a5a"
+emblem = "moon"
+form = "Riot of the Blood"
+passive = "rage"
+height = 117
+scale = 1.17
+specials = [
+  { do = "wave", name = "Purple Moon Trail", pose = 1100, size = 42 },
+  { do = "rise", name = "Demon Scorcher", pose = 1210 },
+  { do = "rush", name = "Deadly Rhythm", pose = [200, 1200, 1310], speed = 5.5 },
+]
+super = { do = "pillar", name = "Eight Wine Cups", pose = 3010, n = 5, size = 26 }
+ultimate = { do = "rush", name = "Forbidden 1211: Moonlit Maiden", pose = [200, 210, 1200, 1201, 1310, 1400, 1210], speed = 6 }

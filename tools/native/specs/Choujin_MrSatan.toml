@@ -1,0 +1,30 @@
+name = "Mr. Satan"
+series = "Dragon Ball Z"
+nation = "earthling"
+team = "none"
+style = "wrestling"
+align = "hero"
+tags = ["brawler", "mixup", "power"]
+title = ["The World Champion", "O Campeão Mundial", "El Campeón Mundial"]
+bio = [
+  "Champion of the world, hero of every child and owner of the loudest laugh on Earth. He knows it is all tricks... and still he saved the planet once.",
+  "Campeão do mundo, herói das crianças e dono da risada mais alta da Terra. Sabe que é tudo truque... e mesmo assim já salvou o planeta.",
+  "Campeón del mundo, héroe de los niños y dueño de la risa más fuerte de la Tierra. Sabe que son trucos... y aun así salvó el planeta una vez.",
+]
+quotes = ["I'm number one!", "Uh... my stomach hurts, folks!", "Satan! Satan! Satan!"]
+element = "fire"
+weak = "water"
+color = "#ff9a2a"
+accent = "#ffffff"
+emblem = "crown"
+form = "World Champion"
+passive = "showtime"
+height = 112
+scale = 1.228
+specials = [
+  { do = "shot", name = "Capsule Bomb", pose = 2000, rise = -3, drop = 0.2, size = 16, shape = "impact" },
+  { do = "rush", name = "Dynamite Kick", pose = [2300, 200], speed = 6 },
+  { do = "power", name = "Fan Service", pose = 701, amount = 700 },
+]
+super = { do = "rush", name = "Megaton Punch Rush", pose = [200, 210, 250, 260, 2100], speed = 5 }
+ultimate = { do = "rain", name = "Jet Pack Fireworks", pose = 3300, n = 10, shape = "impact", size = 20 }

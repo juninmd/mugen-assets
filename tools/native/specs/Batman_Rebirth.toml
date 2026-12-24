@@ -1,0 +1,31 @@
+name = "Batman"
+series = "DC Comics"
+nation = "us"
+team = "bat_family"
+style = "ninja_gear"
+align = "hero"
+tags = ["balanced", "counter", "trapper"]
+title = ["The Dark Knight", "O Cavaleiro das Trevas", "El Caballero Oscuro"]
+bio = [
+  "Bruce Wayne lost his parents in an alley and turned grief into discipline. No powers: only training, planning and the fear he strikes into Gotham's criminals.",
+  "Bruce Wayne perdeu os pais num beco e fez do luto disciplina. Sem poderes: só treino, planejamento e o medo que impõe aos criminosos de Gotham.",
+  "Bruce Wayne perdió a sus padres en un callejón y convirtió el duelo en disciplina. Sin poderes: solo entrenamiento, planes y el miedo que siembra en Gotham.",
+]
+quotes = ["I'm Batman.", "I planned for this.", "Gotham sleeps safer tonight."]
+element = "dark"
+weak = "lightning"
+color = "#5a6cff"
+accent = "#ffd23a"
+emblem = "eclipse"
+form = "Dark Knight"
+passive = "focus"
+height = 116
+scale = 0.967
+attack = 1.6
+specials = [
+  { do = "shot", name = "Triple Batarang", pose = 1000, n = 3, shape = "crescent", size = 12, fan = 1.6 },
+  { do = "blink", name = "Smoke Vanish", pose = 210 },
+  { do = "counter", name = "Bat Reversal", pose = 220, stance = 0 },
+]
+super = { do = "rush", name = "Fear Takedown", pose = [200, 210, 220, 240, 3202], speed = 5 }
+ultimate = { do = "rain", name = "Bat Swarm", pose = 3000, n = 12, shape = "crescent", size = 16 }

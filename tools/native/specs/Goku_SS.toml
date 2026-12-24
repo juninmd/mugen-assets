@@ -1,0 +1,31 @@
+name = "Goku Super Saiyan"
+series = "Dragon Ball Z"
+nation = "saiyan"
+team = "z_fighters"
+style = "ki"
+align = "hero"
+tags = ["balanced", "ki", "rushdown"]
+title = ["The Legendary Super Saiyan", "O Lendário Super Saiyajin", "El Legendario Super Saiyajin"]
+bio = [
+  "A pure heart awakened by fury when Frieza killed his best friend. The legend the tyrant feared for a thousand years finally had a face.",
+  "Um coração puro desperto pela fúria quando Freeza matou seu melhor amigo. A lenda que o tirano temia por mil anos enfim tinha rosto.",
+  "Un corazón puro despertado por la furia cuando Freezer mató a su mejor amigo. La leyenda que el tirano temía por mil años por fin tenía rostro.",
+]
+quotes = ["I am the hope of the universe!", "You're the one who made me angry!", "Go home and never come back."]
+element = "light"
+weak = "earth"
+color = "#ffd83a"
+accent = "#4ab8ff"
+emblem = "ki_blaze"
+form = "Super Saiyan Full Power"
+passive = "limitless"
+height = 91
+scale = 1.85
+attack = 2
+specials = [
+  { do = "rush", name = "Golden Meteor", pose = [200, 210, 310], speed = 7 },
+  { do = "blink", name = "Instant Transmission", pose = 210 },
+  { do = "shot", name = "Angry Ki Wave", pose = 1000, size = 17, speed = 7 },
+]
+super = { do = "beam", name = "Angry Kamehameha", pose = 1400, size = 17, color = "#6ad0ff" }
+ultimate = { do = "rush", name = "Super Dragon Fist", pose = [200, 210, 300, 310, 1500, 1200], speed = 7.5 }

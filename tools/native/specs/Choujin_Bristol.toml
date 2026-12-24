@@ -1,0 +1,30 @@
+name = "Bristol"
+series = "Choujin"
+nation = "gb"
+team = "none"
+style = "guns"
+align = "villain"
+tags = ["trapper", "zoner", "mixup"]
+title = ["The Man in the Fog", "O Homem na Neblina", "El Hombre en la Niebla"]
+bio = [
+  "A gentleman assassin with a pistol under the coat and smoke in his sleeves. When the fog clears, his client has already paid.",
+  "Assassino cavalheiro com uma pistola sob o casaco e fumaça nas mangas. Quando a neblina some, o cliente já pagou.",
+  "Asesino caballero con una pistola bajo el abrigo y humo en las mangas. Cuando la niebla se despeja, el cliente ya ha pagado.",
+]
+quotes = ["This won't take long.", "Lost in the fog?", "Send my regards."]
+element = "dark"
+weak = "lightning"
+color = "#8a7aff"
+accent = "#c8c8c8"
+emblem = "hourglass"
+form = "Midnight Fog"
+passive = "focus"
+height = 114
+scale = 1
+specials = [
+  { do = "shot", name = "Silver Bullets", pose = 1300, n = 3, shape = "bolt", size = 7, speed = 9 },
+  { do = "blink", name = "Fog Walk", pose = 1101 },
+  { do = "pillar", name = "Smoke Grenade", pose = 1000, size = 26, element = "wind", color = "#c8c8d8" },
+]
+super = { do = "shot", name = "Dead Man's Volley", pose = 3050, n = 8, shape = "bolt", size = 8, speed = 9, fan = 0.8 }
+ultimate = { do = "nova", name = "Midnight in Bristol", pose = 3000, size = 76, input = "~D, DB, B, x+y" }

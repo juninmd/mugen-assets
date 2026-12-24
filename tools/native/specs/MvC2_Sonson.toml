@@ -1,0 +1,31 @@
+name = "SonSon"
+series = "Capcom"
+nation = "cn"
+team = "none"
+style = "staff"
+align = "hero"
+tags = ["mixup", "trapper", "aerial"]
+title = ["Granddaughter of the Monkey King", "Neta do Rei Macaco", "Nieta del Rey Mono"]
+bio = [
+  "Granddaughter of the original SonSon. She left her village with a magic staff and a cloud to cure her people of a strange plague.",
+  "Neta do SonSon original. Deixou a vila com um bastão mágico e uma nuvem para curar seu povo de uma praga estranha.",
+  "Nieta del SonSon original. Dejó su aldea con un bastón mágico y una nube para curar a su pueblo de una plaga extraña.",
+]
+quotes = ["Grandpa taught me this one!", "Monkey see, monkey hit!", "Tell the village I'm coming home!"]
+feminine = true
+element = "fire"
+weak = "water"
+color = "#ffb03a"
+accent = "#4ac8ff"
+emblem = "ape"
+form = "Great Ape"
+passive = "haste"
+height = 94
+scale = 1.237
+specials = [
+  { do = "clones", name = "Hair Clone Dash", pose = 1100, body = 20, n = 2 },
+  { do = "rise", name = "Cloud Somersault", pose = 1300 },
+  { do = "rush", name = "Spinning Staff", pose = [200, 210, 230], speed = 5 },
+]
+super = { do = "pillar", name = "Extending Staff", pose = 3200, n = 4, size = 22, element = "earth", color = "#ffd23a" }
+ultimate = { do = "wave", name = "Great Ape Flame", pose = 3100, n = 4, size = 52 }

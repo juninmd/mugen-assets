@@ -1,0 +1,31 @@
+name = "Teen Gohan SSJ2"
+series = "Dragon Ball Z"
+nation = "earthling"
+team = "z_fighters"
+style = "ki"
+align = "hero"
+tags = ["power", "ki", "combo"]
+title = ["The Hidden Power", "O Poder Oculto", "El Poder Oculto"]
+bio = [
+  "He never liked fighting. But when Cell crushed the gentle Android 16, something inside Gohan broke, and the Earth learned what he had been holding back.",
+  "Nunca gostou de lutar. Mas quando Cell esmagou o gentil Android 16, algo se partiu em Gohan, e a Terra descobriu o que ele segurava.",
+  "Nunca le gustó pelear. Pero cuando Cell aplastó al gentil Androide 16, algo se rompió en Gohan, y la Tierra supo lo que contenía.",
+]
+quotes = ["I won't let you hurt them again!", "I told you. You should have stopped.", "Dad... I did it."]
+element = "lightning"
+weak = "earth"
+color = "#ffe04a"
+accent = "#6ad0ff"
+emblem = "ki_blaze"
+form = "Unleashed Rage"
+passive = "fury"
+height = 98
+scale = 1.85
+attack = 2
+specials = [
+  { do = "bolt", name = "Rage Spark", pose = 1100, size = 16 },
+  { do = "rush", name = "Unleashed Assault", pose = [200, 210, 300], speed = 6.5 },
+  { do = "rise", name = "Piccolo's Lesson", pose = 210 },
+]
+super = { do = "beam", name = "Masenko Overdrive", pose = 1200, size = 15, element = "light", color = "#ffe86a" }
+ultimate = { do = "beam", name = "One-Armed Kamehameha", pose = 1400, size = 20, element = "light", color = "#8ad8ff" }

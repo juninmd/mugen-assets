@@ -1,0 +1,32 @@
+name = "Sachiel"
+series = "Rikard"
+nation = "unknown"
+team = "none"
+style = "street"
+align = "villain"
+tags = ["power", "rushdown", "mixup"]
+title = ["The Fallen Messenger", "O Mensageiro Caído", "El Mensajero Caído"]
+bio = [
+  "He says he was sent to deliver a message and forgot the words. Whoever stands in his way hears it as a punch.",
+  "Diz que foi enviado para entregar uma mensagem e esqueceu as palavras. Quem fica no caminho a recebe em forma de soco.",
+  "Dice que lo enviaron a entregar un mensaje y olvidó las palabras. Quien se cruza en su camino lo recibe en forma de puñetazo.",
+]
+quotes = ["I bring a message.", "You are not listening.", "Message delivered."]
+element = "light"
+fx = "dark"
+weak = "earth"
+color = "#ff4a6a"
+accent = "#c8b0ff"
+emblem = "crown"
+form = "Fallen Angel"
+passive = "rage"
+height = 118
+scale = 1.054
+attack = 0.87
+specials = [
+  { do = "rise", name = "Ascension Upper", pose = 1001, speed = 9 },
+  { do = "blink", name = "Grace Step", pose = 1050 },
+  { do = "shot", name = "Halo Cutter", pose = 1000, shape = "ring", size = 16, speed = 7 },
+]
+super = { do = "rush", name = "Judgment Hymn", pose = [200, 210, 1060, 1070, 1001], speed = 6 }
+ultimate = { do = "pillar", name = "Pillars of the Fall", pose = 3000, n = 6, size = 30 }

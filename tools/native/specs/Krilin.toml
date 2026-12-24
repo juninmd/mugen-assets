@@ -1,0 +1,31 @@
+name = "Krillin"
+series = "Dragon Ball Z"
+nation = "earthling"
+team = "z_fighters"
+style = "ki"
+align = "hero"
+tags = ["mixup", "zoner", "ki"]
+title = ["The Strongest Human", "O Humano Mais Forte", "El Humano Más Fuerte"]
+bio = [
+  "Six scars on his forehead and the courage to stand next to gods. He has died three times for his friends and would do it again, complaining.",
+  "Seis marcas na testa e a coragem de ficar ao lado de deuses. Morreu três vezes pelos amigos e faria de novo, reclamando.",
+  "Seis marcas en la frente y el valor de estar junto a dioses. Murió tres veces por sus amigos y lo haría otra vez, quejándose.",
+]
+quotes = ["Oh man, why me again?", "Hey, I'm not just comic relief!", "Did you see that, Eighteen?"]
+element = "light"
+weak = "earth"
+color = "#ffe04a"
+accent = "#ff7a2a"
+emblem = "star"
+form = "Potential Unleashed"
+passive = "focus"
+height = 63
+scale = 1.85
+attack = 2
+specials = [
+  { do = "shot", name = "Twin Destructo Disc", pose = 400, n = 2, shape = "crescent", size = 17, speed = 6.5, fan = 1.6 },
+  { do = "nova", name = "Solar Flare", pose = 1300, size = 42, color = "#fff6c8" },
+  { do = "blink", name = "Afterimage", pose = 210 },
+]
+super = { do = "shot", name = "Destructo Disc Hexa", pose = 400, n = 6, shape = "crescent", size = 15, speed = 7, fan = 1.2 }
+ultimate = { do = "beam", name = "Turtle School Kamehameha", pose = 1400, size = 19, color = "#8ad8ff" }

@@ -1,0 +1,31 @@
+name = "Hashirama Senju"
+series = "Naruto"
+nation = "leaf"
+team = "konoha"
+style = "ninjutsu"
+align = "hero"
+tags = ["trapper", "power", "balanced"]
+title = ["God of Shinobi", "O Deus dos Shinobi", "El Dios de los Shinobi"]
+bio = [
+  "First Hokage and founder of the Leaf. He dreamed of children who would never go to war, and grew whole forests to stop those who wanted one.",
+  "Primeiro Hokage e fundador da Folha. Sonhou com crianças que nunca fossem à guerra, e fez crescer florestas para deter quem a queria.",
+  "Primer Hokage y fundador de la Hoja. Soñó con niños que nunca fueran a la guerra, e hizo crecer bosques para detener a quien la quería.",
+]
+quotes = ["Can we talk first?", "The forest is on my side.", "Let's drink to peace."]
+element = "earth"
+weak = "fire"
+color = "#8ad05a"
+accent = "#d8a86a"
+emblem = "lotus"
+form = "Sage Mode"
+passive = "healing"
+height = 86
+scale = 1.65
+attack = 2.5
+specials = [
+  { do = "pillar", name = "Wood Spikes", pose = 400, size = 24 },
+  { do = "heal", name = "Sage Regeneration", pose = 230, amount = 170 },
+  { do = "wave", name = "Root Surge", pose = 410, size = 36 },
+]
+super = { do = "pillar", name = "Deep Forest Bloom", pose = 1100, n = 5, size = 30 }
+ultimate = { do = "nova", name = "Several Thousand Hands", pose = 1400, size = 84 }

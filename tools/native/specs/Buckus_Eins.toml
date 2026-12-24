@@ -1,0 +1,30 @@
+name = "Eins"
+series = "Capcom / Buckus"
+nation = "de"
+team = "none"
+style = "street"
+align = "neutral"
+tags = ["rushdown", "kicker", "combo"]
+title = ["Number One", "Número Um", "Número Uno"]
+bio = [
+  "The first of a line of enhanced fighters, and the only one who walked away. He keeps the number to remember what he refused to be.",
+  "O primeiro de uma linha de lutadores aprimorados e o único que foi embora. Guarda o número para lembrar o que se recusou a ser.",
+  "El primero de una línea de luchadores mejorados y el único que se marchó. Conserva el número para recordar lo que se negó a ser.",
+]
+quotes = ["Unit one, online.", "You're slower than the data said.", "I was never just a number."]
+element = "lightning"
+weak = "earth"
+color = "#6ad0ff"
+accent = "#ffffff"
+emblem = "seal"
+form = "Zero Limit"
+passive = "haste"
+height = 108
+scale = 1.256
+specials = [
+  { do = "bolt", name = "Arc Discharge", pose = 1000, size = 16 },
+  { do = "rush", name = "Overclock Rekka", pose = [1200, 1201, 1212], speed = 6 },
+  { do = "blink", name = "Phase Shift", pose = 1100 },
+]
+super = { do = "rush", name = "Voltage Chain", pose = [1200, 1201, 1150, 1100, 3100], speed = 6 }
+ultimate = { do = "bolt", name = "Prototype Storm", pose = 3000, n = 6 }

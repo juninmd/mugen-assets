@@ -1,0 +1,32 @@
+name = "Doomsday"
+series = "DC Comics"
+nation = "krypton"
+team = "none"
+style = "strength"
+align = "villain"
+tags = ["power", "heavy", "boss"]
+title = ["The Ultimate Killer", "O Assassino Supremo", "El Asesino Supremo"]
+bio = [
+  "Bred on ancient Krypton to die and be reborn stronger every time. He is the only monster to have killed Superman, and he does not remember why.",
+  "Criado na antiga Krypton para morrer e renascer mais forte a cada vez. É o único monstro que matou o Superman, e não lembra por quê.",
+  "Criado en el antiguo Krypton para morir y renacer más fuerte cada vez. Es el único monstruo que mató a Superman, y no recuerda por qué.",
+]
+quotes = ["Grrraaaah!", "...", "Rrrrgh."]
+element = "earth"
+blade = true
+weak = "lightning"
+color = "#c8b09a"
+accent = "#ff4a3a"
+emblem = "oni"
+form = "Adaptive Evolution"
+passive = "fury"
+height = 152
+scale = 1
+attack = 0.8
+specials = [
+  { do = "rush", name = "Bone Rampage", pose = [210, 230, 450], speed = 6 },
+  { do = "wave", name = "Seismic Stomp", pose = 430, size = 48 },
+  { do = "heal", name = "Adaptive Healing", pose = 2520, amount = 170 },
+]
+super = { do = "pillar", name = "Bone Eruption", pose = 440, n = 4, size = 32 }
+ultimate = { do = "rush", name = "Death of a Hero", pose = [210, 220, 230, 400, 240, 450, 430], speed = 6.5 }

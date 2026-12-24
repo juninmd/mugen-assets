@@ -1,0 +1,31 @@
+name = "Green Arrow"
+series = "DC Comics"
+nation = "us"
+team = "justice_league"
+style = "archery"
+align = "hero"
+tags = ["zoner", "trapper", "balanced"]
+title = ["The Emerald Archer", "O Arqueiro Esmeralda", "El Arquero Esmeralda"]
+bio = [
+  "Oliver Queen washed ashore on an island a playboy and left it an archer. He robs the corrupt of Star City of sleep, one arrow at a time.",
+  "Oliver Queen chegou a uma ilha como playboy e saiu arqueiro. Tira o sono dos corruptos de Star City, uma flecha de cada vez.",
+  "Oliver Queen llegó a una isla como playboy y salió arquero. Les quita el sueño a los corruptos de Star City, flecha a flecha.",
+]
+quotes = ["You have failed this city.", "Boxing glove? Not today.", "Bullseye."]
+element = "fire"
+weak = "wind"
+color = "#4ae05a"
+accent = "#ffd23a"
+emblem = "crescents"
+form = "Emerald Archer"
+passive = "focus"
+height = 114
+scale = 1.056
+attack = 1.28
+specials = [
+  { do = "shot", name = "Triple Nock", pose = 1000, body = 1122, n = 3, speed = 9, fan = 1.4 },
+  { do = "rain", name = "Arrow Rain", pose = 1032, n = 4, shape = "bolt", size = 10 },
+  { do = "pillar", name = "Explosive Arrow", pose = 1052, size = 22 },
+]
+super = { do = "rain", name = "Quiver Emptier", pose = 3000, n = 9, shape = "bolt", size = 14 }
+ultimate = { do = "pillar", name = "Star City Justice", pose = 3001, n = 5, size = 28 }

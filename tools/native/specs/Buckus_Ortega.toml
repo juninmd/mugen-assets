@@ -1,0 +1,31 @@
+name = "El Ortega"
+series = "Capcom / Buckus"
+nation = "br"
+team = "metro_city"
+style = "wrestling"
+align = "villain"
+tags = ["grappler", "power", "heavy"]
+title = ["The Iron Champion", "O Campeão de Ferro", "El Campeón de Hierro"]
+bio = [
+  "Undefeated champion of a ring with no rules. He throws rivals like luggage and thinks the belt belongs to whoever is still standing.",
+  "Campeão invicto de um ringue sem regras. Arremessa rivais como malas e acha que o cinturão é de quem sobra de pé.",
+  "Campeón invicto de un ring sin reglas. Lanza rivales como maletas y cree que el cinturón es de quien quede en pie.",
+]
+quotes = ["Ring the bell!", "Tap out, little one.", "And still champion!"]
+element = "fire"
+weak = "water"
+color = "#ff7a2a"
+accent = "#ffd23a"
+emblem = "ropes"
+form = "Champion's Wrath"
+passive = "rage"
+height = 128
+scale = 1.103
+attack = 0.81
+specials = [
+  { do = "throw", name = "Championship Slam", pose = 800, toss = 1150 },
+  { do = "wave", name = "Ring Shockwave", pose = 1000, size = 40 },
+  { do = "rush", name = "Freight Lariat", pose = [1201, 230], speed = 5.5 },
+]
+super = { do = "nova", name = "Steel Cage Explosion", pose = 3050 }
+ultimate = { do = "rush", name = "Title Defense", pose = [200, 210, 1000, 1150, 1201, 3060], speed = 5 }

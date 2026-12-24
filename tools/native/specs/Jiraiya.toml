@@ -1,0 +1,31 @@
+name = "Jiraiya"
+series = "Naruto"
+nation = "leaf"
+team = "konoha"
+style = "ninjutsu"
+align = "hero"
+tags = ["balanced", "power", "mixup"]
+title = ["The Toad Sage", "O Sábio dos Sapos", "El Sabio de los Sapos"]
+bio = [
+  "One of the Legendary Sannin, teacher of Hokages, writer of questionable novels. He searched the world for the child of prophecy and found a student.",
+  "Um dos Sannin Lendários, mestre de Hokages e autor de romances duvidosos. Procurou no mundo a criança da profecia e achou um aluno.",
+  "Uno de los Sannin Legendarios, maestro de Hokages y autor de novelas dudosas. Buscó por el mundo al niño de la profecía y halló un alumno.",
+]
+quotes = ["The gallant Jiraiya has arrived!", "That'll make a great chapter!", "The tale of Jiraiya continues!"]
+element = "fire"
+weak = "water"
+color = "#ff6a3a"
+accent = "#f0f0f0"
+emblem = "seal"
+form = "Toad Sage"
+passive = "energy"
+height = 99
+scale = 1.65
+attack = 2.5
+specials = [
+  { do = "shot", name = "Needle Hair Volley", pose = 1300, n = 4, shape = "bolt", size = 7, speed = 8, fan = 0.9 },
+  { do = "rush", name = "Giant Rasengan", pose = [200, 1002], speed = 6, element = "wind", color = "#6ac8ff" },
+  { do = "wave", name = "Toad Oil Fire", pose = 1200, size = 40 },
+]
+super = { do = "nova", name = "Massive Rasengan", pose = 1100, size = 60, color = "#6ac8ff", element = "wind" }
+ultimate = { do = "rain", name = "Toad Mountain Bath", pose = 1500, n = 10, size = 22 }

@@ -1,0 +1,32 @@
+name = "Sasuke Uchiha"
+series = "Naruto"
+nation = "leaf"
+team = "akatsuki"
+style = "ninjutsu"
+align = "anti-hero"
+tags = ["sword", "rushdown", "combo"]
+title = ["The Avenger", "O Vingador", "El Vengador"]
+bio = [
+  "Last survivor of the Uchiha massacre, he traded his village, his friends and his name for one goal: power enough to cut every bond.",
+  "Último sobrevivente do massacre Uchiha, trocou a vila, os amigos e o nome por um só objetivo: poder para cortar todos os laços.",
+  "Último superviviente de la masacre Uchiha, cambió su aldea, sus amigos y su nombre por un solo fin: poder para cortar todos los lazos.",
+]
+quotes = ["I have long since closed my eyes.", "You are in my way.", "Hn."]
+element = "lightning"
+blade = true
+weak = "wind"
+color = "#8a8aff"
+accent = "#c84aff"
+emblem = "thousand_blades"
+form = "Curse of Hatred"
+passive = "rage"
+height = 99
+scale = 1.65
+attack = 2.5
+specials = [
+  { do = "rush", name = "Lion Barrage", pose = [200, 210, 300], speed = 6.5 },
+  { do = "shot", name = "Chidori Senbon", pose = 320, n = 4, shape = "bolt", size = 8, speed = 9, fan = 1 },
+  { do = "blink", name = "Chidori Flash", pose = 1200 },
+]
+super = { do = "bolt", name = "Kirin", pose = 1400, n = 3, size = 26 }
+ultimate = { do = "rush", name = "Chidori Blade Storm", pose = [200, 210, 300, 310, 1200, 1210, 420], speed = 7 }

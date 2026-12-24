@@ -1,0 +1,31 @@
+name = "Naruto Uzumaki"
+series = "Naruto"
+nation = "leaf"
+team = "konoha"
+style = "ninjutsu"
+align = "hero"
+tags = ["clones", "rushdown", "mixup"]
+title = ["The Unpredictable Ninja", "O Ninja Imprevisível", "El Ninja Impredecible"]
+bio = [
+  "An orphan with a fox sealed inside and a village that looked away. He paints statues, eats ramen and swears he will be Hokage, believe it!",
+  "Órfão com uma raposa selada dentro de si e uma vila que virava o rosto. Pinta estátuas, come ramen e jura que será Hokage, tô certo!",
+  "Un huérfano con un zorro sellado dentro y una aldea que miraba a otro lado. Pinta estatuas, come ramen y jura que será Hokage, ¡de veras!",
+]
+quotes = ["I'm gonna be Hokage, believe it!", "I never go back on my word!", "Ramen time!"]
+element = "wind"
+weak = "fire"
+color = "#ff9a2a"
+accent = "#4ab8ff"
+emblem = "cyclone"
+form = "Nine-Tails Cloak"
+passive = "limitless"
+height = 88
+scale = 1.65
+attack = 2.5
+specials = [
+  { do = "clones", name = "Shadow Clone Dash", pose = 1000, body = 100, n = 2 },
+  { do = "rush", name = "Uzumaki Barrage", pose = [210, 230, 330], speed = 6 },
+  { do = "rise", name = "Naruto Upper", pose = 330 },
+]
+super = { do = "clones", name = "Multi Shadow Clone Jutsu", pose = 1000, body = 100, n = 6, speed = 7 }
+ultimate = { do = "nova", name = "Nine-Tails Rasengan", pose = 1102, size = 80, color = "#ff5a3a", element = "fire" }

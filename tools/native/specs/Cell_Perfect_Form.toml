@@ -1,0 +1,31 @@
+name = "Perfect Cell"
+series = "Dragon Ball Z"
+nation = "lab"
+team = "red_ribbon"
+style = "ki"
+align = "villain"
+tags = ["balanced", "ki", "beam"]
+title = ["The Perfect Being", "O Ser Perfeito", "El Ser Perfecto"]
+bio = [
+  "Built by Dr. Gero from the cells of Earth's greatest fighters. He crossed time to become perfect and then held a tournament to prove it.",
+  "Criado pelo Dr. Gero com células dos maiores lutadores da Terra. Atravessou o tempo para ser perfeito e fez um torneio para provar.",
+  "Creado por el Dr. Gero con células de los mayores luchadores de la Tierra. Cruzó el tiempo para ser perfecto y montó un torneo para probarlo.",
+]
+quotes = ["Welcome to the Cell Games.", "Perfection is so lonely.", "As expected of perfection."]
+element = "light"
+weak = "wind"
+color = "#9aff4a"
+accent = "#ffe86a"
+emblem = "crown"
+form = "Super Perfect"
+passive = "regen"
+height = 117
+scale = 1.85
+attack = 2
+specials = [
+  { do = "shot", name = "Barrage of Discs", pose = 1000, n = 2, shape = "crescent", size = 16, speed = 7, fan = 1.4 },
+  { do = "blink", name = "Instant Perfection", pose = 210 },
+  { do = "heal", name = "Namekian Cells", pose = 1100, amount = 160 },
+]
+super = { do = "beam", name = "Cell Games Finale", pose = 1400, size = 17 }
+ultimate = { do = "nova", name = "Self-Destruction", pose = 1100, size = 80 }

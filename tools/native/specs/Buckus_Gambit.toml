@@ -1,0 +1,30 @@
+name = "Gambit"
+series = "Marvel Comics"
+nation = "us"
+team = "x_men"
+style = "cards"
+align = "anti-hero"
+tags = ["zoner", "mixup", "combo"]
+title = ["The Ragin' Cajun", "O Cajun Furioso", "El Cajún Furioso"]
+bio = [
+  "Remy LeBeau, thief of the New Orleans guild turned X-Man. He charges whatever he touches with kinetic energy, and cards fly best.",
+  "Remy LeBeau, ladrão da guilda de Nova Orleans que virou X-Man. Carrega de energia cinética o que toca, e as cartas voam melhor.",
+  "Remy LeBeau, ladrón del gremio de Nueva Orleans convertido en X-Man. Carga de energía cinética lo que toca, y las cartas vuelan mejor.",
+]
+quotes = ["Pick a card, any card.", "Gambit always has an ace.", "House wins, mon ami."]
+element = "fire"
+weak = "water"
+color = "#ff4ad0"
+accent = "#c08aff"
+emblem = "star"
+form = "Ace of Death"
+passive = "energy"
+height = 114
+scale = 1.14
+specials = [
+  { do = "shot", name = "52 Pickup", pose = 1000, n = 4, shape = "bolt", size = 9, fan = 1.2 },
+  { do = "pillar", name = "Kinetic Trap", pose = 1150, size = 20 },
+  { do = "rush", name = "Bayou Bo Rush", pose = [200, 220, 1110], speed = 5 },
+]
+super = { do = "rain", name = "House of Cards", pose = 3000, n = 8, size = 12, damage = 285 }
+ultimate = { do = "nova", name = "New Sun", pose = 4000, size = 70 }
