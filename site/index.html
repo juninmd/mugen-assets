@@ -65,8 +65,14 @@ const syncChips = () => {
     for (const b of $(id).children) b.setAttribute("aria-pressed", String(b.dataset.v === cur));
   }
 };
+// Sem acento, com _ e - valendo espaço: "marvel hulk" e "cabure" acham o que está escrito de outro jeito.
+const plain = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[_-]+/g, " ");
+const hasWords = (it) => {
+  it.text ??= plain([it.name, it.title, it.author, it.pack, shortName[it.pack]].join(" "));
+  return plain(q).split(/\s+/).every((word) => it.text.includes(word));
+};
 const matches = (it) => (!kind || (kind === "music" ? !!it.music : it.kind === kind)) && (!pack || it.pack === pack) &&
-  (!q || [it.name, it.title, it.author, it.pack].join(" ").toLowerCase().includes(q));
+  hasWords(it);
 const card = (it, i) => `<li><button type="button" class="card" data-i="${i}">` +
   `<img src="${esc(it.preview)}" alt="" loading="lazy" decoding="async" width="480" height="270"><b>${esc(it.name)}</b>` +
   `<small>${esc(shortName[it.pack] || it.pack)} · ${mb(it.bytes)}</small>` +
