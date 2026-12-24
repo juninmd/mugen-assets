@@ -43,6 +43,14 @@ class Catalog(unittest.TestCase):
         self.assertEqual(by["Hero_UMF"]["parity"], {"result": "IDENTICAL", "data": "9/9", "moves": "12/12"})
         self.assertEqual(len(by["Ken"]["sha256"]), 64)
 
+    def test_umf_names_and_authors_keep_their_accents(self):
+        with tempfile.TemporaryDirectory() as root:
+            repo(root)
+            put_zip(root, "umf", "Owl_UMF", {"Owl_UMF/owl.json": '{"name": "Caburé", "author": "Mû"}'})
+            items, _, _ = catalog.build(root)
+        owl = next(it for it in items if it["name"] == "Owl_UMF")
+        self.assertEqual((owl["title"], owl["author"]), ("Caburé", "Mû"))
+
     def test_zip_without_pack_fails_so_credit_is_never_lost(self):
         with tempfile.TemporaryDirectory() as root:
             repo(root)
