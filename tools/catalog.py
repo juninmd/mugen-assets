@@ -62,7 +62,7 @@ def details(zf, kind, name):
         _, music, missing = stage_refs(lower, read(d))
         return {"author": author, "title": title, "music": music if music and not missing else ""}
     jsons = [n for n in lower if n.startswith(name.lower() + "/") and n.count("/") == 1 and n.endswith(".json")]
-    fighter = json.loads(read(jsons[0])) if len(jsons) == 1 else {}
+    fighter = json.loads(zf.read(lower[jsons[0]])) if len(jsons) == 1 else {}
     m = PARITY.search(read(f"{name}/parity.md".lower()))
     parity = {"result": m.group(1), "data": m.group(2), "moves": m.group(3)} if m else None
     return {"author": fighter.get("author", ""), "title": fighter.get("name", ""), "parity": parity}

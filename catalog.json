@@ -2093,7 +2093,7 @@
   "name": "Cabure_UMF",
   "pack": "Lutadores originais do Ultimate MUGEN",
   "author": "Ultimate MUGEN",
-  "title": "CaburÃ©",
+  "title": "Caburé",
   "parity": null,
   "bytes": 756909,
   "sha256": "1d709d2bfb7ba9c4bfaa4ff31b5d16b7a960dc76d07d1a5a9983fcdca5dbfe55",
@@ -2980,7 +2980,7 @@
   "kind": "umf",
   "name": "Nightwing_MvC_UMF",
   "pack": "DC Comics Mugenation Project",
-  "author": "MÃ» & McCready (M.U.G.E.N); UMF conversion",
+  "author": "Mû & McCready (M.U.G.E.N); UMF conversion",
   "title": "Nightwing",
   "parity": {
    "result": "IDENTICAL",
