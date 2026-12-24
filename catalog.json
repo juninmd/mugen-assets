@@ -1754,6 +1754,18 @@
  },
  {
   "kind": "umf",
+  "name": "Cabure_UMF",
+  "pack": "Lutadores originais do Ultimate MUGEN",
+  "author": "Ultimate MUGEN",
+  "title": "CaburÃ©",
+  "parity": null,
+  "bytes": 756909,
+  "sha256": "1d709d2bfb7ba9c4bfaa4ff31b5d16b7a960dc76d07d1a5a9983fcdca5dbfe55",
+  "zip": "umf/Cabure_UMF.zip",
+  "preview": "previews/umf/Cabure_UMF.png"
+ },
+ {
+  "kind": "umf",
   "name": "Daichi_UMF",
   "pack": "Lutadores originais do Ultimate MUGEN",
   "author": "Ultimate MUGEN",

@@ -56,7 +56,12 @@ def nums(v, default):
     return vals + list(default[len(vals):])
 
 
-def font(size):
+def font(size, text=""):
+    if not text.isascii():
+        try:
+            return ImageFont.truetype("DejaVuSans.ttf", size)
+        except OSError:
+            pass
     try:
         return ImageFont.load_default(size)
     except TypeError:
@@ -109,7 +114,7 @@ def char_card(pack, zip_name):
     title = info.get("displayname") or info.get("name") or name
     d = ImageDraw.Draw(card)
     d.rectangle((0, 238, CARD[0], CARD[1]), fill=(0, 0, 0, 200))
-    d.text((12, 242), title, fill=(255, 255, 255, 255), font=font(18))
+    d.text((12, 242), title, fill=(255, 255, 255, 255), font=font(18, title))
     return card
 
 
@@ -148,7 +153,7 @@ def umf_card(pack, zip_name):
     card.alpha_composite(i, (200 + (264 - i.width) // 2, 230 - i.height))
     d = ImageDraw.Draw(card)
     d.rectangle((0, 238, CARD[0], CARD[1]), fill=(0, 0, 0, 200))
-    d.text((12, 242), title, fill=(255, 255, 255, 255), font=font(18))
+    d.text((12, 242), title, fill=(255, 255, 255, 255), font=font(18, title))
     return card
 
 
@@ -219,7 +224,7 @@ def stage_card(pack, zip_name):
     card = Image.new("RGBA", (CARD[0], out.height + 32), (0, 0, 0, 255))
     card.paste(out, (0, 0))
     title = sd.get("info", {}).get("name") or os.path.splitext(zip_name)[0]
-    ImageDraw.Draw(card).text((12, out.height + 6), title, fill=(255, 255, 255, 255), font=font(18))
+    ImageDraw.Draw(card).text((12, out.height + 6), title, fill=(255, 255, 255, 255), font=font(18, title))
     return card
 
 
