@@ -1707,8 +1707,8 @@
   "author": "Ultimate MUGEN",
   "title": "Akio Hoshi",
   "parity": null,
-  "bytes": 6379881,
-  "sha256": "529fcd8831656e6d0ffb9b22feaf47fcf8206b4c481eac4d3778a5499d0d1e60",
+  "bytes": 6379947,
+  "sha256": "7a766ffce56e885fe0fc81e796b0c349b155ddfdef91b9ed0733626f3d689131",
   "zip": "umf/Akio_UMF.zip",
   "preview": "previews/umf/Akio_UMF.png"
  },
@@ -1723,8 +1723,8 @@
    "data": "9/9",
    "moves": "43/43"
   },
-  "bytes": 7875250,
-  "sha256": "36e49afb488e7ab51674e2a0505bc256005bfd028c376195c74606c491c34dca",
+  "bytes": 7875316,
+  "sha256": "ce6f6e73e0a5e8cab83e57b3726f345e2cf17ccceb17b1df6cbbb509d8a05909",
   "zip": "umf/BlackWidow_UMF.zip",
   "preview": "previews/umf/BlackWidow_UMF.png"
  },
@@ -1735,8 +1735,8 @@
   "author": "Ultimate MUGEN",
   "title": "Bruno \"Bulldozer\" Volk",
   "parity": null,
-  "bytes": 10624463,
-  "sha256": "7ef5e05ceaa7e0c39de8aaad7d75ad3f39b75ece642c7ae651ca27e7c458b57c",
+  "bytes": 10624525,
+  "sha256": "ffabf991f947a31e2586954d69492a963a38e50fec12c766806dbb784c77b91a",
   "zip": "umf/Bruno_UMF.zip",
   "preview": "previews/umf/Bruno_UMF.png"
  },
@@ -1747,8 +1747,8 @@
   "author": "Ultimate MUGEN",
   "title": "Kuchiki Byakuya",
   "parity": null,
-  "bytes": 6059366,
-  "sha256": "baff713334e01a4c798329b943a8d8629625aea938053d57de5c19b4097f62bc",
+  "bytes": 6059425,
+  "sha256": "dcf593b7533d482b23821674a6c46436164900d42d33cf00f80f8dd4a9d92a61",
   "zip": "umf/Byakuren_UMF.zip",
   "preview": "previews/umf/Byakuren_UMF.png"
  },
@@ -1759,8 +1759,8 @@
   "author": "Ultimate MUGEN",
   "title": "Daichi Ginrou",
   "parity": null,
-  "bytes": 7694537,
-  "sha256": "a137f2e8e051815fa239b9e3822fa79ce21978b8999df72cf85e8bc4a9a5a908",
+  "bytes": 7694615,
+  "sha256": "0e078c81f980b7feec2820036180262e77122dcd2d4e00d3e32dad9e678710de",
   "zip": "umf/Daichi_UMF.zip",
   "preview": "previews/umf/Daichi_UMF.png"
  },
@@ -1771,8 +1771,8 @@
   "author": "Ultimate MUGEN",
   "title": "Garan the Ashen Oni",
   "parity": null,
-  "bytes": 7292787,
-  "sha256": "baea71ce909fcc387b015a5a2606841146aad6dadc465a6b24a12653d94b818e",
+  "bytes": 7292862,
+  "sha256": "04d7f07ddc121e5b935a72487e9f26f87f686be5e86cb5561b616fa175783852",
   "zip": "umf/Garan_UMF.zip",
   "preview": "previews/umf/Garan_UMF.png"
  },
@@ -1787,8 +1787,8 @@
    "data": "9/9",
    "moves": "20/20"
   },
-  "bytes": 19350843,
-  "sha256": "4a68af9c2f2a7f8f621d1d63357f5a93df0965ba9deaddf0052b0aa44bca1671",
+  "bytes": 19915403,
+  "sha256": "18d86c9741b57ad329c0ea5ca79fb22e4158e5c76330d2897ddf45b48ac024ef",
   "zip": "umf/Goku_SSJ4_UMF.zip",
   "preview": "previews/umf/Goku_SSJ4_UMF.png"
  },
@@ -1803,8 +1803,8 @@
    "data": "9/9",
    "moves": "61/61"
   },
-  "bytes": 720880,
-  "sha256": "5328cbf63ad606c20e3bd1ec9d9cda0abad1ebe370fec578d0fa569554a7db37",
+  "bytes": 720947,
+  "sha256": "cd882eec5a529f2cd16dc6b1e428738ef4a443cfd74f09ed11195f827de10b0b",
   "zip": "umf/Goku_SSJ4_Vision_UMF.zip",
   "preview": "previews/umf/Goku_SSJ4_Vision_UMF.png"
  },
@@ -1815,8 +1815,8 @@
   "author": "Ultimate MUGEN",
   "title": "Haruki Sumi",
   "parity": null,
-  "bytes": 6668126,
-  "sha256": "93aaaad43f4d80a3aa0bd9a1e31b20176609c2db15a7d30538850d0c799e779d",
+  "bytes": 6668203,
+  "sha256": "2dc5206a32133fd24cafd6796511490b6e46cfc753a6b6684465cfb00f1bdfc7",
   "zip": "umf/Haruki_UMF.zip",
   "preview": "previews/umf/Haruki_UMF.png"
  },
@@ -1827,8 +1827,8 @@
   "author": "Ultimate MUGEN",
   "title": "Ichigo Kurosaki",
   "parity": null,
-  "bytes": 858813,
-  "sha256": "6fa4c4f992be3d88dac5e97026309931cbdedf3b0e3cfdb02af2a1590f7c675c",
+  "bytes": 858861,
+  "sha256": "a84089a8460b98723b0277b842ba472bf444ad7c967ccf287866a8ad5fa84805",
   "zip": "umf/Ichigo3D_UMF.zip",
   "preview": "previews/umf/Ichigo3D_UMF.png"
  },
@@ -1839,8 +1839,8 @@
   "author": "Ultimate MUGEN",
   "title": "Jin Kazaguruma",
   "parity": null,
-  "bytes": 5883122,
-  "sha256": "59061987bc9eb9211a5d2edfeb33e93b0a7e4a841b4a1230c50df763fd4a8e40",
+  "bytes": 5883198,
+  "sha256": "d11100bbf5ed1c4f29c1e75aac0f2beea714417e3810c0ef6f2019f4576ca1df",
   "zip": "umf/Jin_UMF.zip",
   "preview": "previews/umf/Jin_UMF.png"
  },
@@ -1851,8 +1851,8 @@
   "author": "Ultimate MUGEN",
   "title": "Kaito Arashi",
   "parity": null,
-  "bytes": 8422552,
-  "sha256": "8442b577d12877f63e7c8feefd2679692c01dbff852415e5ae15908ef674bfb6",
+  "bytes": 8422627,
+  "sha256": "7e45e50b287ef01c11f38577438d5c446df1f44c2c1d8fce4a6285ecca2709ed",
   "zip": "umf/Kaito_UMF.zip",
   "preview": "previews/umf/Kaito_UMF.png"
  },
@@ -1863,8 +1863,8 @@
   "author": "Ultimate MUGEN",
   "title": "Kaname Fuyutsuki",
   "parity": null,
-  "bytes": 7124247,
-  "sha256": "23c130a24e2fb5b35e2cf54da6dd054e75252170ab70b959ae1d7d8256c231cb",
+  "bytes": 7124314,
+  "sha256": "802ab9b5d5b92264915b86c2598bdf4338857ec9951aca366178a4a2faca026a",
   "zip": "umf/Kaname_UMF.zip",
   "preview": "previews/umf/Kaname_UMF.png"
  },
@@ -1875,8 +1875,8 @@
   "author": "Ultimate MUGEN",
   "title": "Lian Feng",
   "parity": null,
-  "bytes": 5472182,
-  "sha256": "5a4e0ba943f10e66213f98bebb844356653efda87e32bda9bd72f309f5d2c729",
+  "bytes": 5472260,
+  "sha256": "8c6516e9abafe42dc64c02aab3ae607c025d080b7dcefaca1322409e9b61c6c0",
   "zip": "umf/Lian_UMF.zip",
   "preview": "previews/umf/Lian_UMF.png"
  },
@@ -1887,8 +1887,8 @@
   "author": "Ultimate MUGEN",
   "title": "Captain Marlow Reyes",
   "parity": null,
-  "bytes": 6022634,
-  "sha256": "cef63481abd6b969205eb49a63390e2d4369651eb74e1678f6c918c2fd856122",
+  "bytes": 6022708,
+  "sha256": "21d4bbfb4e758d69a46c6defd1d02ca2fc87b1afbd610220d820c82a0531609c",
   "zip": "umf/Marlow_UMF.zip",
   "preview": "previews/umf/Marlow_UMF.png"
  },
@@ -1959,8 +1959,8 @@
   "author": "Ultimate MUGEN",
   "title": "Mikazuki Oboro",
   "parity": null,
-  "bytes": 6640567,
-  "sha256": "aca039c3d6c497ed1dfd26f3fe4511d1e5830065fe1b6a3620c3310fab7985d2",
+  "bytes": 6640647,
+  "sha256": "18e8d01b162ce4717221c9a38f4da2c7fb8f35e3fc7b7fdde7537f5512b464f8",
   "zip": "umf/Oboro_UMF.zip",
   "preview": "previews/umf/Oboro_UMF.png"
  },
@@ -1971,8 +1971,8 @@
   "author": "Ultimate MUGEN",
   "title": "Shion Kurogane",
   "parity": null,
-  "bytes": 10068348,
-  "sha256": "44dc2e19cc3a27ca471d433e8a5ee3a10ee76f258477bb5962046bfaccc4e1ef",
+  "bytes": 10068418,
+  "sha256": "39c8970895bf24eec630e51fa2a87d269d94534e3a11ea437ec36dd4abe82307",
   "zip": "umf/Shion_UMF.zip",
   "preview": "previews/umf/Shion_UMF.png"
  },
@@ -1983,8 +1983,8 @@
   "author": "Ultimate MUGEN",
   "title": "Suzume Kagerou",
   "parity": null,
-  "bytes": 7965247,
-  "sha256": "77735d1676cd135fa15cbd645c1a6208f74324a0f989cea93d9856883764026f",
+  "bytes": 7965338,
+  "sha256": "e3442d235d1e86ea5d5d87b7c547e42f659102705f041e490f32d25fd4755938",
   "zip": "umf/Suzume_UMF.zip",
   "preview": "previews/umf/Suzume_UMF.png"
  },
@@ -1995,8 +1995,8 @@
   "author": "Ultimate MUGEN",
   "title": "Sylene Vashti",
   "parity": null,
-  "bytes": 9846891,
-  "sha256": "e7b417334e7c9dba453df109a723e2c1f08999d9a49ca7a74f204df00720e7a5",
+  "bytes": 9846965,
+  "sha256": "90965867fd7911c3d15216fc2ba60ed989314d1d06361088ecda9afd7cbfe45d",
   "zip": "umf/Sylene_UMF.zip",
   "preview": "previews/umf/Sylene_UMF.png"
  },
@@ -2007,8 +2007,8 @@
   "author": "Ultimate MUGEN",
   "title": "Valdric Morn",
   "parity": null,
-  "bytes": 7907936,
-  "sha256": "d41cd91997aa662bf1b17358eb92e9dc1b2f5f0f2249640896ec2bdb82aaa92b",
+  "bytes": 7908003,
+  "sha256": "679bd2f203a7e391d9324c001446931bd1de40896b87b62a38c12d23d206c9c3",
   "zip": "umf/Valdric_UMF.zip",
   "preview": "previews/umf/Valdric_UMF.png"
  },
@@ -2019,8 +2019,8 @@
   "author": "Ultimate MUGEN",
   "title": "VX-9 Volta",
   "parity": null,
-  "bytes": 5489880,
-  "sha256": "7d93272d3cd3383f930a4e57a091369cef39d30db42a12f5088282845d9d6e76",
+  "bytes": 5489949,
+  "sha256": "aa848f65f7e5f09a42b0b0ceec2b708a17cb6f3fe03f6fd0fe2afa43d726937f",
   "zip": "umf/Volta_UMF.zip",
   "preview": "previews/umf/Volta_UMF.png"
  }

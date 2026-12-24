@@ -859,5 +859,12 @@
    "[State 3510, buzz]\ntype = PalFX\ntrigger1 = time = 0\ntime = 30\nadd = 30,90,190\nmul = 190,220,256\nsinadd = 40,70,120,6\n",
    "[State 3510, fall]\ntype = SelfState\ntrigger1 = time > 90\nvalue = 5050\n"
   ]
- }
+ },
+ "awakening": {
+  "accent": "#9adcff",
+  "color": "#ff2030",
+  "element": "lightning",
+  "emblem": "hourglass"
+ },
+ "form": "Viúva Letal"
 }

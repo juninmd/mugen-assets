@@ -4,12 +4,191 @@
     "type": "mugen"
   },
   "author": "Mikel8888",
+  "awakening": {
+    "accent": "#ffd24a",
+    "color": "#ff3020",
+    "element": "ki",
+    "emblem": "ki_blaze"
+  },
   "color": "#c8321e",
-  "description": "Goku Super Saiyajin 4, exact M.U.G.E.N migration with a homing Ryu Ken dragon and skill afterimages.",
+  "description": "Goku Super Saiyajin 4, exact M.U.G.E.N migration with map-wide Kamehamehas, homing ki blasts and Ryu Ken dragon, air specials and skill afterimages.",
+  "form": "Poder Total",
   "format": "umf/2",
   "id": "goku_ssj4_umf",
   "moves": [],
   "mugen": {
+    "added": {
+      "anims": [
+        1480,
+        1482,
+        1486,
+        1490,
+        1492,
+        1496
+      ],
+      "sprites": [
+        [
+          3060,
+          0
+        ],
+        [
+          3060,
+          1
+        ],
+        [
+          3060,
+          2
+        ],
+        [
+          3060,
+          3
+        ],
+        [
+          3060,
+          4
+        ],
+        [
+          3060,
+          5
+        ],
+        [
+          3060,
+          6
+        ],
+        [
+          3060,
+          7
+        ],
+        [
+          3061,
+          0
+        ],
+        [
+          3061,
+          1
+        ],
+        [
+          3061,
+          2
+        ],
+        [
+          3061,
+          3
+        ],
+        [
+          3061,
+          4
+        ],
+        [
+          3061,
+          5
+        ],
+        [
+          3061,
+          6
+        ],
+        [
+          3061,
+          7
+        ],
+        [
+          3062,
+          0
+        ],
+        [
+          3062,
+          1
+        ],
+        [
+          3062,
+          2
+        ],
+        [
+          3062,
+          3
+        ],
+        [
+          3070,
+          0
+        ],
+        [
+          3070,
+          1
+        ],
+        [
+          3070,
+          2
+        ],
+        [
+          3070,
+          3
+        ],
+        [
+          3070,
+          4
+        ],
+        [
+          3070,
+          5
+        ],
+        [
+          3070,
+          6
+        ],
+        [
+          3070,
+          7
+        ],
+        [
+          3071,
+          0
+        ],
+        [
+          3071,
+          1
+        ],
+        [
+          3071,
+          2
+        ],
+        [
+          3071,
+          3
+        ],
+        [
+          3071,
+          4
+        ],
+        [
+          3071,
+          5
+        ],
+        [
+          3071,
+          6
+        ],
+        [
+          3071,
+          7
+        ],
+        [
+          3072,
+          0
+        ],
+        [
+          3072,
+          1
+        ],
+        [
+          3072,
+          2
+        ],
+        [
+          3072,
+          3
+        ]
+      ]
+    },
     "anims": {
       "0": {
         "frames": [
@@ -4413,6 +4592,398 @@
             "g": 1260,
             "i": 49,
             "t": 1
+          }
+        ]
+      },
+      "1480": {
+        "frames": [
+          {
+            "blend": "A",
+            "g": 3060,
+            "i": 0,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3060,
+            "i": 1,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3060,
+            "i": 2,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3060,
+            "i": 3,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3060,
+            "i": 4,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3060,
+            "i": 5,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3060,
+            "i": 6,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3060,
+            "i": 7,
+            "t": 2
+          }
+        ]
+      },
+      "1482": {
+        "frames": [
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                0.0,
+                -36.0,
+                512.0,
+                56.0
+              ]
+            ],
+            "g": 3061,
+            "i": 0,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                0.0,
+                -36.0,
+                512.0,
+                56.0
+              ]
+            ],
+            "g": 3061,
+            "i": 1,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                0.0,
+                -36.0,
+                512.0,
+                56.0
+              ]
+            ],
+            "g": 3061,
+            "i": 2,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                0.0,
+                -36.0,
+                512.0,
+                56.0
+              ]
+            ],
+            "g": 3061,
+            "i": 3,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                0.0,
+                -36.0,
+                512.0,
+                56.0
+              ]
+            ],
+            "g": 3061,
+            "i": 4,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                0.0,
+                -36.0,
+                512.0,
+                56.0
+              ]
+            ],
+            "g": 3061,
+            "i": 5,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                0.0,
+                -36.0,
+                512.0,
+                56.0
+              ]
+            ],
+            "g": 3061,
+            "i": 6,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                0.0,
+                -36.0,
+                512.0,
+                56.0
+              ]
+            ],
+            "g": 3061,
+            "i": 7,
+            "t": 2
+          }
+        ]
+      },
+      "1486": {
+        "frames": [
+          {
+            "blend": "A",
+            "g": 3062,
+            "i": 0,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3062,
+            "i": 1,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3062,
+            "i": 2,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3062,
+            "i": 3,
+            "t": 2
+          }
+        ]
+      },
+      "1490": {
+        "frames": [
+          {
+            "blend": "A",
+            "g": 3070,
+            "i": 0,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3070,
+            "i": 1,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3070,
+            "i": 2,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3070,
+            "i": 3,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3070,
+            "i": 4,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3070,
+            "i": 5,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3070,
+            "i": 6,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3070,
+            "i": 7,
+            "t": 2
+          }
+        ]
+      },
+      "1492": {
+        "frames": [
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                0.0,
+                -36.0,
+                512.0,
+                56.0
+              ]
+            ],
+            "g": 3071,
+            "i": 0,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                0.0,
+                -36.0,
+                512.0,
+                56.0
+              ]
+            ],
+            "g": 3071,
+            "i": 1,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                0.0,
+                -36.0,
+                512.0,
+                56.0
+              ]
+            ],
+            "g": 3071,
+            "i": 2,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                0.0,
+                -36.0,
+                512.0,
+                56.0
+              ]
+            ],
+            "g": 3071,
+            "i": 3,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                0.0,
+                -36.0,
+                512.0,
+                56.0
+              ]
+            ],
+            "g": 3071,
+            "i": 4,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                0.0,
+                -36.0,
+                512.0,
+                56.0
+              ]
+            ],
+            "g": 3071,
+            "i": 5,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                0.0,
+                -36.0,
+                512.0,
+                56.0
+              ]
+            ],
+            "g": 3071,
+            "i": 6,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                0.0,
+                -36.0,
+                512.0,
+                56.0
+              ]
+            ],
+            "g": 3071,
+            "i": 7,
+            "t": 2
+          }
+        ]
+      },
+      "1496": {
+        "frames": [
+          {
+            "blend": "A",
+            "g": 3072,
+            "i": 0,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3072,
+            "i": 1,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3072,
+            "i": 2,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "g": 3072,
+            "i": 3,
+            "t": 2
           }
         ]
       },
@@ -13346,6 +13917,18 @@
       "versiondate": "15/11/2015"
     },
     "mugenVersion": "1.0",
+    "names": {
+      "SPECIAL 1": "Ki Liberation",
+      "SPECIAL 11": "Super Kamehameha",
+      "SPECIAL 12": "Instant Kamehameha",
+      "SPECIAL 2": "Taiyoken",
+      "SPECIAL 3": "Full Power",
+      "SPECIAL 4": "Shunkan Ido",
+      "SPECIAL 5": "Kamehameha x10",
+      "SPECIAL 6": "Super Energy Blast",
+      "SPECIAL 8": "Explosive Wave",
+      "SUPER1": "Ryu Ken"
+    },
     "st": [
       {
         "name": "IA.cns",
@@ -13368,8 +13951,17 @@
   "name": "Goku SSJ4",
   "scripts": {
     "cns": [
-      "[Statedef 3050]\ntype    = S\nmovetype= A\nphysics = N\njuggle  = 2\nvelset = 10,0\nctrl = 0\nanim = 3050\nsprpriority = 3\n\n[State 3050, AssertSpecial]\ntype = AssertSpecial\ntrigger1 = 1\nflag = Unguardable\n\n[State 3050, AimX]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfv = 0\nvalue = (NearestFoe,Pos X - Pos X) * Facing\n\n[State 3050, AimY]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfv = 1\nvalue = NearestFoe,Pos Y - 30 - Pos Y\n\n[State 3050, Speed]\ntype = VarSet\ntrigger1 = 1\nfv = 2\nvalue = ifelse(MoveContact, 2, 10)\n\n[State 3050, Seek]\ntype = VelSet\ntrigger1 = Time >= 1 && NearestFoe,Alive\nx = Vel X * 0.82 + 0.18 * Fvar(2) * Fvar(0) / (sqrt(Fvar(0)*Fvar(0) + Fvar(1)*Fvar(1)) + 0.01)\ny = Vel Y * 0.82 + 0.18 * Fvar(2) * Fvar(1) / (sqrt(Fvar(0)*Fvar(0) + Fvar(1)*Fvar(1)) + 0.01)\n\n[State 3050, TurnAround]\ntype = Turn\ntrigger1 = Vel X < -2\n\n[State 3050, KeepHeading]\ntype = VelSet\ntrigger1 = Vel X < -2\nx = -Vel X\n\n[State 3050, Pitch]\ntype = AngleDraw\ntrigger1 = 1\nvalue = atan(Vel Y / (abs(Vel X) + 0.01)) * 180 / pi\n\n[State 3050, AttackMulSet]\ntype = AttackMulSet\ntrigger1 = 1\nvalue = 1+root,fvar(2)+root,fvar(3)\n\n[State 3050, Trans]\ntype = Trans\ntrigger1 = 1\ntrans = add\n\n[State 3050, AssertSpecial]\ntype = AssertSpecial\ntrigger1 = 1\nflag = Noshadow\n\n[State 3050, PlaySnd]\ntype = PlaySnd\ntrigger1 = time = 0\nvalue = S0,40\nvolume = 999\n\n[State 200, 1]\ntype = HitDef\ntriggerall = hitcount < 100\ntrigger1 = 1\nattr = A, HA\nanimtype  = heavy\ndamage    = 4,2\nHitflag = MAFDE\nguardflag = MA\npausetime = 0,0\nsparkno = -1\nguard.sparkno = -1\nsparkxy = -15,0\nhitsound   = S5,ifelse(hitcount > 98,26,2666)\nguardsound = Sifelse(hitcount > 98,5,4),ifelse(hitcount > 98,26,1)\nground.type = High\nground.slidetime = 12\nground.hittime  = 15\nground.velocity = ifelse(hitcount > 98,-2,-1),ifelse(hitcount > 98,-15,0)\nair.velocity = ifelse(hitcount > 98,-2,-1),ifelse(hitcount > 98,-15,0)\nFall = ifelse(hitcount > 98,1,0)\nFall.recover = 0\ngetpower = 0,0\nsprpriority = 3\nPalFX.time = ifelse(hitcount > 98,30,0)\nPalFX.add = -200,-200,-200\nPalFX.mul = 256,256,256\nPalFX.sinadd = 50,50,50,50\nPalFX.invertall = 0\nPalFX.color = 256\n\n[State 0, EnvShake]\ntype = EnvShake\ntrigger1 = timemod = 5,0\ntime = 5\nampl = -14\n\n[State 0, Explosion]\ntype = Explod\ntriggerall = hitcount = 100\ntriggerall = numhelper(9022) = 0\ntrigger1 = movecontact = 1\nanim = 9022\nID = 9022\npos = 0,0\npostype = left\nfacing = 1\nvfacing = 1\nbindtime = -1\nremovetime = -2\nscale = 999,999\nsprpriority = 9\nontop = 1\nownpal = 1\nremoveongethit = 0\nignorehitpause = 1\nsupermove = 99999\npausemove = 99999\nsupermovetime = 99999\npausemovetime = 99999\n\n[State 0, Explosion]\ntype = Explod\ntriggerall = hitcount = 100\ntriggerall = numexplod(406) = 0\ntrigger1 = movecontact = 1\nanim = 410\nID = 406\npos = 0,-30\npostype = p2\nfacing = -1\nvfacing = 1\nbindtime = 1\nremovetime = -2\nscale = 3*Helper(999999),Fvar(16),3*Helper(999999),Fvar(16)\nsprpriority = 5\nontop = 1\nownpal = 1\n\n[State 0, Camara Lenta]\ntype = Helper\ntriggerall = hitcount = 100\nTriggerall = numhelper(590) = 0\ntrigger1 = movehit = 1\nhelpertype = normal\nname = \"Camara Lenta\"\nID = 590\nstateno = 590\npos = 999,999\npostype = p1\nfacing = 1\nkeyctrl = 0\nownpal = 0\n\n[State 0, Luz]\ntype = Helper\ntriggerall = numhelper(595) = 0\ntrigger1 = hitcount = 100\nhelpertype = normal\nname = \"Luz\"\nID = 595\nstateno = 595\npos = 0,-30\npostype = p2\nfacing = -1\nkeyctrl = 0\nownpal = 1\nsize.xscale = 1*Helper(999999),Fvar(16)\nsize.yscale = 1*Helper(999999),Fvar(16)\nsupermovetime = 999\n\n[State 200, End]\ntype = Destroyself\ntrigger1 = root,stateno != 3000\ntrigger2 = frontedgebodydist < -300\ntrigger3 = hitcount = 100\ntrigger4 = Time > 300\n;-------------------------------------------------------------------------------\n",
-      "[Statedef -2]\n\n[State -2, Afterimage Ryu Ken]\ntype = AfterImage\ntrigger1 = StateNo = 3000 && Time = 30\ntime = 60\nlength = 8\nframegap = 2\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Shunkan Ido]\ntype = AfterImage\ntrigger1 = StateNo = 1300 && Time = 1\ntime = 25\nlength = 8\nframegap = 2\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Kamehameha x10]\ntype = AfterImage\ntrigger1 = StateNo = 1400 && Time = 1\ntime = 60\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Super Energy Blast]\ntype = AfterImage\ntrigger1 = StateNo = 1500 && Time = 1\ntime = 45\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Explosive Wave]\ntype = AfterImage\ntrigger1 = StateNo = 1600 && Time = 1\ntime = 45\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Instant Kamehameha]\ntype = AfterImage\ntrigger1 = StateNo = 1700 && Time = 1\ntime = 45\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Super Kamehameha]\ntype = AfterImage\ntrigger1 = StateNo = 1800 && Time = 1\ntime = 60\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Clear on Hit]\ntype = AfterImageTime\ntrigger1 = MoveType = H\ntime = 0\n"
+      "[Statedef 3050]\ntype    = S\nmovetype= A\nphysics = N\njuggle  = 2\nvelset = 10,0\nctrl = 0\nanim = 3050\nsprpriority = 3\n\n[State 3050, AssertSpecial]\ntype = AssertSpecial\ntrigger1 = 1\nflag = Unguardable\n\n[State 3050, AimX]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfv = 0\nvalue = (NearestFoe,Pos X - Pos X) * Facing\n\n[State 3050, AimY]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfv = 1\nvalue = NearestFoe,ScreenPos Y - 30 - ScreenPos Y\n\n[State 3050, Distance]\ntype = VarSet\ntrigger1 = 1\nfv = 3\nvalue = sqrt(Fvar(0)*Fvar(0) + Fvar(1)*Fvar(1)) + 0.01\n\n[State 3050, Speed]\ntype = VarSet\ntrigger1 = 1\nfv = 2\nvalue = ifelse(MoveContact && Fvar(3) < 90, 2 + Fvar(3) / 10.0, 10 + ifelse(Fvar(3) / 18.0 < Time * Time * 0.1, Fvar(3) / 18.0, Time * Time * 0.1))\n\n[State 3050, Seek]\ntype = VelSet\ntrigger1 = Time >= 1 && NearestFoe,Alive\nx = Vel X * 0.75 + 0.25 * Fvar(2) * Fvar(0) / Fvar(3)\ny = Vel Y * 0.75 + 0.25 * Fvar(2) * Fvar(1) / Fvar(3)\n\n[State 3050, TurnAround]\ntype = Turn\ntrigger1 = Vel X < -2\n\n[State 3050, KeepHeading]\ntype = VelSet\ntrigger1 = Vel X < -2\nx = -Vel X\n\n[State 3050, Pitch]\ntype = AngleDraw\ntrigger1 = 1\nvalue = atan(Vel Y / (abs(Vel X) + 0.01)) * 180 / pi\n\n[State 3050, AttackMulSet]\ntype = AttackMulSet\ntrigger1 = 1\nvalue = 1+root,fvar(2)+root,fvar(3)\n\n[State 3050, Trans]\ntype = Trans\ntrigger1 = 1\ntrans = add\n\n[State 3050, AssertSpecial]\ntype = AssertSpecial\ntrigger1 = 1\nflag = Noshadow\n\n[State 3050, PlaySnd]\ntype = PlaySnd\ntrigger1 = time = 0\nvalue = S0,40\nvolume = 999\n\n[State 200, 1]\ntype = HitDef\ntriggerall = hitcount < 100\ntrigger1 = 1\nattr = A, HA\nanimtype  = heavy\ndamage    = 5,2\nHitflag = MAFDE\nguardflag = MA\npausetime = 0,0\nsparkno = -1\nguard.sparkno = -1\nsparkxy = -15,0\nhitsound   = S5,ifelse(hitcount > 98,26,2666)\nguardsound = Sifelse(hitcount > 98,5,4),ifelse(hitcount > 98,26,1)\nground.type = High\nground.slidetime = 12\nground.hittime  = 15\nground.velocity = ifelse(hitcount > 98,-2,-1),ifelse(hitcount > 98,-15,0)\nair.velocity = ifelse(hitcount > 98,-2,-1),ifelse(hitcount > 98,-15,0)\nFall = ifelse(hitcount > 98,1,0)\nFall.recover = 0\ngetpower = 0,0\nsprpriority = 3\nPalFX.time = ifelse(hitcount > 98,30,0)\nPalFX.add = -200,-200,-200\nPalFX.mul = 256,256,256\nPalFX.sinadd = 50,50,50,50\nPalFX.invertall = 0\nPalFX.color = 256\n\n[State 0, EnvShake]\ntype = EnvShake\ntrigger1 = timemod = 5,0\ntime = 5\nampl = -14\n\n[State 0, Explosion]\ntype = Explod\ntriggerall = hitcount = 100\ntriggerall = numhelper(9022) = 0\ntrigger1 = movecontact = 1\nanim = 9022\nID = 9022\npos = 0,0\npostype = left\nfacing = 1\nvfacing = 1\nbindtime = -1\nremovetime = -2\nscale = 999,999\nsprpriority = 9\nontop = 1\nownpal = 1\nremoveongethit = 0\nignorehitpause = 1\nsupermove = 99999\npausemove = 99999\nsupermovetime = 99999\npausemovetime = 99999\n\n[State 0, Explosion]\ntype = Explod\ntriggerall = hitcount = 100\ntriggerall = numexplod(406) = 0\ntrigger1 = movecontact = 1\nanim = 410\nID = 406\npos = 0,-30\npostype = p2\nfacing = -1\nvfacing = 1\nbindtime = 1\nremovetime = -2\nscale = 3*Helper(999999),Fvar(16),3*Helper(999999),Fvar(16)\nsprpriority = 5\nontop = 1\nownpal = 1\n\n[State 0, Camara Lenta]\ntype = Helper\ntriggerall = hitcount = 100\nTriggerall = numhelper(590) = 0 && numenemy = 1\ntrigger1 = movehit = 1\nhelpertype = normal\nname = \"Camara Lenta\"\nID = 590\nstateno = 590\npos = 999,999\npostype = p1\nfacing = 1\nkeyctrl = 0\nownpal = 0\n\n[State 0, Luz]\ntype = Helper\ntriggerall = numhelper(595) = 0\ntrigger1 = hitcount = 100\nhelpertype = normal\nname = \"Luz\"\nID = 595\nstateno = 595\npos = 0,-30\npostype = p2\nfacing = -1\nkeyctrl = 0\nownpal = 1\nsize.xscale = 1*Helper(999999),Fvar(16)\nsize.yscale = 1*Helper(999999),Fvar(16)\nsupermovetime = 999\n\n[State 200, End]\ntype = Destroyself\ntrigger1 = root,stateno != 3000\ntrigger2 = hitcount = 100\ntrigger3 = Time > 300\n;-------------------------------------------------------------------------------\n",
+      "[Statedef 1450]\ntype = S\nmovetype = I\nphysics = N\nctrl = 0\nanim = 9999\nsprpriority = 3\n\n[State 1450, Shade]\ntype = VarSet\ntrigger1 = Time = 0\nvar(20) = 0\n\n[State 1450, Hit Window]\ntype = VarSet\ntrigger1 = Time = 0\nvar(21) = 54\n\n[State 1450, Damage]\ntype = VarSet\ntrigger1 = Time = 0\nvar(22) = 5\n\n[State 1450, Owner State]\ntype = VarSet\ntrigger1 = Time = 0\nvar(23) = 1400\n\n[State 1450, Muzzle End]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(20) = 218.0\n\n[State 1450, Height]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(21) = -30\n\n[State 1450, Thickness]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(22) = 0.45\n\n[State 1450, Anchor]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(23) = 285.5\n\n[State 1450, Roar]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,29\nvolume = 999\n\n[State 1450, Fire]\ntype = Helper\ntrigger1 = Time = 0\nhelpertype = normal\nname = \"Beam Muzzle\"\nID = 1480\nstateno = 1480\npos = 0,0\npostype = p1\nfacing = 1\nkeyctrl = 0\nownpal = 1\nsize.xscale = 1\nsize.yscale = 1\n\n[State 1450, End]\ntype = DestroySelf\ntrigger1 = Time >= var(21) + 20\ntrigger2 = Root,StateNo != 1400\n\n[Statedef 1750]\ntype = S\nmovetype = I\nphysics = N\nctrl = 0\nanim = 9999\nsprpriority = 3\n\n[State 1750, Shade]\ntype = VarSet\ntrigger1 = Time = 0\nvar(20) = 1\n\n[State 1750, Hit Window]\ntype = VarSet\ntrigger1 = Time = 0\nvar(21) = 54\n\n[State 1750, Damage]\ntype = VarSet\ntrigger1 = Time = 0\nvar(22) = 4\n\n[State 1750, Owner State]\ntype = VarSet\ntrigger1 = Time = 0\nvar(23) = 1700\n\n[State 1750, Muzzle End]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(20) = 196.0\n\n[State 1750, Height]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(21) = -30\n\n[State 1750, Thickness]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(22) = 0.4\n\n[State 1750, Anchor]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(23) = 256.0\n\n[State 1750, Fire]\ntype = Helper\ntrigger1 = Time = 0\nhelpertype = normal\nname = \"Beam Muzzle\"\nID = 1480\nstateno = 1480\npos = 0,0\npostype = p1\nfacing = 1\nkeyctrl = 0\nownpal = 1\nsize.xscale = 1\nsize.yscale = 1\n\n[State 1750, End]\ntype = DestroySelf\ntrigger1 = Time >= var(21) + 20\ntrigger2 = Root,StateNo != 1700\n\n[Statedef 1850]\ntype = S\nmovetype = I\nphysics = N\nctrl = 0\nanim = 9999\nsprpriority = 3\n\n[State 1850, Shade]\ntype = VarSet\ntrigger1 = Time = 0\nvar(20) = 1\n\n[State 1850, Hit Window]\ntype = VarSet\ntrigger1 = Time = 0\nvar(21) = 114\n\n[State 1850, Damage]\ntype = VarSet\ntrigger1 = Time = 0\nvar(22) = 3\n\n[State 1850, Owner State]\ntype = VarSet\ntrigger1 = Time = 0\nvar(23) = 1800\n\n[State 1850, Muzzle End]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(20) = 328.0\n\n[State 1850, Height]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(21) = -35\n\n[State 1850, Thickness]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(22) = 0.7\n\n[State 1850, Anchor]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(23) = 433.0\n\n[State 1850, Fire]\ntype = Helper\ntrigger1 = Time = 0\nhelpertype = normal\nname = \"Beam Muzzle\"\nID = 1480\nstateno = 1480\npos = 0,0\npostype = p1\nfacing = 1\nkeyctrl = 0\nownpal = 1\nsize.xscale = 1\nsize.yscale = 1\n\n[State 1850, End]\ntype = DestroySelf\ntrigger1 = Time >= var(21) + 20\ntrigger2 = Root,StateNo != 1800\n",
+      "[Statedef 1480]\ntype = S\nmovetype = I\nphysics = N\nctrl = 0\nanim = 9999\nsprpriority = 3\n\n[State 1480, Shade]\ntype = VarSet\ntrigger1 = Time = 0\nvar(20) = Parent,var(20)\n\n[State 1480, Hit Window]\ntype = VarSet\ntrigger1 = Time = 0\nvar(21) = Parent,var(21)\n\n[State 1480, Damage]\ntype = VarSet\ntrigger1 = Time = 0\nvar(22) = Parent,var(22)\n\n[State 1480, Muzzle End]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(20) = Parent,fvar(20)\n\n[State 1480, Height]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(21) = Parent,fvar(21)\n\n[State 1480, Thickness]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(22) = Parent,fvar(22)\n\n[State 1480, Anchor]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(23) = Parent,fvar(23)\n\n[State 1480, Muzzle]\ntype = ChangeAnim\ntrigger1 = Time = 0\nvalue = 1480 + 10 * var(20)\n\n[State 1480, Bind]\ntype = BindToRoot\ntrigger1 = 1\npos = fvar(23), fvar(21)\n\n[State 1480, Beam Sound]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,18\nvolume = 50\n\n[State 1480, Stream]\ntype = Helper\ntrigger1 = Time = 1\nhelpertype = normal\nname = \"Beam Stream\"\nID = 1481\nstateno = 1481\npos = 0,0\npostype = p1\nfacing = 1\nkeyctrl = 0\nownpal = 1\nsize.xscale = 1\nsize.yscale = 1\n\n[State 1480, Lightning]\ntype = Explod\ntriggerall = var(20) = 0 && Time < var(21) + 6\ntrigger1 = TimeMod = 10,0\nanim = 1620\nID = 9030\npos = -160,10\npostype = p1\nfacing = ifelse(random < 500,1,-1)\nvfacing = ifelse(random < 500,1,-1)\nbindtime = -1\nremovetime = -2\nscale = .3,.3\nsprpriority = 5\nontop = 1\nownpal = 1\ntrans = add\n\n[State 1480, Shock Ring]\ntype = Explod\ntriggerall = Time < var(21) - 8\ntrigger1 = TimeMod = 9,3\nanim = 1050\nID = 1484\npos = fvar(20) - fvar(23), 7 * fvar(22)\npostype = p1\nfacing = 1\nbindtime = 1\nremovetime = 26\nvel = 34,0\nscale = .22 * fvar(22), .62 * fvar(22)\nsprpriority = 4\nontop = 1\nownpal = 1\ntrans = add\n\n[State 1480, Fade]\ntype = VarAdd\ntrigger1 = Time > var(21) + 6\nfvar(12) = .05\n\n[State 1480, Size]\ntype = AngleDraw\ntrigger1 = 1\nscale = fvar(22), fvar(22) * (1 - fvar(12))\n\n[State 1480, Glow]\ntype = Trans\ntrigger1 = 1\ntrans = addalpha\nalpha = ifelse(Time > var(21) + 4, 256 - (Time - var(21) - 4) * 16, 256), 256\n\n[State 1480, No Shadow]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 1480, Rumble]\ntype = EnvShake\ntriggerall = Time < var(21) + 6\ntrigger1 = TimeMod = 5,0\ntime = 5\nampl = ifelse(var(20) = 0,-10,-8)\n\n[State 1480, Dark Sky]\ntype = BGPalFX\ntrigger1 = var(20) = 0\ntime = 2\nadd = -150,-150,-150\n\n[State 1480, End]\ntype = DestroySelf\ntrigger1 = Time >= var(21) + 20\ntrigger2 = Root,NumHelper(1450) + Root,NumHelper(1750) + Root,NumHelper(1850) = 0\n",
+      "[Statedef 1481]\ntype = S\nmovetype = I\nphysics = N\njuggle = 2\nctrl = 0\nanim = 9999\nsprpriority = 3\n\n[State 1481, Shade]\ntype = VarSet\ntrigger1 = Time = 0\nvar(20) = Parent,var(20)\n\n[State 1481, Hit Window]\ntype = VarSet\ntrigger1 = Time = 0\nvar(21) = Parent,var(21) - 1\n\n[State 1481, Damage]\ntype = VarSet\ntrigger1 = Time = 0\nvar(22) = Parent,var(22)\n\n[State 1481, Muzzle End]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(20) = Parent,fvar(20)\n\n[State 1481, Height]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(21) = Parent,fvar(21)\n\n[State 1481, Thickness]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(22) = Parent,fvar(22)\n\n[State 1481, Reach To Stage Edge]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(24) = ifelse(Root,StageFrontEdgeDist > 700, Root,StageFrontEdgeDist + 60, 760)\n\n[State 1481, Speed]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(25) = ifelse(fvar(24) > 768, fvar(24) / 16.0, 48)\n\n[State 1481, Stream]\ntype = ChangeAnim\ntrigger1 = Time = 0\nvalue = 1482 + 10 * var(20)\n\n[State 1481, Grow]\ntype = VarSet\ntrigger1 = 1\nfvar(26) = ifelse(fvar(20) + fvar(25) * (Time + 1) < fvar(24), fvar(20) + fvar(25) * (Time + 1), fvar(24))\n\n[State 1481, Stretch]\ntype = VarSet\ntrigger1 = 1\nfvar(28) = (fvar(26) - fvar(20)) / 512.0\n\n[State 1481, Bind]\ntype = BindToRoot\ntrigger1 = 1\npos = fvar(20), fvar(21)\n\n[State 1481, Fade]\ntype = VarAdd\ntrigger1 = Time > var(21) + 6\nfvar(12) = .05\n\n[State 1481, Size]\ntype = AngleDraw\ntrigger1 = 1\nscale = fvar(28), fvar(22) * (1 - fvar(12))\n\n[State 1481, Hit From The Hands]\ntype = ResizeClsn\ntrigger1 = 1\nclsn = 1\nindex = -1\nvalue = (14 - fvar(20)) / fvar(28), 0, 0, 0\ntime = 1\n\n[State 1481, Glow]\ntype = Trans\ntrigger1 = 1\ntrans = addalpha\nalpha = ifelse(Time > var(21) + 4, 256 - (Time - var(21) - 4) * 16, 256), 256\n\n[State 1481, No Shadow]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 1481, Head]\ntype = Helper\ntrigger1 = Time = 0\nhelpertype = normal\nname = \"Beam Head\"\nID = 1485\nstateno = 1485\npos = 0,0\npostype = p1\nfacing = 1\nkeyctrl = 0\nownpal = 1\nsize.xscale = 1\nsize.yscale = 1\n\n[State 1481, Power]\ntype = AttackMulSet\ntrigger1 = 1\nvalue = 1 + Root,fvar(2) + Root,fvar(3)\n\n[State 1481, Active]\ntype = StateTypeSet\ntrigger1 = Time = 2\nmovetype = A\n\n[State 1481, Idle]\ntype = StateTypeSet\ntrigger1 = Time > var(21)\nmovetype = I\n\n[State 1481, Hit]\ntype = HitDef\ntrigger1 = Time = [2,var(21)]\nattr = A, SA\nanimtype = heavy\ndamage = var(22), 1\nhitflag = MAFDE\nguardflag = MA\npausetime = 0,0\nsparkno = -1\nguard.sparkno = -1\nhitsound = S5,ifelse(Time > var(21) - 2,26,2666)\nguardsound = Sifelse(Time > var(21) - 2,5,4),ifelse(Time > var(21) - 2,26,1)\nground.type = High\nground.slidetime = 12\nground.hittime = 15\nground.velocity = ifelse(Time > var(21) - 2,-6,-2),ifelse(Time > var(21) - 2,-8,0)\nair.velocity = ifelse(Time > var(21) - 2,-6,-2),ifelse(Time > var(21) - 2,-8,0)\nfall = ifelse(Time > var(21) - 2,1,0)\ngetpower = 0,0\nsprpriority = 3\npalfx.time = ifelse(Time > var(21) - 2,30,0)\npalfx.add = -200,-200,-200\npalfx.mul = 256,256,256\npalfx.sinadd = 50,50,50,50\npalfx.color = 256\n\n[State 1481, Burst]\ntype = Explod\ntriggerall = Time > var(21) - 2 && NumExplod(406) = 0\ntrigger1 = MoveContact\nanim = ifelse(var(20) = 0,1460,1465)\nID = 406\npos = 0,-30\npostype = p2\nfacing = -1\nbindtime = 1\nremovetime = -2\nscale = 1.4 * fvar(22), 1.4 * fvar(22)\nsprpriority = 5\nontop = 1\nownpal = 1\n\n[State 1481, Final Hit Slow Motion]\ntype = Helper\ntriggerall = Time > var(21) - 2 && NumHelper(590) = 0 && NumEnemy = 1\ntrigger1 = MoveHit\nhelpertype = normal\nname = \"Slow Motion\"\nID = 590\nstateno = 590\npos = 999,999\npostype = p1\nkeyctrl = 0\n\n[State 1481, End]\ntype = DestroySelf\ntrigger1 = Time >= var(21) + 20\ntrigger2 = Root,NumHelper(1450) + Root,NumHelper(1750) + Root,NumHelper(1850) = 0\n\n[Statedef 1485]\ntype = S\nmovetype = I\nphysics = N\nctrl = 0\nanim = 9999\nsprpriority = 4\n\n[State 1485, Shade]\ntype = ChangeAnim\ntrigger1 = Time = 0\nvalue = 1486 + 10 * Parent,var(20)\n\n[State 1485, Bind]\ntype = BindToRoot\ntrigger1 = 1\npos = Parent,fvar(26), Parent,fvar(21)\n\n[State 1485, Size]\ntype = AngleDraw\ntrigger1 = 1\nscale = Parent,fvar(22), Parent,fvar(22)\n\n[State 1485, Glow]\ntype = Trans\ntrigger1 = 1\ntrans = add\n\n[State 1485, No Shadow]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 1485, End]\ntype = DestroySelf\ntrigger1 = Root,NumHelper(1481) = 0\ntrigger2 = Parent,fvar(26) >= Parent,fvar(24)\n",
+      "[Statedef 405]\ntype    = S\nmovetype= A\nphysics = N\njuggle  = 2\nctrl = 0\nanim = 405\nsprpriority = 3\n\n[State 0, AttackMulSet]\ntype = AttackMulSet\ntrigger1 = 1\nvalue = 1+root,fvar(2)+root,fvar(3)\n\n[State 0, HitOverride]\ntype = HitOverride\ntrigger1 = 1\nattr = SCA,NA,SA,HA,NP,SP,HP,NT,ST,HT\nstateno = 410\ntime = 999\n\n[State 405, Aim X]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfvar(0) = (NearestFoe,Pos X - Pos X) * Facing\n\n[State 405, Aim Y]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfvar(1) = NearestFoe,ScreenPos Y - 26 - ScreenPos Y\n\n[State 405, Top Speed]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(2) = ifelse(StageFrontEdgeDist > 2700, StageFrontEdgeDist / 60.0, 45)\n\n[State 405, Launch]\ntype = VelSet\ntrigger1 = Time = 0\nx = 14\ny = 1 - random%3\n\n[State 405, Accelerate]\ntype = VelAdd\ntrigger1 = Vel X < fvar(2)\nx = 1 + Vel X * .06\n\n[State 405, Track Height]\ntype = VelSet\ntrigger1 = Time > 1 && NearestFoe,Alive && fvar(0) > 10\ny = Vel Y * .6 + .4 * ifelse(abs(fvar(1) / fvar(0)) < .8, fvar(1) / fvar(0), ifelse(fvar(1) > 0, .8, -.8)) * Vel X\n\n[State 405, Cover The Whole Step]\ntype = ResizeClsn\ntrigger1 = Time > 0\nclsn = 1\nindex = -1\nvalue = Vel X * -5, 0, 0, 0\ntime = 1\n\n[State 0, Trans]\ntype = Trans\ntrigger1 = 1\ntrans = add\n\n[State 0, AssertSpecial]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 200, 1]\ntype = HitDef\ntriggerall = !movecontact\ntrigger1 = 1\nattr = A, NP\nanimtype  = Heavy\ndamage    = 38,16\nHitflag = MAFDE\nguardflag = MA\npausetime = 0,8\nsparkno = -1\nguard.sparkno = -1\nsparkxy = -8,-25\nhitsound   = -1\nguardsound = -1\nground.type = High\nground.slidetime = 12\nground.hittime  = 15\nground.velocity = ifelse(root,var(13) > 3,-5,-2),ifelse(root,var(13) > 3,-5,0)\nair.velocity = ifelse(root,var(13) > 3,-5,-2),ifelse(root,var(13) > 3,-5,-2)\nFall = ifelse(root,var(13) > 3,1,0)\nSprpriority = 3\nEnvshake.time = 5\nGetpower = 0,0\nPalFX.time = 30\nPalFX.add = -200,-200,-200\nPalFX.mul = 256,256,256\nPalFX.sinadd = 50,50,50,50\nPalFX.invertall = 0\nPalFX.color = 256\n\n[State 200, End]\ntype = Changestate\ntrigger1 = movecontact\ntrigger2 = pos y >= -5 && fvar(0) <= 10\ntrigger3 = StageFrontEdgeDist < -40\ntrigger4 = time = 500\nvalue = 410\n\n[Statedef 625]\ntype    = S\nmovetype= A\nphysics = N\njuggle  = 2\nctrl = 0\nanim = 405\nsprpriority = 3\n\n[State 0, AttackMulSet]\ntype = AttackMulSet\ntrigger1 = 1\nvalue = 1+root,fvar(2)+root,fvar(3)\n\n[State 0, HitOverride]\ntype = HitOverride\ntrigger1 = 1\nattr = SCA,NA,SA,HA,NP,SP,HP,NT,ST,HT\nstateno = 410\ntime = 999\n\n[State 625, Aim X]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfvar(0) = (NearestFoe,Pos X - Pos X) * Facing\n\n[State 625, Aim Y]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfvar(1) = NearestFoe,ScreenPos Y - 26 - ScreenPos Y\n\n[State 625, Top Speed]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(2) = ifelse(StageFrontEdgeDist > 2700, StageFrontEdgeDist / 60.0, 45)\n\n[State 625, Launch]\ntype = VelSet\ntrigger1 = Time = 0\nx = 14\ny = 6 - random%3\n\n[State 625, Accelerate]\ntype = VelAdd\ntrigger1 = Vel X < fvar(2)\nx = 1 + Vel X * .06\n\n[State 625, Track Height]\ntype = VelSet\ntrigger1 = Time > 1 && NearestFoe,Alive && fvar(0) > 10\ny = Vel Y * .6 + .4 * ifelse(abs(fvar(1) / fvar(0)) < .8, fvar(1) / fvar(0), ifelse(fvar(1) > 0, .8, -.8)) * Vel X\n\n[State 625, Cover The Whole Step]\ntype = ResizeClsn\ntrigger1 = Time > 0\nclsn = 1\nindex = -1\nvalue = Vel X * -5, 0, 0, 0\ntime = 1\n\n[State 0, Trans]\ntype = Trans\ntrigger1 = 1\ntrans = add\n\n[State 0, AssertSpecial]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 200, 1]\ntype = HitDef\ntriggerall = !movecontact\ntrigger1 = 1\nattr = A, NP\nanimtype  = Heavy\ndamage    = 38,16\nHitflag = MAFDE\nguardflag = MA\npausetime = 0,8\nsparkno = -1\nguard.sparkno = -1\nsparkxy = -8,-25\nhitsound   = -1\nguardsound = -1\nground.type = High\nground.slidetime = 12\nground.hittime  = 15\nground.velocity = ifelse(root,var(13) > 3,-5,-2),ifelse(root,var(13) > 3,-5,0)\nair.velocity = ifelse(root,var(13) > 3,-5,-2),ifelse(root,var(13) > 3,-5,-2)\nFall = ifelse(root,var(13) > 3,1,0)\nSprpriority = 3\nEnvshake.time = 5\nGetpower = 0,0\nPalFX.time = 30\nPalFX.add = -200,-200,-200\nPalFX.mul = 256,256,256\nPalFX.sinadd = 50,50,50,50\nPalFX.invertall = 0\nPalFX.color = 256\n\n[State 200, End]\ntype = Changestate\ntrigger1 = movecontact\ntrigger2 = pos y >= -5 && fvar(0) <= 10\ntrigger3 = StageFrontEdgeDist < -40\ntrigger4 = time = 500\nvalue = 410\n",
+      "[Statedef 1550]\ntype    = S\nmovetype= A\nphysics = N\njuggle  = 2\nctrl = 0\nanim = 1550\nsprpriority = 3\n\n[State 0, AttackMulSet]\ntype = AttackMulSet\ntrigger1 = 1\nvalue = 1+root,fvar(2)+root,fvar(3)\n\n[State 0, AssertSpecial]\ntype = AssertSpecial\ntrigger1 = time < 1\nflag = invisible\n\n[State 0, AngleDraw]\ntype = AngleDraw\ntrigger1 = 1\nvalue = -1-time*5\nscale = 1,.75\n\n[State 1550, Fan Out]\ntype = VelSet\ntrigger1 = Time = 0\nx = 9\ny = 2 - random%9\n\n[State 1550, Aim X]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfvar(0) = (NearestFoe,Pos X - Pos X) * Facing\n\n[State 1550, Aim Y]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfvar(1) = NearestFoe,ScreenPos Y - 26 - ScreenPos Y\n\n[State 1550, Distance]\ntype = VarSet\ntrigger1 = 1\nfvar(2) = sqrt(fvar(0) * fvar(0) + fvar(1) * fvar(1)) + .01\n\n[State 1550, Speed]\ntype = VarSet\ntrigger1 = 1\nfvar(3) = ifelse(12 + fvar(2) / 12.0 < 10 + Time * Time * .5, 12 + fvar(2) / 12.0, 10 + Time * Time * .5)\n\n[State 1550, Seek]\ntype = VelSet\ntrigger1 = Time >= 8 && NearestFoe,Alive\nx = Vel X * .65 + .35 * fvar(3) * fvar(0) / fvar(2)\ny = Vel Y * .65 + .35 * fvar(3) * fvar(1) / fvar(2)\n\n[State 1550, Turn Around]\ntype = Turn\ntrigger1 = Vel X < -2\n\n[State 1550, Keep Heading]\ntype = VelSet\ntrigger1 = Vel X < -2\nx = -Vel X\n\n[State 0, Trans]\ntype = Trans\ntrigger1 = 1\ntrans = add\n\n[State 0, AssertSpecial]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 200, 1]\ntype = HitDef\ntriggerall = !movecontact\ntrigger1 = 1\nattr = A, SP\nanimtype  = Heavy\ndamage    = 18,6\nHitflag = MAFDE\nguardflag = MA\npausetime = 0,8\nsparkno = -1\nguard.sparkno = -1\nsparkxy = -8,-25\nhitsound   = -1\nguardsound = -1\nground.type = High\nground.slidetime = 12\nground.hittime  = 15\nground.velocity = -4,-6\nair.velocity = -4,-6\nFall = 1\nSprpriority = 3\nEnvshake.time = 10\nGetpower = 0,0\nPalFX.time = 30\nPalFX.add = -200,-200,-200\nPalFX.mul = 256,256,256\nPalFX.sinadd = 50,50,50,50\nPalFX.invertall = 0\nPalFX.color = 256\n\n[State 200, End]\ntype = Changestate\ntrigger1 = movecontact\ntrigger2 = pos y >= -5 && NearestFoe,Alive = 0\ntrigger3 = NearestFoe,Alive = 0 && Time > 90\ntrigger4 = Time = 240\nvalue = 1551\n",
+      "[Statedef 1050]\ntype    = S\nmovetype= A\nphysics = N\njuggle  = 2\nvelset = 0,0\nctrl = 0\nanim = 1050\nsprpriority = 3\n\n[State 0, BindToRoot]\ntype = BindToRoot\ntrigger1 = 1\npos = 5*Helper(999999),Fvar(16),-25*Helper(999999),Fvar(16)\n\n[State 0, AttackMulSet]\ntype = AttackMulSet\ntrigger1 = 1\nvalue = 1+root,fvar(2)+root,fvar(3)\n\n[State 0, StateTypeSet]\ntype = StateTypeSet\ntrigger1 = time = 16\nstatetype = S\nmovetype = I\nphysics = N\n\n[State 0, AngleDraw]\ntype = AngleDraw\ntrigger1 = 1\nvalue = 0\nscale = .5+time*.45,.5+time*.45\n\n[State 0, Trans]\ntype = Trans\ntrigger1 = 1\ntrans = addalpha\nalpha = 300-(time*10),256\n\n[State 0, AssertSpecial]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 200, 1]\ntype = HitDef\ntriggerall = !movecontact\ntrigger1 = 1\nattr = A, SA\nanimtype  = Heavy\ndamage    = 110,40\nHitflag = MAFDE\nguardflag = MA\npausetime = 0,10\nsparkno = -1\nguard.sparkno = -1\nsparkxy = -8,-25\nhitsound   = -1\nguardsound = -1\nground.type = High\nground.slidetime = 12\nground.hittime  = 15\nground.velocity = ifelse(p2bodydist x < -10,6,-6),-6\nair.velocity = ifelse(p2bodydist x < -10,6,-6),-6\nFall = 1\nSprpriority = 3\nGetpower = 0,0\n\n[State 200, End]\ntype = Destroyself\ntrigger1 = time = 30\ntrigger2 = root,stateno != 1000\n\n[Statedef 1650]\ntype    = S\nmovetype= I\nphysics = N\njuggle  = 2\nvelset = 0,0\nctrl = 0\nanim = 1650\nsprpriority = 2\n\n[State 0, AttackMulSet]\ntype = AttackMulSet\ntrigger1 = 1\nvalue = 1+root,fvar(2)+root,fvar(3)\n\n[State 0, StateTypeSet]\ntype = StateTypeSet\ntrigger1 = time = 10\nstatetype = S\nmovetype = A\nphysics = N\n\n[State 0, BindToRoot]\ntype = BindToRoot\ntrigger1 = 1\npos = 0,-35*Helper(999999),Fvar(16)\n\n[State 200, 1]\ntype = HitDef\ntriggerall = hitcount < 10\ntrigger1 = timemod = 4,0\nattr = A, SA\nanimtype  = Heavy\ndamage    = 28,11\nHitflag = MAFDE\nguardflag = MA\npausetime = 10,10\nsparkno = -1\nguard.sparkno = s7000\nsparkxy = -8,-25\nhitsound   = S1,14\nguardsound = S4,1\nground.type = High\nground.slidetime = 12\nground.hittime  = 15\nground.velocity = ifelse(p2bodydist x < -10,0.5,-0.5),-6\nair.velocity = ifelse(p2bodydist x < -10,0.5,-0.5),ifelse(time > 40,-6,-2)\nFall = 1\nGetpower = 0,0\n\n[State 1650, Expand]\ntype = AngleDraw\ntrigger1 = 1\nscale = 1 + Time * .15, 1 + Time * .08\n\n[State 1650, Shock Ring]\ntype = Helper\ntrigger1 = TimeMod = 12,0\nhelpertype = normal\nname = \"Shock Ring\"\nID = 1655\nstateno = 1655\npos = 0,0\npostype = p1\nfacing = 1\nkeyctrl = 0\nownpal = 1\nsize.xscale = 1\nsize.yscale = 1\n\n[State 200, End]\ntype = Destroyself\ntrigger1 = time = 60\ntrigger2 = root,stateno != 1600\n\n[Statedef 1655]\ntype = S\nmovetype = I\nphysics = N\nctrl = 0\nanim = 1050\nsprpriority = 3\n\n[State 1655, Bind]\ntype = BindToRoot\ntrigger1 = 1\npos = 0,-35\n\n[State 1655, Grow]\ntype = AngleDraw\ntrigger1 = 1\nscale = .4 + Time * .5, .4 + Time * .28\n\n[State 1655, Fade]\ntype = Trans\ntrigger1 = 1\ntrans = addalpha\nalpha = 256 - Time * 12, 256\n\n[State 1655, No Shadow]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 1655, End]\ntype = DestroySelf\ntrigger1 = Time = 21\ntrigger2 = Root,StateNo != 1600\n",
+      "[Statedef 1150]\ntype    = S\nmovetype= I\nphysics = N\njuggle  = 2\nvelset = 0,0\nctrl = 0\nanim = 1150\nsprpriority = 3\n\n[State 0, PlaySnd]\ntype = PlaySnd\ntrigger1 = time = 0\nvalue = S5,31\nvolume = 50\n\n[State 0, Evitador de Infinitos]\ntype = Helper\ntriggerall = numhelper(1160) = 0\ntrigger1 = movehit = 1\nhelpertype = normal\nname = \"Evitador de Infinitos\"\nID = 1160\nstateno = 1160\npos = 9999,9999\npostype = p1\nfacing = 1\nkeyctrl = 0\nownpal = 1\n\n[State 0, StateTypeSet]\ntype = StateTypeSet\ntrigger1 = time = 5\nstatetype = S\nmovetype = A\nphysics = N\n\n[State 0, StateTypeSet]\ntype = StateTypeSet\ntrigger1 = time = 15\nstatetype = S\nmovetype = I\nphysics = N\n\n[State 0, PalFX]\ntype = PalFX\ntrigger1 = 1\ntime = 999\ncolor = 0\n\n[State 0, AngleDraw]\ntype = AngleDraw\ntrigger1 = 1\nscale = .01+time*.05,.01+time*.05\n\n[State 0, Trans]\ntype = Trans\ntrigger1 = 1\ntrans = addalpha\nalpha = 750-time*20,256\n\n[State 0, AssertSpecial]\ntype = AssertSpecial\ntrigger1 = 1\nflag = unguardable\n\n[State 1150, Light Covers The Map]\ntype = OverrideClsn\ntrigger1 = Time < 10\nclsn = 1\nindex = -1\nvalue = -99999, -99999, 99999, 99999\ntime = 1\n\n[State 1150, Blind Everyone]\ntype = HitDef\ntrigger1 = Time = 5\nattr = A, SA\nanimtype  = heavy\ndamage    = 0\nHitflag = MAFDE\nguardflag = MA\npausetime = 0,60\nsparkno = -1\nguard.sparkno = s7000\nsparkxy = -8,-25\nhitsound   = -1\nguardsound = -1\nground.type = High\nground.slidetime = 12\nground.hittime  = 15\nground.velocity = 0\nair.velocity = 0\nFall = 0\nnumhits = 0\nhitonce = 0\ngetpower = 0,0\nsprpriority = 3\n\n[State 1150, Light Up Close]\ntype = OverrideClsn\ntrigger1 = Time >= 10\nclsn = 1\nindex = -1\nvalue = -160 / (.01 + Time * .05), -160 / (.01 + Time * .05), 160 / (.01 + Time * .05), 160 / (.01 + Time * .05)\ntime = 1\n\n[State 1150, Blind Up Close]\ntype = HitDef\ntrigger1 = Time = 10\nattr = A, SA\nanimtype  = heavy\ndamage    = 0\nHitflag = MAFDE\nguardflag = MA\npausetime = 0,100\nsparkno = -1\nguard.sparkno = s7000\nsparkxy = -8,-25\nhitsound   = -1\nguardsound = -1\nground.type = High\nground.slidetime = 12\nground.hittime  = 15\nground.velocity = 0\nair.velocity = 0\nFall = 0\nnumhits = 0\nhitonce = 0\ngetpower = 0,0\nsprpriority = 3\n\n[State 200, End]\ntype = Destroyself\ntrigger1 = time = 50\n",
+      "[Statedef 1300]\ntype    = S\nmovetype= A\nphysics = N\njuggle  = 1\nvelset = 0,0\nctrl = 0\nanim = 1300\npoweradd = -500\nsprpriority = 2\n\n[State 0, PlaySnd]\ntype = PlaySnd\ntrigger1 = time = 0\nvalue = S0,6\nvolume = 999\n\n[State 3000, SuperPause]\ntype = SuperPause\ntrigger1 = time = 0\ntime = 30\nmovetime = 30\nanim = -1\nsound = -1\npos = 32,-80\ndarken = 0\nunhittable = 1\n\n[State 3000, VarSet]\ntype = Varset\ntrigger1 = time = 0\nv = 12\nvalue = -100\n\n[State 3000, VarAdd]\ntype = VarAdd\ntrigger1 = time >= 20 && Var(12) < 0\nv = 12\nvalue = 6\n\n[State 3000, BGColorFX]\ntype = BGPalFX\ntrigger1 = Time > 0\ntime = 1\nadd = Var(12),Var(12),Var(12)\n\n[State 3000, Super Charge]\ntype = Explod\ntrigger1 = Time = 0\nanim = 7400\nID = 7400\npos = 3*Helper(999999),Fvar(16),-30*Helper(999999),Fvar(16)\nsprpriority = 2\nsupermove = 1\nremovetime = -2\nbindtime = -1\nownpal = 1\nscale = .2*Helper(999999),Fvar(16),.2*Helper(999999),Fvar(16)\nremoveongethit = 1\nontop = 1\nsupermovetime \t= 999\nignorehitpause  = 1\n\n[State 3000, PlaySnd - Super Charge]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S950,1\nvolume = 50\n\n[State 0, PlaySnd]\ntype = PlaySnd\ntrigger1 = time = 35\nvalue = S5,22\nvolume = 50\n\n[State 1300, Side]\ntype = VarSet\ntrigger1 = Time = 42\nfvar(10) = (NearestFoe,Pos X - Pos X) * Facing\n\n[State 1300, Landing Spot]\ntype = VarSet\ntrigger1 = Time = 42\nfvar(11) = ifelse(StageFrontEdgeDist - ScreenWidth / 2 - fvar(10) < ifelse(StageVar(Camera.BoundRight) > 1000, 90, -9999), -45, 45)\n\n[State 1300, Appear By The Foe]\ntype = PosAdd\ntrigger1 = Time = 43\nx = fvar(10) + fvar(11)\ny = NearestFoe,ScreenPos Y - ScreenPos Y\n\n[State 1300, Face The Foe]\ntype = Turn\ntrigger1 = Time = 44 && fvar(11) > 0\n\n[State 0, Teleport]\ntype = Helper\ntrigger1 = time = 35||time = 45\nhelpertype = normal\nname = \"Teleport\"\nID = 580\nstateno = 580\npos = 0,-30*Helper(999999),Fvar(16)\npostype = p1\nfacing = 1\nkeyctrl = 0\nownpal = 1\nsize.xscale = .3*Helper(999999),Fvar(16)\nsize.yscale = .3*Helper(999999),Fvar(16)\n\n[State 200, End]\ntype = ChangeState\ntrigger1 = AnimTime = 0\nvalue = ifelse(pos y < 0,50,0)\nctrl = 1\n",
+      "[Statedef -2]\n\n[State -2, Afterimage Ryu Ken]\ntype = AfterImage\ntrigger1 = StateNo = 3000 && Time = 30\ntime = 60\nlength = 8\nframegap = 2\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Shunkan Ido]\ntype = AfterImage\ntrigger1 = StateNo = 1300 && Time = 1\ntime = 25\nlength = 8\nframegap = 2\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Kamehameha x10]\ntype = AfterImage\ntrigger1 = StateNo = 1400 && Time = 1\ntime = 60\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Super Energy Blast]\ntype = AfterImage\ntrigger1 = StateNo = 1500 && Time = 1\ntime = 45\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Explosive Wave]\ntype = AfterImage\ntrigger1 = StateNo = 1600 && Time = 1\ntime = 45\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Instant Kamehameha]\ntype = AfterImage\ntrigger1 = StateNo = 1700 && Time = 1\ntime = 45\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Super Kamehameha]\ntype = AfterImage\ntrigger1 = StateNo = 1800 && Time = 1\ntime = 60\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Clear on Hit]\ntype = AfterImageTime\ntrigger1 = MoveType = H\ntime = 0\n",
+      "[Statedef -1]\n\n[State -1, Ryu Ken Cancel]\ntype = ChangeState\nvalue = 3000\ntriggerall = command = \"SUPER1\"\ntriggerall = Power >= 3000\ntrigger1 = StateNo = [200,399] && MoveContact\n\n[State -1, Instant Kamehameha Anywhere]\ntype = ChangeState\nvalue = 1700\ntriggerall = command = \"SPECIAL 12\"\ntriggerall = Power >= 1000\ntrigger1 = StateType = A && Ctrl\ntrigger2 = StateNo = [200,399] && MoveContact\n\n[State -1, Super Kamehameha Anywhere]\ntype = ChangeState\nvalue = 1800\ntriggerall = command = \"SPECIAL 11\"\ntriggerall = Power >= 1500\ntrigger1 = StateType = A && Ctrl\ntrigger2 = StateNo = [200,399] && MoveContact\n\n[State -1, Kamehameha x10 Anywhere]\ntype = ChangeState\nvalue = 1400\ntriggerall = command = \"SPECIAL 5\"\ntriggerall = Power >= 1500\ntrigger1 = StateType = A && Ctrl\ntrigger2 = StateNo = [200,399] && MoveContact\n\n[State -1, Super Energy Blast Anywhere]\ntype = ChangeState\nvalue = 1500\ntriggerall = command = \"SPECIAL 6\"\ntriggerall = Power >= 1000\ntrigger1 = StateType = A && Ctrl\ntrigger2 = StateNo = [200,399] && MoveContact\n\n[State -1, Ki Liberation Cancel]\ntype = ChangeState\nvalue = 1000\ntriggerall = command = \"SPECIAL 1\"\ntriggerall = Power >= 500\ntrigger1 = StateNo = [200,399] && MoveContact\n\n[Statedef -2]\n\n[State -2, Stay Afloat]\ntype = StateTypeSet\ntriggerall = !IsHelper && Pos Y < 0 && Time <= 1\ntrigger1 = StateNo = 1400 || StateNo = 1500 || StateNo = 1800\nstatetype = A\nphysics = N\n\n[State -2, Far Kamehameha x10]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && Ctrl && StateType != A\ntriggerall = Power >= 1500\ntriggerall = P2BodyDist X > 300 && Abs(P2BodyDist Y) < 50\ntrigger1 = Random < (AILevel * 100) / 4\nvalue = 1400\n\n[State -2, Far Super Kamehameha]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && Ctrl && StateType != A\ntriggerall = Power >= 1500\ntriggerall = P2BodyDist X > 300 && Abs(P2BodyDist Y) < 50\ntrigger1 = Random < (AILevel * 100) / 4\nvalue = 1800\n\n[State -2, Far Ryu Ken]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && Ctrl && StateType != A\ntriggerall = Power >= 3000\ntriggerall = P2BodyDist X > 400\ntrigger1 = Random < (AILevel * 100) / 2\nvalue = 3000\n\n[State -2, Far Ki Blast]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && Ctrl && StateType != A\ntriggerall = Power >= 200\ntriggerall = P2BodyDist X > 200 && Abs(P2BodyDist Y) < 120\ntrigger1 = Random < (AILevel * 100) / 16\nvalue = 400\n"
     ],
     "override": true
   },

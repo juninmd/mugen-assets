@@ -4,8 +4,15 @@
     "type": "mugen"
   },
   "author": "Arkady, NIco & Hyper (M.U.G.E.N); UMF conversion",
+  "awakening": {
+    "accent": "#9adcff",
+    "color": "#ff2030",
+    "element": "lightning",
+    "emblem": "hourglass"
+  },
   "color": "#b3131b",
   "description": "Natasha Romanoff, rebuilt from the M.U.G.E.N Black Widow as an umf/2 fighter: Widow's Bite darts, charged elemental Widow's Sting, Gas Grenade, Deadly Spin and the sniper hyper, plus electric bracelets, normals that cancel into specials, Live Wire, Baton Storm, Shock Cartwheel, Venom Dive, the Red Room Reflex counter, the Taser Mine, the Quinjet Strike and the Red Ledger ultimate.",
+  "form": "Viúva Letal",
   "format": "umf/2",
   "id": "black_widow",
   "intro": "Let's balance the books.",

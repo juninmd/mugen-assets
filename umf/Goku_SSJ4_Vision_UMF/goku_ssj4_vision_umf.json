@@ -4,8 +4,15 @@
     "type": "mugen"
   },
   "author": "_Vision (M.U.G.E.N); UMF conversion",
+  "awakening": {
+    "accent": "#ffe08a",
+    "color": "#e03020",
+    "element": "ki",
+    "emblem": "ape"
+  },
   "color": "#c8102e",
   "description": "Goku Super Saiyan 4 by _Vision, migrated to UMF with the After Image skill (x+y), skill afterimage trails and ki recharge on R.",
+  "form": "Lua Dourada",
   "format": "umf/2",
   "id": "goku_ssj4_vision_umf",
   "moves": [],
