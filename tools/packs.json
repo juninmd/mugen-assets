@@ -116,8 +116,6 @@
    "Darkseid_UMF",
    "GreenArrow_G_UMF",
    "JohnStewartwil_UMF",
-   "Lobo_UMF",
-   "MartianManhunter_UMF",
    "MvC2_Cyborg_UMF",
    "MvC_DeathstrokeEO_UMF",
    "MvC_Harley_Quinn_UMF",
@@ -126,11 +124,9 @@
    "Supergirl_UMF",
    "TheFlashnew52_UMF",
    "The_Joker_UMF",
-   "Wonder_Woman_New52_UMF",
    "bane_UMF",
    "blackadam_UMF",
-   "doomsday_UMF",
-   "superman_UMF"
+   "doomsday_UMF"
   ]
  },
  {
@@ -183,7 +179,6 @@
    "Spiderman_UMF",
    "Storm_UMF",
    "Thanos_UMF",
-   "Thor_Odinson_UMF",
    "Venom_UMF",
    "Wolverine_UMF"
   ]
@@ -285,6 +280,7 @@
    "Akio_UMF",
    "Bruno_UMF",
    "Byakuren_UMF",
+   "Cabure_UMF",
    "Daichi_UMF",
    "Garan_UMF",
    "Haruki_UMF",

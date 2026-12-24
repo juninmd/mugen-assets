@@ -2090,6 +2090,18 @@
  },
  {
   "kind": "umf",
+  "name": "Cabure_UMF",
+  "pack": "Lutadores originais do Ultimate MUGEN",
+  "author": "Ultimate MUGEN",
+  "title": "CaburÃ©",
+  "parity": null,
+  "bytes": 756909,
+  "sha256": "1d709d2bfb7ba9c4bfaa4ff31b5d16b7a960dc76d07d1a5a9983fcdca5dbfe55",
+  "zip": "umf/Cabure_UMF.zip",
+  "preview": "previews/umf/Cabure_UMF.png"
+ },
+ {
+  "kind": "umf",
   "name": "CaptainAmerica_UMF",
   "pack": "Marvel Mugenation Project 2021",
   "author": "Acey (M.U.G.E.N); UMF conversion",
@@ -2778,22 +2790,6 @@
  },
  {
   "kind": "umf",
-  "name": "Lobo_UMF",
-  "pack": "DC Comics Mugenation Project",
-  "author": "Buyog 2099 (M.U.G.E.N); UMF conversion",
-  "title": "Lobo",
-  "parity": {
-   "result": "IDENTICAL",
-   "data": "9/9",
-   "moves": "37/37"
-  },
-  "bytes": 2576394,
-  "sha256": "c7f132c1489949cb7002d41c6527966b8c1b2d296980687b800ad9ed6ac6944f",
-  "zip": "umf/Lobo_UMF.zip",
-  "preview": "previews/umf/Lobo_UMF.png"
- },
- {
-  "kind": "umf",
   "name": "Loki_UMF",
   "pack": "Marvel Mugenation Project 2021",
   "author": "KaintheSupreme, Jarrot, Skhsato123 & Arkady (M.U.G.E.N); UMF conversion",
@@ -2851,22 +2847,6 @@
   "sha256": "21d4bbfb4e758d69a46c6defd1d02ca2fc87b1afbd610220d820c82a0531609c",
   "zip": "umf/Marlow_UMF.zip",
   "preview": "previews/umf/Marlow_UMF.png"
- },
- {
-  "kind": "umf",
-  "name": "MartianManhunter_UMF",
-  "pack": "DC Comics Mugenation Project",
-  "author": "efrencortes (M.U.G.E.N); UMF conversion",
-  "title": "Martian Manhunter",
-  "parity": {
-   "result": "IDENTICAL",
-   "data": "9/9",
-   "moves": "48/48"
-  },
-  "bytes": 3559869,
-  "sha256": "ed1d064863e040245186ee9ce1fcb711b516ce759812c52b53ff8f5c10550a5f",
-  "zip": "umf/MartianManhunter_UMF.zip",
-  "preview": "previews/umf/MartianManhunter_UMF.png"
  },
  {
   "kind": "umf",
@@ -3166,22 +3146,6 @@
  },
  {
   "kind": "umf",
-  "name": "Rikard_Megumi_UMF",
-  "pack": "Rikard's Mugen Characters",
-  "author": "Rikard (M.U.G.E.N); UMF conversion",
-  "title": "Megumi",
-  "parity": {
-   "result": "IDENTICAL",
-   "data": "9/9",
-   "moves": "31/31"
-  },
-  "bytes": 2022268,
-  "sha256": "6b29c709d817515e89363b1ce95d8c68a1adf57716f33e84668fe42c75e6222f",
-  "zip": "umf/Rikard_Megumi_UMF.zip",
-  "preview": "previews/umf/Rikard_Megumi_UMF.png"
- },
- {
-  "kind": "umf",
   "name": "Rikard_Mika_UMF",
   "pack": "Rikard's Mugen Characters",
   "author": "Rikard (M.U.G.E.N); UMF conversion",
@@ -3322,22 +3286,6 @@
  },
  {
   "kind": "umf",
-  "name": "superman_UMF",
-  "pack": "DC Comics Mugenation Project",
-  "author": "Logansam (M.U.G.E.N); UMF conversion",
-  "title": "Superman",
-  "parity": {
-   "result": "IDENTICAL",
-   "data": "9/9",
-   "moves": "39/39"
-  },
-  "bytes": 5608317,
-  "sha256": "e0bf87eebcdd26d9d5a6e7ee48ca1f46b36f44d0f9422416031faa68f7eff430",
-  "zip": "umf/superman_UMF.zip",
-  "preview": "previews/umf/superman_UMF.png"
- },
- {
-  "kind": "umf",
   "name": "Suzume_UMF",
   "pack": "Lutadores originais do Ultimate MUGEN",
   "author": "Ultimate MUGEN",
@@ -3407,22 +3355,6 @@
   "sha256": "7ef3403e950a9403cad39f078bdbf9d02df907337ba3b3007b99881c00617589",
   "zip": "umf/TheFlashnew52_UMF.zip",
   "preview": "previews/umf/TheFlashnew52_UMF.png"
- },
- {
-  "kind": "umf",
-  "name": "Thor_Odinson_UMF",
-  "pack": "Marvel Mugenation Project 2021",
-  "author": "Loganir & BlackDragon (M.U.G.E.N); UMF conversion",
-  "title": "Thor",
-  "parity": {
-   "result": "IDENTICAL",
-   "data": "9/9",
-   "moves": "47/47"
-  },
-  "bytes": 7772607,
-  "sha256": "b71f1a55d98078de3d1a69e4b490561047a03e1aa7229eb8766a31a224510581",
-  "zip": "umf/Thor_Odinson_UMF.zip",
-  "preview": "previews/umf/Thor_Odinson_UMF.png"
  },
  {
   "kind": "umf",
@@ -3543,21 +3475,5 @@
   "sha256": "2063e90ab5c84ec0ddf5e34080cdf87d71f5a17779d0d1ba0f2daf8988805d4c",
   "zip": "umf/Wolverine_UMF.zip",
   "preview": "previews/umf/Wolverine_UMF.png"
- },
- {
-  "kind": "umf",
-  "name": "Wonder_Woman_New52_UMF",
-  "pack": "DC Comics Mugenation Project",
-  "author": "Loganir (M.U.G.E.N); UMF conversion",
-  "title": "Wonder Woman",
-  "parity": {
-   "result": "IDENTICAL",
-   "data": "9/9",
-   "moves": "46/46"
-  },
-  "bytes": 5830656,
-  "sha256": "dfd1c495298b3a82dd86830c6e86ae82bccca34b6e160b3b5cfc0dd7cd5c3646",
-  "zip": "umf/Wonder_Woman_New52_UMF.zip",
-  "preview": "previews/umf/Wonder_Woman_New52_UMF.png"
  }
 ]

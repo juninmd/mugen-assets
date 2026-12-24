@@ -17,12 +17,13 @@ from moves import Moves  # noqa: E402
 ROOT = os.path.dirname(HERE)
 SPECS = {os.path.basename(p)[:-5]: read_toml(p) for p in glob.glob(os.path.join(HERE, "native", "specs", "*.toml"))}
 ALREADY_NATIVE = {"BlackWidow", "Goku_SS4", "Goku_SSJ4_Vision"}
+NOT_CONVERTED = {"Lobo", "MartianManhunter", "Rikard_Megumi", "Thor_Odinson", "Wonder_Woman_New52", "superman"}
 
 
 class SpecsTest(unittest.TestCase):
-    def test_every_original_fighter_has_a_native_version(self):
+    def test_every_original_fighter_has_a_native_version_or_is_listed_as_not_converted(self):
         chars = {os.path.basename(p)[:-4] for p in glob.glob(os.path.join(ROOT, "chars", "*.zip"))}
-        self.assertEqual(chars - ALREADY_NATIVE, set(SPECS))
+        self.assertEqual(chars - ALREADY_NATIVE - NOT_CONVERTED, set(SPECS))
 
     def test_the_original_author_is_always_named(self):
         for name, spec in SPECS.items():

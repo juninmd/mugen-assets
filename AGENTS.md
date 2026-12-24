@@ -26,7 +26,7 @@ python -m unittest discover -s tools -p "test_*.py"       # CI: tests for the ch
 - `umf/` - UMF 2 fighters: `<Nome>.zip`; the `<Nome>/` source folder is optional (legacy packs keep it)
 - `previews/<chars|stages|umf>/` - one PNG per zip, same name
 - `tools/` - packer, preview generator, `.sff`/`.def` readers, checker, catalog generator and tests
-- `tools/native/` - turns every `chars/` fighter into a native one: `specs/<Nome>.toml` (story, size, strength, new moves), `moves.py` (move templates), `lexicon.toml` (words in English, Portuguese and Spanish)
+- `tools/native/` - turns a `chars/` fighter into a native one: `specs/<Nome>.toml` (story, size, strength, new moves), `moves.py` (move templates), `lexicon.toml` (words in English, Portuguese and Spanish)
 - `tools/packs.json` - pack of origin for every zip (names or fnmatch patterns); credits come from here
 - `catalog.json` - generated: one record per zip (author, pack, size, sha256, music, UMF parity)
 - `site/` - static gallery deployed to GitHub Pages by `pages.yml` from `catalog.json` and `previews/`
@@ -54,6 +54,6 @@ python -m unittest discover -s tools -p "test_*.py"       # CI: tests for the ch
 - If `umf/<Nome>/` exists, `umf/<Nome>.zip` is generated from it: edit the folder, then run `pack_umf.py`; do not edit the zip by hand.
 - `umf/<Nome>_UMF.zip` of a fighter that has a `tools/native/specs/<Nome>.toml` is generated: edit the spec and run `tools/native/build.py`, never the zip. `MUGEN2UMF` is the `mugen2umf` binary of ultimate-mugen (`cargo build --release -p mugen2umf`).
 - A native version never replaces the original: `chars/<Nome>.zip` stays untouched, and the pack carries the author's own texts in `author/` (without e-mail addresses), the credit in the JSON and the comparison with the original in `parity.md`.
-- Every new character in `chars/` needs a spec, or `test_native_specs.py` fails.
+- Every new character in `chars/` needs a spec or an entry in `NOT_CONVERTED`, or `test_native_specs.py` fails.
 - Do not commit `__pycache__/` (already in `.gitignore`).
 - Repo is about 1 GB of binary assets. Use shallow or sparse clones.
