@@ -17,6 +17,14 @@ MUGEN2UMF=<path> python tools/native/build.py [Nome ...]  # rebuild umf/<Nome>_U
 python tools/check_previews.py                            # CI gate: preview per zip, layout, .def refs, 50 MB
 python tools/catalog.py                                   # regenerate catalog.json and README galleries (--check in CI)
 python -m unittest discover -s tools -p "test_*.py"       # CI: tests for the checker and preview
+
+# Light clone (~40 MB) for gallery, tools and docs work. Checks that read the zips fail in it.
+git clone --depth 1 --filter=blob:none --no-checkout https://github.com/juninmd/mugen-assets && cd mugen-assets
+git sparse-checkout set --no-cone '/*' '!/chars/' '!/stages/' '!/umf/' && git checkout
+
+# Gallery at http://localhost:8000, assembled like pages.yml
+mkdir -p _site && cp site/index.html catalog.json tools/packs.json _site/ && cp -r previews _site/
+python -m http.server 8000 -d _site
 ```
 
 ## Structure
@@ -49,11 +57,12 @@ python -m unittest discover -s tools -p "test_*.py"       # CI: tests for the ch
 
 ## Gotchas
 
-- The 23 original Ultimate MUGEN fighters are zip only and this repo is their source of truth. ultimate-mugen builds fetch them at the commit pinned in its `fighters.lock.json`: after changing one, run `node scripts/fetch-fighters.mjs --pin <commit>` there.
+- The original Ultimate MUGEN fighters (pack "Lutadores originais do Ultimate MUGEN") are zip only and this repo is their source of truth. ultimate-mugen builds fetch them at the commit pinned in its `fighters.lock.json`: after changing one, run `node scripts/fetch-fighters.mjs --pin <commit>` there.
 - A fighter zip is complete: besides the JSON and the sprites, `sprites/voice.json` + `sprites/voice.ogg` hold its move voices and `sprites/model.json` + `sprites/model*.glb` + `sprites/model_portrait.png` make it a 3D fighter. Keep the JSON in the layout written by `scripts/umf2-migrate.mjs` in ultimate-mugen.
 - If `umf/<Nome>/` exists, `umf/<Nome>.zip` is generated from it: edit the folder, then run `pack_umf.py`; do not edit the zip by hand.
 - `umf/<Nome>_UMF.zip` of a fighter that has a `tools/native/specs/<Nome>.toml` is generated: edit the spec and run `tools/native/build.py`, never the zip. `MUGEN2UMF` is the `mugen2umf` binary of ultimate-mugen (`cargo build --release -p mugen2umf`).
 - A native version never replaces the original: `chars/<Nome>.zip` stays untouched, and the pack carries the author's own texts in `author/` (without e-mail addresses), the credit in the JSON and the comparison with the original in `parity.md`.
 - Every new character in `chars/` needs a spec or an entry in `NOT_CONVERTED`, or `test_native_specs.py` fails.
 - Do not commit `__pycache__/` (already in `.gitignore`).
-- Repo is about 1 GB of binary assets. Use shallow or sparse clones.
+- The zips add up to more than 2 GB. Use the light clone above unless the task needs them.
+- The gallery (`site/index.html`) is one file with no build step or dependency; keep it that way.

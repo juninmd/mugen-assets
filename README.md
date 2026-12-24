@@ -2,12 +2,35 @@
 
 Personagens, stages e lutadores UMF empacotados em `.zip` para o [ultimate-mugen](https://github.com/juninmd/ultimate-mugen). Conteúdo apenas: ferramentas Python geram prévias, catálogo e a galeria estática.
 
+**[Abrir a galeria](https://juninmd.github.io/mugen-assets/)**: busca, filtros por tipo e por pack, créditos e download de cada zip.
+
+[![Galeria filtrada pelos lutadores do Ultimate MUGEN](docs/screenshots/gallery.png)](https://juninmd.github.io/mugen-assets/)
+
+## Baixar
+
+Um pacote só, sem clonar (troque a pasta e o nome; a lista está no [`catalog.json`](catalog.json)):
+
+```bash
+curl -LO https://github.com/juninmd/mugen-assets/raw/main/umf/Cabure_UMF.zip
+```
+
+O repositório inteiro passa de 2 GB. Para mexer só na galeria, nas ferramentas ou na documentação, este clone baixa cerca de 40 MB:
+
+```bash
+git clone --depth 1 --filter=blob:none --no-checkout https://github.com/juninmd/mugen-assets
+cd mugen-assets
+git sparse-checkout set --no-cone '/*' '!/chars/' '!/stages/' '!/umf/'
+git checkout
+```
+
+Nesse clone leve, `catalog.py --check`, `check_previews.py` e o teste das fichas nativas falham, porque precisam dos zips.
+
 ## Layout
 
 - `chars/<Nome>.zip` — `<Nome>/<Nome>.def` e os arquivos do personagem.
 - `stages/<Nome>.zip` — caminhos relativos à raiz do MUGEN: `stages/*.def`, `stages/*.sff` e `sound/*` (música, quando existe).
 - `umf/<Nome>.zip` — lutador `umf/2` do ultimate-mugen: `<id>.json` e `sprites/` (`01_idle.png` ou `meta.json` + imagens). A pasta `umf/<Nome>/` é opcional; quando existe, o zip é gerado a partir dela por `python tools/pack_umf.py <Nome>` e o CI confere que os dois batem.
-- Os 22 lutadores originais do Ultimate MUGEN (pack "Lutadores originais do Ultimate MUGEN" em `tools/packs.json`) moram aqui em `umf/`. O build do jogo baixa esses zips no commit fixado em `fighters.lock.json` do ultimate-mugen; quem quer só personagens M.U.G.E.N compila sem eles.
+- Os lutadores originais do Ultimate MUGEN (pack "Lutadores originais do Ultimate MUGEN" em `tools/packs.json`) moram aqui em `umf/`. O build do jogo baixa esses zips no commit fixado em `fighters.lock.json` do ultimate-mugen; quem quer só personagens M.U.G.E.N compila sem eles.
 - `umf/<Nome>_UMF.zip` com ficha em `tools/native/specs/` é a versão nativa do personagem de mesmo nome em `chars/`: golpes originais iguais aos do autor, tamanho acertado entre os lutadores, perfil em três idiomas e cinco habilidades novas tiradas da história dele, feitas com os próprios quadros do personagem. O original continua em `chars/`, e os créditos e textos do autor vão dentro do pacote.
 - `previews/<chars|stages|umf>/<Nome>.png` — uma prévia por zip, mesmo nome.
 - `tools/` — gerador de prévias, empacotador UMF, leitor de `.sff`/`.def`, verificador, gerador do catálogo e testes.
@@ -31,6 +54,13 @@ python tools/check_previews.py                                    # confere zips
 python tools/catalog.py                                           # regenera catalog.json e as galerias abaixo
 python tools/catalog.py --check                                   # CI: falha se algo estiver desatualizado
 python -m unittest discover -s tools -p "test_*.py"               # testes das ferramentas
+```
+
+Para ver a galeria no computador, monte a pasta como o `pages.yml` faz e abra http://localhost:8000:
+
+```bash
+mkdir -p _site && cp site/index.html catalog.json tools/packs.json _site/ && cp -r previews _site/
+python -m http.server 8000 -d _site
 ```
 
 O gerador de prévias lê `.sff` (v1 e v2): personagem mostra retrato `(9000,1)` e pose parada `(0,0)`; stage monta as camadas do `[BGdef]`.
