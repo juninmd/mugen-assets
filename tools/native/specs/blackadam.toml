@@ -1,0 +1,31 @@
+name = "Black Adam"
+series = "DC Comics"
+nation = "kahndaq"
+team = "own_empire"
+style = "flying"
+align = "anti-hero"
+tags = ["power", "zoner", "aerial"]
+title = ["Champion of Kahndaq", "O Campeão de Kahndaq", "El Campeón de Kahndaq"]
+bio = [
+  "Teth-Adam, slave made champion five thousand years ago. He rules Kahndaq with old laws and older gods, and calls mercy a modern weakness.",
+  "Teth-Adam, escravo feito campeão há cinco mil anos. Governa Kahndaq com leis antigas e deuses mais antigos, e chama piedade de fraqueza moderna.",
+  "Teth-Adam, esclavo convertido en campeón hace cinco mil años. Gobierna Kahndaq con leyes antiguas y dioses más antiguos, y llama debilidad a la piedad.",
+]
+quotes = ["I bow before no one.", "Your gods are younger than me.", "Kahndaq endures."]
+element = "lightning"
+weak = "earth"
+color = "#ffd84a"
+accent = "#ffffff"
+emblem = "eclipse"
+form = "Wrath of Kahndaq"
+passive = "wall"
+height = 126
+scale = 1.05
+attack = 1.6
+specials = [
+  { do = "bolt", name = "Lightning of Aton", pose = 1001, size = 18 },
+  { do = "rush", name = "Swiftness of Heru", pose = [200, 1010, 240], speed = 7.5 },
+  { do = "counter", name = "Stamina of Shu", pose = 1002, stance = 0 },
+]
+super = { do = "shot", name = "Power of the Pantheon", pose = 1117, n = 1, size = 36, speed = 7, shape = "orb" }
+ultimate = { do = "bolt", name = "Fury of Six Gods", pose = 1123, n = 6, size = 30 }

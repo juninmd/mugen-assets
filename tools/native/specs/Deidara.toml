@@ -1,0 +1,31 @@
+name = "Deidara"
+series = "Naruto"
+nation = "stone"
+team = "akatsuki"
+style = "ninjutsu"
+align = "villain"
+tags = ["zoner", "trapper", "aerial"]
+title = ["Art Is an Explosion", "Arte É Explosão", "El Arte Es una Explosión"]
+bio = [
+  "A rogue from the Hidden Stone who molds explosive clay with the mouths in his hands. For him beauty lasts one instant, and it is loud.",
+  "Renegado da Vila da Pedra que molda argila explosiva com as bocas das mãos. Para ele a beleza dura um instante, e faz barulho.",
+  "Renegado de la Aldea de la Roca que moldea arcilla explosiva con las bocas de sus manos. Para él la belleza dura un instante, y hace ruido.",
+]
+quotes = ["My art will take your breath away, hm.", "Art is a blast!", "Now that was a masterpiece, hm."]
+element = "fire"
+weak = "lightning"
+color = "#ffd86a"
+accent = "#ff5a2a"
+emblem = "lotus"
+form = "C2 Dragon"
+passive = "energy"
+height = 103
+scale = 1.65
+attack = 2.5
+specials = [
+  { do = "shot", name = "Clay Sparrow", pose = 310, body = 225, speed = 5.5, rise = -0.4 },
+  { do = "pillar", name = "C1 Land Mine", pose = 1000, size = 24 },
+  { do = "rain", name = "C1 Spider Drop", pose = 1200, n = 3, size = 14 },
+]
+super = { do = "rain", name = "C2 Carpet Bombing", pose = 1400, n = 8, shape = "impact", size = 18 }
+ultimate = { do = "nova", name = "C0 Ultimate Art", pose = 1100, size = 84 }

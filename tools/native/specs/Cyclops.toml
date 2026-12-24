@@ -1,0 +1,31 @@
+name = "Cyclops"
+series = "Marvel Comics"
+nation = "us"
+team = "x_men"
+style = "optic"
+align = "hero"
+tags = ["zoner", "beam", "tactician"]
+title = ["Field Commander", "Comandante de Campo", "Comandante de Campo"]
+bio = [
+  "Scott Summers sees the battlefield as geometry. One red beam, a dozen surfaces and a team that trusts his word: that is all he needs.",
+  "Scott Summers vê o campo de batalha como geometria. Um raio vermelho, uma dúzia de superfícies e um time que confia nele: basta.",
+  "Scott Summers ve el campo de batalla como geometría. Un rayo rojo, una docena de superficies y un equipo que confía en él: le basta.",
+]
+quotes = ["To me, my X-Men!", "Calculated.", "Objective secured."]
+element = "fire"
+weak = "water"
+color = "#ff3a3a"
+accent = "#4a7aff"
+emblem = "star"
+form = "Visor Off"
+passive = "energy"
+height = 114
+scale = 1.129
+attack = 1.75
+specials = [
+  { do = "shot", name = "Rapid Optics", pose = 1000, n = 3, shape = "bolt", size = 9, speed = 8 },
+  { do = "rise", name = "Optic Uppercut", pose = 1100 },
+  { do = "rush", name = "Tactical Strike", pose = [1200, 220], speed = 5.5 },
+]
+super = { do = "beam", name = "Mega Optic Sweep", pose = 3000, size = 17, damage = 370 }
+ultimate = { do = "beam", name = "Unrestrained Gaze", pose = 3400, size = 20, damage = 520 }

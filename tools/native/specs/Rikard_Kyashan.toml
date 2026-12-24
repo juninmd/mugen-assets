@@ -1,0 +1,31 @@
+name = "Casshan"
+series = "Tatsunoko"
+nation = "jp"
+team = "none"
+style = "tech"
+align = "hero"
+tags = ["rushdown", "combo", "armor"]
+title = ["The Neo-Human", "O Neo-Humano", "El Neohumano"]
+bio = [
+  "Tetsuya Azuma gave up his human body to fight the androids his father created. If he does not do it, who will?",
+  "Tetsuya Azuma abriu mão do corpo humano para enfrentar os androides criados por seu pai. Se ele não fizer, quem fará?",
+  "Tetsuya Azuma renunció a su cuerpo humano para enfrentar a los androides creados por su padre. Si él no lo hace, ¿quién lo hará?",
+]
+quotes = ["If Casshan won't do it, who will?", "Machines don't scare me.", "The sun is up. So am I."]
+element = "fire"
+weak = "water"
+color = "#ff7a3a"
+accent = "#ffffff"
+emblem = "reactor"
+form = "Flender's Bond"
+passive = "energy"
+height = 112
+scale = 1.12
+attack = 1.92
+specials = [
+  { do = "rush", name = "Electro Fist", pose = [200, 210, 1010], speed = 6, element = "lightning", color = "#8ad8ff" },
+  { do = "rise", name = "Flying Drill", pose = 1050, speed = 9 },
+  { do = "wave", name = "Flame Uplift", pose = 1000, size = 38 },
+]
+super = { do = "beam", name = "Destruct Ray", pose = 1000, size = 16 }
+ultimate = { do = "rush", name = "Flender Combination", pose = [200, 205, 210, 1010, 1021, 1030, 1050, 1100], speed = 6.5 }

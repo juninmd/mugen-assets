@@ -1,0 +1,31 @@
+name = "Thor"
+series = "Marvel Comics"
+nation = "asgard"
+team = "avengers"
+style = "hammer"
+align = "hero"
+tags = ["power", "balanced", "zoner"]
+title = ["God of Thunder", "Deus do Trovão", "Dios del Trueno"]
+bio = [
+  "Son of Odin, prince of Asgard and defender of Midgard. Mjolnir only answers to the worthy, and he spends every day trying to stay so.",
+  "Filho de Odin, príncipe de Asgard e defensor de Midgard. O Mjolnir só responde aos dignos, e ele passa cada dia tentando continuar digno.",
+  "Hijo de Odín, príncipe de Asgard y defensor de Midgard. Mjolnir solo responde a los dignos, y él pasa cada día intentando seguir siéndolo.",
+]
+quotes = ["For Asgard!", "I would have words with thee.", "Another! *smash*"]
+element = "lightning"
+weak = "ice"
+color = "#6ac8ff"
+accent = "#ff4a4a"
+emblem = "helm"
+form = "Odinforce"
+passive = "rage"
+height = 128
+scale = 0.97
+attack = 0.8
+specials = [
+  { do = "bolt", name = "Summon the Storm", pose = 190, size = 20 },
+  { do = "rush", name = "Uru Swing", pose = [200, 230, 240], speed = 5.5 },
+  { do = "wave", name = "Midgard Tremor", pose = 1300, size = 44 },
+]
+super = { do = "shot", name = "Mjolnir's Return", pose = 1000, body = 1002, n = 1, speed = 8 }
+ultimate = { do = "bolt", name = "Twilight of Asgard", pose = 190, n = 7, size = 30 }

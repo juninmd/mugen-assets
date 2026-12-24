@@ -1,0 +1,31 @@
+name = "Piccolo"
+series = "Dragon Ball Z"
+nation = "namek"
+team = "z_fighters"
+style = "ki"
+align = "anti-hero"
+tags = ["zoner", "tactician", "ki"]
+title = ["The Namekian Warrior", "O Guerreiro Namekuseijin", "El Guerrero Namekiano"]
+bio = [
+  "Reborn to conquer the Earth, he ended up raising the son of his worst enemy. The best teacher in the universe and the worst driver.",
+  "Renascido para conquistar a Terra, acabou criando o filho do pior inimigo. O melhor professor do universo e o pior motorista.",
+  "Renacido para conquistar la Tierra, acabó criando al hijo de su peor enemigo. El mejor maestro del universo y el peor conductor.",
+]
+quotes = ["Don't make me take off the cape.", "Dodge!", "Class is over, kid."]
+element = "light"
+weak = "fire"
+color = "#ffe04a"
+accent = "#a86aff"
+emblem = "seal"
+form = "Kami Fusion"
+passive = "regen"
+height = 81
+scale = 1.85
+attack = 2
+specials = [
+  { do = "shot", name = "Light Grenade", pose = 1000, size = 18, speed = 6, rise = -0.5 },
+  { do = "rush", name = "Demon Hand", pose = [300, 200, 210], speed = 6 },
+  { do = "heal", name = "Namekian Regrowth", pose = 1100, amount = 160 },
+]
+super = { do = "beam", name = "Special Beam Cannon Zero", pose = 1300, size = 14, color = "#ffd23a" }
+ultimate = { do = "rain", name = "Hellzone Grenade", pose = 1500, n = 12, size = 18 }

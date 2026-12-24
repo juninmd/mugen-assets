@@ -1,0 +1,31 @@
+name = "Tobirama Senju"
+series = "Naruto"
+nation = "leaf"
+team = "konoha"
+style = "ninjutsu"
+align = "hero"
+tags = ["trapper", "teleport", "balanced"]
+title = ["Second Hokage", "Segundo Hokage", "Segundo Hokage"]
+bio = [
+  "Hashirama's strict brother, inventor of half the forbidden scroll. He made water where there was none and rules where there was chaos.",
+  "O irmão rígido de Hashirama, inventor de metade do pergaminho proibido. Fez água onde não havia e regras onde havia caos.",
+  "El estricto hermano de Hashirama, inventor de medio pergamino prohibido. Creó agua donde no la había y reglas donde había caos.",
+]
+quotes = ["You are too slow, Uchiha.", "Brother is too soft on you.", "Efficient."]
+element = "water"
+weak = "lightning"
+color = "#4ac8ff"
+accent = "#ffffff"
+emblem = "cyclone"
+form = "Edo Tensei"
+passive = "focus"
+height = 112
+scale = 1.65
+attack = 2.5
+specials = [
+  { do = "blink", name = "Flying Thunder Slash", pose = 210 },
+  { do = "wave", name = "Water Shockwave", pose = 230, size = 42 },
+  { do = "shot", name = "Water Severing Wave", pose = 310, shape = "crescent", size = 20, speed = 8 },
+]
+super = { do = "pillar", name = "Water Dragon Jutsu", pose = 1100, n = 5, size = 28 }
+ultimate = { do = "wave", name = "Great Waterfall", pose = 1200, n = 4, size = 60 }

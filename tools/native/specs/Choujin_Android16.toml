@@ -1,0 +1,30 @@
+name = "Android 16"
+series = "Dragon Ball Z"
+nation = "lab"
+team = "red_ribbon"
+style = "tech"
+align = "hero"
+tags = ["grappler", "power", "android"]
+title = ["The Gentle Giant", "O Gigante Gentil", "El Gigante Gentil"]
+bio = [
+  "Red Ribbon android made to kill Goku who fell in love with birds and forests instead. He only fights to protect the life around him.",
+  "Androide da Red Ribbon feito para matar Goku que se apaixonou por pássaros e florestas. Só luta para proteger a vida à sua volta.",
+  "Androide de la Red Ribbon hecho para matar a Goku que se enamoró de los pájaros y los bosques. Solo lucha para proteger la vida.",
+]
+quotes = ["I do not wish to hurt you.", "Please stop.", "The birds are singing again."]
+element = "earth"
+weak = "lightning"
+color = "#ff5a3a"
+accent = "#6ad04a"
+emblem = "reactor"
+form = "Hell's Flash"
+passive = "wall"
+height = 138
+scale = 1.087
+specials = [
+  { do = "shot", name = "Rocket Punch Mk II", pose = 2000, size = 22, speed = 7.5, shape = "impact" },
+  { do = "throw", name = "Giant's Grip", pose = 700, toss = 2100 },
+  { do = "wave", name = "Earth Tremor", pose = 900, size = 42 },
+]
+super = { do = "beam", name = "Hell's Flash Zero", pose = 3000, size = 17, element = "light", color = "#ffe08a" }
+ultimate = { do = "pillar", name = "Volcanic Hell's Flash", pose = 3200, n = 5, size = 32 }

@@ -1,0 +1,31 @@
+name = "Goku Super Saiyan 3"
+series = "Dragon Ball Z"
+nation = "saiyan"
+team = "z_fighters"
+style = "ki"
+align = "hero"
+tags = ["power", "ki", "beam"]
+title = ["To Even Further Beyond", "Ainda Mais Além", "Aún Más Allá"]
+bio = [
+  "\"And this... is to go even further beyond!\" The scream shook the whole planet. A form that burns its own user, kept for the worst of enemies.",
+  "\"E isto... é ir ainda mais além!\" O grito sacudiu o planeta inteiro. Forma que consome o próprio usuário, guardada para o pior inimigo.",
+  "\"¡Y esto... es ir aún más allá!\" El grito sacudió todo el planeta. Una forma que consume a su usuario, guardada para el peor enemigo.",
+]
+quotes = ["And this is to go even further beyond!", "I can't hold this form for long!", "Sorry I kept you waiting."]
+element = "light"
+weak = "earth"
+color = "#ffc82a"
+accent = "#ff7a2a"
+emblem = "dragon"
+form = "Max Power"
+passive = "fury"
+height = 85
+scale = 1.85
+attack = 2
+specials = [
+  { do = "rush", name = "Dragon Hammer", pose = [210, 310, 200], speed = 7 },
+  { do = "nova", name = "Planet-Shaking Scream", pose = 1000, size = 46 },
+  { do = "rise", name = "True Dragon Upper", pose = 210 },
+]
+super = { do = "beam", name = "Kamehameha x10", pose = 1400, size = 20, color = "#8ad8ff" }
+ultimate = { do = "rush", name = "Dragon Fist Explosion", pose = [200, 210, 300, 310, 1500, 1200], speed = 8 }

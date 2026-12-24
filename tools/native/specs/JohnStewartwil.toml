@@ -1,0 +1,30 @@
+name = "Green Lantern John Stewart"
+series = "DC Comics"
+nation = "us"
+team = "lanterns"
+style = "ring"
+align = "hero"
+tags = ["zoner", "trapper", "balanced"]
+title = ["Architect of Will", "O Arquiteto da Vontade", "El Arquitecto de la Voluntad"]
+bio = [
+  "Marine, architect and Green Lantern of Sector 2814. His constructs have bolts, beams and blueprints, because he builds them from the inside out.",
+  "Fuzileiro, arquiteto e Lanterna Verde do Setor 2814. Seus construtos têm parafusos, vigas e plantas, pois os monta de dentro para fora.",
+  "Marine, arquitecto y Linterna Verde del Sector 2814. Sus construcciones tienen tornillos, vigas y planos, porque las arma de dentro hacia fuera.",
+]
+quotes = ["In brightest day, in blackest night.", "Solid work beats flashy work.", "Sector secured."]
+element = "light"
+weak = "fire"
+color = "#4aff6a"
+accent = "#ffffff"
+emblem = "seal"
+form = "White Lantern"
+passive = "focus"
+height = 120
+scale = 0.916
+specials = [
+  { do = "shot", name = "Sniper Construct", pose = 1000, shape = "bolt", size = 12, speed = 10 },
+  { do = "wave", name = "Emerald Bulldozer", pose = 1200, size = 46 },
+  { do = "counter", name = "Fortress Wall", pose = 220, stance = 1600 },
+]
+super = { do = "rain", name = "Orbital Battery", pose = 3000, n = 8, size = 18 }
+ultimate = { do = "beam", name = "Blackest Night Breaker", pose = 3400, size = 20 }

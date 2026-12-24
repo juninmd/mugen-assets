@@ -1,0 +1,30 @@
+name = "Loki"
+series = "Marvel Comics"
+nation = "asgard"
+team = "asgard"
+style = "magic"
+align = "villain"
+tags = ["illusion", "trapper", "mixup"]
+title = ["God of Mischief", "Deus da Trapaça", "Dios del Engaño"]
+bio = [
+  "Son of a frost giant raised as a prince of Asgard. He learned early that a good lie travels farther than Mjolnir, and hits harder.",
+  "Filho de um gigante de gelo criado como príncipe de Asgard. Aprendeu cedo que uma boa mentira voa mais longe que o Mjolnir, e bate mais forte.",
+  "Hijo de un gigante de hielo criado como príncipe de Asgard. Aprendió pronto que una buena mentira vuela más lejos que Mjolnir, y pega más fuerte.",
+]
+quotes = ["I am burdened with glorious purpose.", "Are you sure that was me?", "Kneel. It suits you."]
+element = "ice"
+weak = "fire"
+color = "#4aff9a"
+accent = "#ffd23a"
+emblem = "helm"
+form = "Frost Giant Heir"
+passive = "focus"
+height = 122
+scale = 0.836
+specials = [
+  { do = "blink", name = "False Loki", pose = 1010 },
+  { do = "wave", name = "Jotunheim Frost", pose = 1000, size = 40 },
+  { do = "counter", name = "Trickster's Smile", pose = 1200, stance = 0 },
+]
+super = { do = "pillar", name = "Fimbulwinter", pose = 3100, n = 5, size = 26 }
+ultimate = { do = "clones", name = "Legion of Lies", pose = 3200, body = 20, n = 6 }

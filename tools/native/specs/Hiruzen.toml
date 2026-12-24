@@ -1,0 +1,31 @@
+name = "Hiruzen Sarutobi"
+series = "Naruto"
+nation = "leaf"
+team = "konoha"
+style = "ninjutsu"
+align = "hero"
+tags = ["balanced", "trapper", "zoner"]
+title = ["The Professor", "O Professor", "El Profesor"]
+bio = [
+  "Third Hokage, master of every jutsu in the Leaf. He carries the Monkey King as a staff and the Will of Fire as a promise to the young.",
+  "Terceiro Hokage, mestre de todo jutsu da Folha. Carrega o Rei Macaco como bastão e a Vontade do Fogo como promessa aos jovens.",
+  "Tercer Hokage, maestro de todos los jutsus de la Hoja. Lleva al Rey Mono como bastón y la Voluntad de Fuego como promesa a los jóvenes.",
+]
+quotes = ["Where the leaves dance, fire burns.", "Listen well, young one.", "The Will of Fire lives on."]
+element = "fire"
+weak = "water"
+color = "#ff8a2a"
+accent = "#c8a06a"
+emblem = "ape"
+form = "Monkey King Enma"
+passive = "focus"
+height = 92
+scale = 1.65
+attack = 2.5
+specials = [
+  { do = "wave", name = "Dragon Flame Trail", pose = 1100, size = 38 },
+  { do = "shot", name = "Shuriken Shadow Clone", pose = 1200, body = 1250, n = 5, fan = 1, speed = 7 },
+  { do = "pillar", name = "Mud Wall Rise", pose = 400, size = 26, element = "earth", color = "#b08a5a" },
+]
+super = { do = "rush", name = "Enma Staff Combo", pose = [200, 300, 310, 320, 210], speed = 5 }
+ultimate = { do = "rain", name = "Five Element Barrage", pose = 1400, n = 10, size = 20 }

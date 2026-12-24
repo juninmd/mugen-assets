@@ -1,0 +1,32 @@
+name = "Future Trunks"
+series = "Dragon Ball Z"
+nation = "earthling"
+team = "z_fighters"
+style = "ki_sword"
+align = "hero"
+tags = ["sword", "balanced", "ki"]
+title = ["Warrior from the Future", "O Guerreiro do Futuro", "El Guerrero del Futuro"]
+bio = [
+  "Son of Vegeta and Bulma, raised in a world the androids destroyed. He crossed time with a sword and a warning to give everyone another chance.",
+  "Filho de Vegeta e Bulma, criado num mundo destruído pelos androides. Cruzou o tempo com uma espada e um aviso para dar outra chance a todos.",
+  "Hijo de Vegeta y Bulma, criado en un mundo destruido por los androides. Cruzó el tiempo con una espada y un aviso para dar otra oportunidad a todos.",
+]
+quotes = ["I came back to change this.", "Not in this timeline.", "The future is safe today."]
+element = "light"
+blade = true
+weak = "earth"
+color = "#8ac8ff"
+accent = "#c08aff"
+emblem = "hourglass"
+form = "Super Saiyan"
+passive = "limitless"
+height = 96
+scale = 1.85
+attack = 2
+specials = [
+  { do = "shot", name = "Burning Slash", pose = 1000, shape = "crescent", size = 22, element = "fire", color = "#ffd23a" },
+  { do = "rush", name = "Shining Sword", pose = [610, 200, 210], speed = 6 },
+  { do = "rise", name = "Hope Splitter", pose = 210 },
+]
+super = { do = "rush", name = "Heat Dome Rush", pose = [200, 210, 610, 200, 610], speed = 6 }
+ultimate = { do = "beam", name = "Final Hope Slash", pose = 1400, size = 18 }

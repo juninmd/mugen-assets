@@ -1,0 +1,31 @@
+name = "The Joker"
+series = "DC Comics"
+nation = "us"
+team = "gotham"
+style = "tricks"
+align = "villain"
+tags = ["mixup", "trapper", "zoner"]
+title = ["The Clown Prince of Crime", "O Príncipe Palhaço do Crime", "El Príncipe Payaso del Crimen"]
+bio = [
+  "No name, no past, no reason. He only wants the Bat to laugh once, and will burn all of Gotham to set up the joke.",
+  "Sem nome, sem passado, sem motivo. Só quer que o Morcego ria uma vez, e queimará Gotham inteira para montar a piada.",
+  "Sin nombre, sin pasado, sin motivo. Solo quiere que el Murciélago ría una vez, y quemará Gotham entera para preparar el chiste.",
+]
+quotes = ["Why so serious?", "Wait, wait, here comes the punchline!", "Ha ha ha! You were a lovely audience!"]
+element = "fire"
+weak = "ice"
+color = "#b06aff"
+accent = "#6aff5a"
+emblem = "pinwheel"
+form = "One Bad Day"
+passive = "showtime"
+height = 115
+scale = 1.065
+attack = 1.6
+specials = [
+  { do = "shot", name = "Razor Cards", pose = 200, n = 4, shape = "bolt", size = 8, speed = 8, fan = 1.1, color = "#e8e8ff" },
+  { do = "shot", name = "Laughing Gas", pose = 2201, rise = -2.8, drop = 0.18, shape = "orb", size = 18, color = "#6aff5a", speed = 4.5 },
+  { do = "rush", name = "Joy Buzzer", pose = [210, 410], speed = 5, element = "lightning", color = "#ffe04a" },
+]
+super = { do = "shot", name = "Bang! Flag Finale", pose = 220, n = 1, shape = "impact", size = 34, speed = 7 }
+ultimate = { do = "rain", name = "The Killing Joke", pose = 4049, n = 12, shape = "impact", size = 18, color = "#6aff5a" }

@@ -1,0 +1,31 @@
+name = "Cyborg"
+series = "DC Comics"
+nation = "us"
+team = "justice_league"
+style = "tech"
+align = "hero"
+tags = ["zoner", "armor", "balanced"]
+title = ["Half Man, All Hero", "Metade Homem, Todo Herói", "Mitad Hombre, Todo Héroe"]
+bio = [
+  "Victor Stone, football star rebuilt with alien metal after the accident that took his mother. He argues with computers and usually wins.",
+  "Victor Stone, astro do futebol americano refeito com metal alienígena após o acidente que levou sua mãe. Discute com computadores e costuma ganhar.",
+  "Victor Stone, estrella del fútbol americano reconstruida con metal alienígena tras el accidente que se llevó a su madre. Discute con computadoras y suele ganar.",
+]
+quotes = ["Booyah!", "Systems at a hundred and ten percent.", "Upload that to the highlight reel."]
+element = "lightning"
+weak = "water"
+color = "#4ac8ff"
+accent = "#ff4a4a"
+emblem = "reactor"
+form = "Mother Box"
+passive = "energy"
+height = 122
+scale = 1.129
+attack = 1.32
+specials = [
+  { do = "shot", name = "White Noise Pulse", pose = 220, n = 2, size = 16, speed = 6.5 },
+  { do = "rush", name = "Hydraulic Charge", pose = [1000, 240], speed = 6.5 },
+  { do = "bolt", name = "Satellite Ping", pose = 1300, size = 16 },
+]
+super = { do = "beam", name = "Sonic Disruptor", pose = 3000, size = 18 }
+ultimate = { do = "rain", name = "Boom Tube Barrage", pose = 3100, n = 10, size = 20 }

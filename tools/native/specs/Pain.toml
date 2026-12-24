@@ -1,0 +1,32 @@
+name = "Pain"
+series = "Naruto"
+nation = "rain"
+team = "akatsuki"
+style = "ninjutsu"
+align = "villain"
+tags = ["power", "zoner", "trapper"]
+title = ["God of the Hidden Rain", "O Deus da Vila da Chuva", "El Dios de la Lluvia Oculta"]
+bio = [
+  "Nagato lost his parents, his dog and his best friend to other people's wars. He decided the world would share his pain until it learned peace.",
+  "Nagato perdeu os pais, o cachorro e o melhor amigo nas guerras dos outros. Decidiu que o mundo dividiria sua dor até aprender a paz.",
+  "Nagato perdió a sus padres, a su perro y a su mejor amigo en guerras ajenas. Decidió que el mundo compartiría su dolor hasta aprender la paz.",
+]
+quotes = ["Do you know pain?", "Know true pain.", "The world shall know peace."]
+element = "earth"
+fx = "dark"
+weak = "lightning"
+color = "#ff8a3a"
+accent = "#c8c8c8"
+emblem = "seal"
+form = "Six Paths of Pain"
+passive = "energy"
+height = 104
+scale = 1.65
+attack = 2.5
+specials = [
+  { do = "nova", name = "Almighty Repulse", pose = 1000, size = 48 },
+  { do = "shot", name = "Chakra Rods", pose = 400, n = 3, shape = "bolt", size = 9, speed = 8, fan = 1 },
+  { do = "throw", name = "Universal Pull", pose = 300, toss = 200, speed = 6 },
+]
+super = { do = "pillar", name = "Asura Missiles", pose = 1400, n = 5, size = 24, element = "fire", color = "#ff7a2a" }
+ultimate = { do = "rain", name = "Planetary Devastation", pose = 1600, n = 6, size = 40, color = "#b08a6a" }

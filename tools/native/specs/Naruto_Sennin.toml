@@ -1,0 +1,31 @@
+name = "Naruto Sage Mode"
+series = "Naruto"
+nation = "leaf"
+team = "konoha"
+style = "ninjutsu"
+align = "hero"
+tags = ["balanced", "clones", "power"]
+title = ["Sage of Mount Myoboku", "Sábio do Monte Myoboku", "Sabio del Monte Myoboku"]
+bio = [
+  "Trained by the toads after losing his master, he came back to a village in ruins and stopped the one who destroyed it with words, not hate.",
+  "Treinado pelos sapos após perder o mestre, voltou a uma vila em ruínas e parou quem a destruiu com palavras, não com ódio.",
+  "Entrenado por los sapos tras perder a su maestro, volvió a una aldea en ruinas y detuvo a quien la destruyó con palabras, no con odio.",
+]
+quotes = ["I'm right here, believe it!", "I can feel your chakra.", "I'll break this cycle of hate."]
+element = "wind"
+weak = "fire"
+color = "#ff9a2a"
+accent = "#ffe04a"
+emblem = "cyclone"
+form = "Six Paths"
+passive = "limitless"
+height = 88
+scale = 1.65
+attack = 2.5
+specials = [
+  { do = "rush", name = "Frog Kata", pose = [11200, 11300, 11410], speed = 6 },
+  { do = "heal", name = "Gather Nature Energy", pose = 3200, amount = 150 },
+  { do = "shot", name = "Rasen Shuriken Toss", pose = 3002, shape = "ring", size = 17, speed = 7, color = "#a8e0ff" },
+]
+super = { do = "clones", name = "Sage Clone Charge", pose = 3000, body = 100, n = 5, speed = 7 }
+ultimate = { do = "nova", name = "Planetary Rasengan", pose = 3500, size = 84, color = "#8ad8ff" }

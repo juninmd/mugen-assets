@@ -1,0 +1,31 @@
+name = "Mika"
+series = "Rikard"
+nation = "jp"
+team = "none"
+style = "street"
+align = "neutral"
+tags = ["rushdown", "aerial", "combo"]
+title = ["The Flame Dancer", "A Dançarina das Chamas", "La Bailarina de las Llamas"]
+bio = [
+  "A dancer who set fire to her own stage and found she liked the heat. She fights to the beat, and the beat keeps getting faster.",
+  "Dançarina que pôs fogo no próprio palco e descobriu que gostava do calor. Luta no ritmo, e o ritmo só acelera.",
+  "Una bailarina que prendió fuego a su propio escenario y descubrió que le gustaba el calor. Lucha al ritmo, y el ritmo solo acelera.",
+]
+quotes = ["Feel the beat?", "Too slow for this song!", "Encore!"]
+feminine = true
+element = "fire"
+weak = "water"
+color = "#ff5a5a"
+accent = "#ffd23a"
+emblem = "lotus"
+form = "Afterburn"
+passive = "rage"
+height = 106
+scale = 1
+specials = [
+  { do = "rush", name = "Burning Steps", pose = [1200, 1210, 230], speed = 5.5 },
+  { do = "blink", name = "Heat Haze", pose = 1000 },
+  { do = "wave", name = "Stage Fire", pose = 1011, size = 38 },
+]
+super = { do = "rush", name = "Inferno Tango", pose = [200, 210, 1200, 1210, 1102], speed = 5.5 }
+ultimate = { do = "pillar", name = "Encore in Flames", pose = 3100, n = 6, size = 30 }

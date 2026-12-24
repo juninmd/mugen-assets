@@ -1,0 +1,32 @@
+name = "Marrow"
+series = "Marvel Comics"
+nation = "us"
+team = "x_men"
+style = "bone"
+align = "anti-hero"
+tags = ["rushdown", "mixup", "combo"]
+title = ["Morlock Survivor", "Sobrevivente Morlock", "Superviviente Morlock"]
+bio = [
+  "Sarah grew up among the Morlocks under New York. Her bones never stop growing, so she tears them out and fights with them.",
+  "Sarah cresceu entre os Morlocks, sob Nova York. Seus ossos nunca param de crescer, então ela os arranca e luta com eles.",
+  "Sarah creció entre los Morlocks, bajo Nueva York. Sus huesos nunca dejan de crecer, así que se los arranca y lucha con ellos.",
+]
+quotes = ["Bones to pick with you.", "Pretty people break easy.", "The tunnels taught me that."]
+feminine = true
+element = "earth"
+blade = true
+weak = "lightning"
+color = "#f0e0c0"
+accent = "#ff6ab0"
+emblem = "thousand_blades"
+form = "Morlock Fury"
+passive = "regen"
+height = 106
+scale = 1.178
+specials = [
+  { do = "shot", name = "Bone Fan", pose = 1000, n = 3, shape = "crescent", size = 11, fan = 1.6 },
+  { do = "pillar", name = "Spine Garden", pose = 1050, size = 20, color = "#f0e0c0" },
+  { do = "rush", name = "Tunnel Ambush", pose = [1151, 200, 240], speed = 6 },
+]
+super = { do = "rush", name = "Osteo Frenzy", pose = [200, 1050, 230, 1202, 1151], speed = 5.5 }
+ultimate = { do = "rain", name = "Bone Cathedral", pose = 3002, n = 12, shape = "crescent", size = 16 }

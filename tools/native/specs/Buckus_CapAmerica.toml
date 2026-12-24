@@ -1,0 +1,31 @@
+name = "Captain America (SF3)"
+series = "Marvel Comics"
+nation = "us"
+team = "avengers"
+style = "shield"
+align = "hero"
+tags = ["balanced", "counter", "armor"]
+title = ["The First Avenger", "O Primeiro Vingador", "El Primer Vengador"]
+bio = [
+  "Steve Rogers, a frail kid from Brooklyn made super soldier. The serum gave him strength; the courage to stand up was always his.",
+  "Steve Rogers, garoto franzino do Brooklyn que virou supersoldado. O soro deu a força; a coragem de se levantar sempre foi dele.",
+  "Steve Rogers, chico enclenque de Brooklyn convertido en supersoldado. El suero le dio fuerza; el valor de levantarse siempre fue suyo.",
+]
+quotes = ["I can do this all day.", "Stay down, soldier.", "Freedom is worth the fight."]
+element = "light"
+weak = "lightning"
+color = "#5aa0ff"
+accent = "#ff4a4a"
+emblem = "star"
+form = "Super Soldier"
+passive = "wall"
+height = 114
+scale = 1.129
+attack = 1.85
+specials = [
+  { do = "shot", name = "Ricochet Shield", pose = 1000, shape = "ring", size = 16, speed = 6.5 },
+  { do = "rush", name = "Liberty Charge", pose = [1101, 220], speed = 6 },
+  { do = "counter", name = "Shield Wall", pose = 1200, stance = 1150 },
+]
+super = { do = "rush", name = "Howling Commando", pose = [200, 210, 1050, 1105, 1200], speed = 5 }
+ultimate = { do = "nova", name = "Avengers Assemble", pose = 3000, size = 68 }

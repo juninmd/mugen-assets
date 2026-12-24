@@ -1,0 +1,31 @@
+name = "Hulk"
+series = "Marvel Comics"
+nation = "us"
+team = "avengers"
+style = "strength"
+align = "anti-hero"
+tags = ["power", "grappler", "heavy"]
+title = ["The Strongest There Is", "O Mais Forte que Existe", "El Más Fuerte que Hay"]
+bio = [
+  "Bruce Banner survived the gamma bomb; something else survived with him. The madder he gets, the stronger he gets, and there is no known limit.",
+  "Bruce Banner sobreviveu à bomba gama; outra coisa sobreviveu com ele. Quanto mais raiva, mais força, e não há limite conhecido.",
+  "Bruce Banner sobrevivió a la bomba gamma; algo más sobrevivió con él. Cuanto más se enfada, más fuerte es, y no hay límite conocido.",
+]
+quotes = ["HULK SMASH!", "Hulk is strongest one there is!", "Puny fighter."]
+element = "earth"
+weak = "lightning"
+color = "#6ae04a"
+accent = "#a05aff"
+emblem = "oni"
+form = "Worldbreaker"
+passive = "fury"
+height = 148
+scale = 0.931
+attack = 0.86
+specials = [
+  { do = "wave", name = "Ground Smash", pose = 1240, size = 48 },
+  { do = "nova", name = "Thunderclap", pose = 3040, size = 50, element = "wind", color = "#d8ffd8" },
+  { do = "throw", name = "Puny God", pose = 700, toss = 1240 },
+]
+super = { do = "pillar", name = "World War Hulk", pose = 3000, n = 4, size = 34, damage = 385 }
+ultimate = { do = "pillar", name = "Worldbreaker", pose = 1450, n = 4, size = 30, damage = 455 }

@@ -1,0 +1,33 @@
+name = "Wonder Woman"
+series = "DC Comics"
+nation = "themyscira"
+team = "justice_league"
+style = "amazon"
+align = "hero"
+tags = ["balanced", "combo", "armor"]
+title = ["Princess of Themyscira", "Princesa de Themyscira", "Princesa de Temiscira"]
+bio = [
+  "Diana, daughter of Hippolyta, left paradise to end the wars of men. The lasso asks for truth; the sword is for those who refuse to answer.",
+  "Diana, filha de Hipólita, deixou o paraíso para acabar com as guerras dos homens. O laço pede a verdade; a espada é para quem se recusa.",
+  "Diana, hija de Hipólita, dejó el paraíso para acabar con las guerras de los hombres. El lazo pide la verdad; la espada es para quien se niega.",
+]
+quotes = ["In the name of peace.", "The lasso will have your truth.", "Themyscira would be proud."]
+feminine = true
+element = "light"
+blade = true
+weak = "lightning"
+color = "#ffd23a"
+accent = "#ff4a4a"
+emblem = "star"
+form = "God Killer"
+passive = "wall"
+height = 110
+scale = 1.1
+attack = 0.8
+specials = [
+  { do = "rush", name = "Amazon Assault", pose = [200, 220, 240], speed = 6 },
+  { do = "counter", name = "Bracelets of Submission", pose = 210, stance = 0 },
+  { do = "shot", name = "Tiara Throw", pose = 1005, shape = "ring", size = 14, speed = 8 },
+]
+super = { do = "rush", name = "Sword of Athena", pose = [200, 210, 220, 1300, 1400], speed = 6 }
+ultimate = { do = "nova", name = "Bracelet Shockwave", pose = 2200, size = 80 }

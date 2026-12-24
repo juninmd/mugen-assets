@@ -1,0 +1,31 @@
+name = "Ghost Rider"
+series = "Marvel Comics"
+nation = "us"
+team = "none"
+style = "hellfire"
+align = "anti-hero"
+tags = ["power", "zoner", "demon"]
+title = ["Spirit of Vengeance", "Espírito da Vingança", "Espíritu de la Venganza"]
+bio = [
+  "Johnny Blaze made a deal with the devil to save his father and lost his soul to the road. Now a burning skull judges the guilty.",
+  "Johnny Blaze fez um pacto com o diabo para salvar o pai e perdeu a alma para a estrada. Agora uma caveira em chamas julga os culpados.",
+  "Johnny Blaze pactó con el diablo para salvar a su padre y perdió el alma en la carretera. Ahora una calavera en llamas juzga a los culpables.",
+]
+quotes = ["Look into my eyes.", "Your soul is stained.", "Vengeance is served."]
+element = "fire"
+weak = "water"
+color = "#ff7a1a"
+accent = "#ffd23a"
+emblem = "wolf"
+form = "Spirit of Vengeance"
+passive = "rage"
+height = 122
+scale = 0.878
+attack = 0.8
+specials = [
+  { do = "wave", name = "Hellfire Trail", pose = 1000, size = 42 },
+  { do = "rush", name = "Chain Lash", pose = [220, 221, 240], speed = 5 },
+  { do = "counter", name = "Guilty Verdict", pose = 1200, stance = 0 },
+]
+super = { do = "pillar", name = "Highway to Hell", pose = 3000, n = 4, size = 28 }
+ultimate = { do = "beam", name = "Zarathos Judgment", pose = 3050, size = 18 }

@@ -1,0 +1,31 @@
+name = "Goku Super Saiyan 2"
+series = "Dragon Ball Z"
+nation = "saiyan"
+team = "z_fighters"
+style = "ki"
+align = "hero"
+tags = ["rushdown", "ki", "combo"]
+title = ["Beyond the Super Saiyan", "Além do Super Saiyajin", "Más Allá del Super Saiyajin"]
+bio = [
+  "Seven years in Other World gave him sparks around the golden aura. He came back for one single day and spent it fighting Vegeta.",
+  "Sete anos no Outro Mundo lhe deram faíscas em volta da aura dourada. Voltou por um único dia e o gastou lutando com Vegeta.",
+  "Siete años en el Otro Mundo le dieron chispas alrededor del aura dorada. Volvió por un solo día y lo gastó peleando con Vegeta.",
+]
+quotes = ["I only have one day. Let's make it count!", "You've been training too, huh?", "I had more to show you!"]
+element = "lightning"
+weak = "earth"
+color = "#ffe04a"
+accent = "#8ad8ff"
+emblem = "ki_blaze"
+form = "Ascended Saiyan"
+passive = "limitless"
+height = 98
+scale = 1.85
+attack = 2
+specials = [
+  { do = "bolt", name = "Sparking Fury", pose = 1000, size = 16 },
+  { do = "rush", name = "Lightning Rush", pose = [200, 300, 210], speed = 7.5 },
+  { do = "blink", name = "Flash Step", pose = 310 },
+]
+super = { do = "beam", name = "Sparking Kamehameha", pose = 1400, size = 17 }
+ultimate = { do = "rush", name = "Meteor Smash", pose = [200, 210, 300, 310, 1500, 1200], speed = 7 }

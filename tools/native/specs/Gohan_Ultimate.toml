@@ -1,0 +1,31 @@
+name = "Ultimate Gohan"
+series = "Dragon Ball Z"
+nation = "earthling"
+team = "z_fighters"
+style = "ki"
+align = "hero"
+tags = ["balanced", "ki", "power"]
+title = ["The Unlocked Potential", "O Potencial Liberto", "El Potencial Liberado"]
+bio = [
+  "The Elder Kai spent a whole day drawing out every drop of power inside him. No golden hair, no shouting: just Gohan, finally complete.",
+  "O Velho Kaioshin passou um dia inteiro extraindo cada gota de poder dele. Sem cabelo dourado, sem gritos: só Gohan, enfim completo.",
+  "El Anciano Kaioshin pasó un día entero sacando cada gota de su poder. Sin pelo dorado, sin gritos: solo Gohan, por fin completo.",
+]
+quotes = ["I'm not here to fight. I'm here to end this.", "You can't win. Sorry.", "Back to my books."]
+element = "light"
+weak = "earth"
+color = "#f0f0ff"
+accent = "#ff7a2a"
+emblem = "ki_blaze"
+form = "Mystic Unleashed"
+passive = "limitless"
+height = 102
+scale = 1.85
+attack = 2
+specials = [
+  { do = "shot", name = "Mystic Flash", pose = 1000, size = 17, speed = 7 },
+  { do = "rush", name = "Scholar's Combo", pose = [200, 300, 310], speed = 6.5 },
+  { do = "counter", name = "Elder Kai's Insight", pose = 210, stance = 0 },
+]
+super = { do = "beam", name = "Mystic Kamehameha", pose = 1400, size = 17 }
+ultimate = { do = "nova", name = "Beast Awakening", pose = 1100, size = 78 }

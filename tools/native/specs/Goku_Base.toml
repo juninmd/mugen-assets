@@ -1,0 +1,31 @@
+name = "Goku"
+series = "Dragon Ball Z"
+nation = "saiyan"
+team = "z_fighters"
+style = "ki"
+align = "hero"
+tags = ["balanced", "ki", "combo"]
+title = ["Earth's Saiyan", "O Saiyajin da Terra", "El Saiyajin de la Tierra"]
+bio = [
+  "Sent to Earth as a baby and raised by Gohan, he trains without rest and always wants a stronger rival. He carries King Kai's techniques.",
+  "Enviado à Terra ainda bebê e criado por Gohan, treina sem parar e sempre quer um rival mais forte. Carrega as técnicas do Senhor Kaioh.",
+  "Enviado a la Tierra de bebé y criado por Gohan, entrena sin descanso y siempre busca un rival más fuerte. Domina las técnicas de Kaio.",
+]
+quotes = ["Hi, I'm Goku! Let's have a good fight!", "Come on, show me your real power!", "That was fun! Let's do it again sometime."]
+element = "light"
+weak = "earth"
+color = "#4ab8ff"
+accent = "#ff7a2a"
+emblem = "dragon"
+form = "Kaio-ken x10"
+passive = "limitless"
+height = 85
+scale = 1.85
+attack = 2
+specials = [
+  { do = "shot", name = "Ki Barrage", pose = 401, n = 3, size = 10, fan = 1.4 },
+  { do = "rush", name = "Kaio-ken Rush", pose = [200, 300, 310], speed = 6.5, element = "fire", color = "#ff4a3a" },
+  { do = "rise", name = "Dragon Uppercut", pose = 210 },
+]
+super = { do = "beam", name = "Kaio-ken Kamehameha", pose = 1400, size = 16 }
+ultimate = { do = "rain", name = "Spirit Bomb", pose = 1000, n = 1, size = 76 }

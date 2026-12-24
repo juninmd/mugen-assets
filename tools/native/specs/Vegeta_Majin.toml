@@ -1,0 +1,31 @@
+name = "Majin Vegeta"
+series = "Dragon Ball Z"
+nation = "saiyan"
+team = "none"
+style = "ki"
+align = "anti-hero"
+tags = ["power", "ki", "beam"]
+title = ["The Prince's Pride", "O Orgulho do Príncipe", "El Orgullo del Príncipe"]
+bio = [
+  "He sold his soul to Babidi for one honest fight with Kakarot. Then, for the first time, the prince of all Saiyans died for someone else.",
+  "Vendeu a alma a Babidi por uma luta de verdade com Kakaroto. Depois, pela primeira vez, o príncipe dos Saiyajins morreu por outra pessoa.",
+  "Vendió su alma a Babidi por un combate de verdad con Kakarotto. Después, por primera vez, el príncipe de los Saiyajin murió por alguien más.",
+]
+quotes = ["I am the prince of all Saiyans!", "You may control my body, never my pride!", "Trunks, Bulma... I do this for you."]
+element = "lightning"
+weak = "earth"
+color = "#ffe04a"
+accent = "#ff4a6a"
+emblem = "crown"
+form = "Majin Pride"
+passive = "fury"
+height = 104
+scale = 1.85
+attack = 2
+specials = [
+  { do = "shot", name = "Pride Barrage", pose = 1100, n = 5, size = 10, speed = 8, fan = 1.2 },
+  { do = "rush", name = "Royal Assault", pose = [200, 300, 310], speed = 7 },
+  { do = "nova", name = "Explosive Wave", pose = 1300, size = 48 },
+]
+super = { do = "beam", name = "Galick Gun Majin", pose = 1000, size = 17, color = "#c86aff" }
+ultimate = { do = "nova", name = "Pride's Last Flame", pose = 1300, size = 92 }

@@ -1,0 +1,31 @@
+name = "Mike Haggar"
+series = "Final Fight"
+nation = "us"
+team = "metro_city"
+style = "wrestling"
+align = "hero"
+tags = ["grappler", "power", "heavy"]
+title = ["Mayor of Metro City", "Prefeito de Metro City", "Alcalde de Metro City"]
+bio = [
+  "Champion wrestler elected mayor, he still settles things by hand. When Mad Gear took his daughter, he walked the whole city to get her back.",
+  "Campeão de luta livre eleito prefeito, ainda resolve as coisas na mão. Quando a Mad Gear levou sua filha, cruzou a cidade inteira a pé.",
+  "Campeón de lucha libre elegido alcalde, aún arregla las cosas a mano. Cuando Mad Gear se llevó a su hija, cruzó la ciudad entera para rescatarla.",
+]
+quotes = ["Time to clean up this city!", "That's all the muscle you've got?", "Re-elected!"]
+element = "earth"
+weak = "wind"
+color = "#ffb03a"
+accent = "#4ac06a"
+emblem = "ropes"
+form = "Mad Gear Buster"
+passive = "wall"
+height = 124
+scale = 1.148
+attack = 0.86
+specials = [
+  { do = "throw", name = "Metro Piledriver", pose = 700, toss = 1100 },
+  { do = "wave", name = "City Quake", pose = 1210, size = 40 },
+  { do = "rush", name = "Double Lariat Express", pose = [1051, 230], speed = 5 },
+]
+super = { do = "rush", name = "Campaign Trail", pose = [200, 210, 1051, 1100, 1211], speed = 5 }
+ultimate = { do = "pillar", name = "Metro City Earthquake", pose = 3000, n = 5, size = 30 }

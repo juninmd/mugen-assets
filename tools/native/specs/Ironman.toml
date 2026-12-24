@@ -1,0 +1,31 @@
+name = "Iron Man"
+series = "Marvel Comics"
+nation = "us"
+team = "avengers"
+style = "tech"
+align = "hero"
+tags = ["zoner", "beam", "armor"]
+title = ["The Armored Avenger", "O Vingador Blindado", "El Vengador Blindado"]
+bio = [
+  "Tony Stark built his way out of a cave with a box of scraps. Genius, billionaire and the only heart that runs on an arc reactor.",
+  "Tony Stark construiu sua saída de uma caverna com sucata. Gênio, bilionário e o único coração movido a reator arc.",
+  "Tony Stark construyó su salida de una cueva con chatarra. Genio, multimillonario y el único corazón que funciona con un reactor arc.",
+]
+quotes = ["Suit's charged. Your move.", "JARVIS, make a note: easy.", "I am Iron Man."]
+element = "lightning"
+weak = "water"
+color = "#ff4a3a"
+accent = "#6ae0ff"
+emblem = "reactor"
+form = "Hulkbuster Overload"
+passive = "energy"
+height = 116
+scale = 1.036
+attack = 1.13
+specials = [
+  { do = "shot", name = "Repulsor Volley", pose = 1050, n = 3, size = 11, speed = 8 },
+  { do = "rush", name = "Jet Tackle", pose = [1100, 240], speed = 7.5, element = "fire", color = "#ff9a3a" },
+  { do = "pillar", name = "Smart Mines", pose = 1200, size = 22, element = "fire", color = "#ff9a3a" },
+]
+super = { do = "beam", name = "Overcharged Unibeam", pose = 1250, size = 18 }
+ultimate = { do = "rain", name = "House Party Protocol", pose = 3100, n = 12, shape = "bolt", size = 18 }

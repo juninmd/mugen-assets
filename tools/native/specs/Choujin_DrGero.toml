@@ -1,0 +1,30 @@
+name = "Dr. Gero"
+series = "Dragon Ball Z"
+nation = "lab"
+team = "red_ribbon"
+style = "tech"
+align = "villain"
+tags = ["zoner", "android", "beam"]
+title = ["Father of the Androids", "O Pai dos Androides", "El Padre de los Androides"]
+bio = [
+  "The Red Ribbon genius who rebuilt himself as an android to outlive his grudge. He steals energy through his palms and calls it science.",
+  "O gênio da Red Ribbon que se refez como androide para viver mais que seu rancor. Rouba energia pelas palmas das mãos e chama isso de ciência.",
+  "El genio de la Red Ribbon que se rehízo como androide para sobrevivir a su rencor. Roba energía por las palmas y lo llama ciencia.",
+]
+quotes = ["Your energy will do nicely.", "I have studied every move you own.", "Another successful experiment."]
+element = "lightning"
+weak = "earth"
+color = "#ff4a5a"
+accent = "#ffd23a"
+emblem = "reactor"
+form = "Android 20"
+passive = "regen"
+height = 114
+scale = 1.108
+specials = [
+  { do = "throw", name = "Energy Drain", pose = 2200, toss = 2400, drain = 90 },
+  { do = "beam", name = "Eye Laser", pose = 2300, size = 8 },
+  { do = "blink", name = "Lab Escape", pose = 210 },
+]
+super = { do = "beam", name = "Photon Overload", pose = 3000, size = 16 }
+ultimate = { do = "rain", name = "Red Ribbon Protocol", pose = 3100, n = 10, size = 20 }

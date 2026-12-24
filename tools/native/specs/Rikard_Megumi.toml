@@ -1,0 +1,32 @@
+name = "Megumi"
+series = "Rikard"
+nation = "jp"
+team = "none"
+style = "karate"
+align = "hero"
+tags = ["kicker", "combo", "counter"]
+title = ["The Whirlwind Schoolgirl", "A Estudante Redemoinho", "La Estudiante Torbellino"]
+bio = [
+  "Karate club captain who opens tournaments between exams. She counts breaths, not hits, and spins when the count gets to seven.",
+  "Capitã do clube de caratê que disputa torneios entre as provas. Conta respirações, não golpes, e gira quando chega ao sete.",
+  "Capitana del club de karate que compite entre exámenes. Cuenta respiraciones, no golpes, y gira cuando llega al siete.",
+]
+quotes = ["One breath, one strike!", "Again, from the top!", "I still have homework."]
+feminine = true
+element = "wind"
+weak = "earth"
+color = "#8ae0ff"
+accent = "#ff8ad0"
+emblem = "pinwheel"
+form = "Second Wind"
+passive = "haste"
+height = 106
+scale = 1.039
+attack = 0.8
+specials = [
+  { do = "rush", name = "Whirl Kicks", pose = [1050, 1060], speed = 5 },
+  { do = "shot", name = "Spirit Palm", pose = 1000, size = 16 },
+  { do = "counter", name = "Willow Turn", pose = 1100, stance = 750 },
+]
+super = { do = "rush", name = "Seventh Breath", pose = [200, 210, 230, 1050, 1101], speed = 5.5 }
+ultimate = { do = "nova", name = "Eye of the Storm", pose = 3000, size = 74 }

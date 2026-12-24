@@ -1,0 +1,32 @@
+name = "Martian Manhunter"
+series = "DC Comics"
+nation = "mars"
+team = "justice_league"
+style = "psychic"
+align = "hero"
+tags = ["balanced", "mixup", "power"]
+title = ["The Last Green Martian", "O Último Marciano Verde", "El Último Marciano Verde"]
+bio = [
+  "J'onn J'onzz lost Mars to fire and found a family on Earth. He reads minds, walks through walls and still says Oreos are our best invention.",
+  "J'onn J'onzz perdeu Marte para o fogo e achou uma família na Terra. Lê mentes, atravessa paredes e ainda diz que Oreo é nossa melhor invenção.",
+  "J'onn J'onzz perdió Marte por el fuego y halló una familia en la Tierra. Lee mentes, atraviesa muros y aún dice que las Oreo son nuestro mejor invento.",
+]
+quotes = ["I remember a whole world.", "Your mind is loud.", "Mars would have liked you."]
+element = "wind"
+fx = "light"
+weak = "fire"
+color = "#4aff7a"
+accent = "#ff4a4a"
+emblem = "moon"
+form = "Fernus Restrained"
+passive = "regen"
+height = 126
+scale = 0.92
+attack = 1.37
+specials = [
+  { do = "blink", name = "Phase Through", pose = 210 },
+  { do = "shot", name = "Martian Vision", pose = 1100, n = 2, shape = "bolt", size = 12, speed = 9, element = "fire", color = "#ff5a3a" },
+  { do = "rush", name = "Stretching Strike", pose = [200, 220, 240], speed = 5 },
+]
+super = { do = "nova", name = "Mind Quake", pose = 3100, size = 62 }
+ultimate = { do = "clones", name = "Hyperclock Assault", pose = 3200, body = 20, n = 6, speed = 8 }

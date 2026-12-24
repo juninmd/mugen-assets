@@ -1,0 +1,32 @@
+name = "Deathstroke"
+series = "DC Comics"
+nation = "us"
+team = "none"
+style = "guns"
+align = "villain"
+tags = ["tactician", "combo", "zoner"]
+title = ["The Terminator", "O Exterminador", "El Terminador"]
+bio = [
+  "Slade Wilson uses ninety percent of his brain and needs only one eye. The best mercenary on Earth never breaks a contract.",
+  "Slade Wilson usa noventa por cento do cérebro e só precisa de um olho. O melhor mercenário da Terra nunca quebra um contrato.",
+  "Slade Wilson usa el noventa por ciento del cerebro y solo necesita un ojo. El mejor mercenario de la Tierra nunca rompe un contrato.",
+]
+quotes = ["Nothing personal. It's a contract.", "I saw that three moves ago.", "Payment on delivery."]
+element = "fire"
+blade = true
+weak = "water"
+color = "#ff8a2a"
+accent = "#3a5aff"
+emblem = "hourglass"
+form = "Ninety Percent"
+passive = "regen"
+height = 118
+scale = 1.073
+attack = 1.2
+specials = [
+  { do = "shot", name = "Double Tap", pose = 1030, n = 2, shape = "bolt", size = 8, speed = 10 },
+  { do = "rush", name = "Promethium Slice", pose = [1000, 1100, 1120], speed = 6 },
+  { do = "counter", name = "Predicted Move", pose = 220, stance = 0 },
+]
+super = { do = "rush", name = "Contract Killer", pose = [200, 210, 1000, 1100, 1120, 1300], speed = 6 }
+ultimate = { do = "shot", name = "Ravager Protocol", pose = 3000, n = 10, shape = "bolt", size = 9, speed = 10, fan = 0.7 }

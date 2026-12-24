@@ -1,0 +1,31 @@
+name = "Madara Uchiha"
+series = "Naruto"
+nation = "leaf"
+team = "own_empire"
+style = "ninjutsu"
+align = "villain"
+tags = ["power", "zoner", "boss"]
+title = ["Ghost of the Uchiha", "O Fantasma dos Uchiha", "El Fantasma de los Uchiha"]
+bio = [
+  "Co-founder of the Leaf, defeated only by Hashirama. Back from the dead, he faced a whole army alone and asked if it was all they had.",
+  "Cofundador da Folha, vencido só por Hashirama. De volta dos mortos, encarou um exército inteiro sozinho e perguntou se era só aquilo.",
+  "Cofundador de la Hoja, vencido solo por Hashirama. De vuelta de la muerte, enfrentó solo a todo un ejército y preguntó si eso era todo.",
+]
+quotes = ["Wake up to reality.", "Would you like my Susanoo to use a sword too?", "Nothing ever goes as planned in this world."]
+element = "fire"
+weak = "water"
+color = "#ff5a3a"
+accent = "#8a5aff"
+emblem = "oni"
+form = "Perfect Susanoo"
+passive = "fury"
+height = 114
+scale = 1.65
+attack = 2.5
+specials = [
+  { do = "wave", name = "Majestic Fire Annihilation", pose = 1000, size = 48 },
+  { do = "rush", name = "Gunbai Dance", pose = [310, 400, 600], speed = 6, element = "wind", color = "#c8c8ff" },
+  { do = "counter", name = "Uchiha Return", pose = 1080, stance = 0 },
+]
+super = { do = "rush", name = "Susanoo Blades", pose = [400, 310, 600, 1400], speed = 5.5, color = "#6a8aff" }
+ultimate = { do = "rain", name = "Heavenly Shaking Star", pose = 1500, n = 2, size = 64, element = "earth", color = "#c88a5a" }

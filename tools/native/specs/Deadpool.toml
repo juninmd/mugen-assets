@@ -1,0 +1,32 @@
+name = "Deadpool"
+series = "Marvel Comics"
+nation = "ca"
+team = "none"
+style = "guns"
+align = "anti-hero"
+tags = ["mixup", "zoner", "combo"]
+title = ["The Merc with a Mouth", "O Mercenário Tagarela", "El Mercenario Bocazas"]
+bio = [
+  "Wade Wilson: katanas, guns, a healing factor that will not let him die and a mouth that never stops. He knows he is in a video game.",
+  "Wade Wilson: katanas, pistolas, um fator de cura que não o deixa morrer e uma boca que nunca para. Sabe que está num videogame.",
+  "Wade Wilson: katanas, pistolas, un factor de curación que no lo deja morir y una boca que nunca para. Sabe que está en un videojuego.",
+]
+quotes = ["Hey, player two! Yes, you, with the snacks!", "Who wrote this move list?", "And that's a wrap! Roll credits!"]
+element = "fire"
+blade = true
+weak = "ice"
+color = "#ff3a3a"
+accent = "#ffffff"
+emblem = "crescents"
+form = "Maximum Effort"
+passive = "healing"
+height = 113
+scale = 1.076
+attack = 0.8
+specials = [
+  { do = "shot", name = "Chimichanga Shots", pose = 220, n = 3, shape = "bolt", size = 7, speed = 9 },
+  { do = "blink", name = "Oops, Teleport", pose = 1310 },
+  { do = "heal", name = "Totally Fine", pose = 1500, amount = 140 },
+]
+super = { do = "rush", name = "Katana-Rama Remix", pose = [1300, 1310, 1320, 223, 1401], speed = 5.5 }
+ultimate = { do = "shot", name = "Shut Up and Bullets", pose = 3000, n = 12, shape = "bolt", size = 8, speed = 9, fan = 0.7 }

@@ -1,0 +1,39 @@
+name = "Black Panther"
+series = "Marvel Comics"
+nation = "wakanda"
+team = "avengers"
+style = "claws"
+align = "hero"
+tags = ["rushdown", "aerial", "combo"]
+title = ["King of Wakanda", "Rei de Wakanda", "Rey de Wakanda"]
+bio = [
+  "T'Challa, king and protector of Wakanda. The heart-shaped herb sharpened his body, and his vibranium suit stores every blow to give it back.",
+  "T'Challa, rei e protetor de Wakanda. A erva-coração aguçou seu corpo e o traje de vibranium guarda cada golpe para devolver.",
+  "T'Challa, rey y protector de Wakanda. La hierba con forma de corazón afinó su cuerpo y su traje de vibranium guarda cada golpe para devolverlo.",
+]
+quotes = ["Wakanda forever!", "Show me your strength.", "The throne is not so easily taken."]
+element = "dark"
+blade = true
+weak = "fire"
+color = "#a05aff"
+accent = "#d8d8ff"
+emblem = "moon"
+form = "Bast's Chosen"
+passive = "haste"
+height = 112
+scale = 1.109
+attack = 0.8
+script = '''
+[State -2, a person plays: the author AI stays off]
+type = VarSet
+trigger1 = AILevel = 0 && !IsHelper
+v = 59
+value = 0
+'''
+specials = [
+  { do = "rush", name = "Vibranium Claws", pose = [1100, 200, 230], speed = 5.5 },
+  { do = "counter", name = "Kinetic Return", pose = 220, stance = 0 },
+  { do = "rise", name = "Panther Leap", pose = 1300, speed = 8 },
+]
+super = { do = "nova", name = "Kinetic Burst", pose = 3200, color = "#c08aff" }
+ultimate = { do = "rush", name = "Bast's Judgment", pose = [1100, 1300, 200, 230, 1100, 3002, 3200], speed = 6 }

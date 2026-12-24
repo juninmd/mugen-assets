@@ -1,0 +1,213 @@
+# Shared words of the converted fighters. Every list is [English, Portuguese, Spanish]; "masculine|feminine" when they differ.
+hud_elements = ["fire", "ice", "lightning", "water", "earth", "wind"]
+
+[aura]
+dark = "shadow"
+
+# Fighter whose sound bank (group 210) dresses the new moves of each element.
+[bank]
+fire = "Daichi_UMF"
+fire_blade = "Valdric_UMF"
+dark = "Garan_UMF"
+dark_blade = "Shion_UMF"
+light = "Akio_UMF"
+light_blade = "Haruki_UMF"
+wind = "Kaito_UMF"
+wind_blade = "Jin_UMF"
+ice = "Sylene_UMF"
+ice_blade = "Kaname_UMF"
+lightning = "Volta_UMF"
+lightning_blade = "Suzume_UMF"
+water = "Marlow_UMF"
+water_blade = "Marlow_UMF"
+earth = "Bruno_UMF"
+earth_blade = "Bruno_UMF"
+
+[passive.focus]
+meterRegen = 0.5
+[passive.focus.stacks]
+damageGain = 0.02
+maxStacks = 8
+[passive.regen]
+lifeRegen = 0.12
+meterRegen = 0.2
+[passive.healing]
+lifeRegen = 0.25
+[passive.energy]
+meterRegen = 1.0
+[passive.rage]
+meterRegen = 0.2
+[passive.rage.rage]
+maxMultiplier = 1.5
+startRatio = 0.7
+[passive.fury]
+[passive.fury.rage]
+maxMultiplier = 1.8
+startRatio = 0.6
+exponent = 1.4
+[passive.limitless]
+meterRegen = 0.4
+[passive.limitless.rage]
+maxMultiplier = 1.4
+startRatio = 0.6
+[passive.wall]
+lifeRegen = 0.05
+[passive.wall.stacks]
+defenceGain = 0.02
+maxStacks = 10
+[passive.haste]
+meterRegen = 0.3
+[passive.haste.stacks]
+speedGain = 0.02
+damageGain = 0.01
+maxStacks = 8
+[passive.showtime]
+meterRegen = 0.6
+[passive.showtime.enrageTime]
+maxMultiplier = 1.4
+startSeconds = 20
+rampSeconds = 40
+
+[style]
+strength = ["Superhuman strength and brawling", "Força sobre-humana e briga", "Fuerza sobrehumana y pelea"]
+flying = ["Flight, strength and heat vision", "Voo, força e visão de calor", "Vuelo, fuerza y visión de calor"]
+trident = ["Trident and command of the seas", "Tridente e domínio dos mares", "Tridente y dominio de los mares"]
+ninja_gear = ["Martial arts and gadgets", "Artes marciais e apetrechos", "Artes marciales y artefactos"]
+claws = ["Claws and animal instinct", "Garras e instinto animal", "Garras e instinto animal"]
+shield = ["Shield and military combat", "Escudo e combate militar", "Escudo y combate militar"]
+optic = ["Optic blasts and martial arts", "Rajadas ópticas e artes marciais", "Rayos ópticos y artes marciales"]
+boxing = ["Boxing", "Boxe", "Boxeo"]
+ki = ["Ki and martial arts", "Ki e artes marciais", "Ki y artes marciales"]
+ki_sword = ["Sword and ki", "Espada e ki", "Espada y ki"]
+ninjutsu = ["Ninjutsu", "Ninjutsu", "Ninjutsu"]
+magic = ["Sorcery", "Feitiçaria", "Hechicería"]
+tech = ["Powered armor and weapons", "Armadura e armas", "Armadura y armas"]
+kungfu = ["Kung fu", "Kung fu", "Kung fu"]
+karate = ["Karate", "Caratê", "Karate"]
+taekwondo = ["Kicks and taekwondo", "Chutes e taekwondo", "Patadas y taekwondo"]
+wrestling = ["Pro wrestling", "Luta livre", "Lucha libre"]
+street = ["Street fighting", "Briga de rua", "Pelea callejera"]
+bone = ["Bone blades", "Lâminas de osso", "Cuchillas de hueso"]
+cards = ["Bo staff and kinetic cards", "Bastão e cartas cinéticas", "Bastón y cartas cinéticas"]
+archery = ["Archery and trick arrows", "Arco e flechas especiais", "Arco y flechas especiales"]
+guns = ["Swords and firearms", "Espadas e armas de fogo", "Espadas y armas de fuego"]
+hellfire = ["Hellfire and chain", "Fogo infernal e corrente", "Fuego infernal y cadena"]
+ring = ["Power ring constructs", "Construtos do anel de poder", "Construcciones del anillo de poder"]
+hammer = ["Hammer and thunder", "Martelo e trovão", "Martillo y trueno"]
+magnetism = ["Magnetism", "Magnetismo", "Magnetismo"]
+weather = ["Weather control", "Controle do clima", "Control del clima"]
+cosmic = ["Cosmic energy", "Energia cósmica", "Energía cósmica"]
+web = ["Webs and agility", "Teias e agilidade", "Telarañas y agilidad"]
+symbiote = ["Symbiote", "Simbionte", "Simbionte"]
+speed = ["Super speed", "Supervelocidade", "Supervelocidad"]
+tricks = ["Tricks and explosives", "Truques e explosivos", "Trucos y explosivos"]
+staff = ["Magic staff", "Bastão mágico", "Bastón mágico"]
+yagami = ["Yagami style and purple flames", "Estilo Yagami e chamas púrpuras", "Estilo Yagami y llamas púrpuras"]
+psychic = ["Telepathy and shapeshifting", "Telepatia e metamorfose", "Telepatía y metamorfosis"]
+undead = ["Living dead", "Mortos-vivos", "Muertos vivientes"]
+kobudo = ["Escrima sticks and acrobatics", "Bastões de escrima e acrobacia", "Bastones de escrima y acrobacia"]
+amazon = ["Amazon warfare", "Combate amazona", "Combate amazona"]
+
+[team]
+justice_league = ["Justice League", "Liga da Justiça", "Liga de la Justicia"]
+bat_family = ["Bat Family", "Bat-Família", "Bat-Familia"]
+avengers = ["Avengers", "Vingadores", "Vengadores"]
+x_men = ["X-Men", "X-Men", "X-Men"]
+brotherhood = ["Brotherhood of Mutants", "Irmandade de Mutantes", "Hermandad de Mutantes"]
+z_fighters = ["Z Fighters", "Guerreiros Z", "Guerreros Z"]
+konoha = ["Hidden Leaf Village", "Vila Oculta da Folha", "Aldea Oculta de la Hoja"]
+akatsuki = ["Akatsuki", "Akatsuki", "Akatsuki"]
+red_ribbon = ["Red Ribbon Army", "Exército Red Ribbon", "Ejército Red Ribbon"]
+street_fighter = ["World Warriors", "Guerreiros Mundiais", "Guerreros Mundiales"]
+metro_city = ["Metro City", "Metro City", "Metro City"]
+rivals = ["Rival Schools", "Rival Schools", "Rival Schools"]
+suicide_squad = ["Suicide Squad", "Esquadrão Suicida", "Escuadrón Suicida"]
+gotham = ["Gotham underworld", "Submundo de Gotham", "Bajos fondos de Gotham"]
+lanterns = ["Green Lantern Corps", "Tropa dos Lanternas Verdes", "Cuerpo de Linternas Verdes"]
+asgard = ["Asgard", "Asgard", "Asgard"]
+heralds = ["Heralds of Galactus", "Arautos de Galactus", "Heraldos de Galactus"]
+none = ["Fights alone", "Luta sozinho|Luta sozinha", "Lucha en solitario"]
+own_empire = ["Own empire", "Império próprio", "Imperio propio"]
+
+[nation.us]
+people = ["American", "Americano|Americana", "Estadounidense"]
+land = ["United States", "Estados Unidos", "Estados Unidos"]
+[nation.jp]
+people = ["Japanese", "Japonês|Japonesa", "Japonés|Japonesa"]
+land = ["Japan", "Japão", "Japón"]
+[nation.cn]
+people = ["Chinese", "Chinês|Chinesa", "Chino|China"]
+land = ["China", "China", "China"]
+[nation.thai]
+flag = "TH"
+people = ["Thai", "Tailandês", "Tailandés"]
+land = ["Thailand", "Tailândia", "Tailandia"]
+[nation.br]
+people = ["Brazilian", "Brasileiro|Brasileira", "Brasileño|Brasileña"]
+land = ["Brazil", "Brasil", "Brasil"]
+[nation.gb]
+people = ["British", "Britânico|Britânica", "Británico|Británica"]
+land = ["England", "Inglaterra", "Inglaterra"]
+[nation.fr]
+people = ["French", "Francês", "Francés"]
+land = ["France", "França", "Francia"]
+[nation.de]
+people = ["German", "Alemão", "Alemán"]
+land = ["Germany", "Alemanha", "Alemania"]
+[nation.ca]
+people = ["Canadian", "Canadense", "Canadiense"]
+land = ["Canada", "Canadá", "Canadá"]
+[nation.atlantis]
+people = ["Atlantean", "Atlante", "Atlante"]
+land = ["Atlantis", "Atlântida", "Atlántida"]
+[nation.wakanda]
+people = ["Wakandan", "Wakandano", "Wakandiano"]
+land = ["Wakanda", "Wakanda", "Wakanda"]
+[nation.krypton]
+people = ["Kryptonian", "Kryptoniano|Kryptoniana", "Kryptoniano|Kryptoniana"]
+land = ["Krypton", "Krypton", "Krypton"]
+[nation.asgard]
+people = ["Asgardian", "Asgardiano", "Asgardiano"]
+land = ["Asgard", "Asgard", "Asgard"]
+[nation.latveria]
+people = ["Latverian", "Latveriano", "Latveriano"]
+land = ["Latveria", "Latvéria", "Latveria"]
+[nation.saiyan]
+people = ["Saiyan", "Saiyajin", "Saiyajin"]
+land = ["Planet Vegeta", "Planeta Vegeta", "Planeta Vegeta"]
+[nation.earthling]
+people = ["Earthling", "Terráqueo", "Terrícola"]
+land = ["Earth", "Terra", "Tierra"]
+[nation.namek]
+people = ["Namekian", "Namekuseijin", "Namekiano"]
+land = ["Planet Namek", "Planeta Namek", "Planeta Namek"]
+[nation.leaf]
+people = ["Leaf shinobi", "Ninja da Folha", "Ninja de la Hoja"]
+land = ["Land of Fire", "País do Fogo", "País del Fuego"]
+[nation.stone]
+people = ["Stone shinobi", "Ninja da Pedra", "Ninja de la Roca"]
+land = ["Land of Earth", "País da Terra", "País de la Tierra"]
+[nation.rain]
+people = ["Rain shinobi", "Ninja da Chuva", "Ninja de la Lluvia"]
+land = ["Hidden Rain Village", "Vila Oculta da Chuva", "Aldea Oculta de la Lluvia"]
+[nation.mars]
+people = ["Martian", "Marciano", "Marciano"]
+land = ["Mars", "Marte", "Marte"]
+[nation.kenya]
+people = ["Kenyan", "Queniana", "Keniana"]
+land = ["Kenya", "Quênia", "Kenia"]
+[nation.kahndaq]
+people = ["Kahndaqi", "Kahndaqui", "Kahndaquí"]
+land = ["Kahndaq", "Kahndaq", "Kahndaq"]
+[nation.themyscira]
+people = ["Amazon", "Amazona", "Amazona"]
+land = ["Themyscira", "Themyscira", "Temiscira"]
+[nation.cosmos]
+people = ["Alien", "Alienígena", "Alienígena"]
+land = ["Deep space", "Espaço profundo", "Espacio profundo"]
+[nation.lab]
+people = ["Artificial being", "Ser artificial", "Ser artificial"]
+land = ["A secret laboratory", "Laboratório secreto", "Laboratorio secreto"]
+[nation.unknown]
+people = ["Unknown", "Desconhecida", "Desconocida"]
+land = ["Unknown", "Desconhecida", "Desconocido"]

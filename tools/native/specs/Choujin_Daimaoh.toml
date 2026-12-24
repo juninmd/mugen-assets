@@ -1,0 +1,31 @@
+name = "Piccolo Daimaoh"
+series = "Dragon Ball"
+nation = "namek"
+team = "own_empire"
+style = "ki"
+align = "villain"
+tags = ["power", "zoner", "demon"]
+title = ["The Demon King", "O Rei dos Demônios", "El Rey de los Demonios"]
+bio = [
+  "The evil half of Earth's guardian, sealed for ages in a rice cooker. He came back with one wish: a world where only fear rules.",
+  "A metade má do guardião da Terra, selada por séculos numa panela de arroz. Voltou com um desejo: um mundo governado só pelo medo.",
+  "La mitad malvada del guardián de la Tierra, sellada durante siglos en una olla. Volvió con un deseo: un mundo gobernado solo por el miedo.",
+]
+quotes = ["Kneel before the Demon King.", "Your despair is delicious.", "May 9th will be remembered."]
+element = "dark"
+weak = "lightning"
+color = "#a84aff"
+accent = "#6ae04a"
+emblem = "oni"
+form = "Demon King"
+passive = "rage"
+height = 136
+scale = 1.193
+attack = 0.8
+specials = [
+  { do = "wave", name = "Demon Wave", pose = 1000, size = 44 },
+  { do = "rush", name = "Stretching Fists", pose = [500, 1301, 1401], speed = 5 },
+  { do = "heal", name = "Eternal Youth", pose = 1250, amount = 160 },
+]
+super = { do = "nova", name = "Explosive Demon Wave", pose = 1100, size = 62 }
+ultimate = { do = "beam", name = "Annihilation of the Capital", pose = 2000, size = 17 }

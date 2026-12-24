@@ -1,0 +1,30 @@
+name = "Bane"
+series = "DC Comics"
+nation = "us"
+team = "gotham"
+style = "wrestling"
+align = "villain"
+tags = ["grappler", "power", "tactician"]
+title = ["The Man Who Broke the Bat", "O Homem que Quebrou o Morcego", "El Hombre que Rompió al Murciélago"]
+bio = [
+  "Born in the prison of Peña Duro, serving his father's sentence. He read every book there, survived Venom and broke Batman across his knee.",
+  "Nascido na prisão de Peña Duro, cumprindo a pena do pai. Leu todos os livros de lá, sobreviveu ao Venom e quebrou o Batman no joelho.",
+  "Nacido en la prisión de Peña Duro, cumpliendo la condena de su padre. Leyó todos sus libros, sobrevivió al Venom y rompió a Batman sobre su rodilla.",
+]
+quotes = ["I will simply break you.", "You fight like a younger man.", "Your punishment must be more severe."]
+element = "earth"
+weak = "lightning"
+color = "#6aff5a"
+accent = "#c8c8c8"
+emblem = "ropes"
+form = "Venom Overdose"
+passive = "rage"
+height = 134
+scale = 1.039
+specials = [
+  { do = "throw", name = "Peña Duro Slam", pose = 900, toss = 1201 },
+  { do = "rush", name = "Venom Charge", pose = [1050, 240], speed = 6.5 },
+  { do = "power", name = "Venom Injection", pose = 3001, amount = 800 },
+]
+super = { do = "rush", name = "Knightfall", pose = [200, 210, 1050, 1100, 1204], speed = 5.5 }
+ultimate = { do = "pillar", name = "Gotham's Reckoning", pose = 1117, n = 5, size = 34 }

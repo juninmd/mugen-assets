@@ -1,0 +1,30 @@
+name = "Sagat"
+series = "Street Fighter"
+nation = "thai"
+team = "street_fighter"
+style = "taekwondo"
+align = "anti-hero"
+tags = ["zoner", "power", "kicker"]
+title = ["Emperor of Muay Thai", "Imperador do Muay Thai", "Emperador del Muay Thai"]
+bio = [
+  "Undisputed king of Muay Thai until a young wanderer scarred his chest. He gave up hatred, but not the rematch.",
+  "Rei absoluto do Muay Thai até um jovem andarilho marcar seu peito. Largou o ódio, mas não a revanche.",
+  "Rey indiscutible del Muay Thai hasta que un joven errante le marcó el pecho. Dejó el odio, pero no la revancha.",
+]
+quotes = ["The tiger is awake.", "My scar has seen better.", "Bow to the emperor."]
+element = "fire"
+weak = "ice"
+color = "#ffa02a"
+accent = "#ff4a2a"
+emblem = "wolf"
+form = "Tiger Emperor"
+passive = "rage"
+height = 132
+scale = 1.211
+specials = [
+  { do = "shot", name = "Twin Tiger", pose = 1000, n = 2, shape = "crescent", size = 20, speed = 6 },
+  { do = "pillar", name = "Tiger Genocide Flame", pose = 1150, size = 24 },
+  { do = "rush", name = "Tiger Rekka", pose = [1100, 1103, 1200], speed = 5.5 },
+]
+super = { do = "shot", name = "Tiger Cannon", pose = 3000, n = 1, size = 46, speed = 6, shape = "orb" }
+ultimate = { do = "rush", name = "Emperor's Return", pose = [200, 210, 1100, 1103, 1200, 1150, 3061], speed = 5.5 }

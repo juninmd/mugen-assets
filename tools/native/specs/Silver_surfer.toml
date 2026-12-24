@@ -1,0 +1,30 @@
+name = "Silver Surfer"
+series = "Marvel Comics"
+nation = "cosmos"
+team = "heralds"
+style = "cosmic"
+align = "hero"
+tags = ["zoner", "aerial", "beam"]
+title = ["Sentinel of the Spaceways", "O Sentinela do Espaço", "El Centinela del Espacio"]
+bio = [
+  "Norrin Radd gave his freedom to Galactus so his world, Zenn-La, would live. He rides a silver board and mourns every planet he could not save.",
+  "Norrin Radd deu sua liberdade a Galactus para que seu mundo, Zenn-La, vivesse. Cavalga uma prancha de prata e chora cada planeta perdido.",
+  "Norrin Radd entregó su libertad a Galactus para que su mundo, Zenn-La, viviera. Monta una tabla de plata y llora cada planeta perdido.",
+]
+quotes = ["I have seen worlds end.", "Your star burns briefly.", "Fly free."]
+element = "light"
+weak = "earth"
+color = "#c8e0ff"
+accent = "#ffffff"
+emblem = "star"
+form = "Herald Unbound"
+passive = "energy"
+height = 118
+scale = 0.952
+specials = [
+  { do = "shot", name = "Cosmic Bolts", pose = 1010, n = 3, size = 11, speed = 8, fan = 1, damage = 130 },
+  { do = "rush", name = "Board Rush", pose = [2000, 250], speed = 8 },
+  { do = "heal", name = "Cosmic Absorption", pose = 1300, amount = 150 },
+]
+super = { do = "nova", name = "Power Cosmic", pose = 1200, size = 64, damage = 400 }
+ultimate = { do = "rain", name = "Meteor Herald", pose = 3200, n = 10, size = 26, color = "#8ac8ff", damage = 680 }

@@ -1,0 +1,30 @@
+name = "Sean Matsuda"
+series = "Street Fighter III"
+nation = "br"
+team = "street_fighter"
+style = "karate"
+align = "hero"
+tags = ["balanced", "rushdown", "combo"]
+title = ["Ken's Disciple", "Discípulo de Ken", "Discípulo de Ken"]
+bio = [
+  "A Brazilian teenager in love with fighting who talked Ken Masters into training him. He loses often, gets up faster and never skips practice.",
+  "Adolescente brasileiro apaixonado por luta que convenceu Ken Masters a treiná-lo. Perde muito, levanta mais rápido e nunca falta ao treino.",
+  "Adolescente brasileño enamorado de la lucha que convenció a Ken Masters de entrenarlo. Pierde mucho, se levanta más rápido y nunca falta al entreno.",
+]
+quotes = ["Watch this, Master Ken!", "I practiced this one all week!", "I actually won!"]
+element = "light"
+weak = "earth"
+color = "#ffd84a"
+accent = "#4ac06a"
+emblem = "pinwheel"
+form = "Ken's Student"
+passive = "focus"
+height = 112
+scale = 1.167
+specials = [
+  { do = "shot", name = "Basketball Hadou", pose = 1000, rise = -2.5, drop = 0.18, size = 16 },
+  { do = "rise", name = "Shoryu Dunk", pose = 1050 },
+  { do = "rush", name = "Copacabana Rush", pose = [200, 1100, 230], speed = 5 },
+]
+super = { do = "shot", name = "Hadou Festival", pose = 3000, n = 5, fan = 1.2, size = 16 }
+ultimate = { do = "rush", name = "Champion of the Future", pose = [200, 210, 1100, 1200, 1050, 3080], speed = 5.5 }

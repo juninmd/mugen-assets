@@ -1,0 +1,32 @@
+name = "Ghostkick"
+series = "Capcom / Buckus"
+nation = "cn"
+team = "none"
+style = "taekwondo"
+align = "neutral"
+tags = ["kicker", "aerial", "combo"]
+title = ["The Silent Kick", "O Chute Silencioso", "La Patada Silenciosa"]
+bio = [
+  "They say no one hears the kick, only the frost it leaves behind. A stuntwoman's style, a hunter's patience and legs as cold as winter.",
+  "Dizem que ninguém ouve o chute, só vê a geada que fica. Estilo de dublê, paciência de caçadora e pernas frias como o inverno.",
+  "Dicen que nadie oye la patada, solo ve la escarcha que deja. Estilo de doble de acción, paciencia de cazadora y piernas frías como el invierno.",
+]
+quotes = ["You won't hear it coming.", "Cold feet already?", "Silence suits you."]
+feminine = true
+element = "ice"
+weak = "fire"
+color = "#8ae0ff"
+accent = "#ffffff"
+emblem = "ice_blades"
+form = "Phantom Winter"
+passive = "haste"
+height = 108
+scale = 1.161
+attack = 1.14
+specials = [
+  { do = "wave", name = "Frost Trail", pose = 1000, size = 34 },
+  { do = "rise", name = "Glacier Kick", pose = 1100, speed = 9 },
+  { do = "blink", name = "Ghost Step", pose = 1301 },
+]
+super = { do = "rush", name = "Blizzard Legs", pose = [1150, 1101, 200, 230, 1301], speed = 5 }
+ultimate = { do = "pillar", name = "Phantom Avalanche", pose = 3000, n = 5 }

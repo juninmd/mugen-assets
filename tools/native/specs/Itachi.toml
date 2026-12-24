@@ -1,0 +1,32 @@
+name = "Itachi Uchiha"
+series = "Naruto"
+nation = "leaf"
+team = "akatsuki"
+style = "ninjutsu"
+align = "anti-hero"
+tags = ["illusion", "trapper", "balanced"]
+title = ["Crow of the Uchiha", "O Corvo dos Uchiha", "El Cuervo de los Uchiha"]
+bio = [
+  "He carried the crime of a whole clan alone to spare his village a war and his brother the truth. His eyes trap the mind before the body moves.",
+  "Carregou sozinho o crime de um clã para poupar a vila de uma guerra e o irmão da verdade. Seus olhos prendem a mente antes do corpo.",
+  "Cargó solo con el crimen de un clan para ahorrar a su aldea una guerra y a su hermano la verdad. Sus ojos atrapan la mente antes que el cuerpo.",
+]
+quotes = ["You are already inside my genjutsu.", "You lack hatred.", "Forgive me. There won't be a next time."]
+element = "fire"
+fx = "dark"
+weak = "water"
+color = "#ff3a3a"
+accent = "#2a2a2a"
+emblem = "eclipse"
+form = "Susanoo"
+passive = "focus"
+height = 102
+scale = 1.65
+attack = 2.5
+specials = [
+  { do = "shot", name = "Shuriken Volley", pose = 420, body = 425, n = 4, fan = 1.4, speed = 8 },
+  { do = "blink", name = "Crow Dispersal", pose = 210 },
+  { do = "wave", name = "Black Flame Trail", pose = 1000, size = 36, color = "#6a1a2a" },
+]
+super = { do = "nova", name = "Seventy-Two Hours", pose = 310, size = 62 }
+ultimate = { do = "pillar", name = "Amaterasu Inferno", pose = 1400, n = 6, size = 32 }

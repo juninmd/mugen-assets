@@ -1,0 +1,31 @@
+name = "Captain America"
+series = "Marvel Comics"
+nation = "us"
+team = "avengers"
+style = "shield"
+align = "hero"
+tags = ["balanced", "counter", "armor"]
+title = ["Sentinel of Liberty", "Sentinela da Liberdade", "Centinela de la Libertad"]
+bio = [
+  "Frozen in 1945 and awake in another century, Steve Rogers kept the shield, the promise and the stubbornness of never staying down.",
+  "Congelado em 1945 e acordado em outro século, Steve Rogers manteve o escudo, a promessa e a teimosia de nunca ficar no chão.",
+  "Congelado en 1945 y despierto en otro siglo, Steve Rogers conservó el escudo, la promesa y la terquedad de no quedarse en el suelo.",
+]
+quotes = ["Avengers, on me.", "You started this.", "The price of freedom is high."]
+element = "light"
+weak = "lightning"
+color = "#4a90ff"
+accent = "#ff4a4a"
+emblem = "star"
+form = "Worthy"
+passive = "wall"
+height = 117
+scale = 1.093
+attack = 1.37
+specials = [
+  { do = "shot", name = "Boomerang Shield", pose = 1000, shape = "ring", size = 16, speed = 7 },
+  { do = "rush", name = "Stars and Stripes", pose = [1100, 1201], speed = 6 },
+  { do = "counter", name = "Vibranium Guard", pose = 1300, stance = 0 },
+]
+super = { do = "bolt", name = "Worthy Thunder", pose = 3000, n = 4, element = "lightning", color = "#8ad8ff" }
+ultimate = { do = "rush", name = "Endgame Assault", pose = [200, 210, 625, 1100, 1201, 1400, 3300], speed = 6, damage = 395 }

@@ -1,0 +1,30 @@
+name = "Yun Lee"
+series = "Street Fighter III"
+nation = "cn"
+team = "street_fighter"
+style = "kungfu"
+align = "hero"
+tags = ["rushdown", "combo", "aerial"]
+title = ["The Dragon Twin", "O Gêmeo Dragão", "El Gemelo Dragón"]
+bio = [
+  "The loud half of the Lee twins. He runs a restaurant, a skateboard and half of Hong Kong's back alleys, all before dinner.",
+  "A metade barulhenta dos gêmeos Lee. Cuida de um restaurante, de um skate e de meia Hong Kong antes do jantar.",
+  "La mitad ruidosa de los gemelos Lee. Lleva un restaurante, un monopatín y medio Hong Kong antes de la cena.",
+]
+quotes = ["Let's make it quick, I'm hungry!", "Too easy, bro.", "Dinner's on you."]
+element = "lightning"
+weak = "earth"
+color = "#ffd23a"
+accent = "#4a9aff"
+emblem = "dragon"
+form = "Hong Kong Dragon"
+passive = "haste"
+height = 108
+scale = 1.241
+specials = [
+  { do = "rush", name = "Shoulder Express", pose = [1000, 300, 1300], speed = 6 },
+  { do = "rise", name = "Dragon Kite", pose = 1200, speed = 9 },
+  { do = "wave", name = "Lightning Palm", pose = 1300, size = 34 },
+]
+super = { do = "rush", name = "Genei Assault", pose = [200, 210, 300, 350, 1000, 1300], speed = 5.5 }
+ultimate = { do = "bolt", name = "Heavenly Dragon Descent", pose = 3050, n = 6 }

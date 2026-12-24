@@ -1,0 +1,31 @@
+name = "The Flash"
+series = "DC Comics"
+nation = "us"
+team = "justice_league"
+style = "speed"
+align = "hero"
+tags = ["super-speed", "rushdown", "combo"]
+title = ["The Fastest Man Alive", "O Homem Mais Rápido do Mundo", "El Hombre Más Rápido del Mundo"]
+bio = [
+  "Barry Allen was struck by lightning and has been late ever since. The Speed Force lets him cross a city between two heartbeats.",
+  "Barry Allen foi atingido por um raio e desde então vive atrasado. A Força de Aceleração o deixa cruzar uma cidade entre dois batimentos.",
+  "A Barry Allen lo alcanzó un rayo y desde entonces llega tarde. La Fuerza de la Velocidad le deja cruzar una ciudad entre dos latidos.",
+]
+quotes = ["My name is Barry Allen.", "You were saying?", "Sorry, did you blink?"]
+element = "lightning"
+weak = "ice"
+color = "#ffe04a"
+accent = "#ff3a3a"
+emblem = "cyclone"
+form = "Speed Force"
+passive = "haste"
+height = 112
+scale = 1
+attack = 1.6
+specials = [
+  { do = "rush", name = "Hundred Punches", pose = [200, 210, 200, 210, 220], speed = 8 },
+  { do = "blink", name = "Phase Dash", pose = 2001 },
+  { do = "shot", name = "Lightning Throw", pose = 220, shape = "bolt", size = 17, speed = 10 },
+]
+super = { do = "rush", name = "Infinite Mass Rush", pose = [200, 210, 3001, 3002, 2650], speed = 9 }
+ultimate = { do = "rush", name = "Speed Force Barrage", pose = [200, 210, 220, 230, 2001, 3001, 3100, 3710, 4000], speed = 9 }

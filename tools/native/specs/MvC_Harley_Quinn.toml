@@ -1,0 +1,32 @@
+name = "Harley Quinn"
+series = "DC Comics"
+nation = "us"
+team = "suicide_squad"
+style = "tricks"
+align = "anti-hero"
+tags = ["mixup", "trapper", "rushdown"]
+title = ["Maid of Mischief", "A Arlequina", "La Reina del Caos"]
+bio = [
+  "Harleen Quinzel was the Joker's doctor, then his partner, then too good for him. Now she runs her own show, with a mallet and two hyenas.",
+  "Harleen Quinzel foi médica do Coringa, depois parceira, depois boa demais para ele. Agora tem o próprio show, com uma marreta e duas hienas.",
+  "Harleen Quinzel fue doctora del Joker, luego su compañera, luego demasiado buena para él. Ahora tiene su propio show, con un mazo y dos hienas.",
+]
+quotes = ["Heya, puddin'! Wanna play?", "Batter up!", "Say goodnight, Gracie!"]
+feminine = true
+element = "fire"
+weak = "ice"
+color = "#ff5aa0"
+accent = "#3a3aff"
+emblem = "pinwheel"
+form = "Queen of Coney Island"
+passive = "showtime"
+height = 108
+scale = 0.956
+attack = 1.33
+specials = [
+  { do = "shot", name = "Fetch, Bud! Fetch, Lou!", pose = 1000, body = 1805, n = 2, speed = 6, rise = 0 },
+  { do = "rush", name = "Mallet Whirl", pose = [1100, 240], speed = 5 },
+  { do = "shot", name = "Jack-in-the-Bomb", pose = 1200, rise = -3, drop = 0.2, shape = "impact", size = 16 },
+]
+super = { do = "rush", name = "Roller Derby Riot", pose = [200, 210, 1100, 1400, 1800], speed = 6 }
+ultimate = { do = "rain", name = "Big Top Finale", pose = 3000, n = 12, shape = "impact", size = 18 }
