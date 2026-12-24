@@ -22,7 +22,7 @@ Every move is played from its real input on the original M.U.G.E.N fighter and o
 
 | command | input | when | state | reached | states visited | damage | sounds | result |
 |---|---|---|---|---|---|---|---|---|
-| qcf_2p | `~D, DF, F, x+y` | stand | 3000 | yes | [10, 3000] | 161 | 41 | identical |
+| qcf_2p | `~D, DF, F, x+y` | stand | 3000 | yes | [10, 3000] | 84 | 30 | identical |
 | qcf_2k | `~D, DF, F, a+b` | stand | 3100 | yes | [10, 3100, 3101, 3102] | 156 | 15 | identical |
 | qcb_2p | `~D, DB, B, x+y` | stand | 3200 | yes | [10, 3200, 3201] | 0 | 3 | identical |
 | fdf_x | `~F, D, DF, x` | stand | 1000 | yes | [20, 10, 1000, 0] | 12 | 6 | identical |
@@ -40,9 +40,9 @@ Every move is played from its real input on the original M.U.G.E.N fighter and o
 | qcb_a | `~D, DB, B, a` | stand | 1200 | yes | [10, 1200, 1201, 1202, 1203, 52, 0] | 60 | 9 | identical |
 | qcb_b | `~D, DB, B, b` | stand | 1210 | yes | [10, 1210, 1211, 1212, 1213, 52, 0] | 60 | 9 | identical |
 | qcb_c | `~D, DB, B, c` | stand | 1220 | yes | [10, 1220, 1221, 1222, 1223, 52, 0] | 0 | 6 | identical |
-| qcf_a | `~D, DF, F, a` | stand | 1300 | yes | [10, 1300, 0] | 54 | 5 | identical |
-| qcf_b | `~D, DF, F, b` | stand | 1310 | yes | [10, 1310, 1313, 12, 0] | 54 | 9 | identical |
-| qcf_c | `~D, DF, F, c` | stand | 1320 | yes | [10, 1320, 1323, 1324, 0] | 54 | 10 | identical |
+| qcf_a | `~D, DF, F, a` | stand | 1300 | yes | [10, 1300, 0] | 54 | 4 | identical |
+| qcf_b | `~D, DF, F, b` | stand | 1310 | yes | [10, 1310, 1313, 12, 0] | 54 | 8 | identical |
+| qcf_c | `~D, DF, F, c` | stand | 1320 | yes | [10, 1320, 1323, 1324, 0] | 54 | 9 | identical |
 | z | `z` | stand | 800 | no | [220, 0] | 60 | 7 | identical |
 | FF | `F, F` | stand | 100 | yes | [20, 0, 100, 0] | 0 | 0 | identical |
 | BB | `B, B` | stand | 105 | yes | [20, 0, 105, 52, 0] | 0 | 1 | identical |
@@ -63,7 +63,7 @@ Every move is played from its real input on the original M.U.G.E.N fighter and o
 | holdfwd | `/$F` | air | 7730 | no | [40, 50, 52, 0] | 0 | 1 | identical |
 | holdfwd | `/$F` | stand | 832 | no | [20, 0] | 0 | 0 | identical |
 | holdback | `/$B` | stand | 855 | no | [20, 0] | 0 | 0 | identical |
-| FF | `F, F` | air | 880 | no | [40, 50, 110, 0] | 0 | 0 | identical |
+| FF | `F, F` | air | 880 | yes | [40, 50, 880, 881, 52, 0] | 0 | 4 | identical |
 | guardpush | `x+y` | stand | 6300 | no | [200, 0] | 18 | 3 | identical |
 
 ## Added by UMF
@@ -72,7 +72,18 @@ Moves that exist only in the bundle (native `moves`, `scripts`, `mugenRoutes`), 
 
 | command | input | when | state | reached | states visited | damage | sounds |
 |---|---|---|---|---|---|---|---|
-| m_bite_overload | `~F, D, DF, x+y` | stand | 103000 | yes | [20, 10, 103000, 0] | 164 | 9 |
-| m_widows_line | `~B, F, c` | stand | 101000 | yes | [20, 101000, 0] | 72 | 5 |
+| m_bite_overload | `~F, D, DF, x+y` | stand | 103000 | yes | [20, 10, 103000, 0] | 300 | 11 |
+| m_widows_line | `~B, F, c` | stand | 101000 | yes | [20, 101000, 0] | 108 | 5 |
+| live_wire | `~F, D, DF, a` | stand | 90200 | yes | [20, 10, 90200, 90205, 90206, 0] | 101 | 6 |
+| baton_storm | `~F, D, DF, b` | stand | 90210 | yes | [20, 10, 90210, 90211, 90212, 0] | 171 | 10 |
+| cartwheel | `~F, D, DF, c` | stand | 90220 | yes | [20, 10, 90220, 0] | 151 | 6 |
+| dive_a | `~D, DB, B, a` | air | 90230 | yes | [40, 50, 90230, 90232, 52, 0] | 101 | 6 |
+| dive_b | `~D, DB, B, b` | air | 90230 | yes | [40, 50, 90230, 90232, 52, 0] | 101 | 6 |
+| dive_c | `~D, DB, B, c` | air | 90230 | yes | [40, 50, 90230, 90232, 52, 0] | 101 | 6 |
+| reflex_x | `~B, D, DB, x` | stand | 90240 | yes | [20, 10, 90240, 0] | 0 | 1 |
+| mine_a | `~B, D, DB, a` | stand | 90250 | yes | [20, 10, 90250, 0] | 108 | 5 |
+| mine_b | `~B, D, DB, b` | stand | 90250 | yes | [20, 10, 90250, 0] | 0 | 3 |
+| mine_c | `~B, D, DB, c` | stand | 90250 | yes | [20, 10, 90250, 0] | 0 | 3 |
+| quinjet | `~F, D, DF, a+b` | stand | 3400 | yes | [20, 10, 3400, 90400, 0] | 138 | 16 |
+| red_ledger | `~D, DF, F, D, DF, F, x+y` | stand | 3500 | yes | [10, 3500, 3501] | 210 | 14 |
 | umf_shield_backup | `~D, DB, B, a+b` | stand | 3300 | yes | [10, 3300] | 48 | 11 |
-| umf_red_ledger | `~D, DF, F, D, DF, F, x+y` | stand | 90100 | yes | [10, 90100, 1320, 1323, 1324, 0] | 54 | 11 |
