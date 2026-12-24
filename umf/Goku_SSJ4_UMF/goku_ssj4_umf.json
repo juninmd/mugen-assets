@@ -4,8 +4,15 @@
     "type": "mugen"
   },
   "author": "Mikel8888",
+  "awakening": {
+    "accent": "#ffd24a",
+    "color": "#ff3020",
+    "element": "ki",
+    "emblem": "ki_blaze"
+  },
   "color": "#c8321e",
   "description": "Goku Super Saiyajin 4, exact M.U.G.E.N migration with a homing Ryu Ken dragon and skill afterimages.",
+  "form": "Poder Total",
   "format": "umf/2",
   "id": "goku_ssj4_umf",
   "moves": [],
