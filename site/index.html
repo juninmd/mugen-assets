@@ -47,7 +47,7 @@ dt{color:var(--mut)}dd{margin:0;overflow-wrap:anywhere}
 <p class="mut" id="count" aria-live="polite">Carregando…</p>
 </header>
 <main><ul class="grid" id="grid"></ul></main>
-<dialog id="det" aria-labelledby="det-t"><div id="det-body"></div><div class="row"><a class="btn pri" id="det-dl" href="#">Baixar zip</a><button type="button" class="btn" id="det-x">Fechar</button></div></dialog>
+<dialog id="det" aria-labelledby="det-t"><div id="det-body"></div><div class="row"><a class="btn pri" id="det-dl" href="#">Baixar zip</a><button type="button" class="btn" id="det-link">Copiar link</button><button type="button" class="btn" id="det-x">Fechar</button></div></dialog>
 <script>
 {
 const REPO = "https://github.com/juninmd/mugen-assets";
@@ -55,7 +55,7 @@ const KINDS = [["chars", "Personagens"], ["stages", "Stages"], ["umf", "UMF"], [
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const mb = (b) => (b / 1048576).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + " MB";
 const $ = (id) => document.getElementById(id);
-let items = [], shortName = {}, kind = "", pack = "", q = "";
+let items = [], shortName = {}, kind = "", pack = "", q = "", lastGrid = "";
 
 const chips = (el, list) => {
   el.innerHTML = list.map(([v, l]) => `<button type="button" data-v="${esc(v)}" aria-pressed="false">${esc(l)}</button>`).join("");
@@ -75,14 +75,42 @@ const card = (it, i) => `<li><button type="button" class="card" data-i="${i}">` 
 function renderGrid() {
   const shown = items.map((it, i) => [it, i]).filter(([it]) => matches(it));
   $("count").textContent = `${shown.length} de ${items.length}`;
-  $("grid").innerHTML = shown.map(([it, i]) => card(it, i)).join("") || '<li class="mut">Nada encontrado.</li>';
+  const html = shown.map(([it, i]) => card(it, i)).join("") || '<li class="mut">Nada encontrado.</li>';
+  if (html === lastGrid) return; // o Voltar não pode trocar o cartão que está com o foco
+  $("grid").innerHTML = lastGrid = html;
 }
 
 function render() {
   chips($("kinds"), KINDS);
   chips($("packs"), [...new Set(items.map((it) => it.pack))].map((p) => [p, shortName[p] || p]));
+  readUrl();
+}
+
+// Busca, filtros e pacote aberto ficam no endereço: dá para compartilhar, e o Voltar fecha os detalhes.
+const idOf = (it) => `${it.kind}/${it.name}`;
+const urlFor = (item) => {
+  const params = new URLSearchParams(Object.entries({ q, tipo: kind, pack, item }).filter(([, v]) => v));
+  return params.size ? `?${params}` : location.pathname;
+};
+const saveFilters = () => history.replaceState(history.state, "", urlFor(""));
+
+function readUrl() {
+  const params = new URLSearchParams(location.search);
+  const value = (name, known) => (known.includes(params.get(name)) ? params.get(name) : "");
+  $("q").value = params.get("q") ?? "";
+  q = $("q").value.trim().toLowerCase();
+  kind = value("tipo", KINDS.map(([v]) => v));
+  pack = value("pack", items.map((it) => it.pack));
   syncChips();
+  const i = items.findIndex((it) => idOf(it) === params.get("item"));
+  if (i >= 0) open(i);
+  else $("det").close();
   renderGrid();
+}
+
+function show(i) {
+  history.pushState({ fromGrid: true }, "", urlFor(idOf(items[i])));
+  open(i);
 }
 
 function open(i) {
@@ -94,13 +122,24 @@ function open(i) {
   $("det-body").innerHTML = `<h2 id="det-t">${esc(it.name)}</h2><img src="${esc(it.preview)}" alt="Prévia de ${esc(it.name)}">` +
     `<dl>${rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
   $("det-dl").href = `${REPO}/raw/main/${it.zip.split("/").map(encodeURIComponent).join("/")}`;
-  $("det").showModal();
+  $("det-link").textContent = "Copiar link";
+  if (!$("det").open) $("det").showModal();
 }
 
-$("q").addEventListener("input", (e) => { q = e.target.value.trim().toLowerCase(); renderGrid(); });
-$("kinds").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { kind = kind === b.dataset.v ? "" : b.dataset.v; syncChips(); renderGrid(); } });
-$("packs").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { pack = pack === b.dataset.v ? "" : b.dataset.v; syncChips(); renderGrid(); } });
-$("grid").addEventListener("click", (e) => { const b = e.target.closest(".card"); if (b) open(+b.dataset.i); });
+$("q").addEventListener("input", (e) => { q = e.target.value.trim().toLowerCase(); saveFilters(); renderGrid(); });
+$("kinds").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { kind = kind === b.dataset.v ? "" : b.dataset.v; saveFilters(); syncChips(); renderGrid(); } });
+$("packs").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { pack = pack === b.dataset.v ? "" : b.dataset.v; saveFilters(); syncChips(); renderGrid(); } });
+$("grid").addEventListener("click", (e) => { const b = e.target.closest(".card"); if (b) show(+b.dataset.i); });
+$("det").addEventListener("close", () => {
+  if (!new URLSearchParams(location.search).has("item")) return;
+  if (history.state?.fromGrid) history.back();
+  else saveFilters();
+});
+$("det-link").addEventListener("click", async () => {
+  await navigator.clipboard.writeText(location.href);
+  $("det-link").textContent = "Link copiado";
+});
+addEventListener("popstate", readUrl);
 $("det-x").addEventListener("click", () => $("det").close());
 $("det").addEventListener("click", (e) => { if (e.target === $("det")) $("det").close(); });
 
