@@ -23,9 +23,9 @@ from story import bonds, load, rivals  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(HERE))
 SPECS = os.path.join(HERE, "specs")
 TOOL = os.environ.get("MUGEN2UMF", "mugen2umf")
-# The readme of these six asks not to be hosted without the author's permission: they have a spec and build by name on
+# The readme of these five asks not to be hosted without the author's permission: they have a spec and build by name on
 # your own machine, but no converted copy of them is published in umf/ until the author agrees.
-AWAITING_AUTHOR = {"Lobo", "MartianManhunter", "Rikard_Megumi", "Thor_Odinson", "Wonder_Woman_New52", "superman"}
+AWAITING_AUTHOR = {"Lobo", "MartianManhunter", "Thor_Odinson", "Wonder_Woman_New52", "superman"}
 DROPPED = {"report.md", "routes.json", "extra.json"}
 EMAIL = re.compile(rb"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
 IN_JSON = re.compile(rb"((?:\\[nrt])*)" + EMAIL.pattern)

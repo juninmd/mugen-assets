@@ -859,17 +859,6 @@
  },
  {
   "kind": "chars",
-  "name": "Rikard_Megumi",
-  "pack": "Rikard's Mugen Characters",
-  "author": "Rikard",
-  "title": "Megumi",
-  "bytes": 1632303,
-  "sha256": "aab28cf76c6c99d656562b27e2b0dbcbe1ac9e14fd946c9c17f64cdcf7bad64c",
-  "zip": "chars/Rikard_Megumi.zip",
-  "preview": "previews/chars/Rikard_Megumi.png"
- },
- {
-  "kind": "chars",
   "name": "Rikard_Mika",
   "pack": "Rikard's Mugen Characters",
   "author": "Rikard",
@@ -3155,8 +3144,8 @@
    "data": "9/9",
    "moves": "28/28"
   },
-  "bytes": 1908472,
-  "sha256": "bb607e2fb3161908dfa0177fc60c0bcafb1062f42f5c1aa17450ecc473c92e3a",
+  "bytes": 1908283,
+  "sha256": "facf2e1a1829d815f99e1bf0bf84e00e5941573af627454f6834b9def62dab24",
   "zip": "umf/Rikard_Mika_UMF.zip",
   "preview": "previews/umf/Rikard_Mika_UMF.png"
  },
@@ -3171,8 +3160,8 @@
    "data": "9/9",
    "moves": "25/25"
   },
-  "bytes": 2153156,
-  "sha256": "7012f7fc1991f42f899ec9e7d02d992b3e0ab425ab743abcc22160b5a793b64a",
+  "bytes": 2152991,
+  "sha256": "872e719214b2d369bfe474b148980310893c4cf4f7a6af781bca67118492e7a8",
   "zip": "umf/Rikard_Sachiel_UMF.zip",
   "preview": "previews/umf/Rikard_Sachiel_UMF.png"
  },

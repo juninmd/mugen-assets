@@ -114,21 +114,3 @@ a_opens = ["Stark! Doth thy armor still hum when lightning kisses it?", "Stark! 
 b_answers = ["It charges. Hit me, I'm at twelve percent.", "Ela carrega. Manda um, estou com doze por cento.", "Se carga. Dale, estoy al doce por ciento."]
 b_opens = ["Look, the prince of hammers. Miss me?", "Olha o príncipe do martelo. Sentiu saudade?", "Mira, el príncipe del martillo. ¿Me extrañaste?"]
 a_answers = ["I missed thy cellar. Thee, a little.", "Senti falta da tua adega. De ti, um pouco.", "Extrañé tu bodega. A ti, un poco."]
-
-[[bond]]
-a = "Rikard_Megumi"
-b = "Rikard_Mika"
-kind = "friend"
-a_opens = ["Your fire dances. Mine just ruins my clothes.", "O seu fogo dança. O meu só estraga minha roupa.", "Tu fuego baila. El mío solo me arruina la ropa."]
-b_answers = ["Because you lead with fear! Lead with the hips!", "Porque o medo é que conduz! Deixa o quadril conduzir!", "¡Porque te guía el miedo! ¡Que te guíen las caderas!"]
-b_opens = ["Blue against red! The stage will look gorgeous.", "Azul contra vermelho! O palco vai ficar lindo.", "¡Azul contra rojo! El escenario quedará precioso."]
-a_answers = ["Is there still a stage? I thought you burned it.", "Ainda tem palco? Achei que você tinha queimado.", "¿Queda escenario? Creí que lo habías quemado."]
-
-[[bond]]
-a = "Rikard_Megumi"
-b = "Rikard_Sachiel"
-kind = "enemy"
-a_opens = ["If the message is for the goddess, she's not in.", "Se a mensagem é para a deusa, ela não está.", "Si el mensaje es para la diosa, no está en casa."]
-b_answers = ["Then I will knock until she opens your eyes.", "Então vou bater até ela abrir os seus olhos.", "Entonces llamaré hasta que ella abra tus ojos."]
-b_opens = ["I remember now. The message had your face on it.", "Agora me lembro. A mensagem tinha o seu rosto.", "Ya recuerdo. El mensaje llevaba tu rostro."]
-a_answers = ["Return to sender. Please. I'm asking nicely.", "Devolva ao remetente. Por favor. Estou pedindo com jeito.", "Devuélvelo al remitente. Por favor. Lo pido bien."]
