@@ -133,7 +133,7 @@
             "damage": 40,
             "level": "medium",
             "hits": 1,
-            "element": "shadow",
+            "element": "neutral",
             "removeTime": 60,
             "hitSound": [
               210,
@@ -156,7 +156,7 @@
             "damage": 40,
             "level": "medium",
             "hits": 1,
-            "element": "shadow",
+            "element": "neutral",
             "removeTime": 60,
             "hitSound": [
               210,
@@ -179,7 +179,7 @@
             "damage": 40,
             "level": "medium",
             "hits": 1,
-            "element": "shadow",
+            "element": "neutral",
             "removeTime": 60,
             "hitSound": [
               210,
@@ -229,7 +229,7 @@
               -1,
               0
             ],
-            "element": "shadow",
+            "element": "neutral",
             "hitSound": [
               210,
               6
@@ -244,7 +244,7 @@
               -1,
               0
             ],
-            "element": "shadow",
+            "element": "neutral",
             "hitSound": [
               210,
               6
@@ -260,7 +260,7 @@
               -4,
               -7
             ],
-            "element": "shadow",
+            "element": "neutral",
             "hitSound": [
               210,
               12
@@ -331,7 +331,7 @@
               -1,
               0
             ],
-            "element": "shadow",
+            "element": "neutral",
             "hitSound": [
               210,
               12
@@ -355,7 +355,7 @@
             "damage": 44,
             "level": "medium",
             "hits": 2,
-            "element": "shadow",
+            "element": "neutral",
             "removeTime": 60,
             "hitSound": [
               210,
@@ -378,7 +378,7 @@
             "damage": 44,
             "level": "medium",
             "hits": 2,
-            "element": "shadow",
+            "element": "neutral",
             "removeTime": 60,
             "hitSound": [
               210,
@@ -401,7 +401,7 @@
             "damage": 60,
             "level": "heavy",
             "hits": 2,
-            "element": "shadow",
+            "element": "neutral",
             "removeTime": 60,
             "hitSound": [
               210,
