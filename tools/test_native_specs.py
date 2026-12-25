@@ -6,6 +6,7 @@ import re
 import sys
 import tempfile
 import unittest
+import zipfile
 
 from PIL import Image
 
@@ -35,8 +36,17 @@ class SpecsTest(unittest.TestCase):
     def test_a_fighter_is_either_converted_or_remade(self):
         self.assertEqual(set(SPECS) & set(REMADE), set())
 
-    def test_a_remade_fighter_is_not_published_before_its_artist_agrees(self):
-        self.assertEqual([n for n in REMADE if os.path.exists(os.path.join(ROOT, "umf", f"{n}_UMF.zip"))], [])
+    def test_a_remade_fighter_names_the_artist_and_carries_the_texts_of_the_original(self):
+        for name, spec in REMADE.items():
+            with zipfile.ZipFile(os.path.join(ROOT, "umf", f"{name}_UMF.zip")) as zf:
+                entries = zf.namelist()
+                note = zf.read(f"{name}_UMF/README.txt").decode()
+                made = json.loads(zf.read(f"{name}_UMF/{name.lower()}_umf.json"))
+            artist = spec.get("credit") or author(name)
+            self.assertIn(artist, note, name)
+            self.assertIn(artist, made["author"], name)
+            self.assertIn("do not put it in the public game", note, name)
+            self.assertTrue(any("/author/" in e for e in entries), name)
 
     def test_every_spec_has_a_complete_story(self):
         self.assertEqual([p for name, spec in EVERY.items() for p in (problems(name, spec, load(name)) if load(name) else [f"{name} has no story"])], [])
