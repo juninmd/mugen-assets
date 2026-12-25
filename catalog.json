@@ -3328,8 +3328,8 @@
   "author": "Ultimate MUGEN",
   "title": "Suzume Kagerou",
   "parity": null,
-  "bytes": 7965338,
-  "sha256": "e3442d235d1e86ea5d5d87b7c547e42f659102705f041e490f32d25fd4755938",
+  "bytes": 7965468,
+  "sha256": "543ce370211bea90b433d02df0e65aa084550645a58c00eff9136a4403e43f25",
   "zip": "umf/Suzume_UMF.zip",
   "preview": "previews/umf/Suzume_UMF.png"
  },

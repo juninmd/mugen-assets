@@ -1,3 +1,4 @@
+import json
 import os
 import shutil
 import struct
@@ -157,6 +158,14 @@ class CheckUmf(unittest.TestCase):
             with tempfile.TemporaryDirectory() as root:
                 probs = self.build(root, {"Hero/" + k: v for k, v in files.items()}, files)
                 self.assertTrue(any(f"takes {key}=other" in p for p in probs), probs)
+
+    def test_umf_form_never_turns_into_another_fighter(self):
+        for target, flagged in (("other", True), ("hero", False)):
+            fighter = {"format": "umf/2", "id": "hero", "abilities": {"forms": [{"id": "last", "character": target}]}}
+            files = {"hero.json": json.dumps(fighter).encode(), "sprites/meta.json": b"{}"}
+            with tempfile.TemporaryDirectory() as root:
+                probs = self.build(root, {"Hero/" + k: v for k, v in files.items()}, files)
+                self.assertEqual(any("turns into other with form last" in p for p in probs), flagged, probs)
 
     def test_umf_fighter_may_name_its_own_sprites(self):
         files = {"hero.json": b'{"format":"umf/2","id":"hero","spriteSet":"hero"}', "sprites/meta.json": b"{}"}
