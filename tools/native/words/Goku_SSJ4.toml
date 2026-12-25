@@ -1,0 +1,24 @@
+nation = "saiyan"
+style = "ki"
+team = "z_fighters"
+align = "hero"
+tags = ["power", "ki", "beam"]
+weak = "ice"
+element = "fire"
+title = ["The Ape Who Kept His Mind", "O Macaco Que Não Perdeu a Cabeça", "El Simio Que No Perdió la Cabeza"]
+bio = ["Turned back into a boy by a careless wish, he crossed the galaxy, got his tail back and faced the golden ape inside him. He came out taller, calmer and covered in red fur.", "Virou criança de novo por um desejo descuidado, cruzou a galáxia, recuperou o rabo e encarou o macaco dourado dentro de si. Saiu de lá mais alto, mais calmo e de pelo vermelho.", "Un deseo descuidado lo volvió niño, cruzó la galaxia, recuperó la cola y encaró al simio dorado que llevaba dentro. Salió más alto, más sereno y cubierto de pelo rojo."]
+motive = ["The rift smells like the ocean on a full moon. He wants to know who is howling on the other side, and if they fight well.", "A fenda tem cheiro de mar em noite de lua cheia. Ele quer saber quem uiva do outro lado, e se luta bem.", "La grieta huele a mar en noche de luna llena. Quiere saber quién aúlla al otro lado, y si pelea bien."]
+
+[[forms]]
+id = "limit_breaker"
+line = ["Seven friends lent me a hand. I'll give it back later.", "Sete amigos me deram uma força. Depois eu devolvo.", "Siete amigos me echaron una mano. Luego se la devuelvo."]
+
+[[forms]]
+id = "ssj5"
+line = ["Red was the warning. This is what comes after it.", "O vermelho era o aviso. Isto é o que vem depois.", "El rojo era el aviso. Esto es lo que viene después."]
+
+[lines]
+intro = [["I waited years for someone tall enough to hit me here.", "Esperei anos por alguém com altura para me acertar aqui.", "Esperé años a alguien con altura para pegarme aquí."], ["No rush. The moon is up all night.", "Sem pressa. A lua fica no céu a noite toda.", "Sin prisa. La luna está ahí toda la noche."]]
+taunt = [["Even the tail is bored. Look at it.", "Até o rabo está entediado. Olha só.", "Hasta la cola se aburre. Mírala."], ["That was a good one. Now do it like you mean it.", "Essa foi boa. Agora faz de novo, mas pra valer.", "Esa estuvo bien. Ahora hazlo en serio."]]
+win = [["You can still get stronger. So can I. Same time tomorrow?", "Ainda dá pra você ficar mais forte. Eu também. Amanhã de novo?", "Aún puedes hacerte más fuerte. Yo también. ¿Mañana igual?"], ["Being a grown-up again has its perks. Reach, mostly.", "Ser adulto de novo tem vantagens. O alcance, principalmente.", "Ser adulto otra vez tiene ventajas. Sobre todo el alcance."]]
+low = [["Heh. There it is. My heart hasn't jumped like this in years.", "Heh. Agora sim. Fazia anos que o coração não pulava assim.", "Je. Ahí está. Hacía años que el corazón no me saltaba así."]]

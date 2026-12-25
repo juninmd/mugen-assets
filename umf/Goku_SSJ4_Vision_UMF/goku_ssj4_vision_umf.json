@@ -1,4 +1,34 @@
 {
+  "abilities": {
+    "forms": [
+      {
+        "attack": 1.3,
+        "awakening": {
+          "accent": "#fff0a0",
+          "color": "#ffc84a",
+          "element": "light",
+          "emblem": "ape"
+        },
+        "cost": 1000,
+        "defense": 1.2,
+        "id": "golden_moon",
+        "name": "Lua Dourada"
+      },
+      {
+        "attack": 1.3,
+        "awakening": {
+          "accent": "#ffd24a",
+          "color": "#ff2a3c",
+          "element": "fire",
+          "emblem": "ki_blaze"
+        },
+        "cost": 1000,
+        "defense": 1.2,
+        "id": "crimson_echo",
+        "name": "Eco Carmesim"
+      }
+    ]
+  },
   "anims": {},
   "art": {
     "type": "mugen"
@@ -15,6 +45,7 @@
   "form": "Lua Dourada",
   "format": "umf/2",
   "id": "goku_ssj4_vision_umf",
+  "intro": "Keep your eyes on me. Well, on the last one of me.",
   "moves": [],
   "mugen": {
     "anims": {
@@ -26244,6 +26275,113 @@
     ]
   },
   "name": "Goku SSJ4 Vision",
+  "profile": {
+    "affiliation": {
+      "en": "Z Fighters",
+      "es": "Guerreros Z",
+      "pt": "Guerreiros Z"
+    },
+    "alignment": "hero",
+    "bio": {
+      "en": "In his timeline the golden ape never went to sleep: the two made a deal and share the body. He moves so fast that what you hit is usually where he was a moment ago.",
+      "es": "En su línea temporal el simio dorado nunca se durmió: hicieron un trato y comparten el cuerpo. Es tan rápido que casi siempre golpeas el lugar donde estaba.",
+      "pt": "Na linha do tempo dele o macaco dourado nunca dormiu: os dois fizeram um trato e dividem o corpo. Ele é tão rápido que você quase sempre acerta o lugar onde ele estava."
+    },
+    "country": "saiyan",
+    "fightingStyle": {
+      "en": "Ki and martial arts",
+      "es": "Ki y artes marciales",
+      "pt": "Ki e artes marciais"
+    },
+    "motive": {
+      "en": "He met his own afterimage in the rift, and it did not copy him: it threw the first punch. He came to find out who taught it.",
+      "es": "Encontró su propia estela en la grieta, y no lo imitó: dio el primer golpe. Vino a averiguar quién le enseñó.",
+      "pt": "Ele encontrou o próprio rastro na fenda, e o rastro não o imitou: deu o primeiro soco. Ele veio descobrir quem ensinou."
+    },
+    "nationality": {
+      "en": "Saiyan",
+      "es": "Saiyajin",
+      "pt": "Saiyajin"
+    },
+    "origin": {
+      "en": "Planet Vegeta",
+      "es": "Planeta Vegeta",
+      "pt": "Planeta Vegeta"
+    },
+    "tags": [
+      "speed",
+      "ki",
+      "beam"
+    ],
+    "title": {
+      "en": "The Echo of the Golden Moon",
+      "es": "El Eco de la Luna Dorada",
+      "pt": "O Eco da Lua Dourada"
+    },
+    "weakness": "ice"
+  },
+  "rivals": {
+    "goku_base_umf": {
+      "intro": "Look at you, no gold, no fur. You'll love what's next.",
+      "kind": "mentor",
+      "taunt": "Sure. Step one: be hungry in five places at once.",
+      "translations": {
+        "es": {
+          "intro": "Mírate, sin dorado y sin pelo. Te va a encantar lo que viene.",
+          "taunt": "Claro. Paso uno: ten hambre en cinco sitios a la vez."
+        },
+        "pt": {
+          "intro": "Olha só, sem dourado e sem pelo. Você vai adorar o resto.",
+          "taunt": "Claro. Passo um: sinta fome em cinco lugares ao mesmo tempo."
+        }
+      }
+    },
+    "goku_ssj4_umf": {
+      "intro": "You put your ape to sleep. Mine says that's rude.",
+      "kind": "rival",
+      "taunt": "Me. I'm eating for two, and one is a giant ape.",
+      "translations": {
+        "es": {
+          "intro": "Tú dormiste a tu simio. El mío dice que es de mala educación.",
+          "taunt": "Yo. Como por dos, y uno es un simio gigante."
+        },
+        "pt": {
+          "intro": "Você botou o seu macaco para dormir. O meu achou feio.",
+          "taunt": "Eu. Como por dois, e um deles é um macaco gigante."
+        }
+      }
+    },
+    "krilin_umf": {
+      "intro": "Krillin! Which one of me did you see first?",
+      "kind": "friend",
+      "taunt": "You did it first. I just never stopped doing it.",
+      "translations": {
+        "es": {
+          "intro": "¡Krilin! ¿Cuál de mí viste primero?",
+          "taunt": "Tú lo hiciste primero. Yo solo no paré nunca."
+        },
+        "pt": {
+          "intro": "Kuririn! Qual de mim você viu primeiro?",
+          "taunt": "Você fez primeiro. Eu só nunca mais parei de fazer."
+        }
+      }
+    },
+    "piccolo_umf": {
+      "intro": "You blew up a moon once. My other half remembers.",
+      "kind": "teammate",
+      "taunt": "Does yours also argue about dinner?",
+      "translations": {
+        "es": {
+          "intro": "Una vez volaste una luna. Mi otra mitad se acuerda.",
+          "taunt": "¿El tuyo también discute por la cena?"
+        },
+        "pt": {
+          "intro": "Você já explodiu uma lua. A minha outra metade lembra.",
+          "taunt": "O seu também briga por causa do jantar?"
+        }
+      }
+    }
+  },
   "scripts": {
     "cns": [
       "[Statedef -2]\n\n[State -2, Afterimage Shunkan Ido ground]\ntype = AfterImage\ntrigger1 = StateNo = 7500 && Time = 1\ntime = 25\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Shunkan Ido ground 2]\ntype = AfterImage\ntrigger1 = StateNo = 7510 && Time = 1\ntime = 25\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Shunkan Ido back]\ntype = AfterImage\ntrigger1 = StateNo = 7520 && Time = 1\ntime = 25\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Shunkan Ido back 2]\ntype = AfterImage\ntrigger1 = StateNo = 7530 && Time = 1\ntime = 25\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Shunkan Ido air back]\ntype = AfterImage\ntrigger1 = StateNo = 7535 && Time = 1\ntime = 25\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Shunkan Ido air]\ntype = AfterImage\ntrigger1 = StateNo = 7550 && Time = 1\ntime = 25\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Kamehameha]\ntype = AfterImage\ntrigger1 = StateNo = 1700 && Time = 1\ntime = 60\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Kamehameha air]\ntype = AfterImage\ntrigger1 = StateNo = 31700 && Time = 1\ntime = 60\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Super Kamehameha]\ntype = AfterImage\ntrigger1 = StateNo = 1800 && Time = 1\ntime = 60\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Super Kamehameha air]\ntype = AfterImage\ntrigger1 = StateNo = 31800 && Time = 1\ntime = 60\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Kamehameha x10]\ntype = AfterImage\ntrigger1 = StateNo = 1900 && Time = 1\ntime = 60\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Fireball barrage]\ntype = AfterImage\ntrigger1 = StateNo = 1390 && Time = 1\ntime = 45\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Fireball barrage 2]\ntype = AfterImage\ntrigger1 = StateNo = 2390 && Time = 1\ntime = 45\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Dragon Fist]\ntype = AfterImage\ntrigger1 = StateNo = 3030 && Time = 1\ntime = 60\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Flight]\ntype = AfterImage\ntrigger1 = StateNo = 3001 && Time = 1\ntime = 40\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Flight dash]\ntype = AfterImage\ntrigger1 = StateNo = 3115 && Time = 1\ntime = 40\nlength = 8\nframegap = 3\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State -2, Afterimage Clear on Hit]\ntype = AfterImageTime\ntrigger1 = MoveType = H\ntime = 0\n",
@@ -26274,6 +26412,63 @@
     "override": true
   },
   "series": "Dragon Ball",
+  "speech": {
+    "intro": [
+      {
+        "en": "Keep your eyes on me. Well, on the last one of me.",
+        "es": "No me pierdas de vista. Bueno, al último de mí.",
+        "pt": "Fique de olho em mim. Quer dizer, no último de mim."
+      },
+      {
+        "en": "We both want to fight you. We drew straws, I won.",
+        "es": "Los dos queremos pelear contigo. Lo echamos a suertes, gané.",
+        "pt": "Nós dois queremos lutar com você. Tiramos na sorte, deu eu."
+      }
+    ],
+    "lowLife": [
+      {
+        "en": "Easy, big guy. We don't break the moon over this.",
+        "es": "Calma, grandote. No vamos a romper la luna por esto.",
+        "pt": "Calma, grandão. Não vamos quebrar a lua por causa disso."
+      }
+    ],
+    "taunt": [
+      {
+        "en": "Nice hit. That one of me left a second ago.",
+        "es": "Buen golpe. Ese de mí se fue hace un segundo.",
+        "pt": "Belo golpe. Esse de mim já foi embora faz um segundo."
+      },
+      {
+        "en": "The ape says you look tasty. I told him you're a guest.",
+        "es": "El simio dice que te ves rico. Le dije que eres invitado.",
+        "pt": "O macaco diz que você parece gostoso. Falei que é visita."
+      }
+    ],
+    "transform": [
+      {
+        "en": "The big guy wants a turn. Mind the furniture.",
+        "es": "El grandote quiere su turno. Cuidado con los muebles.",
+        "pt": "O grandão quer a vez dele. Cuidado com os móveis."
+      },
+      {
+        "en": "Count how many of me you see. Now guess again.",
+        "es": "Cuenta cuántos de mí ves. Ahora adivina otra vez.",
+        "pt": "Conte quantos de mim você vê. Agora chute de novo."
+      }
+    ],
+    "win": [
+      {
+        "en": "Don't chase the light. Wait where it's going to stop.",
+        "es": "No persigas la luz. Espera donde se va a detener.",
+        "pt": "Não corra atrás da luz. Espere onde ela vai parar."
+      },
+      {
+        "en": "Two minds, one stomach. Guess who's paying for lunch.",
+        "es": "Dos cabezas, un estómago. Adivina quién paga el almuerzo.",
+        "pt": "Duas cabeças, um estômago. Adivinha quem paga o almoço."
+      }
+    ]
+  },
   "stats": {
     "attack": 130.0,
     "defense": 130.0,
@@ -26298,5 +26493,7 @@
       13.0,
       15.0
     ]
-  }
+  },
+  "taunt": "Nice hit. That one of me left a second ago.",
+  "winQuote": "Don't chase the light. Wait where it's going to stop."
 }
