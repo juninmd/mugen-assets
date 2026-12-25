@@ -1,0 +1,77 @@
+# Daichi Ginrou: recipe read by rework.py. Coordinates are pixels of the 400x400 drawing.
+airborne = ["special4", "04_special"]
+full = ["17_power2", "04_special"]
+behind = ["04_special", "16_power1", "17_power2", "06_victory"]
+specks = 0.02
+
+[reach]
+04_special = 50
+
+[anims]
+powerUp = ["15_power0_pre*3", "15_power0*4", "powerup01*4", "16_power1*5", "17_power2_full*5"]
+run = ["sg_run_run0*4", "sg_run_run1*4", "sg_run_mid*3", "sg_run_run2*4", "sg_run_run3*4"]
+
+[erase]
+09_hit1 = [[230, 0, 330, 70]]
+10_hit2 = [[212, 0, 330, 136]]
+11_hit3 = [[198, 0, 360, 118], [252, 118, 360, 152]]
+
+[clone]
+str1 = [[327, 128, 346, 172, -17]]
+02_attack1 = [[327, 128, 346, 172, -17]]
+
+[[split]]
+rules = [[36, 66, 0.45, 0.75]]
+sprites = ["jab1", "str1", "02_attack1", "04_special", "15_power0", "16_power1", "special1", "special4", "sweep0"]
+mend = ["04_special"]
+
+[[split]]
+rules = [[36, 72, 0.1, 0.82], [14, 40, 0.75, 0.8]]
+sprites = ["lk1", "hk1", "03_attack2", "05_projectile", "17_power2"]
+protect = { lk1 = [[0, 128, 272, 400], [0, 60, 195, 400]], hk1 = [[0, 128, 272, 400], [0, 60, 195, 400]], 03_attack2 = [[0, 128, 272, 400], [0, 60, 195, 400]], 05_projectile = [[0, 0, 230, 400]] }
+
+[[split]]
+rules = [[325, 355, 0.2, 0.8]]
+drop = true
+sprites = ["04_special", "16_power1"]
+
+[swap]
+# The white star of the blow covered the chest of these hit drawings, so a clean one leans back in their place.
+hitH3 = "hitB3"
+11_hit3 = "hitB3"
+hitH2 = "hitB2"
+10_hit2 = "hitB2"
+
+[breathe]
+hitB2 = ["hitLightImpact", { lean = -0.03 }]
+hitB3 = ["hitLightImpact", { lean = -0.09, squash = 0.96 }]
+
+[limb]
+jab1 = [213, 144, 327, 141]
+str1 = [221, 149, 360, 150]
+lk1 = { from = [174, 244], to = [230, 125], wide = 34, turn = 10, stretch = false }
+hk1 = { from = [174, 244], to = [230, 125], wide = 34, turn = 10, stretch = false }
+cjab1 = [226, 235, 287, 217]
+clk = [156, 322, 386, 370]
+sweep1 = [156, 322, 386, 370]
+ajab = [265, 195, 331, 168]
+akick = [174, 235, 350, 380]
+special2 = [261, 104, 304, 23]
+04_special = [235, 113, 261, 49]
+02_attack1 = [221, 149, 360, 150]
+special4 = [206, 115, 340, 95]
+special1 = [213, 144, 322, 141]
+03_attack2 = { from = [174, 244], to = [230, 125], wide = 34, turn = 10, stretch = false }
+lowKick = [156, 322, 386, 370]
+airLowKick = [174, 235, 350, 380]
+
+# The second hit of the uppercut lost the rival; it now travels with them.
+[move.daybreak]
+moves = [{ at = 1, vel = [4.0, 0] }, { at = 4, vel = [2.6, -6] }, { at = 5, vel = [2.2, -8.4] }]
+[move.ex_daybreak]
+moves = [{ at = 1, vel = [5.0, 0] }, { at = 3, vel = [2.6, -6] }, { at = 4, vel = [2.2, -8.4] }]
+
+# White steel and pale hair went with the effect here: what was inside their outline comes back.
+[refill]
+02_attack1 = [[0, 0, 400, 400]]
+str1 = [[0, 0, 400, 400]]

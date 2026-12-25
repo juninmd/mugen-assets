@@ -1,0 +1,68 @@
+# Mikazuki Oboro: recipe read by rework.py. Coordinates are pixels of the 400x400 drawing.
+# sp1 showed another character, so the drawing of his own low cut takes its place.
+full = ["17_power2", "04_special"]
+behind = ["16_power1", "17_power2"]
+alone = ["16_power1", "hk0", "hk1", "hk2", "cjab1", "special0", "special1", "special2", "special3", "special4", "03_attack2", "12_fall1", "13_fall2", "15_power0", "11_hit3"]
+blades = ["jab1", "str1", "hk1", "hk2", "cjab1", "02_attack1", "special0", "special1", "special3"]
+
+[reach]
+04_special = 70
+
+[swap]
+sp1 = "special3"
+
+[anims]
+# The final boss moves faster than everybody else.
+idle = ["idle0*7", "idle1*7", "idle2*8", "idle3*8"]
+run = ["sg_run_run0_fx*3", "sg_run_run1_fx*3", "sg_run_run2_fx*3", "sg_run_run3_fx*3"]
+powerUp = ["15_power0_pre*3", "15_power0*4", "powerup01*4", "16_power1*5", "17_power2_full*5"]
+
+[breathe]
+idle0 = ["intro0", {}]
+idle1 = ["intro0", { breathe = 1.4 }]
+idle2 = ["intro0", { breathe = 2.8, lean = 0.004 }]
+idle3 = ["intro0", { breathe = 4.0, lean = 0.007 }]
+
+[erase]
+05_projectile = [[252, 0, 400, 300]]
+11_hit3 = [[190, 0, 400, 110], [190, 385, 260, 400]]
+
+[star]
+jumpUp = [[180, 60, 205, 98]]
+11_hit3 = [[180, 60, 400, 195], [100, 375, 400, 400]]
+
+[cut]
+04_special = [[247, 0, 400, 140], [225, 140, 400, 400], [212, 170, 400, 400]]
+
+[[split]]
+rules = [[345, 12, 0.5, 0.35]]
+sprites = ["str1", "02_attack1"]
+pale = 60
+protect = { "*" = [[0, 0, 300, 400]] }
+
+[[split]]
+rules = [[345, 20, 0.6, 0.6]]
+book = ["intro0", "guard", "hitL2", "walk0"]
+sprites = ["16_power1", "17_power2"]
+pale = 60
+
+[limb]
+jab1 = [225, 202, 307, 195]
+str1 = [188, 243, 356, 253]
+lk1 = [220, 330, 386, 371]
+hk1 = [241, 220, 371, 333]
+hk2 = [209, 218, 381, 261]
+cjab1 = [219, 219, 385, 222]
+clk = [220, 330, 386, 371]
+sweep1 = [200, 335, 302, 380]
+ajab = [221, 225, 373, 197]
+akick = [220, 275, 365, 387]
+05_projectile = [150, 185, 246, 159]
+04_special = [150, 170, 200, 115]
+special1 = [209, 218, 381, 261]
+special3 = [241, 220, 371, 333]
+special0 = [219, 219, 385, 222]
+02_attack1 = [188, 243, 356, 253]
+03_attack2 = [190, 200, 359, 108]
+lowKick = [220, 330, 386, 371]
+airLowKick = [220, 275, 365, 387]

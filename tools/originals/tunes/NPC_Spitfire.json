@@ -1,0 +1,15 @@
+{
+ "haste": {},
+ "hitstun": {
+  "jab": 14,
+  "lkick": 13,
+  "string_a": 13
+ },
+ "step": {
+  "comet": 3.0,
+  "launcher": 3.0,
+  "overhead": 1.5,
+  "starburst": 3.0,
+  "strong": 1.5
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "haste": {
+  "gale": 4,
+  "super": 7,
+  "triad": 14,
+  "triadUlt": 11
+ },
+ "hitstun": {
+  "cjab": 15,
+  "clk": 15,
+  "hkick": 24,
+  "lunge": 24,
+  "strong": 24
+ },
+ "step": {
+  "ajab2": 6.0,
+  "ex_rise": 1.5,
+  "hkick": 6.0,
+  "rise": 3.0,
+  "strong": 4.5,
+  "sweep": 1.5,
+  "tempest": 1.5
+ }
+}

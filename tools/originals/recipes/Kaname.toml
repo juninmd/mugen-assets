@@ -1,0 +1,73 @@
+# Kaname Fuyutsuki: recipe read by rework.py. Coordinates are pixels of the 400x400 drawing.
+airborne = ["04_special", "special2", "special4", "mr2"]
+full = ["17_power2"]
+behind = ["06_victory", "16_power1", "17_power2", "special4"]
+alone = ["jumpStart", "land", "sweep0", "15_power0"]
+blades = ["jab1", "str1", "hk1", "hk2", "cjab1", "ajab", "05_projectile", "mr1", "special1", "special2", "special3", "special5", "03_attack2", "04_special", "02_attack1"]
+
+[swap]
+# The white star of the blow covered the chest of these hit drawings, so a clean one leans back in their place.
+hitH3 = "hitB3"
+11_hit3 = "hitB3"
+hitH2 = "hitB2"
+10_hit2 = "hitB2"
+sp1 = "hk1"
+
+[graft]
+04_special = "special2"
+02_attack1 = "special1"
+str1 = "special5"
+03_attack2 = "special5"
+
+[scale]
+11_hit3 = 1.0
+
+[erase]
+09_hit1 = [[232, 60, 270, 110]]
+10_hit2 = [[240, 45, 340, 118], [262, 118, 340, 165]]
+11_hit3 = [[195, 20, 370, 115], [215, 115, 370, 164]]
+
+[anims]
+powerUp = ["15_power0_pre*3", "15_power0*4", "powerup01*4", "16_power1*5", "17_power2_full*5"]
+
+[breathe]
+hitB2 = ["hitLightImpact", { lean = -0.03 }]
+hitB3 = ["hitLightImpact", { lean = -0.09, squash = 0.96 }]
+idle0 = ["idle0", {}]
+idle1 = ["idle0", { breathe = 1.4 }]
+idle2 = ["idle0", { breathe = 2.8, lean = 0.004 }]
+idle3 = ["idle0", { breathe = 4.0, lean = 0.007 }]
+
+[[split]]
+rules = [[175, 225, 0.08, 0.8]]
+white = true
+book = ["jab1", "hk1", "hk2", "guard", "special1", "walk0"]
+sprites = ["04_special", "02_attack1", "str1", "03_attack2", "05_projectile", "06_victory", "special4", "16_power1", "17_power2"]
+pale = 115
+
+[limb]
+jab1 = [202, 223, 374, 232]
+str1 = [220, 214, 355, 342]
+lk1 = [200, 320, 386, 378]
+hk1 = [220, 214, 355, 342]
+hk2 = [186, 212, 383, 260]
+cjab1 = [202, 223, 374, 232]
+clk = [200, 320, 386, 378]
+sweep1 = [200, 320, 386, 378]
+ajab = [196, 155, 375, 95]
+akick = [200, 250, 350, 375]
+05_projectile = [189, 237, 296, 237]
+mr1 = [251, 199, 358, 70]
+special2 = [196, 155, 375, 95]
+special5 = [220, 214, 355, 342]
+special3 = [202, 223, 374, 232]
+03_attack2 = [220, 214, 355, 342]
+04_special = [196, 155, 375, 95]
+02_attack1 = [186, 212, 383, 260]
+special1 = [186, 212, 383, 260]
+lowKick = [200, 320, 386, 378]
+airLowKick = [200, 250, 350, 375]
+
+# White steel and pale hair went with the effect here: what was inside their outline comes back.
+[refill]
+05_projectile = [[0, 0, 400, 400]]
