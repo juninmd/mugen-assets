@@ -1,0 +1,39 @@
+name = "Carnage"
+credit = "JC"
+series = "Marvel Comics"
+nation = "us"
+team = "none"
+style = "symbiote"
+align = "villain"
+tags = ["brawler", "rushdown", "mixup"]
+title = ["The Red Slaughter", "O Massacre Vermelho", "La Masacre Roja"]
+bio = [
+  "Venom's offspring dripped into a prison cell and found Cletus Kasady, who was already a monster. They never say \"we\". They say \"I\".",
+  "A cria de Venom pingou numa cela e encontrou Cletus Kasady, que já era um monstro. Os dois nunca dizem \"nós\". Dizem \"eu\".",
+  "La cría de Venom goteó en una celda y encontró a Cletus Kasady, que ya era un monstruo. Nunca dicen \"nosotros\". Dicen \"yo\".",
+]
+quotes = ["Carnage rules!", "No plan, no reason. That's the beauty of it.", "Tell Daddy I said hi."]
+element = "dark"
+weak = "fire"
+color = "#e0182c"
+accent = "#ffb08a"
+emblem = "eclipse"
+form = "Dark Carnage"
+passive = "fury"
+height = 122
+scale = 1.046
+attack = 1.08
+boost = 1.4
+palette = 2
+specials = [
+  { do = "shot", name = "Bone Shard Volley", pose = 232, n = 3, size = 14, speed = 7.5 },
+  { do = "rush", name = "Axe-Hand Spree", pose = [222, 240], speed = 6.5 },
+  { do = "throw", name = "Family Embrace", pose = 4100, toss = 860, drain = 40 },
+]
+super = { do = "pillar", name = "Ravencroft Riot", pose = 3904, n = 5, size = 26 }
+ultimate = { do = "rush", name = "Maximum Slaughter", pose = [200, 210, 220, 222, 240, 4100, 3904], speed = 7 }
+
+[portrait]
+sprite = [3002, 0]
+bust = [5, 45, 125, 185]
+face = [22, 62, 92, 132]

@@ -17,7 +17,7 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.dirname(HERE)]
-from build import ROOT, author, author_notes, convert, pack  # noqa: E402
+from build import ROOT, author_notes, convert, pack  # noqa: E402
 from bundle import FORM_ATTACK, FORM_DEFENSE, LEXICON, profile, read_toml, speech, three  # noqa: E402
 from effects import Effects  # noqa: E402
 from kit import BANK, KICK, STRIKE, SWING, slug  # noqa: E402
@@ -363,7 +363,7 @@ def fighter(name, spec, story, poses, bond_lines):
 
 NOTE = """{title} UMF
 
-Drawings by {credit}, from the M.U.G.E.N character in chars/{name}.zip. All credit for the art is theirs; their own texts are in author/.
+Drawings by {credit}, from the M.U.G.E.N character {name}. All credit for the art is theirs; their own texts are in author/.
 
 A native umf/2 fighter made from zero for ultimate-mugen: movement, timing, hit boxes, moves, effects, sounds, story and lines are ours.
 No code, command, sound or number of the original character is used.
@@ -377,7 +377,6 @@ Rebuild: python tools/native/remake.py {name}
 
 def build(name, out, plain=None):
     spec = read_toml(os.path.join(REMAKES, f"{name}.toml"))
-    spec["credit"] = spec.get("credit") or author(name)
     with tempfile.TemporaryDirectory() as tmp:
         folder = plain or os.path.join(tmp, "pictures")
         if not plain:
