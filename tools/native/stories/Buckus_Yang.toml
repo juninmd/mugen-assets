@@ -1,0 +1,42 @@
+motive = ["Yun signed both of them up without asking. Yang came to keep his brother alive and, if there is time, to win the thing properly.", "Yun inscreveu os dois sem perguntar. Yang veio manter o irmão vivo e, se sobrar tempo, vencer isto direito.", "Yun inscribió a los dos sin preguntar. Yang vino a mantener vivo a su hermano y, si queda tiempo, a ganar como es debido."]
+
+[[forms]]
+name = "Still Water"
+element = "water"
+emblem = "lotus"
+color = "#6ac8e0"
+accent = "#ffffff"
+line = ["Quiet now. Let me hear where you are weak.", "Silêncio. Deixe-me ouvir onde você é fraco.", "Silencio. Déjame oír dónde eres débil."]
+move = { do = "rise", name = "Reed Cutter", pose = 1007, speed = 9 }
+
+[[forms]]
+name = "Mantis Sage"
+element = "wind"
+emblem = "crescents"
+color = "#8af0a0"
+accent = "#ffffff"
+line = ["Grandfather needed forty years for this. I read ahead.", "O vovô levou quarenta anos nisto. Eu adiantei a leitura.", "El abuelo tardó cuarenta años en esto. Yo me adelanté."]
+move = { do = "wave", name = "Thousand Reeds", pose = 1300, n = 3 }
+
+[extra]
+do = "counter"
+name = "Folded Wings"
+pose = 1003
+stance = 0
+
+[lines]
+intro = [
+  ["My brother is parking his skateboard. We have two minutes.", "Meu irmão está guardando o skate. Temos dois minutos.", "Mi hermano está guardando el monopatín. Tenemos dos minutos."],
+  ["I already saw how this ends. You trip on the third step.", "Já vi como isto acaba. Você tropeça no terceiro passo.", "Ya vi cómo acaba esto. Tropiezas en el tercer paso."],
+]
+taunt = [
+  ["You swing like a man chasing a fly with a door.", "Você bate como quem caça mosca com uma porta.", "Golpeas como quien caza moscas con una puerta."],
+  ["Do you always announce your punches, or am I special?", "Você sempre avisa antes de socar ou eu sou especial?", "¿Siempre avisas antes de golpear o soy especial?"],
+]
+win = [
+  ["Eleven cuts. You noticed three. That is above average.", "Onze cortes. Você notou três. Está acima da média.", "Once cortes. Notaste tres. Está por encima de la media."],
+  ["Don't tell Yun it was close. He would talk for a week.", "Não conte ao Yun que foi apertado. Ele falaria uma semana.", "No le digas a Yun que fue reñido. Hablaría una semana entera."],
+]
+low = [
+  ["A bent reed is not a broken one.", "Junco dobrado não é junco quebrado.", "Un junco doblado no es un junco roto."],
+]

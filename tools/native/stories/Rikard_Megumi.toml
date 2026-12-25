@@ -1,0 +1,45 @@
+motive = [
+  "Someone in this tournament is said to know how to seal a goddess. Megumi signed up under a false name and forgot to use it.",
+  "Dizem que alguém neste torneio sabe selar uma deusa. Megumi se inscreveu com nome falso e esqueceu de usar.",
+  "Dicen que alguien en este torneo sabe sellar a una diosa. Megumi se inscribió con nombre falso y olvidó usarlo.",
+]
+
+[[forms]]
+name = "Blue Flame"
+element = "fire"
+emblem = "ki_blaze"
+color = "#4a8cff"
+accent = "#d0e4ff"
+line = ["Stay calm, stay calm... oh no, my sleeves.", "Calma, calma... ai não, as minhas mangas.", "Calma, calma... ay no, mis mangas."]
+move = { do = "wave", name = "Low Tide of Fire", pose = 1001, size = 40 }
+
+[[forms]]
+name = "Moon Goddess"
+element = "dark"
+emblem = "moon"
+color = "#b04aff"
+accent = "#ff4a6a"
+line = ["The girl is asleep. You may kneel to me instead.", "A menina dormiu. Pode se ajoelhar para mim.", "La chica duerme. Puedes arrodillarte ante mí."]
+move = { do = "rain", name = "Tears of the Tide", pose = "750:1-4", n = 10, shape = "crescent", size = 16, color = "#b04aff" }
+
+[extra]
+do = "counter"
+name = "Don't Touch My Hair"
+stance = 0
+pose = 220
+seen = true
+
+[lines]
+intro = [
+  ["I don't know the rules. Nobody follows them anyway.", "Não sei as regras. Ninguém respeita mesmo.", "No sé las reglas. Total, nadie las respeta."],
+  ["If my eyes turn red, please run. I mean it.", "Se meus olhos ficarem vermelhos, corra. É sério.", "Si mis ojos se ponen rojos, corre. Lo digo en serio."],
+]
+taunt = [
+  ["I raised a little brother. You don't tire me out.", "Eu criei um irmão mais novo. Você não me cansa.", "Crié a un hermano menor. Tú no me cansas."],
+  ["Say something romantic or get out of my way.", "Diga algo romântico ou saia da frente.", "Di algo romántico o apártate."],
+]
+win = [
+  ["You're breathing. Good. I counted twice.", "Está respirando. Que bom. Contei duas vezes.", "Respiras. Qué bien. Lo conté dos veces."],
+  ["If two boys ask, you never saw me. Promise?", "Se dois rapazes perguntarem, você não me viu. Promete?", "Si dos chicos preguntan, no me viste. ¿Lo prometes?"],
+]
+low = [["No... she's laughing. She only laughs before.", "Não... ela está rindo. Ela só ri antes.", "No... se está riendo. Solo se ríe antes."]]

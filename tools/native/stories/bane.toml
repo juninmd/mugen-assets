@@ -1,0 +1,40 @@
+motive = ["Every champion here has a back. Bane has read them all like books and wants to reach the last chapter.", "Todo campeão aqui tem uma coluna. Bane leu cada um como um livro e quer chegar ao último capítulo.", "Cada campeón de aquí tiene una espalda. Bane los leyó como libros y quiere llegar al último capítulo."]
+
+[[forms]]
+name = "King of Peña Duro"
+element = "earth"
+emblem = "crown"
+color = "#c8b08a"
+accent = "#6aff5a"
+line = ["No serum yet. This strength I earned in a flooded cell.", "Ainda sem soro. Esta força eu ganhei numa cela alagada.", "Aún sin suero. Esta fuerza la gané en una celda inundada."]
+move = { do = "rise", name = "Gargoyle Breaker", pose = 1204 }
+
+[[forms]]
+name = "Venom Overdose"
+element = "earth"
+emblem = "ropes"
+color = "#6aff5a"
+accent = "#ffffff"
+line = ["Open the valve. Let the poison meet the man who beat it.", "Abra a válvula. Que o veneno reveja o homem que o venceu.", "Abre la válvula. Que el veneno vea al hombre que lo venció."]
+move = { do = "wave", name = "Santa Prisca Quake", pose = 1117, n = 2 }
+
+[extra]
+do = "counter"
+name = "Chess Player's Patience"
+stance = 0
+pose = 1100
+
+[lines]
+intro = [
+  ["I studied you for three months. You were a short read.", "Estudei você por três meses. Foi uma leitura curta.", "Te estudié tres meses. Fuiste una lectura corta."],
+  ["Osito sends regards. My bear has judged you, and he is strict.", "Osito manda lembranças. Meu urso julgou você, e ele é severo.", "Osito manda saludos. Mi oso te juzgó, y es severo."],
+]
+taunt = [
+  ["Do you hear that sound? It is your spine, asking for terms.", "Ouviu esse som? É a sua coluna pedindo para negociar.", "¿Oyes ese sonido? Es tu columna pidiendo negociar."],
+  ["The mistake people make is thinking the muscles do the work.", "O erro de todos é achar que quem trabalha são os músculos.", "El error de todos es creer que los músculos hacen el trabajo."],
+]
+win = [
+  ["Checkmate came at move four. The rest was exercise.", "O xeque-mate foi no quarto lance. O resto foi exercício.", "El jaque mate fue en la cuarta jugada. Lo demás, ejercicio."],
+  ["I was born in a cage. You only visited one today.", "Eu nasci numa jaula. Você só visitou uma hoje.", "Yo nací en una jaula. Tú solo visitaste una hoy."],
+]
+low = [["In prison, this was called Tuesday.", "Na prisão, isto se chamava terça-feira.", "En la prisión, a esto lo llamábamos martes."]]

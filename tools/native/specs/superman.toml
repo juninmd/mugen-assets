@@ -1,0 +1,30 @@
+name = "Superman"
+series = "DC Comics"
+nation = "krypton"
+team = "justice_league"
+style = "flying"
+align = "hero"
+tags = ["aerial", "power", "balanced"]
+title = ["The Man of Steel", "O Homem de Aço", "El Hombre de Acero"]
+bio = [
+  "Sent away from a dying Krypton, raised on a farm in Kansas. Kal-El could move planets; Clark Kent learned from the Kents when not to.",
+  "Enviado de um Krypton que morria, criado numa fazenda do Kansas. Kal-El pode mover planetas; Clark Kent aprendeu com os Kent quando não fazer isso.",
+  "Enviado desde un Krypton moribundo, criado en una granja de Kansas. Kal-El puede mover planetas; Clark Kent aprendió de los Kent cuándo no hacerlo.",
+]
+quotes = ["Nobody has to get hurt today.", "I've been holding back. You noticed?", "Need a hand getting up?"]
+element = "fire"
+weak = "earth"
+color = "#ff4a3a"
+accent = "#ffd84a"
+emblem = "star"
+form = "Sun-Dipped"
+passive = "regen"
+height = 118
+scale = 0.881
+specials = [
+  { do = "rise", name = "Rooftop Uppercut", pose = 420, speed = 9.5 },
+  { do = "rush", name = "Metropolis Express", pose = [2090, 210], speed = 7.5 },
+  { do = "wave", name = "Steel Handclap", pose = 800, size = 42, element = "wind", color = "#d8ecff" },
+]
+super = { do = "rush", name = "Last Son Barrage", pose = [200, 210, 240, 250, 3205], speed = 6.5, damage = 350 }
+ultimate = { do = "nova", name = "Yellow Sun Release", pose = 2001, size = 74, color = "#ffd84a", damage = 390 }

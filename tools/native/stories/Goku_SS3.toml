@@ -1,0 +1,31 @@
+motive = ["The gods asked him to stall the rift for ten minutes while the young ones trained. He asked if he could try to win instead.", "Os deuses pediram que ele segurasse a fenda por dez minutos enquanto os jovens treinavam. Ele perguntou se podia tentar vencer.", "Los dioses le pidieron frenar la grieta diez minutos mientras los jóvenes entrenaban. Preguntó si mejor podía intentar ganar."]
+
+[[forms]]
+name = "Max Power"
+element = "light"
+emblem = "dragon"
+color = "#ffc82a"
+accent = "#fff0a0"
+line = ["Hold on to something. The ocean usually complains.", "Segure-se em alguma coisa. O mar costuma reclamar.", "Agárrate de algo. El mar suele quejarse."]
+move = { do = "wave", name = "Tide of Gold", pose = 1000, size = 50 }
+
+[[forms]]
+name = "Super Saiyan 4"
+element = "fire"
+emblem = "ape"
+color = "#ff3a4a"
+accent = "#ffc82a"
+line = ["I looked at the moon, and it finally knew my name.", "Olhei para a lua, e ela enfim soube o meu nome.", "Miré la luna, y por fin supo mi nombre."]
+move = { do = "rain", name = "Shattered Moonlight", pose = 1000, n = 10, element = "fire", color = "#ff5a3a" }
+
+[extra]
+do = "counter"
+name = "Long Hair, Short Fuse"
+stance = 0
+pose = 310
+
+[lines]
+intro = [["Quick, before the hair gets caught in something!", "Rápido, antes que o cabelo enrosque em alguma coisa!", "¡Rápido, antes de que el pelo se enganche en algo!"], ["This burns a day of life per minute. Let's not chat.", "Isto queima um dia de vida por minuto. Nada de papo.", "Esto quema un día de vida por minuto. Nada de charla."]]
+taunt = [["I lost my eyebrows for this. Show some respect!", "Perdi as sobrancelhas por isto. Mais respeito!", "Perdí las cejas por esto. ¡Un poco de respeto!"], ["You feel that shaking? It's not the ground, it's you.", "Sentiu o tremor? Não é o chão, é você.", "¿Sientes el temblor? No es el suelo, eres tú."]]
+win = [["Phew! Now I need a nap and nine bowls of ramen.", "Ufa! Agora preciso de um cochilo e nove tigelas de lámen.", "¡Uf! Ahora necesito una siesta y nueve tazones de ramen."], ["You lasted longer than the form did. Impressive!", "Você durou mais do que a forma. Impressionante!", "Duraste más que la transformación. ¡Impresionante!"]]
+low = [["The aura's flickering... Come on, one minute more!", "A aura está falhando... Vamos, só mais um minuto!", "El aura parpadea... ¡Vamos, un minuto más!"]]

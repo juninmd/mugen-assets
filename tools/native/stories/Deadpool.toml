@@ -1,0 +1,42 @@
+motive = ["He read the tournament's character select screen, noticed he was on it and decided the fans had suffered enough waiting.", "Ele viu a tela de seleção do torneio, notou que estava nela e achou que os fãs já tinham esperado demais.", "Vio la pantalla de selección del torneo, notó que salía en ella y decidió que los fans ya habían esperado bastante."]
+
+[[forms]]
+name = "Fourth Wall Broken"
+element = "light"
+emblem = "star"
+color = "#ff5ac8"
+accent = "#ffffff"
+line = ["See that life bar up there? I am going to lean on it.", "Está vendo a barra de vida ali em cima? Vou me apoiar nela.", "¿Ves esa barra de vida de arriba? Me voy a apoyar en ella."]
+move = { do = "rise", name = "Jump Button Abuse", pose = 1320, speed = 9 }
+
+[[forms]]
+name = "Maximum Effort"
+element = "fire"
+emblem = "crescents"
+color = "#ff2a2a"
+accent = "#ffd23a"
+line = ["Cue the slow motion, the wind machine and an expensive song!", "Solta a câmera lenta, o ventilador e uma música bem cara!", "¡Pongan cámara lenta, ventilador y una canción carísima!"]
+move = { do = "rain", name = "Budget Explosion", pose = 3000, n = 9, element = "fire", color = "#ff9a3a" }
+
+[extra]
+do = "counter"
+name = "Rude Interruption"
+stance = 0
+pose = 223
+
+[lines]
+intro = [
+  ["Finally, a loading screen that ends with me in it.", "Finalmente uma tela de carregamento que termina comigo.", "Por fin una pantalla de carga que termina conmigo."],
+  ["I brought two swords, twelve guns and zero impulse control.", "Trouxe duas espadas, doze armas e zero autocontrole.", "Traje dos espadas, doce armas y cero autocontrol."],
+]
+taunt = [
+  ["Is that your whole combo? I have seen better from a cat on a keyboard.", "Isso é um combo? Já vi gato no teclado fazer melhor.", "¿Eso es un combo? Vi a un gato en un teclado hacerlo mejor."],
+  ["Ow! Bad news: that arm grows back. Worse news: it grows back angry.", "Ai! Má notícia: esse braço cresce de novo. E cresce bravo.", "¡Ay! Mala noticia: ese brazo vuelve a crecer. Y crece enojado."],
+]
+win = [
+  ["Quick, take the screenshot while my good side still has skin!", "Tira o print logo, enquanto meu lado bonito ainda tem pele!", "¡Rápido, la captura, mientras mi lado bueno aún tiene piel!"],
+  ["You were great! I will put you in the outtakes.", "Você foi ótimo! Vou te pôr nos erros de gravação.", "¡Estuviste genial! Te pondré en las tomas falsas."],
+]
+low = [
+  ["My life bar is flashing red. It matches the suit!", "Minha barra de vida está piscando vermelho. Combina com o traje!", "Mi barra de vida parpadea en rojo. ¡Combina con el traje!"],
+]

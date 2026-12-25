@@ -1,0 +1,44 @@
+motive = [
+  "Somebody put a bounty on the whole bracket. Lobo counted the heads, did the maths on his fingers and parked the bike.",
+  "Alguém pôs um preço pela chave inteira do torneio. Lobo contou as cabeças, fez a conta nos dedos e estacionou a moto.",
+  "Alguien puso precio a todo el cuadro del torneo. Lobo contó las cabezas, hizo la cuenta con los dedos y aparcó la moto.",
+]
+
+[[forms]]
+name = "Happy Hour"
+element = "fire"
+emblem = "wolf"
+color = "#ffb02a"
+accent = "#4a7aff"
+line = ["Bar's open, and you're on the menu, pal.", "O bar abriu, e você tá no cardápio, camarada.", "Abrió el bar, y tú estás en la carta, compadre."]
+move = { do = "rise", name = "Jukebox Uppercut", pose = 455, speed = 8, seen = true }
+
+[[forms]]
+name = "Red Lantern Rage"
+element = "fire"
+emblem = "oni"
+color = "#ff1a2a"
+accent = "#ff8a4a"
+line = ["Jewelry that runs on a bad mood? Gimme two.", "Um anel movido a mau humor? Me vê dois.", "¿Un anillo que funciona con mal humor? Dame dos."]
+move = { do = "rain", name = "Red Hot Last Round", pose = "2500:1-4", n = 10, color = "#ff1a2a" }
+
+[extra]
+do = "heal"
+name = "One for the Road"
+pose = 2000
+seen = true
+
+[lines]
+intro = [
+  ["Sign here, here, and try not to bleed on the bike.", "Assina aqui, aqui, e não suja a minha moto.", "Firma aquí, aquí, y no me ensucies la moto."],
+  ["I was told there'd be a fight and free peanuts.", "Me prometeram briga e amendoim de graça.", "Me prometieron pelea y cacahuetes gratis."],
+]
+taunt = [
+  ["Keep talkin'. I charge by the word.", "Continua falando. Eu cobro por palavra.", "Sigue hablando. Cobro por palabra."],
+  ["My fourth-grade teacher hit harder. Rest her soul.", "Minha professora do primário batia mais. Que Deus a tenha.", "Mi maestra de primaria pegaba más. Que en paz descanse."],
+]
+win = [
+  ["Paid in full. Now where's the nearest dolphin?", "Conta paga. Agora, onde fica o golfinho mais perto?", "Cuenta saldada. ¿Y dónde queda el delfín más cercano?"],
+  ["Heaven kicked me out, hell too. You never had a shot.", "O céu me expulsou, o inferno também. Você nem teve chance.", "Me echaron del cielo y del infierno. No tenías opción."],
+]
+low = [["Heh. Finally somethin' worth puttin' down the cigar for.", "Heh. Até que enfim algo que vale largar o charuto.", "Je. Por fin algo por lo que vale soltar el puro."]]

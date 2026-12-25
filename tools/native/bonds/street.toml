@@ -1,0 +1,215 @@
+[[bond]]
+a = "Buckus_Yang"
+b = "Buckus_Yun"
+kind = "family"
+a_opens = ["You put my name on the form in crayon, Yun.", "Você escreveu meu nome na ficha com giz de cera, Yun.", "Escribiste mi nombre en la ficha con crayón, Yun."]
+b_answers = ["It was the only pen left! And you're here, aren't you?", "Era a única caneta que tinha! E você veio, não veio?", "¡Era lo único que había! Y viniste, ¿no?"]
+b_opens = ["Loser washes the wok for a month, little brother!", "Quem perder lava a wok por um mês, maninho!", "¡El que pierda lava el wok un mes, hermanito!"]
+a_answers = ["Little by six minutes. Buy your own sponge.", "Seis minutos mais novo, só isso. Vá comprando a esponja.", "Menor por seis minutos. Ve comprando la esponja."]
+
+[[bond]]
+a = "Buckus_Dudley"
+b = "Buckus_Sean"
+kind = "friend"
+a_opens = ["Shoulders down, young man. And tuck in that shirt.", "Ombros para baixo, rapaz. E ponha a camisa para dentro.", "Hombros abajo, joven. Y métase la camisa."]
+b_answers = ["Yes, sir! Wait, does the shirt make my jab faster?", "Sim, senhor! Espera, a camisa deixa o jab mais rápido?", "¡Sí, señor! Espere, ¿la camisa hace más rápido el jab?"]
+b_opens = ["Mr. Dudley! If I win, can I sit in the Jaguar?", "Seu Dudley! Se eu ganhar, posso sentar no Jaguar?", "¡Señor Dudley! Si gano, ¿puedo sentarme en el Jaguar?"]
+a_answers = ["In the passenger seat. Without the basketball.", "No banco do passageiro. E sem a bola de basquete.", "En el asiento del pasajero. Y sin el balón."]
+
+[[bond]]
+a = "Buckus_Sean"
+b = "Buckus_Tiger"
+kind = "rival"
+a_opens = ["Mr. Sagat, sir, you're, uh, taller than on the poster!", "Seu Sagat, o senhor é, hã, maior do que no pôster!", "Señor Sagat, usted es, eh, ¡más alto que en el póster!"]
+b_answers = ["Your knees shake, but they point at me. That is courage.", "Seus joelhos tremem, mas apontam para mim. Isso é coragem.", "Tus rodillas tiemblan, pero me apuntan. Eso es valor."]
+b_opens = ["Another pupil of that school. Show me what Ken neglected.", "Mais um aluno dessa escola. Mostre o que Ken esqueceu.", "Otro alumno de esa escuela. Muéstrame lo que Ken olvidó."]
+a_answers = ["He says I skip the boring parts! They were important, huh?", "Ele diz que eu pulo a parte chata! Era importante, né?", "¡Dice que me salto lo aburrido! Era importante, ¿no?"]
+
+[[bond]]
+a = "Buckus_Tiger"
+b = "Buckus_Dudley"
+kind = "rival"
+a_opens = ["Boxer. You forgot half of your weapons at the waist.", "Boxeador, você esqueceu metade das armas da cintura para baixo.", "Boxeador, olvidaste la mitad de tus armas bajo la cintura."]
+b_answers = ["Kicking is for doors, Your Majesty. And only stuck ones.", "Chute é para portas, majestade. E só as emperradas.", "Las patadas son para puertas, majestad. Y solo las atascadas."]
+b_opens = ["Emperor, I brought a rose. It matches the scar.", "Imperador, trouxe uma rosa. Combina com a cicatriz.", "Emperador, le traje una rosa. Combina con la cicatriz."]
+a_answers = ["I will lay it on your towel when you throw it in.", "Vou pousá-la na toalha que você jogar.", "La pondré sobre la toalla que usted arroje."]
+
+[[bond]]
+a = "Buckus_Tiger"
+b = "Buckus_Asura"
+kind = "mentor"
+a_opens = ["I know that heat, boy. Mine cost me ten years.", "Conheço esse calor, garoto. O meu me custou dez anos.", "Conozco ese calor, muchacho. El mío me costó diez años."]
+b_answers = ["Then tell me how you put it out before I burn you too.", "Então me diga como apagou, antes que eu queime você também.", "Entonces dime cómo lo apagaste, antes de quemarte a ti también."]
+b_opens = ["They say you forgave the man who marked you. How?", "Dizem que você perdoou o homem que o marcou. Como?", "Dicen que perdonaste al hombre que te marcó. ¿Cómo?"]
+a_answers = ["I stopped punching him in my sleep. Start there.", "Parei de socá-lo nos meus sonhos. Comece por aí.", "Dejé de golpearlo en sueños. Empieza por ahí."]
+
+[[bond]]
+a = "Buckus_Haggar"
+b = "Buckus_Axel"
+kind = "friend"
+a_opens = ["Stone! The police chief's chair is still empty, you know.", "Stone! A cadeira de chefe de polícia continua vaga, viu?", "¡Stone! La silla de jefe de policía sigue vacía, ¿sabes?"]
+b_answers = ["I'd have to wear a shirt with sleeves, Mayor. No deal.", "Eu teria que usar camisa com manga, prefeito. Nem pensar.", "Tendría que usar camisa con mangas, alcalde. Ni hablar."]
+b_opens = ["My city, your city. Same garbage, different trucks.", "Minha cidade, sua cidade. Mesmo lixo, caminhões diferentes.", "Mi ciudad, tu ciudad. Misma basura, distintos camiones."]
+a_answers = ["Then let's compare arms, son. I mean recycling programs!", "Então vamos comparar braços, filho. Quer dizer, coleta seletiva!", "Pues comparemos brazos, hijo. Digo, ¡planes de reciclaje!"]
+
+[[bond]]
+a = "Buckus_Haggar"
+b = "Buckus_Ortega"
+kind = "enemy"
+a_opens = ["Your ring has no permit, no exits and no referee, Ortega!", "Seu ringue não tem alvará, saída nem juiz, Ortega!", "¡Tu ring no tiene permiso, salidas ni árbitro, Ortega!"]
+b_answers = ["It has a waiting list, Mayor. And now it has you.", "Tem lista de espera, prefeito. E agora tem você.", "Tiene lista de espera, alcalde. Y ahora te tiene a ti."]
+b_opens = ["You quit wrestling for a desk. The belt is ashamed of you.", "Você trocou a luta por uma mesa. O cinturão tem vergonha.", "Dejaste la lucha por un escritorio. Al cinturón le da pena."]
+a_answers = ["I bench-press that desk before breakfast, champ.", "Eu levanto essa mesa antes do café, campeão.", "Levanto ese escritorio antes del desayuno, campeón."]
+
+[[bond]]
+a = "Buckus_Axel"
+b = "Choujin_Bristol"
+kind = "enemy"
+a_opens = ["Three witnesses gone, and fog in July. Hands where I see them.", "Três testemunhas sumidas e neblina em julho. Mãos à vista.", "Tres testigos perdidos y niebla en julio. Manos a la vista."]
+b_answers = ["You returned your badge, officer. I read the letter.", "O senhor devolveu o distintivo, seu guarda. Eu li a carta.", "Usted devolvió la placa, agente. Leí la carta."]
+b_opens = ["The Syndicate sends its regards and a rather large cheque.", "O Sindicato manda lembranças e um cheque bem gordo.", "El Sindicato le manda saludos y un cheque bastante gordo."]
+a_answers = ["Good. I'll need the paper to stop your nosebleed.", "Ótimo. Vou usar o papel para estancar o seu nariz.", "Bien. Usaré el papel para taparte la nariz."]
+
+[[bond]]
+a = "Buckus_Asura"
+b = "MvC2_Iori"
+kind = "rival"
+a_opens = ["Your fire is purple. Does it hurt you too?", "Seu fogo é púrpura. Ele também machuca você?", "Tu fuego es púrpura. ¿También te hace daño?"]
+b_answers = ["Every night. Unlike you, I don't write it on my face.", "Toda noite. Ao contrário de você, não estampo isso na cara.", "Cada noche. A diferencia de ti, no lo llevo en la cara."]
+b_opens = ["You leash your anger. How sad, a wolf that sits.", "Você prende a sua ira na coleira. Que triste, um lobo sentado.", "Le pones correa a tu ira. Qué triste, un lobo sentado."]
+a_answers = ["And yours holds the leash, Yagami. Look at your neck.", "E a sua é quem segura a coleira, Yagami. Olhe o seu pescoço.", "Y la tuya sostiene la correa, Yagami. Mírate el cuello."]
+
+[[bond]]
+a = "Rikard_Sachiel"
+b = "Buckus_Asura"
+kind = "enemy"
+a_opens = ["Angry one, I think the message was for you.", "Irado, acho que a mensagem era para você.", "Iracundo, creo que el mensaje era para ti."]
+b_answers = ["If heaven wants to talk, let it come down here itself.", "Se o céu quer falar, que desça aqui em pessoa.", "Si el cielo quiere hablar, que baje aquí en persona."]
+b_opens = ["You smile while you hit people. That makes my blood boil.", "Você sorri quando bate nos outros. Isso me ferve o sangue.", "Sonríes cuando golpeas a la gente. Eso me hierve la sangre."]
+a_answers = ["Boil, then. Steam rises. Perhaps they will read it.", "Então ferva. O vapor sobe. Talvez leiam lá em cima.", "Hierve, pues. El vapor sube. Tal vez lo lean arriba."]
+
+[[bond]]
+a = "Buckus_Eins"
+b = "Rikard_Kyashan"
+kind = "friend"
+a_opens = ["You let them turn you into this. I ran from it. Why?", "Você deixou que o transformassem nisso. Eu fugi. Por quê?", "Tú dejaste que te convirtieran en esto. Yo huí. ¿Por qué?"]
+b_answers = ["Because it was my father's mistake. Someone had to pay.", "Porque o erro foi do meu pai. Alguém tinha que pagar.", "Porque el error fue de mi padre. Alguien tenía que pagar."]
+b_opens = ["My scanner says you're human, number one.", "Meu sensor diz que você é humano, número um.", "Mi escáner dice que eres humano, número uno."]
+a_answers = ["Show me that reading again. Slowly, please.", "Mostre essa leitura de novo. Devagar, por favor.", "Muéstrame esa lectura otra vez. Despacio, por favor."]
+
+[[bond]]
+a = "Buckus_Eins"
+b = "Buckus_Ghostkick"
+kind = "rival"
+a_opens = ["No sound, no heat signature. You ruin my sensors.", "Sem som, sem calor. Você estraga meus sensores.", "Sin sonido, sin calor. Arruinas mis sensores."]
+b_answers = ["Good. Now try being scared like everyone else.", "Ótimo. Agora tente ter medo como todo mundo.", "Bien. Ahora prueba a tener miedo como todos."]
+b_opens = ["You hum, did you know? Like an old refrigerator.", "Você zumbe, sabia? Igual a uma geladeira velha.", "Zumbas, ¿lo sabías? Como un refrigerador viejo."]
+a_answers = ["That is my cooling system. You should feel at home.", "É o meu sistema de refrigeração. Sinta-se em casa.", "Es mi sistema de refrigeración. Siéntete en casa."]
+
+[[bond]]
+a = "Buckus_Scorp"
+b = "Buckus_Ghostkick"
+kind = "rival"
+a_opens = ["Girl, you're freezing! Come to the beach, I'll thaw you out.", "Menina, você está gelada! Vem para a praia que eu descongelo.", "¡Chica, estás helada! Ven a la playa, yo te descongelo."]
+b_answers = ["Sand gets in my boots. You, I can handle.", "Areia entra na minha bota. De você eu dou conta.", "La arena se me mete en las botas. Contigo sí puedo."]
+b_opens = ["You clap while you fight. It gives away your timing.", "Você bate palma enquanto luta. Isso entrega o seu tempo.", "Das palmas mientras peleas. Eso delata tu ritmo."]
+a_answers = ["I clap so you'll listen there while my heel comes here.", "Bato palma lá para você não ver o calcanhar aqui.", "Doy palmas allá para que no veas el talón aquí."]
+
+[[bond]]
+a = "Buckus_Scorp"
+b = "Buckus_Sean"
+kind = "friend"
+a_opens = ["Sean, you still telegraph that kick from here to Bahia!", "Sean, dá para ver esse seu chute chegando lá da Bahia!", "¡Sean, esa patada tuya se ve venir desde Bahía!"]
+b_answers = ["That's so you get nervous! Is it working?", "É para você ficar nervosa! Está dando certo?", "¡Es para ponerte nerviosa! ¿Funciona?"]
+b_opens = ["Loser pays for the açaí! With granola this time!", "Quem perder paga o açaí! Com granola desta vez!", "¡Quien pierda paga el açaí! ¡Esta vez con granola!"]
+a_answers = ["You already owe me four, kid. I'm keeping a tab.", "Você já me deve quatro, garoto. Está tudo na conta.", "Ya me debes cuatro, chico. Llevo la cuenta."]
+
+[[bond]]
+a = "Rikard_Mika"
+b = "Buckus_Scorp"
+kind = "friend"
+a_opens = ["You dance on your hands? Show-off. Teach me.", "Você dança de cabeça para baixo? Exibida. Me ensina.", "¿Bailas cabeza abajo? Presumida. Enséñame."]
+b_answers = ["Only if you stop setting my beach towel on fire.", "Só se você parar de botar fogo na minha canga.", "Solo si dejas de prenderle fuego a mi toalla."]
+b_opens = ["No drums tonight, fire girl. You keep the beat, I'll break it.", "Hoje sem tambor, moça do fogo. Você marca, eu quebro o ritmo.", "Hoy sin tambores, chica de fuego. Tú marcas, yo lo rompo."]
+a_answers = ["Deal! And the floor pays for the damage!", "Fechado! E o chão paga o prejuízo!", "¡Trato hecho! ¡Y el suelo paga los daños!"]
+
+[[bond]]
+a = "Rikard_Mika"
+b = "MvC2_Iori"
+kind = "rival"
+a_opens = ["You're a bassist? Play something fast. I'll do the burning.", "Você é baixista? Toque algo rápido. O fogo é comigo.", "¿Eres bajista? Toca algo rápido. Del fuego me encargo yo."]
+b_answers = ["I don't accompany dancers. I bury the song with them.", "Não acompanho dançarinas. Eu encerro a música com elas.", "No acompaño a bailarinas. Con ellas se acaba la canción."]
+b_opens = ["Your flame wants applause. Mine wants one name.", "Sua chama quer aplauso. A minha quer um nome só.", "Tu llama quiere aplausos. La mía quiere un solo nombre."]
+a_answers = ["One fan only? No wonder you look so gloomy, darling.", "Um fã só? Por isso essa cara de enterro, querido.", "¿Un solo fan? Con razón esa cara tan triste, querido."]
+
+[[bond]]
+a = "MvC2_Sonson"
+b = "Buckus_Yun"
+kind = "friend"
+a_opens = ["Yun! Does your restaurant have the banana fritters today?", "Yun! Hoje tem banana frita no seu restaurante?", "¡Yun! ¿Hoy hay plátano frito en tu restaurante?"]
+b_answers = ["Last time you ate the decorations! Fight first, menu later!", "Da última vez você comeu a decoração! Luta antes, cardápio depois!", "¡La otra vez te comiste la decoración! ¡Primero la pelea!"]
+b_opens = ["Race you! My skateboard against your cloud!", "Aposta corrida! Meu skate contra a sua nuvem!", "¡Carrera! ¡Mi monopatín contra tu nube!"]
+a_answers = ["Mine doesn't have wheels, so nothing can fall off! Ready?", "A minha não tem roda, então nada se solta! Pronto?", "¡La mía no tiene ruedas, así que nada se suelta! ¿Listo?"]
+
+[[bond]]
+a = "MvC2_Sonson"
+b = "Choujin_Biohazard"
+kind = "enemy"
+a_opens = ["It smells like home did, before I left. It was YOU!", "Tem o mesmo cheiro da vila quando eu parti. Foi VOCÊ!", "Huele como la aldea cuando me fui. ¡Fuiste TÚ!"]
+b_answers = ["Match found: village strain. Reaction: familiar.", "Amostra compatível: cepa da vila. Reação: familiar.", "Coincidencia: cepa de la aldea. Reacción: familiar."]
+b_opens = ["Unknown primate detected. Immunity: unacceptable.", "Primata desconhecido. Imunidade: inaceitável.", "Primate desconocido. Inmunidad: inaceptable."]
+a_answers = ["I'm immune? Then the cure has been in my tail all along!", "Sou imune? Então a cura estava no meu rabo o tempo todo!", "¿Soy inmune? ¡Entonces la cura siempre estuvo en mi cola!"]
+
+[[bond]]
+a = "Buckus_Haggar"
+b = "Choujin_Biohazard"
+kind = "enemy"
+a_opens = ["Not in my city! We have a leash law and a health code!", "Na minha cidade, não! Temos lei da coleira e vigilância sanitária!", "¡En mi ciudad no! ¡Hay ley de correas y código sanitario!"]
+b_answers = ["Citizens relocated. Local government is next.", "Cidadãos realocados. A prefeitura é a próxima.", "Ciudadanos reubicados. El ayuntamiento es el siguiente."]
+b_opens = ["Entering metropolitan area. Host density: excellent.", "Entrando na área urbana. Densidade de hospedeiros: ótima.", "Entrando al área urbana. Densidad de huéspedes: excelente."]
+a_answers = ["Not one of them pays taxes, and every one gets a lariat!", "Nenhum deles paga imposto, e todos vão levar lariat!", "¡Ninguno paga impuestos y todos se llevan un lariat!"]
+
+[[bond]]
+a = "Rikard_Kyashan"
+b = "Choujin_Biohazard"
+kind = "enemy"
+a_opens = ["There is no blood in me for you to take.", "Não há sangue em mim para você tomar.", "No hay sangre en mí que puedas tomar."]
+b_answers = ["Host rejected. Memory of a host: delicious.", "Hospedeiro rejeitado. Lembrança de hospedeiro: deliciosa.", "Huésped rechazado. Recuerdo de un huésped: delicioso."]
+b_opens = ["Metal canine located. The pack requests an introduction.", "Canino de metal localizado. A matilha quer conhecê-lo.", "Canino de metal localizado. La jauría quiere conocerlo."]
+a_answers = ["Flender breathes fire. Let them come and say hello.", "Flender cospe fogo. Que venham dar um oi.", "Flender escupe fuego. Que vengan a saludar."]
+
+[[bond]]
+a = "Choujin_Bristol"
+b = "Buckus_Dudley"
+kind = "enemy"
+a_opens = ["Two gentlemen and a single exit. How very awkward.", "Dois cavalheiros e uma só saída. Que situação.", "Dos caballeros y una sola salida. Qué incómodo."]
+b_answers = ["One gentleman, sir. The other hides a pistol at tea.", "Um cavalheiro, senhor. O outro traz pistola para o chá.", "Un caballero, señor. El otro trae una pistola al té."]
+b_opens = ["I know that aftershave. You were at my father's auction.", "Conheço essa colônia. Esteve no leilão do meu pai.", "Conozco esa colonia. Estuvo en la subasta de mi padre."]
+a_answers = ["I drove the car away myself. Exquisite clutch.", "Fui eu quem saiu dirigindo o carro. Embreagem deliciosa.", "Yo mismo me llevé el auto. Un embrague exquisito."]
+
+[[bond]]
+a = "Rikard_Sachiel"
+b = "Choujin_Bristol"
+kind = "rival"
+a_opens = ["You also deliver things to people who do not want them.", "Você também entrega coisas a quem não quer recebê-las.", "Tú también entregas cosas a quien no las quiere."]
+b_answers = ["The difference is that I remember the address, sir.", "A diferença é que eu me lembro do endereço, senhor.", "La diferencia es que yo recuerdo la dirección, señor."]
+b_opens = ["Someone has paid me for an angel. Used, wings missing.", "Pagaram-me por um anjo. Usado, sem as asas.", "Me han pagado por un ángel. Usado, sin alas."]
+a_answers = ["Who paid? Say the name. It may be the word I lost!", "Quem pagou? Diga o nome. Pode ser a palavra que perdi!", "¿Quién pagó? Di el nombre. ¡Puede ser la palabra que perdí!"]
+
+[[bond]]
+a = "Buckus_Yang"
+b = "Buckus_Ghostkick"
+kind = "rival"
+a_opens = ["You step on snow without breaking it. Who trained you?", "Você pisa na neve sem quebrá-la. Quem a treinou?", "Pisas la nieve sin romperla. ¿Quién te entrenó?"]
+b_answers = ["Rooftops. They are strict teachers, and they fire you once.", "Os telhados. São professores rígidos e só reprovam uma vez.", "Los tejados. Maestros estrictos, y solo te suspenden una vez."]
+b_opens = ["The quiet twin. At last, someone who won't ruin the take.", "O gêmeo quieto. Enfim alguém que não estraga a cena.", "El gemelo callado. Por fin alguien que no arruina la toma."]
+a_answers = ["Enjoy it quickly. The loud one is looking for parking.", "Aproveite logo. O barulhento está procurando vaga.", "Disfrútalo rápido. El ruidoso está buscando dónde aparcar."]
+
+[[bond]]
+a = "Buckus_Ortega"
+b = "Buckus_Axel"
+kind = "rival"
+a_opens = ["The street sweeper! I threw a guy like you into row twelve.", "O varredor de rua! Joguei um igual a você na fila doze.", "¡El barrendero! Lancé a uno como tú hasta la fila doce."]
+b_answers = ["Row twelve, huh? Good. You'll have company up there.", "Fila doze, é? Bom. Você vai ter companhia lá.", "¿Fila doce, eh? Bien. Tendrás compañía allá arriba."]
+b_opens = ["Your title fights are fixed, Ortega. I kept the receipts.", "Suas lutas são compradas, Ortega. Guardei os recibos.", "Tus combates están amañados, Ortega. Guardé los recibos."]
+a_answers = ["Fixed? I break them all! Come see how it's done!", "Compradas? Eu quebro todo mundo! Vem ver como se faz!", "¿Amañados? ¡Yo los rompo a todos! ¡Ven a ver cómo se hace!"]

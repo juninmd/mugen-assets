@@ -1,0 +1,30 @@
+name = "Thor"
+series = "Marvel Comics"
+nation = "asgard"
+team = "avengers"
+style = "hammer"
+align = "hero"
+tags = ["power", "balanced", "armor"]
+title = ["God of Thunder", "Deus do Trovão", "Dios del Trueno"]
+bio = [
+  "Odin sent his proud son to Midgard to learn humility. Thor learned it, fell in love with mortals and mead, and kept the hammer to defend both.",
+  "Odin mandou o filho orgulhoso a Midgard para aprender humildade. Thor aprendeu, se apaixonou pelos mortais e pelo hidromel, e defende os dois com o martelo.",
+  "Odín envió a su orgulloso hijo a Midgard a aprender humildad. Thor la aprendió, se enamoró de los mortales y del hidromiel, y los defiende con el martillo.",
+]
+quotes = ["Well met! Now defend thyself.", "Mjolnir hath not even warmed up.", "A fine bout! The mead is on thee."]
+element = "lightning"
+weak = "earth"
+color = "#6ac8ff"
+accent = "#ffd23a"
+emblem = "helm"
+form = "Odinforce"
+passive = "wall"
+height = 122
+scale = 0.853
+specials = [
+  { do = "rise", name = "Thrudheim Goat Kick", pose = 250, speed = 8.5 },
+  { do = "bolt", name = "Knock on the Sky", pose = 3120, size = 20 },
+  { do = "shot", name = "Hammer Homecoming", pose = "3400:2-7", body = 1002, speed = 9, from = "back" },
+]
+super = { do = "rush", name = "Feast-Hall Brawl", pose = [200, 230, 255, 210, 220], speed = 5.5 }
+ultimate = { do = "pillar", name = "Bifrost Falls", pose = 2100, n = 6, size = 30, element = "light", color = "#d8b0ff" }

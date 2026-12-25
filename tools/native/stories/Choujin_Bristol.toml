@@ -1,0 +1,42 @@
+motive = ["An unsigned envelope arrived with a photograph of the arena, half the fee and one line: 'the winner, please'. He is still waiting to learn who wins.", "Chegou um envelope sem assinatura, com a foto da arena, metade do pagamento e uma linha: 'o vencedor, por favor'. Falta saber quem vence.", "Llegó un sobre sin firma, con una foto de la arena, medio pago y una línea: 'el vencedor, por favor'. Solo falta saber quién gana."]
+
+[[forms]]
+name = "Paid in Advance"
+element = "dark"
+emblem = "hourglass"
+color = "#6a5ac0"
+accent = "#e0d0a0"
+line = ["The second half of the fee just cleared.", "A segunda metade do pagamento acaba de cair.", "La segunda mitad del pago acaba de llegar."]
+move = { do = "rush", name = "Closing Clause", pose = [1101, 1101], behind = true, speed = 5 }
+
+[[forms]]
+name = "Midnight Fog"
+element = "dark"
+emblem = "moon"
+color = "#4a3a8a"
+accent = "#c8c8d8"
+line = ["Mind the lamps. They are about to go out.", "Repare nos lampiões. Estão prestes a apagar.", "Fíjese en las farolas. Están a punto de apagarse."]
+move = { do = "rain", name = "Leaden Drizzle", pose = 3050, shape = "bolt", size = 9 }
+
+[extra]
+do = "counter"
+name = "Umbrella Etiquette"
+pose = 1101
+stance = 0
+
+[lines]
+intro = [
+  ["Do forgive the hour. My clients dislike daylight.", "Perdoe o horário. Meus clientes não gostam da luz do dia.", "Disculpe la hora. A mis clientes no les gusta la luz del día."],
+  ["I measured you for the coffin from across the street.", "Tirei suas medidas para o caixão do outro lado da rua.", "Le tomé medidas para el ataúd desde la otra acera."],
+]
+taunt = [
+  ["You are talking to my coat. I left it a while ago.", "Está falando com o meu casaco. Eu saí dele faz tempo.", "Está hablando con mi abrigo. Yo salí de él hace rato."],
+  ["Shouting raises my rates, not my heartbeat.", "Gritar aumenta o meu preço, não os meus batimentos.", "Gritar sube mi tarifa, no mis latidos."],
+]
+win = [
+  ["The receipt is in your breast pocket. Good night.", "O recibo está no bolso do seu paletó. Boa noite.", "El recibo está en el bolsillo de su chaqueta. Buenas noches."],
+  ["By the time the fog lifts, I was never in this city.", "Quando a neblina subir, eu nunca estive nesta cidade.", "Cuando se levante la niebla, nunca estuve en esta ciudad."],
+]
+low = [
+  ["A stain on the coat. That will be charged separately.", "Uma mancha no casaco. Isso é cobrado à parte.", "Una mancha en el abrigo. Eso se cobra aparte."],
+]

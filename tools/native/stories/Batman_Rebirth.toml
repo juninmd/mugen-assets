@@ -1,0 +1,40 @@
+motive = ["Heroes from a dozen worlds vanished into one tournament. He entered to find who printed the invitations.", "Heróis de uma dúzia de mundos sumiram num só torneio. Ele entrou para descobrir quem imprimiu os convites.", "Héroes de una docena de mundos desaparecieron en un torneo. Entró para saber quién imprimió las invitaciones."]
+
+[[forms]]
+name = "Dark Knight"
+element = "dark"
+emblem = "eclipse"
+color = "#5a6cff"
+accent = "#ffd23a"
+line = ["You counted the exits. I closed them an hour ago.", "Você contou as saídas. Eu fechei todas há uma hora.", "Contaste las salidas. Las cerré hace una hora."]
+move = { do = "rise", name = "Grapnel Ascent", pose = 240, speed = 9 }
+
+[[forms]]
+name = "Hellbat Armor"
+element = "fire"
+emblem = "helm"
+color = "#ff4a2a"
+accent = "#3a3a5a"
+line = ["This armor is killing me. You have less time than I do.", "Esta armadura está me matando. Você tem menos tempo que eu.", "Esta armadura me está matando. Tú tienes menos tiempo que yo."]
+move = { do = "beam", name = "Forged in the Sun", pose = 3000 }
+
+[extra]
+do = "throw"
+name = "Rooftop Interrogation"
+pose = 210
+toss = 220
+
+[lines]
+intro = [
+  ["I have a file on you. It has a page on how this ends.", "Tenho um arquivo sobre você. Uma página diz como isto acaba.", "Tengo un expediente sobre ti. Una página dice cómo acaba esto."],
+  ["Alfred expects me by dawn. The soup is optional. I am not.", "Alfred me espera ao amanhecer. E ele não aceita atrasos.", "Alfred me espera al amanecer. Y no acepta retrasos."],
+]
+taunt = [
+  ["Your left knee. Your breathing. Your lies. In that order.", "Seu joelho esquerdo. Sua respiração. Suas mentiras. Nessa ordem.", "Tu rodilla izquierda. Tu respiración. Tus mentiras. En ese orden."],
+  ["Powers make people careless. I never had that luxury.", "Poderes deixam as pessoas descuidadas. Nunca tive esse luxo.", "Los poderes vuelven descuidada a la gente. Nunca tuve ese lujo."],
+]
+win = [
+  ["You'll wake up tied to something tall. Think about your choices.", "Vai acordar amarrado num lugar alto. Pense nas suas escolhas.", "Despertarás atado en un sitio alto. Piensa en tus decisiones."],
+  ["One more alley where someone gets to go home.", "Mais um beco de onde alguém vai voltar para casa.", "Un callejón más del que alguien volverá a casa."],
+]
+low = [["Cracked ribs. Good. Now you think you're winning.", "Costelas trincadas. Ótimo. Agora você acha que está ganhando.", "Costillas rotas. Bien. Ahora crees que vas ganando."]]

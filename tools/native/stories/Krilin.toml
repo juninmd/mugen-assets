@@ -1,0 +1,30 @@
+motive = ["He only came to bring Goku a lunch box. Someone wrote his name on the bracket and Eighteen said the prize money sounded nice.", "Ele só veio trazer a marmita do Goku. Puseram o nome dele na chave, e a Dezoito achou o prêmio em dinheiro interessante.", "Solo vino a traerle la comida a Goku. Alguien lo anotó en la llave, y a Dieciocho le gustó el premio en dinero."]
+
+[[forms]]
+name = "Second Wind"
+element = "wind"
+emblem = "star"
+color = "#ff9a3a"
+accent = "#ffffff"
+line = ["Okay, panic is over. Now the stubborn part starts.", "Tá, o pânico passou. Agora começa a teimosia.", "Bien, ya pasó el pánico. Ahora empieza la terquedad."]
+move = { do = "rise", name = "Short Man's Reach", pose = 210, speed = 9.5 }
+
+[[forms]]
+name = "Potential Unleashed"
+element = "light"
+emblem = "lotus"
+color = "#ffe04a"
+accent = "#6ae04a"
+line = ["An old Namekian saw something in me. Let me show you.", "Um velho namekuseijin viu algo em mim. Deixa eu te mostrar.", "Un viejo namekiano vio algo en mí. Deja que te lo enseñe."]
+move = { do = "rush", name = "Too Scared to Stop", pose = [210], times = 5, speed = 7, behind = true }
+
+[extra]
+do = "heal"
+name = "Last Senzu Bean"
+pose = 1300
+
+[lines]
+intro = [["Rock, paper, scissors? No? Yeah, I figured.", "Pedra, papel e tesoura? Não? É, eu imaginei.", "¿Piedra, papel o tijera? ¿No? Sí, me lo imaginaba."], ["I'm the normal one here. Please remember that.", "Eu sou o normal daqui. Por favor, lembre disso.", "Yo soy el normal aquí. Por favor, recuérdalo."]]
+taunt = [["Laugh at the height. The disc flies at any height.", "Pode rir da altura. O disco voa em qualquer uma.", "Ríete de mi estatura. El disco vuela a cualquier altura."], ["I've been scared by professionals, pal. You're okay.", "Já fui assustado por profissionais, amigo. Você é mediano.", "Me han asustado profesionales, amigo. Tú estás regular."]]
+win = [["I won? And I'm alive? Both? On the same day?!", "Eu ganhei? E estou vivo? Os dois? No mesmo dia?!", "¿Gané? ¿Y estoy vivo? ¿Las dos? ¡¿El mismo día?!"], ["Marron, Dad has a story for bedtime tonight!", "Marron, hoje o papai tem história para a hora de dormir!", "¡Maron, papá tiene un cuento para esta noche!"]]
+low = [["Not again... The dragon is tired of my name!", "De novo não... O dragão já enjoou do meu nome!", "Otra vez no... ¡El dragón ya está harto de mi nombre!"]]

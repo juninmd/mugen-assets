@@ -1,0 +1,42 @@
+motive = ["A rift opened over the city hall and scared the voters. The mayor put the budget meeting on hold, took off his shirt and went to complain in person.", "Uma fenda se abriu sobre a prefeitura e assustou o eleitorado. O prefeito adiou a reunião do orçamento, tirou a camisa e foi reclamar em pessoa.", "Una grieta se abrió sobre el ayuntamiento y asustó a los votantes. El alcalde aplazó el presupuesto, se quitó la camisa y fue a quejarse en persona."]
+
+[[forms]]
+name = "Civic Duty"
+element = "earth"
+emblem = "star"
+color = "#d0a040"
+accent = "#ffffff"
+line = ["Office hours are over. The suspenders stay on.", "O expediente acabou. O suspensório fica.", "Se acabó el horario de oficina. Los tirantes se quedan."]
+move = { do = "counter", name = "Mayoral Veto", pose = 230, stance = 0 }
+
+[[forms]]
+name = "Mad Gear Buster"
+element = "earth"
+emblem = "ropes"
+color = "#ffb03a"
+accent = "#4ac06a"
+line = ["For Jessica, and for every street with a broken lamp!", "Pela Jessica e por cada rua com poste quebrado!", "¡Por Jessica y por cada calle con la farola rota!"]
+move = { do = "throw", name = "Landslide Victory", pose = 700, toss = 1100 }
+
+[extra]
+do = "rise"
+name = "Ballot Spinner"
+pose = 1100
+speed = 8
+
+[lines]
+intro = [
+  ["I have a ribbon to cut at five. Let's be efficient.", "Tenho uma inauguração às cinco. Sejamos eficientes.", "Tengo una inauguración a las cinco. Seamos eficientes."],
+  ["My door is always open. Mostly because I ripped it off.", "Minha porta está sempre aberta. Eu arranquei ela.", "Mi puerta siempre está abierta. Es que la arranqué."],
+]
+taunt = [
+  ["File your complaint with my left arm. The right is busy.", "Protocole a queixa no meu braço esquerdo. O direito está ocupado.", "Presente la queja en mi brazo izquierdo. El derecho está ocupado."],
+  ["I debate better with my mustache than you do with your fists.", "Meu bigode debate melhor do que os seus punhos.", "Mi bigote debate mejor que tus puños."],
+]
+win = [
+  ["Motion approved. The opposition is lying down.", "Proposta aprovada. A oposição está deitada.", "Moción aprobada. La oposición está en el suelo."],
+  ["And not one cent of public money was spent!", "E sem gastar um centavo de dinheiro público!", "¡Y sin gastar un centavo de dinero público!"],
+]
+low = [
+  ["A mayor doesn't resign. Not with a good back like mine!", "Prefeito não renuncia. Ainda mais com estas costas!", "Un alcalde no renuncia. ¡Y menos con esta espalda!"],
+]

@@ -1,0 +1,42 @@
+motive = ["The portal opened over his building, ate the laundry on the roof, and Peter only had the one clean suit.", "O portal se abriu sobre o prédio dele, engoliu a roupa do varal, e Peter só tinha um uniforme limpo.", "El portal se abrió sobre su edificio, se tragó la ropa tendida, y Peter solo tenía un traje limpio."]
+
+[[forms]]
+name = "Black Suit"
+element = "dark"
+emblem = "crescents"
+color = "#3a3a5a"
+accent = "#ffffff"
+line = ["The jokes stay home when I wear this. That worries me too.", "Com este uniforme as piadas ficam em casa. Também me preocupa.", "Con este traje los chistes se quedan en casa. También me preocupa."]
+move = { do = "throw", name = "Black Web Yank", pose = 220, toss = 1210, drain = 30 }
+
+[[forms]]
+name = "Iron Spider"
+element = "light"
+emblem = "reactor"
+color = "#ff3a4a"
+accent = "#ffd23a"
+line = ["Mister Stark said no scratches. Mister Stark is an optimist.", "O senhor Stark pediu nenhum arranhão. Ele é otimista.", "El señor Stark pidió ni un rasguño. Es un optimista."]
+move = { do = "pillar", name = "Golden Legwork", pose = 1700, n = 4, color = "#ffd23a" }
+
+[extra]
+do = "rise"
+name = "Rooftop Spring"
+pose = 1600
+speed = 9.5
+
+[lines]
+intro = [
+  ["Can we wrap up by six? I promised Aunt May I'd bring bread.", "Dá para acabar até as seis? Prometi levar pão para a tia May.", "¿Terminamos antes de las seis? Prometí llevarle pan a la tía May."],
+  ["Tournament with prizes? Is there a cash option? Asking for rent.", "Torneio com prêmio? Pode ser em dinheiro? É para o aluguel.", "¿Torneo con premio? ¿Puede ser en efectivo? Es para el alquiler."],
+]
+taunt = [
+  ["My chemistry teacher hits harder, and he uses grades.", "Meu professor de química bate mais forte, e é só com nota.", "Mi profesor de química pega más fuerte, y solo con notas."],
+  ["Hold that pose! The Bugle pays extra for ugly ones.", "Segura essa pose! O Clarim paga mais pelas feias.", "¡Mantén esa pose! El Bugle paga más por las feas."],
+]
+win = [
+  ["The web melts in an hour. Use the time to think about it!", "A teia derrete em uma hora. Aproveite para refletir!", "La telaraña se deshace en una hora. ¡Aprovecha para reflexionar!"],
+  ["I won! And nobody took a picture. Classic Parker.", "Ganhei! E ninguém tirou foto. É a cara do Parker.", "¡Gané! Y nadie sacó una foto. Típico de Parker."],
+]
+low = [
+  ["Get up, Pete. Somebody down the street still needs you.", "Levanta, Pete. Alguém ali na rua ainda precisa de você.", "Arriba, Pete. Alguien en esa calle todavía te necesita."],
+]

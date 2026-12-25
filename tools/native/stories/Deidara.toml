@@ -1,0 +1,31 @@
+motive = ["A tournament watched by every world is the biggest gallery ever built, and Deidara refuses to let anyone else sign the opening piece.", "Um torneio visto por todos os mundos é a maior galeria já erguida, e Deidara não admite que outro assine a obra de abertura.", "Un torneo visto por todos los mundos es la mayor galería jamás construida, y Deidara no permite que otro firme la obra inaugural."]
+
+[[forms]]
+name = "C2 Dragon"
+element = "fire"
+emblem = "dragon"
+color = "#ffd86a"
+accent = "#ff5a2a"
+line = ["Two mouthfuls of clay and it already has wings, hm!", "Dois bocados de argila e já nasceu com asas, hm!", "¡Dos bocados de arcilla y ya nació con alas, hm!"]
+move = { do = "clones", name = "Clay Flock", pose = 310, body = 225, n = 4, speed = 7 }
+
+[[forms]]
+name = "C4 Karura"
+element = "light"
+emblem = "lotus"
+color = "#fff2c0"
+accent = "#ff8a3a"
+line = ["This one is too small to see. Breathe in and appreciate it, hm.", "Esta é pequena demais para ver. Respire fundo e aprecie, hm.", "Esta es tan pequeña que no se ve. Respira hondo y apréciala, hm."]
+move = { do = "wave", name = "Invisible Exhibit", pose = 1100, n = 4, size = 50, color = "#fff2c0" }
+
+[extra]
+do = "counter"
+name = "Clay Decoy"
+stance = 0
+pose = 1000
+
+[lines]
+intro = [["Front row seats? Brave. The front row never survives, hm.", "Primeira fila? Corajoso. A primeira fila nunca sobra, hm.", "¿Primera fila? Valiente. La primera fila nunca queda en pie, hm."], ["My left hand is chewing something special for you.", "Minha mão esquerda está mastigando algo especial para você.", "Mi mano izquierda está masticando algo especial para ti."]]
+taunt = [["Statues that last a century? How boring, hm.", "Estátua que dura cem anos? Que tédio, hm.", "¿Estatuas que duran un siglo? Qué aburrido, hm."], ["You have the face of a critic. I blow up critics.", "Você tem cara de crítico. Eu explodo críticos.", "Tienes cara de crítico. Yo hago volar a los críticos."]]
+win = [["One second of glory, and you were in it. You're welcome, hm.", "Um segundo de glória, e você estava nele. De nada, hm.", "Un segundo de gloria, y estabas en él. De nada, hm."], ["The crater is signed. Nobody touch it.", "A cratera está assinada. Ninguém encosta.", "El cráter está firmado. Que nadie lo toque."]]
+low = [["Careful. An artist with no clay left becomes the piece.", "Cuidado. Artista sem argila vira a própria obra.", "Cuidado. Un artista sin arcilla se convierte en la obra."]]

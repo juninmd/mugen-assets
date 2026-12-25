@@ -9,6 +9,7 @@ SPECIALS = [(m, b) for b in (PUNCH, KICK, ("a+b", "b+c", "x+y", "y+z")) for m in
 SUPERS = [(m, b) for m in (QCF, QCB, HCF, HCB, BF, DD, RDP, DP) for b in ("x+y", "a+b", "y+z", "b+c")]
 # "F ... F" would also start the dash of every fighter that runs on F, F, so each direction ends only one half.
 ULTIMATES = [(m, b) for m in ("~D, DB, B, D, DF, F", "~D, DF, F, D, DB, B") for b in ("x+y", "y+z", "a+b", "b+c")]
+CHORDS = ("x+a", "y+b", "z+c", "x+b", "y+a", "x+c", "z+a", "y+c", "z+b", "x+y", "a+b", "y+z", "b+c", "x+z", "a+c")
 RING = ["U", "UF", "F", "DF", "D", "DB", "B", "UB"]
 
 
@@ -66,3 +67,9 @@ def assign(specials, supers, ultimates, original):
             out[name], ours = free(pool, taken)
             taken.append(ours)
     return out
+
+
+def chord(original):
+    """Two attack buttons at once that no original command uses."""
+    taken = [frozenset(buttons) for path, buttons in map(parse, original) if not path and len(buttons) > 1]
+    return next((c for c in CHORDS if frozenset(c.split("+")) not in taken), None)

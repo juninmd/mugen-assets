@@ -1,0 +1,42 @@
+motive = ["A film studio paid her to scout the arena and nobody believed her report. She came back to bring proof, one frozen footprint at a time.", "Um estúdio de cinema pagou para ela sondar a arena e ninguém acreditou no relatório. Voltou atrás de provas, uma pegada gelada por vez.", "Un estudio de cine le pagó por explorar la arena y nadie creyó su informe. Volvió por pruebas, una huella helada a la vez."]
+
+[[forms]]
+name = "Black Ice"
+element = "ice"
+emblem = "snowflake"
+color = "#4a8ad0"
+accent = "#d0f0ff"
+line = ["You looked at my hands. The floor froze meanwhile.", "Você olhou minhas mãos. Enquanto isso, o chão congelou.", "Mirabas mis manos. Mientras tanto, el suelo se congeló."]
+move = { do = "shot", name = "Icicle Heel", pose = 1000, n = 3, shape = "crescent", fan = 0.8 }
+
+[[forms]]
+name = "Phantom Winter"
+element = "ice"
+emblem = "ice_blades"
+color = "#a8f0ff"
+accent = "#ffffff"
+line = ["Last scene. No stunt double, no second take.", "Última cena. Sem dublê, sem segunda tomada.", "Última escena. Sin doble, sin segunda toma."]
+move = { do = "rain", name = "Hush of Snow", pose = 3000 }
+
+[extra]
+do = "counter"
+name = "Cold Shoulder"
+pose = 1101
+stance = 0
+
+[lines]
+intro = [
+  ["Shh. The snow is telling me where you'll step.", "Shh. A neve está me contando onde você vai pisar.", "Shh. La nieve me cuenta dónde vas a pisar."],
+  ["I fall off buildings for a living. You're my day off.", "Ganho a vida caindo de prédios. Você é minha folga.", "Me gano la vida cayendo de edificios. Tú eres mi descanso."],
+]
+taunt = [
+  ["All that noise, and only the cameras noticed you.", "Tanto barulho, e só as câmeras repararam em você.", "Tanto ruido, y solo las cámaras se fijaron en ti."],
+  ["Your shoes squeak. You have been dead for a minute.", "Seu tênis range. Você já perdeu faz um minuto.", "Tus zapatos chirrían. Perdiste hace un minuto."],
+]
+win = [
+  ["Cut. Print it. Nobody heard the ending.", "Corta. Essa valeu. Ninguém ouviu o final.", "Corten. Esa vale. Nadie oyó el final."],
+  ["Leave the frost. It will melt before the rumors do.", "Deixa a geada aí. Ela some antes dos boatos.", "Deja la escarcha. Se irá antes que los rumores."],
+]
+low = [
+  ["I've finished scenes with worse than this. Keep rolling.", "Já terminei cenas pior do que isso. Continua gravando.", "He terminado escenas peor que esto. Sigan grabando."],
+]

@@ -1,0 +1,40 @@
+motive = ["The Convergence opened a trench no sonar can measure, and whatever swims there does not answer its king.", "A Convergência abriu uma fossa que nenhum sonar mede, e o que nada lá dentro não responde ao seu rei.", "La Convergencia abrió una fosa que ningún sonar mide, y lo que nada allí no responde a su rey."]
+
+[[forms]]
+name = "Crown of Atlantis"
+element = "water"
+emblem = "crown"
+color = "#ffb347"
+accent = "#2fb4e8"
+line = ["Two worlds argued over me. I wear the crown for both.", "Dois mundos brigaram por mim. Uso a coroa pelos dois.", "Dos mundos pelearon por mí. Llevo la corona por ambos."]
+move = { do = "rise", name = "Breaching Leap", pose = 1200, speed = 9 }
+
+[[forms]]
+name = "Lord of the Deep"
+element = "dark"
+emblem = "cyclone"
+color = "#1a5ad8"
+accent = "#7af0ff"
+line = ["You've seen the surface of my patience. Here is the bottom.", "Você só viu a superfície da minha paciência. Este é o fundo.", "Solo viste la superficie de mi paciencia. Este es el fondo."]
+move = { do = "nova", name = "Abyssal Pressure", pose = 3500, element = "water" }
+
+[extra]
+do = "counter"
+name = "Trident Parry"
+stance = 0
+pose = 240
+
+[lines]
+intro = [
+  ["I left a council of seven kingdoms waiting. Make it worth it.", "Deixei um conselho de sete reinos esperando. Faça valer a pena.", "Dejé esperando a un consejo de siete reinos. Haz que valga la pena."],
+  ["Go on, tell the fish joke. Everyone gets one.", "Vai, conta a piada do peixe. Todo mundo tem direito a uma.", "Anda, cuenta el chiste del pez. Todos tienen derecho a uno."],
+]
+taunt = [
+  ["Seventy percent of the planet is mine. You are standing on the rest.", "Setenta por cento do planeta é meu. Você está pisando no resto.", "El setenta por ciento del planeta es mío. Tú pisas el resto."],
+  ["My father kept a lighthouse. I know a wreck when I see one.", "Meu pai cuidava de um farol. Reconheço um naufrágio de longe.", "Mi padre cuidaba un faro. Reconozco un naufragio de lejos."],
+]
+win = [
+  ["The whales heard all of that. They're composing something.", "As baleias ouviram tudo. Já estão compondo alguma coisa.", "Las ballenas lo oyeron todo. Ya están componiendo algo."],
+  ["Rest on the sand. The tide will wake you gently.", "Descanse na areia. A maré acorda você com calma.", "Descansa en la arena. La marea te despertará con calma."],
+]
+low = [["I've bled in salt water before. It only stings awake.", "Já sangrei em água salgada antes. O ardor só me desperta.", "Ya sangré en agua salada antes. El ardor solo me despierta."]]

@@ -1,0 +1,45 @@
+motive = [
+  "A tournament that pulls fighters out of their own worlds is pulling families apart too, and Clark wants everyone home for supper.",
+  "Um torneio que arranca lutadores dos seus mundos também separa famílias, e o Clark quer todo mundo em casa na hora da janta.",
+  "Un torneo que arranca luchadores de sus mundos también separa familias, y Clark quiere a todos en casa a la hora de la cena.",
+]
+
+[[forms]]
+name = "Heat Overload"
+element = "fire"
+emblem = "star"
+color = "#ff2a2a"
+accent = "#ffb04a"
+line = ["You should look away from my eyes now.", "É melhor não olhar nos meus olhos agora.", "Mejor no me mires a los ojos ahora."]
+move = { do = "beam", name = "Retina Burn", pose = "1000:1-3", seen = true }
+
+[[forms]]
+name = "Sun-Dipped"
+element = "light"
+emblem = "star"
+color = "#ffd84a"
+accent = "#fff6d0"
+line = ["I flew through the Sun this morning. It said hello.", "Hoje cedo atravessei o Sol. Ele mandou lembranças.", "Esta mañana crucé el Sol. Les manda saludos."]
+move = { do = "pillar", name = "Kansas Sunrise", pose = 2001, n = 3, size = 30, color = "#ffe88a", element = "light" }
+
+[extra]
+do = "counter"
+name = "Bulletproof Smile"
+stance = 0
+pose = 220
+seen = true
+
+[lines]
+intro = [
+  ["I'd rather talk. I can do that all day too.", "Prefiro conversar. Também aguento isso o dia todo.", "Prefiero hablar. Eso también lo aguanto todo el día."],
+  ["Sorry I'm late. There was a cat, and then a dam.", "Desculpa o atraso. Foi um gato, e depois uma represa.", "Perdón por la tardanza. Fue un gato, y luego una presa."],
+]
+taunt = [
+  ["I can hear your heart. You're scared, and that's fine.", "Ouço o seu coração. Está com medo, e tudo bem.", "Oigo tu corazón. Tienes miedo, y no pasa nada."],
+  ["My father could throw a bale harder than that.", "Meu pai jogava fardo de feno com mais força.", "Mi padre lanzaba pacas de heno con más fuerza."],
+]
+win = [
+  ["Stay down a minute. I'll fetch you some water.", "Fica deitado um pouco. Vou buscar uma água.", "Quédate en el suelo un rato. Te traigo agua."],
+  ["Front page tomorrow. I'll spell your name right.", "Amanhã sai na capa. Eu escrevo seu nome direitinho.", "Mañana sales en portada. Escribiré bien tu nombre."],
+]
+low = [["I fell before. The whole world helped me up.", "Já caí antes. O mundo inteiro me ajudou a levantar.", "Ya caí antes. El mundo entero me ayudó a levantarme."]]

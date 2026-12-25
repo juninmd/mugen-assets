@@ -1,0 +1,31 @@
+motive = ["The winner's face will be shown in every world, and he figures nobody can look away from him if he is on all of the walls at once.", "O rosto do campeão vai aparecer em todos os mundos, e ele acha que ninguém vira a cara se estiver em todas as paredes ao mesmo tempo.", "La cara del campeón se verá en todos los mundos, y él cree que nadie podrá ignorarlo si está en todas las paredes a la vez."]
+
+[[forms]]
+name = "Red Chakra"
+element = "fire"
+emblem = "ki_blaze"
+color = "#ff4a2a"
+accent = "#ff9a2a"
+line = ["Hey, furball! You owe me rent, so pay up!", "Ei, bola de pelo! Você me deve aluguel, pode pagar!", "¡Oye, bola de pelos! Me debes el alquiler, ¡paga ya!"]
+move = { do = "throw", name = "Prankster Swing", pose = 210, toss = 330 }
+
+[[forms]]
+name = "Nine-Tails Cloak"
+element = "fire"
+emblem = "oni"
+color = "#ff2a1a"
+accent = "#ffb06a"
+line = ["It burns me too... so get out of the way, now!", "Isso me queima também... então sai da frente, agora!", "A mí también me quema... ¡así que apártate, ya!"]
+move = { do = "wave", name = "Bubbling Fox Claws", pose = 1102, n = 3, size = 52, element = "fire", color = "#ff4a2a" }
+
+[extra]
+do = "counter"
+name = "Guess Which One"
+stance = 0
+pose = 230
+
+[lines]
+intro = [["I failed the clone test three times. Now count them!", "Reprovei três vezes na prova de clones. Agora conta quantos são!", "Reprobé tres veces el examen de clones. ¡Ahora cuéntalos!"], ["Check your back. Not for me, there's a note taped to it. Heh!", "Olha suas costas. Não sou eu, é o bilhete que colei. Hehe!", "Mira tu espalda. No soy yo, es la nota que te pegué. ¡Je!"]]
+taunt = [["You talk like the old folks who shooed me off their stores!", "Você fala igual aos velhos que me enxotavam da loja!", "¡Hablas como los viejos que me echaban de sus tiendas!"], ["Knock me down ten times. I can count to eleven!", "Me derruba dez vezes. Eu sei contar até onze!", "Túmbame diez veces. ¡Sé contar hasta once!"]]
+win = [["Extra pork, extra egg, and you're paying. Deal?", "Porção extra de porco, dois ovos, e você paga. Fechado?", "Cerdo extra, huevo extra, y pagas tú. ¿Trato?"], ["Somebody tell Iruka-sensei I won! He'll cry, I bet he'll cry!", "Contem pro Iruka-sensei que eu ganhei! Aposto que ele chora!", "¡Díganle a Iruka-sensei que gané! ¡Seguro que llora!"]]
+low = [["I've been alone and hungry. This is just a scratch!", "Já fiquei sozinho e com fome. Isso é só um arranhão!", "He estado solo y con hambre. ¡Esto es solo un rasguño!"]]

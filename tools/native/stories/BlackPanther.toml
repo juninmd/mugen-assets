@@ -1,0 +1,43 @@
+motive = ["Someone is selling stolen vibranium at the Convergence, and T'Challa prefers to collect his kingdom's debts in person.", "Alguém está vendendo vibranium roubado na Convergência, e T'Challa prefere cobrar as dívidas do reino pessoalmente.", "Alguien vende vibranium robado en la Convergencia, y T'Challa prefiere cobrar en persona las deudas de su reino."]
+
+[[forms]]
+name = "Kinetic Mantle"
+element = "dark"
+emblem = "moon"
+color = "#8a4aff"
+accent = "#d8c8ff"
+line = ["Every blow you gave me is still here. Counting them was easy.", "Cada golpe que você me deu ainda está aqui. Foi fácil contar.", "Cada golpe que me diste sigue aquí. Fue fácil contarlos."]
+move = { do = "blink", name = "Bashenga's Shadow", pose = 1100, to = "behind" }
+
+[[forms]]
+name = "Bast's Chosen"
+element = "dark"
+emblem = "crown"
+color = "#c08aff"
+accent = "#ffe08a"
+line = ["Mother Bast, lend me your night. I will return it by dawn.", "Mãe Bast, empreste sua noite. Devolvo antes do amanhecer.", "Madre Bast, préstame tu noche. La devolveré al amanecer."]
+move = { do = "pillar", name = "Ancestral Plane", pose = 3200, n = 4, color = "#c08aff" }
+
+[extra]
+do = "shot"
+name = "Energy Daggers"
+pose = 3200
+n = 2
+shape = "crescent"
+
+[lines]
+intro = [
+  ["My sister is recording this fight. Try to give her useful data.", "Minha irmã está gravando a luta. Tente render dados úteis.", "Mi hermana está grabando esta pelea. Intenta darle datos útiles."],
+  ["You stand before a king. Bowing is optional, manners are not.", "Você está diante de um rei. Reverência é opcional, educação não.", "Estás ante un rey. La reverencia es opcional, los modales no."],
+]
+taunt = [
+  ["You strike the suit and pay the interest yourself.", "Você bate no traje e quem paga os juros é você.", "Golpeas el traje y los intereses los pagas tú."],
+  ["A panther does not chase. It waits where you will run.", "A pantera não persegue. Espera no lugar para onde você vai fugir.", "La pantera no persigue. Espera en el lugar al que vas a huir."],
+]
+win = [
+  ["Go home and tell them what you saw. Leave out the technology.", "Volte e conte o que viu. Só não mencione a tecnologia.", "Vuelve y cuenta lo que viste. Pero no menciones la tecnología."],
+  ["My council will call this reckless. My council was not here.", "Meu conselho vai chamar isso de imprudência. Ele não estava aqui.", "Mi consejo lo llamará imprudencia. Mi consejo no estaba aquí."],
+]
+low = [
+  ["My father bled for this throne. I can bleed a little longer.", "Meu pai sangrou por este trono. Eu aguento sangrar mais um pouco.", "Mi padre sangró por este trono. Yo puedo sangrar un poco más."],
+]

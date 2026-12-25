@@ -1,0 +1,42 @@
+motive = ["The prize vault of the Convergence is said to be impossible to rob, and Remy LeBeau took that as a personal invitation.", "Dizem que é impossível roubar o cofre de prêmios da Convergência, e Remy LeBeau levou isso como convite pessoal.", "Dicen que es imposible robar la bóveda de premios de la Convergencia, y Remy LeBeau lo tomó como invitación."]
+
+[[forms]]
+name = "Charged Hand"
+element = "fire"
+emblem = "ki_blaze"
+color = "#ff4ad0"
+accent = "#ffc0f0"
+line = ["Feel that hum, chère? Every coin in my pocket just woke up.", "Sentiu o zumbido, chère? Cada moeda do meu bolso acordou.", "¿Sientes el zumbido, chère? Se despertó cada moneda de mi bolsillo."]
+move = { do = "blink", name = "Thief's Exit", pose = 200, to = "behind" }
+
+[[forms]]
+name = "Ace of Death"
+element = "dark"
+emblem = "eclipse"
+color = "#8a3aff"
+accent = "#ff4ad0"
+line = ["There is one card I hate to play. It has my face on it.", "Tem uma carta que odeio jogar. Ela tem o meu rosto.", "Hay una carta que odio jugar. Lleva mi cara."]
+move = { do = "wave", name = "Black Aces", pose = 1150, n = 3, element = "dark", color = "#8a3aff" }
+
+[extra]
+do = "rise"
+name = "Bourbon Street Vault"
+pose = 1110
+speed = 8.5
+
+[lines]
+intro = [
+  ["Gambit already took your watch, ami. The fight is just a courtesy.", "Gambit já levou seu relógio, ami. A luta é só cortesia.", "Gambito ya te quitó el reloj, ami. La pelea es pura cortesía."],
+  ["Shuffle, cut, deal. You got pair of twos written all over you.", "Embaralha, corta, distribui. Você tem cara de par de dois.", "Barajo, corto, reparto. Tienes cara de pareja de doses."],
+]
+taunt = [
+  ["Careful what you catch, it might be ticking.", "Cuidado com o que você pega no ar, pode estar prestes a explodir.", "Cuidado con lo que atrapas, podría estar por explotar."],
+  ["You fight like you play: everything shows on your face.", "Você luta como joga: dá para ler tudo na sua cara.", "Peleas como juegas: se te nota todo en la cara."],
+]
+win = [
+  ["Keep the card. Read it from far away, though.", "Pode ficar com a carta. Só leia de bem longe.", "Quédate la carta. Pero léela desde muy lejos."],
+  ["Now, a bowl of gumbo and a lady who can't hold my hand.", "Agora, um prato de gumbo e a dama que não pode segurar minha mão.", "Ahora, un plato de gumbo y la dama que no puede tomar mi mano."],
+]
+low = [
+  ["Down to my last chip. That's when Remy gets lucky.", "Só me resta uma ficha. É aí que a sorte do Remy vira.", "Me queda la última ficha. Ahí empieza la suerte de Remy."],
+]

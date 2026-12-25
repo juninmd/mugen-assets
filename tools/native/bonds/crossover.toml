@@ -1,0 +1,125 @@
+[[bond]]
+a = "MvC2_Sonson"
+b = "Goku_Base"
+kind = "friend"
+a_opens = ["A magic staff, a cloud AND a tail? Are we cousins?", "Bastão mágico, nuvem E rabo? A gente é primo?", "¿Bastón mágico, nube Y cola? ¿Somos primos?"]
+b_answers = ["I lost the tail, but I'm still hungry! Race you to lunch?", "O rabo eu perdi, mas a fome não! Corrida até o almoço?", "¡La cola la perdí, pero el hambre no! ¿Carrera hasta el almuerzo?"]
+b_opens = ["Your staff grows too? Let's see whose reaches the moon!", "O seu bastão também cresce? Vamos ver qual chega na Lua!", "¿Tu bastón también crece? ¡A ver cuál llega a la Luna!"]
+a_answers = ["Deal! But don't break the moon, Grandpa likes it!", "Fechado! Só não quebra a Lua, que o vovô gosta dela!", "¡Trato! ¡Pero no rompas la Luna, que al abuelo le gusta!"]
+
+[[bond]]
+a = "Buckus_Haggar"
+b = "IncredibleHulk"
+kind = "rival"
+a_opens = ["Big fella, I have a bill here for three bridges and a bus.", "Grandão, tenho aqui a conta de três pontes e um ônibus.", "Grandote, traigo la factura de tres puentes y un autobús."]
+b_answers = ["Hulk not pay! Bus hit Hulk first!", "Hulk não paga! Ônibus bateu no Hulk primeiro!", "¡Hulk no paga! ¡Autobús golpeó a Hulk primero!"]
+b_opens = ["Mustache Man not run. Why Mustache Man not run?", "Homem-Bigode não corre. Por que Homem-Bigode não corre?", "Hombre Bigote no corre. ¿Por qué Hombre Bigote no corre?"]
+a_answers = ["I never met a man I couldn't piledrive. Shake on it, son?", "Nunca conheci alguém que eu não pudesse erguer. Topa, filho?", "No hay hombre que yo no pueda levantar. ¿Te animas, hijo?"]
+
+[[bond]]
+a = "Buckus_Dudley"
+b = "Batman_Rebirth"
+kind = "friend"
+a_opens = ["Mr. Wayne's friend, I presume? Your butler makes superb tea.", "Amigo do senhor Wayne, presumo? O chá do mordomo é ótimo.", "¿Amigo del señor Wayne? Su mayordomo hace un té magnífico."]
+b_answers = ["I don't know any butler. He says yours was over-steeped.", "Não conheço mordomo algum. Ele achou o seu chá amargo.", "No conozco a ningún mayordomo. Dice que el tuyo amargaba."]
+b_opens = ["You drop your left after the third jab. Every time.", "Você baixa a esquerda depois do terceiro jab. Sempre.", "Bajas la izquierda después del tercer jab. Siempre."]
+a_answers = ["How observant. Did you also notice the rose on your cape?", "Que observador. E a rosa na sua capa, também notou?", "Qué observador. ¿Notó también la rosa en su capa?"]
+
+[[bond]]
+a = "Choujin_MrSatan"
+b = "Deadpool"
+kind = "friend"
+a_opens = ["Listen, red guy, fall down on three and I'll sign your mask!", "Escuta, vermelhinho, cai no três que eu autografo sua máscara!", "Oye, rojito, cáete a la de tres y te firmo la máscara."]
+b_answers = ["Only three? I can do nine falls and a tragic monologue!", "Só no três? Eu faço nove quedas e um monólogo trágico!", "¿Solo tres? ¡Te hago nueve caídas y un monólogo trágico!"]
+b_opens = ["Oh. My. Gosh. It's the one guy here with no powers AND a movie!", "Gente, é o único aqui sem poder nenhum E com filme próprio!", "¡Es el único aquí sin poderes Y con película propia!"]
+a_answers = ["Shhh! Not so loud! I mean, ha ha ha, great joke, folks!", "Shhh! Fala baixo! Quer dizer, ha ha ha, boa piada, gente!", "¡Shhh! ¡Baja la voz! Digo, ja, ja, ja, ¡qué bromista, amigos!"]
+
+[[bond]]
+a = "Itachi"
+b = "MvC2_Iori"
+kind = "rival"
+a_opens = ["You cough blood and keep walking. I know that road.", "Você tosse sangue e segue andando. Conheço esse caminho.", "Toses sangre y sigues andando. Conozco ese camino."]
+b_answers = ["Then you know better than to stand in it.", "Então sabe que não é bom ficar parado nele.", "Entonces sabes que no conviene quedarse parado en él."]
+b_opens = ["Your clan is ash and you call it duty. Mine just burns.", "Seu clã virou cinza e você chama de dever. O meu só arde.", "Tu clan es ceniza y lo llamas deber. El mío solo arde."]
+a_answers = ["Hatred handed down by grandparents. I tried to end mine.", "Ódio herdado dos avós. Eu tentei acabar com o meu.", "Odio heredado de los abuelos. Yo intenté acabar con el mío."]
+
+[[bond]]
+a = "Vegeta_Majin"
+b = "Doctor_Doom"
+kind = "rival"
+a_opens = ["A king hiding in a tin can. My tailor wore better armor.", "Um rei dentro de uma lata. Meu alfaiate vestia armadura melhor.", "Un rey en una lata. Mi sastre llevaba mejor armadura."]
+b_answers = ["A prince without a planet critiques Doom's wardrobe. Amusing.", "Um príncipe sem planeta critica o traje de Doom. Divertido.", "Un príncipe sin planeta critica el traje de Doom. Divertido."]
+b_opens = ["You sold your will to a wizard. Doom would have haggled.", "Vendeu a vontade a um mago. Doom teria pechinchado.", "Vendiste tu voluntad a un mago. Doom habría regateado."]
+a_answers = ["I got what I paid for: one real fight. What do you have?", "Recebi o que paguei: uma luta de verdade. E você, tem o quê?", "Obtuve lo que pagué: una pelea de verdad. ¿Y tú qué tienes?"]
+
+[[bond]]
+a = "Buckus_Scorp"
+b = "Venom"
+kind = "enemy"
+a_opens = ["Eight legs would suit you, slimy. Mine sting with one.", "Oito pernas cairiam bem em você, gosmento. Me basta uma.", "Ocho patas te sentarían bien, baboso. A mí me basta una."]
+b_answers = ["Scorpion... we ate one once. Crunchy. Needed chocolate.", "Escorpião... comemos um uma vez. Crocante. Faltou chocolate.", "Escorpión... comimos uno una vez. Crujiente. Faltó chocolate."]
+b_opens = ["Dance for us, little sting. Eddie says it is rude to stare.", "Dance para nós, ferrãozinho. Eddie diz que é feio encarar.", "Baila para nosotros, aguijoncito. Eddie dice que no miremos."]
+a_answers = ["I dance to the berimbau. Hope your goo hates loud strings!", "Eu danço com berimbau. Tomara que a gosma odeie barulho!", "Bailo con berimbau. ¡Ojalá tu baba odie el ruido!"]
+
+[[bond]]
+a = "Piccolo"
+b = "MvC2_Cyborg"
+kind = "friend"
+a_opens = ["Your arm changes shape. Mine grows back. Shall we compare?", "Seu braço muda de forma. O meu cresce de novo. Comparamos?", "Tu brazo cambia de forma. El mío vuelve a crecer. ¿Comparamos?"]
+b_answers = ["Man, you just skipped my entire repair bill. Unfair!", "Cara, você nem sabe o que é conta de oficina. Injusto!", "Hermano, tú ni sabes lo que es pagar el taller. ¡Injusto!"]
+b_opens = ["Weighted cape? Coach would've loved you. He'd bench you, too.", "Capa com peso? O treinador ia te adorar. E te deixar no banco.", "¿Capa con peso? Al entrenador le encantarías. Y al banquillo."]
+a_answers = ["I don't play games. I trained a child by leaving him outdoors.", "Não jogo bola. Treinei uma criança largando-a no mato.", "No juego. Entrené a un niño dejándolo en el monte."]
+
+[[bond]]
+a = "Jiraiya"
+b = "Ironman"
+kind = "friend"
+a_opens = ["Rich, famous and he flies! You'd double my book sales, friend.", "Rico, famoso e voa! Você dobraria a venda dos meus livros.", "¡Rico, famoso y vuela! Duplicarías la venta de mis libros."]
+b_answers = ["I read one. For the plot. JARVIS, delete that recording.", "Li um deles. Pela trama. JARVIS, apague essa gravação.", "Leí uno. Por la trama. JARVIS, borra esa grabación."]
+b_opens = ["Giant toads. No arc reactor, no thrusters. Who's your engineer?", "Sapos gigantes. Sem reator, sem propulsor. Quem é o engenheiro?", "Sapos gigantes. Sin reactor ni propulsores. ¿Y el ingeniero?"]
+a_answers = ["Nature, my boy! And she only charges in snacks and sake!", "A natureza, rapaz! E ela só cobra em petisco e saquê!", "¡La naturaleza, muchacho! ¡Y solo cobra en bocadillos y sake!"]
+
+[[bond]]
+a = "Kid_Buu"
+b = "The_Joker"
+kind = "friend"
+a_opens = ["Hee! Clown funny! Buu make clown into gum!", "Hi hi! Palhaço engraçado! Buu fazer palhaço virar chiclete!", "¡Ji ji! ¡Payaso gracioso! ¡Buu hacer chicle de payaso!"]
+b_answers = ["Gum? Finally, a critic who wants my jokes to stick!", "Chiclete? Enfim um crítico que quer que a piada grude!", "¿Chicle? ¡Por fin un crítico que quiere que el chiste se pegue!"]
+b_opens = ["Tell me, pinkie: when you blew up Earth, did anyone laugh?", "Me conta, rosinha: quando explodiu a Terra, alguém riu?", "Dime, rosadito: cuando volaste la Tierra, ¿alguien se rio?"]
+a_answers = ["Buu laugh! Buu laugh alone! Buu do again!", "Buu riu! Buu riu sozinho! Buu fazer de novo!", "¡Buu rio! ¡Buu rio solo! ¡Buu hacer otra vez!"]
+
+[[bond]]
+a = "Darkseid"
+b = "Freezer_4_Form"
+kind = "rival"
+a_opens = ["You sell planets, little merchant. I own the wish to be free.", "Você vende planetas, mercadorzinho. Eu sou dono da vontade.", "Vendes planetas, mercaderillo. Yo soy dueño de la voluntad."]
+b_answers = ["Oh, how quaint. Real estate is so much cleaner, my dear lord.", "Ah, que antiquado. Imóveis são bem mais limpos, meu caro lorde.", "Oh, qué anticuado. Los inmuebles son más limpios, mi lord."]
+b_opens = ["A burning pit for a capital? Fire your decorator. Literally.", "Um poço em chamas como capital? Queime o decorador. De verdade.", "¿Un pozo en llamas por capital? Despida a su decorador."]
+a_answers = ["The decorator is in the pit. He thanks me every hour.", "O decorador está no poço. Ele me agradece a cada hora.", "El decorador está en el pozo. Me lo agradece cada hora."]
+
+[[bond]]
+a = "TheFlashnew52"
+b = "Spiderman"
+kind = "friend"
+a_opens = ["Late for dinner, late for work, late for this. You too, huh?", "Atrasado para o jantar, o trabalho e a luta. Você também, né?", "Tarde a la cena, al trabajo y a esto. Tú también, ¿no?"]
+b_answers = ["You have super speed! What's YOUR excuse, man?", "Mas você tem supervelocidade! Qual é a SUA desculpa?", "¡Pero si tienes supervelocidad! ¿Cuál es TU excusa?"]
+b_opens = ["So you read a whole library in a minute? Do my chemistry final!", "Você lê uma biblioteca por minuto? Faz a minha prova de química!", "¿Lees una biblioteca por minuto? ¡Hazme el final de química!"]
+a_answers = ["I work in a crime lab, kid. I'd have to report you. Study!", "Sou perito criminal, garoto. Teria que denunciar você. Estuda!", "Soy perito forense, chico. Tendría que denunciarte. ¡Estudia!"]
+
+[[bond]]
+a = "Buckus_Sean"
+b = "Naruto_Start"
+kind = "friend"
+a_opens = ["Everybody says I'm not ready either! High five!", "Todo mundo diz que eu também não estou pronto! Toca aqui!", "¡A mí también me dicen que no estoy listo! ¡Choca esos cinco!"]
+b_answers = ["Yeah! Let's make them all eat their words! With ramen!", "Isso! Vamos fazer todos engolirem o que disseram! Com ramen!", "¡Eso! ¡Que se traguen sus palabras! ¡Con ramen!"]
+b_opens = ["I failed the exam three times. Beat that, basketball guy!", "Repeti na prova três vezes. Supera essa, cara do basquete!", "Suspendí el examen tres veces. ¡Supera eso, chico del balón!"]
+a_answers = ["I got knocked out by the training dummy! Twice! I win!", "O boneco de treino já me nocauteou! Duas vezes! Ganhei!", "¡El muñeco de entrenamiento me noqueó! ¡Dos veces! ¡Gané!"]
+
+[[bond]]
+a = "Wolverine"
+b = "bane"
+kind = "enemy"
+a_opens = ["Heard you like breakin' backs. Mine's adamantium, pal.", "Ouvi que você gosta de quebrar coluna. A minha é de adamantium.", "Oí que te gusta romper espaldas. La mía es de adamantium."]
+b_answers = ["Then I shall learn how many hours it takes. I am patient.", "Então descobrirei quantas horas leva. Sou paciente.", "Entonces averiguaré cuántas horas lleva. Soy paciente."]
+b_opens = ["They caged us both, Logan. I left with an education.", "Enjaularam nós dois, Logan. Eu saí de lá instruído.", "Nos enjaularon a ambos, Logan. Yo salí instruido."]
+a_answers = ["I left with the door. Now lose the tubes and fight fair.", "Eu saí com a porta. Agora larga esses tubos e luta limpo.", "Yo salí con la puerta. Suelta los tubos y pelea limpio."]

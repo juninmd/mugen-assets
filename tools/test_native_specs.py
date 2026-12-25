@@ -8,22 +8,39 @@ import unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "native"))
-from build import EMAIL, author, without_addresses  # noqa: E402
+from build import AWAITING_AUTHOR, EMAIL, author, without_addresses  # noqa: E402
 from bundle import LEXICON, paced, read_toml  # noqa: E402
-from inputs import assign, parse, steals  # noqa: E402
+from inputs import assign, chord, parse, steals  # noqa: E402
 from kit import slug  # noqa: E402
 from moves import Moves  # noqa: E402
+from story import bond_problems, bonds, load, problems, rivals  # noqa: E402
 
 ROOT = os.path.dirname(HERE)
 SPECS = {os.path.basename(p)[:-5]: read_toml(p) for p in glob.glob(os.path.join(HERE, "native", "specs", "*.toml"))}
 ALREADY_NATIVE = {"BlackWidow", "Goku_SS4", "Goku_SSJ4_Vision"}
-NOT_CONVERTED = {"Lobo", "MartianManhunter", "Rikard_Megumi", "Thor_Odinson", "Wonder_Woman_New52", "superman"}
 
 
 class SpecsTest(unittest.TestCase):
-    def test_every_original_fighter_has_a_native_version_or_is_listed_as_not_converted(self):
+    def test_every_original_fighter_has_a_spec(self):
         chars = {os.path.basename(p)[:-4] for p in glob.glob(os.path.join(ROOT, "chars", "*.zip"))}
-        self.assertEqual(chars - ALREADY_NATIVE - NOT_CONVERTED, set(SPECS))
+        self.assertEqual(chars - ALREADY_NATIVE, set(SPECS))
+
+    def test_a_pack_whose_author_was_not_asked_is_not_published(self):
+        self.assertEqual([n for n in AWAITING_AUTHOR if os.path.exists(os.path.join(ROOT, "umf", f"{n}_UMF.zip"))], [])
+
+    def test_every_spec_has_a_complete_story(self):
+        self.assertEqual([p for name, spec in SPECS.items() for p in (problems(name, spec, load(name)) if load(name) else [f"{name} has no story"])], [])
+
+    def test_every_fighter_knows_at_least_two_others_and_each_pair_is_written_once(self):
+        found = bonds()
+        self.assertEqual(bond_problems(found, set(SPECS) | ALREADY_NATIVE | {"Goku_SSJ4"}), [])
+        self.assertEqual([n for n in SPECS if len(rivals(n, found)) < 2], [])
+
+    def test_both_sides_of_a_bond_can_speak_first(self):
+        one = {"a": "Itachi", "b": "Pain", "kind": "teammate", "a_opens": ["1", "2", "3"], "b_answers": ["4", "5", "6"], "b_opens": ["7", "8", "9"], "a_answers": ["10", "11", "12"]}
+        mine, theirs = rivals("Itachi", [one])["pain_umf"], rivals("Pain", [one])["itachi_umf"]
+        self.assertEqual((mine["intro"], theirs["taunt"], theirs["intro"], mine["taunt"]), ("1", "4", "7", "10"))
+        self.assertEqual(mine["translations"]["pt"], {"intro": "2", "taunt": "11"})
 
     def test_the_original_author_is_always_named(self):
         for name, spec in SPECS.items():
@@ -61,6 +78,9 @@ class CommandsTest(unittest.TestCase):
             for theirs in original:
                 if parse(theirs)[1]:
                     self.assertFalse(steals(parse(command), parse(theirs)), f"{command} fires on {theirs}")
+
+    def test_the_combo_takes_two_buttons_the_author_left_free(self):
+        self.assertEqual(chord(["x", "~D, DF, F, x+a", "a+x", "y+b"]), "z+c")
 
     def test_an_ultimate_never_doubles_a_direction_at_the_end_so_it_does_not_dash(self):
         ultimate = assign([], [], ["ult"], [])["ult"]

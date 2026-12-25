@@ -1,0 +1,42 @@
+motive = ["The rift is tearing the seasons apart, and Ororo can hear every sky in the Convergence asking for help at once.", "A fenda está rasgando as estações, e Ororo ouve todos os céus da Convergência pedindo ajuda ao mesmo tempo.", "La grieta está desgarrando las estaciones, y Ororo oye a todos los cielos de la Convergencia pidiendo ayuda a la vez."]
+
+[[forms]]
+name = "Serengeti Goddess"
+element = "water"
+emblem = "lotus"
+color = "#6ac8e8"
+accent = "#ffe0a0"
+line = ["They danced for me when I brought rain. I still know the steps.", "Dançavam para mim quando eu trazia chuva. Ainda sei os passos.", "Bailaban para mí cuando traía la lluvia. Aún recuerdo los pasos."]
+move = { do = "nova", name = "Monsoon Crown", pose = 1500, size = 50, element = "water", color = "#6ac8e8" }
+
+[[forms]]
+name = "Omega Tempest"
+element = "lightning"
+emblem = "cyclone"
+color = "#c8f0ff"
+accent = "#ffffff"
+line = ["I spend my life staying calm. You have ended that kindness.", "Passo a vida mantendo a calma. Você acabou com essa gentileza.", "Paso la vida guardando la calma. Tú acabaste con esa gentileza."]
+move = { do = "pillar", name = "Cyclone Court", pose = 3100, n = 4, size = 28, element = "wind", color = "#c8f0ff" }
+
+[extra]
+do = "counter"
+name = "Eye of the Storm"
+stance = 0
+pose = 1000
+
+[lines]
+intro = [
+  ["Breathe in. That was the last still air you will have today.", "Respire fundo. Foi o último ar parado que você terá hoje.", "Respira hondo. Fue el último aire en calma que tendrás hoy."],
+  ["I would rather be tending my plants. Let us not waste the light.", "Eu preferia estar cuidando das plantas. Não percamos a luz.", "Preferiría estar cuidando mis plantas. No desperdiciemos la luz."],
+]
+taunt = [
+  ["You shout at the sky. The sky and I find it amusing.", "Você grita com o céu. Eu e o céu achamos graça.", "Le gritas al cielo. Al cielo y a mí nos da risa."],
+  ["I picked your pocket when you lunged. Old habits from Cairo.", "Bati sua carteira quando você atacou. Velho hábito do Cairo.", "Te vacié el bolsillo cuando atacaste. Viejas costumbres de El Cairo."],
+]
+win = [
+  ["Rest now. I will send a soft rain for your bruises.", "Descanse. Vou mandar uma chuva leve para os seus machucados.", "Descansa. Enviaré una lluvia suave para tus golpes."],
+  ["The clouds part when I ask. You could have asked as well.", "As nuvens se abrem quando eu peço. Você também podia ter pedido.", "Las nubes se abren si lo pido. Tú también podrías haberlo pedido."],
+]
+low = [
+  ["I was buried alive as a child. This arena has no roof.", "Fui soterrada quando criança. Esta arena não tem teto.", "De niña quedé sepultada. Esta arena no tiene techo."],
+]

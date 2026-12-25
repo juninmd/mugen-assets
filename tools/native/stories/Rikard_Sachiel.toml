@@ -1,0 +1,42 @@
+motive = ["A crack in the sky looks like the door he fell from. If he wins, he will knock on it and ask what the message was.", "Uma rachadura no céu se parece com a porta de onde ele caiu. Se vencer, vai bater nela e perguntar qual era a mensagem.", "Una grieta en el cielo se parece a la puerta por la que cayó. Si gana, llamará a ella y preguntará cuál era el mensaje."]
+
+[[forms]]
+name = "Broken Halo"
+element = "light"
+emblem = "seal"
+color = "#ffd0e0"
+accent = "#c8b0ff"
+line = ["I remember one syllable. It was loud.", "Lembrei de uma sílaba. Era alta.", "Recordé una sílaba. Era fuerte."]
+move = { do = "throw", name = "Special Delivery", pose = 1060, toss = 1001 }
+
+[[forms]]
+name = "Fallen Angel"
+element = "dark"
+emblem = "crown"
+color = "#ff2a5a"
+accent = "#6a4ad0"
+line = ["The wings are gone. The falling never stopped.", "As asas se foram. A queda nunca parou.", "Las alas se fueron. La caída nunca terminó."]
+move = { do = "rain", name = "Burnt Feathers", pose = 3000 }
+
+[extra]
+do = "counter"
+name = "Deaf Heaven"
+pose = 1070
+stance = 0
+
+[lines]
+intro = [
+  ["It began with 'Do not be afraid'. The rest I improvise.", "Começava com 'Não tema'. O resto eu improviso.", "Empezaba con 'No temas'. El resto lo improviso."],
+  ["Are you the recipient? No matter. You will sign for it.", "Você é o destinatário? Tanto faz. Vai assinar assim mesmo.", "¿Eres el destinatario? Da igual. Firmarás de todos modos."],
+]
+taunt = [
+  ["I asked the sky about you. It changed the subject.", "Perguntei de você ao céu. Ele mudou de assunto.", "Le pregunté al cielo por ti. Cambió de tema."],
+  ["Kneeling is not required. It just happens.", "Não é preciso se ajoelhar. Acontece sozinho.", "No hace falta arrodillarse. Ocurre solo."],
+]
+win = [
+  ["Was it 'forgive'? No... it was not that one.", "Seria 'perdoe'? Não... não era essa.", "¿Sería 'perdona'? No... no era esa."],
+  ["Another door that stays closed. I will knock harder.", "Mais uma porta que não se abre. Baterei mais forte.", "Otra puerta que no se abre. Llamaré más fuerte."],
+]
+low = [
+  ["I have fallen from much higher than this.", "Já caí de muito mais alto do que isto.", "He caído desde mucho más alto que esto."],
+]

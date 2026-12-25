@@ -1,0 +1,45 @@
+motive = [
+  "The Bifrost sang a road nobody built. Thor followed it for Asgard's sake, and because the road smelled of battle and roast boar.",
+  "A Bifrost cantou um caminho que ninguém construiu. Thor o seguiu por Asgard, e porque cheirava a batalha e javali assado.",
+  "El Bifrost cantó un camino que nadie construyó. Thor lo siguió por Asgard, y porque olía a batalla y a jabalí asado.",
+]
+
+[[forms]]
+name = "Warrior's Madness"
+element = "dark"
+emblem = "oni"
+color = "#ff4a5a"
+accent = "#6ac8ff"
+line = ["Father forbade this rage. Father is not here.", "Meu pai proibiu esta fúria. Meu pai não está aqui.", "Mi padre prohibió esta furia. Mi padre no está aquí."]
+move = { do = "wave", name = "Giant-Floor Splitter", pose = "1400:1-9", size = 46, seen = true }
+
+[[forms]]
+name = "Odinforce"
+element = "lightning"
+emblem = "crown"
+color = "#ffe06a"
+accent = "#6ac8ff"
+line = ["Hear it, ye realms: tonight the king holds the hammer.", "Ouçam, reinos: hoje quem segura o martelo é o rei.", "Oídlo, reinos: esta noche el rey empuña el martillo."]
+move = { do = "nova", name = "Breath of the Allfather", pose = 2100, size = 62 }
+
+[extra]
+do = "counter"
+name = "Anvil Stance"
+stance = 0
+pose = 250
+seen = true
+
+[lines]
+intro = [
+  ["Two goats, one hammer and an empty evening. Shall we?", "Dois bodes, um martelo e a noite livre. Vamos?", "Dos cabras, un martillo y la noche libre. ¿Vamos?"],
+  ["Thy stance is brave. Thy tailor is braver.", "Tua postura é valente. Teu alfaiate, mais ainda.", "Tu postura es valiente. Tu sastre, aún más."],
+]
+taunt = [
+  ["Go on, lift it. I shall wait and eat something.", "Vai, levanta o martelo. Eu espero e como alguma coisa.", "Anda, levántalo. Yo espero y como algo."],
+  ["Volstagg fights better, and he fights seated.", "Volstagg luta melhor, e luta sentado.", "Volstagg pelea mejor, y pelea sentado."],
+]
+win = [
+  ["The skalds shall sing of thee. A short verse, but fair.", "Os bardos cantarão sobre ti. Um verso curto, mas justo.", "Los bardos cantarán sobre ti. Un verso corto, pero justo."],
+  ["Another round! Of drinks, friend, of drinks.", "Outra rodada! De bebida, amigo, de bebida.", "¡Otra ronda! De bebida, amigo, de bebida."],
+]
+low = [["Thunder is loudest right before the end of the storm.", "O trovão é mais alto logo antes de a tempestade acabar.", "El trueno suena más fuerte justo antes de que amaine."]]

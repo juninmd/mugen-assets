@@ -1,0 +1,42 @@
+motive = ["There are other symbiotes loose in the Convergence, and Eddie heard one of them asking the way to San Francisco.", "Há outros simbiontes soltos na Convergência, e Eddie ouviu um deles perguntando o caminho para São Francisco.", "Hay otros simbiontes sueltos en la Convergencia, y Eddie oyó a uno preguntar el camino a San Francisco."]
+
+[[forms]]
+name = "Feral Symbiote"
+element = "dark"
+emblem = "wolf"
+color = "#5a5a9a"
+accent = "#ffffff"
+line = ["Eddie is resting. We did not ask him about this part.", "Eddie está descansando. Não consultamos ele sobre esta parte.", "Eddie descansa. No le preguntamos sobre esta parte."]
+move = { do = "shot", name = "Living Tar", pose = 1030, n = 2, size = 16, speed = 5, drain = 25 }
+
+[[forms]]
+name = "King in Black"
+element = "dark"
+emblem = "crown"
+color = "#e8e8ff"
+accent = "#8a0a2a"
+line = ["The whole hive is awake, and it calls a reporter its king.", "A colmeia inteira acordou, e chama um repórter de rei.", "Toda la colmena despertó, y llama rey a un reportero."]
+move = { do = "nova", name = "Abyssal Coronation", pose = 3000, size = 70 }
+
+[extra]
+do = "rise"
+name = "Ceiling Ambush"
+pose = 1005
+speed = 9
+
+[lines]
+intro = [
+  ["Eddie says be polite. So: good evening, you smell delicious.", "Eddie pediu educação. Então: boa noite, que cheiro delicioso.", "Eddie pide modales. Así que: buenas noches, hueles delicioso."],
+  ["There are two of us and one of you. Dinner will be tight.", "Somos dois e você é um só. Vai faltar janta.", "Somos dos y tú eres uno. No alcanzará para la cena."],
+]
+taunt = [
+  ["We tasted your fear. It needs more chocolate.", "Provamos seu medo. Está faltando chocolate.", "Probamos tu miedo. Le falta chocolate."],
+  ["Hit us again. We will grow another mouth to laugh with.", "Bata de novo. Vamos criar outra boca só para rir.", "Golpéanos otra vez. Nos saldrá otra boca para reírnos."],
+]
+win = [
+  ["You live. Eddie has rules. Thank Eddie.", "Você vive. Eddie tem regras. Agradeça ao Eddie.", "Vives. Eddie tiene reglas. Dale las gracias a Eddie."],
+  ["The innocent may go home. You may go to the hospital.", "Os inocentes podem ir para casa. Você pode ir para o hospital.", "Los inocentes pueden irse a casa. Tú puedes irte al hospital."],
+]
+low = [
+  ["Hold on, Eddie. We have been thrown away before. We came back.", "Aguenta, Eddie. Já nos jogaram fora antes. Nós voltamos.", "Aguanta, Eddie. Ya nos desecharon antes. Y volvimos."],
+]

@@ -1,0 +1,40 @@
+motive = ["When worlds converge, so do the fragments of the Anti-Life Equation. He came to collect the missing term.", "Quando os mundos convergem, os fragmentos da Equação Antivida também. Ele veio buscar o termo que falta.", "Cuando los mundos convergen, también los fragmentos de la Ecuación Antivida. Vino por el término que falta."]
+
+[[forms]]
+name = "Omega Awakening"
+element = "fire"
+emblem = "eclipse"
+color = "#ff2a2a"
+accent = "#ffb04a"
+line = ["My eyes were closed out of courtesy. The courtesy is over.", "Mantive os olhos fechados por cortesia. A cortesia acabou.", "Tenía los ojos cerrados por cortesía. La cortesía terminó."]
+move = { do = "throw", name = "Lesson in Kneeling", pose = 210, toss = 210 }
+
+[[forms]]
+name = "God of Tyranny"
+element = "dark"
+emblem = "crown"
+color = "#7a1aff"
+accent = "#ff2a2a"
+line = ["You prayed for this to stop. I am where that prayer arrives.", "Você rezou para isto parar. É a mim que essa prece chega.", "Rezaste para que esto parara. Es a mí a quien llega esa plegaria."]
+move = { do = "nova", name = "Sum of All Despair", pose = 3000, drain = 40 }
+
+[extra]
+do = "counter"
+name = "Hands Behind the Back"
+stance = 0
+pose = 210
+
+[lines]
+intro = [
+  ["I crossed a universe on foot. You may use the time to despair.", "Cruzei um universo a pé. Use o tempo que resta para desesperar.", "Crucé un universo a pie. Usa el tiempo que queda para desesperar."],
+  ["Granny Goodness will find a bed for you in the orphanage.", "A Vovó Bondade vai achar uma cama para você no orfanato.", "La Abuela Bondad te hallará una cama en el orfanato."],
+]
+taunt = [
+  ["Freedom exhausts you. I offer rest.", "A liberdade cansa você. Eu ofereço descanso.", "La libertad te agota. Yo te ofrezco descanso."],
+  ["You dodge my gaze. My gaze has learned to turn corners.", "Você foge do meu olhar. Meu olhar aprendeu a dobrar esquinas.", "Huyes de mi mirada. Mi mirada aprendió a doblar esquinas."],
+]
+win = [
+  ["Do not thank me. Gratitude also required a will.", "Não me agradeça. Gratidão também exigia vontade própria.", "No me agradezcas. La gratitud también exigía voluntad."],
+  ["Another world, another furnace. Apokolips is patient.", "Mais um mundo, mais uma fornalha. Apokolips é paciente.", "Otro mundo, otro horno. Apokolips es paciente."],
+]
+low = [["Pain. A curious sensation. I had delegated it to others.", "Dor. Sensação curiosa. Eu a tinha delegado aos outros.", "Dolor. Curiosa sensación. La había delegado en otros."]]

@@ -1,0 +1,40 @@
+motive = ["Something dug its way out of the rift with bare knuckles. Nobody invited it, and nobody dared to say so.", "Algo cavou a saída da fenda com os próprios punhos. Ninguém convidou, e ninguém teve coragem de avisar.", "Algo salió de la grieta cavando con los puños. Nadie lo invitó, y nadie se atrevió a decírselo."]
+
+[[forms]]
+name = "Broken Shackles"
+element = "earth"
+emblem = "ropes"
+color = "#7a9a5a"
+accent = "#c8b09a"
+line = ["(The last cable snaps.) Hhhraaagh!", "(O último cabo arrebenta.) Hhhraaagh!", "(Se rompe el último cable.) ¡Hhhraaagh!"]
+move = { do = "throw", name = "Back to the Pit", pose = 400, toss = 240 }
+
+[[forms]]
+name = "Adaptive Evolution"
+element = "dark"
+emblem = "oni"
+color = "#ff4a3a"
+accent = "#f0e0c8"
+line = ["(New bone grows exactly where you hit him.) Rrrh... rrrh.", "(Nasce osso novo bem onde você acertou.) Rrrh... rrrh.", "(Crece hueso nuevo justo donde lo golpeaste.) Rrrh... rrrh."]
+move = { do = "nova", name = "Ten Thousand Deaths", pose = 440, drain = 40 }
+
+[extra]
+do = "counter"
+name = "Never the Same Twice"
+stance = 0
+pose = 240
+
+[lines]
+intro = [
+  ["(Sniffs the air. Finds a heartbeat.) Grrrh.", "(Fareja o ar. Encontra um coração batendo.) Grrrh.", "(Olfatea el aire. Encuentra un latido.) Grrrh."],
+  ["(A crater. A silence. Then two red eyes.)", "(Uma cratera. Um silêncio. Depois, dois olhos vermelhos.)", "(Un cráter. Un silencio. Luego, dos ojos rojos.)"],
+]
+taunt = [
+  ["(Looks at the bruise. The bruise closes.) Hrrk. Hrrk.", "(Olha para a ferida. A ferida fecha.) Hrrk. Hrrk.", "(Mira la herida. La herida se cierra.) Hrrk. Hrrk."],
+  ["(It might be a laugh. No scientist has stayed to check.)", "(Talvez seja um riso. Nenhum cientista ficou para conferir.)", "(Quizá sea una risa. Ningún científico se quedó a comprobarlo.)"],
+]
+win = [
+  ["(Already walking toward the next sound.)", "(Já vai andando na direção do próximo som.)", "(Ya camina hacia el siguiente sonido.)"],
+  ["(A torn red cape flashes in its mind.) RRRAAAAGH!", "(Uma capa vermelha rasgada lhe vem à mente.) RRRAAAAGH!", "(Una capa roja rasgada cruza su mente.) ¡RRRAAAAGH!"],
+]
+low = [["(It has died before. It always came back angrier.)", "(Já morreu antes. Sempre voltou com mais raiva.)", "(Ya ha muerto antes. Siempre volvió con más rabia.)"]]

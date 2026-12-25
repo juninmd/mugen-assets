@@ -1,0 +1,41 @@
+motive = ["The Speed Force skips a beat each time two worlds touch. Barry has run the numbers and only the finals make sense.", "A Força de Aceleração falha uma batida quando dois mundos se tocam. Barry fez as contas: a resposta está na final.", "La Fuerza de la Velocidad pierde un latido cuando dos mundos se tocan. Barry hizo cuentas: la respuesta está en la final."]
+
+[[forms]]
+name = "Molecular Vibration"
+element = "wind"
+emblem = "cyclone"
+color = "#ff5a3a"
+accent = "#ffe04a"
+line = ["Every atom, a different rhythm. Try to hold on to that.", "Cada átomo num ritmo diferente. Tenta segurar isso.", "Cada átomo con un ritmo distinto. Intenta agarrar eso."]
+move = { do = "counter", name = "Intangible Answer", stance = 0, pose = 2001 }
+
+[[forms]]
+name = "Speed Force"
+element = "lightning"
+emblem = "hourglass"
+color = "#ffe04a"
+accent = "#ffffff"
+line = ["The world just went quiet. This is where I do my thinking.", "O mundo ficou em silêncio. É aqui que eu penso melhor.", "El mundo quedó en silencio. Aquí es donde pienso mejor."]
+move = { do = "nova", name = "Between Two Seconds", pose = 220 }
+
+[extra]
+do = "wave"
+name = "Central City Twister"
+pose = 220
+element = "wind"
+color = "#e8e8ff"
+
+[lines]
+intro = [
+  ["I read the rules, twice, during your walk to the ring.", "Li o regulamento duas vezes enquanto você entrava no ringue.", "Leí el reglamento dos veces mientras entrabas al ring."],
+  ["Sorry I'm late. I stopped for a bridge collapse. And tacos.", "Foi mal o atraso. Parei numa ponte caindo. E num pastel.", "Perdón por llegar tarde. Paré por un puente caído. Y unos tacos."],
+]
+taunt = [
+  ["You left skin cells on nine surfaces. I dusted them already.", "Você deixou pistas em nove lugares. Já coletei todas.", "Dejaste pistas en nueve sitios. Ya las recogí todas."],
+  ["I'd slow down for you, but this IS slowed down.", "Eu iria mais devagar por você, mas isto JÁ É devagar.", "Iría más lento por ti, pero esto YA ES lento."],
+]
+win = [
+  ["Case closed. Evidence bagged. I even fixed the ropes.", "Caso encerrado. Provas ensacadas. Até consertei as cordas.", "Caso cerrado. Pruebas embolsadas. Hasta arreglé las cuerdas."],
+  ["Home in two seconds. I'll walk the last block. I like it.", "Em dois segundos chego em casa. A última quadra faço andando.", "En dos segundos llego a casa. La última calle la camino."],
+]
+low = [["I can't outrun this one. So I'll run through it.", "Desta não dá para fugir. Então vou correr por dentro dela.", "De esta no puedo huir. Así que correré a través de ella."]]

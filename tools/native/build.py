@@ -18,10 +18,14 @@ from bundle import LEXICON, native_layer, read_toml  # noqa: E402
 from pack_umf import STAMP  # noqa: E402
 from readme import readme  # noqa: E402
 from sounds import add_bank, compress  # noqa: E402
+from story import bonds, load, rivals  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(HERE))
 SPECS = os.path.join(HERE, "specs")
 TOOL = os.environ.get("MUGEN2UMF", "mugen2umf")
+# The readme of these six asks not to be hosted without the author's permission: they have a spec and build by name on
+# your own machine, but no converted copy of them is published in umf/ until the author agrees.
+AWAITING_AUTHOR = {"Lobo", "MartianManhunter", "Rikard_Megumi", "Thor_Odinson", "Wonder_Woman_New52", "superman"}
 DROPPED = {"report.md", "routes.json", "extra.json"}
 EMAIL = re.compile(rb"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
 IN_JSON = re.compile(rb"((?:\\[nrt])*)" + EMAIL.pattern)
@@ -67,7 +71,7 @@ def build(name, out, plain=None):
             base = json.load(fh)
         layer = os.path.join(tmp, "extra.json")
         with open(layer, "w", encoding="utf-8") as fh:
-            json.dump(native_layer(spec, folder, base), fh, ensure_ascii=False)
+            json.dump(native_layer(spec, folder, base, load(name), rivals(name, bonds())), fh, ensure_ascii=False)
         convert(name, out, spec["name"], layer)
     fighter = os.path.join(out, f"{name.lower()}_umf.json")
     with open(fighter, "rb") as fh:
@@ -107,7 +111,7 @@ def make(name):
 
 
 def main(names):
-    names = names or sorted(f[:-5] for f in os.listdir(SPECS) if f.endswith(".toml"))
+    names = names or sorted({f[:-5] for f in os.listdir(SPECS) if f.endswith(".toml")} - AWAITING_AUTHOR)
     failed = 0
     with ThreadPoolExecutor(os.cpu_count()) as pool:
         for name, job in [(n, pool.submit(make, n)) for n in names]:

@@ -1,0 +1,45 @@
+motive = [
+  "The Convergence took Amazons from their beaches without asking. Diana came to ask, politely, where they are.",
+  "A Convergência levou amazonas das suas praias sem pedir licença. Diana veio perguntar, com toda a educação, onde elas estão.",
+  "La Convergencia se llevó amazonas de sus playas sin pedir permiso. Diana vino a preguntar, con toda cortesía, dónde están.",
+]
+
+[[forms]]
+name = "Bracelets Off"
+element = "lightning"
+emblem = "crown"
+color = "#8ad8ff"
+accent = "#ffcf3a"
+line = ["These bracelets were never there to protect me.", "Estes braceletes nunca serviram para me proteger.", "Estos brazaletes nunca fueron para protegerme a mí."]
+move = { do = "blink", name = "Step of Hermes", pose = 245 }
+
+[[forms]]
+name = "God of War"
+element = "fire"
+emblem = "helm"
+color = "#ff5a3a"
+accent = "#ffd84a"
+line = ["I took the throne of war so no one else would sit there.", "Tomei o trono da guerra para ninguém mais sentar nele.", "Tomé el trono de la guerra para que nadie más se siente."]
+move = { do = "pillar", name = "Watchfires of Olympus", pose = "3571:1-4", n = 5, element = "fire", color = "#ff7a3a" }
+
+[extra]
+do = "throw"
+name = "Truth or Floor"
+pose = 800
+toss = 220
+seen = true
+
+[lines]
+intro = [
+  ["I brought a sword and an open hand. Pick one.", "Trouxe uma espada e a mão aberta. Escolha.", "Traje una espada y la mano abierta. Elige."],
+  ["On my island this would be a warm-up dance.", "Na minha ilha isto seria dança de aquecimento.", "En mi isla esto sería un baile de calentamiento."],
+]
+taunt = [
+  ["The lasso is right here, if you want to repeat that.", "O laço está aqui, se quiser repetir o que disse.", "El lazo está aquí mismo, si quieres repetir eso."],
+  ["You fight like someone who was never told no.", "Você luta como quem nunca ouviu um não.", "Luchas como quien nunca ha oído un no."],
+]
+win = [
+  ["On your feet. The lesson is over.", "De pé. A lição acabou.", "En pie. La lección terminó."],
+  ["Hippolyta would say my guard was low. It was.", "Hipólita diria que minha guarda estava baixa. Estava.", "Hipólita diría que tenía baja la guardia. Así era."],
+]
+low = [["I was shaped from clay, they said. Clay hardens.", "Diziam que fui feita de barro. Barro endurece.", "Decían que me hicieron de barro. El barro se endurece."]]

@@ -1,0 +1,42 @@
+motive = ["The Syndicate sold its stolen goods through the rifts, so he followed the trail like any other case: on foot, with taped knuckles and no backup.", "O Sindicato vendia muamba pelas fendas, então ele seguiu a pista como em qualquer caso: a pé, de punhos enfaixados e sem reforço.", "El Sindicato vendía mercancía robada por las grietas, así que siguió la pista como en cualquier caso: a pie, con vendas y sin refuerzos."]
+
+[[forms]]
+name = "Second Wind"
+element = "wind"
+emblem = "cyclone"
+color = "#4a9aff"
+accent = "#ffffff"
+line = ["There's always a roast chicken in some trash can. I'm back!", "Sempre tem um frango assado em alguma lixeira. Voltei!", "Siempre hay un pollo asado en algún cubo de basura. ¡He vuelto!"]
+move = { do = "counter", name = "Resisting Arrest", pose = 210, stance = 0 }
+
+[[forms]]
+name = "Grand Upper"
+element = "fire"
+emblem = "star"
+color = "#ff7a1e"
+accent = "#ffe08a"
+line = ["One punch, one block of the city cleaned. Let's go!", "Um soco, um quarteirão limpo. Bora!", "Un puñetazo, una manzana limpia. ¡Vamos!"]
+move = { do = "nova", name = "Blockwide Blast", pose = 3000 }
+
+[extra]
+do = "throw"
+name = "Curbside Suplex"
+pose = 230
+toss = 1112
+
+[lines]
+intro = [
+  ["I handed in the badge. I kept the job.", "Devolvi o distintivo. O serviço, eu guardei.", "Devolví la placa. El trabajo me lo quedé."],
+  ["Night shift again. At least the soundtrack is good.", "Turno da noite de novo. Pelo menos a trilha é boa.", "Otra vez turno de noche. Al menos la música es buena."],
+]
+taunt = [
+  ["You walk like a thug who still owes his boss money.", "Você anda como capanga que ainda deve ao chefe.", "Caminas como un matón que aún le debe dinero al jefe."],
+  ["I've met tougher guys waiting for the bus.", "Já vi gente mais dura esperando o ônibus.", "He visto tipos más duros esperando el autobús."],
+]
+win = [
+  ["Street's open again. Somebody tell the baker.", "A rua está liberada. Avisem o padeiro.", "La calle está libre. Que alguien avise al panadero."],
+  ["No sirens, no paperwork. I love this job now.", "Sem sirene, sem papelada. Agora eu amo este trabalho.", "Sin sirenas ni papeleo. Ahora sí amo este trabajo."],
+]
+low = [
+  ["I've bled on every corner of this town. One more won't kill me.", "Já sangrei em cada esquina da cidade. Mais uma não mata.", "He sangrado en cada esquina de la ciudad. Otra no me mata."],
+]

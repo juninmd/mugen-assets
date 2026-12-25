@@ -1,0 +1,31 @@
+name = "Wonder Woman"
+series = "DC Comics"
+nation = "themyscira"
+team = "justice_league"
+style = "amazon"
+align = "hero"
+tags = ["balanced", "rushdown", "counter"]
+title = ["Princess of the Amazons", "Princesa das Amazonas", "Princesa de las Amazonas"]
+bio = [
+  "Diana left an island without men or war to stop a war of men, and stayed. Daughter of Hippolyta and Zeus, she offers peace first and only once.",
+  "Diana deixou uma ilha sem homens nem guerra para deter uma guerra dos homens, e ficou. Filha de Hipólita e Zeus, oferece a paz primeiro, e uma vez só.",
+  "Diana dejó una isla sin hombres ni guerra para detener una guerra de hombres, y se quedó. Hija de Hipólita y Zeus, ofrece la paz primero, y una sola vez.",
+]
+quotes = ["Lay down your weapon and we can talk.", "My sisters train harder before breakfast.", "Peace again. Keep it this time."]
+feminine = true
+element = "lightning"
+weak = "earth"
+color = "#ffcf3a"
+accent = "#e8304a"
+emblem = "crown"
+form = "God of War"
+passive = "focus"
+height = 110
+scale = 1.078
+specials = [
+  { do = "shot", name = "Tiara Return", pose = "211:1-7", shape = "crescent", size = 16, speed = 7.5 },
+  { do = "rise", name = "Eagle Ascent", pose = 3203, speed = 9 },
+  { do = "counter", name = "Bracelet Reversal", pose = 215, stance = "1400:3-4" },
+]
+super = { do = "bolt", name = "Daughter of Zeus", pose = "3571:1-4", n = 5, size = 24 }
+ultimate = { do = "rush", name = "Golden Armor Verdict", pose = [200, 215, 245, 250, 220, "3110:1-4"], speed = 6 }

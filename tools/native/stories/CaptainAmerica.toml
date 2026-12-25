@@ -1,0 +1,42 @@
+motive = ["He has already woken up in the wrong century once, and refuses to let the Convergence do that to anyone else.", "Ele já acordou no século errado uma vez, e não vai deixar a Convergência fazer isso com mais ninguém.", "Ya despertó una vez en el siglo equivocado, y no dejará que la Convergencia le haga eso a nadie más."]
+
+[[forms]]
+name = "Nomad"
+element = "wind"
+emblem = "wolf"
+color = "#5a7a9a"
+accent = "#ffd23a"
+line = ["No star on my chest today. I still know which way is right.", "Hoje estou sem estrela no peito. Ainda sei qual é o lado certo.", "Hoy no llevo la estrella. Aun así sé cuál es el lado correcto."]
+move = { do = "blink", name = "Off the Record", pose = 1100, to = "behind" }
+
+[[forms]]
+name = "Worthy"
+element = "lightning"
+emblem = "star"
+color = "#8ad8ff"
+accent = "#ffffff"
+line = ["It moved for me once, just a little. Today I stop pretending.", "Uma vez ele se mexeu só um pouquinho. Hoje paro de disfarçar.", "Una vez se movió un poquito para mí. Hoy dejo de disimular."]
+move = { do = "pillar", name = "Borrowed Storm", pose = 3000, n = 4, element = "lightning", color = "#8ad8ff" }
+
+[extra]
+do = "rise"
+name = "Reveille Kick"
+pose = 1400
+speed = 9
+
+[lines]
+intro = [
+  ["We can still talk this over. I will keep the shield up, though.", "Ainda dá para conversar. Mas vou manter o escudo erguido.", "Todavía podemos hablarlo. Pero mantendré el escudo en alto."],
+  ["Seventy years of sleep. Trust me, I am well rested.", "Setenta anos dormindo. Pode acreditar, estou descansado.", "Setenta años durmiendo. Créeme, estoy bien descansado."],
+]
+taunt = [
+  ["You planned for the shield. You forgot who throws it.", "Você se preparou para o escudo. Esqueceu de quem o arremessa.", "Te preparaste para el escudo. Olvidaste a quien lo lanza."],
+  ["I have a list of songs to catch up on. Let's keep this short.", "Tenho uma lista de músicas para pôr em dia. Vamos ser rápidos.", "Tengo una lista de canciones pendientes. Hagámoslo corto."],
+]
+win = [
+  ["Winning is the easy part. Now we rebuild what we broke.", "Vencer é a parte fácil. Agora vamos consertar o que quebramos.", "Ganar es lo fácil. Ahora arreglemos lo que rompimos."],
+  ["You can stand with us next time. The offer is real.", "Da próxima vez, lute do nosso lado. O convite é sério.", "La próxima vez, lucha a nuestro lado. La oferta va en serio."],
+]
+low = [
+  ["Somebody has to be the last one standing. I volunteered.", "Alguém precisa ser o último de pé. Eu me ofereci.", "Alguien tiene que ser el último en pie. Yo me ofrecí."],
+]
