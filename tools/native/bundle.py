@@ -118,6 +118,7 @@ def signature_combo(kit, poses, spec, original):
     """Three blows on the same two buttons, each one only after the last has landed."""
     names, button = combo_poses(poses, spec), chord(original)
     if not names or not button:
+        print(f"{spec['name']}: no combo, {'the author shows no body hitting' if button else 'every pair of buttons is taken'}")
         return []
     out = []
     for n, pose in enumerate(names, 1):

@@ -82,6 +82,13 @@ class CommandsTest(unittest.TestCase):
     def test_the_combo_takes_two_buttons_the_author_left_free(self):
         self.assertEqual(chord(["x", "~D, DF, F, x+a", "a+x", "y+b"]), "z+c")
 
+    def test_the_combo_never_fires_at_the_end_of_an_original_motion(self):
+        self.assertEqual(chord(["~D, DF, F, x+a", "~D, DB, B, y+b+z"]), "z+c")
+
+    def test_a_bond_points_to_the_id_the_pack_really_has(self):
+        bond = {"a": "Hawkeye", "b": "BlackWidow", "kind": "friend", **{turn: ["1", "2", "3"] for turn in ("a_opens", "b_answers", "b_opens", "a_answers")}}
+        self.assertEqual(list(rivals("Hawkeye", [bond])), ["black_widow"])
+
     def test_an_ultimate_never_doubles_a_direction_at_the_end_so_it_does_not_dash(self):
         ultimate = assign([], [], ["ult"], [])["ult"]
         path, _ = parse(ultimate)

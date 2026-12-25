@@ -14,6 +14,7 @@ EMBLEMS = {"star", "ropes", "thousand_blades", "wolf", "oni", "seal", "crescents
 TURNS = ("a_opens", "b_answers", "b_opens", "a_answers")
 COUNTS = {"intro": 2, "taunt": 2, "win": 2, "low": 1}
 LINE, MOTIVE = 74, 170
+OWN_IDS = {"BlackWidow": "black_widow"}
 
 
 def read(path):
@@ -91,6 +92,10 @@ def bond_problems(found, names):
     return out
 
 
+def pack_id(name):
+    return OWN_IDS.get(name, f"{name.lower()}_umf")
+
+
 def rivals(name, found):
     """What `name` says to each fighter it knows, keyed the way the game looks them up."""
     out = {}
@@ -99,7 +104,7 @@ def rivals(name, found):
             if bond[me] != name:
                 continue
             intro, taunt = bond[opens], bond[answers]
-            out[f"{bond[other].lower()}_umf"] = {
+            out[pack_id(bond[other])] = {
                 "kind": bond["kind"], "intro": intro[0], "taunt": taunt[0],
                 "translations": {lang: {"intro": intro[n], "taunt": taunt[n]} for n, lang in ((1, "pt"), (2, "es"))}}
     return out

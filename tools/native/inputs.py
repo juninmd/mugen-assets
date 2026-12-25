@@ -69,7 +69,13 @@ def assign(specials, supers, ultimates, original):
     return out
 
 
+def held(command):
+    """Every pair of attack buttons that one step of the command asks for together."""
+    steps = re.sub(r"[~$/>\d\s]", "", command.split(";")[0]).split(",")
+    return [frozenset(p for p in step.split("+") if p in PUNCH + KICK) for step in steps]
+
+
 def chord(original):
-    """Two attack buttons at once that no original command uses."""
-    taken = [frozenset(buttons) for path, buttons in map(parse, original) if not path and len(buttons) > 1]
-    return next((c for c in CHORDS if frozenset(c.split("+")) not in taken), None)
+    """Two attack buttons at once that no original command uses, not even at the end of a motion."""
+    taken = [buttons for command in original for buttons in held(command) if len(buttons) > 1]
+    return next((c for c in CHORDS if not any(frozenset(c.split("+")) <= t for t in taken)), None)

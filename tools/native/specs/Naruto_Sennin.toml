@@ -17,6 +17,7 @@ weak = "fire"
 color = "#ff9a2a"
 accent = "#ffe04a"
 emblem = "cyclone"
+combo = [11200, 11300, 11410]
 form = "Six Paths"
 passive = "limitless"
 height = 88
