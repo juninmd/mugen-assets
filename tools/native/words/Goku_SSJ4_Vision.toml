@@ -1,0 +1,34 @@
+nation = "saiyan"
+style = "ki"
+team = "z_fighters"
+align = "hero"
+tags = ["speed", "ki", "beam"]
+weak = "ice"
+element = "light"
+title = ["The Echo of the Golden Moon", "O Eco da Lua Dourada", "El Eco de la Luna Dorada"]
+bio = ["In his timeline the golden ape never went to sleep: the two made a deal and share the body. He moves so fast that what you hit is usually where he was a moment ago.", "Na linha do tempo dele o macaco dourado nunca dormiu: os dois fizeram um trato e dividem o corpo. Ele é tão rápido que você quase sempre acerta o lugar onde ele estava.", "En su línea temporal el simio dorado nunca se durmió: hicieron un trato y comparten el cuerpo. Es tan rápido que casi siempre golpeas el lugar donde estaba."]
+motive = ["He met his own afterimage in the rift, and it did not copy him: it threw the first punch. He came to find out who taught it.", "Ele encontrou o próprio rastro na fenda, e o rastro não o imitou: deu o primeiro soco. Ele veio descobrir quem ensinou.", "Encontró su propia estela en la grieta, y no lo imitó: dio el primer golpe. Vino a averiguar quién le enseñó."]
+
+[[forms]]
+id = "golden_moon"
+name = "Lua Dourada"
+element = "light"
+emblem = "ape"
+color = "#ffc84a"
+accent = "#fff0a0"
+line = ["The big guy wants a turn. Mind the furniture.", "O grandão quer a vez dele. Cuidado com os móveis.", "El grandote quiere su turno. Cuidado con los muebles."]
+
+[[forms]]
+id = "crimson_echo"
+name = "Eco Carmesim"
+element = "fire"
+emblem = "ki_blaze"
+color = "#ff2a3c"
+accent = "#ffd24a"
+line = ["Count how many of me you see. Now guess again.", "Conte quantos de mim você vê. Agora chute de novo.", "Cuenta cuántos de mí ves. Ahora adivina otra vez."]
+
+[lines]
+intro = [["Keep your eyes on me. Well, on the last one of me.", "Fique de olho em mim. Quer dizer, no último de mim.", "No me pierdas de vista. Bueno, al último de mí."], ["We both want to fight you. We drew straws, I won.", "Nós dois queremos lutar com você. Tiramos na sorte, deu eu.", "Los dos queremos pelear contigo. Lo echamos a suertes, gané."]]
+taunt = [["Nice hit. That one of me left a second ago.", "Belo golpe. Esse de mim já foi embora faz um segundo.", "Buen golpe. Ese de mí se fue hace un segundo."], ["The ape says you look tasty. I told him you're a guest.", "O macaco diz que você parece gostoso. Falei que é visita.", "El simio dice que te ves rico. Le dije que eres invitado."]]
+win = [["Don't chase the light. Wait where it's going to stop.", "Não corra atrás da luz. Espere onde ela vai parar.", "No persigas la luz. Espera donde se va a detener."], ["Two minds, one stomach. Guess who's paying for lunch.", "Duas cabeças, um estômago. Adivinha quem paga o almoço.", "Dos cabezas, un estómago. Adivina quién paga el almuerzo."]]
+low = [["Easy, big guy. We don't break the moon over this.", "Calma, grandão. Não vamos quebrar a lua por causa disso.", "Calma, grandote. No vamos a romper la luna por esto."]]

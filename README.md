@@ -88,6 +88,8 @@ A história do lutador fica em dois lugares, sempre em inglês, português e esp
 
 A Black Widow tem golpes escritos à mão em `tools/black_widow_extra.json`; `python tools/native/hand.py` soma a esses golpes a história dela, com as mesmas formas, combo, falas e relações dos outros.
 
+Os dois Goku SSJ4 têm golpes feitos fora daqui. `python tools/native/words.py` lê `tools/native/words/<Nome>.toml` e põe no pacote o perfil, as falas, as relações e o nome das transformações, sem mexer em nenhum golpe. Ele também atualiza as relações dentro do pacote de quem os conhece.
+
 ### Refeitos do zero
 
 Superman, Mulher-Maravilha, Lobo, Caçador de Marte e Thor não são convertidos: `tools/native/remake.py` monta cada um a partir de `tools/native/remakes/<Nome>.toml` e usa só os desenhos do zip de `chars/`. Movimento, tempos, caixas de acerto, comandos, golpes, efeitos, sons, história e falas são nossos.

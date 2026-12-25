@@ -118,5 +118,7 @@ def rivals(name, found):
 if __name__ == "__main__":
     specs = {os.path.basename(p)[:-5]: read(p) for folder in ("specs", "remakes") for p in glob.glob(os.path.join(HERE, folder, "*.toml"))}
     found = [p for name, spec in sorted(specs.items()) if (story := load(name)) for p in problems(name, spec, story)] + bond_problems(bonds(), set(specs) | {"BlackWidow", "Goku_SSJ4", "Goku_SSJ4_Vision"})
+    import words
+    found += [p for name in words.names() for p in words.problems(name)]
     print("\n".join(found) or "ok")
-    print(f"{sum(load(n) is not None for n in specs)} stories of {len(specs)}, {len(bonds())} bonds")
+    print(f"{sum(load(n) is not None for n in specs)} stories of {len(specs)}, {len(words.names())} more in words/, {len(bonds())} bonds")

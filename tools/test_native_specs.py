@@ -18,6 +18,7 @@ from inputs import assign, chord, parse, steals  # noqa: E402
 from kit import BANK, slug  # noqa: E402
 from moves import Moves  # noqa: E402
 from remake import CORE, EX_COST, Pictures, fighter  # noqa: E402
+import words  # noqa: E402
 from story import bond_problems, bonds, load, own_moves, pack_id, problems, rivals  # noqa: E402
 
 ROOT = os.path.dirname(HERE)
@@ -56,6 +57,19 @@ class SpecsTest(unittest.TestCase):
             name, spec = os.path.basename(path)[:-5], read_toml(path)
             self.assertEqual((problems(name, spec, load(name)), spec["id"]), ([], pack_id(name)))
             self.assertGreaterEqual(len(rivals(name, bonds())), 2, name)
+
+    def test_a_fighter_whose_moves_were_made_elsewhere_tells_a_story_too(self):
+        self.assertEqual(words.names(), ["Goku_SSJ4", "Goku_SSJ4_Vision"])
+        for name in words.names():
+            self.assertEqual(words.problems(name), [])
+            pack = f"{name}_UMF"
+            with open(os.path.join(ROOT, "umf", pack, f"{pack_id(name)}.json"), encoding="utf-8") as fh:
+                layer = json.load(fh)
+            self.assertEqual(words.tell(name, layer, bonds()), layer, f"{name}: run tools/native/words.py")
+
+    def test_a_form_without_a_line_is_refused(self):
+        with self.assertRaises(ValueError):
+            words.forms("x", {"forms": []}, {"abilities": {"forms": [{"id": "ssj5"}]}})
 
     def test_every_fighter_knows_at_least_two_others_and_each_pair_is_written_once(self):
         found = bonds()
