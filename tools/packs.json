@@ -283,6 +283,7 @@
   "url": "https://github.com/juninmd/ultimate-mugen",
   "umf": [
    "Akio_UMF",
+   "Alvor_UMF",
    "Bruno_UMF",
    "Byakuren_UMF",
    "Cabure_UMF",
@@ -305,6 +306,7 @@
    "Suzume_UMF",
    "Sylene_UMF",
    "Valdric_UMF",
+   "Vespera_UMF",
    "Volta_UMF"
   ],
   "chars": [],
