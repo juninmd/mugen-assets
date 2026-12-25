@@ -1,0 +1,23 @@
+{
+ "haste": {
+  "relay": 3,
+  "relayUlt": 3,
+  "super": 16
+ },
+ "hitstun": {
+  "cjab": 15,
+  "clk": 15,
+  "hkick": 24,
+  "launcher": 24,
+  "lunge": 24,
+  "strong": 24
+ },
+ "step": {
+  "ajab2": 1.5,
+  "ex_tesla": 3.0,
+  "hkick": 4.5,
+  "relay": 6.0,
+  "tesla": 4.5,
+  "ult_relay": 6.0
+ }
+}

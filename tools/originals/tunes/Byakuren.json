@@ -1,0 +1,13 @@
+{
+ "haste": {
+  "bankai": 1
+ },
+ "hitstun": {
+  "cjab": 13,
+  "clk": 13,
+  "lunge": 24
+ },
+ "step": {
+  "bakudo_81_danku": 1.5
+ }
+}

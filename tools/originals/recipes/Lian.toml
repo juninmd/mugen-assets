@@ -1,0 +1,80 @@
+# Lian Feng: recipe read by rework.py. Coordinates are pixels of the 400x400 drawing.
+# The ribbon of light around her waist was painted on the stance, the walk and the hop only; it now belongs to her specials.
+airborne = ["special0", "04_special", "ca1", "ca2"]
+alone = ["idle0", "special3"]
+full = ["17_power2", "04_special"]
+behind = ["16_power1", "17_power2"]
+
+[reach]
+04_special = 50
+
+[swap]
+# The white star of the blow covered the chest of these hit drawings, so a clean one leans back in their place.
+hitH3 = "hitB3"
+11_hit3 = "hitB3"
+jab0 = "str0"
+crouch0 = "jumpStart"
+getUp3 = "land"
+
+[graft]
+04_special = "ca1"
+
+[erase]
+walk0 = [[50, 180, 118, 245], [50, 245, 105, 262]]
+05_projectile = [[288, 0, 400, 400]]
+09_hit1 = [[198, 40, 240, 92]]
+10_hit2 = [[230, 48, 290, 122], [224, 84, 232, 108]]
+11_hit3 = [[194, 0, 340, 98], [252, 98, 300, 140]]
+
+[anims]
+powerUp = ["15_power0_pre*3", "15_power0*4", "powerup01*4", "16_power1*5", "17_power2_full*5"]
+
+[breathe]
+hitB3 = ["10_hit2", { lean = -0.09, squash = 0.96 }]
+idle0 = ["idle0", {}]
+idle1 = ["idle0", { breathe = 1.4 }]
+idle2 = ["idle0", { breathe = 2.8, lean = 0.004 }]
+idle3 = ["idle0", { breathe = 4.0, lean = 0.007 }]
+
+[[split]]
+rules = [[122, 170, 0.2, 0.6]]
+drop = true
+sprites = ["idle0", "hop", "walk0", "walk1", "walk2", "walk3", "walk4", "walk5"]
+mend = ["idle0", "hop", "walk0", "walk1", "walk2", "walk3", "walk4", "walk5"]
+mendReach = 24
+threads = [100, 180, 0.2, 0.25]
+
+[[split]]
+rules = [[122, 170, 0.2, 0.6]]
+sprites = ["02_attack1", "03_attack2", "04_special", "05_projectile", "15_power0", "16_power1", "17_power2", "special0", "special1", "special2", "special3", "special4", "special5"]
+mend = ["02_attack1", "03_attack2", "04_special", "05_projectile", "15_power0", "16_power1", "17_power2", "special0", "special1", "special2", "special3", "special4", "special5"]
+mendReach = 24
+threads = [100, 180, 0.2, 0.25]
+
+[limb]
+jab1 = [186, 153, 304, 153]
+str1 = [211, 161, 329, 156]
+lk1 = [180, 232, 357, 225]
+hk1 = [183, 205, 333, 124]
+cjab1 = [223, 228, 336, 239]
+clk = [160, 325, 363, 365]
+sweep1 = [180, 340, 388, 367]
+ajab = [204, 198, 319, 196]
+akick = [170, 270, 389, 227]
+special0 = [183, 243, 345, 215]
+04_special = [215, 200, 290, 60]
+special1 = [200, 209, 299, 66]
+special2 = [203, 151, 323, 153]
+special3 = [148, 209, 333, 206]
+special4 = [183, 183, 339, 138]
+03_attack2 = [191, 174, 270, 26]
+ca0 = [186, 243, 282, 240]
+ca2 = [218, 101, 327, 47]
+airLowKick = [170, 220, 365, 385]
+lowKick = [161, 317, 386, 378]
+
+# The second hit of the rising kick lost the rival; it now travels with them.
+[move.crane]
+moves = [{ at = 1, vel = [4.0, 0] }, { at = 3, vel = [3.4, -9] }]
+[move.ex_crane]
+moves = [{ at = 1, vel = [5.0, 0] }, { at = 3, vel = [3.6, -9] }]

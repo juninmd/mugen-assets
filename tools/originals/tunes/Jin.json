@@ -1,0 +1,13 @@
+{
+ "haste": {},
+ "hitstun": {
+  "cjab": 15,
+  "clk": 15,
+  "jab": 14,
+  "lkick": 15
+ },
+ "step": {
+  "chakram": 3.0,
+  "hkick": 1.5
+ }
+}

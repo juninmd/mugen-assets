@@ -1,0 +1,19 @@
+{
+ "haste": {
+  "riptide": 1,
+  "super": 8
+ },
+ "hitstun": {
+  "cjab": 15,
+  "clk": 15,
+  "hkick": 23,
+  "launcher": 24,
+  "string_c": 24,
+  "strong": 24
+ },
+ "step": {
+  "hkick": 1.5,
+  "lunge": 3.0,
+  "riposte": 7.5
+ }
+}
