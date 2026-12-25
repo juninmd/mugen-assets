@@ -1,5 +1,6 @@
 # Superman from zero: an all-rounder who closes distance in the air. Numbers are actions of the drawings; "240@3" says which picture lands.
 name = "Superman"
+credit = "Logansam"
 series = "DC Comics"
 nation = "krypton"
 team = "justice_league"
