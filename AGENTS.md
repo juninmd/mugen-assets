@@ -34,6 +34,7 @@ python -m http.server 8000 -d _site
 - `umf/` - UMF 2 fighters: `<Nome>.zip`; the `<Nome>/` source folder is optional (legacy packs keep it)
 - `previews/<chars|stages|umf>/` - one PNG per zip, same name
 - `tools/` - packer, preview generator, `.sff`/`.def` readers, checker, catalog generator and tests
+- `tools/overlays/` - CNS patches and extra files that rebuild the converted Goku SSJ4; some are pinned by the engine tests of ultimate-mugen (see its README)
 - `tools/kits3d/` - source kits of the 3D fighters built on ready-made clips (Alvor, Véspera, Caburé); `tools/roster3d/kit.py` in ultimate-mugen turns one into the UMF file and `model.json`
 - `tools/native/` - turns a `chars/` fighter into a native one: `specs/<Nome>.toml` (story, size, strength, new moves), `moves.py` (move templates), `lexicon.toml` (words in English, Portuguese and Spanish); `remake.py` + `remakes/<Nome>.toml` build a fighter from its drawings alone
 - `tools/packs.json` - pack of origin for every zip (names or fnmatch patterns); credits come from here
