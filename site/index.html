@@ -41,7 +41,7 @@ dt{color:var(--mut)}dd{margin:0;overflow-wrap:anywhere}
 <h1>mugen-assets</h1>
 <p class="mut">Personagens, stages e lutadores UMF para o <a href="https://github.com/juninmd/ultimate-mugen">ultimate-mugen</a>. Dados de <a href="catalog.json">catalog.json</a>, gerado dos zips.</p>
 <label class="mut" for="q">Buscar por nome, autor ou pack</label>
-<input type="search" id="q" autocomplete="off" placeholder="Ex.: Goku, Choujin, Pokemon">
+<input type="search" id="q" autocomplete="off" placeholder="Ex.: Goku, Choujin, Naruto">
 <div class="chips" role="group" aria-label="Tipo" id="kinds"></div>
 <div class="chips" role="group" aria-label="Pack de origem" id="packs"></div>
 <p class="mut" id="count" aria-live="polite">Carregando…</p>
@@ -87,7 +87,7 @@ function renderGrid() {
 }
 
 function render() {
-  chips($("kinds"), KINDS);
+  chips($("kinds"), KINDS.filter(([v]) => v === "music" || items.some((it) => it.kind === v)));
   chips($("packs"), [...new Set(items.map((it) => it.pack))].map((p) => [p, shortName[p] || p]));
   readUrl();
 }

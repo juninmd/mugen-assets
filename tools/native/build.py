@@ -22,6 +22,7 @@ from pictures import squeeze  # noqa: E402
 from readme import readme  # noqa: E402
 from sounds import add_bank, compress  # noqa: E402
 from story import bonds, load, rivals  # noqa: E402
+from withheld import WITHHELD  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(HERE))
 SPECS = os.path.join(HERE, "specs")
@@ -85,6 +86,8 @@ def build(name, out, plain=None):
 
 
 def pack(name, folder):
+    if name in WITHHELD:
+        raise ValueError("the author asks not to be hosted without permission, see PERSONAGENS-NAO-HOSPEDADOS.md")
     target = os.path.join(ROOT, "umf", f"{name}_UMF.zip")
     with zipfile.ZipFile(target + ".tmp", "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
         for base, dirs, files in os.walk(folder):

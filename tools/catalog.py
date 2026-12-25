@@ -133,7 +133,7 @@ def readme_block(items, packs):
         ("Personagens e stages pertencem aos seus autores originais (veja o readme dentro de cada zip). "
          "Franquias são marcas de seus donos; uso pessoal, não comercial."), "",
         f"Galeria com busca e filtros: {PAGES_URL} · catálogo legível por máquina: [`catalog.json`](catalog.json)", "",
-        f"## Personagens ({count['chars']})", "", gallery(items, "chars", 4, 200), "",
+        *([f"## Personagens ({count['chars']})", "", gallery(items, "chars", 4, 200), ""] if count["chars"] else []),
         f"## Stages ({count['stages']})", "", gallery(items, "stages", 3, 260), "",
         f"## Lutadores UMF ({count['umf']})", "", gallery(items, "umf", 3, 260),
         END, ""])
