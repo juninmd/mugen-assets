@@ -22,6 +22,7 @@ from bundle import FORM_ATTACK, FORM_DEFENSE, LEXICON, profile, read_toml, speec
 from effects import Effects  # noqa: E402
 from kit import BANK, KICK, STRIKE, SWING, slug  # noqa: E402
 from moves import Moves  # noqa: E402
+from pictures import squeeze  # noqa: E402
 from poses import Poses  # noqa: E402
 from sounds import add_bank  # noqa: E402
 from story import bonds, load, rivals  # noqa: E402
@@ -397,6 +398,7 @@ def build(name, out, plain=None):
     with open(os.path.join(out, "README.txt"), "w", encoding="utf-8") as fh:
         fh.write(NOTE.format(title=spec["name"], credit=spec["credit"], name=name))
     author_notes(name, out)
+    squeeze(pictures)
     return out
 
 
