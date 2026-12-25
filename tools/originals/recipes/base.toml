@@ -16,7 +16,7 @@ powerup2 = "17_power2"
 powerup12 = "16_power1"
 
 [anims]
-idle = ["idle0*8", "idle1*7", "idle2*8", "idle3*9", "idle2*7", "idle1*7"]
+idle = ["idle0*9", "idle1*7", "idle2*8", "idle3*10", "idle2*7", "idle1*7"]
 crouch = ["crouch*16", "crouchB*16"]
 jumpStart = ["landS*2", "land*2"]
 land = ["landS*2", "land*2", "idle0*1"]

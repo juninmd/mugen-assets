@@ -4,6 +4,7 @@ import copy
 import boxes
 
 SKILLS = 210
+SPEECH = 1000
 BLAST = (-60, -112, 60, -4)
 ENGINE = ("taunt", "df", "powerup")
 SWING, BURST = (0, 2), (5, 4)
@@ -267,7 +268,7 @@ class Kit:
                 at = min([h["at"] for h in strikes] or [sounds[0]["at"]])
                 snd = BURST if m.get("projectile") and m["kind"] != "normal" else SWING
                 m["sounds"] = [{"at": at, "snd": list(snd), "fight": True}]
-        if self.d.get("awakeningSound", [0])[0] == SKILLS:
+        if self.d.get("awakeningSound", [0])[0] in (SKILLS, SPEECH):
             del self.d["awakeningSound"]
 
     def used(self):
