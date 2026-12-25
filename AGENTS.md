@@ -29,7 +29,7 @@ python -m http.server 8000 -d _site
 
 ## Structure
 
-- `chars/` - character zips, each containing `<Nome>/<Nome>.def`; only the ones with no converted version
+- `chars/` - character zips, each containing `<Nome>/<Nome>.def`; only the ones whose drawings `remake.py` uses
 - `stages/` - stage zips with paths relative to the MUGEN root (`stages/`, `sound/`)
 - `umf/` - UMF 2 fighters: `<Nome>.zip`; the `<Nome>/` source folder is optional (legacy packs keep it)
 - `previews/<chars|stages|umf>/` - one PNG per zip, same name
@@ -64,9 +64,9 @@ python -m http.server 8000 -d _site
 - If `umf/<Nome>/` exists, `umf/<Nome>.zip` is generated from it: edit the folder, then run `pack_umf.py`; do not edit the zip by hand.
 - `Goku_SSJ4_UMF` and `Goku_SSJ4_Vision_UMF` keep their moves in their own folder; profile, lines, relations and forms come from `tools/native/words/<Nome>.toml`: edit it and run `python tools/native/words.py`.
 - `umf/<Nome>_UMF.zip` of a fighter that has a `tools/native/specs/<Nome>.toml` is generated: edit the spec and run `tools/native/build.py`, never the zip. `MUGEN2UMF` is the `mugen2umf` binary of ultimate-mugen (`cargo build --release -p mugen2umf`).
-- Once `umf/<Nome>_UMF.zip` is in, the original leaves `chars/`. `tools/native/original.py` reads it from the commit in `LAST_WITH_ORIGINALS`, so never rewrite the history of this repository; when a new original is converted, move that constant to the last commit that still has it. Recover one with `git show <commit>:chars/<Nome>.zip > <Nome>.zip`.
+- Once `umf/<Nome>_UMF.zip` is in, the original leaves `chars/`. `tools/native/original.py` reads it from the commit before the one that removed it, so never rewrite the history of this repository. It needs a full clone (`--filter=blob:none` works) and also covers Carnage, who came inside `Venom.zip`.
 - The credit lives in the `credit` field of the spec. The pack carries the author's own texts in `author/` (without e-mail addresses), the credit in the JSON and the comparison with the original in `parity.md`.
-- Every new character in `chars/` needs a file in `remakes/` (made from zero with its drawings) or a place in `NOT_CONVERTED`, or `test_native_specs.py` fails.
+- Every new character in `chars/` needs a file in `remakes/` (made from zero with its drawings) or `test_native_specs.py` fails.
 - Fighters in `remakes/` use drawings whose artists ask for permission first. Their packs live in `umf/` only while this repository is private. Never pin them in the game's `fighters.lock.json`, never ship them in a public build, and keep the artist's name in the pack.
 - Do not commit `__pycache__/` (already in `.gitignore`).
 - The zips add up to more than 2 GB. Use the light clone above unless the task needs them.

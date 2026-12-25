@@ -3,6 +3,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+import zipfile
 from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "native"))
@@ -16,16 +17,24 @@ class OriginalTest(unittest.TestCase):
         self.root, self.cache = os.path.join(tmp.name, "repo"), os.path.join(tmp.name, "cache")
         self.zip = os.path.join(self.root, "chars", "Hero.zip")
         os.makedirs(os.path.dirname(self.zip))
-        with open(self.zip, "wb") as fh:
-            fh.write(b"drawn by the author")
+        with zipfile.ZipFile(self.zip, "w") as zf:
+            for entry in ("Hero/Hero.def", "Hero/rival.def", "Hero/hero.sff"):
+                zf.writestr(entry, entry)
+        with open(self.zip, "rb") as fh:
+            self.bytes = fh.read()
         self.git("init", "-q")
-        self.git("add", ".")
-        self.git("-c", "user.name=t", "-c", "user.email=t@example.com", "-c", "commit.gpgsign=false", "commit", "-qm", "add")
-        commit = self.git("rev-parse", "HEAD").decode().strip()
-        for name, value in (("ROOT", self.root), ("LAST_WITH_ORIGINALS", commit)):
-            patch = mock.patch.object(original, name, value)
-            patch.start()
-            self.addCleanup(patch.stop)
+        self.commit()
+        patch = mock.patch.object(original, "ROOT", self.root)
+        patch.start()
+        self.addCleanup(patch.stop)
+
+    def commit(self):
+        self.git("add", "-A")
+        self.git("-c", "user.name=t", "-c", "user.email=t@example.com", "-c", "commit.gpgsign=false", "commit", "-qm", "step")
+
+    def remove(self):
+        os.remove(self.zip)
+        self.commit()
 
     def git(self, *args):
         return subprocess.run(["git", "-C", self.root, *args], check=True, capture_output=True).stdout
@@ -34,14 +43,20 @@ class OriginalTest(unittest.TestCase):
         self.assertEqual(original.original("Hero", self.cache), self.zip)
 
     def test_a_removed_zip_comes_back_from_the_history_byte_for_byte(self):
-        os.remove(self.zip)
+        self.remove()
         with open(original.original("Hero", self.cache), "rb") as fh:
-            self.assertEqual(fh.read(), b"drawn by the author")
+            self.assertEqual(fh.read(), self.bytes)
+
+    def test_a_character_inside_the_zip_of_another_gets_a_zip_with_his_definition_only(self):
+        self.remove()
+        with mock.patch.dict(original.SHARED, {"Rival": ("Hero", "rival.def")}):
+            with zipfile.ZipFile(original.original("Rival", self.cache)) as zf:
+                self.assertEqual(zf.namelist(), ["Hero/rival.def", "Hero/hero.sff"])
 
     def test_an_unknown_name_says_how_to_reach_the_history(self):
-        with self.assertRaisesRegex(FileNotFoundError, "git fetch origin"):
+        with self.assertRaisesRegex(FileNotFoundError, "git fetch --unshallow"):
             original.original("Nobody", self.cache)
-        self.assertEqual(os.listdir(self.cache) if os.path.isdir(self.cache) else [], [])
+        self.assertFalse(os.path.exists(self.cache))
 
 
 if __name__ == "__main__":

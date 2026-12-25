@@ -5,27 +5,58 @@ Once a fighter is converted its original leaves chars/, so it comes from the his
 import os
 import subprocess
 import tempfile
+import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-LAST_WITH_ORIGINALS = "75ec7429ee7378ee5880ab2885830e88eec19cfd"
+CACHE = os.path.join(tempfile.gettempdir(), "mugen-assets-originals")
+SHARED = {"Carnage": ("Venom", "carnage.def")}
 
 
-def git(*args, **options):
-    return subprocess.run(["git", "-C", ROOT, *args], capture_output=True, **options)
+def git(*args):
+    return subprocess.run(["git", "-C", ROOT, *args], capture_output=True)
 
 
-def original(name, cache=os.path.join(tempfile.gettempdir(), "mugen-assets-originals")):
+def from_history(name):
+    path = f"chars/{name}.zip"
+    removed = git("rev-list", "-1", "HEAD", "--", path).stdout.decode().strip()
+    blob = git("cat-file", "blob", f"{removed}^:{path}")
+    if not removed or blob.returncode:
+        raise FileNotFoundError(f"{name}: no original in chars/ nor in the history; in a shallow clone run: git fetch --unshallow")
+    return blob.stdout
+
+
+def keep(target, write):
+    os.makedirs(os.path.dirname(target), exist_ok=True)
+    handle, draft = tempfile.mkstemp(dir=os.path.dirname(target))
+    os.close(handle)
+    write(draft)
+    os.replace(draft, target)
+
+
+def save(data):
+    def write(path):
+        with open(path, "wb") as fh:
+            fh.write(data)
+    return write
+
+
+def only(source, definition):
+    """The same files with a single .def, for a character who travels in the zip of another."""
+    def write(path):
+        with zipfile.ZipFile(source) as old, zipfile.ZipFile(path, "w") as new:
+            for entry in old.namelist():
+                if not entry.lower().endswith(".def") or os.path.basename(entry) == definition:
+                    new.writestr(entry, old.read(entry))
+    return write
+
+
+def original(name, cache=CACHE):
     """Path of the author's zip: the one in chars/ when it is still there, else a copy taken from the history."""
     here = os.path.join(ROOT, "chars", f"{name}.zip")
     if os.path.exists(here):
         return here
     copy = os.path.join(cache, f"{name}.zip")
     if not os.path.exists(copy):
-        blob = git("cat-file", "blob", f"{LAST_WITH_ORIGINALS}:chars/{name}.zip")
-        if blob.returncode:
-            raise FileNotFoundError(f"{name}: no original in chars/ nor in {LAST_WITH_ORIGINALS}; in a shallow clone run: git fetch origin {LAST_WITH_ORIGINALS}")
-        os.makedirs(cache, exist_ok=True)
-        with tempfile.NamedTemporaryFile(dir=cache, delete=False) as fh:
-            fh.write(blob.stdout)
-        os.replace(fh.name, copy)
+        host, definition = SHARED.get(name, (None, None))
+        keep(copy, only(original(host, cache), definition) if host else save(from_history(name)))
     return copy

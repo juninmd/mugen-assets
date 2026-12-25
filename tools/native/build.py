@@ -15,6 +15,7 @@ from concurrent.futures import ThreadPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.dirname(HERE)]
 from bundle import LEXICON, native_layer, read_toml  # noqa: E402
+from look import dress  # noqa: E402
 from original import original  # noqa: E402
 from pack_umf import STAMP  # noqa: E402
 from readme import readme  # noqa: E402
@@ -77,6 +78,7 @@ def build(name, out, plain=None):
     with open(os.path.join(out, "README.txt"), "w", encoding="utf-8") as fh:
         fh.write(readme(name, spec, out))
     author_notes(name, out)
+    dress(os.path.join(out, "sprites"), spec)
     return out
 
 

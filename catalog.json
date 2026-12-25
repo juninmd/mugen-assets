@@ -1,17 +1,6 @@
 [
  {
   "kind": "chars",
-  "name": "Carnage",
-  "pack": "Marvel Mugenation Project 2021",
-  "author": "JC",
-  "title": "Carnage",
-  "bytes": 2728643,
-  "sha256": "24ecd51fd5ab4c74287b608882f9eb2c45709d6342bd13b6d2cc2dbb0ac4fe0b",
-  "zip": "chars/Carnage.zip",
-  "preview": "previews/chars/Carnage.png"
- },
- {
-  "kind": "chars",
   "name": "Lobo",
   "pack": "DC Comics Mugenation Project",
   "author": "Buyog 2099",
@@ -1104,6 +1093,22 @@
   "sha256": "108edffb9cde26f863d5850139a075aa5a436190e2713f3b83af3b13202e0ea5",
   "zip": "umf/CaptainAmerica_UMF.zip",
   "preview": "previews/umf/CaptainAmerica_UMF.png"
+ },
+ {
+  "kind": "umf",
+  "name": "Carnage_UMF",
+  "pack": "Marvel Mugenation Project 2021",
+  "author": "JC (M.U.G.E.N); UMF conversion",
+  "title": "Carnage",
+  "parity": {
+   "result": "IDENTICAL",
+   "data": "9/9",
+   "moves": "37/37"
+  },
+  "bytes": 3927392,
+  "sha256": "efd8a9b91e3243f00bd85f467aa6cd135557a0d665bc70d61cef9f7104524e80",
+  "zip": "umf/Carnage_UMF.zip",
+  "preview": "previews/umf/Carnage_UMF.png"
  },
  {
   "kind": "umf",
@@ -2260,8 +2265,8 @@
    "data": "9/9",
    "moves": "55/55"
   },
-  "bytes": 7560695,
-  "sha256": "68480ca131360de74b482965c1586c7373089b7ea2393ddf4f52c96ae2b23ac2",
+  "bytes": 7560931,
+  "sha256": "74a2a09e0260a4c72b224cbb6230a01e57625b3fdb5576f87d970743a62bb0bf",
   "zip": "umf/Spiderman_UMF.zip",
   "preview": "previews/umf/Spiderman_UMF.png"
  },
@@ -2480,8 +2485,8 @@
    "data": "9/9",
    "moves": "39/39"
   },
-  "bytes": 29390096,
-  "sha256": "3950fc1881967eef57accfaf0fc0c8ff90c080f4e16ba8a91b4e57b4facc67a9",
+  "bytes": 29390311,
+  "sha256": "4bef50ee65e67c6e8b1472dbc4b557354eea1899a69f05fc69a0ebdae32f9713",
   "zip": "umf/Venom_UMF.zip",
   "preview": "previews/umf/Venom_UMF.png"
  },

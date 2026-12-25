@@ -27,13 +27,12 @@ REMADE = {os.path.basename(p)[:-5]: read_toml(p) for p in glob.glob(os.path.join
 EVERY = {**SPECS, **REMADE}
 HAND = os.path.join(HERE, "native", "hand")
 ALREADY_NATIVE = {"BlackWidow", "Goku_SS4", "Goku_SSJ4_Vision"}
-NOT_CONVERTED = {"Carnage"}
 
 
 class SpecsTest(unittest.TestCase):
     def test_chars_only_keeps_what_has_no_converted_version(self):
         chars = {os.path.basename(p)[:-4] for p in glob.glob(os.path.join(ROOT, "chars", "*.zip"))}
-        self.assertEqual(chars, set(REMADE) | NOT_CONVERTED)
+        self.assertEqual(chars, set(REMADE))
 
     def test_every_spec_has_its_pack(self):
         self.assertEqual([name for name in EVERY if not os.path.exists(os.path.join(ROOT, "umf", f"{name}_UMF.zip"))], [])

@@ -91,8 +91,7 @@
   "short": "Marvel",
   "url": "https://archive.org/details/marvel-mugenation-project-2021-for-android-pc.-7z",
   "chars": [
-   "Thor_Odinson",
-   "Carnage"
+   "Thor_Odinson"
   ],
   "stages": [
    "AvengersDay_1.1Zoom",
@@ -102,6 +101,7 @@
    "xmagneto"
   ],
   "umf": [
+   "Carnage_UMF",
    "BlackPanther_UMF",
    "CaptainAmerica_UMF",
    "Cyclops_UMF",
