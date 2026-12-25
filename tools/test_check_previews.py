@@ -151,6 +151,18 @@ class CheckUmf(unittest.TestCase):
             zipped = {"Hero/" + k: v for k, v in files.items()}
             self.assertEqual(self.build(root, zipped, files), [])
 
+    def test_umf_fighter_never_depends_on_another_one(self):
+        for key in ("extends", "spriteSet"):
+            files = {"hero.json": b'{"format":"umf/2","id":"hero","%s":"other"}' % key.encode(), "sprites/meta.json": b"{}"}
+            with tempfile.TemporaryDirectory() as root:
+                probs = self.build(root, {"Hero/" + k: v for k, v in files.items()}, files)
+                self.assertTrue(any(f"takes {key}=other" in p for p in probs), probs)
+
+    def test_umf_fighter_may_name_its_own_sprites(self):
+        files = {"hero.json": b'{"format":"umf/2","id":"hero","spriteSet":"hero"}', "sprites/meta.json": b"{}"}
+        with tempfile.TemporaryDirectory() as root:
+            self.assertEqual(self.build(root, {"Hero/" + k: v for k, v in files.items()}, files), [])
+
     def test_zip_only_umf_pack_without_source_folder(self):
         files = {"hero.json": b'{"format":"umf/2"}', "sprites/01_idle.png": b"png"}
         with tempfile.TemporaryDirectory() as root:

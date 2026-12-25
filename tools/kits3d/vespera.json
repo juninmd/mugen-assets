@@ -1,8 +1,6 @@
 {
   "format": "umf/2",
   "id": "vespera",
-  "extends": "kaito",
-  "spriteSet": "kaito",
   "name": "Véspera",
   "series": "Originais 3D",
   "author": "Ultimate MUGEN",
@@ -95,7 +93,19 @@
       15
     ]
   },
+  "passives": {
+    "signature": {
+      "name": "Brasa"
+    }
+  },
   "abilities": {
+    "charge": {
+      "auraColor": [
+        130,
+        50,
+        20
+      ]
+    },
     "forms": [
       {
         "id": "vespera_last_sun",
@@ -1077,6 +1087,88 @@
           "ticks": 2
         }
       ]
+    },
+    "fxVortex": {
+      "frames": [
+        {
+          "effect": {
+            "type": "pixel",
+            "shape": "vortex",
+            "element": "fire",
+            "color": "#ff7a4d",
+            "size": 24,
+            "length": 110,
+            "phase": 0,
+            "nohit": true
+          },
+          "ticks": 2
+        },
+        {
+          "effect": {
+            "type": "pixel",
+            "shape": "vortex",
+            "element": "fire",
+            "color": "#ff7a4d",
+            "size": 24,
+            "length": 110,
+            "phase": 0.16,
+            "nohit": true
+          },
+          "ticks": 2
+        },
+        {
+          "effect": {
+            "type": "pixel",
+            "shape": "vortex",
+            "element": "fire",
+            "color": "#ff7a4d",
+            "size": 24,
+            "length": 110,
+            "phase": 0.33,
+            "nohit": true
+          },
+          "ticks": 2
+        },
+        {
+          "effect": {
+            "type": "pixel",
+            "shape": "vortex",
+            "element": "fire",
+            "color": "#ff7a4d",
+            "size": 24,
+            "length": 110,
+            "phase": 0.5,
+            "nohit": true
+          },
+          "ticks": 2
+        },
+        {
+          "effect": {
+            "type": "pixel",
+            "shape": "vortex",
+            "element": "fire",
+            "color": "#ff7a4d",
+            "size": 24,
+            "length": 110,
+            "phase": 0.68,
+            "nohit": true
+          },
+          "ticks": 2
+        },
+        {
+          "effect": {
+            "type": "pixel",
+            "shape": "vortex",
+            "element": "fire",
+            "color": "#ff7a4d",
+            "size": 24,
+            "length": 110,
+            "phase": 0.86,
+            "nohit": true
+          },
+          "ticks": 2
+        }
+      ]
     }
   },
   "moves": [
@@ -1159,7 +1251,7 @@
     },
     {
       "id": "strong2",
-      "name": "Anvil Fall",
+      "name": "Heavy Anvil",
       "hits": [
         {
           "at": 2,
@@ -1193,7 +1285,7 @@
     },
     {
       "id": "lkick2",
-      "name": "Second Spark",
+      "name": "Ash Return",
       "hits": [
         {
           "at": 2,
@@ -1206,7 +1298,7 @@
     },
     {
       "id": "lkick3",
-      "name": "Anvil Fall",
+      "name": "Rising Anvil",
       "hits": [
         {
           "at": 2,
@@ -1432,34 +1524,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "gale_slow",
-      "remove": true
-    },
-    {
-      "id": "gale_low",
-      "remove": true
-    },
-    {
-      "id": "gale_high",
-      "remove": true
-    },
-    {
-      "id": "kangaroo_kick",
-      "remove": true
-    },
-    {
-      "id": "halfmoon",
-      "remove": true
-    },
-    {
-      "id": "string_b",
-      "remove": true
-    },
-    {
-      "id": "string_c",
-      "remove": true
     },
     {
       "id": "gale",

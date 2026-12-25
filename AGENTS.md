@@ -35,7 +35,7 @@ python -m http.server 8000 -d _site
 - `previews/<chars|stages|umf>/` - one PNG per zip, same name
 - `tools/` - packer, preview generator, `.sff`/`.def` readers, checker, catalog generator and tests
 - `tools/overlays/` - CNS patches and extra files that rebuild the converted Goku SSJ4; some are pinned by the engine tests of ultimate-mugen (see its README)
-- `tools/kits3d/` - source kits of the 3D fighters built on ready-made clips (Alvor, Véspera, Caburé); `tools/roster3d/kit.py` in ultimate-mugen turns one into the UMF file and `model.json`
+- `tools/kits3d/` - source kits of the 3D fighters built on ready-made clips (Alvor, Véspera, Caburé); `tools/roster3d/kit.py` in ultimate-mugen lays one over the neutral `base.json` and writes the UMF file and `model.json`
 - `tools/native/` - turns a `chars/` fighter into a native one: `specs/<Nome>.toml` (story, size, strength, new moves), `moves.py` (move templates), `lexicon.toml` (words in English, Portuguese and Spanish); `remake.py` + `remakes/<Nome>.toml` build a fighter from its drawings alone
 - `tools/packs.json` - pack of origin for every zip (names or fnmatch patterns); credits come from here
 - `catalog.json` - generated: one record per zip (author, pack, size, sha256, music, UMF parity)
@@ -60,7 +60,7 @@ python -m http.server 8000 -d _site
 ## Gotchas
 
 - The original Ultimate MUGEN fighters (pack "Lutadores originais do Ultimate MUGEN") are zip only and this repo is their source of truth. ultimate-mugen builds fetch them at the commit pinned in its `fighters.lock.json`: after changing one, run `node scripts/fetch-fighters.mjs --pin <commit>` there.
-- A fighter zip is complete: besides the JSON and the sprites, `sprites/voice.json` + `sprites/voice.ogg` hold its move voices and `sprites/model.json` + `sprites/model*.glb` + `sprites/model_portrait.png` make it a 3D fighter. Keep the JSON in the layout written by `scripts/umf2-migrate.mjs` in ultimate-mugen.
+- A fighter zip is complete and never uses another fighter: `check_previews.py` fails a JSON whose `extends` or `spriteSet` names someone else. Besides the JSON and the sprites, `sprites/voice.json` + `sprites/voice.ogg` hold its move voices and `sprites/model.json` + `sprites/model*.glb` + `sprites/model_portrait.png` make it a 3D fighter. Keep the JSON in the layout written by `scripts/umf2-migrate.mjs` in ultimate-mugen.
 - If `umf/<Nome>/` exists, `umf/<Nome>.zip` is generated from it: edit the folder, then run `pack_umf.py`; do not edit the zip by hand.
 - `Goku_SSJ4_UMF` and `Goku_SSJ4_Vision_UMF` keep their moves in their own folder; profile, lines, relations and forms come from `tools/native/words/<Nome>.toml`: edit it and run `python tools/native/words.py`.
 - `umf/<Nome>_UMF.zip` of a fighter that has a `tools/native/specs/<Nome>.toml` is generated: edit the spec and run `tools/native/build.py`, never the zip. `MUGEN2UMF` is the `mugen2umf` binary of ultimate-mugen (`cargo build --release -p mugen2umf`).

@@ -80,6 +80,11 @@ def umf_problems(path, name, names):
             return out + [f"invalid json: {arc} (expected an object)"]
         if not str(fighter.get("format", "")).startswith("umf/"):
             out.append(f"layout: {arc} is not a umf fighter")
+        out.extend(
+            f"borrowed fighter: {arc} takes {key}={fighter[key]}, so it breaks without that fighter (put everything in this zip)"
+            for key in ("extends", "spriteSet")
+            if fighter.get(key, fighter.get("id")) != fighter.get("id")
+        )
     if f"{name}/sprites/01_idle.png".lower() not in lower and f"{name}/sprites/meta.json".lower() not in lower:
         out.append(f"layout: umf/{name}.zip has no {name}/sprites/01_idle.png (or sprites/meta.json for an exact M.U.G.E.N pack)")
     if not os.path.isdir(folder):

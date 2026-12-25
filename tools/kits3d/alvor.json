@@ -1,8 +1,6 @@
 {
   "format": "umf/2",
   "id": "alvor",
-  "extends": "kaito",
-  "spriteSet": "kaito",
   "name": "Alvor",
   "series": "Originais 3D",
   "author": "Ultimate MUGEN",
@@ -95,7 +93,19 @@
       15
     ]
   },
+  "passives": {
+    "signature": {
+      "name": "Maré"
+    }
+  },
   "abilities": {
+    "charge": {
+      "auraColor": [
+        20,
+        110,
+        120
+      ]
+    },
     "forms": [
       {
         "id": "alvor_high_tide",
@@ -1000,6 +1010,88 @@
           "ticks": 2
         }
       ]
+    },
+    "fxVortex": {
+      "frames": [
+        {
+          "effect": {
+            "type": "pixel",
+            "shape": "vortex",
+            "element": "water",
+            "color": "#5ff5e4",
+            "size": 24,
+            "length": 110,
+            "phase": 0,
+            "nohit": true
+          },
+          "ticks": 2
+        },
+        {
+          "effect": {
+            "type": "pixel",
+            "shape": "vortex",
+            "element": "water",
+            "color": "#5ff5e4",
+            "size": 24,
+            "length": 110,
+            "phase": 0.16,
+            "nohit": true
+          },
+          "ticks": 2
+        },
+        {
+          "effect": {
+            "type": "pixel",
+            "shape": "vortex",
+            "element": "water",
+            "color": "#5ff5e4",
+            "size": 24,
+            "length": 110,
+            "phase": 0.33,
+            "nohit": true
+          },
+          "ticks": 2
+        },
+        {
+          "effect": {
+            "type": "pixel",
+            "shape": "vortex",
+            "element": "water",
+            "color": "#5ff5e4",
+            "size": 24,
+            "length": 110,
+            "phase": 0.5,
+            "nohit": true
+          },
+          "ticks": 2
+        },
+        {
+          "effect": {
+            "type": "pixel",
+            "shape": "vortex",
+            "element": "water",
+            "color": "#5ff5e4",
+            "size": 24,
+            "length": 110,
+            "phase": 0.68,
+            "nohit": true
+          },
+          "ticks": 2
+        },
+        {
+          "effect": {
+            "type": "pixel",
+            "shape": "vortex",
+            "element": "water",
+            "color": "#5ff5e4",
+            "size": 24,
+            "length": 110,
+            "phase": 0.86,
+            "nohit": true
+          },
+          "ticks": 2
+        }
+      ]
     }
   },
   "moves": [
@@ -1082,7 +1174,7 @@
     },
     {
       "id": "strong2",
-      "name": "Falling Swell",
+      "name": "Heavy Swell",
       "hits": [
         {
           "at": 2,
@@ -1116,7 +1208,7 @@
     },
     {
       "id": "lkick2",
-      "name": "Backwash",
+      "name": "Undertow Return",
       "hits": [
         {
           "at": 2,
@@ -1129,7 +1221,7 @@
     },
     {
       "id": "lkick3",
-      "name": "Falling Swell",
+      "name": "Rising Swell",
       "hits": [
         {
           "at": 2,
@@ -1355,34 +1447,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "gale_slow",
-      "remove": true
-    },
-    {
-      "id": "gale_low",
-      "remove": true
-    },
-    {
-      "id": "gale_high",
-      "remove": true
-    },
-    {
-      "id": "kangaroo_kick",
-      "remove": true
-    },
-    {
-      "id": "halfmoon",
-      "remove": true
-    },
-    {
-      "id": "string_b",
-      "remove": true
-    },
-    {
-      "id": "string_c",
-      "remove": true
     },
     {
       "id": "gale",

@@ -1708,8 +1708,8 @@
   "author": "Ultimate MUGEN",
   "title": "Alvor",
   "parity": null,
-  "bytes": 460399,
-  "sha256": "ead39ba1d2f736d1968ca9de347c7d1dfbf74e27ecd7c4aca7f80a20829e66c1",
+  "bytes": 642219,
+  "sha256": "84edd5e7e232bfaf0794c7475b8b18b79ba48a21e536d4649cc494b6ebbbc900",
   "zip": "umf/Alvor_UMF.zip",
   "preview": "previews/umf/Alvor_UMF.png"
  },
@@ -2096,8 +2096,8 @@
   "author": "Ultimate MUGEN",
   "title": "Caburé",
   "parity": null,
-  "bytes": 756909,
-  "sha256": "1d709d2bfb7ba9c4bfaa4ff31b5d16b7a960dc76d07d1a5a9983fcdca5dbfe55",
+  "bytes": 921560,
+  "sha256": "ed12b68f19f7520a32ef4bea58b6f3dab6921e1fa76daed0db7596c10cf118bb",
   "zip": "umf/Cabure_UMF.zip",
   "preview": "previews/umf/Cabure_UMF.png"
  },
@@ -2624,8 +2624,8 @@
   "author": "Ultimate MUGEN",
   "title": "Ichigo Kurosaki",
   "parity": null,
-  "bytes": 858861,
-  "sha256": "a84089a8460b98723b0277b842ba472bf444ad7c967ccf287866a8ad5fa84805",
+  "bytes": 1004941,
+  "sha256": "e7f620f1e77a34989674cbdd0523d4aa42009d521cbbbc9ec2b615691d9c00a1",
   "zip": "umf/Ichigo3D_UMF.zip",
   "preview": "previews/umf/Ichigo3D_UMF.png"
  },
@@ -3504,8 +3504,8 @@
   "author": "Ultimate MUGEN",
   "title": "Véspera",
   "parity": null,
-  "bytes": 465039,
-  "sha256": "accb4a25582e56b09d1a25acd6b8c1569c60e285388922545eda55fd24d4f1df",
+  "bytes": 638714,
+  "sha256": "091117fae407b5983da9aaa3c6174817318551f9abc96a2729a0be3875c1190e",
   "zip": "umf/Vespera_UMF.zip",
   "preview": "previews/umf/Vespera_UMF.png"
  },
