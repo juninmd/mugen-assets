@@ -160,7 +160,7 @@ def native_layer(spec, folder, base, story=None, rivalries=None):
     size = max(spec["height"] / spec["scale"] / 113, 1 / spec["scale"])
     fx = Effects(spec.get("fx", spec["element"]), spec["color"], size, spec.get("blade", False))
     power = found.get("data.attack", [100])[0] / 100 * spec.get("attack", 1.0)
-    kit = Moves(poses, fx, spec["scale"], power, fall)
+    kit = Moves(poses, fx, spec["scale"], power * spec.get("boost", 1.0), fall)
     built = [kit.build(m, "ult") for m in [spec["ultimate"]]] + [kit.build(m, "super") for m in [spec["super"]]] + [kit.build(m, "special") for m in spec["specials"]]
     ids = [m["id"] for m in built]
     wanted = dict(zip(ids, (m.get("input") for m in (spec["ultimate"], spec["super"], *spec["specials"]))))

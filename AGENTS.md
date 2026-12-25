@@ -13,7 +13,7 @@ MUGEN characters and stages packed as `.zip` files for [ultimate-mugen](https://
 pip install -r tools/requirements.txt                     # preview deps (pinned)
 python tools/preview.py chars/NovoChar.zip stages/NovoStage.zip   # generate previews
 python tools/pack_umf.py <Nome>                           # rebuild umf/<Nome>.zip from umf/<Nome>/
-MUGEN2UMF=<path> python tools/native/build.py [Nome ...]  # rebuild umf/<Nome>_UMF.zip from chars/<Nome>.zip + its spec (needs ffmpeg)
+MUGEN2UMF=<path> python tools/native/build.py [Nome ...]  # rebuild umf/<Nome>_UMF.zip from the original + its spec (needs ffmpeg)
 python tools/check_previews.py                            # CI gate: preview per zip, layout, .def refs, 50 MB
 python tools/catalog.py                                   # regenerate catalog.json and README galleries (--check in CI)
 python -m unittest discover -s tools -p "test_*.py"       # CI: tests for the checker and preview
@@ -29,14 +29,14 @@ python -m http.server 8000 -d _site
 
 ## Structure
 
-- `chars/` - character zips, each containing `<Nome>/<Nome>.def`
+- `chars/` - character zips, each containing `<Nome>/<Nome>.def`; only the ones whose drawings `remake.py` uses
 - `stages/` - stage zips with paths relative to the MUGEN root (`stages/`, `sound/`)
 - `umf/` - UMF 2 fighters: `<Nome>.zip`; the `<Nome>/` source folder is optional (legacy packs keep it)
 - `previews/<chars|stages|umf>/` - one PNG per zip, same name
 - `tools/` - packer, preview generator, `.sff`/`.def` readers, checker, catalog generator and tests
 - `tools/overlays/` - CNS patches and extra files that rebuild the converted Goku SSJ4; some are pinned by the engine tests of ultimate-mugen (see its README)
 - `tools/kits3d/` - source kits of the 3D fighters built on ready-made clips (Alvor, Véspera, Caburé); `tools/roster3d/kit.py` in ultimate-mugen turns one into the UMF file and `model.json`
-- `tools/native/` - turns a `chars/` fighter into a native one: `specs/<Nome>.toml` (story, size, strength, new moves), `moves.py` (move templates), `lexicon.toml` (words in English, Portuguese and Spanish); `remake.py` + `remakes/<Nome>.toml` build a fighter from its drawings alone
+- `tools/native/` - turns a M.U.G.E.N character into a native fighter: `original.py` (finds the author's zip in `chars/` or in the git history), `specs/<Nome>.toml` (story, size, strength, new moves), `moves.py` (move templates), `lexicon.toml` (words in English, Portuguese and Spanish); `remake.py` + `remakes/<Nome>.toml` build a fighter from its drawings alone
 - `tools/originals/` - rebuilds the 22 original fighters from their old packs: `recipes/<Nome>.toml` (cleaning, blows), `tunes/` (combo numbers, generated); see its README
 - `tools/packs.json` - pack of origin for every zip (names or fnmatch patterns); credits come from here
 - `catalog.json` - generated: one record per zip (author, pack, size, sha256, music, UMF parity)
@@ -65,8 +65,9 @@ python -m http.server 8000 -d _site
 - If `umf/<Nome>/` exists, `umf/<Nome>.zip` is generated from it: edit the folder, then run `pack_umf.py`; do not edit the zip by hand.
 - `Goku_SSJ4_UMF` and `Goku_SSJ4_Vision_UMF` keep their moves in their own folder; profile, lines, relations and forms come from `tools/native/words/<Nome>.toml`: edit it and run `python tools/native/words.py`.
 - `umf/<Nome>_UMF.zip` of a fighter that has a `tools/native/specs/<Nome>.toml` is generated: edit the spec and run `tools/native/build.py`, never the zip. `MUGEN2UMF` is the `mugen2umf` binary of ultimate-mugen (`cargo build --release -p mugen2umf`).
-- A native version never replaces the original: `chars/<Nome>.zip` stays untouched, and the pack carries the author's own texts in `author/` (without e-mail addresses), the credit in the JSON and the comparison with the original in `parity.md`.
-- Every new character in `chars/` needs a file in `specs/` (converted) or in `remakes/` (made from zero with its drawings), or `test_native_specs.py` fails.
+- Once `umf/<Nome>_UMF.zip` is in, the original leaves `chars/`. `tools/native/original.py` reads it from the commit before the one that removed it, so never rewrite the history of this repository. It needs a full clone (`--filter=blob:none` works) and also covers Carnage, who came inside `Venom.zip`.
+- The credit lives in the `credit` field of the spec. The pack carries the author's own texts in `author/` (without e-mail addresses), the credit in the JSON and the comparison with the original in `parity.md`.
+- Every new character in `chars/` needs a file in `remakes/` (made from zero with its drawings) or `test_native_specs.py` fails.
 - Fighters in `remakes/` use drawings whose artists ask for permission first. Their packs live in `umf/` only while this repository is private. Never pin them in the game's `fighters.lock.json`, never ship them in a public build, and keep the artist's name in the pack.
 - Do not commit `__pycache__/` (already in `.gitignore`).
 - The zips add up to more than 2 GB. Use the light clone above unless the task needs them.

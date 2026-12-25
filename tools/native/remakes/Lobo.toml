@@ -1,5 +1,6 @@
 # Lobo from zero: slow, heavy, and happy to be hit if that lets him hit back.
 name = "Lobo"
+credit = "Buyog 2099"
 series = "DC Comics"
 nation = "cosmos"
 origin = ["Czarnia", "Czarnia", "Czarnia"]
