@@ -1,9 +1,8 @@
 """Rebuilds a fighter from its pictures alone: movement, timing, boxes, moves and sounds are all ours.
 
-Usage: python tools/native/remake.py [Name ...]          (no name rebuilds every file of remakes/ into umf/<Name>_UMF.zip)
-       python tools/native/remake.py --out <folder> ...  (unpacked, to try a change)
-Needs MUGEN2UMF like build.py. The authors of these pictures ask for permission before anyone hosts them: the packs live here
-only while this repository is private, for the owner's own use, and must never go into the public game.
+Usage: python tools/native/remake.py --out <folder> [Name ...]  (unpacked, on your own machine; no name rebuilds every file of remakes/)
+Needs MUGEN2UMF like build.py, and the zip of the author in chars/ (see PERSONAGENS-NAO-HOSPEDADOS.md). The authors of these pictures ask
+for permission before anyone hosts them, so without --out it refuses to write into umf/ while the name is in withheld.py.
 """
 import argparse
 import copy
@@ -369,7 +368,7 @@ Drawings by {credit}, from the M.U.G.E.N character {name}. All credit for the ar
 A native umf/2 fighter made from zero for ultimate-mugen: movement, timing, hit boxes, moves, effects, sounds, story and lines are ours.
 No code, command, sound or number of the original character is used.
 
-The author asks for permission before anyone hosts or reuses the drawings. This pack is for personal use inside a private repository:
+The author asks for permission before anyone hosts or reuses the drawings. This pack is for personal use on your own machine:
 do not publish it, and do not put it in the public game, before the author agrees.
 
 Rebuild: python tools/native/remake.py {name}
@@ -412,7 +411,7 @@ def make(name, target=None):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("names", nargs="*")
-    ap.add_argument("--out", help="folder for unpacked fighters; without it the zips in umf/ are rebuilt")
+    ap.add_argument("--out", help="folder for unpacked fighters; without it the zips go to umf/, which withheld.py refuses until the author agrees")
     args = ap.parse_args()
     names = args.names or sorted(f[:-5] for f in os.listdir(REMAKES) if f.endswith(".toml"))
     failed = 0

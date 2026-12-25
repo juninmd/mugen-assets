@@ -6,20 +6,20 @@ import re
 import sys
 import tempfile
 import unittest
-import zipfile
 
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "native"))
-from build import EMAIL, without_addresses  # noqa: E402
+from build import EMAIL, pack, without_addresses  # noqa: E402
 from bundle import LEXICON, paced, read_toml  # noqa: E402
 from inputs import assign, chord, parse, steals  # noqa: E402
 from kit import BANK, slug  # noqa: E402
 from moves import Moves  # noqa: E402
-from remake import CORE, EX_COST, Pictures, fighter  # noqa: E402
+from remake import CORE, EX_COST, NOTE, Pictures, fighter  # noqa: E402
 import words  # noqa: E402
 from story import bond_problems, bonds, load, own_moves, pack_id, problems, rivals  # noqa: E402
+from withheld import WITHHELD  # noqa: E402
 
 ROOT = os.path.dirname(HERE)
 SPECS = {os.path.basename(p)[:-5]: read_toml(p) for p in glob.glob(os.path.join(HERE, "native", "specs", "*.toml"))}
@@ -30,27 +30,37 @@ ALREADY_NATIVE = {"BlackWidow", "Goku_SS4", "Goku_SSJ4_Vision"}
 
 
 class SpecsTest(unittest.TestCase):
-    def test_chars_only_keeps_what_has_no_converted_version(self):
+    def test_a_converted_character_leaves_chars(self):
         chars = {os.path.basename(p)[:-4] for p in glob.glob(os.path.join(ROOT, "chars", "*.zip"))}
-        self.assertEqual(chars, set(REMADE))
+        self.assertEqual(chars & set(EVERY), set())
 
-    def test_every_spec_has_its_pack(self):
-        self.assertEqual([name for name in EVERY if not os.path.exists(os.path.join(ROOT, "umf", f"{name}_UMF.zip"))], [])
+    def test_every_spec_has_its_pack_unless_its_author_must_agree_first(self):
+        without = {name for name in EVERY if not os.path.exists(os.path.join(ROOT, "umf", f"{name}_UMF.zip"))}
+        self.assertEqual(without, WITHHELD & set(EVERY))
+
+    def test_nothing_of_a_withheld_character_is_hosted(self):
+        kept = [f"{kind}/{name}" for kind in ("chars", "umf", "previews/chars", "previews/umf") for name in WITHHELD
+                if glob.glob(os.path.join(ROOT, kind, f"{name}.*")) + glob.glob(os.path.join(ROOT, kind, f"{name}_UMF*"))]
+        self.assertEqual(kept, [])
+
+    def test_a_withheld_character_cannot_be_packed_into_the_repository(self):
+        for name in WITHHELD:
+            with self.assertRaises(ValueError):
+                pack(name, "never read")
+
+    def test_every_withheld_character_has_a_link_for_whoever_wants_it(self):
+        with open(os.path.join(ROOT, "PERSONAGENS-NAO-HOSPEDADOS.md"), encoding="utf-8") as fh:
+            rows = [line for line in fh if line.startswith("|")]
+        self.assertEqual([name for name in WITHHELD if not any(f"`{name}`" in row and "](http" in row for row in rows)], [])
 
     def test_a_fighter_is_either_converted_or_remade(self):
         self.assertEqual(set(SPECS) & set(REMADE), set())
 
-    def test_a_remade_fighter_names_the_artist_and_carries_the_texts_of_the_original(self):
+    def test_a_remade_fighter_names_the_artist_and_asks_not_to_be_published(self):
         for name, spec in REMADE.items():
-            with zipfile.ZipFile(os.path.join(ROOT, "umf", f"{name}_UMF.zip")) as zf:
-                entries = zf.namelist()
-                note = zf.read(f"{name}_UMF/README.txt").decode()
-                made = json.loads(zf.read(f"{name}_UMF/{name.lower()}_umf.json"))
-            artist = spec["credit"]
-            self.assertIn(artist, note, name)
-            self.assertIn(artist, made["author"], name)
+            note = NOTE.format(title=spec["name"], credit=spec["credit"], name=name)
+            self.assertIn(spec["credit"], note, name)
             self.assertIn("do not put it in the public game", note, name)
-            self.assertTrue(any("/author/" in e for e in entries), name)
 
     def test_every_spec_has_a_complete_story(self):
         self.assertEqual([p for name, spec in EVERY.items() for p in (problems(name, spec, load(name)) if load(name) else [f"{name} has no story"])], [])

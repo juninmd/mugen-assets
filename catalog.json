@@ -1,60 +1,5 @@
 [
  {
-  "kind": "chars",
-  "name": "Lobo",
-  "pack": "DC Comics Mugenation Project",
-  "author": "Buyog 2099",
-  "title": "Lobo",
-  "bytes": 7925729,
-  "sha256": "0c3171dcece45988d93a48c6ddccc3cc6ae90bec2c587aa4ea910f6a6d604672",
-  "zip": "chars/Lobo.zip",
-  "preview": "previews/chars/Lobo.png"
- },
- {
-  "kind": "chars",
-  "name": "MartianManhunter",
-  "pack": "DC Comics Mugenation Project",
-  "author": "efrencortes",
-  "title": "Martian Manhunter",
-  "bytes": 4121396,
-  "sha256": "38cd1ad3052089e261fd933d7024866467d57fd1bf4fca68e75f2e290adaf49c",
-  "zip": "chars/MartianManhunter.zip",
-  "preview": "previews/chars/MartianManhunter.png"
- },
- {
-  "kind": "chars",
-  "name": "superman",
-  "pack": "DC Comics Mugenation Project",
-  "author": "Logansam",
-  "title": "Superman",
-  "bytes": 9483127,
-  "sha256": "7bfe85a0d1f1cada505021e18cbd1e5f609ca770bec50069e8dbe2a71c771d8d",
-  "zip": "chars/superman.zip",
-  "preview": "previews/chars/superman.png"
- },
- {
-  "kind": "chars",
-  "name": "Thor_Odinson",
-  "pack": "Marvel Mugenation Project 2021",
-  "author": "Loganir & BlackDragon",
-  "title": "Thor",
-  "bytes": 38297106,
-  "sha256": "a4269bd3e17fcd68c33e4e2081185f7ffc3203fbb47fff193b101a3c180911c1",
-  "zip": "chars/Thor_Odinson.zip",
-  "preview": "previews/chars/Thor_Odinson.png"
- },
- {
-  "kind": "chars",
-  "name": "Wonder_Woman_New52",
-  "pack": "DC Comics Mugenation Project",
-  "author": "Loganir",
-  "title": "Wonder Woman",
-  "bytes": 9197478,
-  "sha256": "c1922af72c918ba222da33103129f07d2b930833708181f46e137629f61c9bed",
-  "zip": "chars/Wonder_Woman_New52.zip",
-  "preview": "previews/chars/Wonder_Woman_New52.png"
- },
- {
   "kind": "stages",
   "name": "Abandoned_Bus_Station",
   "pack": "Stages avulsos no archive.org",
@@ -356,18 +301,6 @@
  },
  {
   "kind": "stages",
-  "name": "Final_Destination",
-  "pack": "Stages avulsos no archive.org",
-  "author": "",
-  "title": "Final Destination 2.0",
-  "music": "sound/FinalDestination.mp3",
-  "bytes": 6238358,
-  "sha256": "0761dbc84f6128cf2cb03bdbe42e5dc7df5ed2d2b42e881f8d1fb51138a6008d",
-  "zip": "stages/Final_Destination.zip",
-  "preview": "previews/stages/Final_Destination.png"
- },
- {
-  "kind": "stages",
   "name": "Gotham-City",
   "pack": "DC Comics Mugenation Project",
   "author": "",
@@ -461,174 +394,6 @@
   "sha256": "25df7e90fa73348b3ad4c5025c711c46d236ae130d4b5ed241611949ecb03cf1",
   "zip": "stages/OscorpLab_1.1Zoom.zip",
   "preview": "previews/stages/OscorpLab_1.1Zoom.png"
- },
- {
-  "kind": "stages",
-  "name": "Pokemon_DragonType",
-  "pack": "Pokemon Type Stage (MUGEN)",
-  "author": "Albert Marco",
-  "title": "Dragon Type",
-  "music": "sound/DragonType.mp3",
-  "bytes": 3641447,
-  "sha256": "602ee90ab51e6a8c6f8e834fb855a51b82a6a3f7474a189aa9c87f2ad1cf923c",
-  "zip": "stages/Pokemon_DragonType.zip",
-  "preview": "previews/stages/Pokemon_DragonType.png"
- },
- {
-  "kind": "stages",
-  "name": "Pokemon_ElectricType",
-  "pack": "Pokemon Type Stage (MUGEN)",
-  "author": "Albert Marco",
-  "title": "Electric Type Stage",
-  "music": "sound/ElectricType.mp3",
-  "bytes": 5408978,
-  "sha256": "1618f666c22c26ba74a8ba4bec43674e9adba68c84d609c321e12f700e9f8f56",
-  "zip": "stages/Pokemon_ElectricType.zip",
-  "preview": "previews/stages/Pokemon_ElectricType.png"
- },
- {
-  "kind": "stages",
-  "name": "Pokemon_FairyType",
-  "pack": "Pokemon Type Stage (MUGEN)",
-  "author": "Albert Marco",
-  "title": "Fairy Type",
-  "music": "sound/FairyType.mp3",
-  "bytes": 11338304,
-  "sha256": "c367802e0bff0cb3242b33d77ddd9efbc63f26c5424268126b1ae0545d5f3a55",
-  "zip": "stages/Pokemon_FairyType.zip",
-  "preview": "previews/stages/Pokemon_FairyType.png"
- },
- {
-  "kind": "stages",
-  "name": "Pokemon_FireType",
-  "pack": "Pokemon Type Stage (MUGEN)",
-  "author": "Albert Marco",
-  "title": "Fire Type",
-  "music": "sound/FireType.mp3",
-  "bytes": 4261026,
-  "sha256": "93f659bbdbf46b505368daa1d0e4d4e594ad4c0b33e064a96ad76df298b7b064",
-  "zip": "stages/Pokemon_FireType.zip",
-  "preview": "previews/stages/Pokemon_FireType.png"
- },
- {
-  "kind": "stages",
-  "name": "Pokemon_FlyingType",
-  "pack": "Pokemon Type Stage (MUGEN)",
-  "author": "Albert Marco",
-  "title": "Flying Type",
-  "music": "sound/FlyingType.mp3",
-  "bytes": 2478158,
-  "sha256": "ae545c85d0ac4b76dd0b8e9259adea0141cb3cae438a2395b305fb6b8784bbe9",
-  "zip": "stages/Pokemon_FlyingType.zip",
-  "preview": "previews/stages/Pokemon_FlyingType.png"
- },
- {
-  "kind": "stages",
-  "name": "Pokemon_GhostType",
-  "pack": "Pokemon Type Stage (MUGEN)",
-  "author": "Albert Marco",
-  "title": "Ghost Type",
-  "music": "sound/GhostType.mp3",
-  "bytes": 7820814,
-  "sha256": "c1a7b9d0d8ca3c44d42b4dc209592cd48ed4a374371a4d3362b44c3c89723763",
-  "zip": "stages/Pokemon_GhostType.zip",
-  "preview": "previews/stages/Pokemon_GhostType.png"
- },
- {
-  "kind": "stages",
-  "name": "Pokemon_GroundType",
-  "pack": "Pokemon Type Stage (MUGEN)",
-  "author": "ZiiMax",
-  "title": "Ground Type",
-  "music": "sound/GroundType.mp3",
-  "bytes": 3912614,
-  "sha256": "c5683bb2584b6e93a70c17944729e3d05c5c6563cf06d751aee62b8964338351",
-  "zip": "stages/Pokemon_GroundType.zip",
-  "preview": "previews/stages/Pokemon_GroundType.png"
- },
- {
-  "kind": "stages",
-  "name": "Pokemon_IceType",
-  "pack": "Pokemon Type Stage (MUGEN)",
-  "author": "Albert Marco",
-  "title": "Ice Type",
-  "music": "sound/IceType.mp3",
-  "bytes": 3111018,
-  "sha256": "c301855a366deb702a0b003bfe981e0f5a843369d0bb3e8ef1e979f1d446d4f9",
-  "zip": "stages/Pokemon_IceType.zip",
-  "preview": "previews/stages/Pokemon_IceType.png"
- },
- {
-  "kind": "stages",
-  "name": "Pokemon_NormalType",
-  "pack": "Pokemon Type Stage (MUGEN)",
-  "author": "Albert Marco",
-  "title": "Normal Type",
-  "music": "sound/NormalType.mp3",
-  "bytes": 4046163,
-  "sha256": "92a55f21f67ad4224c6401274197c71f8c01b6814b08fc848bcb05abe6944b0b",
-  "zip": "stages/Pokemon_NormalType.zip",
-  "preview": "previews/stages/Pokemon_NormalType.png"
- },
- {
-  "kind": "stages",
-  "name": "Pokemon_PoisonType",
-  "pack": "Pokemon Type Stage (MUGEN)",
-  "author": "Albert Marco",
-  "title": "Poison Type",
-  "music": "sound/PoisonType.mp3",
-  "bytes": 2509497,
-  "sha256": "33e996d50d6173fb4fee79744192d04ef4fb7869f94ef0e27d6529307815b901",
-  "zip": "stages/Pokemon_PoisonType.zip",
-  "preview": "previews/stages/Pokemon_PoisonType.png"
- },
- {
-  "kind": "stages",
-  "name": "Pokemon_PsychicType",
-  "pack": "Pokemon Type Stage (MUGEN)",
-  "author": "Albert Marco",
-  "title": "Psychic Type",
-  "music": "sound/PsychicType.mp3",
-  "bytes": 3730436,
-  "sha256": "0bd688c5f5818ab758fabed95706bcb2c7d96791a3dd17a7d489695594bf8ec9",
-  "zip": "stages/Pokemon_PsychicType.zip",
-  "preview": "previews/stages/Pokemon_PsychicType.png"
- },
- {
-  "kind": "stages",
-  "name": "Pokemon_RockType",
-  "pack": "Pokemon Type Stage (MUGEN)",
-  "author": "Albert Marco",
-  "title": "Rock Type",
-  "music": "sound/RockType.mp3",
-  "bytes": 1536874,
-  "sha256": "bf8aa6cf9b0b8658239c5af4daafd8ac3d9b2766fd56f05daa77dabe4a964920",
-  "zip": "stages/Pokemon_RockType.zip",
-  "preview": "previews/stages/Pokemon_RockType.png"
- },
- {
-  "kind": "stages",
-  "name": "Pokemon_WaterType",
-  "pack": "Pokemon Type Stage (MUGEN)",
-  "author": "Albert Marco",
-  "title": "Water Type",
-  "music": "sound/WaterType.mp3",
-  "bytes": 2094699,
-  "sha256": "b437ef859759dfc1b8f84f52b01ab17d1ce5e0a5a444993f075a716221900859",
-  "zip": "stages/Pokemon_WaterType.zip",
-  "preview": "previews/stages/Pokemon_WaterType.png"
- },
- {
-  "kind": "stages",
-  "name": "Sunset_Bliss",
-  "pack": "Stages avulsos no archive.org",
-  "author": "Josh Geary",
-  "title": "Sunset Bliss",
-  "music": "sound/Pok_mon_Movie13_Song_-_Ice_Cream_Syndrome.mp3",
-  "bytes": 5219611,
-  "sha256": "8794e634077fab920fa9dc1faaf4945d6d686d52cbd165439037e09feaa89513",
-  "zip": "stages/Sunset_Bliss.zip",
-  "preview": "previews/stages/Sunset_Bliss.png"
  },
  {
   "kind": "stages",
@@ -1784,34 +1549,6 @@
  },
  {
   "kind": "umf",
-  "name": "Lobo_UMF",
-  "pack": "DC Comics Mugenation Project",
-  "author": "Ultimate MUGEN (sprites: Buyog 2099)",
-  "title": "Lobo",
-  "parity": null,
-  "bytes": 1297371,
-  "sha256": "055f53b2f3d4491c46756b7b341e4be7bac4dc3523c46ea5f3dcd35721939cc2",
-  "zip": "umf/Lobo_UMF.zip",
-  "preview": "previews/umf/Lobo_UMF.png"
- },
- {
-  "kind": "umf",
-  "name": "Loki_UMF",
-  "pack": "Marvel Mugenation Project 2021",
-  "author": "KaintheSupreme, Jarrot, Skhsato123 & Arkady (M.U.G.E.N); UMF conversion",
-  "title": "Loki",
-  "parity": {
-   "result": "IDENTICAL",
-   "data": "9/9",
-   "moves": "46/46"
-  },
-  "bytes": 6747381,
-  "sha256": "1a323e79343cb733416092a2460e01c02afb65e9f999bf47c82030e8fbab8859",
-  "zip": "umf/Loki_UMF.zip",
-  "preview": "previews/umf/Loki_UMF.png"
- },
- {
-  "kind": "umf",
   "name": "Madara_Revived_UMF",
   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
   "author": "Mikel8888 (M.U.G.E.N); UMF conversion",
@@ -1853,18 +1590,6 @@
   "sha256": "7e6dc03c7bfc417fd4a893cd2dc069a474e806d7ffdcdf7b051baa5958d1766a",
   "zip": "umf/Marlow_UMF.zip",
   "preview": "previews/umf/Marlow_UMF.png"
- },
- {
-  "kind": "umf",
-  "name": "MartianManhunter_UMF",
-  "pack": "DC Comics Mugenation Project",
-  "author": "Ultimate MUGEN (sprites: efrencortes)",
-  "title": "Martian Manhunter",
-  "parity": null,
-  "bytes": 952675,
-  "sha256": "3f6a47d86f96f4e593605361ca46d0a3dd6a3feec4f8d6de01c0190969a566e8",
-  "zip": "umf/MartianManhunter_UMF.zip",
-  "preview": "previews/umf/MartianManhunter_UMF.png"
  },
  {
   "kind": "umf",
@@ -2148,54 +1873,6 @@
  },
  {
   "kind": "umf",
-  "name": "Rikard_Kyashan_UMF",
-  "pack": "Rikard's Mugen Characters",
-  "author": "Kain the supreme,Zanna,Rikard (M.U.G.E.N); UMF conversion",
-  "title": "Casshan",
-  "parity": {
-   "result": "IDENTICAL",
-   "data": "9/9",
-   "moves": "24/24"
-  },
-  "bytes": 1958447,
-  "sha256": "1e31ab5d99dab3ed67a577884b37572f30556db9e378697ebb5374344ae91c88",
-  "zip": "umf/Rikard_Kyashan_UMF.zip",
-  "preview": "previews/umf/Rikard_Kyashan_UMF.png"
- },
- {
-  "kind": "umf",
-  "name": "Rikard_Mika_UMF",
-  "pack": "Rikard's Mugen Characters",
-  "author": "Rikard (M.U.G.E.N); UMF conversion",
-  "title": "Mika",
-  "parity": {
-   "result": "IDENTICAL",
-   "data": "9/9",
-   "moves": "28/28"
-  },
-  "bytes": 1908283,
-  "sha256": "facf2e1a1829d815f99e1bf0bf84e00e5941573af627454f6834b9def62dab24",
-  "zip": "umf/Rikard_Mika_UMF.zip",
-  "preview": "previews/umf/Rikard_Mika_UMF.png"
- },
- {
-  "kind": "umf",
-  "name": "Rikard_Sachiel_UMF",
-  "pack": "Rikard's Mugen Characters",
-  "author": "Rikard (M.U.G.E.N); UMF conversion",
-  "title": "Sachiel",
-  "parity": {
-   "result": "IDENTICAL",
-   "data": "9/9",
-   "moves": "25/25"
-  },
-  "bytes": 2152991,
-  "sha256": "872e719214b2d369bfe474b148980310893c4cf4f7a6af781bca67118492e7a8",
-  "zip": "umf/Rikard_Sachiel_UMF.zip",
-  "preview": "previews/umf/Rikard_Sachiel_UMF.png"
- },
- {
-  "kind": "umf",
   "name": "Sasuke_Akatsuki_UMF",
   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
   "author": "Mikel8888 (M.U.G.E.N); UMF conversion",
@@ -2304,18 +1981,6 @@
  },
  {
   "kind": "umf",
-  "name": "superman_UMF",
-  "pack": "DC Comics Mugenation Project",
-  "author": "Ultimate MUGEN (sprites: Logansam)",
-  "title": "Superman",
-  "parity": null,
-  "bytes": 1173930,
-  "sha256": "2e00a5eb09522b7fe00d353163f0042996ddddd69602748ef93fea47069c9e4e",
-  "zip": "umf/superman_UMF.zip",
-  "preview": "previews/umf/superman_UMF.png"
- },
- {
-  "kind": "umf",
   "name": "Suzume_UMF",
   "pack": "Lutadores originais do Ultimate MUGEN",
   "author": "Ultimate MUGEN",
@@ -2385,18 +2050,6 @@
   "sha256": "4b7ea35fcc719281ff27743d8eac22b696a85d69776488980846b8e34b3ba78f",
   "zip": "umf/TheFlashnew52_UMF.zip",
   "preview": "previews/umf/TheFlashnew52_UMF.png"
- },
- {
-  "kind": "umf",
-  "name": "Thor_Odinson_UMF",
-  "pack": "Marvel Mugenation Project 2021",
-  "author": "Ultimate MUGEN (sprites: Loganir & BlackDragon)",
-  "title": "Thor",
-  "parity": null,
-  "bytes": 2435047,
-  "sha256": "884731985b025d8f0137bfcc58073dd50cd6cb5a57246abb2e84245e4549ecef",
-  "zip": "umf/Thor_Odinson_UMF.zip",
-  "preview": "previews/umf/Thor_Odinson_UMF.png"
  },
  {
   "kind": "umf",
@@ -2529,17 +2182,5 @@
   "sha256": "e1ab51e927955b785605459676b65b53c0fbd6541681f254de82327a9363beef",
   "zip": "umf/Wolverine_UMF.zip",
   "preview": "previews/umf/Wolverine_UMF.png"
- },
- {
-  "kind": "umf",
-  "name": "Wonder_Woman_New52_UMF",
-  "pack": "DC Comics Mugenation Project",
-  "author": "Ultimate MUGEN (sprites: Loganir)",
-  "title": "Wonder Woman",
-  "parity": null,
-  "bytes": 1560055,
-  "sha256": "559f5540af7e57b990fc937c424bb1f0140ac304aeeaed369f9f8b44575ca770",
-  "zip": "umf/Wonder_Woman_New52_UMF.zip",
-  "preview": "previews/umf/Wonder_Woman_New52_UMF.png"
  }
 ]

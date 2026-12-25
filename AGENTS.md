@@ -29,7 +29,7 @@ python -m http.server 8000 -d _site
 
 ## Structure
 
-- `chars/` - character zips, each containing `<Nome>/<Nome>.def`; only the ones whose drawings `remake.py` uses
+- `chars/` - character zips, each containing `<Nome>/<Nome>.def`; empty today, every hosted one has its native version in `umf/`
 - `stages/` - stage zips with paths relative to the MUGEN root (`stages/`, `sound/`)
 - `umf/` - UMF 2 fighters: `<Nome>.zip`; the `<Nome>/` source folder is optional (legacy packs keep it)
 - `previews/<chars|stages|umf>/` - one PNG per zip, same name
@@ -67,8 +67,8 @@ python -m http.server 8000 -d _site
 - `umf/<Nome>_UMF.zip` of a fighter that has a `tools/native/specs/<Nome>.toml` is generated: edit the spec and run `tools/native/build.py`, never the zip. `MUGEN2UMF` is the `mugen2umf` binary of ultimate-mugen (`cargo build --release -p mugen2umf`).
 - Once `umf/<Nome>_UMF.zip` is in, the original leaves `chars/`. `tools/native/original.py` reads it from the commit before the one that removed it, so never rewrite the history of this repository. It needs a full clone (`--filter=blob:none` works) and also covers Carnage, who came inside `Venom.zip`.
 - The credit lives in the `credit` field of the spec. The pack carries the author's own texts in `author/` (without e-mail addresses), the credit in the JSON and the comparison with the original in `parity.md`.
-- Every new character in `chars/` needs a file in `remakes/` (made from zero with its drawings) or `test_native_specs.py` fails.
-- Fighters in `remakes/` use drawings whose artists ask for permission first. Their packs live in `umf/` only while this repository is private. Never pin them in the game's `fighters.lock.json`, never ship them in a public build, and keep the artist's name in the pack.
+- Read the author's text before adding anything. A character whose author asks for permission before hosting goes to `PERSONAGENS-NAO-HOSPEDADOS.md` (with a download link) and to `tools/native/withheld.py`, never to `chars/` or `umf/`; `test_native_specs.py` fails otherwise. Its recipe (`specs/` or `remakes/`) and its relations stay. No Pokémon or Nintendo content.
+- Every fighter in `remakes/` is withheld: `remake.py --out <folder>` builds it on your own machine from the author's zip in `chars/`, which must not be committed.
 - Do not commit `__pycache__/` (already in `.gitignore`).
 - The zips add up to more than 2 GB. Use the light clone above unless the task needs them.
 - The gallery (`site/index.html`) is one file with no build step or dependency; keep it that way.

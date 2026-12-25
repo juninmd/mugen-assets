@@ -50,12 +50,7 @@
   "name": "DC Comics Mugenation Project",
   "short": "DC",
   "url": "https://archive.org/details/dc-comics-mugenation-project-for-android-pc-unotag.-7z",
-  "chars": [
-   "Lobo",
-   "MartianManhunter",
-   "Wonder_Woman_New52",
-   "superman"
-  ],
+  "chars": [],
   "stages": [
    "Gotham-City",
    "Hall_of_Justice",
@@ -75,10 +70,6 @@
    "Nightwing_MvC_UMF",
    "Shazam_G_UMF",
    "Supergirl_UMF",
-   "superman_UMF",
-   "Wonder_Woman_New52_UMF",
-   "Lobo_UMF",
-   "MartianManhunter_UMF",
    "TheFlashnew52_UMF",
    "The_Joker_UMF",
    "bane_UMF",
@@ -90,9 +81,7 @@
   "name": "Marvel Mugenation Project 2021",
   "short": "Marvel",
   "url": "https://archive.org/details/marvel-mugenation-project-2021-for-android-pc.-7z",
-  "chars": [
-   "Thor_Odinson"
-  ],
+  "chars": [],
   "stages": [
    "AvengersDay_1.1Zoom",
    "DarkCerebro-X3TOG(GBA)_1.1Zoom",
@@ -112,13 +101,11 @@
    "Hawkeye_UMF",
    "IncredibleHulk_UMF",
    "Ironman_UMF",
-   "Loki_UMF",
    "Magneto_UMF",
    "Silver_surfer_UMF",
    "Spiderman_UMF",
    "Storm_UMF",
    "Thanos_UMF",
-   "Thor_Odinson_UMF",
    "Venom_UMF",
    "Wolverine_UMF"
   ]
@@ -145,16 +132,6 @@
   ]
  },
  {
-  "name": "Rikard's Mugen Characters",
-  "short": "Rikard",
-  "url": "https://archive.org/details/Rikard-mugen-characters",
-  "chars": [],
-  "stages": [],
-  "umf": [
-   "Rikard_*_UMF"
-  ]
- },
- {
   "name": "Choujin's Mugen Stuff",
   "short": "Choujin",
   "url": "https://archive.org/details/choujin-mugen-stuff",
@@ -167,16 +144,6 @@
   ]
  },
  {
-  "name": "Pokemon Type Stage (MUGEN)",
-  "short": "Pokemon",
-  "url": "https://archive.org/details/pokemon-type-stage_202508",
-  "stages": [
-   "Pokemon_*"
-  ],
-  "chars": [],
-  "umf": []
- },
- {
   "name": "Stages avulsos no archive.org",
   "short": "Avulsos",
   "url": "",
@@ -186,9 +153,7 @@
    "Android_Market",
    "Barney_Music_Town",
    "Christ_the_Redeemer",
-   "Final_Destination",
-   "Liu_Kang_Tomb_MKD",
-   "Sunset_Bliss"
+   "Liu_Kang_Tomb_MKD"
   ],
   "chars": [],
   "umf": []
