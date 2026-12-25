@@ -86,6 +86,8 @@ A história do lutador fica em dois lugares, sempre em inglês, português e esp
 | `tools/native/stories/<Nome>.toml` | por que ele entrou no torneio, as transformações (cada uma com um golpe só dela), o golpe extra e as falas de abertura, provocação, vitória, transformação e vida baixa |
 | `tools/native/bonds/<universo>.toml` | quem conhece quem: rival, inimigo, família, amigo, mestre, companheiro de time ou amor, com o diálogo dos dois lados |
 
+A Black Widow tem golpes escritos à mão em `tools/black_widow_extra.json`; `python tools/native/hand.py` soma a esses golpes a história dela, com as mesmas formas, combo, falas e relações dos outros.
+
 As fichas listadas em `AWAITING_AUTHOR` no `build.py` já montam na máquina de quem roda, mas não vão para `umf/`, porque o autor original pede autorização antes de hospedar o personagem dele.
 
 ## Adicionar conteúdo

@@ -25,9 +25,12 @@ UMF additions (tools/black_widow_extra.json), MCU-inspired, using only the pack'
 - Normals cancel into specials on contact, specials cancel into hypers.
 - Damage: normals and specials x1.2, original hypers x1.35; bracelet arcs, blue afterimage and screen shake on heavy moves.
 - Opponents whose bounce animation never ends no longer hang in the air after the pack's ground bounce (state 5131).
+- Two forms with a move of their own: Lethal Widow (Three Quiet Steps) and White Suit (Hourglass Circuit, 1 bar).
+- Diplomatic Handshake, a command throw, and a three-hit combo on x+b that cancels into the new specials and supers.
+- Lines for the opening, taunt, win, transformation and low life in en/pt/es, the reason she joined the tournament, and her history with
+  Hawkeye, Captain America and Iron Man.
 - Move names, profile (en/pt/es), intro, taunt and win quote.
 
 parity.md "Added by UMF" shows each addition reached from its real input.
 
-Rebuild: cargo run --release -p mugen2umf -- convert --src chars/BlackWidow.zip --out umf/BlackWidow_UMF --id black_widow --name "Black Widow" --extra tools/black_widow_extra.json
-Needs an ultimate-mugen build with PR #982 (UMF moves on exact fighters, SFF v1 shared palette fix).
+Rebuild: MUGEN2UMF=<path> python tools/native/hand.py BlackWidow (story in tools/native/stories/BlackWidow.toml)
