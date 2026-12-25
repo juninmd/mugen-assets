@@ -1,0 +1,12 @@
+{
+ "haste": {
+  "auraRush": 5,
+  "ridgeBlast": 3
+ },
+ "hitstun": {
+  "jab": 15,
+  "string_a": 17,
+  "string_b": 17
+ },
+ "step": {}
+}

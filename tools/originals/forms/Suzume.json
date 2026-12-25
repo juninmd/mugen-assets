@@ -1,0 +1,493 @@
+{
+  "lotus_noite": {
+    "id": "lotus_noite",
+    "name": "Lótus da Noite (Parcial)",
+    "cost": 1000,
+    "attack": 1.35,
+    "defense": 1.15,
+    "palette": {
+      "colors": {
+        "hair": "#e04a6a",
+        "eye": "#ff2a55",
+        "cloth": "#ff3b69"
+      }
+    },
+    "parts": [
+      "hair",
+      "eye",
+      "cloth"
+    ],
+    "replaceMoves": false,
+    "moves": [
+      {
+        "id": "danca_sombras",
+        "name": "Dança das Sombras",
+        "input": "~D, DF, F, a+b",
+        "kind": "special",
+        "anim": "strong",
+        "cost": 300,
+        "moves": [
+          {
+            "at": 2,
+            "vel": [
+              5.5,
+              -3.5
+            ]
+          }
+        ],
+        "hits": [
+          {
+            "at": 3,
+            "damage": 88,
+            "level": "heavy",
+            "launch": true,
+            "hitSound": [
+              210,
+              6
+            ],
+            "ownSound": true
+          }
+        ],
+        "vfx": [
+          {
+            "at": 3,
+            "anim": "fxSlash",
+            "offset": [
+              34,
+              -60
+            ],
+            "follow": true
+          },
+          {
+            "at": 2,
+            "anim": "fxDust",
+            "offset": [
+              -14,
+              0
+            ]
+          }
+        ],
+        "sounds": [
+          {
+            "at": 2,
+            "snd": [
+              210,
+              8
+            ]
+          },
+          {
+            "at": 3,
+            "snd": [
+              210,
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "invocacao_oboro": {
+    "id": "alma_do_cla",
+    "name": "Lótus Espectral",
+    "cost": 1000,
+    "attack": 1.62,
+    "defense": 1.4,
+    "palette": {
+      "colors": {
+        "hair": "#f4f0ff",
+        "eye": "#ffe08a",
+        "top": "#e9e2ff",
+        "top2": "#8fe6ff",
+        "trim": "#8fe6ff",
+        "pants": "#8c86c8",
+        "cloth": "#8fe6ff",
+        "mask": "#cfc8f0",
+        "glove": "#8c86c8",
+        "boot": "#8c86c8",
+        "energy": "#8fe6ff",
+        "aura": "#8fe6ff"
+      }
+    },
+    "replaceMoves": false,
+    "moves": [
+      {
+        "id": "revoada_cla",
+        "name": "Revoada do Clã",
+        "input": "~D, DB, B, a+b",
+        "kind": "special",
+        "anim": "volleyEx",
+        "cost": 250,
+        "projectile": [
+          {
+            "at": 2,
+            "anim": "stormKunai",
+            "hitAnim": "kunaiHit",
+            "speed": [
+              8.4,
+              -1.1
+            ],
+            "offset": [
+              42,
+              -78
+            ],
+            "damage": 40,
+            "level": "medium",
+            "hits": 1,
+            "element": "shadow",
+            "removeTime": 60,
+            "hitSound": [
+              210,
+              3
+            ],
+            "ownSound": true
+          },
+          {
+            "at": 2,
+            "anim": "stormKunai",
+            "hitAnim": "kunaiHit",
+            "speed": [
+              9.4,
+              0
+            ],
+            "offset": [
+              42,
+              -68
+            ],
+            "damage": 40,
+            "level": "medium",
+            "hits": 1,
+            "element": "shadow",
+            "removeTime": 60,
+            "hitSound": [
+              210,
+              3
+            ],
+            "ownSound": true
+          },
+          {
+            "at": 2,
+            "anim": "stormKunai",
+            "hitAnim": "kunaiHit",
+            "speed": [
+              8.4,
+              1.1
+            ],
+            "offset": [
+              42,
+              -56
+            ],
+            "damage": 40,
+            "level": "medium",
+            "hits": 1,
+            "element": "shadow",
+            "removeTime": 60,
+            "hitSound": [
+              210,
+              3
+            ],
+            "ownSound": true
+          }
+        ],
+        "sounds": [
+          {
+            "at": 2,
+            "snd": [
+              210,
+              2
+            ]
+          }
+        ],
+        "vfx": [
+          {
+            "at": 2,
+            "anim": "fxRing",
+            "offset": [
+              10,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "id": "passo_memoria",
+        "name": "Passo da Memória",
+        "input": "F, D, DF, a+b",
+        "kind": "special",
+        "anim": "lightningPalm",
+        "cost": 300,
+        "teleport": 2,
+        "invuln": [
+          1,
+          3
+        ],
+        "hits": [
+          {
+            "at": 3,
+            "damage": 54,
+            "level": "medium",
+            "knockback": [
+              -1,
+              0
+            ],
+            "element": "shadow",
+            "hitSound": [
+              210,
+              6
+            ],
+            "ownSound": true
+          },
+          {
+            "at": 4,
+            "damage": 54,
+            "level": "medium",
+            "knockback": [
+              -1,
+              0
+            ],
+            "element": "shadow",
+            "hitSound": [
+              210,
+              6
+            ],
+            "ownSound": true
+          },
+          {
+            "at": 5,
+            "damage": 100,
+            "level": "heavy",
+            "launch": true,
+            "knockback": [
+              -4,
+              -7
+            ],
+            "element": "shadow",
+            "hitSound": [
+              210,
+              12
+            ],
+            "ownSound": true
+          }
+        ],
+        "sounds": [
+          {
+            "at": 2,
+            "snd": [
+              210,
+              8
+            ]
+          },
+          {
+            "at": 3,
+            "snd": [
+              210,
+              4
+            ]
+          },
+          {
+            "at": 5,
+            "snd": [
+              210,
+              5
+            ]
+          }
+        ],
+        "vfx": [
+          {
+            "at": 3,
+            "anim": "fxSlash",
+            "offset": [
+              34,
+              -60
+            ],
+            "follow": true
+          },
+          {
+            "at": 5,
+            "anim": "fxRing",
+            "offset": [
+              24,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mil_almas",
+        "name": "Mil Almas do Lótus",
+        "input": "~D, DF, F, D, DF, F, a+b",
+        "kind": "super",
+        "anim": "judgement",
+        "cost": 1000,
+        "invuln": [
+          1,
+          5
+        ],
+        "hits": [
+          {
+            "at": 3,
+            "damage": 120,
+            "level": "heavy",
+            "knockback": [
+              -1,
+              0
+            ],
+            "element": "shadow",
+            "hitSound": [
+              210,
+              12
+            ],
+            "ownSound": true
+          }
+        ],
+        "projectile": [
+          {
+            "at": 4,
+            "anim": "stormKunai",
+            "hitAnim": "kunaiHit",
+            "speed": [
+              7.5,
+              0
+            ],
+            "offset": [
+              42,
+              -66
+            ],
+            "damage": 44,
+            "level": "medium",
+            "hits": 2,
+            "element": "shadow",
+            "removeTime": 60,
+            "hitSound": [
+              210,
+              3
+            ],
+            "ownSound": true
+          },
+          {
+            "at": 5,
+            "anim": "stormKunai",
+            "hitAnim": "kunaiHit",
+            "speed": [
+              7.5,
+              0
+            ],
+            "offset": [
+              42,
+              -56
+            ],
+            "damage": 44,
+            "level": "medium",
+            "hits": 2,
+            "element": "shadow",
+            "removeTime": 60,
+            "hitSound": [
+              210,
+              3
+            ],
+            "ownSound": true
+          },
+          {
+            "at": 6,
+            "anim": "stormKunai",
+            "hitAnim": "kunaiHit",
+            "speed": [
+              7,
+              1.2
+            ],
+            "offset": [
+              42,
+              -70
+            ],
+            "damage": 60,
+            "level": "heavy",
+            "hits": 2,
+            "element": "shadow",
+            "removeTime": 60,
+            "hitSound": [
+              210,
+              3
+            ],
+            "ownSound": true,
+            "launch": true,
+            "knockback": [
+              -4,
+              -7
+            ]
+          }
+        ],
+        "sounds": [
+          {
+            "at": 1,
+            "snd": [
+              210,
+              10
+            ]
+          },
+          {
+            "at": 3,
+            "snd": [
+              210,
+              11
+            ]
+          },
+          {
+            "at": 4,
+            "snd": [
+              210,
+              1
+            ]
+          },
+          {
+            "at": 5,
+            "snd": [
+              210,
+              1
+            ]
+          },
+          {
+            "at": 6,
+            "snd": [
+              210,
+              1
+            ]
+          }
+        ],
+        "vfx": [
+          {
+            "at": 1,
+            "anim": "fxGather",
+            "offset": [
+              0,
+              -54
+            ],
+            "time": 30,
+            "follow": true,
+            "behind": true
+          },
+          {
+            "at": 3,
+            "anim": "fxCleave",
+            "offset": [
+              34,
+              -60
+            ],
+            "follow": true
+          },
+          {
+            "at": 4,
+            "anim": "fxNova",
+            "offset": [
+              24,
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "awakening": {
+      "emblem": "lotus",
+      "color": "#8fe6ff",
+      "accent": "#fff0b8"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# NPC Spitfire: recipe read by rework.py.
+# Only five drawings of this fighter are finished art (01_idle, 02_attack1, 03_attack2, 04_special, 14_lie); the rest needs an artist, so no frame is bred from them.
+plain = true
+ownReach = true
+dekey = false
+specks = 0.0

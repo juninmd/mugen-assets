@@ -1,0 +1,22 @@
+{
+ "haste": {
+  "clone": 4,
+  "judgement": 7,
+  "super": 1
+ },
+ "hitstun": {
+  "cjab": 15,
+  "clk": 15,
+  "hkick": 24,
+  "jab": 15,
+  "lkick": 15,
+  "lunge": 24,
+  "strong": 24
+ },
+ "step": {
+  "hkick": 4.5,
+  "spread": 4.5,
+  "sweep": 1.5,
+  "volley": 4.5
+ }
+}
