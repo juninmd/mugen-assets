@@ -86,7 +86,18 @@ A história do lutador fica em dois lugares, sempre em inglês, português e esp
 | `tools/native/stories/<Nome>.toml` | por que ele entrou no torneio, as transformações (cada uma com um golpe só dela), o golpe extra e as falas de abertura, provocação, vitória, transformação e vida baixa |
 | `tools/native/bonds/<universo>.toml` | quem conhece quem: rival, inimigo, família, amigo, mestre, companheiro de time ou amor, com o diálogo dos dois lados |
 
-As fichas listadas em `AWAITING_AUTHOR` no `build.py` já montam na máquina de quem roda, mas não vão para `umf/`, porque o autor original pede autorização antes de hospedar o personagem dele.
+### Refeitos do zero
+
+Superman, Mulher-Maravilha, Lobo, Caçador de Marte e Thor não são convertidos: `tools/native/remake.py` monta cada um a partir de `tools/native/remakes/<Nome>.toml` e usa só os desenhos do zip de `chars/`. Movimento, tempos, caixas de acerto, comandos, golpes, efeitos, sons, história e falas são nossos.
+
+```bash
+python tools/native/remake.py --out /tmp/refeitos            # os cinco
+python tools/native/remake.py --out /tmp/refeitos superman   # só um
+```
+
+Na ficha, `stand`, `crouch` e `air` dizem qual desenho cada botão usa (`"240@3"` é o terceiro quadro da ação 240, o que acerta), `strings` são as sequências do mesmo botão, `throw` é o agarrão e `scenes` são entrada, vitória, provocação e derrota.
+
+Os autores desses desenhos pedem autorização antes de alguém hospedar ou reaproveitar as sprites. Por isso o `remake.py` só grava fora do repositório, e um teste falha se algum deles aparecer em `umf/`. Quando o autor autorizar, o pacote pode entrar.
 
 ## Adicionar conteúdo
 

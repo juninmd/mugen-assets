@@ -23,9 +23,6 @@ from story import bonds, load, rivals  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(HERE))
 SPECS = os.path.join(HERE, "specs")
 TOOL = os.environ.get("MUGEN2UMF", "mugen2umf")
-# The readme of these five asks not to be hosted without the author's permission: they have a spec and build by name on
-# your own machine, but no converted copy of them is published in umf/ until the author agrees.
-AWAITING_AUTHOR = {"Lobo", "MartianManhunter", "Thor_Odinson", "Wonder_Woman_New52", "superman"}
 DROPPED = {"report.md", "routes.json", "extra.json"}
 EMAIL = re.compile(rb"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
 IN_JSON = re.compile(rb"((?:\\[nrt])*)" + EMAIL.pattern)
@@ -111,7 +108,7 @@ def make(name):
 
 
 def main(names):
-    names = names or sorted({f[:-5] for f in os.listdir(SPECS) if f.endswith(".toml")} - AWAITING_AUTHOR)
+    names = names or sorted(f[:-5] for f in os.listdir(SPECS) if f.endswith(".toml"))
     failed = 0
     with ThreadPoolExecutor(os.cpu_count()) as pool:
         for name, job in [(n, pool.submit(make, n)) for n in names]:

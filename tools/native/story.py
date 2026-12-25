@@ -38,10 +38,15 @@ def three_problem(words, limit):
     return f"longer than {limit}: {long[0]!r}" if long else None
 
 
+def own_moves(spec):
+    """Specials, supers (a fighter remade from zero has two) and the ultimate."""
+    return [*spec["specials"], *(spec.get("supers") or [spec["super"]]), spec["ultimate"]]
+
+
 def known_poses(spec):
     """Poses the spec already uses, split into the ones that cast and the ones that strike."""
     cast, strike = set(), set()
-    for move in [*spec["specials"], spec["super"], spec["ultimate"]]:
+    for move in own_moves(spec):
         used = move["pose"] if isinstance(move["pose"], list) else [move["pose"]]
         (cast if move["do"] in CAST else strike).update(str(p) for p in used)
     return cast, strike
@@ -56,7 +61,7 @@ def move_problem(move, spec):
     used = {str(p) for p in (move["pose"] if isinstance(move["pose"], list) else [move["pose"]])}
     if not used <= cast | strike and not move.get("seen"):
         return f"pose {sorted(used - cast - strike)} is not in the spec; look at the picture and add seen = true"
-    if move["name"] in {m["name"] for m in [*spec["specials"], spec["super"], spec["ultimate"]]}:
+    if move["name"] in {m["name"] for m in own_moves(spec)}:
         return f"repeats {move['name']}"
     return None
 
@@ -111,7 +116,7 @@ def rivals(name, found):
 
 
 if __name__ == "__main__":
-    specs = {os.path.basename(p)[:-5]: read(p) for p in glob.glob(os.path.join(HERE, "specs", "*.toml"))}
+    specs = {os.path.basename(p)[:-5]: read(p) for folder in ("specs", "remakes") for p in glob.glob(os.path.join(HERE, folder, "*.toml"))}
     found = [p for name, spec in sorted(specs.items()) if (story := load(name)) for p in problems(name, spec, story)] + bond_problems(bonds(), set(specs) | {"BlackWidow", "Goku_SSJ4", "Goku_SSJ4_Vision"})
     print("\n".join(found) or "ok")
     print(f"{sum(load(n) is not None for n in specs)} stories of {len(specs)}, {len(bonds())} bonds")

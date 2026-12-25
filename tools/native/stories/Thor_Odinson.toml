@@ -20,7 +20,7 @@ emblem = "crown"
 color = "#ffe06a"
 accent = "#6ac8ff"
 line = ["Hear it, ye realms: tonight the king holds the hammer.", "Ouçam, reinos: hoje quem segura o martelo é o rei.", "Oídlo, reinos: esta noche el rey empuña el martillo."]
-move = { do = "nova", name = "Breath of the Allfather", pose = 2100, size = 62 }
+move = { do = "nova", name = "Breath of the Allfather", pose = 2100, size = 62, damage = 170 }
 
 [extra]
 do = "counter"
