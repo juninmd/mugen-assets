@@ -7,9 +7,14 @@ UMF layer on top (ultimate-mugen tools/mugen2umf/overlays, goku_ssj4_extra.json)
 - Ki Blast and Energy Blast fly across the map and climb to a foe on a platform. The Energy Blast homes in.
 - Ryu Ken dragon homes in on the nearest living foe in 2D at any distance, turns around when the foe is behind and slows on contact. Needs the engine NearestFoe redirection.
 - Explosive Wave and Ki Liberation reach further, Taiyoken stuns the whole map and Shunkan Ido appears beside the foe at any distance.
-- Charged Shunkan Ido: hold x+y to concentrate, aim with the direction and let go. A longer hold goes farther, up to the whole map. It spends no meter. The original ~D,DB,B,b version still appears beside the foe.
+- Charged Shunkan Ido: hold x+y to concentrate, aim with the direction and let go. A longer hold goes farther: about 900 px in half a second, the whole map in 1.4 seconds. It spends no meter. The original ~D,DB,B,b version still appears beside the foe.
 - Body 1.8 times larger (mugenConstants), as tall as the other fighters. Every hit is 4 times stronger.
-- Genki Dama: hold y+z to make the sphere grow, let go to throw it. It homes in on the nearest foe. Costs 1000 power.
+- Genki Dama: hold y+z to make the sphere grow, let go to throw it. It homes in on the nearest foe. Costs 1000 power. Keep holding after the first second and it goes on growing for 12 power per tick, until it is wider than the whole map. Damage grows with it.
+- Meteor Kicks: y (300 power). He leaps above the foe and dives feet first up to 5 times, one more per transformation. Every dive aims again at the nearest foe.
+- Meteor Rush: x (500 power). Dash, flurry, uppercut, teleport above the foe and a smash to the floor.
+- Ki Barrage: hold z, or down and y (40 power per shot, 200 to start). Homing shots while the button is held.
+- Zanzoken Counter: down and x (free). A blow or a shot hits only an afterimage and he answers from behind.
+- Ki charge: hold Start. The original route asked for power < 0, so it never opened. Ultimate MUGEN now opens it when the fighter loads.
 - Dragon Fist: x+z, a rush with the golden dragon that crosses the map. Costs 1000 power.
 - Transform button: Limit Breaker, then Super Saiyan 5 with silver hair and fur. Both are palettes (pal8.act, pal7.act) of the pack's own sprites. Each one makes every hit 1.3 times stronger.
 - New routes: Kamehameha x10, Energy Blast and Ki Blast in the air, cancels after a hit, and an AI that uses the long-range moves.
