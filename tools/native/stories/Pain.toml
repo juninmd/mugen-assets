@@ -1,0 +1,31 @@
+motive = ["Every world sent its strongest to fight for glory. He came to show them, all at once, what it feels like to live under someone else's battle.", "Cada mundo mandou o mais forte lutar por glória. Ele veio mostrar, a todos de uma vez, como é viver embaixo da batalha dos outros.", "Cada mundo envió a su más fuerte a pelear por gloria. Él vino a mostrarles a todos cómo es vivir bajo la batalla de otros."]
+
+[[forms]]
+name = "Six Paths of Pain"
+element = "dark"
+emblem = "seal"
+color = "#ff8a3a"
+accent = "#8a6ac8"
+line = ["Six bodies, one grief. Every one of them sees you.", "Seis corpos, um luto só. Todos eles veem você.", "Seis cuerpos, un solo duelo. Todos ellos te ven."]
+move = { do = "counter", name = "Swallowed Jutsu", stance = 0, pose = 200, seen = true, drain = 25 }
+
+[[forms]]
+name = "Gedo Statue"
+element = "earth"
+emblem = "oni"
+color = "#b08a6a"
+accent = "#c84aff"
+line = ["This statue eats years. I have offered it most of mine.", "Esta estátua come anos. Já lhe dei quase todos os meus.", "Esta estatua devora años. Ya le di casi todos los míos."]
+move = { do = "beam", name = "Breath of Lost Souls", pose = 1000, element = "dark", color = "#c88aff", drain = 35 }
+
+[extra]
+do = "rise"
+name = "Reversed Rain"
+pose = 300
+speed = 9
+
+[lines]
+intro = [["It is raining where I come from. It has been since I was a boy.", "Está chovendo de onde eu venho. Desde que eu era menino.", "En mi tierra está lloviendo. Desde que yo era niño."], ["Do not hate me yet. You have not understood the lesson.", "Não me odeie ainda. Você não entendeu a lição.", "No me odies todavía. No has entendido la lección."]]
+taunt = [["Gravity asks no permission. Neither will I.", "A gravidade não pede licença. Eu também não.", "La gravedad no pide permiso. Yo tampoco."], ["Tell me the name of one villager your war killed.", "Diga o nome de um só aldeão que a sua guerra matou.", "Dime el nombre de un solo aldeano que tu guerra mató."]]
+win = [["Remember how this floor feels. Millions live on it.", "Lembre a sensação deste chão. Milhões vivem nele.", "Recuerda cómo se siente este suelo. Millones viven en él."], ["A paper flower for you. My friend folds them for the fallen.", "Uma flor de papel para você. Minha amiga as dobra pelos caídos.", "Una flor de papel para ti. Mi amiga las pliega por los caídos."]]
+low = [["This body can break. The hand that moves it is far away.", "Este corpo pode quebrar. A mão que o move está longe.", "Este cuerpo puede romperse. La mano que lo mueve está lejos."]]

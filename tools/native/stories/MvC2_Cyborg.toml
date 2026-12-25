@@ -1,0 +1,40 @@
+motive = ["His Mother Box started receiving calls from other universes, and one of them sounds like his mom.", "Sua Caixa Materna começou a receber chamadas de outros universos, e uma delas tem a voz da mãe dele.", "Su Caja Madre empezó a recibir llamadas de otros universos, y una de ellas suena como su mamá."]
+
+[[forms]]
+name = "Overclock Mode"
+element = "lightning"
+emblem = "reactor"
+color = "#4ac8ff"
+accent = "#ffffff"
+line = ["Warranty's void, fans are screaming, and I feel great!", "Garantia já era, cooler no grito, e eu estou ótimo!", "Adiós garantía, ventiladores a tope, ¡y me siento genial!"]
+move = { do = "rise", name = "Jet Boot Header", pose = 240, speed = 9.5 }
+
+[[forms]]
+name = "Mother Box"
+element = "light"
+emblem = "hourglass"
+color = "#ff5a4a"
+accent = "#ffd23a"
+line = ["Ping. Ping. She's awake, and she knows every door there is.", "Ping. Ping. Ela acordou, e conhece todas as portas que existem.", "Ping. Ping. Despertó, y conoce todas las puertas que existen."]
+move = { do = "nova", name = "New Genesis Reboot", pose = 3000 }
+
+[extra]
+do = "counter"
+name = "Firewall Stiff-Arm"
+stance = 0
+pose = 1000
+
+[lines]
+intro = [
+  ["I scanned you twice. The second time was for laughs.", "Escaneei você duas vezes. A segunda foi só para rir.", "Te escaneé dos veces. La segunda fue para reírme."],
+  ["Fourth quarter, crowd's loud, and my arm is a cannon. Literally.", "Último quarto, torcida gritando, e meu braço é um canhão. Mesmo.", "Último cuarto, gradas rugiendo, y mi brazo es un cañón. Literal."],
+]
+taunt = [
+  ["I've had pop-up ads tougher than you.", "Já fechei propaganda mais resistente que você.", "He cerrado anuncios más resistentes que tú."],
+  ["Half of me is metal. The stubborn half is the other one.", "Metade de mim é metal. A metade teimosa é a outra.", "La mitad de mí es metal. La mitad terca es la otra."],
+]
+win = [
+  ["Replay's already online. I gave you a flattering filter.", "O replay já está no ar. Pus um filtro para te ajudar.", "La repetición ya está en línea. Te puse un filtro amable."],
+  ["Dad never came to my games. Hope this one's streaming.", "Meu pai nunca ia aos meus jogos. Tomara que veja este.", "Mi papá nunca iba a mis partidos. Ojalá esté viendo este."],
+]
+low = [["Red lights everywhere. Funny, the heart's still the good part.", "Tudo piscando em vermelho. Engraçado, o coração segue inteiro.", "Todo parpadea en rojo. Qué curioso, el corazón sigue entero."]]

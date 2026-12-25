@@ -1,0 +1,79 @@
+# Lobo from zero: slow, heavy, and happy to be hit if that lets him hit back.
+name = "Lobo"
+series = "DC Comics"
+nation = "cosmos"
+origin = ["Czarnia", "Czarnia", "Czarnia"]
+team = "none"
+style = "bounty"
+align = "anti-hero"
+tags = ["power", "brawler", "grappler"]
+title = ["The Last Czarnian", "O Último Czarniano", "El Último Czarniano"]
+bio = [
+  "The last Czarnian, because he saw to that himself. Bounty hunter, biker, dolphin lover. He keeps his word to the letter; read the letter first.",
+  "O último czarniano, porque ele mesmo cuidou disso. Caçador de recompensas, motoqueiro, amigo dos golfinhos. Cumpre a palavra à risca; leia o contrato.",
+  "El último czarniano, porque él mismo se encargó. Cazarrecompensas, motero, amigo de los delfines. Cumple su palabra al pie de la letra; lee el contrato.",
+]
+element = "fire"
+weak = "ice"
+color = "#ff6a2a"
+accent = "#4a7aff"
+emblem = "wolf"
+form = "Red Lantern Rage"
+passive = "healing"
+height = 116
+ultimate = { do = "clones", name = "Czarnian Bike Gang", pose = "2500:1-4", body = 3505, n = 5, speed = 8 }
+stats = { life = 1140, attack = 110, defense = 104, walk = [3.1, 2.1], run = [6.4, 4.4], jump = [-7.9, -2.2, 0, 2.3], airJumps = 0, airDashes = 0, width = [19, 17] }
+specials = [
+  { do = "rush", name = "Bar Brawl", pose = [240, 260, 230], speed = 5.5 },
+  { do = "throw", name = "Closing Time", pose = 850, toss = 250 },
+  { do = "counter", name = "Didn't Feel a Thing", pose = "320:3-10", stance = 0 },
+  { do = "shot", name = "Parole Violation", pose = "1000:1-3", shape = "orb", size = 9, speed = 10 },
+  { do = "shot", name = "Curveball", pose = 2500, body = 2510, speed = 5, rise = 1.2, drop = 0.08 },
+  { do = "rush", name = "Hook and Reel", pose = ["1200:1-4", 310], speed = 6 },
+]
+supers = [
+  { do = "beam", name = "Dolphin-Safe Cannon", pose = 3300, size = 16, color = "#6a9aff" },
+  { do = "rush", name = "Main Man Special", pose = [210, 240, 230, 260, 455], speed = 6 },
+]
+throw = { name = "Headbutt Hello", pose = 850, toss = 310 }
+strings = [
+  { button = "x", poses = ["230@3", "320@7"], names = ["Knuckle Tax", "Double Bill"] },
+  { button = "a", poses = ["261@3"], names = ["Boot Print"] },
+]
+
+[stand]
+x = "210@2"
+y = "230@3"
+z = "250@7"
+a = "220@2"
+b = "240@3"
+c = "260@3"
+
+[crouch]
+x = "410@2"
+y = "430@3"
+z = "455@5"
+a = "420@2"
+b = "440@3"
+c = "460@3"
+
+[air]
+x = "610@2"
+y = "650@2"
+z = "650@3"
+a = "620@2"
+b = "640@2"
+c = "660@3"
+
+[names]
+stand_z = "Pavement Uppercut"
+stand_c = "Barstool Kick"
+crouch_z = "Bouncer's Goodbye"
+
+[scenes]
+intro = 191
+win = 181
+taunt = 195
+lose = 170
+draw = 170
+powerUp = 2000

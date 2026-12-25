@@ -5,7 +5,8 @@ import re
 import tomllib
 
 from effects import Effects
-from inputs import assign
+from inputs import assign, chord
+from kit import slug
 from moves import Moves
 from poses import Poses
 
@@ -13,6 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SPEEDS = ("velocity.walk.fwd.x", "velocity.walk.back.x", "velocity.run.fwd.x", "velocity.run.back.x", "velocity.run.back.y", "velocity.run.fwd.y",
           "velocity.jump.neu.x", "velocity.jump.y", "velocity.jump.back.x", "velocity.jump.fwd.x", "velocity.runjump.y", "velocity.runjump.fwd.x",
           "velocity.runjump.back.x", "velocity.airjump.y", "velocity.airjump.neu.x", "velocity.airjump.back.x", "velocity.airjump.fwd.x", "movement.yaccel")
+FORM_ATTACK, FORM_DEFENSE = 1.2, 1.12
 SPECIAL_KEYS = ("sp1", "sp2", "sp3", "sp3", "sp3")
 
 
@@ -79,17 +81,76 @@ def commands(text):
     return [m.group(1) for m in re.finditer(r"(?im)^\s*command\s*=\s*([^\r\n]+)", text)]
 
 
-def cancels(kit_moves):
-    """Original normals that connect cancel into the new moves."""
+def cancels(kit_moves, forms=None):
+    """Original normals and the signature combo cancel into the new moves."""
+    links = [m["id"] for m in kit_moves if m["id"].startswith("combo_")]
     out = ["[Statedef -1]\n"]
     for m in kit_moves:
+        if m["id"] in links:
+            continue
         cost = {"special": m.get("cost", 0), "super": m.get("cost", 3000 if m["id"].startswith("ult_") else 1000)}[m["kind"]]
+        gate = f"triggerall = Form >= {forms[m['id']]}\n" if forms and m["id"] in forms else ""
+        chain = "".join(f"trigger{n} = MoveContact && StateNo = @move({link})\n" for n, link in enumerate(links, 2))
         out.append(f"[State -1, {m['id']} cancel]\ntype = ChangeState\nvalue = @move({m['id']})\ntriggerall = !IsHelper && command = \"m_{m['id']}\"\n"
-                   f"triggerall = StateType != A && Power >= {cost}\ntrigger1 = MoveContact && StateNo = [200, 499]\n")
+                   f"triggerall = StateType != A && Power >= {cost}\n{gate}trigger1 = MoveContact && StateNo = [200, 499]\n{chain}")
     return "\n".join(out)
 
 
-def native_layer(spec, folder, base):
+def combo_poses(poses, spec):
+    """Light, medium and heavy: the quickest, the middle and the slowest original attack that shows the fighter hitting."""
+    if spec.get("combo"):
+        return spec["combo"]
+    found = []
+    for name in sorted((n for n in poses.anims if 200 <= int(n) < 480), key=int):
+        frames = poses.pictured(name)
+        if not frames or not any(f.get("clsn1") for f in frames):
+            continue
+        first, last = poses.active(frames)
+        found.append((sum(f["t"] for f in frames[:first]) + len(frames), name))
+    standing = [f for f in found if int(f[1]) < 400]
+    found = sorted(standing if len(standing) >= 3 else found)
+    if len(found) < 2:
+        return []
+    return [found[0][1], found[len(found) // 2][1], found[-1][1]]
+
+
+def signature_combo(kit, poses, spec, original):
+    """Three blows on the same two buttons, each one only after the last has landed."""
+    names, button = combo_poses(poses, spec), chord(original)
+    if not names or not button:
+        print(f"{spec['name']}: no combo, {'the author shows no body hitting' if button else 'every pair of buttons is taken'}")
+        return []
+    out = []
+    for n, pose in enumerate(names, 1):
+        link = kit.build({"do": "link", "name": f"{spec['name']} Combo {n}", "pose": pose, "step": n, "of": len(names)}, "link")
+        link.update(id=f"combo_{n}", input=button)
+        if n > 1:
+            link["rekka"] = {"after": [f"combo_{n - 1}"], "window": [2, 60], "contact": True}
+        out.append(link)
+    return out
+
+
+def awakened_forms(kit, story, original, typed):
+    """The transformations of the story, each one with a move of its own; also says from which form each move works."""
+    built = [(f, kit.build(f["move"], "super" if n == len(story["forms"]) else "special")) for n, f in enumerate(story["forms"], 1)]
+    supers = [m["id"] for _, m in built if m["kind"] == "super"]
+    inputs = assign([m["id"] for _, m in built if m["kind"] != "super"], supers, [], [*original, *typed])
+    forms, since = [], {}
+    for n, (f, m) in enumerate(built, 1):
+        m["input"] = inputs[m["id"]]
+        since[m["id"]] = n
+        forms.append({"id": slug(f["name"]), "name": f["name"], "cost": 1500 if n == 3 else 1000, "attack": FORM_ATTACK, "defense": FORM_DEFENSE,
+                      "awakening": {"element": LEXICON["aura"].get(f["element"], f["element"]), "emblem": f["emblem"], "color": f["color"], "accent": f["accent"]}, "moves": [m]})
+    return forms, since, [m for _, m in built]
+
+
+def speech(story):
+    lines = story["lines"]
+    out = {key: [three(line) for line in lines[mine]] for key, mine in (("intro", "intro"), ("taunt", "taunt"), ("win", "win"), ("lowLife", "low"))}
+    return {**out, "transform": [three(f["line"]) for f in story["forms"]]}
+
+
+def native_layer(spec, folder, base, story=None, rivalries=None):
     mugen = base["mugen"]
     with open(os.path.join(folder, "sprites", "meta.json")) as fh:
         meta = json.load(fh)
@@ -108,9 +169,16 @@ def native_layer(spec, folder, base):
         m["input"] = wanted[m["id"]] or typed[m["id"]]
         if n:
             m["simple"] = "super" if n == 1 else SPECIAL_KEYS[n - 2]
-    if len(built) > 5:
-        for m in built[5:]:
-            m.pop("simple")
+    for m in built[5:]:
+        m.pop("simple")
+    original = commands(mugen["cmd"]["text"])
+    forms, since, unlocked = [], {}, []
+    if story:
+        extra = kit.build(story["extra"], "special")
+        extra["input"] = assign([extra["id"]], [], [], [*original, *(m["input"] for m in built)])[extra["id"]]
+        built.append(extra)
+        forms, since, unlocked = awakened_forms(kit, story, original, [m["input"] for m in built])
+        built += signature_combo(kit, poses, spec, original)
     numbers = {k: v for k, v in paced(found, spec["scale"]).items()} if spec["scale"] != 1 else {}
     if spec.get("attack"):
         numbers["data.attack"] = round(100 * power)
@@ -118,10 +186,12 @@ def native_layer(spec, folder, base):
     if life:
         numbers["data.life"] = life
     minus2 = "\n".join([*kit.script, *([spec["script"]] if "script" in spec else [])])
-    cns = [cancels(built)] + (["[Statedef -2]\n\n" + minus2] if minus2 else [])
+    cns = [cancels([*built, *unlocked], since)] + (["[Statedef -2]\n\n" + minus2] if minus2 else [])
+    quotes = [story["lines"][k][0][0] for k in ("intro", "taunt", "win")] if story else spec["quotes"]
     return {"name": spec["name"], "series": spec["series"], "color": spec["color"], "description": spec["bio"][0],
-            "author": f"{spec['credit']} (M.U.G.E.N); UMF conversion", "intro": spec["quotes"][0], "taunt": spec["quotes"][1], "winQuote": spec["quotes"][2],
-            "profile": profile(spec), **({"element": spec["element"]} if spec["element"] in LEXICON["hud_elements"] else {}),
+            "author": f"{spec['credit']} (M.U.G.E.N); UMF conversion", "intro": quotes[0], "taunt": quotes[1], "winQuote": quotes[2],
+            "profile": {**profile(spec), **({"motive": three(story["motive"])} if story else {})}, **({"element": spec["element"]} if spec["element"] in LEXICON["hud_elements"] else {}),
             "form": spec["form"], "awakening": {"element": LEXICON["aura"].get(spec["element"], spec["element"]), "emblem": spec["emblem"], "color": spec["color"], "accent": spec["accent"]},
             "passives": LEXICON["passive"][spec["passive"]], **({"mugenScale": spec["scale"]} if spec["scale"] != 1 else {}),
-            **({"mugenConstants": numbers} if numbers else {}), "mugenAnims": poses.made, "anims": fx.anims, "moves": built, "scripts": {"cns": cns}}
+            **({"mugenConstants": numbers} if numbers else {}), "mugenAnims": poses.made, "anims": fx.anims, "moves": built, "scripts": {"cns": cns},
+            **({"abilities": {"forms": forms}, "speech": speech(story)} if story else {}), **({"rivals": rivalries} if rivalries else {})}

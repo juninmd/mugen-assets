@@ -1,0 +1,31 @@
+motive = ["He heard that warriors of every world would share one arena and packed sake, certain that a big enough table could end any war.", "Soube que guerreiros de todos os mundos dividiriam uma arena e levou saquê, certo de que uma mesa bem grande acaba com qualquer guerra.", "Supo que guerreros de todos los mundos compartirían una arena y llevó sake, seguro de que una mesa bien grande acaba con cualquier guerra."]
+
+[[forms]]
+name = "Wood Golem"
+element = "earth"
+emblem = "helm"
+color = "#b8864a"
+accent = "#8ad05a"
+line = ["Up you get, old friend. Mind the houses.", "De pé, velho amigo. Cuidado com as casas.", "Arriba, viejo amigo. Cuidado con las casas."]
+move = { do = "throw", name = "Golem Bear Hug", pose = 400, toss = 410 }
+
+[[forms]]
+name = "Sage Mode"
+element = "light"
+emblem = "lotus"
+color = "#c8f07a"
+accent = "#ff6a4a"
+line = ["The whole forest just took a breath with me.", "A floresta inteira acabou de respirar comigo.", "El bosque entero acaba de respirar conmigo."]
+move = { do = "rain", name = "Falling Palms", pose = 1400, n = 9, size = 24, color = "#d8a86a" }
+
+[extra]
+do = "counter"
+name = "Patient Oak Gate"
+stance = 0
+pose = 410
+
+[lines]
+intro = [["Before we start: are you hungry? No? Fine, we fight first.", "Antes de começar: está com fome? Não? Então a luta vem primeiro.", "Antes de empezar: ¿tienes hambre? ¿No? Bien, primero la pelea."], ["What a grip! You must be someone's favorite student.", "Que aperto de mão! Você deve ser o xodó de algum mestre.", "¡Qué apretón de manos! Seguro eres el favorito de algún maestro."]]
+taunt = [["You called my haircut old? That... that really hurt.", "Chamou meu cabelo de antiquado? Isso... isso doeu mesmo.", "¿Dijiste que mi pelo es anticuado? Eso... eso sí dolió."], ["Shout all you like. Trees are excellent listeners.", "Pode gritar à vontade. Árvore é ótima ouvinte.", "Grita cuanto quieras. Los árboles saben escuchar."]]
+win = [["You will wake up in the shade. I grew it just for you.", "Você vai acordar na sombra. Plantei só para você.", "Despertarás a la sombra. La hice crecer solo para ti."], ["Good fight! Now, the sake. The loser picks the song.", "Que luta boa! Agora, o saquê. Quem perdeu escolhe a música.", "¡Gran pelea! Ahora, el sake. Quien perdió elige la canción."]]
+low = [["Cut a branch and the root only holds on tighter.", "Corte um galho e a raiz só se agarra mais forte.", "Corta una rama y la raíz solo se aferra más."]]

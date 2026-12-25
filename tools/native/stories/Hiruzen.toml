@@ -1,0 +1,31 @@
+motive = ["The old Hokage came to see which dangers his students' students will inherit, and to put out as many as his back still allows.", "O velho Hokage veio ver que perigos os alunos de seus alunos vão herdar, e apagar quantos suas costas ainda permitirem.", "El viejo Hokage vino a ver qué peligros heredarán los alumnos de sus alumnos, y a apagar cuantos le permita su espalda."]
+
+[[forms]]
+name = "Monkey King Enma"
+element = "earth"
+emblem = "ape"
+color = "#c8a06a"
+accent = "#ff8a2a"
+line = ["Enma, stop grumbling and lend me your bones.", "Enma, pare de resmungar e me empreste seus ossos.", "Enma, deja de gruñir y préstame tus huesos."]
+move = { do = "rise", name = "Pole to the Moon", pose = 320, speed = 9 }
+
+[[forms]]
+name = "Reaper's Bargain"
+element = "dark"
+emblem = "oni"
+color = "#8a7ae0"
+accent = "#ff4a3a"
+line = ["I am old enough to know the price, and to pay it smiling.", "Já tenho idade para saber o preço, e pagar sorrindo.", "Tengo edad para saber el precio, y pagarlo sonriendo."]
+move = { do = "throw", name = "Hand Through the Soul", pose = 310, toss = 320, drain = 45 }
+
+[extra]
+do = "counter"
+name = "Pop Quiz"
+stance = 0
+pose = 210
+
+[lines]
+intro = [["Let me put out my pipe. This will take one lesson.", "Deixe eu apagar o cachimbo. Isso leva só uma aula.", "Déjame apagar la pipa. Esto lleva una sola lección."], ["I have buried friends and enemies. Sit down before I choose.", "Já enterrei amigos e inimigos. Sente antes que eu escolha.", "He enterrado amigos y enemigos. Siéntate antes de que elija."]]
+taunt = [["Your third hand sign was sloppy. Do it again.", "Seu terceiro selo saiu torto. Faça de novo.", "Tu tercer sello salió torcido. Hazlo otra vez."], ["Old? I prefer the word undefeated by time.", "Velho? Prefiro dizer que o tempo ainda não me venceu.", "¿Viejo? Prefiero decir que el tiempo aún no me vence."]]
+win = [["Class is over. Your homework is to forgive someone.", "Fim da aula. O dever de casa é perdoar alguém.", "Fin de la clase. De tarea, perdona a alguien."], ["My knees will complain tomorrow, but not today.", "Meus joelhos vão reclamar amanhã, mas hoje não.", "Mis rodillas se quejarán mañana, pero hoy no."]]
+low = [["An old tree falls slowly, and it feeds the seedlings.", "Árvore velha cai devagar, e alimenta as mudas.", "El árbol viejo cae despacio, y alimenta los brotes."]]

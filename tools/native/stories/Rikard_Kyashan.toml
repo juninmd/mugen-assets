@@ -1,0 +1,41 @@
+motive = ["His father's androids marched through a rift to conquer worlds that never asked for that war. He follows them, with a robot dog at his side.", "Os androides do pai atravessaram uma fenda para conquistar mundos que nunca pediram essa guerra. Ele os segue, com um cão robô ao lado.", "Los androides de su padre cruzaron una grieta para conquistar mundos que no pidieron esa guerra. Él los sigue, con un perro robot al lado."]
+
+[[forms]]
+name = "Solar Charge"
+element = "light"
+emblem = "reactor"
+color = "#fff0a0"
+accent = "#ff9a4a"
+line = ["Every dawn returns a little of what I gave away.", "Cada amanhecer me devolve um pouco do que entreguei.", "Cada amanecer me devuelve un poco de lo que entregué."]
+move = { do = "power", name = "Daybreak Cells", pose = 1000 }
+
+[[forms]]
+name = "Flender's Bond"
+element = "fire"
+emblem = "wolf"
+color = "#ff6a2a"
+accent = "#ffffff"
+line = ["Flender, with me! One heart is enough for both!", "Flender, comigo! Um coração basta para nós dois!", "¡Flender, conmigo! ¡Un corazón basta para los dos!"]
+move = { do = "nova", name = "Overheated Core", pose = 1000 }
+
+[extra]
+do = "blink"
+name = "White Helmet Flash"
+pose = 1021
+
+[lines]
+intro = [
+  ["No heartbeat under here. But it still hurts, and I still came.", "Aqui não bate coração. Mas ainda dói, e ainda assim eu vim.", "Aquí no late nada. Pero aún duele, y aun así vine."],
+  ["Mother is watching through a swan's eyes. I won't fail.", "Minha mãe me vê pelos olhos de um cisne. Não vou falhar.", "Mi madre me mira con los ojos de un cisne. No fallaré."],
+]
+taunt = [
+  ["I have broken a thousand steel soldiers. Which one are you?", "Já quebrei mil soldados de aço. Qual deles é você?", "He roto mil soldados de acero. ¿Cuál de ellos eres tú?"],
+  ["You were given a human life, and this is what you do with it?", "Você tem uma vida humana e faz isto com ela?", "Tienes una vida humana, ¿y esto haces con ella?"],
+]
+win = [
+  ["Go home and hug someone. I would, if I could feel it.", "Vá para casa e abrace alguém. Eu abraçaria, se sentisse.", "Ve a casa y abraza a alguien. Yo lo haría, si pudiera sentirlo."],
+  ["One more town will see the morning. That is my wage.", "Mais uma cidade verá a manhã. É esse o meu salário.", "Un pueblo más verá la mañana. Ese es mi salario."],
+]
+low = [
+  ["The sun is setting... just a few more minutes, body.", "O sol está caindo... só mais uns minutos, meu corpo.", "El sol se pone... solo unos minutos más, cuerpo mío."],
+]

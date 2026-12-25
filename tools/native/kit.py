@@ -9,6 +9,7 @@ CHARGE, CAST, CAST_EX, IMPACT, SWING, SWING_B, STRIKE, RISE, DASH, BURST, SUPER_
 GRAVITY = 0.44
 HIT_ELEMENTS = {"fire", "ice", "lightning", "water", "earth", "wind"}
 TIERS = {
+    "link": {"damage": 26, "size": 1.0, "hits": 1.0, "hold": 0},
     "special": {"damage": 74, "size": 1.0, "hits": 1.0, "hold": 0},
     "super": {"damage": 220, "size": 1.5, "hits": 2.0, "hold": 24},
     "ult": {"damage": 270, "size": 2.1, "hits": 2.6, "hold": 34},
@@ -40,11 +41,11 @@ class Kit:
 
     def build(self, spec, tier):
         spec = dict(spec)
-        self.tier, self.rank = tier, TIERS[tier]
+        self.tier, self.rank = ("special" if tier == "link" else tier), TIERS[tier]
         self.tint = {k: spec[k] for k in ("element", "color") if k in spec}
         self.total = spec.get("damage", self.rank["damage"])
         ident = ("ult_" if tier == "ult" else "") + slug(spec["name"])
-        self.move = {"id": ident, "name": spec["name"], "input": "", "kind": "special" if tier == "special" else "super"}
+        self.move = {"id": ident, "name": spec["name"], "input": "", "kind": "special" if self.tier == "special" else "super"}
         self.vfx, self.sounds, self.ref = [], [], ident
         getattr(self, "do_" + spec["do"])(spec)
         self.finish(spec)

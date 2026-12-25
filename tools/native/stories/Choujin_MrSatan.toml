@@ -1,0 +1,31 @@
+motive = ["He told a reporter he would beat every universe before lunch. The broadcast was live, so now he has to show up.", "Ele disse a um repórter que venceria todos os universos antes do almoço. Era ao vivo, então agora tem que aparecer.", "Le dijo a un reportero que vencería a todos los universos antes del almuerzo. Era en vivo, así que ahora tiene que presentarse."]
+
+[[forms]]
+name = "Fired-Up Showman"
+element = "fire"
+emblem = "star"
+color = "#ff9a2a"
+accent = "#ffffff"
+line = ["Camera two, get my good side! That's both of them!", "Câmera dois, pega meu lado bom! São os dois!", "¡Cámara dos, toma mi lado bueno! ¡Son los dos!"]
+move = { do = "throw", name = "Prime Time Suplex", pose = 200, toss = 2100 }
+
+[[forms]]
+name = "World Champion"
+element = "light"
+emblem = "crown"
+color = "#ffd23a"
+accent = "#ff9a2a"
+line = ["My knees shake, but a kid in row three is watching me.", "Meus joelhos tremem, mas tem uma criança na terceira fila me vendo.", "Me tiemblan las rodillas, pero un niño de la tercera fila me mira."]
+move = { do = "nova", name = "Roar of the Stadium", pose = 701 }
+
+[extra]
+do = "counter"
+name = "Accidental Genius"
+stance = 0
+pose = 2100
+
+[lines]
+intro = [["Autographs after the fight! If I'm, uh, available!", "Autógrafos depois da luta! Se eu estiver, hã, disponível!", "¡Autógrafos después de la pelea! Si estoy, eh, disponible."], ["No wires, no lasers, no flying! Can we agree on that?", "Sem fios, sem laser, sem voar! Podemos combinar isso?", "¡Sin cables, sin láser, sin volar! ¿Estamos de acuerdo?"]]
+taunt = [["Glowing hair? Pfft! I know the salon that does that!", "Cabelo que brilha? Ha! Conheço o salão que faz isso!", "¿Pelo que brilla? ¡Ja! ¡Conozco la peluquería que lo hace!"], ["I let you hit me! It's called building suspense!", "Eu deixei você me acertar! Chama-se criar suspense!", "¡Dejé que me pegaras! ¡Se llama crear suspenso!"]]
+win = [["I won? I mean... of course I won! Roll the credits!", "Eu ganhei? Quer dizer... claro que ganhei! Sobe os créditos!", "¿Gané? Digo... ¡claro que gané! ¡Pasen los créditos!"], ["Videl, sweetie, tell me somebody recorded that!", "Videl, filhinha, me diz que alguém gravou isso!", "¡Videl, hijita, dime que alguien grabó eso!"]]
+low = [["Cramp! Cramp! Champions get cramps too, folks!", "Cãibra! Cãibra! Campeão também tem cãibra, pessoal!", "¡Calambre! ¡A los campeones también les dan calambres!"]]

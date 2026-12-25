@@ -34,8 +34,12 @@ python -m http.server 8000 -d _site
 - `umf/` - UMF 2 fighters: `<Nome>.zip`; the `<Nome>/` source folder is optional (legacy packs keep it)
 - `previews/<chars|stages|umf>/` - one PNG per zip, same name
 - `tools/` - packer, preview generator, `.sff`/`.def` readers, checker, catalog generator and tests
+<<<<<<< HEAD
 - `tools/native/` - turns a `chars/` fighter into a native one: `specs/<Nome>.toml` (story, size, strength, new moves), `moves.py` (move templates), `lexicon.toml` (words in English, Portuguese and Spanish)
 - `tools/kits3d/` - source kits of the 3D fighters built on ready-made clips (Alvor, Véspera, Caburé); `tools/roster3d/kit.py` in ultimate-mugen turns one into the UMF file and `model.json`
+=======
+- `tools/native/` - turns a `chars/` fighter into a native one: `specs/<Nome>.toml` (story, size, strength, new moves), `moves.py` (move templates), `lexicon.toml` (words in English, Portuguese and Spanish); `remake.py` + `remakes/<Nome>.toml` build a fighter from its drawings alone
+>>>>>>> origin/main
 - `tools/packs.json` - pack of origin for every zip (names or fnmatch patterns); credits come from here
 - `catalog.json` - generated: one record per zip (author, pack, size, sha256, music, UMF parity)
 - `site/` - static gallery deployed to GitHub Pages by `pages.yml` from `catalog.json` and `previews/`
@@ -63,7 +67,8 @@ python -m http.server 8000 -d _site
 - If `umf/<Nome>/` exists, `umf/<Nome>.zip` is generated from it: edit the folder, then run `pack_umf.py`; do not edit the zip by hand.
 - `umf/<Nome>_UMF.zip` of a fighter that has a `tools/native/specs/<Nome>.toml` is generated: edit the spec and run `tools/native/build.py`, never the zip. `MUGEN2UMF` is the `mugen2umf` binary of ultimate-mugen (`cargo build --release -p mugen2umf`).
 - A native version never replaces the original: `chars/<Nome>.zip` stays untouched, and the pack carries the author's own texts in `author/` (without e-mail addresses), the credit in the JSON and the comparison with the original in `parity.md`.
-- Every new character in `chars/` needs a spec or an entry in `NOT_CONVERTED`, or `test_native_specs.py` fails.
+- Every new character in `chars/` needs a file in `specs/` (converted) or in `remakes/` (made from zero with its drawings), or `test_native_specs.py` fails.
+- Fighters in `remakes/` are never published in `umf/`: their artists ask for permission first. `remake.py` refuses to write inside the repository.
 - Do not commit `__pycache__/` (already in `.gitignore`).
 - The zips add up to more than 2 GB. Use the light clone above unless the task needs them.
 - The gallery (`site/index.html`) is one file with no build step or dependency; keep it that way.

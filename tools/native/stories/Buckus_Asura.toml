@@ -1,0 +1,42 @@
+motive = ["He came to find a foe strong enough to take a full punch, so that his anger can finally end without hurting anyone who does not deserve it.", "Veio achar alguém que aguente um soco inteiro, para que sua ira enfim se gaste sem ferir quem não merece.", "Vino a buscar a alguien que aguante un puñetazo entero, para que su ira por fin se agote sin herir a quien no lo merece."]
+
+[[forms]]
+name = "Six Arms"
+element = "fire"
+emblem = "ki_blaze"
+color = "#ff8a2a"
+accent = "#ffe08a"
+line = ["Two arms were never enough to hold all of this!", "Dois braços nunca bastaram para segurar tudo isto!", "¡Dos brazos nunca bastaron para sujetar todo esto!"]
+move = { do = "throw", name = "Six-Hand Grip", pose = 230, toss = 1150 }
+
+[[forms]]
+name = "Wrath"
+element = "fire"
+emblem = "oni"
+color = "#ff2a1a"
+accent = "#ffb03a"
+line = ["I counted to ten. Then I lost the number!", "Contei até dez. Aí perdi a conta!", "Conté hasta diez. ¡Y perdí la cuenta!"]
+move = { do = "pillar", name = "Field of Cinders", pose = 1000 }
+
+[extra]
+do = "counter"
+name = "Swallowed Anger"
+pose = 230
+stance = 0
+
+[lines]
+intro = [
+  ["The dojo floor still has my footprints burned into it.", "O chão do dojo ainda tem as minhas pegadas queimadas.", "El suelo del dojo aún tiene mis huellas quemadas."],
+  ["Stand still. I am trying to aim this thing.", "Fique parado. Estou tentando mirar esta coisa.", "Quédate quieto. Estoy intentando apuntar esto."],
+]
+taunt = [
+  ["You poke the furnace and complain about the heat?", "Você cutuca a fornalha e reclama do calor?", "¿Hurgas en el horno y te quejas del calor?"],
+  ["I breathe in, I breathe out. You are still here. Pity.", "Inspiro, expiro. Você continua aqui. Que pena.", "Inhalo, exhalo. Sigues aquí. Qué lástima."],
+]
+win = [
+  ["I stopped in time. My master would not believe it.", "Parei a tempo. Meu mestre não ia acreditar.", "Paré a tiempo. Mi maestro no lo creería."],
+  ["Look, my hands are only smoking. That is progress.", "Olha, minhas mãos só estão soltando fumaça. É um avanço.", "Mira, mis manos solo echan humo. Eso es un avance."],
+]
+low = [
+  ["Pain is just more firewood...", "Dor é só mais lenha...", "El dolor es solo más leña..."],
+]

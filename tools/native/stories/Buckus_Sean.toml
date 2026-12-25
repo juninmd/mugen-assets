@@ -1,0 +1,42 @@
+motive = ["Ken said he was not ready for a tournament between worlds. Sean heard 'tournament between worlds' and was already on the bus.", "Ken disse que ele não estava pronto para um torneio entre mundos. Sean só ouviu 'torneio entre mundos' e já estava no ônibus.", "Ken dijo que no estaba listo para un torneo entre mundos. Sean solo oyó 'torneo entre mundos' y ya iba en el autobús."]
+
+[[forms]]
+name = "Ken's Student"
+element = "fire"
+emblem = "pinwheel"
+color = "#ffd84a"
+accent = "#ff5a2a"
+line = ["Okay, just like Master Ken showed me... minus the hair!", "Beleza, igual o mestre Ken mostrou... menos o cabelo!", "Vale, como me enseñó el maestro Ken... ¡menos el pelo!"]
+move = { do = "blink", name = "Crossover Dribble", pose = 1200 }
+
+[[forms]]
+name = "Own Style"
+element = "light"
+emblem = "star"
+color = "#fff08a"
+accent = "#4ac06a"
+line = ["Nobody taught me this one. It's mine!", "Esta ninguém me ensinou. É minha!", "Esta no me la enseñó nadie. ¡Es mía!"]
+move = { do = "rain", name = "Buzzer Beater", pose = 3000, size = 18 }
+
+[extra]
+do = "counter"
+name = "Lucky Guard"
+pose = 1100
+stance = 0
+
+[lines]
+intro = [
+  ["I'm on a losing streak, so statistically it's my turn!", "Perdi todas as últimas, então pela estatística é a minha vez!", "Llevo una mala racha, ¡así que por estadística me toca!"],
+  ["My sister's watching on TV, so please fall nicely!", "Minha irmã está vendo na TV, então cai bonito, por favor!", "Mi hermana me ve por la tele, ¡así que cae bonito, por favor!"],
+]
+taunt = [
+  ["I've been knocked down by legends. You're a warm-up!", "Já fui derrubado por lendas. Você é o aquecimento!", "Me han derribado leyendas. ¡Tú eres el calentamiento!"],
+  ["Is that your best shot? I roll out of bed harder than that!", "É só isso? Eu caio da cama com mais força!", "¿Eso es todo? ¡Me caigo de la cama con más fuerza!"],
+]
+win = [
+  ["Did somebody film that? Please, somebody filmed that, right?", "Alguém filmou? Por favor, alguém filmou, né?", "¿Alguien lo grabó? Por favor, alguien lo grabó, ¿verdad?"],
+  ["One hundred losses, one win. The best math of my life!", "Cem derrotas, uma vitória. A melhor conta da minha vida!", "Cien derrotas, una victoria. ¡La mejor cuenta de mi vida!"],
+]
+low = [
+  ["I'm great at this part! I get up every single time!", "Nesta parte eu sou bom! Eu levanto todas as vezes!", "¡En esta parte soy bueno! ¡Me levanto todas las veces!"],
+]

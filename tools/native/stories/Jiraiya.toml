@@ -1,0 +1,31 @@
+motive = ["Officially he is gathering intelligence on every world. Unofficially his next novel needs a tournament chapter, and maybe a new prophecy child.", "Oficialmente, colhe informações de todos os mundos. Na prática, o próximo romance precisa de um torneio, e talvez de outra criança da profecia.", "Oficialmente reúne información de cada mundo. En la práctica, su próxima novela necesita un torneo, y quizá otro niño de la profecía."]
+
+[[forms]]
+name = "Toad Summoner"
+element = "water"
+emblem = "seal"
+color = "#ff8a4a"
+accent = "#6ae08a"
+line = ["Blood, palm, floor, and a very large landlord!", "Sangue, palma, chão, e um sapo enorme cobrando aluguel!", "¡Sangre, palma, suelo, y un sapo enorme cobrando alquiler!"]
+move = { do = "rise", name = "Hopping Rasengan", pose = 1002, speed = 9, element = "wind", color = "#6ac8ff" }
+
+[[forms]]
+name = "Toad Sage"
+element = "wind"
+emblem = "star"
+color = "#ffb04a"
+accent = "#ff3a2a"
+line = ["Two elders on my shoulders and warts on my nose. Beautiful!", "Dois anciões nos ombros e verruga no nariz. Que beleza!", "Dos ancianos en los hombros y verrugas en la nariz. ¡Qué belleza!"]
+move = { do = "beam", name = "Elder Toad Duet", pose = 1100, element = "wind", color = "#ffe08a" }
+
+[extra]
+do = "counter"
+name = "Bristling Mane"
+stance = 0
+pose = 200
+
+[lines]
+intro = [["Hold that pose! Chapter seven needed a dramatic entrance.", "Segura essa pose! Faltava uma entrada triunfal no capítulo sete.", "¡No te muevas! Al capítulo siete le faltaba una gran entrada."], ["I was only doing research by the hot springs, I swear!", "Eu só estava fazendo pesquisa nas termas, juro!", "¡Solo investigaba junto a las termas, lo juro!"]]
+taunt = [["Bad reviews don't scare me. I have hundreds.", "Crítica ruim não me assusta. Já tenho centenas.", "Las malas reseñas no me asustan. Tengo cientos."], ["Rejected again? Ha! Let me teach you how to take it.", "Fora de novo? Ha! Deixa eu ensinar como se leva um.", "¿Otro rechazo? ¡Ja! Déjame enseñarte a encajarlo."]]
+win = [["You lose the match, but you get a page. Two if you smile.", "Você perdeu a luta, mas ganhou uma página. Duas, se sorrir.", "Perdiste la pelea, pero ganaste una página. Dos si sonríes."], ["A failure who keeps walking eventually wins one. Write that down.", "Fracassado que não para de andar um dia ganha. Anota aí.", "Un fracasado que sigue andando un día gana. Apúntalo."]]
+low = [["A good story hurts right before the last chapter.", "História boa dói bem antes do último capítulo.", "Una buena historia duele justo antes del último capítulo."]]

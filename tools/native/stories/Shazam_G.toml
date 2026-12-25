@@ -1,0 +1,40 @@
+motive = ["The Wizard said worlds were at stake. Billy also heard there would be snacks in the fighters' lounge.", "O Mago disse que mundos estavam em jogo. Billy também ouviu falar que tinha lanche na sala dos lutadores.", "El Mago dijo que había mundos en juego. Billy también oyó que habría bocadillos en la sala de luchadores."]
+
+[[forms]]
+name = "Courage of Achilles"
+element = "light"
+emblem = "helm"
+color = "#ffd23a"
+accent = "#ff4a3a"
+line = ["Bulletproof, check. Scared, also check. Going anyway!", "À prova de balas, sim. Com medo, também. Vou assim mesmo!", "A prueba de balas, sí. Con miedo, también. ¡Voy igual!"]
+move = { do = "throw", name = "Philly Freight Toss", pose = 230, toss = 250 }
+
+[[forms]]
+name = "Living Lightning"
+element = "lightning"
+emblem = "star"
+color = "#fff08a"
+accent = "#4a8aff"
+line = ["I'm not calling the lightning anymore. I'm answering it!", "Não chamo mais o raio. Agora sou eu que atendo!", "Ya no llamo al rayo. ¡Ahora soy yo quien contesta!"]
+move = { do = "beam", name = "Seven Magiclands Express", pose = 3500 }
+
+[extra]
+do = "counter"
+name = "Wisdom of Solomon"
+stance = 0
+pose = 210
+
+[lines]
+intro = [
+  ["Do I look thirty? Great. Nobody ask about my bedtime.", "Pareço ter trinta anos? Ótimo. Ninguém pergunte a hora de dormir.", "¿Parezco de treinta? Genial. Que nadie pregunte mi hora de dormir."],
+  ["Freddy's filming, so please fall over in a cool way.", "O Freddy está filmando, então vê se cai de um jeito maneiro.", "Freddy está grabando, así que cáete de forma genial, porfa."],
+]
+taunt = [
+  ["Solomon says 'patience'. I say 'your shoe's untied'!", "Salomão diz 'paciência'. Eu digo 'seu cadarço desamarrou'!", "Salomón dice 'paciencia'. ¡Yo digo 'tienes el zapato suelto'!"],
+  ["Six foster homes. You think YOU can make me run?", "Fugi de vários lares. Acha que é VOCÊ que me faz correr?", "Pasé por varios hogares. ¿Crees que TÚ me harás correr?"],
+]
+win = [
+  ["That was awesome! I mean, ahem. Justice has been served.", "Que demais! Digo, hã. A justiça foi feita, cidadão.", "¡Qué pasada! Digo, ejem. Se ha hecho justicia, ciudadano."],
+  ["Family dinner's at seven. I can still make it if I fly!", "O jantar da família é às sete. Voando, ainda dá tempo!", "La cena familiar es a las siete. ¡Volando todavía llego!"],
+]
+low = [["Okay, ow, grown-up bones hurt too. Good to know.", "Tá, ai, osso de adulto também dói. Bom saber.", "Vale, ay, los huesos de adulto también duelen. Bueno saberlo."]]

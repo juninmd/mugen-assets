@@ -1,5 +1,5 @@
 """Move templates: a line of a fighter's spec becomes a complete native move."""
-from kit import BURST, CHARGE, DASH, FINISHER, GRAVITY, RISE, Kit
+from kit import BURST, CHARGE, DASH, FINISHER, GRAVITY, RISE, SWING, Kit
 from poses import ticks
 
 CEILING = 230  # a projectile born higher than 240 is removed on the spot
@@ -104,6 +104,17 @@ class Moves(Kit):
         self.sound(1, DASH)
         self.blows(frames, hits)
 
+    def do_link(self, spec):
+        """One blow of the signature combo; only the last one sends the foe flying."""
+        before, hit, after = self.poses.strike(spec["pose"], wind=5 if spec["step"] == 1 else 4, hold=3, recover=16)
+        frames, at = before + hit + after, len(before) + 1
+        self.play(frames)
+        self.move["moves"] = [{"at": 1, "vel": self.speed(4.2 if spec["step"] == 1 else 3.4, 0)}, {"at": at + len(hit), "vel": [0, 0]}]
+        final = spec["step"] == spec["of"]
+        self.hit(at, self.total * (1.6 if final else 1), last=final, up=final)
+        self.show(at, "slash" if self.fx.blade else "hit", self.poses.tip(hit[0]), follow=True)
+        self.sound(1, SWING + spec["step"] % 2)
+
     def do_rise(self, spec):
         before, hit, after = self.poses.strike(spec["pose"], wind=5, hold=5, recover=14)
         speed = spec.get("speed", 8.5)
@@ -122,6 +133,7 @@ class Moves(Kit):
     def do_blink(self, spec):
         """Vanishes and strikes from the other side."""
         before, hit, after = self.poses.strike(spec["pose"], wind=8, recover=14)
+        hit = [dict(f, t=max(4, f["t"])) for f in hit]
         stand = dict(self.poses.bare(self.poses.frames(spec.get("stance", 0))[0]), t=6)
         frames = [stand] + (before or [stand]) + hit + after
         at = len(frames) - len(hit) - len(after) + 1
@@ -136,12 +148,15 @@ class Moves(Kit):
     def do_counter(self, spec):
         stance = [dict(self.poses.bare(f), t=11) for f in self.poses.frames(spec["stance"])[:2]]
         before, hit, after = self.poses.strike(spec["pose"], wind=5, recover=18)
+        hit = [dict(f, t=max(4, f["t"])) for f in hit]
         frames = stance + before + hit + after
         self.play(frames)
         self.move["parry"] = {"window": [1, len(stance)], "spark": 40}
         self.show(1, "ring", [0, round(-0.5 * self.poses.height)], follow=True)
         self.sound(1, CHARGE)
-        self.blows(frames, [len(stance) + len(before) + 1])
+        at = len(stance) + len(before) + 1
+        self.move["moves"] = [{"at": len(stance) + 1, "vel": self.speed(spec.get("speed", 5.5), 0)}, {"at": at + len(hit), "vel": [0, 0]}]
+        self.blows(frames, [at])
 
     def do_throw(self, spec):
         before, grab, _ = self.poses.strike(spec["pose"], wind=6, hold=5)

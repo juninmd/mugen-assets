@@ -1,0 +1,31 @@
+motive = ["The prize purse would cover the hospital's new wing and most of her gambling debts, and she has told Shizune only about the hospital.", "O prêmio paga a ala nova do hospital e quase todas as dívidas de jogo, e para Shizune ela só contou a parte do hospital.", "El premio pagaría el ala nueva del hospital y casi todas sus deudas de juego, y a Shizune solo le contó lo del hospital."]
+
+[[forms]]
+name = "Gambler's Fury"
+element = "earth"
+emblem = "crown"
+color = "#ff9a4a"
+accent = "#ffd86a"
+line = ["Bad cards, bad sake, bad mood. Guess who pays.", "Carta ruim, saquê ruim, humor pior. Adivinha quem paga.", "Malas cartas, mal sake, peor humor. Adivina quién paga."]
+move = { do = "throw", name = "Double or Nothing", pose = 210, toss = 310, speed = 6 }
+
+[[forms]]
+name = "Strength of a Hundred"
+element = "light"
+emblem = "seal"
+color = "#c8a0ff"
+accent = "#6ae08a"
+line = ["Three years of savings on my forehead. I'm spending it all.", "Três anos de poupança na testa. Vou gastar tudo hoje.", "Tres años de ahorros en la frente. Hoy lo gasto todo."]
+move = { do = "nova", name = "Jackpot Shockwave", pose = 1400, size = 62, color = "#e0c8ff" }
+
+[extra]
+do = "rise"
+name = "Skylight Uppercut"
+pose = 1100
+speed = 9
+
+[lines]
+intro = [["Any heart conditions? Good. Any bones you're fond of?", "Problema de coração? Ótimo. Algum osso de estimação?", "¿Problemas del corazón? Bien. ¿Algún hueso al que le tengas cariño?"], ["I bet on myself today. Please don't tell me that's bad luck.", "Hoje apostei em mim mesma. Não me diga que dá azar.", "Hoy aposté por mí misma. No me digas que trae mala suerte."]]
+taunt = [["Guess my age and I'll guess how many ribs you keep.", "Chute minha idade e eu chuto quantas costelas sobram.", "Adivina mi edad y yo adivino cuántas costillas te quedan."], ["I flick foreheads harder than you punch.", "Meu peteleco na testa dói mais que o seu soco.", "Mi toque en la frente duele más que tu puñetazo."]]
+win = [["I won? I actually won? Something terrible must be coming.", "Eu ganhei? Ganhei mesmo? Vem desgraça por aí.", "¿Gané? ¿De verdad gané? Algo terrible se acerca."], ["Two weeks of rest, no salt. The bill goes to your village.", "Duas semanas de repouso, sem sal. A conta vai para sua vila.", "Dos semanas de reposo, sin sal. La cuenta va a tu aldea."]]
+low = [["I've lost a brother and a love. I don't fold for a bruise.", "Perdi um irmão e um amor. Não largo a mesa por um roxo.", "Perdí a un hermano y a un amor. No me retiro por un moretón."]]

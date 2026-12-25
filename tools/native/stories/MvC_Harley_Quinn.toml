@@ -1,0 +1,40 @@
+motive = ["The prize money covers a new roof on Coney Island and a lifetime of steak for two very spoiled hyenas.", "O prêmio paga um telhado novo em Coney Island e bife para a vida toda de duas hienas muito mimadas.", "El premio paga un techo nuevo en Coney Island y carne de por vida para dos hienas muy mimadas."]
+
+[[forms]]
+name = "Doctor Quinzel Is In"
+element = "light"
+emblem = "hourglass"
+color = "#e8f0ff"
+accent = "#ff5aa0"
+line = ["Lie down, sweetie. The first session is gonna hurt.", "Deita aí, querido. A primeira sessão vai doer um pouquinho.", "Recuéstate, cielo. La primera sesión va a doler un poquito."]
+move = { do = "counter", name = "Reverse Psychology", stance = 0, pose = 200 }
+
+[[forms]]
+name = "Queen of Coney Island"
+element = "fire"
+emblem = "crown"
+color = "#ff5aa0"
+accent = "#3a3aff"
+line = ["Crown's from the prize booth. The attitude's all mine!", "A coroa é da barraca de prêmios. A atitude é toda minha!", "La corona es de la feria. ¡La actitud es toda mía!"]
+move = { do = "clones", name = "Hyena Rush Hour", pose = 1000, body = 1805, speed = 6 }
+
+[extra]
+do = "rise"
+name = "Somersault Smackeroo"
+pose = 1400
+speed = 9
+
+[lines]
+intro = [
+  ["I brought a mallet, a PhD and half a hot dog. Pick one!", "Trouxe marreta, doutorado e meio cachorro-quente. Escolhe um!", "Traje un mazo, un doctorado y medio perrito caliente. ¡Elige uno!"],
+  ["Bud, Lou, sit! Mama's gotta work. No eating the referee.", "Bud, Lou, senta! Mamãe vai trabalhar. Nada de comer o juiz.", "¡Bud, Lou, sentados! Mamá trabaja. No se comen al árbitro."],
+]
+taunt = [
+  ["Mmm, classic avoidance. I'm writing that on my mallet.", "Hum, fuga clássica. Vou anotar isso na marreta.", "Mmm, evasión de manual. Lo anoto en el mazo."],
+  ["I got better ex-boyfriends than you. And mine was HIM!", "Já tive ex melhor que você. E o meu era AQUELE lá!", "He tenido mejores ex que tú. ¡Y el mío era ESE!"],
+]
+win = [
+  ["Diagnosis: flat. Treatment: more flat. That'll be ninety bucks!", "Diagnóstico: achatado. Tratamento: repouso. Noventa pratas!", "Diagnóstico: aplastado. Tratamiento: reposo. ¡Noventa pavos!"],
+  ["I won and nobody told me I was doing it wrong. Feels nice.", "Ganhei e ninguém disse que fiz errado. Que sensação boa.", "Gané y nadie me dijo que lo hacía mal. Qué bien se siente."],
+]
+low = [["Ow. Okay. Ow. This is what we doctors call 'rude'.", "Ai. Tá. Ai. Nós, médicos, chamamos isso de 'grosseria'.", "Ay. Vale. Ay. Los doctores llamamos a esto 'mala educación'."]]

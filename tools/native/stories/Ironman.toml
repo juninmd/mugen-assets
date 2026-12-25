@@ -1,0 +1,42 @@
+motive = ["Tony wanted one clean scan of the Convergence's power source. The only seat close enough was inside the ring.", "Tony queria só uma leitura da fonte de energia da Convergência. O único lugar perto o bastante era dentro do ringue.", "Tony quería un escaneo de la fuente de energía de la Convergencia. El único asiento cercano estaba en el ring."]
+
+[[forms]]
+name = "Extremis"
+element = "fire"
+emblem = "reactor"
+color = "#ff9a3a"
+accent = "#ffe08a"
+line = ["No more putting the suit on. Now I just think and it's there.", "Chega de vestir a armadura. Agora é só pensar e ela aparece.", "Se acabó ponerme la armadura. Ahora lo pienso y aparece."]
+move = { do = "counter", name = "Adaptive Plating", stance = 0, pose = 240 }
+
+[[forms]]
+name = "Hulkbuster Overload"
+element = "lightning"
+emblem = "helm"
+color = "#ff4a3a"
+accent = "#6ae0ff"
+line = ["Big suit, big reactor, very big insurance claim.", "Armadura grande, reator grande, prejuízo maior ainda.", "Armadura grande, reactor grande, y el seguro no cubre nada."]
+move = { do = "nova", name = "Orbital Drop Slam", pose = 1250, size = 66 }
+
+[extra]
+do = "rise"
+name = "Vertical Takeoff"
+pose = 240
+speed = 10
+
+[lines]
+intro = [
+  ["I built this one last night. You get to be the test drive.", "Montei esta ontem à noite. Você vai ser o test drive.", "Armé esta anoche. Tú vas a ser la prueba de manejo."],
+  ["Quick question: is that your fighting stance or a cramp?", "Uma dúvida: isso é pose de luta ou é cãibra?", "Una duda: ¿eso es pose de combate o un calambre?"],
+]
+taunt = [
+  ["You scratched the paint. That red has its own name and invoice.", "Riscou a pintura. Esse vermelho tem nome próprio e nota fiscal.", "Rayaste la pintura. Ese rojo tiene nombre propio y factura."],
+  ["I ran the numbers. Then I ran them again out of pity.", "Fiz as contas. Depois refiz, por pena.", "Hice las cuentas. Luego las repetí, por lástima."],
+]
+win = [
+  ["Send the bill to Stark Industries. They stopped being surprised.", "Mande a conta para as Indústrias Stark. Lá já nem estranham.", "Manda la cuenta a Industrias Stark. Ya ni se sorprenden."],
+  ["Four patents came to mind during that fight. Thank you.", "Tive ideia para quatro patentes durante a luta. Obrigado.", "Se me ocurrieron cuatro patentes en la pelea. Gracias."],
+]
+low = [
+  ["Power at three percent. I have dated on less.", "Energia em três por cento. Já saí para jantar com menos.", "Energía al tres por ciento. He ido a citas con menos."],
+]

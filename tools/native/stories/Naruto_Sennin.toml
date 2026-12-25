@@ -1,0 +1,31 @@
+motive = ["He promised his master he would find an answer to hatred, and an arena where every world comes to fight is the best place to ask.", "Prometeu ao mestre achar uma resposta para o ódio, e uma arena onde todos os mundos vêm brigar é o melhor lugar para perguntar.", "Prometió a su maestro hallar una respuesta al odio, y una arena donde pelean todos los mundos es el mejor lugar para preguntar."]
+
+[[forms]]
+name = "Kurama Mode"
+element = "fire"
+emblem = "ki_blaze"
+color = "#ffb02a"
+accent = "#ff5a1a"
+line = ["Fist bump, Kurama! They're about to meet both of us!", "Bate aqui, Kurama! Eles vão conhecer nós dois!", "¡Choca el puño, Kurama! ¡Van a conocernos a los dos!"]
+move = { do = "rise", name = "Golden Tail Launch", pose = 11300, speed = 9, element = "fire", color = "#ffb02a" }
+
+[[forms]]
+name = "Six Paths"
+element = "light"
+emblem = "eclipse"
+color = "#ffe88a"
+accent = "#3a3a4a"
+line = ["Nine voices in my head, and today they all agree!", "Nove vozes na minha cabeça, e hoje todas concordam!", "¡Nueve voces en mi cabeza, y hoy todas están de acuerdo!"]
+move = { do = "beam", name = "Nine Beast Chorus", pose = 3500, element = "light", color = "#ffd86a" }
+
+[extra]
+do = "counter"
+name = "Sixth Sense Punch"
+stance = 0
+pose = 11200
+
+[lines]
+intro = [["Sorry, I sat still for an hour to get these eyes. Let's move!", "Foi uma hora parado para ganhar estes olhos. Bora mexer!", "Estuve una hora quieto por estos ojos. ¡A moverse!"], ["You're carrying something heavy. I can feel it from here.", "Você carrega um peso enorme. Dá para sentir daqui.", "Llevas una carga muy pesada. La siento desde aquí."]]
+taunt = [["I ate bugs in toad land. You don't scare me!", "Eu comi inseto na terra dos sapos. Você não me assusta!", "Comí bichos en la tierra de los sapos. ¡No me asustas!"], ["Yell at me all you want. I'm still going to listen.", "Pode gritar comigo o quanto quiser. Vou ouvir mesmo assim.", "Grítame todo lo que quieras. Igual te voy a escuchar."]]
+win = [["Now that you can't run, tell me who hurt you.", "Agora que não dá para fugir, me conta quem te machucou.", "Ahora que no puedes huir, dime quién te lastimó."], ["Pervy Sage, put this one in the book, okay?", "Sábio Tarado, bota essa no livro, tá?", "Sabio Pervertido, esta va para el libro, ¿sí?"]]
+low = [["Somebody believed in me first. I can't fall before thanking them.", "Alguém acreditou em mim primeiro. Não caio sem agradecer.", "Alguien creyó en mí primero. No caigo sin darle las gracias."]]

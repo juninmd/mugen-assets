@@ -1,0 +1,40 @@
+motive = ["An anonymous client paid in advance for one name in the bracket. Slade wants to know why it is the client's own.", "Um cliente anônimo pagou adiantado por um nome da chave. Slade quer saber por que é o do próprio cliente.", "Un cliente anónimo pagó por adelantado por un nombre del torneo. Slade quiere saber por qué es el suyo propio."]
+
+[[forms]]
+name = "Ikon Suit"
+element = "dark"
+emblem = "helm"
+color = "#3a5aff"
+accent = "#ff8a2a"
+line = ["Every hit you land, the suit keeps. I return them with interest.", "Cada golpe seu fica no traje. Eu devolvo com juros.", "Cada golpe tuyo se queda en el traje. Los devuelvo con intereses."]
+move = { do = "nova", name = "Gravity Sheath Refund", pose = 3000, element = "dark", color = "#3a5aff" }
+
+[[forms]]
+name = "Ninety Percent"
+element = "fire"
+emblem = "hourglass"
+color = "#ff8a2a"
+accent = "#ffffff"
+line = ["I've already finished this fight. I'm just waiting for you.", "Já terminei esta luta. Só estou esperando você chegar lá.", "Ya terminé esta pelea. Solo espero a que tú llegues."]
+move = { do = "pillar", name = "Minefield Arithmetic", pose = 3000 }
+
+[extra]
+do = "blink"
+name = "Blind Side Flank"
+pose = 1000
+to = "behind"
+
+[lines]
+intro = [
+  ["My rate doubles after the first minute. Hurry up and lose.", "Minha tarifa dobra depois do primeiro minuto. Perca logo.", "Mi tarifa se duplica tras el primer minuto. Pierde pronto."],
+  ["Orange and black. I want you to see me coming.", "Laranja e preto. Quero que você me veja chegando.", "Naranja y negro. Quiero que me veas venir."],
+]
+taunt = [
+  ["You telegraph so much I should charge you postage.", "Você avisa tanto cada golpe que parece carta registrada.", "Avisas tanto cada golpe que parece carta certificada."],
+  ["One eye, and I still see more of your future than you do.", "Um olho só, e ainda vejo mais do seu futuro que você.", "Un solo ojo, y aún veo más de tu futuro que tú."],
+]
+win = [
+  ["Invoice sent. No refunds, no hard feelings.", "Fatura enviada. Sem reembolso, sem ressentimento.", "Factura enviada. Sin reembolsos ni rencores."],
+  ["My kids would've lasted longer. Don't tell them I said so.", "Meus filhos durariam mais. Não conte que eu disse isso.", "Mis hijos habrían durado más. No les digas que lo dije."],
+]
+low = [["This was in the projection. Page four. The unpleasant page.", "Isto estava na projeção. Página quatro. A página ruim.", "Esto estaba en la proyección. Página cuatro. La desagradable."]]

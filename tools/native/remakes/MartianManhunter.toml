@@ -1,0 +1,77 @@
+# Martian Manhunter from zero: a patient fighter with very long arms who is never where he was hit.
+name = "Martian Manhunter"
+series = "DC Comics"
+nation = "mars"
+team = "justice_league"
+style = "psychic"
+align = "hero"
+tags = ["mixup", "teleport", "counter"]
+title = ["The Last Green Martian", "O Último Marciano Verde", "El Último Marciano Verde"]
+bio = [
+  "J'onn J'onzz lost Mars, his wife and his daughter to a burning plague. On Earth he became a detective, a friend, and the quiet heart of the League.",
+  "J'onn J'onzz perdeu Marte, a esposa e a filha para uma praga de fogo. Na Terra virou detetive, amigo e o coração silencioso da Liga.",
+  "J'onn J'onzz perdió Marte, a su esposa y a su hija por una plaga de fuego. En la Tierra se volvió detective, amigo y el corazón callado de la Liga.",
+]
+element = "light"
+weak = "fire"
+color = "#4aff8a"
+accent = "#ff4a3a"
+emblem = "moon"
+form = "True Martian Shape"
+passive = "limitless"
+height = 120
+ultimate = { do = "rush", name = "Monster of Ma'aleca'andra", pose = [200, 210, 220, 3002, 3401], speed = 5.5 }
+stats = { life = 1040, attack = 102, defense = 104, walk = [3.0, 2.6], run = [6.2, 5.4], jump = [-8.2, -2.3, 0, 2.5], airJumps = 1, airDashes = 1, width = [17, 15] }
+specials = [
+  { do = "blink", name = "Density Shift", pose = 210 },
+  { do = "shot", name = "Telepathic Spike", pose = 901, shape = "orb", size = 11, speed = 8, color = "#c86aff" },
+  { do = "counter", name = "Heard You Coming", pose = 450, stance = 0 },
+  { do = "throw", name = "Mind the Gap", pose = 3200, toss = 801, damage = 118 },
+  { do = "rush", name = "Seven Shapes of Rage", pose = [230, 240, 220], speed = 5.5 },
+]
+supers = [
+  { do = "nova", name = "Silence of Mars", pose = 3300, size = 60 },
+  { do = "clones", name = "Nobody You Know", pose = 901, body = 3002, n = 4, speed = 7 },
+]
+throw = { name = "Cold Handshake", pose = 3200, toss = 1200 }
+strings = [
+  { button = "x", poses = ["200@3", "220@5"], names = ["Long Reach", "Red Planet"] },
+  { button = "a", poses = ["240@3"], names = ["Drifting Heel"] },
+]
+
+[stand]
+x = 200
+y = 3200
+z = 220
+a = "230@3"
+b = "240@3"
+c = "250@5"
+
+[crouch]
+x = "400@2"
+y = "410@3"
+z = "420@3"
+a = "430@2"
+b = "440@3"
+c = "450@3"
+
+[air]
+x = 802
+y = 903
+z = "3002@5"
+a = "230@3"
+b = "240@3"
+c = "250@5"
+
+[names]
+stand_y = "Stretching Palm"
+stand_z = "Cape Turn"
+stand_c = "Falling Star"
+
+[scenes]
+intro = "190"
+win = 180
+taunt = 195
+lose = 5300
+draw = 170
+powerUp = 3301

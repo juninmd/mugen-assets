@@ -1,0 +1,32 @@
+motive = ["He entered under a false reason, as always: the true one is to stand between this tournament's worst prize and the brother who might want it.", "Entrou com um motivo falso, como sempre: o real é ficar entre o pior prêmio do torneio e o irmão que talvez o queira.", "Entró con un motivo falso, como siempre: el real es ponerse entre el peor premio del torneo y el hermano que tal vez lo quiera."]
+
+[[forms]]
+name = "Mangekyo Sharingan"
+element = "dark"
+emblem = "pinwheel"
+color = "#c81a2a"
+accent = "#1a1a1a"
+line = ["This pattern was paid for. Do not make me use it twice.", "Este desenho teve um preço. Não me faça usá-lo duas vezes.", "Este dibujo tuvo un precio. No me hagas usarlo dos veces."]
+move = { do = "counter", name = "You Struck a Crow", stance = 0, pose = 210 }
+
+[[forms]]
+name = "Susanoo"
+element = "fire"
+emblem = "helm"
+color = "#ff5a2a"
+accent = "#ffb04a"
+line = ["My sight fades, so my guardian will look for me.", "Minha vista se apaga, então meu guardião olha por mim.", "Mi vista se apaga, así que mi guardián mirará por mí."]
+move = { do = "beam", name = "Sealing Gourd Blade", pose = 310, drain = 30, color = "#ff8a3a" }
+
+[extra]
+do = "rise"
+name = "Murder of Crows"
+pose = 210
+speed = 9
+element = "dark"
+
+[lines]
+intro = [["Count the crows. If there are eleven, you are already asleep.", "Conte os corvos. Se forem onze, você já está dormindo.", "Cuenta los cuervos. Si son once, ya estás dormido."], ["I would rather not. Consider that a warning and a courtesy.", "Eu preferia não lutar. Tome como aviso e como gentileza.", "Preferiría no hacerlo. Tómalo como aviso y como cortesía."]]
+taunt = [["Your eyes went to my hand. That was the mistake.", "Você olhou para a minha mão. Esse foi o erro.", "Miraste mi mano. Ese fue el error."], ["Think what you like of me. I counted on it.", "Pense o que quiser de mim. Eu contava com isso.", "Piensa lo que quieras de mí. Contaba con ello."]]
+win = [["You will wake in a minute. For you it lasted a week.", "Você acorda em um minuto. Para você durou uma semana.", "Despertarás en un minuto. Para ti duró una semana."], ["No one has to know I held back.", "Ninguém precisa saber que eu me contive.", "Nadie tiene que saber que me contuve."]]
+low = [["Not yet. There is one forehead I still have to tap.", "Ainda não. Falta uma testa que preciso tocar.", "Aún no. Me falta una frente que tocar."]]

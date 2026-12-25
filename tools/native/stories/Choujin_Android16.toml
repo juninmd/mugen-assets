@@ -1,0 +1,31 @@
+motive = ["The rift is scaring the migrating birds of every world. He enters to find who opened it and politely ask for it to be closed.", "A fenda está assustando as aves migratórias de todos os mundos. Ele entra para achar quem a abriu e pedir, com educação, que feche.", "La grieta asusta a las aves migratorias de todos los mundos. Entra para hallar a quien la abrió y pedirle, con educación, que la cierre."]
+
+[[forms]]
+name = "Limiter Released"
+element = "earth"
+emblem = "reactor"
+color = "#6ad04a"
+accent = "#ff5a3a"
+line = ["Safety lock off. Little ones, please fly away for a while.", "Trava desligada. Pequeninos, voem para longe um pouquinho.", "Seguro desactivado. Pequeños, vuelen lejos un ratito."]
+move = { do = "rise", name = "Startled Flock", pose = 700, speed = 9, element = "wind" }
+
+[[forms]]
+name = "Hell's Flash"
+element = "fire"
+emblem = "reactor"
+color = "#ff5a3a"
+accent = "#ffe08a"
+line = ["I was built for one war. I choose what I fight it for.", "Fui feito para uma guerra. Eu escolho pelo que lutar nela.", "Me hicieron para una guerra. Yo elijo por qué pelearla."]
+move = { do = "nova", name = "Heart Without a Bomb", pose = 3200, element = "light", color = "#ffe08a" }
+
+[extra]
+do = "counter"
+name = "Patient Hands"
+stance = 0
+pose = 700
+
+[lines]
+intro = [["There is a nest behind you. Let us fight over here.", "Tem um ninho atrás de você. Vamos lutar mais para cá.", "Hay un nido detrás de ti. Peleemos más hacia acá."], ["My mission was deleted. This one is my own.", "Minha missão foi apagada. Esta aqui é só minha.", "Mi misión fue borrada. Esta es mía."]]
+taunt = [["Your heartbeat is fast. You could simply sit down.", "Seu coração está acelerado. Você podia só se sentar.", "Tu corazón va muy rápido. Podrías simplemente sentarte."], ["I calculated 40 ways to win. 39 would break the trees.", "Calculei 40 jeitos de vencer. 39 quebrariam as árvores.", "Calculé 40 formas de ganar. 39 romperían los árboles."]]
+win = [["You will wake in two hours. I left you in the shade.", "Você acorda em duas horas. Deixei você na sombra.", "Despertarás en dos horas. Te dejé a la sombra."], ["Listen. A thrush came back to the branch.", "Escute. Um sabiá voltou para o galho.", "Escucha. Un zorzal volvió a la rama."]]
+low = [["Damage is acceptable. The meadow is still intact.", "O dano é aceitável. O campo ainda está inteiro.", "El daño es aceptable. El prado sigue intacto."]]

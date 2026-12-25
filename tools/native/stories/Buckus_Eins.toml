@@ -1,0 +1,42 @@
+motive = ["The lab that numbered him is hunting across the rifts for new test subjects. He entered first so that nobody else has to be second.", "O laboratório que o numerou caça novas cobaias pelas fendas. Ele entrou primeiro para que ninguém precise ser o segundo.", "El laboratorio que lo numeró busca nuevos sujetos por las grietas. Entró primero para que nadie más tenga que ser el segundo."]
+
+[[forms]]
+name = "Overclock"
+element = "lightning"
+emblem = "reactor"
+color = "#4ab8ff"
+accent = "#e8ffff"
+line = ["They capped me at sixty percent. I found the screw.", "Me limitaram a sessenta por cento. Achei o parafuso.", "Me limitaron al sesenta por ciento. Encontré el tornillo."]
+move = { do = "counter", name = "Predicted Response", pose = 1212, stance = 0 }
+
+[[forms]]
+name = "Zero Limit"
+element = "light"
+emblem = "seal"
+color = "#c8f0ff"
+accent = "#ffffff"
+line = ["No serial number. No ceiling. Only me.", "Sem número de série. Sem teto. Só eu.", "Sin número de serie. Sin techo. Solo yo."]
+move = { do = "beam", name = "Erased Serial", pose = 3000 }
+
+[extra]
+do = "rise"
+name = "Kernel Kick"
+pose = 1150
+speed = 9
+
+[lines]
+intro = [
+  ["They built me to win. I came to choose how.", "Me fizeram para vencer. Eu vim escolher como.", "Me hicieron para ganar. Yo vine a elegir cómo."],
+  ["Scanning. Two arms, bad temper, no plan. Understood.", "Analisando. Dois braços, pavio curto, sem plano. Entendido.", "Analizando. Dos brazos, mal genio, sin plan. Entendido."],
+]
+taunt = [
+  ["I have files on you. They were short.", "Tenho um arquivo sobre você. Era curto.", "Tengo un archivo sobre ti. Era corto."],
+  ["You hesitate for a third of a second. That is a long time.", "Você hesita um terço de segundo. É bastante tempo.", "Dudas un tercio de segundo. Es mucho tiempo."],
+]
+win = [
+  ["Result not predicted by the lab. I'll frame it.", "Resultado não previsto pelo laboratório. Vou emoldurar.", "Resultado no previsto por el laboratorio. Lo enmarcaré."],
+  ["Nobody ordered this victory. That is why I like it.", "Ninguém mandou eu vencer. Por isso gostei.", "Nadie me ordenó ganar. Por eso me gusta."],
+]
+low = [
+  ["Warning lights everywhere. I never did obey them.", "Luzes de alerta por todo lado. Nunca obedeci a elas.", "Luces de alerta por todas partes. Nunca les hice caso."],
+]

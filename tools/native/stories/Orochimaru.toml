@@ -1,0 +1,32 @@
+motive = ["Hundreds of new bodies, bloodlines and techniques walking into the same building of their own free will: he would have paid for the ticket.", "Centenas de corpos, linhagens e técnicas novas entrando no mesmo prédio por vontade própria: ele até pagaria o ingresso.", "Cientos de cuerpos, linajes y técnicas nuevas entrando al mismo edificio por voluntad propia: él habría pagado la entrada."]
+
+[[forms]]
+name = "True White Snake"
+element = "wind"
+emblem = "crescents"
+color = "#f0e8ff"
+accent = "#a86aff"
+line = ["The face was borrowed. The scales are mine.", "O rosto era emprestado. As escamas são minhas.", "El rostro era prestado. Las escamas son mías."]
+move = { do = "throw", name = "Constrictor's Welcome", pose = 300, toss = 400, drain = 40 }
+
+[[forms]]
+name = "Eight Branches"
+element = "dark"
+emblem = "dragon"
+color = "#6ae04a"
+accent = "#a86aff"
+line = ["Eight heads, eight opinions, and all of them are hungry.", "Oito cabeças, oito opiniões, e todas com fome.", "Ocho cabezas, ocho opiniones, y todas con hambre."]
+move = { do = "wave", name = "Eight Hungry Heads", pose = 1100, n = 4, size = 56, element = "earth", color = "#6ae04a" }
+
+[extra]
+do = "rise"
+name = "Cobra Ascent"
+pose = 320
+speed = 9
+color = "#6ae04a"
+
+[lines]
+intro = [["Hold still. I am only taking notes, for now.", "Fique quieto. Só estou tomando notas, por enquanto.", "Quédate quieto. Solo tomo notas, por ahora."], ["What healthy shoulders. Do you sleep well? Any allergies?", "Que ombros saudáveis. Dorme bem? Tem alguma alergia?", "Qué hombros tan sanos. ¿Duermes bien? ¿Alguna alergia?"]]
+taunt = [["You killed me? How sweet. Which time was this?", "Você me matou? Que graça. Essa foi qual vez?", "¿Me mataste? Qué tierno. ¿Cuál vez fue esta?"], ["Morals are what people cite when they run out of data.", "Moral é o que se cita quando faltam dados.", "La moral es lo que se cita cuando faltan datos."]]
+win = [["A fine specimen. Label this one and keep it cold.", "Belo espécime. Etiquetem e guardem no frio.", "Bello espécimen. Etiquétenlo y guárdenlo en frío."], ["You lost in one lifetime. I will win across twelve.", "Você perdeu em uma vida. Eu vou ganhando em doze.", "Perdiste en una sola vida. Yo iré ganando en doce."]]
+low = [["This skin is getting tight. How fortunate that it peels.", "Esta pele está apertada. Que sorte que ela descasca.", "Esta piel me aprieta. Qué suerte que se desprende."]]

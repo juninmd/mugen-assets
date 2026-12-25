@@ -1,0 +1,31 @@
+motive = ["He read the tournament rules, found forty-one security flaws, and signed up because nobody else would fix them before his brother arrived.", "Leu o regulamento do torneio, achou quarenta e uma falhas de segurança e se inscreveu, pois ninguém ia corrigir antes de o irmão chegar.", "Leyó el reglamento, halló cuarenta y un fallos de seguridad y se inscribió, pues nadie los corregiría antes de que llegara su hermano."]
+
+[[forms]]
+name = "Sensor Focus"
+element = "water"
+emblem = "cyclone"
+color = "#4ac8ff"
+accent = "#d8f4ff"
+line = ["One finger on the ground. Now I know your pulse.", "Um dedo no chão. Agora conheço o seu pulso.", "Un dedo en el suelo. Ahora conozco tu pulso."]
+move = { do = "counter", name = "Felt You Coming", stance = 0, pose = 210 }
+
+[[forms]]
+name = "Edo Tensei"
+element = "dark"
+emblem = "hourglass"
+color = "#8ab0c8"
+accent = "#ff8a3a"
+line = ["I wrote this jutsu. Naturally, I kept the good version.", "Fui eu que escrevi este jutsu. Claro que guardei a versão boa.", "Yo escribí este jutsu. Claro que me quedé la versión buena."]
+move = { do = "nova", name = "Endless Paper Bombs", pose = 1100, size = 62, element = "fire", color = "#ff9a4a" }
+
+[extra]
+do = "rise"
+name = "Geyser Slash"
+pose = 210
+speed = 9
+
+[lines]
+intro = [["You are four seconds late. I have already planned around it.", "Você se atrasou quatro segundos. Já refiz o plano.", "Llegas cuatro segundos tarde. Ya ajusté el plan."], ["State your name, village and reason for wasting my morning.", "Diga nome, vila e o motivo de estragar minha manhã.", "Di tu nombre, aldea y la razón para arruinarme la mañana."]]
+taunt = [["I invented a jutsu to avoid conversations like this one.", "Inventei um jutsu só para fugir de conversas assim.", "Inventé un jutsu para evitar charlas como esta."], ["Your guard has a gap. I have written it down, page nine.", "Sua guarda tem uma brecha. Anotei na página nove.", "Tu guardia tiene un hueco. Lo anoté en la página nueve."]]
+win = [["Threat filed, floor flooded, lunch at noon.", "Ameaça arquivada, chão alagado, almoço ao meio-dia.", "Amenaza archivada, suelo inundado, almuerzo a mediodía."], ["Do not thank me for sparing you. Paperwork for the dead is worse.", "Não agradeça por eu poupar você. Morto dá mais papelada.", "No agradezcas que te perdone. Un muerto da más papeleo."]]
+low = [["I once stayed behind so my students could run. I can stay again.", "Já fiquei para trás para meus alunos fugirem. Fico de novo.", "Ya me quedé atrás para que mis alumnos huyeran. Puedo repetirlo."]]

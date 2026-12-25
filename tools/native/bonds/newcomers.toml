@@ -1,0 +1,116 @@
+[[bond]]
+a = "superman"
+b = "doomsday"
+kind = "enemy"
+a_opens = ["We both stood up again. I came back to say sorry.", "Nós dois levantamos. Eu voltei para pedir desculpas.", "Los dos volvimos a levantarnos. Yo volví a disculparme."]
+b_answers = ["Grrr... kill... again.", "Grrr... matar... de novo.", "Grrr... matar... otra vez."]
+b_opens = ["Krrrrypton... break.", "Krrrrypton... quebrar.", "Krrrrypton... romper."]
+a_answers = ["Not past this street. It ended here once already.", "Desta rua você não passa. Já acabou aqui uma vez.", "De esta calle no pasas. Aquí ya terminó una vez."]
+
+[[bond]]
+a = "superman"
+b = "Batman_Rebirth"
+kind = "friend"
+a_opens = ["Is there kryptonite in that belt, Bruce?", "Tem kryptonita nesse cinto, Bruce?", "¿Llevas kryptonita en ese cinturón, Bruce?"]
+b_answers = ["You gave it to me. You know which pouch.", "Foi você que me deu. Sabe em qual bolso está.", "Me la diste tú. Sabes en qué bolsillo está."]
+b_opens = ["You're pulling your punches. Stop it.", "Você está segurando os socos. Pare com isso.", "Estás conteniendo los golpes. Basta."]
+a_answers = ["Alfred asked me to bring you home in one piece.", "O Alfred pediu para eu levar você inteiro para casa.", "Alfred me pidió llevarte a casa de una pieza."]
+
+[[bond]]
+a = "superman"
+b = "Supergirl"
+kind = "family"
+a_opens = ["Ma baked a pie. First one down does the dishes.", "A mãe fez torta. Quem cair primeiro lava a louça.", "Mamá hizo tarta. Quien caiga primero friega los platos."]
+b_answers = ["I was sent here to babysit you, Kal. Grab a sponge.", "Eu vim para ser sua babá, Kal. Pega a esponja.", "Vine para ser tu niñera, Kal. Ve por la esponja."]
+b_opens = ["In Kryptonian this time. Your accent needs work.", "Desta vez em kryptoniano. Seu sotaque é péssimo.", "Esta vez en kryptoniano. Tu acento es terrible."]
+a_answers = ["I learned it from a crystal. Be nice.", "Aprendi com um cristal. Pega leve.", "Lo aprendí de un cristal. Sé amable."]
+
+[[bond]]
+a = "Lobo"
+b = "superman"
+kind = "rival"
+a_opens = ["Supes! Got a contract with your chin on it.", "Super! Tenho um contrato com o seu queixo nele.", "¡Súper! Tengo un contrato con tu barbilla."]
+b_answers = ["Third one this year. Did the others pay you?", "É o terceiro do ano. Os outros te pagaram?", "Es el tercero del año. ¿Los otros te pagaron?"]
+b_opens = ["Lobo. You parked on a school crossing.", "Lobo. Você estacionou na faixa da escola.", "Lobo. Aparcaste en el paso de una escuela."]
+a_answers = ["Kids loved it. One of 'em wants the bike.", "A criançada adorou. Um deles quer a moto.", "A los críos les encantó. Uno quiere la moto."]
+
+[[bond]]
+a = "Wonder_Woman_New52"
+b = "superman"
+kind = "teammate"
+a_opens = ["No speeches, Kal. Let us simply see who is faster.", "Sem discurso, Kal. Vamos só ver quem é mais rápido.", "Sin discursos, Kal. Veamos quién es más rápido."]
+b_answers = ["I had such a good one ready, too.", "Poxa, eu tinha preparado um tão bom.", "Vaya, y tenía preparado uno muy bueno."]
+b_opens = ["Loser explains the crater to Batman?", "Quem perder explica a cratera para o Batman?", "¿El que pierda le explica el cráter a Batman?"]
+a_answers = ["I faced Ares with less dread. Agreed.", "Enfrentei Ares com menos medo. Combinado.", "Me enfrenté a Ares con menos temor. Hecho."]
+
+[[bond]]
+a = "Wonder_Woman_New52"
+b = "Aquaman"
+kind = "rival"
+a_opens = ["Your ships were seen near my island, Arthur.", "Viram seus navios perto da minha ilha, Arthur.", "Vieron tus naves cerca de mi isla, Arthur."]
+b_answers = ["The sea is mine up to your sandals, Diana.", "O mar é meu até a ponta das suas sandálias, Diana.", "El mar es mío hasta tus sandalias, Diana."]
+b_opens = ["Atlantis and Themyscira had a treaty. You wet it.", "Atlântida e Themyscira tinham um tratado. Você o molhou.", "Atlántida y Temiscira tenían un tratado. Lo mojaste."]
+a_answers = ["You wrote it on seaweed. I assumed it was lunch.", "Você escreveu em alga. Achei que era o almoço.", "Lo escribiste en un alga. Creí que era el almuerzo."]
+
+[[bond]]
+a = "Wonder_Woman_New52"
+b = "Darkseid"
+kind = "enemy"
+a_opens = ["My lasso once asked you what you fear, tyrant.", "Meu laço já perguntou do que você tem medo, tirano.", "Mi lazo ya te preguntó qué temes, tirano."]
+b_answers = ["And you alone heard the answer. That is why you die.", "E só você ouviu a resposta. Por isso vai morrer.", "Y solo tú oíste la respuesta. Por eso morirás."]
+b_opens = ["Daughter of a dead god. Kneel with the rest.", "Filha de um deus morto. Ajoelhe com os outros.", "Hija de un dios muerto. Arrodíllate con los demás."]
+a_answers = ["I took war's throne. I did not learn to kneel there.", "Tomei o trono da guerra. Lá ninguém me ensinou a ajoelhar.", "Tomé el trono de la guerra. Allí no aprendí a arrodillarme."]
+
+[[bond]]
+a = "Lobo"
+b = "Deadpool"
+kind = "rival"
+a_opens = ["You heal up too? Then we got all night, clown.", "Você também se cura? Então temos a noite toda, palhaço.", "¿Tú también te curas? Entonces hay toda la noche, payaso."]
+b_answers = ["Finally! A date who can't leave in an ambulance.", "Até que enfim! Alguém que não vai embora de ambulância.", "¡Por fin! Una cita que no se va en ambulancia."]
+b_opens = ["Big, hairy, rides a space chopper. Who drew you?", "Grandão, cabeludo, moto espacial. Quem te desenhou?", "Grandote, melenudo, moto espacial. ¿Quién te dibujó?"]
+a_answers = ["Somebody with taste. Yours ran outta red.", "Alguém de bom gosto. O seu só tinha caneta vermelha.", "Alguien con gusto. El tuyo solo tenía rojo."]
+
+[[bond]]
+a = "MartianManhunter"
+b = "Darkseid"
+kind = "enemy"
+a_opens = ["I looked into your mind once. It is one word long.", "Olhei na sua mente uma vez. Só tem uma palavra lá.", "Miré en tu mente una vez. Cabe en una palabra."]
+b_answers = ["Mine. The word is mine, Martian.", "Meu. A palavra é meu, marciano.", "Mío. La palabra es mío, marciano."]
+b_opens = ["Mars burned. I would have kept it as fuel.", "Marte queimou. Eu o teria guardado como lenha.", "Marte ardió. Yo lo habría guardado como leña."]
+a_answers = ["Say its name again, and I will forget I am gentle.", "Diga esse nome de novo e esqueço que sou gentil.", "Vuelve a nombrarlo y olvidaré que soy amable."]
+
+[[bond]]
+a = "MartianManhunter"
+b = "Batman_Rebirth"
+kind = "teammate"
+a_opens = ["You are thinking in riddles so I cannot read you.", "Você está pensando em charadas para eu não ler.", "Piensas en acertijos para que no pueda leerte."]
+b_answers = ["In Hungarian riddles. How far did you get?", "Charadas em húngaro. Até onde você chegou?", "Acertijos en húngaro. ¿Hasta dónde llegaste?"]
+b_opens = ["One detective to another: who ate the cookies?", "De detetive para detetive: quem comeu os biscoitos?", "De detective a detective: ¿quién se comió las galletas?"]
+a_answers = ["An intangible suspect. The trail goes cold.", "Um suspeito intangível. A pista esfriou.", "Un sospechoso intangible. La pista se enfría."]
+
+[[bond]]
+a = "Thor_Odinson"
+b = "Loki"
+kind = "family"
+a_opens = ["Brother! Is it thee, or must I hug the air again?", "Irmão! És tu, ou vou abraçar o vento de novo?", "¡Hermano! ¿Eres tú, o abrazaré el aire otra vez?"]
+b_answers = ["Hug first, oaf. Then you will find out.", "Abrace primeiro, brutamontes. Depois descobre.", "Abraza primero, bruto. Luego lo sabrás."]
+b_opens = ["Do you still count goats before you swing?", "Ainda conta bodes antes de bater, irmão?", "¿Aún cuentas cabras antes de golpear?"]
+a_answers = ["Aye. One of them was thee, remember?", "Sim. E um deles eras tu, lembras?", "Sí. Una de ellas eras tú, ¿recuerdas?"]
+
+[[bond]]
+a = "Thor_Odinson"
+b = "IncredibleHulk"
+kind = "rival"
+a_opens = ["Our tally stands even, green one. Or so I tell it.", "Nosso placar está empatado, verdão. É o que eu conto.", "Vamos empatados, verde. O eso cuento yo."]
+b_answers = ["Hammer man count wrong! Hulk have more fingers!", "Homem do martelo conta errado! Hulk tem mais dedo!", "¡Hombre martillo cuenta mal! ¡Hulk tiene más dedos!"]
+b_opens = ["Hulk want lift hammer again!", "Hulk quer levantar martelo de novo!", "¡Hulk quiere levantar martillo otra vez!"]
+a_answers = ["Last time thou didst lift the whole floor instead.", "Da última vez levantaste foi o chão inteiro.", "La última vez levantaste el suelo entero."]
+
+[[bond]]
+a = "Thor_Odinson"
+b = "Ironman"
+kind = "teammate"
+a_opens = ["Stark! Doth thy armor still hum when lightning kisses it?", "Stark! Tua armadura ainda zumbe quando leva raio?", "¡Stark! ¿Tu armadura aún zumba cuando la besa el rayo?"]
+b_answers = ["It charges. Hit me, I'm at twelve percent.", "Ela carrega. Manda um, estou com doze por cento.", "Se carga. Dale, estoy al doce por ciento."]
+b_opens = ["Look, the prince of hammers. Miss me?", "Olha o príncipe do martelo. Sentiu saudade?", "Mira, el príncipe del martillo. ¿Me extrañaste?"]
+a_answers = ["I missed thy cellar. Thee, a little.", "Senti falta da tua adega. De ti, um pouco.", "Extrañé tu bodega. A ti, un poco."]

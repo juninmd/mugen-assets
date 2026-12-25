@@ -1,0 +1,41 @@
+motive = ["The plague that took her village's laughter came out of a rift. Somewhere among all these worlds there must be a cure, or at least a good peach.", "A praga que calou o riso da sua vila saiu de uma fenda. Em algum desses mundos deve haver uma cura ou, pelo menos, um bom pêssego.", "La plaga que apagó la risa de su aldea salió de una grieta. En alguno de estos mundos habrá una cura o, al menos, un buen durazno."]
+
+[[forms]]
+name = "Cloud Rider"
+element = "wind"
+emblem = "cyclone"
+color = "#8ad8ff"
+accent = "#ffffff"
+line = ["Up, cloud, up! And no sneezing this time!", "Sobe, nuvem, sobe! E nada de espirrar desta vez!", "¡Arriba, nube, arriba! ¡Y esta vez sin estornudar!"]
+move = { do = "rain", name = "Peach Shower", pose = 3200, color = "#ffa0a0" }
+
+[[forms]]
+name = "Great Ape"
+element = "fire"
+emblem = "ape"
+color = "#ff9a2a"
+accent = "#ffe08a"
+line = ["Okay, everybody step back! I get REALLY big now!", "Todo mundo para trás! Agora eu fico MUITO grande!", "¡Todos atrás! ¡Ahora me pongo MUY grande!"]
+move = { do = "nova", name = "Mountain Belly Flop", pose = 3100 }
+
+[extra]
+do = "heal"
+name = "Village Remedy"
+pose = 1100
+
+[lines]
+intro = [
+  ["I packed a staff, a cloud and nine bananas. Eight now.", "Trouxe um bastão, uma nuvem e nove bananas. Oito, agora.", "Traje un bastón, una nube y nueve bananas. Ocho, ahora."],
+  ["Excuse me, do you know any medicine? No? Then we fight!", "Com licença, você entende de remédio? Não? Então é luta!", "Disculpa, ¿sabes de medicinas? ¿No? ¡Pues a pelear!"],
+]
+taunt = [
+  ["You're big, but my staff gets bigger if I ask nicely!", "Você é grande, mas meu bastão cresce se eu pedir com jeito!", "Eres grande, ¡pero mi bastón crece si se lo pido bonito!"],
+  ["That frown is going to stick! Grandpa warned me!", "Essa cara feia vai travar assim! O vovô me avisou!", "¡Se te va a quedar esa cara! ¡El abuelo me lo advirtió!"],
+]
+win = [
+  ["I won! Can I look in your bag for herbs now?", "Ganhei! Posso procurar ervas na sua mochila agora?", "¡Gané! ¿Puedo buscar hierbas en tu mochila ahora?"],
+  ["One step closer to home. Wait for me, everyone!", "Um passo mais perto de casa. Me esperem, pessoal!", "Un paso más cerca de casa. ¡Espérenme todos!"],
+]
+low = [
+  ["Ow, ow... no crying. The village is counting on me!", "Ai, ai... nada de chorar. A vila conta comigo!", "Ay, ay... nada de llorar. ¡La aldea cuenta conmigo!"],
+]

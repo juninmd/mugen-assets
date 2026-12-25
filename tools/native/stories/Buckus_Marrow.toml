@@ -1,0 +1,42 @@
+motive = ["The surviving Morlocks need somewhere to live that is not a sewer, and Sarah means to win it with her own bones.", "Os Morlocks que restaram precisam de um lar que não seja um esgoto, e Sarah vai conquistá-lo com os próprios ossos.", "Los Morlocks que quedan necesitan un hogar que no sea una cloaca, y Sarah lo ganará con sus propios huesos."]
+
+[[forms]]
+name = "Bone Armor"
+element = "earth"
+emblem = "thousand_blades"
+color = "#f0e0c0"
+accent = "#c8a878"
+line = ["It hurts every time it grows. So does everything worth having.", "Dói toda vez que cresce. Tudo que vale a pena também dói.", "Duele cada vez que crece. Como todo lo que vale la pena."]
+move = { do = "counter", name = "Ossified Hide", stance = 0, pose = 240 }
+
+[[forms]]
+name = "Morlock Fury"
+element = "earth"
+emblem = "oni"
+color = "#ff6ab0"
+accent = "#f0e0c0"
+line = ["This one is for every name they never bothered to write down.", "Esta é por cada nome que ninguém se deu ao trabalho de anotar.", "Esta va por cada nombre que nadie se molestó en anotar."]
+move = { do = "nova", name = "Skeleton Bloom", pose = 3002, size = 62, color = "#f0e0c0" }
+
+[extra]
+do = "rise"
+name = "Rib Riser"
+pose = 1202
+speed = 9
+
+[lines]
+intro = [
+  ["Stop staring at the spikes and start worrying about them.", "Pare de encarar os espinhos e comece a se preocupar com eles.", "Deja de mirar las púas y empieza a preocuparte por ellas."],
+  ["Too much light up here. Let me fix that for you.", "Tem luz demais aqui em cima. Deixa que eu apago a sua.", "Hay demasiada luz aquí arriba. Deja que te apague la tuya."],
+]
+taunt = [
+  ["Break one of my bones. I have been looking for a new knife.", "Quebre um osso meu. Eu estava mesmo precisando de uma faca.", "Rómpeme un hueso. Me hacía falta un cuchillo nuevo."],
+  ["You smell like soap and easy mornings.", "Você cheira a sabonete e a vida fácil.", "Hueles a jabón y a vida fácil."],
+]
+win = [
+  ["Clean shoes, dirty face. Now you look like one of us.", "Sapato limpo, cara suja. Agora você parece um de nós.", "Zapatos limpios, cara sucia. Ahora pareces de los nuestros."],
+  ["I left a rib in the floor. Keep it as a souvenir.", "Deixei uma costela no chão. Fica de lembrança.", "Dejé una costilla en el suelo. Quédatela de recuerdo."],
+]
+low = [
+  ["I grew up starving in the dark. This is nothing.", "Cresci passando fome no escuro. Isto não é nada.", "Crecí con hambre y a oscuras. Esto no es nada."],
+]

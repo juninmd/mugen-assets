@@ -1,0 +1,42 @@
+motive = ["Whoever wins may redraw the world, and Magnus will not leave that map in the hands of those who once drew fences.", "Quem vencer poderá redesenhar o mundo, e Magnus não deixará esse mapa com quem um dia desenhou cercas.", "Quien gane podrá redibujar el mundo, y Magnus no dejará ese mapa en manos de quienes una vez trazaron cercas."]
+
+[[forms]]
+name = "King of Genosha"
+element = "light"
+emblem = "crown"
+color = "#ff5a6a"
+accent = "#e8d8ff"
+line = ["I had an island and sixteen million sons. Now I carry them.", "Tive uma ilha e dezesseis milhões de filhos. Hoje os carrego.", "Tuve una isla y dieciséis millones de hijos. Hoy los llevo conmigo."]
+move = { do = "throw", name = "Iron Grip", pose = 1240, toss = 1270 }
+
+[[forms]]
+name = "Master of Metal"
+element = "lightning"
+emblem = "helm"
+color = "#c86aff"
+accent = "#ff4a4a"
+line = ["The core of this planet is iron. It has been listening to me.", "O núcleo deste planeta é ferro. Ele está me ouvindo.", "El núcleo de este planeta es hierro. Me ha estado escuchando."]
+move = { do = "wave", name = "Uprooted Skyline", pose = 3500, n = 3, size = 46, color = "#c8c8d8" }
+
+[extra]
+do = "counter"
+name = "Reversed Polarity"
+stance = 0
+pose = 1200
+
+[lines]
+intro = [
+  ["You wear a zipper, a buckle and two fillings. Think about it.", "Você usa zíper, fivela e duas obturações. Pense nisso.", "Llevas cremallera, hebilla y dos empastes. Piénsalo."],
+  ["I do not hate you. I simply remember better than you do.", "Não odeio você. Apenas tenho memória melhor que a sua.", "No te odio. Simplemente recuerdo mejor que tú."],
+]
+taunt = [
+  ["Steel? You brought steel? How very generous.", "Aço? Você trouxe aço? Quanta generosidade.", "¿Acero? ¿Trajiste acero? Qué generosidad."],
+  ["Men with uniforms and better aim have tried before you.", "Homens de farda e pontaria melhor já tentaram antes de você.", "Hombres con uniforme y mejor puntería lo intentaron antes que tú."],
+]
+win = [
+  ["Charles would ask me to help you up. Charles is not here.", "Charles me pediria para ajudar você. Charles não está aqui.", "Charles me pediría que te ayudara. Charles no está aquí."],
+  ["Take a message to your leaders: we will not be counted again.", "Leve um recado aos seus líderes: não seremos contados de novo.", "Lleva un mensaje a tus líderes: no volverán a contarnos."],
+]
+low = [
+  ["I was a boy behind a wire once. You are no wire.", "Já fui um menino atrás do arame. Você não chega a ser arame.", "Fui un niño tras una alambrada. Tú no llegas a alambrada."],
+]

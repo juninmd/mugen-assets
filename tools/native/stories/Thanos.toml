@@ -1,0 +1,42 @@
+motive = ["So many worlds folded into one arena is excess, and the Titan has always known what to do with excess.", "Tantos mundos dobrados em uma só arena é excesso, e o Titã sempre soube o que fazer com o excesso.", "Tantos mundos plegados en una sola arena es un exceso, y el Titán siempre supo qué hacer con el exceso."]
+
+[[forms]]
+name = "Cosmic Cube"
+element = "light"
+emblem = "reactor"
+color = "#6ad8ff"
+accent = "#ffffff"
+line = ["A cube that grants wishes. I only ever had the one.", "Um cubo que concede desejos. Eu só tive um desejo na vida.", "Un cubo que concede deseos. Yo solo tuve uno en la vida."]
+move = { do = "counter", name = "Reality Refused", stance = 0, pose = 1103, color = "#6ad8ff" }
+
+[[forms]]
+name = "Infinity Gauntlet"
+element = "dark"
+emblem = "crown"
+color = "#ffd23a"
+accent = "#a86aff"
+line = ["Six colors in one hand. Hear how quiet the stars became.", "Seis cores em uma só mão. Ouça como as estrelas se calaram.", "Seis colores en una mano. Oye cómo callaron las estrellas."]
+move = { do = "beam", name = "Six-Stone Edict", pose = 1000, size = 18, color = "#ffd86a" }
+
+[extra]
+do = "rush"
+name = "Sanctuary Charge"
+pose = [1103]
+speed = 5.5
+
+[lines]
+intro = [
+  ["I left my farm for this. The harvest will not wait for you.", "Deixei minha fazenda por isto. A colheita não vai esperar você.", "Dejé mi granja por esto. La cosecha no va a esperarte."],
+  ["Half of this crowd is cheering. That is the correct amount.", "Metade da plateia está torcendo. É a quantidade certa.", "La mitad del público aplaude. Es la cantidad correcta."],
+]
+taunt = [
+  ["You have courage. I have buried whole planets of courage.", "Você tem coragem. Já enterrei planetas inteiros de coragem.", "Tienes valor. He enterrado planetas enteros llenos de valor."],
+  ["Do not hurry. She has never been late for anyone.", "Não tenha pressa. Ela nunca se atrasou para ninguém.", "No tengas prisa. Ella nunca llegó tarde para nadie."],
+]
+win = [
+  ["I take no pleasure in this. I will watch the sunset anyway.", "Não sinto prazer nisso. Mesmo assim, vou ver o pôr do sol.", "No siento placer en esto. Igual miraré la puesta de sol."],
+  ["A toast, my Lady. Once more they fell, and you did not smile.", "Um brinde, minha Dama. Caíram de novo, e você não sorriu.", "Un brindis, mi Dama. Cayeron otra vez, y no sonreíste."],
+]
+low = [
+  ["So the scales can tip against me. How interesting.", "Então a balança também pode pesar contra mim. Interessante.", "Así que la balanza puede inclinarse contra mí. Interesante."],
+]

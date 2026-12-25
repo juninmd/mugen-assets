@@ -107,6 +107,8 @@ psychic = ["Telepathy and shapeshifting", "Telepatia e metamorfose", "Telepatía
 undead = ["Living dead", "Mortos-vivos", "Muertos vivientes"]
 kobudo = ["Escrima sticks and acrobatics", "Bastões de escrima e acrobacia", "Bastones de escrima y acrobacia"]
 amazon = ["Amazon warfare", "Combate amazona", "Combate amazona"]
+bounty = ["Brawling, hook and heavy guns", "Briga, gancho e armas pesadas", "Pelea, gancho y armas pesadas"]
+moonfire = ["Instinct and blue moonfire", "Instinto e fogo azul da lua", "Instinto y fuego azul de la luna"]
 
 [team]
 justice_league = ["Justice League", "Liga da Justiça", "Liga de la Justicia"]

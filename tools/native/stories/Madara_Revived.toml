@@ -1,0 +1,40 @@
+motive = ["Death bored him. He came to find out whether any world bred a second Hashirama, and to bury it in dreams if none did.", "A morte o entediava. Veio descobrir se algum mundo criou um segundo Hashirama, e afundar tudo em sonhos se nenhum criou.", "La muerte lo aburría. Vino a descubrir si algún mundo crió a un segundo Hashirama, y a hundirlo todo en sueños si ninguno lo hizo."]
+
+[[forms]]
+name = "Eternal Mangekyo"
+element = "fire"
+emblem = "eclipse"
+color = "#ff3a2a"
+accent = "#2a1a2a"
+line = ["My brother's eyes deserve a better view than you.", "Os olhos do meu irmão mereciam vista melhor que você.", "Los ojos de mi hermano merecen mejor vista que tú."]
+move = { do = "throw", name = "Chakra Siphon", pose = 400, toss = 600, drain = 40 }
+
+[[forms]]
+name = "Perfect Susanoo"
+element = "dark"
+emblem = "helm"
+color = "#5a7aff"
+accent = "#c8d8ff"
+line = ["Look up. No, higher. There is my belt.", "Olhe para cima. Não, mais. Aí é o meu cinto.", "Mira arriba. No, más. Ahí está mi cinturón."]
+move = { do = "pillar", name = "Horizon Splitter", pose = 1500, n = 4, size = 30, element = "wind", color = "#6a8aff" }
+
+[[forms]]
+name = "Six Paths Madara"
+element = "light"
+emblem = "moon"
+color = "#f0f0ff"
+accent = "#b06aff"
+line = ["Armies, gods, moons. I am running out of things to climb.", "Exércitos, deuses, luas. Está faltando coisa para eu escalar.", "Ejércitos, dioses, lunas. Se me acaban las cosas que escalar."]
+move = { do = "beam", name = "Moonlit Verdict", pose = 1000, element = "light", color = "#e8e0ff" }
+
+[extra]
+do = "blink"
+name = "Step Over the Fallen"
+pose = 310
+to = "behind"
+
+[lines]
+intro = [["Only one of you? Then bring the others. I can wait.", "Só você? Então chame os outros. Eu espero.", "¿Solo tú? Trae a los demás. Puedo esperar."], ["I read your file on the way here. It was one page.", "Li sua ficha no caminho para cá. Era uma página só.", "Leí tu expediente de camino aquí. Era una sola página."]]
+taunt = [["I kept one arm folded. Did you notice?", "Lutei de braço cruzado. Você reparou?", "Peleé con un brazo cruzado. ¿Lo notaste?"], ["Hope is what children call a plan that failed.", "Esperança é como criança chama um plano que falhou.", "Esperanza es como los niños llaman a un plan fallido."]]
+win = [["Sleep. The dream I built is kinder than this floor.", "Durma. O sonho que construí é mais gentil que este chão.", "Duerme. El sueño que construí es más amable que este suelo."], ["He would have lasted until sunset. You did not reach noon.", "Ele teria aguentado até o pôr do sol. Você não viu o meio-dia.", "Él habría durado hasta el ocaso. Tú no llegaste al mediodía."]]
+low = [["At last, my blood is moving. Do that again!", "Finalmente meu sangue acordou. Faça isso de novo!", "Por fin me hierve la sangre. ¡Hazlo otra vez!"]]

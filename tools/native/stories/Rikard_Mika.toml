@@ -1,0 +1,42 @@
+motive = ["Every stage in her world banned her after the fire. The Convergence has a crowd, no fire inspector and thousands of opening acts to burn through.", "Todo palco do seu mundo a proibiu depois do incêndio. A Convergência tem plateia, nenhum bombeiro e milhares de números de abertura.", "Todos los escenarios de su mundo la vetaron tras el incendio. La Convergencia tiene público, ningún inspector y miles de teloneros."]
+
+[[forms]]
+name = "Second Verse"
+element = "fire"
+emblem = "lotus"
+color = "#ff8a4a"
+accent = "#ffe0a0"
+line = ["New verse, same dress, twice the heat!", "Verso novo, mesmo vestido, o dobro do calor!", "¡Verso nuevo, mismo vestido, el doble de calor!"]
+move = { do = "counter", name = "Off-Beat Answer", pose = 1210, stance = 0 }
+
+[[forms]]
+name = "Afterburn"
+element = "fire"
+emblem = "ki_blaze"
+color = "#ff2a4a"
+accent = "#ffd23a"
+line = ["Don't look for the exit. Look at me!", "Não procure a saída. Olhe para mim!", "¡No busques la salida! ¡Mírame a mí!"]
+move = { do = "nova", name = "Curtain on Fire", pose = 3100 }
+
+[extra]
+do = "rise"
+name = "Spark Pirouette"
+pose = 1102
+speed = 9
+
+[lines]
+intro = [
+  ["Five, six, seven, eight... oh, you're my partner tonight?", "Cinco, seis, sete, oito... ah, você é meu par hoje?", "Cinco, seis, siete, ocho... ah, ¿tú eres mi pareja hoy?"],
+  ["Smell that? It's only the curtains. They always go first.", "Sentiu o cheiro? É só a cortina. Ela sempre vai primeiro.", "¿Hueles eso? Solo es el telón. Siempre cae primero."],
+]
+taunt = [
+  ["Two left feet and both of them on my mark. Tsk.", "Dois pés esquerdos, e os dois na minha marca. Tsc.", "Dos pies izquierdos, y los dos en mi marca. Tsk."],
+  ["You're counting. Dancers who count are already lost.", "Você está contando. Quem conta o passo já se perdeu.", "Estás contando. Quien cuenta los pasos ya se perdió."],
+]
+win = [
+  ["Take a bow. Oh, you already did.", "Agradeça ao público. Ah, você já está curvado.", "Haz una reverencia. Ah, ya la estás haciendo."],
+  ["Flowers burn in my hands, so throw applause instead.", "Flores queimam na minha mão, então joguem aplausos.", "Las flores se me queman en las manos. Mejor aplausos."],
+]
+low = [
+  ["My hem is burning, my knees are shaking... best show ever.", "A barra queimando, os joelhos tremendo... que show!", "El dobladillo arde, las rodillas tiemblan... ¡qué función!"],
+]

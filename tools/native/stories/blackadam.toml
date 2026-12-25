@@ -1,0 +1,40 @@
+motive = ["The rift opened above Kahndaq without asking permission. Its king has come to deliver the reply in person.", "A fenda se abriu sobre Kahndaq sem pedir licença. O rei veio entregar a resposta pessoalmente.", "La grieta se abrió sobre Kahndaq sin pedir permiso. Su rey vino a entregar la respuesta en persona."]
+
+[[forms]]
+name = "Chosen of the Pharaoh"
+element = "light"
+emblem = "crown"
+color = "#ffd84a"
+accent = "#c87a2a"
+line = ["I carried stone for tyrants. Now stone moves when I look at it.", "Carreguei pedra para tiranos. Hoje a pedra se move se eu olho.", "Cargué piedra para tiranos. Hoy la piedra se mueve si la miro."]
+move = { do = "rise", name = "Obelisk Ascent", pose = 1010, speed = 9 }
+
+[[forms]]
+name = "Wrath of Kahndaq"
+element = "lightning"
+emblem = "eclipse"
+color = "#fff0a0"
+accent = "#3a2a5a"
+line = ["You spoke my wife's name in anger. The sky heard you.", "Falou da minha esposa com desprezo. O céu ouviu.", "Hablaste con desprecio de mi esposa. El cielo te oyó."]
+move = { do = "beam", name = "Edict of the Black Sun", pose = 1117 }
+
+[extra]
+do = "throw"
+name = "Ancient Verdict"
+pose = 200
+toss = 1010
+
+[lines]
+intro = [
+  ["Do not bow. I want you standing when you understand.", "Não se curve. Quero você de pé quando entender.", "No te inclines. Te quiero de pie cuando lo entiendas."],
+  ["My throne has no guards. Consider why.", "Meu trono não tem guardas. Pense no motivo.", "Mi trono no tiene guardias. Piensa por qué."],
+]
+taunt = [
+  ["Your heroes hold trials. I hold borders.", "Seus heróis fazem julgamentos. Eu guardo fronteiras.", "Tus héroes hacen juicios. Yo guardo fronteras."],
+  ["I have buried empires with better posture than yours.", "Já enterrei impérios com postura melhor que a sua.", "He enterrado imperios con mejor postura que la tuya."],
+]
+win = [
+  ["Carve this into your walls, so your children need not learn it.", "Grave isto nos muros, para seus filhos não terem que aprender.", "Tállalo en tus muros, para que tus hijos no deban aprenderlo."],
+  ["You live. Tell them a cruel man allowed it.", "Você vive. Conte que um homem cruel permitiu.", "Vives. Cuéntales que un hombre cruel lo permitió."],
+]
+low = [["I was whipped before your nations had names. Again.", "Fui açoitado antes de seu país ter nome. Bata de novo.", "Me azotaron antes de que tu país tuviera nombre. Otra vez."]]

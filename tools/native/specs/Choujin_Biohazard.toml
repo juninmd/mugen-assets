@@ -30,6 +30,9 @@ trigger2 = command = "m_undead_march"
 trigger3 = command = "m_cerberus_pack"
 trigger4 = command = "m_crow_flock"
 trigger5 = command = "m_virus_leak"
+trigger6 = command = "m_contagion_cloud"
+trigger7 = command = "m_quarantine_breach"
+trigger8 = command = "m_dead_cell_regrowth"
 statetype = S
 ignorehitpause = 1
 '''

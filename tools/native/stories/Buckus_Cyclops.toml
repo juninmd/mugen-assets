@@ -1,0 +1,42 @@
+motive = ["Cerebro found young mutants scattered across the Convergence, and Scott entered to reach them before anyone else does.", "O Cérebro achou jovens mutantes espalhados pela Convergência, e Scott entrou para chegar até eles antes dos outros.", "Cerebro halló jóvenes mutantes dispersos por la Convergencia, y Scott entró para llegar a ellos antes que nadie."]
+
+[[forms]]
+name = "Optic Overload"
+element = "fire"
+emblem = "star"
+color = "#ff2a3a"
+accent = "#ffd23a"
+line = ["The visor is at its limit. Everyone behind me, now.", "O visor chegou no limite. Todo mundo para trás de mim, agora.", "El visor llegó al límite. Todos detrás de mí, ahora."]
+move = { do = "wave", name = "Floor Refraction", pose = 1000, n = 2 }
+
+[[forms]]
+name = "Phoenix Host"
+element = "fire"
+emblem = "ki_blaze"
+color = "#ff7a1a"
+accent = "#ffe08a"
+line = ["Jean, I can hear the fire singing. Help me hold the note.", "Jean, estou ouvindo o fogo cantar. Me ajude a segurar a nota.", "Jean, oigo cantar al fuego. Ayúdame a sostener la nota."]
+move = { do = "nova", name = "Rebirth Flare", pose = 3060, size = 66 }
+
+[extra]
+do = "counter"
+name = "Read the Angles"
+stance = 0
+pose = 1151
+
+[lines]
+intro = [
+  ["I ran this fight nine times in the Danger Room. You lost eight.", "Rodei essa luta nove vezes na Sala de Perigo. Você perdeu oito.", "Ensayé esta pelea nueve veces en la Sala de Peligro. Perdiste ocho."],
+  ["Class starts now. Lesson one: never stand in my line of sight.", "A aula começou. Primeira lição: nunca fique na minha linha de visão.", "Empieza la clase. Primera lección: nunca te pongas en mi línea de visión."],
+]
+taunt = [
+  ["Dodging the beam is easy. Dodging the bounce takes practice.", "Desviar do raio é fácil. Desviar do ricochete exige treino.", "Esquivar el rayo es fácil. Esquivar el rebote exige práctica."],
+  ["I see the world in red. You are just one more shade of it.", "Eu vejo o mundo em vermelho. Você é só mais um tom.", "Veo el mundo en rojo. Tú eres solo un tono más."],
+]
+win = [
+  ["Good effort. Report to the infirmary, then to the training room.", "Bom esforço. Passe na enfermaria e depois na sala de treino.", "Buen esfuerzo. Pasa por la enfermería y luego a entrenar."],
+  ["The plan had six steps. You fell on the third.", "O plano tinha seis passos. Você caiu no terceiro.", "El plan tenía seis pasos. Caíste en el tercero."],
+]
+low = [
+  ["If I close my eyes, my team goes dark. They stay open.", "Se eu fechar os olhos, meu time fica no escuro. Eles ficam abertos.", "Si cierro los ojos, mi equipo queda a oscuras. Siguen abiertos."],
+]

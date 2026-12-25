@@ -1,0 +1,31 @@
+motive = ["Centuries in the dark taught him to hate small kingdoms. The Convergence offers a throne that covers every world at once.", "Séculos no escuro o ensinaram a odiar reinos pequenos. A Convergência oferece um trono que cobre todos os mundos de uma vez.", "Siglos en la oscuridad le enseñaron a odiar los reinos pequeños. La Convergencia ofrece un trono que cubre todos los mundos a la vez."]
+
+[[forms]]
+name = "Youth Restored"
+element = "dark"
+emblem = "oni"
+color = "#6ae04a"
+accent = "#a84aff"
+line = ["My bones stopped creaking. Now the world may begin to.", "Meus ossos pararam de ranger. Agora é a vez do mundo.", "Mis huesos dejaron de crujir. Ahora le toca al mundo."]
+move = { do = "bolt", name = "King's Decree", pose = 1250, element = "lightning", color = "#c88aff" }
+
+[[forms]]
+name = "Demon King"
+element = "dark"
+emblem = "crown"
+color = "#a84aff"
+accent = "#ff4a6a"
+line = ["Close the police stations. From today the crime is me.", "Fechem as delegacias. A partir de hoje o crime sou eu.", "Cierren las comisarías. Desde hoy el crimen soy yo."]
+move = { do = "throw", name = "Sealing Jar Payback", pose = 500, toss = 1401 }
+
+[extra]
+do = "rise"
+name = "Fang of the Abyss"
+pose = 500
+speed = 9
+
+[lines]
+intro = [["Do you own a rice cooker? No? Then you may live a while.", "Você tem uma panela de arroz? Não? Então pode viver mais um pouco.", "¿Tienes una olla arrocera? ¿No? Entonces vivirás un rato."], ["I will pick your village by drawing lots. It is fairer.", "Vou escolher sua vila por sorteio. É mais justo.", "Elegiré tu aldea por sorteo. Es más justo."]]
+taunt = [["My children hatch angrier than that.", "Meus filhos saem do ovo mais bravos que isso.", "Mis hijos salen del huevo más furiosos que eso."], ["Brave. I remember brave ones. Briefly.", "Corajoso. Eu me lembro dos corajosos. Por pouco tempo.", "Valiente. Recuerdo a los valientes. Por poco tiempo."]]
+win = [["Mark this date in the calendar. In black.", "Marquem esta data no calendário. De preto.", "Marquen esta fecha en el calendario. En negro."], ["The silence after a scream: that is my anthem.", "O silêncio depois do grito: esse é o meu hino.", "El silencio después del grito: ese es mi himno."]]
+low = [["No jar will hold me again! Do you hear? None!", "Nenhum pote vai me prender de novo! Ouviu? Nenhum!", "¡Ninguna vasija volverá a encerrarme! ¿Oíste? ¡Ninguna!"]]

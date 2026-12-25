@@ -1,0 +1,42 @@
+motive = ["A thousand guilty souls gathered under one roof: the Spirit smelled them from the highway, and Johnny lost the reins.", "Mil almas culpadas sob o mesmo teto: o Espírito farejou da estrada, e Johnny não conseguiu mais segurar o guidão.", "Mil almas culpables bajo un mismo techo: el Espíritu las olió desde la carretera, y Johnny perdió el manillar."]
+
+[[forms]]
+name = "Spirit of Vengeance"
+element = "fire"
+emblem = "wolf"
+color = "#ff7a1a"
+accent = "#ffd23a"
+line = ["Johnny stepped out. You are speaking with the passenger now.", "O Johnny saiu. Agora você está falando com o carona.", "Johnny salió. Ahora hablas con el pasajero."]
+move = { do = "throw", name = "Chain Reel", pose = 221, toss = 240 }
+
+[[forms]]
+name = "King of Hell"
+element = "fire"
+emblem = "crown"
+color = "#ff3a00"
+accent = "#ffffff"
+line = ["I took the devil's chair. It was still warm.", "Tomei a cadeira do diabo. Ainda estava quente.", "Le quité la silla al diablo. Todavía estaba tibia."]
+move = { do = "nova", name = "Throne of Cinders", pose = 3050, size = 68, color = "#ff5a1a" }
+
+[extra]
+do = "rise"
+name = "Burning Wheelie"
+pose = 240
+speed = 9
+
+[lines]
+intro = [
+  ["I passed nine sins on the way here. You have ten.", "Passei por nove pecados no caminho. Você tem dez.", "Pasé nueve pecados en el camino. Tú tienes diez."],
+  ["The bike stays running. This is a short stop.", "A moto fica ligada. É só uma parada rápida.", "La moto queda encendida. Es una parada corta."],
+]
+taunt = [
+  ["You sweat. I have nothing left that can.", "Você sua. Eu já não tenho com o quê.", "Tú sudas. Yo ya no tengo con qué."],
+  ["The one you hurt remembers. So does the fire.", "Quem você feriu lembra. O fogo também.", "A quien heriste no olvida. El fuego tampoco."],
+]
+win = [
+  ["You still have a soul. Take better care of it than I did.", "Você ainda tem alma. Cuide melhor dela do que eu cuidei.", "Aún tienes alma. Cuídala mejor que yo."],
+  ["Debt collected. The road is calling.", "Dívida cobrada. A estrada está chamando.", "Deuda cobrada. La carretera me llama."],
+]
+low = [
+  ["Go on, put the fire out. The devil has been trying for years.", "Vai, apague o fogo. O diabo tenta isso há anos.", "Anda, apaga el fuego. El diablo lleva años intentándolo."],
+]

@@ -1,0 +1,42 @@
+motive = ["The tide washed a glowing invitation onto her beach. She wants to know if her roda works on people who learned to fight on other planets.", "A maré trouxe um convite brilhante até a sua praia. Ela quer ver se a roda funciona com quem aprendeu a lutar em outro planeta.", "La marea dejó una invitación brillante en su playa. Quiere saber si su roda funciona con quien aprendió a pelear en otro planeta."]
+
+[[forms]]
+name = "Berimbau Trance"
+element = "wind"
+emblem = "pinwheel"
+color = "#f0d070"
+accent = "#ffffff"
+line = ["Can you hear the berimbau? It just sped up.", "Está ouvindo o berimbau? O toque acelerou.", "¿Oyes el berimbau? El toque se aceleró."]
+move = { do = "blink", name = "Malandra Turn", pose = 1101 }
+
+[[forms]]
+name = "Desert Sting"
+element = "earth"
+emblem = "cyclone"
+color = "#d89a2a"
+accent = "#7ad04a"
+line = ["The sand is dancing with me now. Watch your ankles!", "Agora a areia dança comigo. Cuidado com as canelas!", "Ahora la arena baila conmigo. ¡Cuidado con los tobillos!"]
+move = { do = "nova", name = "Eye of the Dune", pose = 3000 }
+
+[extra]
+do = "rise"
+name = "Tail Flip"
+pose = 1000
+speed = 9
+
+[lines]
+intro = [
+  ["Barefoot, sunny day, someone to kick. Perfect morning.", "Pé no chão, sol e alguém para chutar. Manhã perfeita.", "Descalza, con sol y alguien a quien patear. Mañana perfecta."],
+  ["Come into the circle. Leaving is the hard part.", "Entra na roda. Difícil é sair.", "Entra en la roda. Lo difícil es salir."],
+]
+taunt = [
+  ["You guard your face so well. Pity about the back of the neck.", "Que guarda boa aí na frente. Pena a nuca.", "Qué buena guardia, por delante. Lástima la nuca."],
+  ["From down here everybody's defense looks silly.", "Daqui de baixo, a defesa de todo mundo é engraçada.", "Desde aquí abajo, la defensa de todos da risa."],
+]
+win = [
+  ["Relax, it only tingles until Tuesday.", "Relaxa, só formiga até terça.", "Tranquilo, solo hormiguea hasta el martes."],
+  ["Lost to a girl doing a handstand. Tell it with pride.", "Perdeu para uma garota de ponta-cabeça. Conte com orgulho.", "Perdiste contra una chica cabeza abajo. Cuéntalo con orgullo."],
+]
+low = [
+  ["Careful. A cornered scorpion plays no ginga.", "Cuidado. Escorpião encurralado não fica só na ginga.", "Cuidado. Un escorpión acorralado ya no juega."],
+]
