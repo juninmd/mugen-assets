@@ -1,0 +1,242 @@
+[[bond]]
+a = "Itachi"
+b = "Sasuke_Akatsuki"
+kind = "family"
+a_opens = ["You are standing straighter. Have you been eating?", "Sua postura melhorou. Tem comido direito?", "Tu postura ha mejorado. ¿Estás comiendo bien?"]
+b_answers = ["You don't get to ask that. Not after leaving me the bill.", "Você não pode perguntar isso. Não depois do que me deixou.", "No puedes preguntar eso. No después de lo que me dejaste."]
+b_opens = ["Tell me the whole story this time. No illusions.", "Desta vez me conte a história inteira. Sem ilusão.", "Esta vez cuéntame toda la historia. Sin ilusiones."]
+a_answers = ["It is short: I chose the village, and then I chose you.", "É curta: escolhi a vila, e depois escolhi você.", "Es corta: elegí la aldea, y después te elegí a ti."]
+
+[[bond]]
+a = "Hashirama"
+b = "Madara_Revived"
+kind = "rival"
+a_opens = ["Madara! I brought a flat stone. Bet it still crosses the river!", "Madara! Trouxe uma pedra chata. Aposto que ainda cruza o rio!", "¡Madara! Traje una piedra plana. ¡Seguro que aún cruza el río!"]
+b_answers = ["Put the stone down and grow your forest. I waited a century.", "Largue a pedra e erga sua floresta. Esperei um século.", "Suelta la piedra y alza tu bosque. Esperé un siglo."]
+b_opens = ["Everyone else here is noise. Come, Hashirama.", "O resto aqui é só barulho. Venha, Hashirama.", "Los demás aquí son ruido. Ven, Hashirama."]
+a_answers = ["You came back from death to see me? I am so touched!", "Voltou da morte só para me ver? Fiquei emocionado!", "¿Volviste de la muerte para verme? ¡Me emocionas!"]
+
+[[bond]]
+a = "Hashirama"
+b = "Tobirama"
+kind = "family"
+a_opens = ["Little brother! I lost the village budget at dice again.", "Irmãozinho! Perdi o orçamento da vila nos dados de novo.", "¡Hermanito! Perdí otra vez el presupuesto en los dados."]
+b_answers = ["I know. I swapped the bag for pebbles last night.", "Eu sei. Troquei a bolsa por pedrinhas ontem à noite.", "Lo sé. Anoche cambié la bolsa por piedritas."]
+b_opens = ["Stop sulking, brother. You are the God of Shinobi.", "Pare de fazer bico, irmão. Você é o Deus dos Shinobi.", "Deja el puchero, hermano. Eres el Dios de los Shinobi."]
+a_answers = ["Gods need compliments too! You never praise my bonsai!", "Deus também precisa de elogio! Você nunca elogia meu bonsai!", "¡Los dioses también quieren halagos! ¡Nunca elogias mi bonsái!"]
+
+[[bond]]
+a = "Tobirama"
+b = "Madara_Revived"
+kind = "enemy"
+a_opens = ["I warned them to seal your grave with nine locks, not one.", "Avisei para lacrar seu túmulo com nove selos, não um.", "Avisé que sellaran tu tumba con nueve cerrojos, no con uno."]
+b_answers = ["Izuna sends his regards, and so does this fan.", "Izuna manda lembranças, e este leque também.", "Izuna te manda saludos, y este abanico también."]
+b_opens = ["You took my brother with one cut. I count the days.", "Você levou meu irmão com um só corte. Eu conto os dias.", "Te llevaste a mi hermano de un solo tajo. Cuento los días."]
+a_answers = ["It was war, and he was fast. I was faster.", "Era guerra, e ele era rápido. Eu fui mais.", "Era la guerra, y él era rápido. Yo lo fui más."]
+
+[[bond]]
+a = "Tobirama"
+b = "Sasuke_Akatsuki"
+kind = "enemy"
+a_opens = ["Those eyes again. Your clan loves too much, then it burns.", "Esses olhos de novo. Seu clã ama demais, depois queima.", "Otra vez esos ojos. Tu clan ama demasiado, y luego arde."]
+b_answers = ["You wrote the rules that caged us. I am here to unwrite them.", "Você escreveu as regras que nos prenderam. Vim apagá-las.", "Tú escribiste las reglas que nos enjaularon. Vengo a borrarlas."]
+b_opens = ["You put the Uchiha at the edge of the village. Why?", "Você pôs os Uchiha na beira da vila. Por quê?", "Pusiste a los Uchiha al borde de la aldea. ¿Por qué?"]
+a_answers = ["To watch you. I admit it watched the wrong thing.", "Para vigiar vocês. Admito que vigiei a coisa errada.", "Para vigilarlos. Admito que vigilé lo que no era."]
+
+[[bond]]
+a = "Jiraiya"
+b = "Tsunade"
+kind = "teammate"
+a_opens = ["If I win, you buy me a drink. Bet against me, please!", "Se eu ganhar, você paga a bebida. Aposta contra mim, vai!", "Si gano, me invitas un trago. ¡Apuesta contra mí, anda!"]
+b_answers = ["Fine, I bet you lose. Now you have to come back alive.", "Tá, aposto que você perde. Agora trate de voltar vivo.", "Bien, apuesto a que pierdes. Ahora tienes que volver vivo."]
+b_opens = ["Were you peeking at the baths again? I still have this fist.", "Espiando as termas de novo? Ainda tenho este punho.", "¿Otra vez espiando las termas? Todavía tengo este puño."]
+a_answers = ["Six broken ribs taught me to use a longer telescope!", "Seis costelas quebradas me ensinaram a comprar uma luneta!", "¡Seis costillas rotas me enseñaron a usar un catalejo!"]
+
+[[bond]]
+a = "Jiraiya"
+b = "Orochimaru"
+kind = "teammate"
+a_opens = ["I chased you for years. You could've left a note.", "Corri atrás de você por anos. Podia ter deixado um bilhete.", "Te perseguí durante años. Podrías haber dejado una nota."]
+b_answers = ["I left you alive at the border. Read that, Jiraiya.", "Deixei você vivo na fronteira. Leia isso, Jiraiya.", "Te dejé vivo en la frontera. Lee eso, Jiraiya."]
+b_opens = ["Still teaching orphans and writing filth, I see.", "Ainda ensinando órfãos e escrevendo bobagem, pelo visto.", "Sigues enseñando a huérfanos y escribiendo tonterías, veo."]
+a_answers = ["My orphans visit me. Who visits you, old friend?", "Meus órfãos me visitam. E você, velho amigo, quem visita?", "Mis huérfanos me visitan. ¿Y a ti quién, viejo amigo?"]
+
+[[bond]]
+a = "Orochimaru"
+b = "Tsunade"
+kind = "enemy"
+a_opens = ["My offer stands, Tsunade. Two graves, two reunions.", "Minha oferta continua, Tsunade. Duas covas, dois reencontros.", "Mi oferta sigue en pie, Tsunade. Dos tumbas, dos reencuentros."]
+b_answers = ["Say their names and I'll put your jaw in the next county.", "Diga o nome deles e seu queixo vai parar na outra vila.", "Di sus nombres y tu mandíbula acabará en otra aldea."]
+b_opens = ["How are those arms, Orochimaru? Still numb?", "Como vão os braços, Orochimaru? Ainda dormentes?", "¿Qué tal los brazos, Orochimaru? ¿Siguen dormidos?"]
+a_answers = ["I changed the arms, dear. And everything attached.", "Troquei os braços, querida. E tudo que vinha junto.", "Cambié los brazos, querida. Y todo lo que venía con ellos."]
+
+[[bond]]
+a = "Hiruzen"
+b = "Orochimaru"
+kind = "mentor"
+a_opens = ["I saw the lab and I let you go. That error wears your face.", "Vi o laboratório e deixei você fugir. Meu erro tem seu rosto.", "Vi el laboratorio y te dejé ir. Mi error tiene tu cara."]
+b_answers = ["You hesitated, sensei. It was your finest lesson.", "O senhor hesitou, sensei. Foi sua melhor aula.", "Usted dudó, sensei. Fue su mejor lección."]
+b_opens = ["You look tired, sensei. Shall I end the class?", "O senhor parece cansado, sensei. Encerro a aula?", "Se ve cansado, sensei. ¿Doy por terminada la clase?"]
+a_answers = ["Sit down, boy. You left before the last chapter.", "Sente, menino. Você saiu antes do último capítulo.", "Siéntate, muchacho. Te fuiste antes del último capítulo."]
+
+[[bond]]
+a = "Hiruzen"
+b = "Naruto_Start"
+kind = "mentor"
+a_opens = ["Naruto. My stone face has a mustache this morning.", "Naruto. Meu rosto de pedra amanheceu de bigode.", "Naruto. Mi rostro de piedra amaneció con bigote."]
+b_answers = ["It looks better, gramps! And mine goes right beside it!", "Ficou melhor, vovô! E o meu vai ficar bem do lado!", "¡Quedó mejor, abuelo! ¡Y el mío irá justo al lado!"]
+b_opens = ["Old man, if I beat you I get the hat! Just today!", "Velhote, se eu te vencer fico com o chapéu! Só hoje!", "¡Viejo, si te gano me das el sombrero! ¡Solo por hoy!"]
+a_answers = ["It is heavier than it looks. But come, try it on.", "Pesa mais do que parece. Mas venha, experimente.", "Pesa más de lo que parece. Pero ven, pruébatelo."]
+
+[[bond]]
+a = "Jiraiya"
+b = "Minato"
+kind = "mentor"
+a_opens = ["You named your boy after my book. I still can't believe it.", "Você deu ao menino o nome do meu herói. Até hoje não acredito.", "Le pusiste a tu hijo el nombre de mi héroe. Aún no lo creo."]
+b_answers = ["It was your least popular novel, sensei, and my favorite.", "Foi seu livro que menos vendeu, sensei, e o meu favorito.", "Fue su novela menos vendida, sensei, y mi favorita."]
+b_opens = ["Sensei, thank you for looking after him.", "Sensei, obrigado por cuidar dele.", "Sensei, gracias por cuidar de él."]
+a_answers = ["I was late to it, Minato. Hit me once, I've earned it.", "Demorei demais, Minato. Me dê um soco, eu mereço.", "Llegué tarde, Minato. Dame un golpe, me lo gané."]
+
+[[bond]]
+a = "Jiraiya"
+b = "Naruto_Start"
+kind = "mentor"
+a_opens = ["Today's training: pop that water balloon. I'll be, uh, nearby.", "Treino de hoje: estourar o balão. Eu estarei, ahn, por perto.", "Entrenamiento de hoy: revienta el globo. Yo estaré, eh, cerca."]
+b_answers = ["Nearby means the bathhouse! I'm telling everyone!", "Por perto quer dizer nas termas! Vou contar pra todo mundo!", "¡Cerca quiere decir en las termas! ¡Se lo diré a todos!"]
+b_opens = ["Pervy Sage! You emptied my frog wallet!", "Sábio Tarado! Você esvaziou minha carteira de sapo!", "¡Sabio Pervertido! ¡Vaciaste mi monedero de rana!"]
+a_answers = ["Tuition, kid! World-class teachers aren't free.", "Mensalidade, garoto! Professor de elite custa caro.", "¡La matrícula, chico! Un maestro de élite no es gratis."]
+
+[[bond]]
+a = "Jiraiya"
+b = "Pain"
+kind = "mentor"
+a_opens = ["Nagato, is that you in there? You used to cry over fish.", "Nagato, é você aí dentro? Você chorava por causa de peixe.", "Nagato, ¿eres tú ahí dentro? Antes llorabas por un pez."]
+b_answers = ["The boy you fed is dead, sensei. I am what the rain left.", "O menino que o senhor alimentou morreu. Sobrou a chuva.", "El niño que usted alimentó murió, sensei. Quedó la lluvia."]
+b_opens = ["You taught us to survive, sensei, and then you walked away.", "O senhor nos ensinou a sobreviver, sensei, e foi embora.", "Nos enseñó a sobrevivir, sensei, y después se marchó."]
+a_answers = ["I did. I have regretted that road at every inn since.", "Fui. E me arrependi dessa estrada em cada pousada.", "Así fue. Y en cada posada he lamentado ese camino."]
+
+[[bond]]
+a = "Minato"
+b = "Naruto_Sennin"
+kind = "family"
+a_opens = ["You have your mother's chin. And her temper, I hope?", "Você tem o queixo da sua mãe. E o gênio dela, espero?", "Tienes el mentón de tu madre. ¿Y su carácter, espero?"]
+b_answers = ["Double! And I still owe you a punch for the fox, Dad!", "Em dobro! E ainda te devo um soco pela raposa, pai!", "¡El doble! ¡Y aún te debo un puñetazo por el zorro, papá!"]
+b_opens = ["Dad! Watch this! I finished your jutsu!", "Pai! Olha isso! Eu terminei o seu jutsu!", "¡Papá! ¡Mira esto! ¡Terminé tu jutsu!"]
+a_answers = ["I spent three years on half of that. Show me again, slowly.", "Levei três anos para fazer a metade. Mostra de novo, devagar.", "Tardé tres años en la mitad. Muéstramelo otra vez, despacio."]
+
+[[bond]]
+a = "Minato"
+b = "Obito"
+kind = "mentor"
+a_opens = ["I put your name on the stone, Obito. I read it every week.", "Gravei seu nome na pedra, Obito. Eu o lia toda semana.", "Puse tu nombre en la piedra, Obito. Lo leía cada semana."]
+b_answers = ["You were the fastest man alive, sensei. You were still late.", "O homem mais rápido do mundo, sensei. E chegou atrasado.", "El hombre más rápido del mundo, sensei. Y llegó tarde."]
+b_opens = ["Still throwing kunai at ghosts, Fourth?", "Ainda jogando kunai em fantasma, Quarto?", "¿Sigues lanzando kunais a fantasmas, Cuarto?"]
+a_answers = ["Only at one. He used to help old ladies with their bags.", "Só em um. Ele ajudava as velhinhas com as sacolas.", "Solo a uno. Antes ayudaba a las ancianas con las bolsas."]
+
+[[bond]]
+a = "Naruto_Sennin"
+b = "Pain"
+kind = "enemy"
+a_opens = ["Our teacher wrote about peace. You read it too, didn't you?", "Nosso mestre escreveu sobre a paz. Você também leu, né?", "Nuestro maestro escribió sobre la paz. Tú también lo leíste, ¿no?"]
+b_answers = ["I read it in the rain. The ink did not survive.", "Li na chuva. A tinta não resistiu.", "Lo leí bajo la lluvia. La tinta no sobrevivió."]
+b_opens = ["You stand in the crater that was your home. What is your answer?", "Você está na cratera que era sua casa. Qual é a resposta?", "Estás en el cráter que fue tu hogar. ¿Cuál es tu respuesta?"]
+a_answers = ["I'm furious. And I'm still going to sit down and talk to you.", "Estou furioso. E mesmo assim vou sentar e conversar com você.", "Estoy furioso. Y aun así voy a sentarme a hablar contigo."]
+
+[[bond]]
+a = "Naruto_Start"
+b = "Sasuke_Akatsuki"
+kind = "rival"
+a_opens = ["Sasuke! Sakura saved you a seat, so quit sulking and come home!", "Sasuke! A Sakura guardou seu lugar, para de drama e volta!", "¡Sasuke! Sakura te guardó un sitio, ¡deja el drama y vuelve!"]
+b_answers = ["Give the seat away, loser. I burned the house.", "Dê o lugar para outro, fracassado. Eu queimei a casa.", "Dale el sitio a otro, perdedor. Yo quemé la casa."]
+b_opens = ["You were last in class. Why are you always in front of me?", "Você era o último da turma. Por que está sempre na minha frente?", "Eras el último de la clase. ¿Por qué siempre estás delante?"]
+a_answers = ["'Cause somebody has to block the road you're taking!", "Porque alguém tem que fechar essa estrada que você pegou!", "¡Porque alguien tiene que cortarte ese camino!"]
+
+[[bond]]
+a = "Deidara"
+b = "Sasuke_Akatsuki"
+kind = "enemy"
+a_opens = ["I blew myself up for you, and you didn't even clap, hm!", "Eu me explodi por você, e você nem bateu palma, hm!", "Me hice explotar por ti y ni siquiera aplaudiste, ¡hm!"]
+b_answers = ["It was loud. I was thinking about something else.", "Fez barulho. Eu estava pensando em outra coisa.", "Hizo ruido. Yo estaba pensando en otra cosa."]
+b_opens = ["You again. How many times do you plan to explode?", "Você de novo. Quantas vezes pretende explodir?", "Tú otra vez. ¿Cuántas veces piensas explotar?"]
+a_answers = ["Until those smug eyes finally open wide, hm!", "Até esses olhos metidos se arregalarem, hm!", "¡Hasta que esos ojos engreídos se abran de asombro, hm!"]
+
+[[bond]]
+a = "Deidara"
+b = "Itachi"
+kind = "rival"
+a_opens = ["I trained my left eye for years just to insult yours, hm.", "Treinei o olho esquerdo por anos só para ofender os seus, hm.", "Entrené el ojo izquierdo años solo para insultar los tuyos, hm."]
+b_answers = ["Then look at your feet. That clay is wrapped around you.", "Então olhe para os pés. A argila está enrolada em você.", "Entonces mira tus pies. La arcilla te envuelve a ti."]
+b_opens = ["We needed your skill, Deidara, not your approval.", "Precisávamos do seu talento, Deidara, não da sua opinião.", "Necesitábamos tu talento, Deidara, no tu aprobación."]
+a_answers = ["Worst job interview of my life! And I called it art, hm!", "Pior entrevista de emprego da vida! E ainda achei arte, hm!", "¡La peor entrevista de trabajo! Y encima me pareció arte, ¡hm!"]
+
+[[bond]]
+a = "Deidara"
+b = "Obito"
+kind = "teammate"
+a_opens = ["Tobi! Why are you talking in that deep voice, hm?", "Tobi! Que voz grossa é essa agora, hm?", "¡Tobi! ¿Y esa voz tan grave, hm?"]
+b_answers = ["Senpai was loud, reckless and kind. I did not plan for the last.", "O senpai era barulhento, louco e gentil. Com isso não contei.", "Eras ruidoso, temerario y amable, senpai. Lo último no lo preví."]
+b_opens = ["Senpai! Tobi stepped on one of your little birds!", "Senpai! O Tobi pisou num dos seus passarinhos!", "¡Senpai! ¡Tobi pisó uno de tus pajaritos!"]
+a_answers = ["That was a mine, you idiot! Don't lift your foot, hm!", "Isso era uma mina, seu tonto! Não levanta o pé, hm!", "¡Eso era una mina, tonto! ¡No levantes el pie, hm!"]
+
+[[bond]]
+a = "Madara_Revived"
+b = "Obito"
+kind = "mentor"
+a_opens = ["I pulled you from under a rock, boy. Where is my moon?", "Tirei você de baixo de uma pedra, garoto. Cadê minha lua?", "Te saqué de debajo de una roca, chico. ¿Dónde está mi luna?"]
+b_answers = ["You also dropped the rock, old man. I worked that out late.", "A pedra também foi obra sua, velho. Demorei a entender.", "La roca también fue obra tuya, viejo. Tardé en entenderlo."]
+b_opens = ["I wore your name for years. It fit badly.", "Usei seu nome por anos. Nunca me serviu direito.", "Llevé tu nombre durante años. Me quedaba mal."]
+a_answers = ["Naturally. You kept crying inside it.", "É claro. Você vivia chorando dentro dele.", "Por supuesto. No dejabas de llorar dentro de él."]
+
+[[bond]]
+a = "Orochimaru"
+b = "Sasuke_Akatsuki"
+kind = "mentor"
+a_opens = ["Three years of lessons, and you walked out, Sasuke. So rude.", "Três anos de aulas e você foi embora, Sasuke. Que ingratidão.", "Tres años de clases y te marchaste, Sasuke. Qué ingratitud."]
+b_answers = ["You taught me to take what I need. You were the exam.", "Você me ensinou a tomar o que preciso. Você foi a prova.", "Me enseñaste a tomar lo que necesito. Tú fuiste el examen."]
+b_opens = ["Didn't I seal you away already, snake?", "Eu já não tinha selado você, cobra?", "¿No te había sellado ya, serpiente?"]
+a_answers = ["I keep spares. Is that a wrinkle? You should sleep more.", "Tenho cópias. Isso é olheira? Você devia dormir mais.", "Guardo repuestos. ¿Eso son ojeras? Deberías dormir más."]
+
+[[bond]]
+a = "Naruto_Start"
+b = "Tsunade"
+kind = "friend"
+a_opens = ["Granny Tsunade! I bet the necklace I can knock you down!", "Vovó Tsunade! Aposto o colar que eu te derrubo!", "¡Abuela Tsunade! ¡Apuesto el collar a que te tumbo!"]
+b_answers = ["One finger, brat. That's all you get, same as last time.", "Um dedo só, pirralho. É o que você leva, como da outra vez.", "Un dedo, mocoso. Es todo lo que tendrás, como la otra vez."]
+b_opens = ["You have my little brother's grin. Don't you dare die on me.", "Você sorri igual ao meu irmãozinho. Nem pense em morrer.", "Sonríes como mi hermanito. Ni se te ocurra morirte."]
+a_answers = ["Dying's not in the plan! I need that hat of yours, granny!", "Morrer não está no plano! Eu preciso do seu chapéu, vovó!", "¡Morir no está en el plan! ¡Necesito tu sombrero, abuela!"]
+
+[[bond]]
+a = "Hashirama"
+b = "Tsunade"
+kind = "family"
+a_opens = ["Tsuna! You grew! Did you keep up the dice, my little star?", "Tsuna! Como cresceu! Continua nos dados, minha estrelinha?", "¡Tsuna! ¡Cuánto creciste! ¿Sigues con los dados, mi estrellita?"]
+b_answers = ["Grandpa, you taught me to gamble. The whole debt is yours.", "Vovô, foi o senhor que me ensinou a apostar. A dívida é sua.", "Abuelo, tú me enseñaste a apostar. La deuda es toda tuya."]
+b_opens = ["They made me Hokage, Grandpa. I read your notes every night.", "Virei Hokage, vovô. Leio suas anotações toda noite.", "Soy Hokage, abuelo. Leo tus notas todas las noches."]
+a_answers = ["Those are mostly mushroom recipes! But I'm so proud!", "Quase tudo ali é receita de cogumelo! Mas que orgulho!", "¡Casi todas son recetas de setas! ¡Pero qué orgullo!"]
+
+[[bond]]
+a = "Jiraiya"
+b = "Naruto_Sennin"
+kind = "mentor"
+a_opens = ["Look at those toad eyes! You even skipped the warts, show-off!", "Olha esses olhos de sapo! E sem verruga, seu exibido!", "¡Mira esos ojos de sapo! ¡Y sin verrugas, presumido!"]
+b_answers = ["I split a popsicle for you, sensei. I still have your half.", "Dividi um picolé com você, mestre. Ainda guardo sua metade.", "Partí un helado contigo, maestro. Aún guardo tu mitad."]
+b_opens = ["I'm writing the sequel, Pervy Sage. It gets a happy ending.", "Estou escrevendo a continuação, Sábio Tarado. Com final feliz.", "Escribo la secuela, Sabio Pervertido. Tendrá un final feliz."]
+a_answers = ["Then hit me like a last page, kid. Make it worth reading!", "Então bate como última página, garoto. Que valha a leitura!", "Pues pega como última página, chico. ¡Que valga la lectura!"]
+
+[[bond]]
+a = "Minato"
+b = "TheFlashnew52"
+kind = "rival"
+a_opens = ["You actually run the whole distance? That sounds exhausting.", "Você corre a distância inteira mesmo? Que canseira.", "¿De verdad corres toda la distancia? Suena agotador."]
+b_answers = ["Hey, teleporting is cheating! The view is the best part.", "Ei, teleporte é trapaça! A paisagem é a melhor parte.", "¡Oye, teletransportarse es trampa! El paisaje es lo mejor."]
+b_opens = ["Race you to the ramen stand. No knives in the ground!", "Corrida até a barraca de ramen. Sem faca no chão!", "Carrera hasta el puesto de ramen. ¡Sin cuchillos en el suelo!"]
+a_answers = ["Too late, I marked the counter at breakfast. Yours is the miso.", "Tarde demais, marquei o balcão no café. O seu é o de missô.", "Tarde, marqué el mostrador en el desayuno. El tuyo es el de miso."]
+
+[[bond]]
+a = "Tsunade"
+b = "IncredibleHulk"
+kind = "rival"
+a_opens = ["Big, green and angry. I have a slug who gives better hugs.", "Grande, verde e bravo. Minha lesma abraça melhor.", "Grande, verde y enojado. Mi babosa abraza mejor."]
+b_answers = ["Hulk not want hug! ...How big is slug?", "Hulk não quer abraço! ...Lesma é grande quanto?", "¡Hulk no quiere abrazo! ...¿Cómo de grande es babosa?"]
+b_opens = ["Tiny lady make big hole. Hulk make BIGGER hole!", "Moça pequena faz buraco grande. Hulk faz buraco MAIOR!", "Mujer pequeña hace agujero grande. ¡Hulk hace uno MÁS GRANDE!"]
+a_answers = ["Tiny? Loser pays for the arena. I never pay, big guy.", "Pequena? Quem perder paga a arena. E eu nunca pago, grandão.", "¿Pequeña? Quien pierda paga la arena. Y yo nunca pago, grandote."]

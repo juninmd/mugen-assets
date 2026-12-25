@@ -1,0 +1,31 @@
+motive = ["Hundreds of fighters from every universe, all giving off energy for free. To him it is not a tournament, it is a buffet with data.", "Centenas de lutadores de todos os universos liberando energia de graça. Para ele não é torneio, é um rodízio com dados.", "Cientos de luchadores de todos los universos soltando energía gratis. Para él no es un torneo, es un bufé con datos."]
+
+[[forms]]
+name = "Energy Thief"
+element = "lightning"
+emblem = "reactor"
+color = "#ff4a5a"
+accent = "#ffd23a"
+line = ["Palms open, meters rising. Continue attacking, please.", "Palmas abertas, medidores subindo. Continue atacando, por favor.", "Palmas abiertas, medidores subiendo. Sigue atacando, por favor."]
+move = { do = "power", name = "Emergency Reserve", pose = 3100 }
+
+[[forms]]
+name = "Android 20"
+element = "lightning"
+emblem = "reactor"
+color = "#ff2a4a"
+accent = "#ffffff"
+line = ["I discarded my body. The grudge fit perfectly in this one.", "Descartei meu corpo. O rancor coube direitinho neste aqui.", "Descarté mi cuerpo. El rencor cupo perfecto en este."]
+move = { do = "rush", name = "Red Palm Procedure", pose = [2200, 210, 2200], speed = 6, drain = 50 }
+
+[extra]
+do = "counter"
+name = "Predicted Pattern"
+stance = 0
+pose = 210
+
+[lines]
+intro = [["Stand still. My spies only filmed your left side.", "Fique parado. Meus espiões só filmaram seu lado esquerdo.", "Quédate quieto. Mis espías solo filmaron tu lado izquierdo."], ["Subject awake, hostile and full of energy. Excellent.", "Cobaia acordada, hostil e cheia de energia. Excelente.", "Sujeto despierto, hostil y lleno de energía. Excelente."]]
+taunt = [["That blow was on page 212 of my notes.", "Esse golpe estava na página 212 das minhas anotações.", "Ese golpe estaba en la página 212 de mis notas."], ["Shout louder. Anger raises the voltage.", "Grite mais alto. A raiva aumenta a voltagem.", "Grita más fuerte. La ira sube el voltaje."]]
+win = [["Result archived. Subject useful only as a battery.", "Resultado arquivado. Cobaia útil apenas como pilha.", "Resultado archivado. Sujeto útil solo como batería."], ["Twenty years of hatred, and still within warranty.", "Vinte anos de ódio, e ainda dentro da garantia.", "Veinte años de odio, y todavía en garantía."]]
+low = [["Impossible! The satellite data never showed this!", "Impossível! Os dados do satélite nunca mostraram isso!", "¡Imposible! ¡Los datos del satélite nunca mostraron esto!"]]

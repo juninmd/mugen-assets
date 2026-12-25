@@ -1,0 +1,40 @@
+motive = ["Among the worlds crossing the rift there is a red sun and a skyline she still draws from memory.", "Entre os mundos que cruzam a fenda há um sol vermelho e uma cidade que ela ainda desenha de memória.", "Entre los mundos que cruzan la grieta hay un sol rojo y una ciudad que ella aún dibuja de memoria."]
+
+[[forms]]
+name = "Yellow Sun Surge"
+element = "light"
+emblem = "star"
+color = "#ffd84a"
+accent = "#4a8aff"
+line = ["Good morning, sun. Lend me a little extra today.", "Bom dia, sol. Me empresta um pouquinho a mais hoje.", "Buenos días, sol. Préstame un poquito más hoy."]
+move = { do = "wave", name = "Argo City Thunderclap", pose = 1000, element = "wind", color = "#d8f0ff" }
+
+[[forms]]
+name = "Red Daughter"
+element = "fire"
+emblem = "ki_blaze"
+color = "#ff1a2a"
+accent = "#3a0a0a"
+line = ["I smiled for everyone. Now meet what I was smiling over.", "Sorri para todo mundo. Conheça o que o sorriso escondia.", "Sonreí para todos. Conoce lo que escondía esa sonrisa."]
+move = { do = "nova", name = "Grief of a Dead World", pose = 1025, drain = 35 }
+
+[extra]
+do = "counter"
+name = "Crest of El"
+stance = 0
+pose = 200
+
+[lines]
+intro = [
+  ["I'll pull my punches. You'll know if I stop.", "Vou segurar a mão. Se eu parar, você vai perceber.", "Voy a contenerme. Si dejo de hacerlo, lo notarás."],
+  ["My cat is waiting at home. Streaky hates it when I'm late.", "Minha gata está esperando em casa. A Streaky odeia atraso.", "Mi gata me espera en casa. Streaky odia que llegue tarde."],
+]
+taunt = [
+  ["In Kryptonian there are nine words for 'reckless'. You're all nine.", "Kryptoniano tem nove palavras para 'afobado'. Você é as nove.", "El kryptoniano tiene nueve palabras para 'temerario'. Eres las nueve."],
+  ["Don't call me the cousin. He's the cousin.", "Não me chame de prima dele. Ele é que é meu primo.", "No me llames la prima. El primo es él."],
+]
+win = [
+  ["Here, take my hand. I came to help, remember?", "Toma, segura a minha mão. Vim ajudar, lembra?", "Ten, toma mi mano. Vine a ayudar, ¿recuerdas?"],
+  ["My mother would have liked this sky. I'll tell her about it.", "Minha mãe ia gostar deste céu. Vou contar para ela.", "A mi madre le habría gustado este cielo. Se lo contaré."],
+]
+low = [["I lost a planet. I am not losing this street.", "Eu já perdi um planeta. Esta rua eu não perco.", "Ya perdí un planeta. Esta calle no la pierdo."]]

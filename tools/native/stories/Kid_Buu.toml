@@ -1,0 +1,31 @@
+motive = ["The rift made a loud noise. Buu likes loud noises. Buu went to see if it could be made louder.", "A fenda fez um barulhão. Boo gosta de barulhão. Boo foi ver se dava para fazer mais alto.", "La grieta hizo un ruido enorme. A Buu le gustan los ruidos. Buu fue a ver si podía sonar más fuerte."]
+
+[[forms]]
+name = "Big Tantrum"
+element = "fire"
+emblem = "pinwheel"
+color = "#ff6ac8"
+accent = "#ff4a3a"
+line = ["Gyaaah! Steam! Buu steam!", "Gyaaah! Fumaça! Boo solta fumaça!", "¡Gyaaah! ¡Vapor! ¡Buu echa vapor!"]
+move = { do = "rise", name = "Pogo Pandemonium", pose = 200, speed = 10 }
+
+[[forms]]
+name = "Pure Evil"
+element = "dark"
+emblem = "eclipse"
+color = "#c83aff"
+accent = "#ffe04a"
+line = ["Hee... no more fat one. No more nice. Only Buu.", "Hihi... sem gordo. Sem bonzinho. Só Boo.", "Jiji... sin gordo. Sin bueno. Solo Buu."]
+move = { do = "nova", name = "Candyland Collapse", pose = 1500 }
+
+[extra]
+do = "throw"
+name = "Bubblegum Trap"
+pose = 300
+toss = 310
+
+[lines]
+intro = [["You toy? You squeak? Buu check.", "Você é brinquedo? Faz barulho? Boo testa.", "¿Tú juguete? ¿Haces ruido? Buu prueba."], ["Zzz... huh? Something to break! Buuu!", "Zzz... hã? Coisa para quebrar! Buuu!", "Zzz... ¿eh? ¡Algo para romper! ¡Buuu!"]]
+taunt = [["Hole in Buu? Hee! Wind goes whoosh!", "Buraco no Boo? Hihi! O vento faz fuuu!", "¿Agujero en Buu? ¡Jiji! ¡El viento hace fuuu!"], ["Again! Again! Hit Buu again!", "De novo! De novo! Bate no Boo de novo!", "¡Otra vez! ¡Otra vez! ¡Pégale a Buu otra vez!"]]
+win = [["Toy stopped. Buu shake toy. Toy still stopped.", "Brinquedo parou. Boo sacode. Continua parado.", "Juguete paró. Buu lo sacude. Sigue parado."], ["Bye-bye, blue ball! Buu find red one!", "Tchau, bolinha azul! Boo acha uma vermelha!", "¡Chau, bolita azul! ¡Buu busca una roja!"]]
+low = [["Buu... all in little pieces... pieces MAD!", "Boo... todo em pedacinhos... pedacinhos com RAIVA!", "Buu... todo en pedacitos... ¡pedacitos con RABIA!"]]

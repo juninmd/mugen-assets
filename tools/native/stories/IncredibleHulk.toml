@@ -1,0 +1,42 @@
+motive = ["Hulk wanted quiet. The Convergence opened over his favorite desert, so now Hulk will go break whoever made the noise.", "Hulk queria silêncio. A Convergência se abriu em cima do deserto favorito dele, então Hulk vai quebrar quem fez barulho.", "Hulk quería silencio. La Convergencia se abrió sobre su desierto favorito, y ahora romperá a quien hizo ruido."]
+
+[[forms]]
+name = "Immortal Hulk"
+element = "dark"
+emblem = "eclipse"
+color = "#3a8a3a"
+accent = "#c8ff5a"
+line = ["Banner sleeps at night. That is when I open the green door.", "O Banner dorme à noite. É quando eu abro a porta verde.", "Banner duerme de noche. Es cuando yo abro la puerta verde."]
+move = { do = "heal", name = "Below-Place Regrowth", pose = 3040, amount = 140 }
+
+[[forms]]
+name = "Worldbreaker"
+element = "earth"
+emblem = "oni"
+color = "#8aff4a"
+accent = "#ffffff"
+line = ["Hulk tried to hold it in. Hulk held it in for a whole planet.", "Hulk tentou segurar a raiva. Segurou por um planeta inteiro.", "Hulk intentó contener la rabia. La contuvo por todo un planeta."]
+move = { do = "shot", name = "Flying Mountain", pose = 1450, n = 1, size = 30, speed = 6, element = "earth", color = "#a88a5a" }
+
+[extra]
+do = "rise"
+name = "Gamma Leap"
+pose = 700
+speed = 8
+
+[lines]
+intro = [
+  ["Banner says count to ten. Hulk got to three.", "Banner mandou contar até dez. Hulk chegou no três.", "Banner dice que cuente hasta diez. Hulk llegó a tres."],
+  ["Little arena. Hulk will break it, then break you.", "Arena pequena. Hulk quebra ela, depois quebra você.", "Arena pequeña. Hulk la rompe a ella y luego a ti."],
+]
+taunt = [
+  ["Bug hits Hulk. Hulk thinks it was wind.", "Inseto bateu no Hulk. Hulk achou que era vento.", "Bicho golpea a Hulk. Hulk creyó que era viento."],
+  ["Keep hitting! Every punch makes Hulk bigger!", "Bate mais! Cada soco deixa Hulk maior!", "¡Sigue pegando! ¡Cada golpe hace más grande a Hulk!"],
+]
+win = [
+  ["Hulk won. Hulk wants beans now.", "Hulk ganhou. Agora Hulk quer feijão.", "Hulk ganó. Ahora Hulk quiere frijoles."],
+  ["Now it is quiet. Hulk likes quiet.", "Agora está quieto. Hulk gosta de silêncio.", "Ahora hay silencio. A Hulk le gusta el silencio."],
+]
+low = [
+  ["Hurting Hulk is the worst idea anybody ever had!", "Machucar Hulk é a pior ideia que alguém já teve!", "¡Lastimar a Hulk es la peor idea que alguien ha tenido!"],
+]

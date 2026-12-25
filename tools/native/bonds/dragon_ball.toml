@@ -1,0 +1,251 @@
+[[bond]]
+a = "Cell_Perfect_Form"
+b = "Choujin_Android16"
+kind = "enemy"
+a_opens = ["Still collecting birds, Sixteen? I collected your head once.", "Ainda junta passarinhos, Dezesseis? Eu já juntei a sua cabeça.", "¿Aún juntas pajaritos, Dieciséis? Yo ya junté tu cabeza."]
+b_answers = ["And that is what woke the boy up. You lost to a robot's words.", "E foi isso que despertou o menino. Você perdeu para minhas palavras.", "Y eso despertó al niño. Perdiste contra las palabras de un robot."]
+b_opens = ["Cell. You have the cells of heroes. Why did you learn nothing?", "Cell. Você tem células de heróis. Por que não aprendeu nada?", "Cell. Tienes células de héroes. ¿Por qué no aprendiste nada?"]
+a_answers = ["I learned their techniques. Their manners were filler.", "Aprendi as técnicas deles. Os bons modos eram enchimento.", "Aprendí sus técnicas. Los modales eran relleno."]
+
+[[bond]]
+a = "Cell_Perfect_Form"
+b = "Gohan_Teen_SS2"
+kind = "enemy"
+a_opens = ["There's my favorite student! Shall I step on something again?", "Olha o meu aluno favorito! Quer que eu pise em algo de novo?", "¡Mi alumno favorito! ¿Vuelvo a pisar algo?"]
+b_answers = ["You wanted to see what I was hiding. You didn't like it.", "Você queria ver o que eu escondia. E não gostou nem um pouco.", "Querías ver lo que yo escondía. Y no te gustó nada."]
+b_opens = ["I let you live a minute too long last time. I still regret it.", "Da outra vez deixei você viver um minuto a mais. Me arrependo.", "La otra vez te dejé vivir un minuto de más. Aún me arrepiento."]
+a_answers = ["Regret! What a delicious flaw. I don't have that cell.", "Arrependimento! Que defeito delicioso. Essa célula eu não tenho.", "¡Arrepentimiento! Qué defecto tan delicioso. No tengo esa célula."]
+
+[[bond]]
+a = "Cell_Perfect_Form"
+b = "Choujin_DrGero"
+kind = "family"
+a_opens = ["Hello, Father. I finished my homework: I'm perfect.", "Olá, pai. Terminei o dever de casa: sou perfeito.", "Hola, padre. Terminé la tarea: soy perfecto."]
+b_answers = ["My computer made you. I only take credit for the good parts.", "Meu computador fez você. Só assumo os créditos das partes boas.", "Te hizo mi computadora. Yo solo firmo las partes buenas."]
+b_opens = ["Specimen! Where is Goku's corpse I ordered?", "Espécime! Cadê o cadáver do Goku que eu encomendei?", "¡Espécimen! ¿Dónde está el cadáver de Goku que encargué?"]
+a_answers = ["Your grudge was so small, Doctor. I outgrew it in the tank.", "Seu rancor era tão pequeno, doutor. Superei ainda no tanque.", "Tu rencor era tan pequeño, doctor. Lo superé en el tanque."]
+
+[[bond]]
+a = "Cell_Perfect_Form"
+b = "Choujin_MrSatan"
+kind = "rival"
+a_opens = ["Ah, the comedian. My tournament did need an opening act.", "Ah, o comediante. Meu torneio precisava mesmo de uma abertura.", "Ah, el comediante. Mi torneo sí necesitaba un telonero."]
+b_answers = ["I slipped! Ask anyone! That wall came out of nowhere!", "Eu escorreguei! Pergunta a qualquer um! A parede surgiu do nada!", "¡Me resbalé! ¡Pregúntale a cualquiera! ¡El muro salió de la nada!"]
+b_opens = ["History books say I beat you! They have pictures and everything!", "Os livros dizem que eu venci você! Tem foto e tudo!", "¡Los libros dicen que te gané! ¡Tienen fotos y todo!"]
+a_answers = ["I read them. The best fiction your species ever produced.", "Eu li. A melhor ficção que a sua espécie já produziu.", "Los leí. La mejor ficción que ha producido tu especie."]
+
+[[bond]]
+a = "Choujin_Android16"
+b = "Choujin_DrGero"
+kind = "family"
+a_opens = ["You gave me your son's face, Doctor. I wish to deserve it.", "O senhor me deu o rosto do seu filho, doutor. Quero merecê-lo.", "Me dio el rostro de su hijo, doctor. Deseo merecerlo."]
+b_answers = ["Silence! That file is sealed. You are a machine, nothing more!", "Silêncio! Esse arquivo é sigiloso. Você é uma máquina, só isso!", "¡Silencio! Ese archivo está sellado. ¡Eres una máquina, nada más!"]
+b_opens = ["Sixteen! I marked you as a failure. Who switched you on?", "Dezesseis! Marquei você como fracasso. Quem foi que o ligou?", "¡Dieciséis! Te marqué como un fracaso. ¿Quién te encendió?"]
+a_answers = ["Those who had more curiosity than hatred. You should try it.", "Quem tinha mais curiosidade que ódio. O senhor devia tentar.", "Quienes tenían más curiosidad que odio. Debería probarlo."]
+
+[[bond]]
+a = "Choujin_Android16"
+b = "Gohan_Teen_SS2"
+kind = "friend"
+a_opens = ["Gohan. The birds you protected had chicks this spring.", "Gohan. Os pássaros que você protegeu tiveram filhotes.", "Gohan. Las aves que protegiste tuvieron polluelos."]
+b_answers = ["Really? Then... could we watch them, after this fight?", "Sério? Então... a gente pode ver depois desta luta?", "¿De verdad? Entonces... ¿podemos ir a verlas después?"]
+b_opens = ["Mr. Sixteen... I never got to say thank you.", "Seu Dezesseis... eu nunca consegui agradecer.", "Señor Dieciséis... nunca pude darle las gracias."]
+a_answers = ["You did. I heard it in the silence when it was over.", "Agradeceu, sim. Eu ouvi no silêncio, quando tudo acabou.", "Sí lo hiciste. Lo oí en el silencio, cuando todo terminó."]
+
+[[bond]]
+a = "Choujin_DrGero"
+b = "Goku_SS"
+kind = "enemy"
+a_opens = ["A child ruined my army. I have planned this for twenty years!", "Uma criança arruinou meu exército. Planejei isto por vinte anos!", "Un niño arruinó mi ejército. ¡Llevo veinte años planeando esto!"]
+b_answers = ["I was twelve and they were hurting villagers. I'd do it again.", "Eu tinha doze anos e eles feriam uma aldeia. Faria de novo.", "Tenía doce años y ellos dañaban una aldea. Lo haría otra vez."]
+b_opens = ["You studied everything about me except where I got stronger.", "Você estudou tudo sobre mim, menos o que eu treinei em Namekusei.", "Estudiaste todo de mí, menos lo que entrené en Namek."]
+a_answers = ["A clerical error! Hold out your wrist and I will correct it.", "Um erro de registro! Estenda o pulso que eu corrijo.", "¡Un error de registro! Extiende la muñeca y lo corrijo."]
+
+[[bond]]
+a = "Choujin_MrSatan"
+b = "Kid_Buu"
+kind = "friend"
+a_opens = ["B-Buu? It's me, pal! I still have Bee's leash, see?", "B-Boo? Sou eu, amigão! Ainda tenho a coleira do Bee, olha!", "¿B-Buu? ¡Soy yo, amigo! Todavía tengo la correa de Bee, ¿ves?"]
+b_answers = ["Head hurts! Mustache man... Buu not know why no can break!", "Dói cabeça! Homem de bigode... Boo não sabe por que não quebra!", "¡Duele cabeza! Hombre bigote... ¡Buu no sabe por qué no rompe!"]
+b_opens = ["Grrr... smell like dog. Smell like... friend?", "Grrr... cheiro de cachorro. Cheiro de... amigo?", "Grrr... huele a perro. ¿Huele a... amigo?"]
+a_answers = ["That's right! So let's drop the big glowing ball, okay? Easy...", "Isso mesmo! Então larga essa bola brilhante, tá? Calminha...", "¡Eso es! Entonces suelta esa bola brillante, ¿sí? Tranquilo..."]
+
+[[bond]]
+a = "Choujin_MrSatan"
+b = "Gohan_Ultimate"
+kind = "family"
+a_opens = ["Son-in-law! Fall down dramatically and I'll buy the crib!", "Genro! Cai com bastante drama que eu compro o berço!", "¡Yerno! ¡Cáete con mucho drama y yo pago la cuna!"]
+b_answers = ["You already bought three cribs, sir. And a pony.", "O senhor já comprou três berços, sogro. E um pônei.", "Ya compró tres cunas, suegro. Y un poni."]
+b_opens = ["Videl made me promise not to hit you above the belt. Or below.", "A Videl me fez prometer não bater no senhor. Em lugar nenhum.", "Videl me hizo prometer no pegarle. En ninguna parte."]
+a_answers = ["That's my girl! Uh, I mean, a pity, I was so ready!", "Essa é minha garota! Quer dizer, que pena, eu estava tão pronto!", "¡Esa es mi niña! Digo, ¡qué lástima, estaba tan listo!"]
+
+[[bond]]
+a = "Choujin_MrSatan"
+b = "Rikard_Mika"
+kind = "rival"
+a_opens = ["Finally! Somebody who fights without flying! Bless wrestling!", "Até que enfim! Alguém que luta sem voar! Viva a luta livre!", "¡Por fin! ¡Alguien que pelea sin volar! ¡Viva la lucha libre!"]
+b_answers = ["I fly just fine, champ! From the top rope, right onto you!", "Eu voo sim, campeão! Da terceira corda, bem em cima de você!", "¡Claro que vuelo, campeón! ¡Desde la tercera cuerda, sobre ti!"]
+b_opens = ["The world champion! Lend me your belt, I'll polish it with you!", "O campeão mundial! Empresta o cinturão que eu lustro com você!", "¡El campeón mundial! ¡Présteme el cinturón y lo lustro con usted!"]
+a_answers = ["Ha ha! Great promo, kid! You did mean it as a promo, right?", "Ha ha! Boa promo, garota! Era só uma promo, né?", "¡Ja, ja! ¡Buena promo, chica! Era solo una promo, ¿verdad?"]
+
+[[bond]]
+a = "Choujin_Daimaoh"
+b = "Piccolo"
+kind = "family"
+a_opens = ["My last egg, my revenge! ...Why do you smell of soap?", "Meu último ovo, minha vingança! ...Por que você cheira a sabonete?", "¡Mi último huevo, mi venganza! ...¿Por qué hueles a jabón?"]
+b_answers = ["I babysit. Say one word about it and you go back in the jar.", "Eu cuido de criança. Uma palavra sobre isso e volta para o pote.", "Cuido niños. Una palabra sobre eso y vuelves a la vasija."]
+b_opens = ["You left me your hatred. I found a better use for my time.", "Você me deixou seu ódio. Achei coisa melhor para fazer.", "Me dejaste tu odio. Encontré algo mejor que hacer."]
+a_answers = ["You wear my symbol and carry a lunch box! What a disgrace!", "Você usa meu símbolo e carrega uma lancheira! Que vergonha!", "¡Llevas mi símbolo y cargas una lonchera! ¡Qué vergüenza!"]
+
+[[bond]]
+a = "Choujin_Daimaoh"
+b = "Goku_Base"
+kind = "enemy"
+a_opens = ["The boy with the tail! My chest still has a hole shaped like you!", "O menino do rabo! Meu peito ainda tem um buraco com a sua forma!", "¡El niño de la cola! ¡Mi pecho aún tiene un hueco con tu forma!"]
+b_answers = ["Yeah, sorry! But you took Krillin. I couldn't let that go.", "É, desculpa! Mas você levou o Kuririn. Eu não ia deixar passar.", "¡Sí, perdón! Pero te llevaste a Krilin. No podía dejarlo así."]
+b_opens = ["Hey, your kid turned out great! He's scary, but great!", "Ei, seu filho virou gente boa! Dá medo, mas é gente boa!", "¡Oye, tu hijo salió genial! Da miedo, ¡pero es genial!"]
+a_answers = ["Great?! I ordered a conqueror, not your son's tutor!", "Gente boa?! Eu queria um conquistador, não a babá do seu filho!", "¡¿Genial?! ¡Pedí un conquistador, no la niñera de tu hijo!"]
+
+[[bond]]
+a = "Freezer_4_Form"
+b = "Goku_SS"
+kind = "enemy"
+a_opens = ["You gave me energy and mercy. I have forgiven only the energy.", "Você me deu energia e piedade. Só perdoei a energia.", "Me diste energía y piedad. Solo he perdonado la energía."]
+b_answers = ["It wasn't a gift for you. It was so I could sleep at night.", "Não foi um presente para você. Foi para eu dormir em paz.", "No fue un regalo para ti. Fue para poder dormir en paz."]
+b_opens = ["Five minutes, you said. That planet lasted longer than you.", "Cinco minutos, você disse. O planeta durou mais que você.", "Dijiste cinco minutos. El planeta duró más que tú."]
+a_answers = ["My clock was fine. It is your kind that refuses to end on time.", "Meu relógio estava certo. Sua raça é que não acaba na hora.", "Mi reloj iba bien. Es tu raza la que no acaba a la hora."]
+
+[[bond]]
+a = "Freezer_4_Form"
+b = "Vegeta_Majin"
+kind = "enemy"
+a_opens = ["Little prince! You were such a punctual employee.", "Principezinho! Você era um funcionário tão pontual.", "¡Principito! Eras un empleado tan puntual."]
+b_answers = ["I resigned. Today I collect the back pay for one planet.", "Pedi demissão. Hoje cobro o atrasado: um planeta.", "Renuncié. Hoy cobro lo que me debes: un planeta."]
+b_opens = ["Frieza. You blamed an asteroid. Say it to my face.", "Freeza. Você culpou um asteroide. Diga isso na minha cara.", "Freezer. Culpaste a un asteroide. Dímelo a la cara."]
+a_answers = ["Oh, that. It was a dull afternoon and the lighting was perfect.", "Ah, aquilo. Era uma tarde tediosa e a luz estava perfeita.", "Ah, eso. Era una tarde aburrida y la luz era perfecta."]
+
+[[bond]]
+a = "Freezer_4_Form"
+b = "Trunks_Future_SS"
+kind = "enemy"
+a_opens = ["You. I had just bought new legs. Do you know what they cost?", "Você. Eu tinha acabado de trocar as pernas. Sabe quanto custam?", "Tú. Acababa de estrenar piernas. ¿Sabes lo que cuestan?"]
+b_answers = ["Send me the bill. Itemized. In as many pieces as you were.", "Mande a conta. Detalhada. Em tantas partes quanto você ficou.", "Mándame la cuenta. Detallada. En tantas partes como quedaste."]
+b_opens = ["In my history books you're one paragraph, Frieza.", "Nos meus livros de história você é um parágrafo, Freeza.", "En mis libros de historia eres un párrafo, Freezer."]
+a_answers = ["Then I shall edit the book, starting with the author.", "Então vou revisar o livro, começando pelo autor.", "Entonces corregiré el libro, empezando por el autor."]
+
+[[bond]]
+a = "Freezer_4_Form"
+b = "Krilin"
+kind = "enemy"
+a_opens = ["The bald one! You went off so nicely. Shall we try again?", "O carequinha! Você estourou tão bonito. Vamos repetir?", "¡El calvito! Estallaste tan bonito. ¿Repetimos?"]
+b_answers = ["Pass! I got a wife, a mortgage and a grudge about your tail!", "Tô fora! Tenho esposa, boleto e uma mágoa com o seu rabo!", "¡Paso! Tengo esposa, hipoteca y un rencor con tu cola."]
+b_opens = ["I cut your tail once. Just saying. It's on my resume.", "Já cortei o seu rabo. Só comentando. Está no meu currículo.", "Una vez te corté la cola. Solo lo digo. Está en mi currículum."]
+a_answers = ["And I removed you entirely. Do keep the resume up to date.", "E eu removi você por inteiro. Mantenha o currículo atualizado.", "Y yo te eliminé entero. Mantén el currículum al día."]
+
+[[bond]]
+a = "Future_Trunks"
+b = "Trunks_Future_SS"
+kind = "teammate"
+a_opens = ["You're me. Did it work? Is Mom still laughing over there?", "Você sou eu. Deu certo? A mãe ainda ri aí do seu lado?", "Tú eres yo. ¿Funcionó? ¿Mamá todavía se ríe allá?"]
+b_answers = ["Hug her when you get back. Don't ask why. Just do it.", "Abrace ela quando voltar. Não pergunte por quê. Só abrace.", "Abrázala cuando vuelvas. No preguntes por qué. Solo hazlo."]
+b_opens = ["I remember this day from your side. I lost in ten seconds.", "Lembro deste dia do seu lado. Perdi em dez segundos.", "Recuerdo este día desde tu lado. Perdí en diez segundos."]
+a_answers = ["Then I'll hold out for eleven and break the timeline.", "Então vou aguentar onze e quebrar a linha do tempo.", "Entonces aguantaré once y romperé la línea del tiempo."]
+
+[[bond]]
+a = "Future_Trunks"
+b = "Vegeta_Majin"
+kind = "family"
+a_opens = ["Father... that mark. You don't need it to be looked up to.", "Pai... essa marca. O senhor não precisa dela para eu admirá-lo.", "Padre... esa marca. No la necesitas para que yo te admire."]
+b_answers = ["Fix your guard, boy. And do not say such things in public.", "Arrume essa guarda, garoto. E não diga essas coisas em público.", "Arregla esa guardia, muchacho. Y no digas esas cosas en público."]
+b_opens = ["You cut Frieza before I could. I never decided if I forgive you.", "Você cortou o Freeza antes de mim. Ainda não sei se perdoo.", "Cortaste a Freezer antes que yo. Aún no sé si te perdono."]
+a_answers = ["You smiled that day, Father. I was looking.", "O senhor sorriu naquele dia, pai. Eu estava olhando.", "Aquel día sonreíste, padre. Yo estaba mirando."]
+
+[[bond]]
+a = "Future_Trunks"
+b = "Gohan_Ultimate"
+kind = "mentor"
+a_opens = ["Master Gohan! You have both arms! I mean... good morning, sir!", "Mestre Gohan! O senhor tem os dois braços! Quer dizer... bom dia!", "¡Maestro Gohan! ¡Tiene los dos brazos! Digo... ¡buenos días!"]
+b_answers = ["Your Gohan was proud of you. I'm him enough to be sure.", "O seu Gohan tinha orgulho de você. Sou ele o bastante para saber.", "Tu Gohan estaba orgulloso de ti. Soy él lo bastante para saberlo."]
+b_opens = ["Trunks, show me what the other me taught you.", "Trunks, me mostra o que o outro eu te ensinou.", "Trunks, muéstrame lo que te enseñó mi otro yo."]
+a_answers = ["Everything. Except how to go on without him. I improvised that.", "Tudo. Menos como seguir sem ele. Essa parte eu improvisei.", "Todo. Menos cómo seguir sin él. Eso lo improvisé."]
+
+[[bond]]
+a = "Gohan_Teen_SS2"
+b = "Piccolo"
+kind = "mentor"
+a_opens = ["Mr. Piccolo! I made two sandwiches. I forgot you don't eat...", "Senhor Piccolo! Fiz dois sanduíches. Esqueci que o senhor não come...", "¡Señor Piccolo! Hice dos sándwiches. Olvidé que usted no come..."]
+b_answers = ["Put it down there. ...No, leave it. I will keep it.", "Deixe ali no chão. ...Não, espere. Eu guardo.", "Déjalo ahí. ...No, espera. Yo lo guardo."]
+b_opens = ["You are dropping your left again. Six years and still the left.", "A esquerda caiu de novo. Seis anos, e ainda é a esquerda.", "Bajas la izquierda otra vez. Seis años, y sigue siendo la izquierda."]
+a_answers = ["It drops when I'm happy to see someone. Sorry, sir!", "Ela cai quando fico feliz de ver alguém. Desculpe!", "Se me baja cuando me alegra ver a alguien. ¡Perdón!"]
+
+[[bond]]
+a = "Gohan_Teen_SS2"
+b = "Goku_SS"
+kind = "family"
+a_opens = ["Dad, if I win, will you come home and stay? Just stay?", "Pai, se eu ganhar, você volta para casa e fica? Só fica?", "Papá, si gano, ¿vuelves a casa y te quedas? ¿Solo eso?"]
+b_answers = ["Win or lose, I'm carrying you home on my back tonight.", "Ganhando ou perdendo, hoje levo você para casa nas costas.", "Ganes o pierdas, esta noche te llevo a casa en la espalda."]
+b_opens = ["Gohan! Forget I'm your dad for three minutes. Hit for real!", "Gohan! Esquece que sou seu pai por três minutos. Bate para valer!", "¡Gohan! Olvida que soy tu papá tres minutos. ¡Pega de verdad!"]
+a_answers = ["Okay... but Mom said you wash the clothes this time.", "Tá... mas a mãe disse que desta vez você lava a roupa.", "Bueno... pero mamá dijo que esta vez tú lavas la ropa."]
+
+[[bond]]
+a = "Gohan_Ultimate"
+b = "Kid_Buu"
+kind = "enemy"
+a_opens = ["You wore my face and my clothes. Give back the memories too.", "Você usou meu rosto e minha roupa. Devolva as lembranças também.", "Usaste mi cara y mi ropa. Devuélveme también los recuerdos."]
+b_answers = ["Book man taste like homework! Bleh! Buu spit out!", "Homem-livro tem gosto de lição de casa! Eca! Boo cuspiu!", "¡Hombre libro sabe a tarea! ¡Puaj! ¡Buu escupió!"]
+b_opens = ["Hee! You was inside Buu! Nice tummy, yes?", "Hihi! Você morou no Boo! Barriga boa, né?", "¡Jiji! ¡Tú viviste dentro de Buu! Linda panza, ¿no?"]
+a_answers = ["Worst apartment of my life. I came to lodge a complaint.", "O pior apartamento da minha vida. Vim fazer uma reclamação.", "El peor departamento de mi vida. Vengo a presentar una queja."]
+
+[[bond]]
+a = "Goku_Base"
+b = "Krilin"
+kind = "friend"
+a_opens = ["Krillin! Loser delivers the milk, like the old days?", "Kuririn! Quem perder entrega o leite, como antigamente?", "¡Krilin! ¿El que pierda reparte la leche, como antes?"]
+b_answers = ["Wearing the turtle shell? My back's 45, Goku! ...Fine, deal.", "Com o casco nas costas? Minha coluna tem 45 anos! ...Tá, fechado.", "¿Con el caparazón? ¡Mi espalda tiene 45 años! ...Bueno, trato."]
+b_opens = ["Remember when we were the same strength? For like a week?", "Lembra quando a gente era igual em força? Por uma semana?", "¿Recuerdas cuando éramos igual de fuertes? ¿Como una semana?"]
+a_answers = ["Yeah! You swiped my stone and ate my supper. You still win at that!", "É! Você pegou minha pedra e jantou por mim. Nisso ainda ganha!", "¡Sí! Me quitaste la piedra y cenaste tú. ¡En eso aún me ganas!"]
+
+[[bond]]
+a = "Goku_Base"
+b = "Piccolo"
+kind = "rival"
+a_opens = ["Piccolo! Chi-Chi signed us up for driving school again!", "Piccolo! A Chi-Chi matriculou a gente na autoescola de novo!", "¡Piccolo! ¡Milk nos inscribió otra vez en la escuela de manejo!"]
+b_answers = ["I would rather hold Raditz again and take the beam myself.", "Prefiro segurar o Raditz de novo e levar o tiro eu mesmo.", "Prefiero sujetar otra vez a Raditz y recibir yo el disparo."]
+b_opens = ["I swore to take this world from you. The oath still stands.", "Jurei tirar este mundo de você. O juramento continua de pé.", "Juré quitarte este mundo. El juramento sigue en pie."]
+a_answers = ["Sure! Can we do it Thursday? Gohan has dinner with you Friday.", "Beleza! Pode ser quinta? Sexta o Gohan janta com você.", "¡Claro! ¿Puede ser el jueves? El viernes Gohan cena contigo."]
+
+[[bond]]
+a = "Goku_SS2"
+b = "Vegeta_Majin"
+kind = "rival"
+a_opens = ["You let a wizard in your head just to fight me? You could ask!", "Deixou um mago entrar na cabeça só para lutar comigo? Era só pedir!", "¿Dejaste entrar a un mago en tu mente por esto? ¡Solo pídelo!"]
+b_answers = ["Ask?! You were dead, Kakarot! That was the rude part!", "Pedir?! Você estava morto, Kakaroto! Essa foi a grosseria!", "¡¿Pedir?! ¡Estabas muerto, Kakarotto! ¡Esa fue la grosería!"]
+b_opens = ["Did you hold something back last time, clown? Answer me!", "Você escondeu alguma coisa da outra vez, palhaço? Responda!", "¿Te guardaste algo la otra vez, payaso? ¡Responde!"]
+a_answers = ["Uh... would you be mad if it was about this much hair?", "Hã... você ficaria bravo se fosse mais ou menos este tanto de cabelo?", "Eh... ¿te enojarías si fuera más o menos así de pelo?"]
+
+[[bond]]
+a = "Goku_SS2"
+b = "Goku_SS3"
+kind = "teammate"
+a_opens = ["Whoa, is that me? Where did our eyebrows go?", "Uau, esse sou eu? Cadê a nossa sobrancelha?", "¡Vaya! ¿Ese soy yo? ¿Dónde quedaron nuestras cejas?"]
+b_answers = ["You'll find out. Bring a comb and a very big lunch.", "Você vai descobrir. Traga um pente e uma marmita enorme.", "Ya lo sabrás. Trae un peine y un almuerzo enorme."]
+b_opens = ["You've got a day left and I've got minutes. Wanna race?", "Você tem um dia e eu tenho minutos. Vamos apostar corrida?", "A ti te queda un día y a mí minutos. ¿Una carrera?"]
+a_answers = ["Ha! Loser explains all of this to Chi-Chi!", "Ha! Quem perder explica tudo isto para a Chi-Chi!", "¡Ja! ¡El que pierda le explica todo esto a Milk!"]
+
+[[bond]]
+a = "Goku_SS3"
+b = "Kid_Buu"
+kind = "rival"
+a_opens = ["You're awful, but wow, you never get tired. I'm jealous!", "Você é terrível, mas nossa, nunca se cansa. Que inveja!", "Eres terrible, pero vaya, nunca te cansas. ¡Qué envidia!"]
+b_answers = ["Buu nap in middle! You nap too! Then boom!", "Boo cochila no meio! Você cochila também! Depois, bum!", "¡Buu duerme a la mitad! ¡Tú duerme también! ¡Luego, bum!"]
+b_opens = ["Long hair! Buu pull! Buu swing!", "Cabelão! Boo puxa! Boo balança!", "¡Pelo largo! ¡Buu jala! ¡Buu se columpia!"]
+a_answers = ["Hey, hey! Not the hair! Be reborn nicer and I'll train you!", "Ei, ei! O cabelo não! Renasce bonzinho que eu treino você!", "¡Oye, el pelo no! ¡Renace bueno y te entreno yo mismo!"]
+
+[[bond]]
+a = "Goku_SS3"
+b = "Goku_SSJ4"
+kind = "rival"
+a_opens = ["You got the tail back! Does it still hurt when grabbed?", "Você recuperou o rabo! Ainda dói quando puxam?", "¡Recuperaste la cola! ¿Todavía duele cuando la agarran?"]
+b_answers = ["I trained that out of it. Go on, grab it. See what happens.", "Treinei até passar. Vai, puxa. Vamos ver o que acontece.", "La entrené hasta que no. Anda, agárrala. A ver qué pasa."]
+b_opens = ["You still burn everything at once. I learned to simmer.", "Você ainda queima tudo de uma vez. Eu aprendi o fogo baixo.", "Tú aún lo quemas todo de golpe. Yo aprendí el fuego lento."]
+a_answers = ["Simmer? Great, now I'm hungry! Let's do this quick!", "Fogo baixo? Pronto, fiquei com fome! Vamos logo com isso!", "¿Fuego lento? ¡Genial, ya me dio hambre! ¡Hagámoslo rápido!"]

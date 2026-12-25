@@ -1,0 +1,31 @@
+motive = ["Every world in the Convergence is real estate without an owner. He came to inspect the properties and evict the residents.", "Cada mundo da Convergência é um imóvel sem dono. Ele veio vistoriar as propriedades e despejar os moradores.", "Cada mundo de la Convergencia es un inmueble sin dueño. Vino a inspeccionar las propiedades y desalojar a los inquilinos."]
+
+[[forms]]
+name = "100% Full Power"
+element = "dark"
+emblem = "crown"
+color = "#c86aff"
+accent = "#ffffff"
+line = ["I dislike sweating. You will be billed for this.", "Detesto suar. Isto será cobrado de você.", "Detesto sudar. Esto se te cobrará."]
+move = { do = "throw", name = "Imperial Disdain", pose = 210, toss = 210 }
+
+[[forms]]
+name = "Golden Frieza"
+element = "light"
+emblem = "crown"
+color = "#ffd23a"
+accent = "#c86aff"
+line = ["Four months of training, my first ever. Gold felt fitting.", "Quatro meses de treino, os primeiros da vida. Dourado combinou.", "Cuatro meses de entrenamiento, los primeros. El dorado me va bien."]
+move = { do = "beam", name = "Gilded Sentence", pose = 1000, color = "#ffd23a" }
+
+[extra]
+do = "counter"
+name = "Bored Parry"
+stance = 0
+pose = 210
+
+[lines]
+intro = [["What a charming planet. Which buyer should I call?", "Que planeta encantador. Para qual comprador eu ligo?", "Qué planeta tan encantador. ¿A qué comprador llamo?"], ["Do introduce yourself. I like to know what I erase.", "Apresente-se, por favor. Gosto de saber o que eu apago.", "Preséntate, por favor. Me gusta saber qué borro."]]
+taunt = [["My, what spirit. My soldiers had it too, on day one.", "Ora, quanto ânimo. Meus soldados também tinham, no primeiro dia.", "Vaya, qué ánimo. Mis soldados también lo tenían, el primer día."], ["You blinked. That was two chances wasted.", "Você piscou. Foram duas chances jogadas fora.", "Parpadeaste. Fueron dos oportunidades perdidas."]]
+win = [["Sold. Demolition included in the price.", "Vendido. Demolição incluída no preço.", "Vendido. La demolición está incluida en el precio."], ["And my throne did not even get cold.", "E meu trono nem chegou a esfriar.", "Y mi trono ni siquiera se enfrió."]]
+low = [["You dare make me raise my voice? Me?!", "Você ousa me fazer levantar a voz? A mim?!", "¿Te atreves a hacerme alzar la voz? ¡¿A mí?!"]]

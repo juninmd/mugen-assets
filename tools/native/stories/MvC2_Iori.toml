@@ -1,0 +1,42 @@
+motive = ["Somebody said that Kyo Kusanagi was seen near a rift. He cancelled the concert, left food for the cat and crossed without looking back.", "Alguém disse ter visto Kyo Kusanagi perto de uma fenda. Ele cancelou o show, deixou comida para o gato e atravessou sem olhar para trás.", "Alguien dijo haber visto a Kyo Kusanagi cerca de una grieta. Canceló el concierto, dejó comida al gato y cruzó sin mirar atrás."]
+
+[[forms]]
+name = "Purple Flame"
+element = "fire"
+emblem = "moon"
+color = "#a83aff"
+accent = "#ff6ab0"
+line = ["This color cost my family its years. Look closely.", "Esta cor custou anos de vida à minha família. Olhe bem.", "Este color le costó años de vida a mi familia. Míralo bien."]
+move = { do = "blink", name = "Offbeat Step", pose = 1200 }
+
+[[forms]]
+name = "Riot of the Blood"
+element = "dark"
+emblem = "eclipse"
+color = "#7a1ad0"
+accent = "#ff1a3a"
+line = ["Kyo... no... the blood... it is laughing...", "Kyo... não... o sangue... está rindo...", "Kyo... no... la sangre... se está riendo..."]
+move = { do = "rush", name = "Eight Generations' Howl", pose = [1200, 1201, 1310, 1400], speed = 7, drain = 40 }
+
+[extra]
+do = "throw"
+name = "Cold Collar"
+pose = 1310
+toss = 1210
+
+[lines]
+intro = [
+  ["You are standing between me and one man. Move, or don't.", "Você está entre mim e um homem. Saia, ou fique.", "Estás entre un hombre y yo. Apártate, o quédate."],
+  ["I tuned the bass an hour ago. My hands want something else.", "Afinei o baixo há uma hora. Minhas mãos querem outra coisa.", "Afiné el bajo hace una hora. Mis manos quieren otra cosa."],
+]
+taunt = [
+  ["You talk like a drummer. Loud, and always late.", "Você fala como baterista. Alto e sempre atrasado.", "Hablas como un baterista. Fuerte y siempre tarde."],
+  ["Don't mistake my boredom for mercy.", "Não confunda meu tédio com piedade.", "No confundas mi aburrimiento con piedad."],
+]
+win = [
+  ["Nobody claps after my solo. They are not able to.", "Ninguém aplaude depois do meu solo. Não conseguem.", "Nadie aplaude después de mi solo. No pueden."],
+  ["Wrong man. Wrong fire. What a waste of a night.", "Homem errado. Chama errada. Que noite perdida.", "Hombre equivocado. Fuego equivocado. Qué noche perdida."],
+]
+low = [
+  ["Cough... this blood isn't yours to spill. It's Orochi's.", "Cof... não é você quem derrama este sangue. É Orochi.", "Cof... no eres tú quien derrama esta sangre. Es Orochi."],
+]

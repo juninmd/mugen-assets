@@ -1,0 +1,42 @@
+motive = ["A prize that rewrites reality could end his people or save them, and Scott Summers trusts no hand but his own near it.", "Um prêmio que reescreve a realidade pode acabar com seu povo ou salvá-lo, e Scott só confia nas próprias mãos.", "Un premio que reescribe la realidad puede acabar con su pueblo o salvarlo, y Scott solo confía en sus manos."]
+
+[[forms]]
+name = "Ruby Focus"
+element = "fire"
+emblem = "eclipse"
+color = "#ff3a3a"
+accent = "#ffb0b0"
+line = ["Aperture to one millimeter. I could sign my name on you.", "Abertura em um milímetro. Dá para assinar meu nome em você.", "Apertura a un milímetro. Podría firmar sobre ti."]
+move = { do = "wave", name = "Bank Shot", pose = 1000, n = 2, speed = 7 }
+
+[[forms]]
+name = "Visor Off"
+element = "fire"
+emblem = "star"
+color = "#ff1a1a"
+accent = "#ffd0d0"
+line = ["I have held this back since I was a boy. Look away.", "Seguro isto desde que era menino. Desviem o olhar.", "Contengo esto desde que era niño. Aparten la mirada."]
+move = { do = "rain", name = "Ricochet Geometry", pose = 3400, n = 10, shape = "bolt" }
+
+[extra]
+do = "counter"
+name = "Contingency Plan"
+stance = 0
+pose = 1200
+
+[lines]
+intro = [
+  ["Four exits, two ledges, one of you. This will not take long.", "Quatro saídas, dois parapeitos e um só adversário. Vai ser rápido.", "Cuatro salidas, dos cornisas y un solo rival. Será rápido."],
+  ["People say I was right. I would rather have been wrong.", "Dizem que eu tinha razão. Eu preferia estar errado.", "Dicen que yo tenía razón. Habría preferido equivocarme."],
+]
+taunt = [
+  ["You moved exactly where I needed you to. Thank you.", "Você foi bem para onde eu precisava. Obrigado.", "Te moviste justo adonde te necesitaba. Gracias."],
+  ["Forty-one degrees, off the wall. Go ahead, check my math.", "Quarenta e um graus, na parede. Pode conferir a conta.", "Cuarenta y un grados, contra el muro. Revisa la cuenta."],
+]
+win = [
+  ["Mark this zone clear and move to the next one.", "Marquem esta zona como segura e vamos para a próxima.", "Marquen esta zona como segura y pasemos a la siguiente."],
+  ["You had the power. I had a plan and somebody to protect.", "Você tinha poder. Eu tinha um plano e gente para proteger.", "Tú tenías poder. Yo tenía un plan y gente que proteger."],
+]
+low = [
+  ["Visor cracked. Good. One less thing between us.", "O visor trincou. Ótimo. Uma coisa a menos entre nós.", "El visor se rajó. Bien. Una cosa menos entre nosotros."],
+]

@@ -1,0 +1,31 @@
+motive = ["He felt a cruelty in the rift that reminded him of Namek. This time nobody's friend will have to die for him to get serious.", "Ele sentiu na fenda uma crueldade que lembrava Namekusei. Desta vez ninguém vai precisar morrer para ele levar a sério.", "Sintió en la grieta una crueldad que le recordó a Namek. Esta vez nadie tendrá que morir para que se ponga serio."]
+
+[[forms]]
+name = "Super Saiyan Full Power"
+element = "light"
+emblem = "ki_blaze"
+color = "#ffd83a"
+accent = "#fff6c8"
+line = ["I slept, ate and fished like this. It fits me now.", "Dormi, comi e pesquei assim. Agora isto me serve.", "Dormí, comí y pesqué así. Ahora esto me queda bien."]
+move = { do = "pillar", name = "Dying Planet Column", pose = 1000 }
+
+[[forms]]
+name = "Super Saiyan Blue"
+element = "water"
+emblem = "dragon"
+color = "#3ac8ff"
+accent = "#e0f8ff"
+line = ["Anger outside, still water inside. Whis was right.", "Raiva por fora, água parada por dentro. O Whis tinha razão.", "Ira por fuera, agua quieta por dentro. Whis tenía razón."]
+move = { do = "nova", name = "Azure Stillness", pose = 1000, color = "#3ac8ff" }
+
+[extra]
+do = "rise"
+name = "Golden Spiral"
+pose = 210
+speed = 9.5
+
+[lines]
+intro = [["I'm calm. That should worry you more than the shouting.", "Estou calmo. Isso devia preocupar você mais que o grito.", "Estoy tranquilo. Eso debería preocuparte más que un grito."], ["The gold isn't for show. It's the color of losing a friend.", "O dourado não é enfeite. É a cor de perder um amigo.", "El dorado no es un adorno. Es el color de perder a un amigo."]]
+taunt = [["You had time to leave. I even counted for you.", "Você teve tempo de ir embora. Eu até contei para você.", "Tuviste tiempo de irte. Hasta conté por ti."], ["Hurt someone weaker again and this stops being a match.", "Machuque alguém mais fraco e isto deixa de ser uma luta.", "Lastima a alguien más débil y esto deja de ser un combate."]]
+win = [["Take the energy I left you and go live better.", "Fique com a energia que deixei e vá viver melhor.", "Quédate la energía que te dejé y vive mejor."], ["It's over. My hands can stop shaking now.", "Acabou. Minhas mãos já podem parar de tremer.", "Se acabó. Mis manos ya pueden dejar de temblar."]]
+low = [["A whole planet fell apart under me and I kept standing!", "Um planeta inteiro desabou e eu continuei de pé!", "¡Un planeta entero se deshizo bajo mis pies y seguí de pie!"]]

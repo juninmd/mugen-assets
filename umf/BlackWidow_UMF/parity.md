@@ -68,22 +68,28 @@ Every move is played from its real input on the original M.U.G.E.N fighter and o
 
 ## Added by UMF
 
-Moves that exist only in the bundle (native `moves`, `scripts`, `mugenRoutes`), played from their real input on the bundle.
+Moves that exist only in the bundle (native `moves`, `scripts`, `mugenRoutes`), played from their real input on the bundle for 300 ticks. Moves of a transformation start transformed; the later blows of a chain repeat the input.
 
 | command | input | when | state | reached | states visited | damage | sounds |
 |---|---|---|---|---|---|---|---|
 | m_bite_overload | `~F, D, DF, x+y` | stand | 103000 | yes | [20, 10, 103000, 0] | 300 | 11 |
+| m_hourglass_circuit | `~D, DB, B, b+c` | stand | 103001 | yes | [10, 103001, 0] | 364 | 10 |
 | m_widows_line | `~B, F, c` | stand | 101000 | yes | [20, 101000, 0] | 108 | 5 |
+| m_diplomatic_handshake | `~B, F, x` | stand | 101001 | yes | [20, 101001, 0] | 89 | 6 |
+| m_three_quiet_steps | `~B, F, y` | stand | 101002 | yes | [20, 101002, 0] | 88 | 10 |
+| m_combo_1 | `x+b` | stand | 101003 | yes | [101003, 0] | 32 | 3 |
+| m_combo_2 | `x+b` | stand | 101004 | yes | [101003, 101004, 101005, 0] | 114 | 11 |
+| m_combo_3 | `x+b` | stand | 101005 | yes | [101003, 101004, 101005, 0, 101003, 0] | 114 | 13 |
 | live_wire | `~F, D, DF, a` | stand | 90200 | yes | [20, 10, 90200, 90205, 90206, 0] | 101 | 6 |
 | baton_storm | `~F, D, DF, b` | stand | 90210 | yes | [20, 10, 90210, 90211, 90212, 0] | 171 | 10 |
 | cartwheel | `~F, D, DF, c` | stand | 90220 | yes | [20, 10, 90220, 0] | 151 | 6 |
-| dive_a | `~D, DB, B, a` | air | 90230 | yes | [40, 50, 90230, 90232, 52, 0] | 101 | 6 |
-| dive_b | `~D, DB, B, b` | air | 90230 | yes | [40, 50, 90230, 90232, 52, 0] | 101 | 6 |
-| dive_c | `~D, DB, B, c` | air | 90230 | yes | [40, 50, 90230, 90232, 52, 0] | 101 | 6 |
+| dive_a | `~D, DB, B, a` | air | 90230 | yes | [40, 50, 90230, 90232, 630, 52, 0, 40, 50, 90230, 90231, 0, 20, 1200, 1201, 1202, 1203, 52, 0] | 101 | 17 |
+| dive_b | `~D, DB, B, b` | air | 90230 | yes | [40, 50, 90230, 90232, 640, 52, 0, 40, 50, 90230, 90231, 0, 1210, 1211, 1212, 1213, 52, 0] | 101 | 17 |
+| dive_c | `~D, DB, B, c` | air | 90230 | yes | [40, 50, 90230, 90232, 650, 52, 0, 40, 50, 90230, 90231, 0] | 101 | 11 |
 | reflex_x | `~B, D, DB, x` | stand | 90240 | yes | [20, 10, 90240, 0] | 0 | 1 |
 | mine_a | `~B, D, DB, a` | stand | 90250 | yes | [20, 10, 90250, 0] | 108 | 5 |
-| mine_b | `~B, D, DB, b` | stand | 90250 | yes | [20, 10, 90250, 0] | 0 | 3 |
-| mine_c | `~B, D, DB, c` | stand | 90250 | yes | [20, 10, 90250, 0] | 0 | 3 |
-| quinjet | `~F, D, DF, a+b` | stand | 3400 | yes | [20, 10, 3400, 90400, 0] | 138 | 16 |
-| red_ledger | `~D, DF, F, D, DF, F, x+y` | stand | 3500 | yes | [10, 3500, 3501] | 210 | 14 |
-| umf_shield_backup | `~D, DB, B, a+b` | stand | 3300 | yes | [10, 3300] | 48 | 11 |
+| mine_b | `~B, D, DB, b` | stand | 90250 | yes | [20, 10, 90250, 0] | 0 | 7 |
+| mine_c | `~B, D, DB, c` | stand | 90250 | yes | [20, 10, 90250, 0] | 0 | 7 |
+| quinjet | `~F, D, DF, a+b` | stand | 3400 | yes | [20, 10, 3400, 90400, 0] | 296 | 22 |
+| red_ledger | `~D, DF, F, D, DF, F, x+y` | stand | 3500 | yes | [10, 3500, 3501, 3502, 0] | 562 | 24 |
+| umf_shield_backup | `~D, DB, B, a+b` | stand | 3300 | yes | [10, 3300] | 352 | 51 |

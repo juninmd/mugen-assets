@@ -1,0 +1,42 @@
+motive = ["Free trip, new worlds, and somebody has to try the street food out there. Protecting Hong Kong from the rifts is, uh, the official reason.", "Viagem grátis, mundos novos e alguém tem que provar a comida de rua de lá. Proteger Hong Kong das fendas é, bem, o motivo oficial.", "Viaje gratis, mundos nuevos y alguien tiene que probar la comida callejera de allá. Proteger Hong Kong de las grietas es el motivo oficial."]
+
+[[forms]]
+name = "Dinner Rush"
+element = "fire"
+emblem = "cyclone"
+color = "#ff8a3a"
+accent = "#ffe08a"
+line = ["Twelve tables, one cook, no brakes!", "Doze mesas, um cozinheiro e nenhum freio!", "¡Doce mesas, un cocinero y cero frenos!"]
+move = { do = "blink", name = "Kickflip Cut", pose = 350 }
+
+[[forms]]
+name = "Hong Kong Dragon"
+element = "lightning"
+emblem = "dragon"
+color = "#ffd23a"
+accent = "#4a9aff"
+line = ["Cap backwards. Yeah, now you should worry!", "Boné virado para trás. É, agora pode se preocupar!", "Gorra hacia atrás. ¡Sí, ahora sí preocúpate!"]
+move = { do = "nova", name = "Dragon Gate Burst", pose = 3050 }
+
+[extra]
+do = "throw"
+name = "Order Up"
+pose = 300
+toss = 1200
+
+[lines]
+intro = [
+  ["I left soup on the stove, so no slow-motion stuff, okay?", "Deixei a sopa no fogo, então nada de câmera lenta, tá?", "Dejé la sopa al fuego, así que nada de cámara lenta, ¿vale?"],
+  ["Yang bet I'd be late. He owes me a week of dishes!", "Yang apostou que eu ia atrasar. Vai lavar louça a semana toda!", "Yang apostó que llegaría tarde. ¡Me debe una semana de platos!"],
+]
+taunt = [
+  ["My grandma's soup dumplings hit harder than you!", "O guioza da minha avó bate mais forte que você!", "¡Las empanadillas de mi abuela pegan más fuerte que tú!"],
+  ["Nice pose! Do you do kids' parties too?", "Bela pose! Você também faz festa infantil?", "¡Bonita pose! ¿También haces fiestas infantiles?"],
+]
+win = [
+  ["Ten percent off for the loser. Bring the coupon!", "Dez por cento de desconto para quem perdeu. Traz o cupom!", "Diez por ciento de descuento al perdedor. ¡Trae el cupón!"],
+  ["And I didn't even scratch the board. What a day!", "E nem arranhei o skate. Que dia!", "Y ni siquiera rayé la tabla. ¡Qué día!"],
+]
+low = [
+  ["Okay, okay, maybe I should have eaten first!", "Tá, tá, talvez eu devesse ter comido antes!", "Vale, vale, ¡quizá debí comer primero!"],
+]

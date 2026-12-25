@@ -1,0 +1,43 @@
+motive = [
+  "Among thousands of new minds he heard one thought in the old language of Mars. He entered to find who was thinking it.",
+  "No meio de milhares de mentes novas, ouviu um pensamento na língua antiga de Marte. Entrou para achar quem o pensava.",
+  "Entre miles de mentes nuevas oyó un pensamiento en la vieja lengua de Marte. Entró para hallar a quien lo pensaba.",
+]
+
+[[forms]]
+name = "Phantom Density"
+element = "wind"
+emblem = "moon"
+color = "#8affe0"
+accent = "#4aff8a"
+line = ["You are punching where I used to be solid.", "Você está socando onde eu costumava ser sólido.", "Golpeas donde yo solía ser sólido."]
+move = { do = "rise", name = "Up Through the Floor", pose = 210, speed = 9 }
+
+[[forms]]
+name = "True Martian Shape"
+element = "light"
+emblem = "dragon"
+color = "#3aff6a"
+accent = "#ff3a2a"
+line = ["This face was a courtesy. Here is mine.", "Aquele rosto era uma gentileza. Este é o meu.", "Aquel rostro era una cortesía. Este es el mío."]
+move = { do = "beam", name = "Gaze of the Red Desert", pose = 3100, color = "#ff4a3a", element = "fire", seen = true }
+
+[extra]
+do = "power"
+name = "Cookie Meditation"
+pose = 3300
+
+[lines]
+intro = [
+  ["Good evening. No, you did not leave the stove on.", "Boa noite. Não, você não deixou o fogão ligado.", "Buenas noches. No, no dejaste la estufa encendida."],
+  ["I have worn a thousand faces. Tonight, only this one.", "Já usei mil rostos. Hoje, só este.", "He usado mil rostros. Esta noche, solo este."],
+]
+taunt = [
+  ["Left hook, then the knee. You think it in capitals.", "Gancho de esquerda, depois joelho. Você pensa gritando.", "Gancho de izquierda y rodilla. Lo piensas a gritos."],
+  ["Detective John Jones would call that a confession.", "O detetive John Jones chamaria isso de confissão.", "El detective John Jones llamaría a eso una confesión."],
+]
+win = [
+  ["You are not alone in there. Few people know that.", "Você não está sozinho aí dentro. Pouca gente sabe disso.", "Tienes compañía ahí dentro. Pocos lo saben."],
+  ["The case is closed. Would you like a cookie?", "Caso encerrado. Aceita um biscoito?", "Caso cerrado. ¿Quieres una galleta?"],
+]
+low = [["No fire. Please. Anything but fire.", "Fogo não. Por favor. Tudo menos fogo.", "Fuego no. Por favor. Todo menos fuego."]]

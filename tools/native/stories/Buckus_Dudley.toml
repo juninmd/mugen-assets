@@ -1,0 +1,42 @@
+motive = ["The prize money would buy back his father's Jaguar at last, and a tournament between worlds is a splendid occasion to wear the good bow tie.", "O prêmio pagaria enfim o Jaguar do pai, e um torneio entre mundos é ótima ocasião para usar a gravata-borboleta boa.", "El premio pagaría por fin el Jaguar de su padre, y un torneo entre mundos es una ocasión espléndida para lucir la pajarita buena."]
+
+[[forms]]
+name = "Rolled Sleeves"
+element = "fire"
+emblem = "star"
+color = "#ff6a5a"
+accent = "#ffe0c0"
+line = ["Do hold my waistcoat. This may become vulgar.", "Segure meu colete, por favor. Isto pode ficar vulgar.", "Sujéteme el chaleco. Esto podría volverse vulgar."]
+move = { do = "power", name = "Interval Tea", pose = 1000 }
+
+[[forms]]
+name = "Royal Round"
+element = "wind"
+emblem = "crown"
+color = "#ff8ad0"
+accent = "#ffe08a"
+line = ["Father, this round is in your name.", "Pai, este assalto leva o seu nome.", "Padre, este asalto lleva su nombre."]
+move = { do = "rain", name = "Garden in Bloom", pose = 1000, color = "#ff8ad0" }
+
+[extra]
+do = "rise"
+name = "Butler's Bell"
+pose = 1100
+speed = 9
+
+[lines]
+intro = [
+  ["Good evening. I brought roses for whoever falls first.", "Boa noite. Trouxe rosas para quem cair primeiro.", "Buenas noches. Traje rosas para quien caiga primero."],
+  ["The gloves are laced and the kettle is on. Three minutes.", "Luvas amarradas, chaleira no fogo. Temos três minutos.", "Guantes atados y tetera al fuego. Tenemos tres minutos."],
+]
+taunt = [
+  ["Your footwork is dreadful, but your tailor is the real crime.", "Seu jogo de pernas é péssimo, mas o crime é o seu alfaiate.", "Su juego de pies es pésimo, pero el crimen es su sastre."],
+  ["One does not shout in the ring. One is not a goose.", "Não se grita no ringue. Ninguém aqui é ganso.", "En el ring no se grita. Uno no es un ganso."],
+]
+win = [
+  ["Splendid effort. My gardener will send you a bouquet.", "Belo esforço. Meu jardineiro lhe mandará um buquê.", "Magnífico esfuerzo. Mi jardinero le enviará un ramo."],
+  ["Not a drop spilled. Of tea, naturally.", "Nem uma gota derramada. Do chá, evidentemente.", "Ni una gota derramada. De té, evidentemente."],
+]
+low = [
+  ["My bow tie is crooked. Now I am truly cross.", "Minha gravata entortou. Agora sim estou zangado.", "Mi pajarita está torcida. Ahora sí estoy molesto."],
+]

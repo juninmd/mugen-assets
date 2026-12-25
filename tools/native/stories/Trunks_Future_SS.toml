@@ -1,0 +1,31 @@
+motive = ["The rift swallowed the last shelter of his city. He followed the survivors' voices into the arena and will not leave without them.", "A fenda engoliu o último abrigo da cidade dele. Ele seguiu as vozes dos sobreviventes até a arena e não sai sem eles.", "La grieta se tragó el último refugio de su ciudad. Siguió las voces de los sobrevivientes hasta la arena y no se irá sin ellos."]
+
+[[forms]]
+name = "Super Saiyan Rage"
+element = "lightning"
+emblem = "hourglass"
+color = "#ffe04a"
+accent = "#4a9aff"
+line = ["Blame me for the timelines, fine. But leave them alone!", "Me culpe pelas linhas do tempo, tudo bem. Mas deixe eles em paz!", "Cúlpame por las líneas del tiempo. ¡Pero a ellos déjalos en paz!"]
+move = { do = "rise", name = "Skyline Cut", pose = 310, speed = 9.5 }
+
+[[forms]]
+name = "Sword of Hope"
+element = "light"
+emblem = "star"
+color = "#8ad8ff"
+accent = "#ffffff"
+line = ["It broke in half. Everyone who believed is the other half.", "Ela quebrou ao meio. Quem acreditou é a outra metade.", "Se partió en dos. Los que creyeron son la otra mitad."]
+move = { do = "pillar", name = "Every Survivor's Light", pose = 1400, n = 6, color = "#8ad8ff" }
+
+[extra]
+do = "counter"
+name = "Steel Promise"
+stance = 0
+pose = 610
+
+[lines]
+intro = [["There were posters of me in the ruins. I hated them.", "Nas ruínas havia cartazes com meu rosto. Eu odiava.", "En las ruinas había carteles con mi cara. Los odiaba."], ["The sword is sharp, and I haven't slept in three days.", "A espada está afiada, e faz três dias que não durmo.", "La espada está afilada, y llevo tres días sin dormir."]]
+taunt = [["Tyrants all sound the same. I've cut that speech short before.", "Tirano fala tudo igual. Já cortei esse discurso antes.", "Todos los tiranos suenan igual. Ya corté ese discurso antes."], ["You fight for a trophy. I fight for a street with kids on it.", "Você luta por um troféu. Eu, por uma rua com crianças.", "Tú peleas por un trofeo. Yo, por una calle con niños."]]
+win = [["I'll plant a tree here. It worked on the last battlefield.", "Vou plantar uma árvore aqui. No último campo deu certo.", "Plantaré un árbol aquí. En el último campo funcionó."], ["Mai, tell everyone they can turn on the radio again.", "Mai, avisa que já podem ligar o rádio de novo.", "Mai, avísales que ya pueden encender la radio."]]
+low = [["I'm the last one standing at home. I can't sit down here!", "Sou o último de pé lá em casa. Aqui não posso cair!", "En casa soy el último en pie. ¡Aquí no puedo caer!"]]

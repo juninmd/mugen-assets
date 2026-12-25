@@ -1,0 +1,31 @@
+motive = ["He was meditating under a waterfall when the waterfall turned into a tournament. He wants his silence back.", "Ele meditava debaixo de uma cachoeira quando ela virou um torneio. Quer o silêncio dele de volta.", "Meditaba bajo una cascada cuando la cascada se convirtió en un torneo. Quiere recuperar su silencio."]
+
+[[forms]]
+name = "Kami Fusion"
+element = "light"
+emblem = "seal"
+color = "#ffe04a"
+accent = "#a86aff"
+line = ["The old man and I agree on one thing: you talk too much.", "O velho e eu concordamos numa coisa: você fala demais.", "El viejo y yo coincidimos en algo: hablas demasiado."]
+move = { do = "throw", name = "Elastic Lecture", pose = 300, toss = 210 }
+
+[[forms]]
+name = "Orange Piccolo"
+element = "earth"
+emblem = "dragon"
+color = "#ff9a2a"
+accent = "#ffe04a"
+line = ["The dragon added a little extra. I did not ask the color.", "O dragão deu um brinde. A cor eu não escolhi.", "El dragón añadió un extra. El color no lo elegí yo."]
+move = { do = "pillar", name = "Heavier Than the Cape", pose = 1500, n = 5, element = "earth", color = "#ffa03a" }
+
+[extra]
+do = "counter"
+name = "Meditation Broken"
+stance = 0
+pose = 210
+
+[lines]
+intro = [["The cape weighs more than your resolve.", "Minha capa pesa mais do que a sua determinação.", "Mi capa pesa más que tu determinación."], ["I heard you from a mile away. These ears are not decoration.", "Ouvi você a um quilômetro. Estas orelhas não são enfeite.", "Te oí a un kilómetro. Estas orejas no son de adorno."]]
+taunt = [["I lost that arm on purpose. Watch where the other one is.", "Perdi esse braço de propósito. Veja onde está o outro.", "Perdí ese brazo a propósito. Mira dónde está el otro."], ["I left a child in the wild for less than that.", "Já larguei uma criança no mato por menos do que isso.", "Dejé a un niño en el bosque por menos que eso."]]
+win = [["Lesson one: survive. You barely passed.", "Lição um: sobreviver. Você passou raspando.", "Lección uno: sobrevivir. Aprobaste por poco."], ["Water, silence and no visitors. That is my prize.", "Água, silêncio e nenhuma visita. Esse é o meu prêmio.", "Agua, silencio y ninguna visita. Ese es mi premio."]]
+low = [["Bones regrow. Patience does not.", "Osso cresce de novo. Paciência, não.", "Los huesos vuelven a crecer. La paciencia, no."]]

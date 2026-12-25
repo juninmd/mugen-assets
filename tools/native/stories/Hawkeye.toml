@@ -1,0 +1,42 @@
+motive = ["Everyone else on the invitation list could lift a mountain, so Clint Barton came to prove what a steady hand is worth.", "Todos os outros convidados levantam montanhas, então Clint Barton veio provar quanto vale uma mão firme.", "Los demás invitados levantan montañas, así que Clint Barton vino a probar cuánto vale una mano firme."]
+
+[[forms]]
+name = "Goliath"
+element = "earth"
+emblem = "ape"
+color = "#6a8aff"
+accent = "#ffd23a"
+line = ["Borrowed some Pym particles. Do these boots make me look tall?", "Peguei umas partículas Pym. Essas botas me deixam mais alto?", "Tomé prestadas unas partículas Pym. ¿Me hacen ver alto las botas?"]
+move = { do = "throw", name = "Giant's Grip", pose = 240, toss = 1300 }
+
+[[forms]]
+name = "Ronin"
+element = "dark"
+emblem = "crescents"
+color = "#5a3a8a"
+accent = "#ffd23a"
+line = ["I put the bow down once. This is who picked up the sword.", "Uma vez larguei o arco. Foi este aqui que pegou a espada.", "Una vez dejé el arco. Este es quien tomó la espada."]
+move = { do = "pillar", name = "Explosive Tip Garden", pose = 3000, n = 5, element = "fire", color = "#ff9a3a" }
+
+[extra]
+do = "counter"
+name = "Point Blank"
+stance = 0
+pose = 1200
+
+[lines]
+intro = [
+  ["Wind from the left, bad lighting, no coffee. Still an easy shot.", "Vento da esquerda, luz ruim, nada de café. Ainda assim é fácil.", "Viento de la izquierda, mala luz, sin café. Igual es un tiro fácil."],
+  ["Let me guess, you were hoping for the guy with the hammer.", "Deixa eu adivinhar: você esperava o cara do martelo.", "Déjame adivinar: esperabas al del martillo."],
+]
+taunt = [
+  ["That arrow was not a miss. Look behind you.", "Aquela flecha não errou. Olhe para trás.", "Esa flecha no falló. Mira detrás de ti."],
+  ["Sorry, turned my hearing aid off. Were you threatening me?", "Desculpa, desliguei o aparelho auditivo. Era uma ameaça?", "Perdona, apagué el audífono. ¿Era una amenaza?"],
+]
+win = [
+  ["Can I get my arrows back? They come out of my own pocket.", "Posso pegar minhas flechas de volta? Saem do meu bolso.", "¿Me devuelves las flechas? Las pago de mi bolsillo."],
+  ["Not bad for a circus kid. Home in time for dinner, too.", "Nada mal para um garoto de circo. E ainda chego para o jantar.", "Nada mal para un chico de circo. Y llego a tiempo para cenar."],
+]
+low = [
+  ["One arrow left. It was always going to be this one.", "Sobrou uma flecha. Era para ser esta mesmo.", "Me queda una flecha. Siempre iba a ser esta."],
+]

@@ -1,0 +1,31 @@
+motive = ["He wanted to stay home and study. Then he felt frightened people on the other side of the rift, and closed the book.", "Ele queria ficar em casa estudando. Aí sentiu gente com medo do outro lado da fenda, e fechou o livro.", "Quería quedarse en casa estudiando. Entonces sintió gente asustada al otro lado de la grieta, y cerró el libro."]
+
+[[forms]]
+name = "Unleashed Rage"
+element = "lightning"
+emblem = "ki_blaze"
+color = "#ffe04a"
+accent = "#6ad0ff"
+line = ["You kept pushing the door. Now it won't close.", "Você ficou empurrando a porta. Agora ela não fecha mais.", "Seguiste empujando la puerta. Ahora ya no se cierra."]
+move = { do = "nova", name = "Broken Silence", pose = 1100 }
+
+[[forms]]
+name = "Father's Hand"
+element = "light"
+emblem = "dragon"
+color = "#8ad8ff"
+accent = "#ffe04a"
+line = ["I can feel his hand on my shoulder. We're not done.", "Sinto a mão dele no meu ombro. Ainda não acabou.", "Siento su mano en mi hombro. Aún no terminamos."]
+move = { do = "wave", name = "Two Voices, One Wave", pose = 1400, n = 3, size = 46 }
+
+[extra]
+do = "counter"
+name = "Quiet Warning"
+stance = 0
+pose = 210
+
+[lines]
+intro = [["I have a test on Monday. Please, just give up.", "Tenho prova na segunda. Por favor, só desista.", "Tengo examen el lunes. Por favor, ríndete y ya."], ["Being strong scares me more than you do.", "Ser forte me assusta mais do que você.", "Ser fuerte me asusta más que tú."]]
+taunt = [["You're laughing. He laughed too, at first.", "Você está rindo. Ele também ria, no começo.", "Te estás riendo. Él también se reía, al principio."], ["Don't step on the flowers. Someone loved those.", "Não pise nas flores. Alguém gostava muito delas.", "No pises las flores. Alguien las quería mucho."]]
+win = [["I stopped in time today. That's my real victory.", "Hoje eu parei a tempo. Essa é a minha vitória.", "Hoy me detuve a tiempo. Esa es mi victoria."], ["Mom's going to see this torn shirt and end us both.", "Minha mãe vai ver esta roupa rasgada e acabar com nós dois.", "Mamá verá esta ropa rota y acabará con los dos."]]
+low = [["Everyone's counting on me... so get up, legs!", "Está todo mundo contando comigo... então levanta, perna!", "Todos cuentan conmigo... ¡así que arriba, piernas!"]]

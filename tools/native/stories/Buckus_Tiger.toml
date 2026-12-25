@@ -1,0 +1,42 @@
+motive = ["The wanderer who scarred him may walk through any rift. Until that day the emperor will test his knees against every world that dares.", "O andarilho que o marcou pode surgir de qualquer fenda. Até lá, o imperador testará os joelhos contra todo mundo que ousar.", "El errante que lo marcó puede salir de cualquier grieta. Hasta ese día, el emperador probará sus rodillas contra todo mundo que se atreva."]
+
+[[forms]]
+name = "Burning Scar"
+element = "fire"
+emblem = "wolf"
+color = "#ff6a2a"
+accent = "#ffd08a"
+line = ["The scar is glowing. It only does that for the worthy.", "A cicatriz está brilhando. Só faz isso para quem merece.", "La cicatriz brilla. Solo lo hace por quien lo merece."]
+move = { do = "counter", name = "Scar's Memory", pose = 1100, stance = 0 }
+
+[[forms]]
+name = "Tiger Emperor"
+element = "fire"
+emblem = "crown"
+color = "#ffb02a"
+accent = "#ff3a1a"
+line = ["I left my hate on the cliff. The throne I kept!", "Deixei o ódio no penhasco. O trono ficou comigo!", "Dejé el odio en el acantilado. ¡El trono me lo quedé!"]
+move = { do = "beam", name = "Royal Roar", pose = 3000 }
+
+[extra]
+do = "rise"
+name = "Uprooting Knee"
+pose = 1150
+speed = 9
+
+[lines]
+intro = [
+  ["The children of my village kick harder trees than you.", "As crianças da minha aldeia chutam árvores mais duras.", "Los niños de mi aldea patean árboles más duros que tú."],
+  ["Look up. Higher. Now you may begin.", "Olhe para cima. Mais alto. Agora pode começar.", "Mira hacia arriba. Más alto. Ahora puedes empezar."],
+]
+taunt = [
+  ["I see you well enough with one eye. There is little to see.", "Com um olho só eu vejo você bem. Não há muito para ver.", "Con un solo ojo te veo bien. No hay mucho que ver."],
+  ["You bark. I have hunted things that did not need to.", "Você late. Já cacei coisas que nem precisavam.", "Tú ladras. He cazado cosas que no lo necesitaban."],
+]
+win = [
+  ["Come back in ten years. I will still be standing here.", "Volte daqui a dez anos. Ainda estarei aqui de pé.", "Vuelve en diez años. Seguiré aquí de pie."],
+  ["You did not run. Tell that to your students one day.", "Você não fugiu. Um dia conte isso aos seus alunos.", "No huiste. Cuéntaselo un día a tus alumnos."],
+]
+low = [
+  ["Good. My chest has room for one more scar.", "Ótimo. Meu peito tem lugar para mais uma cicatriz.", "Bien. Mi pecho tiene sitio para otra cicatriz."],
+]

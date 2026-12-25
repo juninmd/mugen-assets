@@ -1,0 +1,31 @@
+motive = ["He refuses to thank anyone for the invitation. Kakarot's name is on the bracket, and that is the only reason he will ever admit.", "Ele se recusa a agradecer o convite. O nome do Kakaroto está na chave, e esse é o único motivo que ele admite.", "Se niega a agradecer la invitación. El nombre de Kakarotto está en la llave, y es la única razón que admitirá."]
+
+[[forms]]
+name = "Majin Pride"
+element = "lightning"
+emblem = "crown"
+color = "#ffe04a"
+accent = "#ff4a6a"
+line = ["The mark on my forehead is a tool. I hold the handle.", "A marca na minha testa é uma ferramenta. Quem segura sou eu.", "La marca en mi frente es una herramienta. El mango es mío."]
+move = { do = "counter", name = "Royal Contempt", stance = 0, pose = 310 }
+
+[[forms]]
+name = "Ultra Ego"
+element = "dark"
+emblem = "eclipse"
+color = "#c83aff"
+accent = "#ff8ad8"
+line = ["Hit me harder! Each bruise is one more stone in my castle!", "Bata mais forte! Cada marca é mais uma pedra do meu castelo!", "¡Pega más fuerte! ¡Cada golpe es otra piedra de mi castillo!"]
+move = { do = "rush", name = "Feast of Bruises", pose = [200, 300, 310], times = 2, speed = 6.5, drain = 40, element = "dark", color = "#c83aff" }
+
+[extra]
+do = "rise"
+name = "Coronation Upper"
+pose = 310
+speed = 9.5
+
+[lines]
+intro = [["I trained at 450 times gravity. You are the light snack.", "Treinei com gravidade 450 vezes maior. Você é só o lanche.", "Entrené a 450 veces la gravedad. Tú eres el aperitivo."], ["Remember to bow. My planet is gone, my rank is not.", "Não esqueça a reverência. Perdi o planeta, não o título.", "No olvides la reverencia. Perdí el planeta, no el rango."]]
+taunt = [["Second place? I will not even discuss that number.", "Segundo lugar? Eu nem discuto esse número.", "¿Segundo lugar? Ese número ni siquiera lo discuto."], ["I was not dodging. I was avoiding your smell.", "Eu não estava desviando. Estava evitando o seu cheiro.", "No estaba esquivando. Estaba evitando tu olor."]]
+win = [["Tell the referee to write it in full: Prince Vegeta.", "Mande o juiz escrever completo: Príncipe Vegeta.", "Dile al árbitro que lo escriba completo: príncipe Vegeta."], ["Hmph. Bulma owes me a dinner. I do not cook.", "Hmpf. A Bulma me deve um jantar. Eu não cozinho.", "Hmpf. Bulma me debe una cena. Yo no cocino."]]
+low = [["A prince bleeds standing up. Learn how it is done!", "Um príncipe sangra de pé. Aprenda como se faz!", "Un príncipe sangra de pie. ¡Aprende cómo se hace!"]]

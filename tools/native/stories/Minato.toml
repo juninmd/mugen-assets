@@ -1,0 +1,31 @@
+motive = ["He was given a few borrowed days among the living and spends them here, because somewhere in the bracket is a son he never got to raise.", "Ganhou uns dias emprestados entre os vivos e os gasta aqui, porque em algum lugar da chave está o filho que não pôde criar.", "Le prestaron unos días entre los vivos y los gasta aquí, porque en algún lugar del cuadro está el hijo que no pudo criar."]
+
+[[forms]]
+name = "Sage Mode"
+element = "earth"
+emblem = "pinwheel"
+color = "#ffb04a"
+accent = "#4ab8ff"
+line = ["I am slow at gathering this, so forgive the short visit.", "Demoro para juntar isto, então desculpe a visita rápida.", "Tardo en reunir esto, así que perdona la visita corta."]
+move = { do = "rise", name = "Mark in the Sky", pose = 410, speed = 10 }
+
+[[forms]]
+name = "Nine-Tails Chakra"
+element = "light"
+emblem = "ki_blaze"
+color = "#ffd83a"
+accent = "#ff8a1a"
+line = ["Come on, old fox. Let's show them two flashes at once.", "Vamos, velha raposa. Dois relâmpagos de uma vez.", "Vamos, viejo zorro. Mostremos dos relámpagos a la vez."]
+move = { do = "bolt", name = "Flash Grid", pose = 1300, n = 5, size = 24, element = "lightning", color = "#ffe04a" }
+
+[extra]
+do = "counter"
+name = "Return to Sender"
+stance = 0
+pose = 1000
+
+[lines]
+intro = [["I left a kunai behind you. Polite of me to mention it.", "Deixei uma kunai atrás de você. Avisar é educação.", "Dejé un kunai detrás de ti. Avisar es cortesía."], ["My technique has a very long name. We'll finish before I say it.", "Minha técnica tem um nome comprido. A luta acaba antes dele.", "Mi técnica tiene un nombre larguísimo. Acabaremos antes de decirlo."]]
+taunt = [["You swung at where I was. A lovely place, I miss it.", "Você acertou onde eu estava. Lugar ótimo, sinto falta.", "Golpeaste donde yo estaba. Bonito lugar, lo extraño."], ["My wife hits harder, and she was only asking for salt.", "Minha esposa bate mais forte, e só estava pedindo o sal.", "Mi esposa pega más fuerte, y solo me pedía la sal."]]
+win = [["Sorry for the rush. I have twenty years to catch up on.", "Desculpe a pressa. Tenho vinte anos de conversa atrasada.", "Perdona la prisa. Tengo veinte años de charla pendiente."], ["Three steps, one mark, no hard feelings.", "Três passos, uma marca, nenhum rancor.", "Tres pasos, una marca, ningún rencor."]]
+low = [["I once had a minute left and used all of it. Watch me.", "Já tive só um minuto e usei inteiro. Preste atenção.", "Una vez me quedó un minuto y lo usé entero. Mírame."]]

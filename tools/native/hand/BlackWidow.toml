@@ -1,0 +1,15 @@
+name = "Black Widow"
+id = "black_widow"
+layer = "tools/black_widow_extra.json"
+series = "Marvel Comics"
+element = "lightning"
+color = "#8adcff"
+form = "Lethal Widow"
+height = 110
+scale = 1
+attack = 1.2
+specials = [
+  { do = "rush", name = "Widow's Line", pose = 250 },
+]
+super = { do = "shot", name = "Widow's Bite: Overload", pose = 1030 }
+ultimate = { do = "rush", name = "Red Ledger", pose = [210, 220, 230, 240] }

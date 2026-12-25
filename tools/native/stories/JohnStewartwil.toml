@@ -1,0 +1,40 @@
+motive = ["The Convergence is pulling worlds off their foundations. John came to inspect the damage and hold up the roof.", "A Convergência está arrancando mundos dos alicerces. John veio vistoriar o estrago e segurar o teto.", "La Convergencia arranca mundos de sus cimientos. John vino a revisar el daño y a sostener el techo."]
+
+[[forms]]
+name = "Master Builder"
+element = "light"
+emblem = "seal"
+color = "#4aff6a"
+accent = "#d8ffe0"
+line = ["Permits approved. Site cleared. Stand behind the line.", "Alvará aprovado. Terreno limpo. Fique atrás da faixa.", "Permisos aprobados. Terreno despejado. Quédate tras la línea."]
+move = { do = "pillar", name = "Load-Bearing Columns", pose = 1200 }
+
+[[forms]]
+name = "White Lantern"
+element = "light"
+emblem = "star"
+color = "#ffffff"
+accent = "#4aff6a"
+line = ["Every color of the spectrum, one steady hand.", "Todas as cores do espectro, uma só mão firme.", "Todos los colores del espectro, una sola mano firme."]
+move = { do = "nova", name = "First Light of Life", pose = 3400, color = "#ffffff", drain = 30 }
+
+[extra]
+do = "rise"
+name = "Tower Crane Hook"
+pose = 220
+speed = 9
+
+[lines]
+intro = [
+  ["Marine first, architect second. You get both before lunch.", "Fuzileiro primeiro, arquiteto depois. Hoje você conhece os dois.", "Primero marine, luego arquitecto. Hoy conoces a los dos."],
+  ["Ring says you're a threat. I like to check the math myself.", "O anel diz que você é uma ameaça. Prefiro conferir a conta.", "El anillo dice que eres una amenaza. Prefiero revisar la cuenta."],
+]
+taunt = [
+  ["Your stance has no foundation. I'm speaking professionally.", "Sua base não tem alicerce. Falo como profissional.", "Tu postura no tiene cimientos. Hablo como profesional."],
+  ["I carry a world I couldn't save. You're not that heavy.", "Carrego um mundo que não pude salvar. Você não pesa tanto.", "Cargo un mundo que no pude salvar. Tú no pesas tanto."],
+]
+win = [
+  ["Structure held. Opponent didn't. I'll note it in the report.", "A estrutura aguentou. Você, não. Vai para o relatório.", "La estructura aguantó. Tú no. Irá en el informe."],
+  ["I'll rebuild what we broke. That part I enjoy.", "Vou reconstruir o que quebramos. Dessa parte eu gosto.", "Reconstruiré lo que rompimos. Esa parte me gusta."],
+]
+low = [["Ring at four percent. Will at a hundred. Do the average.", "Anel em quatro por cento. Vontade em cem. Tire a média.", "Anillo al cuatro por ciento. Voluntad al cien. Saca la media."]]

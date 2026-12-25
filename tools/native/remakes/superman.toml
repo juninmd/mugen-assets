@@ -1,0 +1,78 @@
+# Superman from zero: an all-rounder who closes distance in the air. Numbers are actions of the drawings; "240@3" says which picture lands.
+name = "Superman"
+series = "DC Comics"
+nation = "krypton"
+team = "justice_league"
+style = "flying"
+align = "hero"
+tags = ["aerial", "power", "balanced"]
+title = ["The Man of Steel", "O Homem de Aço", "El Hombre de Acero"]
+bio = [
+  "Sent away from a dying Krypton, raised on a farm in Kansas. Kal-El could move planets; Clark Kent learned from the Kents when not to.",
+  "Enviado de um Krypton que morria, criado numa fazenda do Kansas. Kal-El pode mover planetas; Clark Kent aprendeu com os Kent quando não fazer isso.",
+  "Enviado desde un Krypton moribundo, criado en una granja de Kansas. Kal-El puede mover planetas; Clark Kent aprendió de los Kent cuándo no hacerlo.",
+]
+element = "fire"
+weak = "earth"
+color = "#ff4a3a"
+accent = "#ffd84a"
+emblem = "star"
+form = "Sun-Dipped"
+passive = "regen"
+height = 108
+ultimate = { do = "nova", name = "Yellow Sun Release", pose = 2001, size = 74, color = "#ffd84a" }
+stats = { life = 1080, attack = 104, defense = 106, walk = [3.6, 2.6], run = [8.5, 6], jump = [-8.8, -2.6, 0, 3.0], airJumps = 1, airDashes = 2, width = [17, 15] }
+specials = [
+  { do = "rise", name = "Rooftop Uppercut", pose = 420, speed = 9.5 },
+  { do = "rush", name = "Metropolis Express", pose = [2090, 210], speed = 7.5 },
+  { do = "wave", name = "Steel Handclap", pose = 800, size = 42, element = "wind", color = "#d8ecff" },
+  { do = "shot", name = "Arctic Breath", pose = 810, shape = "wave", size = 20, speed = 5, element = "ice", color = "#bfeaff" },
+  { do = "throw", name = "Upstairs Neighbour", pose = 820, toss = 420, damage = 120 },
+  { do = "blink", name = "Faster Than Gossip", pose = 250, to = "front" },
+]
+supers = [
+  { do = "rush", name = "Last Son Barrage", pose = [200, 210, 240, 250, 3205], speed = 6.5 },
+  { do = "rain", name = "Fortress Weather", pose = 2001, n = 9, element = "ice", color = "#bfeaff" },
+]
+throw = { name = "Citizen's Arrest", pose = 820, toss = 200 }
+strings = [
+  { button = "x", poses = ["210@3", "420@5"], names = ["Reporter's Elbow", "Front Page"] },
+  { button = "a", poses = ["240@3"], names = ["Cape Snap"] },
+]
+
+[stand]
+x = "200@3"
+y = "210@3"
+z = "220@3"
+a = "230@3"
+b = "240@3"
+c = "250@5"
+
+[crouch]
+x = "400@2"
+y = "410@3"
+z = "420@5"
+a = "430@3"
+b = "440@3"
+c = "450@3"
+
+[air]
+x = "600@2"
+y = 610
+z = "620@5"
+a = 630
+b = "640@4"
+c = "650@3"
+
+[names]
+stand_z = "Meteor Hook"
+stand_c = "Smallville Kick"
+crouch_z = "Skyward Fist"
+
+[scenes]
+intro = [184, "10:1"]
+win = 195
+taunt = "191:1-7"
+lose = 5300
+draw = 175
+powerUp = 2003

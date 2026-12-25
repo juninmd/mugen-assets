@@ -33,6 +33,10 @@ class Poses:
             raise ValueError(f"action {pose} has no picture")
         return [dict(f, t=f["t"] if f["t"] > 0 else ENDLESS) for f in real]
 
+    def pictured(self, name):
+        """Frames of an action that have a picture, or none."""
+        return [f for f in self.anims[name]["frames"] if self.sprites.get((f["g"], f["i"]), {}).get("file")]
+
     def measure(self, frame):
         """(outline, foremost point) of a picture, measured from its axis."""
         key = (frame["g"], frame["i"], frame.get("flip", ""))

@@ -1,0 +1,42 @@
+motive = ["He felt a hunger like Galactus's behind the Convergence, and came ahead of it, this time to warn instead of herald.", "Ele sentiu atrás da Convergência uma fome como a de Galactus, e veio na frente, desta vez para avisar e não anunciar.", "Sintió tras la Convergencia un hambre como la de Galactus, y llegó antes, esta vez para advertir y no para anunciar."]
+
+[[forms]]
+name = "Zenn-La's Memory"
+element = "light"
+emblem = "lotus"
+color = "#a8d8ff"
+accent = "#ffe8c0"
+line = ["Shalla-Bal, I still know the color of our morning sky.", "Shalla-Bal, ainda sei a cor do nosso céu de manhã.", "Shalla-Bal, aún recuerdo el color de nuestro cielo al alba."]
+move = { do = "beam", name = "Comet Line", pose = 1010, size = 13 }
+
+[[forms]]
+name = "Herald Unbound"
+element = "light"
+emblem = "star"
+color = "#ffffff"
+accent = "#8ac8ff"
+line = ["No master holds this light. Tonight it burns because I ask it to.", "Nenhum mestre detém esta luz. Hoje ela arde porque eu peço.", "Ningún amo retiene esta luz. Hoy arde porque yo se lo pido."]
+move = { do = "pillar", name = "Stellar Nursery", pose = 3200, n = 5, size = 28 }
+
+[extra]
+do = "counter"
+name = "Patient Stardust"
+stance = 0
+pose = 250
+
+[lines]
+intro = [
+  ["I crossed four galaxies to stand here. Speak before you strike.", "Cruzei quatro galáxias até aqui. Fale antes de atacar.", "Crucé cuatro galaxias para estar aquí. Habla antes de golpear."],
+  ["Such a small blue world, and so much shouting in it.", "Um mundo azul tão pequeno, e tanta gritaria dentro dele.", "Un mundo azul tan pequeño, y tanto griterío en él."],
+]
+taunt = [
+  ["Your anger is the size of a planet. I have watched planets go.", "Sua raiva é do tamanho de um planeta. Já vi planetas sumirem.", "Tu ira es del tamaño de un planeta. He visto planetas irse."],
+  ["You swing at the board. The board is older than your sun.", "Você golpeia a prancha. Ela é mais velha que o seu sol.", "Golpeas la tabla. La tabla es más vieja que tu sol."],
+]
+win = [
+  ["Look up tonight. One of those lights will be me, leaving.", "Olhe para o céu hoje. Uma das luzes serei eu, partindo.", "Mira arriba esta noche. Una de esas luces seré yo, al partir."],
+  ["There was no joy in this. Live, and make it worth something.", "Não houve alegria nisto. Viva, e faça valer a pena.", "No hubo alegría en esto. Vive, y haz que valga la pena."],
+]
+low = [
+  ["Silver bends. It has crossed the heart of a star and still flies.", "A prata se curva. Já cruzou o coração de uma estrela e ainda voa.", "La plata se dobla. Cruzó el corazón de una estrella y aún vuela."],
+]

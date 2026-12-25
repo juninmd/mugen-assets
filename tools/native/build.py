@@ -18,6 +18,7 @@ from bundle import LEXICON, native_layer, read_toml  # noqa: E402
 from pack_umf import STAMP  # noqa: E402
 from readme import readme  # noqa: E402
 from sounds import add_bank, compress  # noqa: E402
+from story import bonds, load, rivals  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(HERE))
 SPECS = os.path.join(HERE, "specs")
@@ -27,8 +28,8 @@ EMAIL = re.compile(rb"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
 IN_JSON = re.compile(rb"((?:\\[nrt])*)" + EMAIL.pattern)
 
 
-def convert(name, out, title, layer=None):
-    cmd = [TOOL, "convert", "--src", os.path.join(ROOT, "chars", f"{name}.zip"), "--out", out, "--id", f"{name.lower()}_umf", "--name", title]
+def convert(name, out, title, layer=None, fighter=None):
+    cmd = [TOOL, "convert", "--src", os.path.join(ROOT, "chars", f"{name}.zip"), "--out", out, "--id", fighter or f"{name.lower()}_umf", "--name", title]
     done = subprocess.run(cmd + (["--extra", layer] if layer else []), capture_output=True, text=True)
     if done.returncode:
         raise RuntimeError(f"{name}: {(done.stderr or done.stdout).strip()[-600:]}")
@@ -67,7 +68,7 @@ def build(name, out, plain=None):
             base = json.load(fh)
         layer = os.path.join(tmp, "extra.json")
         with open(layer, "w", encoding="utf-8") as fh:
-            json.dump(native_layer(spec, folder, base), fh, ensure_ascii=False)
+            json.dump(native_layer(spec, folder, base, load(name), rivals(name, bonds())), fh, ensure_ascii=False)
         convert(name, out, spec["name"], layer)
     fighter = os.path.join(out, f"{name.lower()}_umf.json")
     with open(fighter, "rb") as fh:

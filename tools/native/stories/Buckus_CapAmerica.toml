@@ -1,0 +1,42 @@
+motive = ["Pulled from the front in 1944 by a crack in the sky, Rogers fights so every lost soldier here gets a road home.", "Arrancado do front em 1944 por uma fenda no céu, Rogers luta para que todo soldado perdido ali ache o caminho de casa.", "Arrancado del frente en 1944 por una grieta en el cielo, Rogers lucha para que cada soldado perdido vuelva a casa."]
+
+[[forms]]
+name = "Vita-Ray Surge"
+element = "light"
+emblem = "reactor"
+color = "#8ac8ff"
+accent = "#ffffff"
+line = ["Doctor Erskine, I hope this still counts as a good man's strength.", "Doutor Erskine, espero que isto ainda seja a força de um homem bom.", "Doctor Erskine, espero que esto siga siendo la fuerza de un buen hombre."]
+move = { do = "throw", name = "Boot Camp Toss", pose = 1050, toss = 1105 }
+
+[[forms]]
+name = "Super Soldier"
+element = "light"
+emblem = "star"
+color = "#4a8aff"
+accent = "#ff4a4a"
+line = ["The body came from a lab. What drives it came from Brooklyn.", "O corpo veio de um laboratório. O que move ele veio do Brooklyn.", "El cuerpo salió de un laboratorio. Lo que lo mueve, de Brooklyn."]
+move = { do = "shot", name = "Shield Parade", pose = 1000, n = 3, shape = "ring", fan = 1.2 }
+
+[extra]
+do = "rise"
+name = "Brooklyn Uppercut"
+pose = 210
+speed = 9
+
+[lines]
+intro = [
+  ["They turned me down five times before I got in. You are number six.", "Me recusaram cinco vezes antes de eu entrar. Você é a sexta.", "Me rechazaron cinco veces antes de entrar. Tú eres la sexta."],
+  ["Shield is up, boots are tied. Whenever you are ready, friend.", "Escudo erguido, botas amarradas. Quando quiser, amigo.", "Escudo en alto, botas atadas. Cuando quieras, amigo."],
+]
+taunt = [
+  ["I got tougher beatings behind the movie theater.", "Já levei surra pior atrás do cinema.", "He recibido palizas peores detrás del cine."],
+  ["The paint chips off. The shield never does.", "A tinta descasca. O escudo, nunca.", "La pintura se salta. El escudo, nunca."],
+]
+win = [
+  ["You fought fair. Come on, let me help you up.", "Você lutou limpo. Vem, eu ajudo você a levantar.", "Peleaste limpio. Ven, te ayudo a levantarte."],
+  ["One more won. Save me a dance when this is over, Peggy.", "Mais uma. Guarde uma dança para mim quando isso acabar, Peggy.", "Una más. Guárdame un baile cuando esto termine, Peggy."],
+]
+low = [
+  ["Skinny kid from Brooklyn is still in here. He never learned to quit.", "O garoto magrelo ainda está aqui dentro. Nunca aprendeu a desistir.", "El chico flaco sigue aquí dentro. Nunca aprendió a rendirse."],
+]

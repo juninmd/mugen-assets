@@ -1,0 +1,31 @@
+motive = ["He does not care about the title. The names of those who ordered his clan's end are in this tournament's guest list, and he brought a pen.", "O título não lhe importa. Os nomes de quem mandou acabar com seu clã estão na lista de convidados, e ele trouxe uma caneta.", "El título no le importa. Los nombres de quienes ordenaron el fin de su clan están en la lista de invitados, y él trajo una pluma."]
+
+[[forms]]
+name = "Mangekyo Sharingan"
+element = "fire"
+emblem = "pinwheel"
+color = "#c81a3a"
+accent = "#2a1a4a"
+line = ["These eyes cry blood because the rest of me won't.", "Estes olhos choram sangue porque o resto de mim não chora.", "Estos ojos lloran sangre porque el resto de mí no llora."]
+move = { do = "pillar", name = "Black Flame Thorns", pose = 320, n = 3, size = 24, element = "dark", color = "#5a1a4a" }
+
+[[forms]]
+name = "Curse of Hatred"
+element = "dark"
+emblem = "helm"
+color = "#8a3aff"
+accent = "#c84aff"
+line = ["You wanted an Uchiha monster. Here, take a good look.", "Queriam um monstro Uchiha. Pronto, olhem bem.", "Querían un monstruo Uchiha. Aquí está, miren bien."]
+move = { do = "beam", name = "Grudge-Strung Arrow", pose = 1400, element = "dark", color = "#a84aff" }
+
+[extra]
+do = "counter"
+name = "Drawn Without Looking"
+stance = 0
+pose = 420
+
+[lines]
+intro = [["Talk to my sword. It has more patience for people.", "Fale com a minha espada. Ela tem mais paciência com gente.", "Habla con mi espada. Tiene más paciencia con la gente."], ["If Naruto sent you, tell him no. Again.", "Se foi o Naruto que mandou, diga que não. De novo.", "Si te envió Naruto, dile que no. Otra vez."]]
+taunt = [["You fight for a crowd. I fight for an empty street.", "Você luta pela plateia. Eu luto por uma rua vazia.", "Tú peleas por un público. Yo, por una calle vacía."], ["That was your best? I yawned with both eyes open.", "Esse foi seu melhor? Bocejei de olhos abertos.", "¿Eso fue lo mejor? Bostecé con los ojos abiertos."]]
+win = [["One less voice between me and the truth.", "Uma voz a menos entre mim e a verdade.", "Una voz menos entre la verdad y yo."], ["Don't get up. I won't remember your name anyway.", "Não levante. Eu não vou lembrar seu nome mesmo.", "No te levantes. Igual no recordaré tu nombre."]]
+low = [["I walked home to silence at seven. You can't do worse.", "Aos sete anos voltei para uma casa muda. Você não faz pior.", "A los siete volví a una casa en silencio. No puedes hacer más daño."]]

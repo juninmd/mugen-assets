@@ -1,0 +1,42 @@
+motive = ["No one on his world wants to fight him anymore. He heard that this ring has gods, monsters and aliens in line, and packed an empty belt display.", "No mundo dele ninguém mais quer lutar. Soube que neste ringue há deuses, monstros e aliens na fila, e trouxe uma vitrine vazia para cinturões.", "En su mundo ya nadie quiere pelear con él. Supo que en este ring hay dioses, monstruos y alienígenas en fila, y trajo una vitrina vacía."]
+
+[[forms]]
+name = "Heel Turn"
+element = "dark"
+emblem = "ropes"
+color = "#8a2a3a"
+accent = "#ffb03a"
+line = ["Boo louder! It goes straight to my biceps!", "Vaiem mais alto! Vai direto para o meu bíceps!", "¡Abucheen más fuerte! ¡Me va directo al bíceps!"]
+move = { do = "rise", name = "Top Rope Launch", pose = 1150, speed = 8 }
+
+[[forms]]
+name = "Champion's Wrath"
+element = "fire"
+emblem = "crown"
+color = "#ff5a1a"
+accent = "#ffd23a"
+line = ["Lock the doors. The main event is a demolition!", "Tranquem as portas. A luta principal é uma demolição!", "¡Cierren las puertas! ¡El combate estelar es una demolición!"]
+move = { do = "throw", name = "Forced Retirement", pose = 800, toss = 1150, drain = 40 }
+
+[extra]
+do = "counter"
+name = "No-Sell"
+pose = 230
+stance = 0
+
+[lines]
+intro = [
+  ["Weigh-in is over. You weigh as much as my gym bag.", "A pesagem acabou. Você pesa o mesmo que a minha mochila.", "Se acabó el pesaje. Pesas lo mismo que mi mochila."],
+  ["I don't have a corner man. I have a corner for your body.", "Não tenho treinador no canto. O canto é para você.", "No tengo entrenador en la esquina. La esquina es para ti."],
+]
+taunt = [
+  ["Three seconds is all they'll count. You'll sleep for eight hours.", "Vão contar só até três. Você vai dormir oito horas.", "Contarán solo hasta tres. Tú dormirás ocho horas."],
+  ["Touch the belt again and I'll use your hand to polish it.", "Encosta no cinturão e eu dou brilho nele com a sua mão.", "Toca otra vez el cinturón y lo lustro con tu mano."],
+]
+win = [
+  ["Somebody mop the ring. And bring me a real contender!", "Passem um pano no ringue. E tragam um desafiante de verdade!", "Limpien el ring. ¡Y traigan un aspirante de verdad!"],
+  ["They'll sell a poster of this. You're the carpet in it.", "Vão vender pôster disto. Você aparece como tapete.", "Venderán un póster de esto. Tú sales de alfombra."],
+]
+low = [
+  ["Finally, a fight that makes me sweat! Don't you dare stop!", "Até que enfim uma luta que me faz suar! Nem pense em parar!", "¡Por fin una pelea que me hace sudar! ¡Ni se te ocurra parar!"],
+]

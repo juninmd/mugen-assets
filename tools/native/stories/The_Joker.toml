@@ -1,0 +1,40 @@
+motive = ["A tournament with every hero in one room? He laughed for eleven minutes, then packed his best suit.", "Um torneio com todos os heróis na mesma sala? Ele riu por onze minutos e fez a mala com o melhor terno.", "¿Un torneo con todos los héroes en una sala? Se rio once minutos y empacó su mejor traje."]
+
+[[forms]]
+name = "One Bad Day"
+element = "fire"
+emblem = "pinwheel"
+color = "#b06aff"
+accent = "#6aff5a"
+line = ["Everybody has a bad day. I framed mine and hung it crooked.", "Todo mundo tem um dia ruim. O meu eu pendurei torto na parede.", "Todos tienen un mal día. El mío lo colgué torcido en la pared."]
+move = { do = "throw", name = "Firm Business Handshake", pose = 210, toss = 410 }
+
+[[forms]]
+name = "Emperor Joker"
+element = "dark"
+emblem = "crown"
+color = "#6aff5a"
+accent = "#ff3aa0"
+line = ["I'm holding the laws of physics! Ooh, they're ticklish!", "Estou com as leis da física na mão! Olha, elas têm cócegas!", "¡Tengo las leyes de la física en la mano! ¡Uy, tienen cosquillas!"]
+move = { do = "nova", name = "Whoopee Cushion Cosmos", pose = 4049 }
+
+[extra]
+do = "counter"
+name = "Rubber Chicken Riposte"
+stance = 0
+pose = 410
+
+[lines]
+intro = [
+  ["A full house! And I only wired half the seats.", "Casa cheia! E eu só armei surpresa em metade das cadeiras.", "¡Casa llena! Y solo puse sorpresas en la mitad de las sillas."],
+  ["I wrote a joke about you. It gets better when you scream.", "Fiz uma piada sobre você. Fica melhor com a sua cara de susto.", "Escribí un chiste sobre ti. Mejora con tu cara de susto."],
+]
+taunt = [
+  ["Ooh, a serious face! I collect those. Hold still.", "Ui, uma cara séria! Eu coleciono. Não se mexa.", "¡Uy, una cara seria! Las colecciono. No te muevas."],
+  ["I've told six stories about my past. You'd be great in a seventh.", "Já contei seis versões do meu passado. Você cabe na sétima.", "Ya conté seis versiones de mi pasado. Tú cabes en la séptima."],
+]
+win = [
+  ["Tough crowd! It isn't moving, but it paid for the ticket.", "Plateia difícil! Nem se mexe, mas pagou o ingresso.", "¡Público difícil! Ni se mueve, pero pagó la entrada."],
+  ["Dull. You didn't even dangle me off a roof first.", "Que sem graça. Nem me pendurou num telhado antes.", "Qué soso. Ni siquiera me colgaste de una azotea antes."],
+]
+low = [["Heh, that tickled a rib. No, wait. That WAS the rib!", "Hehe, fez cócega na costela. Não, espera. ERA a costela!", "Je, cosquillas en la costilla. No, espera. ¡ERA la costilla!"]]

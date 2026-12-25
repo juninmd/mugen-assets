@@ -1,0 +1,40 @@
+motive = ["Someone rich is betting on this tournament while whole cities fall into it. Oliver knows that kind of man: he was one.", "Alguém rico aposta neste torneio enquanto cidades caem dentro dele. Oliver conhece o tipo: já foi assim.", "Alguien rico apuesta en este torneo mientras caen ciudades enteras. Oliver conoce el tipo: él fue así."]
+
+[[forms]]
+name = "Castaway's Instinct"
+element = "earth"
+emblem = "wolf"
+color = "#8ab04a"
+accent = "#e0c890"
+line = ["On the island I had one arrow and no menu. Watch this.", "Na ilha eu tinha uma flecha e nenhum cardápio. Olha só.", "En la isla tenía una flecha y ningún menú. Mira esto."]
+move = { do = "blink", name = "Zipline Arrow", pose = 1000, to = "behind" }
+
+[[forms]]
+name = "Emerald Archer"
+element = "fire"
+emblem = "crescents"
+color = "#4ae05a"
+accent = "#ffd23a"
+line = ["Trick arrows are over. This one is just honest.", "Acabaram as flechas de truque. Esta aqui é só sincera.", "Se acabaron las flechas con truco. Esta es solo sincera."]
+move = { do = "nova", name = "Canary Cry Arrow", pose = 3000, element = "wind", color = "#ffe88a" }
+
+[extra]
+do = "counter"
+name = "Bowstave Riposte"
+stance = 0
+pose = 1000
+
+[lines]
+intro = [
+  ["I skipped a charity gala for this. Best decision of the week.", "Faltei a um baile beneficente por isto. Melhor decisão da semana.", "Falté a una gala benéfica por esto. La mejor decisión de la semana."],
+  ["The beard is non-negotiable. Everything else, we can discuss.", "A barba é inegociável. O resto a gente conversa.", "La barba no se negocia. Lo demás lo hablamos."],
+]
+taunt = [
+  ["You move like a man who never missed rent.", "Você se move como quem nunca atrasou o aluguel.", "Te mueves como quien nunca se atrasó con el alquiler."],
+  ["I made chili hotter than you. People finished it.", "Já fiz chili mais ardido que você. E rasparam a panela.", "He hecho un chili más picante que tú. Y rebañaron la olla."],
+]
+win = [
+  ["I'll send you the bill for the arrows. Kidding. Keep them.", "Mando a conta das flechas. Brincadeira. Pode ficar com elas.", "Te mando la cuenta de las flechas. Es broma. Quédatelas."],
+  ["Lost a fortune, kept my aim. I got the better deal.", "Perdi a fortuna, fiquei com a pontaria. Saí no lucro.", "Perdí la fortuna, conservé la puntería. Salí ganando."],
+]
+low = [["Three arrows left. I've thrown parties with worse odds.", "Sobraram três flechas. Já dei festa com chance pior.", "Me quedan tres flechas. He dado fiestas con peores probabilidades."]]

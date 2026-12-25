@@ -1,0 +1,31 @@
+motive = ["He skipped training for years and lost people because of it. The Convergence is where he promised never to be late again.", "Ele largou o treino por anos e perdeu gente por isso. A Convergência é onde ele prometeu nunca mais chegar atrasado.", "Dejó de entrenar por años y perdió gente por ello. En la Convergencia prometió no volver a llegar tarde."]
+
+[[forms]]
+name = "Mystic Unleashed"
+element = "light"
+emblem = "ki_blaze"
+color = "#f0f0ff"
+accent = "#ff7a2a"
+line = ["Twenty hours sitting still for this. My back still hurts.", "Vinte horas sentado por causa disto. Ainda me dói a coluna.", "Veinte horas sentado por esto. Todavía me duele la espalda."]
+move = { do = "blink", name = "Surprise Quiz", pose = 310 }
+
+[[forms]]
+name = "Gohan Beast"
+element = "lightning"
+emblem = "wolf"
+color = "#d8c8ff"
+accent = "#ff3a5a"
+line = ["The professor went home. You get the other one.", "O professor foi para casa. Sobrou o outro para você.", "El profesor se fue a casa. Te toca el otro."]
+move = { do = "bolt", name = "Red-Eyed Storm", pose = 1100, n = 6, element = "lightning", color = "#ff5a7a" }
+
+[extra]
+do = "rise"
+name = "Honor Roll Upper"
+pose = 210
+speed = 9
+
+[lines]
+intro = [["I corrected forty exams last night. Don't test my patience.", "Corrigi quarenta provas ontem. Não teste minha paciência.", "Anoche corregí cuarenta exámenes. No pruebes mi paciencia."], ["No poses, no speech. My daughter's recital is at six.", "Sem pose, sem discurso. A apresentação da minha filha é às seis.", "Sin poses ni discurso. El recital de mi hija es a las seis."]]
+taunt = [["Your stance has three errors. Should I list them?", "Sua guarda tem três erros. Quer que eu liste?", "Tu guardia tiene tres errores. ¿Te los enumero?"], ["You're loud. Strength doesn't need the volume.", "Você faz muito barulho. Força não precisa de volume.", "Haces mucho ruido. La fuerza no necesita volumen."]]
+win = [["Class dismissed. Review your footwork for next time.", "Aula encerrada. Revise o jogo de pernas para a próxima.", "Clase terminada. Repasa tu juego de pies para la próxima."], ["Videl will ask why I'm late. I need a better excuse.", "A Videl vai perguntar do atraso. Preciso de desculpa melhor.", "Videl preguntará por qué llego tarde. Necesito mejor excusa."]]
+low = [["I got careless once. I still remember who paid for it.", "Já me descuidei uma vez. Ainda lembro quem pagou por isso.", "Me descuidé una vez. Aún recuerdo quién pagó por ello."]]

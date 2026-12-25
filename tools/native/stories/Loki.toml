@@ -1,0 +1,45 @@
+motive = ["He forged half of the tournament's invitations himself, and joined to find out who sent the other half.", "Ele mesmo falsificou metade dos convites do torneio, e entrou para descobrir quem mandou a outra metade.", "Él mismo falsificó la mitad de las invitaciones del torneo, y entró para averiguar quién mandó la otra mitad."]
+
+[[forms]]
+name = "Frost Giant Heir"
+element = "ice"
+emblem = "ice_blades"
+color = "#8ae0ff"
+accent = "#4a6aff"
+line = ["Father hid this color from me. I find it rather flattering.", "Meu pai escondeu esta cor de mim. Até que ela me cai bem.", "Mi padre me ocultó este color. La verdad, me favorece."]
+move = { do = "rise", name = "Glacier Spire", pose = 1200, speed = 8.5, element = "ice" }
+
+[[forms]]
+name = "God of Stories"
+element = "light"
+emblem = "crown"
+color = "#4aff9a"
+accent = "#ffd23a"
+line = ["I grew tired of being the villain. I kept the pen, though.", "Cansei de ser o vilão. Mas fiquei com a caneta.", "Me cansé de ser el villano. Pero me quedé con la pluma."]
+move = { do = "beam", name = "Rewritten Ending", pose = 3200, size = 17, element = "light", color = "#4aff9a" }
+
+[extra]
+do = "shot"
+name = "Venomous Daggers"
+pose = 1000
+n = 3
+shape = "bolt"
+size = 9
+color = "#4aff9a"
+
+[lines]
+intro = [
+  ["I would tell you which one of us is real, but where is the fun?", "Eu diria qual de nós é o verdadeiro, mas que graça teria?", "Te diría cuál de nosotros es el real, pero ¿qué gracia tendría?"],
+  ["You trained for months? I simply asked your friends about you.", "Treinou por meses? Eu só perguntei de você aos seus amigos.", "¿Entrenaste meses? Yo solo pregunté por ti a tus amigos."],
+]
+taunt = [
+  ["A splendid blow. Shame about the empty coat you hit.", "Belo golpe. Pena que acertou um casaco vazio.", "Un golpe espléndido. Lástima que le diste a un abrigo vacío."],
+  ["I lied about three things today. Finding you dull was not one.", "Menti sobre três coisas hoje. Achar você chato não foi uma delas.", "Hoy mentí sobre tres cosas. Que me aburres no es una de ellas."],
+]
+win = [
+  ["Tell everyone I cheated. It does wonders for my name.", "Conte a todos que eu trapaceei. Faz maravilhas pela minha fama.", "Diles a todos que hice trampa. Le sienta de maravilla a mi fama."],
+  ["You were never in this fight. You were in my story.", "Você nunca esteve nesta luta. Esteve na minha história.", "Nunca estuviste en esta pelea. Estuviste en mi historia."],
+]
+low = [
+  ["Yes, yes, weep for me. I have died better than this before.", "Isso, chorem por mim. Já morri de jeitos bem melhores.", "Sí, sí, lloren por mí. Ya he muerto mejor que esto."],
+]

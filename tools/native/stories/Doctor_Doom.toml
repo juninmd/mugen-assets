@@ -1,0 +1,42 @@
+motive = ["A tournament to name the greatest being in existence is an insult, since it assumes the answer was ever in doubt.", "Um torneio para escolher o maior ser que existe é um insulto, pois supõe que havia dúvida quanto à resposta.", "Un torneo para elegir al ser más grande que existe es un insulto, pues supone que había dudas sobre la respuesta."]
+
+[[forms]]
+name = "Arcane Armor"
+element = "dark"
+emblem = "seal"
+color = "#6aff8a"
+accent = "#c86aff"
+line = ["Science built this armor. My mother's magic haunts it.", "A ciência fez esta armadura. A magia de minha mãe a habita.", "La ciencia forjó esta armadura. La magia de mi madre la habita."]
+move = { do = "shot", name = "Hex Missiles", pose = 1120, n = 3, size = 12, element = "dark", color = "#c86aff" }
+
+[[forms]]
+name = "God Emperor"
+element = "light"
+emblem = "crown"
+color = "#ffffff"
+accent = "#6aff8a"
+line = ["I held a universe together with my will. You are a detail.", "Já mantive um universo inteiro com minha vontade. Você é detalhe.", "Sostuve un universo entero con mi voluntad. Tú eres un detalle."]
+move = { do = "pillar", name = "Battleworld Decree", pose = 3200, n = 5, color = "#ffffff" }
+
+[extra]
+do = "rise"
+name = "Castle Ascent"
+pose = 220
+speed = 8.5
+
+[lines]
+intro = [
+  ["Doom grants you an audience. Use its few seconds wisely.", "Destino concede uma audiência. Aproveite os poucos segundos.", "Doom te concede audiencia. Usa bien sus pocos segundos."],
+  ["In Latveria no child goes hungry. And you call me the villain.", "Na Latvéria nenhuma criança passa fome. E o vilão sou eu?", "En Latveria ningún niño pasa hambre. ¿Y me llamas villano?"],
+]
+taunt = [
+  ["That technique is nearly worthy of my least capable robot.", "Essa técnica está quase à altura do meu pior robô.", "Esa técnica está casi a la altura de mi peor robot."],
+  ["You touched the cape. That will be remembered in your trial.", "Você tocou na capa. Isso vai constar no seu julgamento.", "Tocaste la capa. Constará en tu juicio."],
+]
+win = [
+  ["Rise when Doom has left the room. Not before.", "Levante-se quando Destino tiver saído. Nem um segundo antes.", "Levántate cuando Doom haya salido. No antes."],
+  ["Latveria will have a holiday for this. A brief one.", "A Latvéria terá um feriado por isto. Um bem curto.", "Latveria tendrá un feriado por esto. Uno breve."],
+]
+low = [
+  ["Enjoy the crack in the mask. No one who saw it wrote about it.", "Aprecie a rachadura na máscara. Quem viu nunca pôde contar.", "Disfruta la grieta en la máscara. Quien la vio no pudo contarlo."],
+]

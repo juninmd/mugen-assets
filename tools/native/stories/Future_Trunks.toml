@@ -1,0 +1,31 @@
+motive = ["The time machine shows that every future ends in the Convergence. He came to find the one path where people survive.", "A máquina do tempo mostra que todo futuro termina na Convergência. Ele veio achar o único caminho em que as pessoas sobrevivem.", "La máquina del tiempo muestra que todo futuro acaba en la Convergencia. Vino a hallar el único camino donde la gente sobrevive."]
+
+[[forms]]
+name = "Super Saiyan"
+element = "light"
+emblem = "hourglass"
+color = "#ffe04a"
+accent = "#8ac8ff"
+line = ["The first time my hair turned gold, I was crying in the rain.", "Na primeira vez que fiquei loiro, eu chorava na chuva.", "La primera vez que mi pelo se volvió dorado, lloraba en la lluvia."]
+move = { do = "blink", name = "Skipped Minute", pose = 210, to = "front" }
+
+[[forms]]
+name = "Ultra Super Saiyan"
+element = "lightning"
+emblem = "ki_blaze"
+color = "#ffd23a"
+accent = "#c08aff"
+line = ["Too slow, I know. So I only need to hit you once.", "É lento, eu sei. Então só preciso acertar uma vez.", "Es lento, lo sé. Así que solo necesito acertarte una vez."]
+move = { do = "nova", name = "Overgrown Power", pose = 1000 }
+
+[extra]
+do = "throw"
+name = "Lift-Off Kick"
+pose = 200
+toss = 210
+
+[lines]
+intro = [["I have fuel for one trip. This fight had better be worth it.", "Tenho combustível para uma viagem. Tomara que esta luta valha.", "Tengo combustible para un viaje. Ojalá valga la pena esta pelea."], ["Mom packed the medicine. I packed the sword.", "Minha mãe trouxe o remédio. Eu trouxe a espada.", "Mamá empacó la medicina. Yo empaqué la espada."]]
+taunt = [["Where I come from, monsters like you run the evening news.", "De onde eu venho, gente como você é a manchete do jornal.", "De donde vengo, los que son como tú abren el noticiero."], ["I've read how this ends. I'm here to tear out the page.", "Já li como isso acaba. Vim arrancar a página.", "Ya leí cómo termina esto. Vine a arrancar la página."]]
+win = [["That's one city that keeps its lights on tonight.", "Mais uma cidade que dorme de luz acesa hoje.", "Una ciudad más que hoy duerme con las luces encendidas."], ["I'll write this down for my mother. She likes good news.", "Vou contar isso para minha mãe. Ela gosta de boa notícia.", "Se lo contaré a mi madre. Le gustan las buenas noticias."]]
+low = [["I've lived through worse mornings than this one!", "Já passei por manhãs piores do que esta!", "¡He pasado por mañanas peores que esta!"]]
