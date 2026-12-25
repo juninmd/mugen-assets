@@ -1714,6 +1714,18 @@
  },
  {
   "kind": "umf",
+  "name": "Alvor_UMF",
+  "pack": "Lutadores originais do Ultimate MUGEN",
+  "author": "Ultimate MUGEN",
+  "title": "Alvor",
+  "parity": null,
+  "bytes": 461077,
+  "sha256": "33d0a45dfa1b36cf9a4bd32064a6a80a5e2ab30fee0981bd67da5763af65fbdc",
+  "zip": "umf/Alvor_UMF.zip",
+  "preview": "previews/umf/Alvor_UMF.png"
+ },
+ {
+  "kind": "umf",
   "name": "Aquaman_UMF",
   "pack": "DC Comics Mugenation Project",
   "author": "DarkLuigi (M.U.G.E.N); UMF conversion",
@@ -3447,6 +3459,18 @@
   "sha256": "536d5c586ffd1c21fd174ad6ea6dd6561c97a2de5279825a4eb0eb25adc0e2a3",
   "zip": "umf/Venom_UMF.zip",
   "preview": "previews/umf/Venom_UMF.png"
+ },
+ {
+  "kind": "umf",
+  "name": "Vespera_UMF",
+  "pack": "Lutadores originais do Ultimate MUGEN",
+  "author": "Ultimate MUGEN",
+  "title": "Véspera",
+  "parity": null,
+  "bytes": 465727,
+  "sha256": "188357aa88064915f8db5c96339a89082b2968820c2ba8ae65c1237b230c1d4d",
+  "zip": "umf/Vespera_UMF.zip",
+  "preview": "previews/umf/Vespera_UMF.png"
  },
  {
   "kind": "umf",
