@@ -1549,22 +1549,6 @@
  },
  {
   "kind": "umf",
-  "name": "Loki_UMF",
-  "pack": "Marvel Mugenation Project 2021",
-  "author": "KaintheSupreme, Jarrot, Skhsato123 & Arkady (M.U.G.E.N); UMF conversion",
-  "title": "Loki",
-  "parity": {
-   "result": "IDENTICAL",
-   "data": "9/9",
-   "moves": "46/46"
-  },
-  "bytes": 6747381,
-  "sha256": "1a323e79343cb733416092a2460e01c02afb65e9f999bf47c82030e8fbab8859",
-  "zip": "umf/Loki_UMF.zip",
-  "preview": "previews/umf/Loki_UMF.png"
- },
- {
-  "kind": "umf",
   "name": "Madara_Revived_UMF",
   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
   "author": "Mikel8888 (M.U.G.E.N); UMF conversion",

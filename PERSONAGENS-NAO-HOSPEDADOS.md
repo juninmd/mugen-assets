@@ -1,6 +1,6 @@
 # Personagens que não hospedamos
 
-Os autores destes personagens de M.U.G.E.N pedem autorização antes de alguém hospedar o trabalho deles. Por isso eles não estão neste repositório nem na galeria. Baixe direto na página do autor ou, quando ela não existe mais, em um site que ainda tem o arquivo. Depois é só importar o `.zip` ou `.rar` no [ultimate-mugen](https://github.com/juninmd/ultimate-mugen).
+Os autores destes personagens de M.U.G.E.N pedem autorização antes de alguém hospedar o trabalho deles, ou usaram um desenho sem ter essa autorização. Por isso eles não estão neste repositório nem na galeria. Baixe direto na página do autor ou, quando ela não existe mais, em um site que ainda tem o arquivo. Depois é só importar o `.zip` ou `.rar` no [ultimate-mugen](https://github.com/juninmd/ultimate-mugen).
 
 | Personagem | Nome aqui | Autor | Onde baixar | O que o autor pede |
 |---|---|---|---|---|
@@ -9,6 +9,7 @@ Os autores destes personagens de M.U.G.E.N pedem autorização antes de alguém 
 | Superman | `superman` | Logansam | [página do autor](http://logansamcave.blogspot.com/) | "Don't take sprites from the ssf file [...] don't use my edits" |
 | Lobo | `Lobo` | Buyog 2099 | [MUGEN Characters](https://mugencharacters.ucoz.com/load/comics_characters/14-1-0-113) (o site do autor saiu do ar) | "Don't host it on your site unless you ASK me first" |
 | Caçador de Marte | `MartianManhunter` | efrencortes | [Mugen Free For All](https://mugenfreeforall.com/topic/31041-martian-manhunter-v095-by-efrencortes-jan-5-2017/), com o link do autor | "If some mugen community or forum want to host this char, just ask me" |
+| Loki | `Loki` | Kain the Supreme, Jarrot, Skhsato123 e Arkady | [Mugen Free For All](https://mugenfreeforall.com/topic/30903-loki-the-god-of-mischief-by-arkady-skhsato123-12272016/), com o link dos autores | o código marca um desenho da Encantor como "Sprite non authorized" |
 | Megumi | `Rikard_Megumi` | Rikard | [coleção no Mugen Free For All](https://mugenfreeforall.com/topic/892-creators-collection-rikard/) ou [archive.org](https://archive.org/details/Rikard-mugen-characters) | "No one is authorized [...] to host *any* of my characters without my explicit and written authorization" |
 | Mika | `Rikard_Mika` | Rikard | [coleção no Mugen Free For All](https://mugenfreeforall.com/topic/892-creators-collection-rikard/) ou [archive.org](https://archive.org/details/Rikard-mugen-characters) | o aviso da Megumi vale para todos os personagens dele |
 | Sachiel | `Rikard_Sachiel` | Rikard e Dark Cloud | [coleção no Mugen Free For All](https://mugenfreeforall.com/topic/892-creators-collection-rikard/) ou [archive.org](https://archive.org/details/Rikard-mugen-characters) | o aviso da Megumi vale para todos os personagens dele |
