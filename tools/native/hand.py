@@ -1,6 +1,6 @@
 """Gives a fighter whose layer was written by hand (hand/<Name>.toml) the same story as the others: forms, combo, one more special, lines and relations.
 
-Usage: python tools/native/hand.py [Name ...]   (needs MUGEN2UMF, like build.py)
+Usage: python tools/native/hand.py [Name ...]   (needs MUGEN2UMF, ffmpeg and oxipng, like build.py)
 """
 import json
 import os
@@ -15,8 +15,9 @@ from effects import Effects  # noqa: E402
 from inputs import assign  # noqa: E402
 from moves import Moves  # noqa: E402
 from pack_umf import build as zip_folder  # noqa: E402
+from pictures import squeeze  # noqa: E402
 from poses import Poses  # noqa: E402
-from sounds import add_bank  # noqa: E402
+from sounds import add_bank, compress  # noqa: E402
 from story import bonds, load, rivals  # noqa: E402
 
 HAND = os.path.join(HERE, "hand")
@@ -61,7 +62,9 @@ def make(name, out):
         with open(merged, "w", encoding="utf-8") as fh:
             json.dump(told(name, spec, layer, plain, mugen), fh, ensure_ascii=False)
         build.convert(name, out, spec["name"], merged, fighter=spec["id"])
+    compress(os.path.join(out, "sprites"))
     add_bank(os.path.join(out, "sprites"), os.path.join(build.ROOT, "umf", build.LEXICON["bank"][spec["element"]] + ".zip"))
+    squeeze(os.path.join(out, "sprites"))
     for dropped in build.DROPPED:
         if os.path.exists(os.path.join(out, dropped)):
             os.remove(os.path.join(out, dropped))

@@ -13,7 +13,7 @@ MUGEN characters and stages packed as `.zip` files for [ultimate-mugen](https://
 pip install -r tools/requirements.txt                     # preview deps (pinned)
 python tools/preview.py chars/NovoChar.zip stages/NovoStage.zip   # generate previews
 python tools/pack_umf.py <Nome>                           # rebuild umf/<Nome>.zip from umf/<Nome>/
-MUGEN2UMF=<path> python tools/native/build.py [Nome ...]  # rebuild umf/<Nome>_UMF.zip from the original + its spec (needs ffmpeg)
+MUGEN2UMF=<path> python tools/native/build.py [Nome ...]  # rebuild umf/<Nome>_UMF.zip from the original + its spec (needs ffmpeg and oxipng: cargo install oxipng)
 python tools/check_previews.py                            # CI gate: preview per zip, layout, .def refs, 50 MB
 python tools/catalog.py                                   # regenerate catalog.json and README galleries (--check in CI)
 python -m unittest discover -s tools -p "test_*.py"       # CI: tests for the checker and preview
