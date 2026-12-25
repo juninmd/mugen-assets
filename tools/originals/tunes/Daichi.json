@@ -1,0 +1,29 @@
+{
+ "haste": {
+  "auraRush": 5,
+  "avalanche": 10,
+  "avalancheUlt": 10,
+  "landslide": 3,
+  "ridgeBlast": 5,
+  "super": 14
+ },
+ "hitstun": {
+  "cjab": 15,
+  "clk": 15,
+  "hkick": 24,
+  "jab": 15,
+  "jab2": 13,
+  "launcher": 24,
+  "lkick": 15,
+  "lkick2": 13,
+  "string_a": 17,
+  "string_b": 17
+ },
+ "step": {
+  "aurarush": 7.5,
+  "avalanche": 7.5,
+  "hkick": 3.0,
+  "landslide": 4.5,
+  "ult_avalanche": 7.5
+ }
+}

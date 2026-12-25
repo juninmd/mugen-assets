@@ -1,0 +1,23 @@
+{
+ "haste": {
+  "proofUlt": 8,
+  "sigil": 3,
+  "super": 7
+ },
+ "hitstun": {
+  "cjab": 15,
+  "clk": 15,
+  "hkick": 24,
+  "lunge": 24,
+  "strong": 19
+ },
+ "step": {
+  "ajab2": 1.5,
+  "ascend": 7.5,
+  "ex_ascend": 6.0,
+  "hkick": 1.5,
+  "margin": 1.5,
+  "sigilMark": 7.5,
+  "theorem": 7.5
+ }
+}

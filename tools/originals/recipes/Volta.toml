@@ -1,0 +1,85 @@
+# VX-9 Volta: recipe read by rework.py. Coordinates are pixels of the 400x400 drawing.
+# The suit glows in the same cyan as the lightning, so the aura drawings stay whole and only loose sparks are split off.
+airborne = ["special1", "special2", "03_attack2"]
+full = ["16_power1", "17_power2"]
+float = ["04_special", "special0", "special1", "special2", "special3", "special4", "special5", "special6"]
+alone = ["09_hit1", "10_hit2", "11_hit3", "12_fall1", "15_power0", "06_victory", "05_projectile"]
+
+[anims]
+powerUp = ["15_power0_pre*3", "15_power0*4", "powerup01*4", "16_power1_full*5", "17_power2_full*5"]
+
+[breathe]
+idle0 = ["taunt0", {}]
+idle1 = ["taunt0", { breathe = 1.4 }]
+idle2 = ["taunt0", { breathe = 2.8, lean = 0.004 }]
+idle3 = ["taunt0", { breathe = 4.0, lean = 0.007 }]
+
+[scale]
+ab0 = 1.0
+jab0 = 1.0
+jab1 = 1.3
+jab2 = 1.42
+special1 = 0.95
+special2 = 0.85
+win0 = 1.0
+win1 = 1.0
+walk0 = 1.0
+walk1 = 1.0
+walk2 = 1.0
+walk3 = 1.0
+walk4 = 1.0
+walk5 = 1.0
+
+[graft]
+16_power1 = "powerup01"
+17_power2 = "powerup01"
+
+[erase]
+05_projectile = [[190, 118, 400, 146]]
+06_victory = [[110, 0, 158, 68], [238, 0, 285, 68]]
+11_hit3 = [[232, 80, 350, 215]]
+
+[[split]]
+rules = [[170, 200, 0.12, 0.8]]
+white = true
+sprites = ["02_attack1", "03_attack2"]
+protect = { 02_attack1 = [[0, 0, 225, 400], [0, 177, 336, 206], [0, 260, 400, 400]], 03_attack2 = [[128, 0, 400, 260], [140, 0, 400, 335], [158, 0, 400, 400], [0, 0, 400, 225]] }
+
+[[tint]]
+sprites = ["special0", "special1", "special2", "special3", "special4", "special5", "special6"]
+material = [38, 66, 0.45, 1.0, 0.4]
+grey = 0.95
+gain = [0.45, 0.45, 0.48]
+zones = { special0 = [[165, 40, 205, 90]], special1 = [[160, 30, 205, 80]], special2 = [[150, 90, 200, 135]], special3 = [[135, 95, 185, 130]], special4 = [[195, 45, 245, 95]], special5 = [[205, 40, 250, 85]], special6 = [[135, 45, 195, 90]] }
+
+[[tint]]
+sprites = ["special2", "special6", "special4"]
+material = [0, 360, 0.0, 0.3, 0.55]
+below = 0.62
+grey = 1.0
+gain = [0.72, 0.72, 0.75]
+
+[[tint]]
+sprites = ["ab0", "jab0", "jab1", "jab2", "04_special", "airLowKick"]
+material = [215, 310, 0.04, 0.6, 0.05]
+grey = 0.85
+
+[limb]
+jab1 = [236, 185, 356, 189]
+jab2 = [241, 189, 345, 213]
+str1 = [237, 156, 343, 158]
+lk1 = [162, 259, 370, 263]
+hk1 = [168, 214, 325, 164]
+cjab1 = [226, 226, 364, 241]
+clk = [177, 309, 296, 379]
+sweep1 = [193, 323, 386, 376]
+ajab = [195, 194, 293, 251]
+akick = [204, 263, 388, 208]
+special1 = [224, 117, 300, 78]
+special2 = [240, 150, 262, 55]
+special4 = [238, 162, 310, 148]
+02_attack1 = [175, 194, 335, 190]
+03_attack2 = [164, 240, 357, 225]
+special0 = [224, 137, 340, 141]
+lowKick = [193, 323, 386, 376]
+airLowKick = [210, 250, 385, 385]

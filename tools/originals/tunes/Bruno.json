@@ -1,0 +1,30 @@
+{
+ "haste": {
+  "quake": 7
+ },
+ "hitstun": {
+  "cjab": 15,
+  "clk": 15,
+  "hkick": 24,
+  "jab": 15,
+  "jab2": 13,
+  "lkick": 15,
+  "lkick2": 13,
+  "string_a": 19,
+  "string_b": 19,
+  "string_c": 24,
+  "strong": 24,
+  "strong2": 17
+ },
+ "step": {
+  "bullrush": 6.0,
+  "ex_lariat": 3.0,
+  "hkick": 7.5,
+  "lariat": 7.5,
+  "string_c": 3.5,
+  "strong": 6.0,
+  "sweep": 4.5,
+  "titansuplex": 7.5,
+  "ult_titansuplex": 7.5
+ }
+}
