@@ -86,6 +86,8 @@ A história do lutador fica em dois lugares, sempre em inglês, português e esp
 | `tools/native/stories/<Nome>.toml` | por que ele entrou no torneio, as transformações (cada uma com um golpe só dela), o golpe extra e as falas de abertura, provocação, vitória, transformação e vida baixa |
 | `tools/native/bonds/<universo>.toml` | quem conhece quem: rival, inimigo, família, amigo, mestre, companheiro de time ou amor, com o diálogo dos dois lados |
 
+A Black Widow tem golpes escritos à mão em `tools/black_widow_extra.json`; `python tools/native/hand.py` soma a esses golpes a história dela, com as mesmas formas, combo, falas e relações dos outros.
+
 ### Refeitos do zero
 
 Superman, Mulher-Maravilha, Lobo, Caçador de Marte e Thor não são convertidos: `tools/native/remake.py` monta cada um a partir de `tools/native/remakes/<Nome>.toml` e usa só os desenhos do zip de `chars/`. Movimento, tempos, caixas de acerto, comandos, golpes, efeitos, sons, história e falas são nossos.

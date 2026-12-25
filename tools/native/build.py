@@ -28,8 +28,8 @@ EMAIL = re.compile(rb"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
 IN_JSON = re.compile(rb"((?:\\[nrt])*)" + EMAIL.pattern)
 
 
-def convert(name, out, title, layer=None):
-    cmd = [TOOL, "convert", "--src", os.path.join(ROOT, "chars", f"{name}.zip"), "--out", out, "--id", f"{name.lower()}_umf", "--name", title]
+def convert(name, out, title, layer=None, fighter=None):
+    cmd = [TOOL, "convert", "--src", os.path.join(ROOT, "chars", f"{name}.zip"), "--out", out, "--id", fighter or f"{name.lower()}_umf", "--name", title]
     done = subprocess.run(cmd + (["--extra", layer] if layer else []), capture_output=True, text=True)
     if done.returncode:
         raise RuntimeError(f"{name}: {(done.stderr or done.stdout).strip()[-600:]}")

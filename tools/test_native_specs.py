@@ -17,12 +17,13 @@ from inputs import assign, chord, parse, steals  # noqa: E402
 from kit import BANK, slug  # noqa: E402
 from moves import Moves  # noqa: E402
 from remake import CORE, EX_COST, Pictures, fighter  # noqa: E402
-from story import bond_problems, bonds, load, own_moves, problems, rivals  # noqa: E402
+from story import bond_problems, bonds, load, own_moves, pack_id, problems, rivals  # noqa: E402
 
 ROOT = os.path.dirname(HERE)
 SPECS = {os.path.basename(p)[:-5]: read_toml(p) for p in glob.glob(os.path.join(HERE, "native", "specs", "*.toml"))}
 REMADE = {os.path.basename(p)[:-5]: read_toml(p) for p in glob.glob(os.path.join(HERE, "native", "remakes", "*.toml"))}
 EVERY = {**SPECS, **REMADE}
+HAND = os.path.join(HERE, "native", "hand")
 ALREADY_NATIVE = {"BlackWidow", "Goku_SS4", "Goku_SSJ4_Vision"}
 
 
@@ -39,6 +40,12 @@ class SpecsTest(unittest.TestCase):
 
     def test_every_spec_has_a_complete_story(self):
         self.assertEqual([p for name, spec in EVERY.items() for p in (problems(name, spec, load(name)) if load(name) else [f"{name} has no story"])], [])
+
+    def test_a_fighter_with_a_hand_made_layer_tells_a_story_too(self):
+        for path in glob.glob(os.path.join(HAND, "*.toml")):
+            name, spec = os.path.basename(path)[:-5], read_toml(path)
+            self.assertEqual((problems(name, spec, load(name)), spec["id"]), ([], pack_id(name)))
+            self.assertGreaterEqual(len(rivals(name, bonds())), 2, name)
 
     def test_every_fighter_knows_at_least_two_others_and_each_pair_is_written_once(self):
         found = bonds()

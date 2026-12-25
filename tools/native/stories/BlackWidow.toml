@@ -1,0 +1,43 @@
+motive = ["Someone mailed invitations to the deadliest people of every world. Natasha Romanoff came to find out who holds the address book.", "Alguém mandou convites aos mais perigosos de todos os mundos. Natasha Romanoff veio descobrir quem tem essa lista de endereços.", "Alguien envió invitaciones a los más peligrosos de cada mundo. Natasha Romanoff vino a averiguar quién guarda esa lista."]
+
+[[forms]]
+name = "Lethal Widow"
+element = "lightning"
+emblem = "hourglass"
+color = "#ff2030"
+accent = "#9adcff"
+line = ["Interview's over. Gauntlets to full charge.", "Fim da entrevista. Braceletes em carga máxima.", "Se acabó la entrevista. Brazaletes a plena carga."]
+move = { do = "rush", name = "Three Quiet Steps", pose = [230, 240, 220], speed = 6, seen = true }
+
+[[forms]]
+name = "White Suit"
+element = "light"
+emblem = "moon"
+color = "#e8f4ff"
+accent = "#ff2030"
+line = ["I save this suit for snow, and for people I plan to finish.", "Guardo este traje para a neve e para quem eu pretendo parar.", "Guardo este traje para la nieve y para quien pienso detener."]
+move = { do = "nova", name = "Hourglass Circuit", pose = 1000, size = 80, color = "#9adcff", seen = true }
+
+[extra]
+do = "throw"
+name = "Diplomatic Handshake"
+pose = 800
+toss = 240
+seen = true
+
+[lines]
+intro = [
+  ["Four exits, two cameras, one of you. I like these numbers.", "Quatro saídas, duas câmeras, um de você. Gosto desses números.", "Cuatro salidas, dos cámaras, uno como tú. Me gustan los números."],
+  ["Tell me who sent you and we can both skip the bruises.", "Diga quem mandou você e nós dois pulamos os hematomas.", "Dime quién te envió y nos ahorramos los moretones."],
+]
+taunt = [
+  ["You blink twice before every punch. Did nobody tell you?", "Você pisca duas vezes antes de cada soco. Ninguém avisou?", "Parpadeas dos veces antes de cada golpe. ¿Nadie te avisó?"],
+  ["Keep talking. You already gave me the password.", "Continue falando. Você já me deu a senha.", "Sigue hablando. Ya me diste la contraseña."],
+]
+win = [
+  ["One less red line in the book. The book is still long.", "Uma linha vermelha a menos no livro. O livro ainda é longo.", "Una línea roja menos en el libro. El libro sigue siendo largo."],
+  ["Smile for the camera. The one you didn't notice.", "Sorria para a câmera. Aquela que você não notou.", "Sonríe a la cámara. La que no notaste."],
+]
+low = [
+  ["Good. Now you think you've won. That's my favorite part.", "Ótimo. Agora você acha que venceu. É a minha parte favorita.", "Bien. Ahora crees que ganaste. Es mi parte favorita."],
+]

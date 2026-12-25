@@ -1,5 +1,816 @@
 {
-  "anims": {},
+  "abilities": {
+    "forms": [
+      {
+        "attack": 1.2,
+        "awakening": {
+          "accent": "#9adcff",
+          "color": "#ff2030",
+          "element": "lightning",
+          "emblem": "hourglass"
+        },
+        "cost": 1000,
+        "defense": 1.12,
+        "id": "lethal_widow",
+        "moves": [
+          {
+            "anim": "60001",
+            "hits": [
+              {
+                "airKnockback": [
+                  -0.7,
+                  -2.5
+                ],
+                "at": 3,
+                "damage": 18,
+                "element": "lightning",
+                "hitSound": [
+                  7210,
+                  6
+                ],
+                "hitstun": 20,
+                "knockback": [
+                  -0.7,
+                  0.0
+                ],
+                "level": "light",
+                "ownSound": true
+              },
+              {
+                "airKnockback": [
+                  -0.7,
+                  -2.5
+                ],
+                "at": 8,
+                "damage": 18,
+                "element": "lightning",
+                "hitSound": [
+                  7210,
+                  6
+                ],
+                "hitstun": 20,
+                "knockback": [
+                  -0.7,
+                  0.0
+                ],
+                "level": "light",
+                "ownSound": true
+              },
+              {
+                "airKnockback": [
+                  -3.2,
+                  -6.0
+                ],
+                "at": 13,
+                "damage": 25,
+                "element": "lightning",
+                "hitSound": [
+                  7210,
+                  6
+                ],
+                "knockback": [
+                  -4.5,
+                  -7.0
+                ],
+                "launch": true,
+                "level": "heavy",
+                "ownSound": true
+              }
+            ],
+            "id": "three_quiet_steps",
+            "input": "~B, F, y",
+            "kind": "special",
+            "moves": [
+              {
+                "at": 1,
+                "vel": [
+                  6.0,
+                  0.0
+                ]
+              },
+              {
+                "at": 3,
+                "vel": [
+                  4.5,
+                  0.0
+                ]
+              },
+              {
+                "at": 8,
+                "vel": [
+                  4.5,
+                  0.0
+                ]
+              },
+              {
+                "at": 13,
+                "vel": [
+                  5.4,
+                  0.0
+                ]
+              }
+            ],
+            "name": "Three Quiet Steps",
+            "sounds": [
+              {
+                "at": 1,
+                "snd": [
+                  7210,
+                  8
+                ]
+              },
+              {
+                "at": 3,
+                "snd": [
+                  7210,
+                  4
+                ]
+              },
+              {
+                "at": 8,
+                "snd": [
+                  7210,
+                  5
+                ]
+              },
+              {
+                "at": 13,
+                "snd": [
+                  7210,
+                  4
+                ]
+              }
+            ],
+            "vfx": [
+              {
+                "anim": "fx_dust_earth_c8b090",
+                "at": 1,
+                "offset": [
+                  -14,
+                  0
+                ]
+              },
+              {
+                "anim": "fx_hit",
+                "at": 3,
+                "follow": true,
+                "offset": [
+                  59,
+                  -83
+                ]
+              },
+              {
+                "anim": "fx_hit",
+                "at": 8,
+                "follow": true,
+                "offset": [
+                  54,
+                  -94
+                ]
+              },
+              {
+                "anim": "fx_hit",
+                "at": 13,
+                "follow": true,
+                "offset": [
+                  56,
+                  -78
+                ]
+              }
+            ]
+          }
+        ],
+        "name": "Lethal Widow"
+      },
+      {
+        "attack": 1.2,
+        "awakening": {
+          "accent": "#ff2030",
+          "color": "#e8f4ff",
+          "element": "light",
+          "emblem": "moon"
+        },
+        "cost": 1000,
+        "defense": 1.12,
+        "id": "white_suit",
+        "moves": [
+          {
+            "anim": "60002",
+            "id": "hourglass_circuit",
+            "input": "~D, DB, B, b+c",
+            "kind": "super",
+            "name": "Hourglass Circuit",
+            "projectile": [
+              {
+                "airKnockback": [
+                  -3.0,
+                  -5.5
+                ],
+                "anim": "nova150_9adcff",
+                "at": 2,
+                "damage": 46,
+                "element": "lightning",
+                "hitAnim": "fx_blast_9adcff",
+                "hitSound": [
+                  7210,
+                  3
+                ],
+                "hits": 4,
+                "knockback": [
+                  -3.5,
+                  -6.0
+                ],
+                "launch": true,
+                "level": "heavy",
+                "missTime": 4,
+                "offset": [
+                  0,
+                  -55
+                ],
+                "ownSound": true,
+                "priority": 4,
+                "removeTime": 24,
+                "speed": [
+                  0.0,
+                  0.0
+                ]
+              }
+            ],
+            "quake": [
+              {
+                "amp": 6,
+                "at": 2,
+                "time": 16
+              }
+            ],
+            "sounds": [
+              {
+                "at": 1,
+                "snd": [
+                  7210,
+                  10
+                ]
+              },
+              {
+                "at": 2,
+                "snd": [
+                  7210,
+                  11
+                ]
+              }
+            ],
+            "vfx": [
+              {
+                "anim": "fx_gather_9adcff",
+                "at": 1,
+                "behind": true,
+                "follow": true,
+                "offset": [
+                  0,
+                  -55
+                ],
+                "time": 58
+              },
+              {
+                "anim": "fx_wide_9adcff",
+                "at": 2,
+                "offset": [
+                  55,
+                  -82
+                ]
+              },
+              {
+                "anim": "fx_blast_9adcff",
+                "at": 2,
+                "offset": [
+                  0,
+                  -55
+                ]
+              }
+            ]
+          }
+        ],
+        "name": "White Suit"
+      }
+    ]
+  },
+  "anims": {
+    "fx_blast": {
+      "frames": [
+        {
+          "effect": {
+            "color": "#8adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0,
+            "shape": "impact",
+            "size": 36,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#8adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.16,
+            "shape": "impact",
+            "size": 36,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#8adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.33,
+            "shape": "impact",
+            "size": 36,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#8adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.5,
+            "shape": "impact",
+            "size": 36,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#8adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.68,
+            "shape": "impact",
+            "size": 36,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#8adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.86,
+            "shape": "impact",
+            "size": 36,
+            "type": "pixel"
+          },
+          "ticks": 3
+        }
+      ]
+    },
+    "fx_blast_9adcff": {
+      "frames": [
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0,
+            "shape": "impact",
+            "size": 36,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.16,
+            "shape": "impact",
+            "size": 36,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.33,
+            "shape": "impact",
+            "size": 36,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.5,
+            "shape": "impact",
+            "size": 36,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.68,
+            "shape": "impact",
+            "size": 36,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.86,
+            "shape": "impact",
+            "size": 36,
+            "type": "pixel"
+          },
+          "ticks": 3
+        }
+      ]
+    },
+    "fx_dust_earth_c8b090": {
+      "frames": [
+        {
+          "effect": {
+            "color": "#c8b090",
+            "element": "earth",
+            "nohit": true,
+            "phase": 0,
+            "shape": "dust",
+            "size": 16,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#c8b090",
+            "element": "earth",
+            "nohit": true,
+            "phase": 0.16,
+            "shape": "dust",
+            "size": 16,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#c8b090",
+            "element": "earth",
+            "nohit": true,
+            "phase": 0.33,
+            "shape": "dust",
+            "size": 16,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#c8b090",
+            "element": "earth",
+            "nohit": true,
+            "phase": 0.5,
+            "shape": "dust",
+            "size": 16,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#c8b090",
+            "element": "earth",
+            "nohit": true,
+            "phase": 0.68,
+            "shape": "dust",
+            "size": 16,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#c8b090",
+            "element": "earth",
+            "nohit": true,
+            "phase": 0.86,
+            "shape": "dust",
+            "size": 16,
+            "type": "pixel"
+          },
+          "ticks": 3
+        }
+      ]
+    },
+    "fx_gather_9adcff": {
+      "frames": [
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0,
+            "shape": "charge",
+            "size": 30,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.2,
+            "shape": "charge",
+            "size": 30,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.4,
+            "shape": "charge",
+            "size": 30,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.6,
+            "shape": "charge",
+            "size": 30,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.8,
+            "shape": "charge",
+            "size": 30,
+            "type": "pixel"
+          },
+          "ticks": 3
+        }
+      ],
+      "loop": 0
+    },
+    "fx_hit": {
+      "frames": [
+        {
+          "effect": {
+            "color": "#8adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0,
+            "shape": "impact",
+            "size": 20,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#8adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.16,
+            "shape": "impact",
+            "size": 20,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#8adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.33,
+            "shape": "impact",
+            "size": 20,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#8adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.5,
+            "shape": "impact",
+            "size": 20,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#8adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.68,
+            "shape": "impact",
+            "size": 20,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#8adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.86,
+            "shape": "impact",
+            "size": 20,
+            "type": "pixel"
+          },
+          "ticks": 3
+        }
+      ]
+    },
+    "fx_wide_9adcff": {
+      "frames": [
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0,
+            "shape": "ring",
+            "size": 54,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.16,
+            "shape": "ring",
+            "size": 54,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.33,
+            "shape": "ring",
+            "size": 54,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.5,
+            "shape": "ring",
+            "size": 54,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.68,
+            "shape": "ring",
+            "size": 54,
+            "type": "pixel"
+          },
+          "ticks": 3
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "nohit": true,
+            "phase": 0.86,
+            "shape": "ring",
+            "size": 54,
+            "type": "pixel"
+          },
+          "ticks": 3
+        }
+      ]
+    },
+    "nova150_9adcff": {
+      "frames": [
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "phase": 0,
+            "shape": "ring",
+            "size": 150,
+            "type": "pixel"
+          },
+          "ticks": 4
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "phase": 0.16,
+            "shape": "ring",
+            "size": 150,
+            "type": "pixel"
+          },
+          "ticks": 4
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "phase": 0.33,
+            "shape": "ring",
+            "size": 150,
+            "type": "pixel"
+          },
+          "ticks": 4
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "phase": 0.5,
+            "shape": "ring",
+            "size": 150,
+            "type": "pixel"
+          },
+          "ticks": 4
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "phase": 0.68,
+            "shape": "ring",
+            "size": 150,
+            "type": "pixel"
+          },
+          "ticks": 4
+        },
+        {
+          "effect": {
+            "color": "#9adcff",
+            "element": "lightning",
+            "phase": 0.86,
+            "shape": "ring",
+            "size": 150,
+            "type": "pixel"
+          },
+          "ticks": 4
+        }
+      ]
+    }
+  },
   "art": {
     "type": "mugen"
   },
@@ -12,10 +823,10 @@
   },
   "color": "#b3131b",
   "description": "Natasha Romanoff, rebuilt from the M.U.G.E.N Black Widow as an umf/2 fighter: Widow's Bite darts, charged elemental Widow's Sting, Gas Grenade, Deadly Spin and the sniper hyper, plus electric bracelets, normals that cancel into specials, Live Wire, Baton Storm, Shock Cartwheel, Venom Dive, the Red Room Reflex counter, the Taser Mine, the Quinjet Strike and the Red Ledger ultimate.",
-  "form": "Viúva Letal",
+  "form": "Lethal Widow",
   "format": "umf/2",
   "id": "black_widow",
-  "intro": "Let's balance the books.",
+  "intro": "Four exits, two cameras, one of you. I like these numbers.",
   "moves": [
     {
       "anim": "1030",
@@ -246,9 +1057,296 @@
           ]
         }
       ]
+    },
+    {
+      "anim": "60000",
+      "id": "diplomatic_handshake",
+      "input": "~B, F, x",
+      "kind": "special",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "at": 2,
+          "vel": [
+            0,
+            0
+          ]
+        }
+      ],
+      "name": "Diplomatic Handshake",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            7210,
+            8
+          ]
+        },
+        {
+          "at": 5,
+          "snd": [
+            7210,
+            12
+          ]
+        }
+      ],
+      "throw": {
+        "at": 1,
+        "bind": [
+          42,
+          0
+        ],
+        "damage": 62,
+        "launch": [
+          -4.5,
+          -7.5
+        ],
+        "releaseAt": 5
+      },
+      "vfx": [
+        {
+          "anim": "fx_blast",
+          "at": 5,
+          "offset": [
+            54,
+            -94
+          ]
+        }
+      ]
+    },
+    {
+      "anim": "60003",
+      "hits": [
+        {
+          "airKnockback": [
+            -0.7,
+            -2.5
+          ],
+          "at": 2,
+          "damage": 22,
+          "element": "lightning",
+          "hitSound": [
+            7210,
+            6
+          ],
+          "hitstun": 20,
+          "knockback": [
+            -0.7,
+            0.0
+          ],
+          "level": "light",
+          "ownSound": true
+        }
+      ],
+      "id": "combo_1",
+      "input": "x+b",
+      "kind": "special",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            4.2,
+            0.0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            0,
+            0
+          ]
+        }
+      ],
+      "name": "Black Widow Combo 1",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            7210,
+            5
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "anim": "fx_hit",
+          "at": 2,
+          "follow": true,
+          "offset": [
+            53,
+            -88
+          ]
+        }
+      ]
+    },
+    {
+      "anim": "60004",
+      "hits": [
+        {
+          "airKnockback": [
+            -0.7,
+            -2.5
+          ],
+          "at": 3,
+          "damage": 22,
+          "element": "lightning",
+          "hitSound": [
+            7210,
+            6
+          ],
+          "hitstun": 20,
+          "knockback": [
+            -0.7,
+            0.0
+          ],
+          "level": "light",
+          "ownSound": true
+        }
+      ],
+      "id": "combo_2",
+      "input": "x+b",
+      "kind": "special",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            3.4,
+            0.0
+          ]
+        },
+        {
+          "at": 5,
+          "vel": [
+            0,
+            0
+          ]
+        }
+      ],
+      "name": "Black Widow Combo 2",
+      "rekka": {
+        "after": [
+          "combo_1"
+        ],
+        "contact": true,
+        "window": [
+          2,
+          60
+        ]
+      },
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            7210,
+            4
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "anim": "fx_hit",
+          "at": 3,
+          "follow": true,
+          "offset": [
+            77,
+            -33
+          ]
+        }
+      ]
+    },
+    {
+      "anim": "60005",
+      "hits": [
+        {
+          "airKnockback": [
+            -3.2,
+            -6.0
+          ],
+          "at": 4,
+          "damage": 35,
+          "element": "lightning",
+          "hitSound": [
+            7210,
+            6
+          ],
+          "knockback": [
+            -4.5,
+            -7.0
+          ],
+          "launch": true,
+          "level": "heavy",
+          "ownSound": true
+        }
+      ],
+      "id": "combo_3",
+      "input": "x+b",
+      "kind": "special",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            3.4,
+            0.0
+          ]
+        },
+        {
+          "at": 6,
+          "vel": [
+            0,
+            0
+          ]
+        }
+      ],
+      "name": "Black Widow Combo 3",
+      "rekka": {
+        "after": [
+          "combo_2"
+        ],
+        "contact": true,
+        "window": [
+          2,
+          60
+        ]
+      },
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            7210,
+            5
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "anim": "fx_hit",
+          "at": 4,
+          "follow": true,
+          "offset": [
+            77,
+            -68
+          ]
+        }
+      ]
     }
   ],
   "mugen": {
+    "added": {
+      "anims": [
+        60000,
+        60001,
+        60002,
+        60003,
+        60004,
+        60005
+      ]
+    },
     "anims": {
       "0": {
         "frames": [
@@ -17416,6 +18514,1195 @@
           }
         ]
       },
+      "60000": {
+        "frames": [
+          {
+            "clsn1": [
+              [
+                3.0,
+                -95.0,
+                36.0,
+                2.0
+              ],
+              [
+                0.0,
+                -82.0,
+                46.0,
+                -33.0
+              ]
+            ],
+            "clsn2": [
+              [
+                -11.0,
+                -78.0,
+                21.0,
+                -5.0
+              ],
+              [
+                -12.0,
+                -98.0,
+                5.0,
+                -76.0
+              ],
+              [
+                -36.0,
+                -28.0,
+                -12.0,
+                -1.0
+              ]
+            ],
+            "g": 220,
+            "i": 2,
+            "t": 4
+          },
+          {
+            "clsn2": [
+              [
+                8.0,
+                -88.0,
+                37.0,
+                -16.0
+              ],
+              [
+                -24.0,
+                -103.0,
+                8.0,
+                2.0
+              ]
+            ],
+            "g": 240,
+            "i": 1,
+            "t": 2
+          },
+          {
+            "clsn2": [
+              [
+                8.0,
+                -106.0,
+                30.0,
+                -37.0
+              ],
+              [
+                -21.0,
+                -107.0,
+                9.0,
+                7.0
+              ]
+            ],
+            "g": 240,
+            "i": 2,
+            "t": 1
+          },
+          {
+            "clsn2": [
+              [
+                7.0,
+                -89.0,
+                48.0,
+                -56.0
+              ],
+              [
+                -21.0,
+                -91.0,
+                9.0,
+                7.0
+              ]
+            ],
+            "g": 240,
+            "i": 3,
+            "t": 2
+          },
+          {
+            "clsn1": [
+              [
+                -24.0,
+                -108.0,
+                53.0,
+                -57.0
+              ],
+              [
+                0.0,
+                -82.0,
+                46.0,
+                -33.0
+              ]
+            ],
+            "clsn2": [
+              [
+                -24.0,
+                -108.0,
+                53.0,
+                -57.0
+              ],
+              [
+                -46.0,
+                -97.0,
+                1.0,
+                3.0
+              ]
+            ],
+            "g": 240,
+            "i": 5,
+            "t": 3
+          },
+          {
+            "clsn1": [
+              [
+                -24.0,
+                -108.0,
+                53.0,
+                -57.0
+              ],
+              [
+                0.0,
+                -82.0,
+                46.0,
+                -33.0
+              ]
+            ],
+            "clsn2": [
+              [
+                -24.0,
+                -108.0,
+                53.0,
+                -57.0
+              ],
+              [
+                -46.0,
+                -97.0,
+                1.0,
+                3.0
+              ]
+            ],
+            "g": 240,
+            "i": 6,
+            "t": 5
+          },
+          {
+            "clsn2": [
+              [
+                -27.0,
+                -106.0,
+                29.0,
+                3.0
+              ]
+            ],
+            "g": 240,
+            "i": 7,
+            "t": 6
+          },
+          {
+            "clsn2": [
+              [
+                -27.0,
+                -105.0,
+                29.0,
+                3.0
+              ]
+            ],
+            "g": 240,
+            "i": 8,
+            "t": 3
+          },
+          {
+            "clsn2": [
+              [
+                -17.0,
+                -104.0,
+                18.0,
+                4.0
+              ]
+            ],
+            "g": 240,
+            "i": 9,
+            "t": 3
+          }
+        ]
+      },
+      "60001": {
+        "frames": [
+          {
+            "clsn2": [
+              [
+                -16.0,
+                -104.0,
+                5.0,
+                -83.0
+              ],
+              [
+                -27.0,
+                -88.0,
+                21.0,
+                1.0
+              ]
+            ],
+            "g": 230,
+            "i": 0,
+            "t": 2
+          },
+          {
+            "clsn2": [
+              [
+                -7.0,
+                -111.0,
+                12.0,
+                -91.0
+              ],
+              [
+                -20.0,
+                -95.0,
+                23.0,
+                0.0
+              ]
+            ],
+            "g": 230,
+            "i": 1,
+            "t": 2
+          },
+          {
+            "clsn1": [
+              [
+                19.0,
+                -89.0,
+                54.0,
+                -54.0
+              ],
+              [
+                0.0,
+                -82.0,
+                46.0,
+                -33.0
+              ]
+            ],
+            "clsn2": [
+              [
+                -1.0,
+                -105.0,
+                19.0,
+                -84.0
+              ],
+              [
+                -17.0,
+                -96.0,
+                19.0,
+                0.0
+              ],
+              [
+                19.0,
+                -89.0,
+                54.0,
+                -54.0
+              ]
+            ],
+            "g": 230,
+            "i": 2,
+            "t": 2
+          },
+          {
+            "clsn1": [
+              [
+                21.0,
+                -89.0,
+                54.0,
+                -54.0
+              ],
+              [
+                0.0,
+                -82.0,
+                46.0,
+                -33.0
+              ]
+            ],
+            "clsn2": [
+              [
+                19.0,
+                -89.0,
+                54.0,
+                -54.0
+              ],
+              [
+                -1.0,
+                -105.0,
+                19.0,
+                -84.0
+              ],
+              [
+                -17.0,
+                -96.0,
+                19.0,
+                0.0
+              ]
+            ],
+            "g": 230,
+            "i": 3,
+            "t": 3
+          },
+          {
+            "clsn2": [
+              [
+                8.0,
+                -88.0,
+                37.0,
+                -16.0
+              ],
+              [
+                -24.0,
+                -103.0,
+                8.0,
+                2.0
+              ]
+            ],
+            "g": 240,
+            "i": 1,
+            "t": 2
+          },
+          {
+            "clsn2": [
+              [
+                8.0,
+                -106.0,
+                30.0,
+                -37.0
+              ],
+              [
+                -21.0,
+                -107.0,
+                9.0,
+                7.0
+              ]
+            ],
+            "g": 240,
+            "i": 2,
+            "t": 2
+          },
+          {
+            "clsn2": [
+              [
+                7.0,
+                -89.0,
+                48.0,
+                -56.0
+              ],
+              [
+                -21.0,
+                -91.0,
+                9.0,
+                7.0
+              ]
+            ],
+            "g": 240,
+            "i": 3,
+            "t": 2
+          },
+          {
+            "clsn1": [
+              [
+                -24.0,
+                -108.0,
+                53.0,
+                -57.0
+              ],
+              [
+                0.0,
+                -82.0,
+                46.0,
+                -33.0
+              ]
+            ],
+            "clsn2": [
+              [
+                -24.0,
+                -108.0,
+                53.0,
+                -57.0
+              ],
+              [
+                -46.0,
+                -97.0,
+                1.0,
+                3.0
+              ]
+            ],
+            "g": 240,
+            "i": 5,
+            "t": 3
+          },
+          {
+            "clsn1": [
+              [
+                -24.0,
+                -108.0,
+                53.0,
+                -57.0
+              ],
+              [
+                0.0,
+                -82.0,
+                46.0,
+                -33.0
+              ]
+            ],
+            "clsn2": [
+              [
+                -24.0,
+                -108.0,
+                53.0,
+                -57.0
+              ],
+              [
+                -46.0,
+                -97.0,
+                1.0,
+                3.0
+              ]
+            ],
+            "g": 240,
+            "i": 6,
+            "t": 3
+          },
+          {
+            "clsn2": [
+              [
+                -21.0,
+                -88.0,
+                22.0,
+                2.0
+              ],
+              [
+                -9.0,
+                -98.0,
+                10.0,
+                -83.0
+              ]
+            ],
+            "g": 220,
+            "i": 0,
+            "t": 2
+          },
+          {
+            "clsn2": [
+              [
+                -20.0,
+                -91.0,
+                22.0,
+                4.0
+              ],
+              [
+                -24.0,
+                -95.0,
+                -3.0,
+                -79.0
+              ]
+            ],
+            "g": 220,
+            "i": 1,
+            "t": 2
+          },
+          {
+            "clsn2": [
+              [
+                12.0,
+                -49.0,
+                28.0,
+                -1.0
+              ],
+              [
+                -19.0,
+                -91.0,
+                13.0,
+                0.0
+              ],
+              [
+                -14.0,
+                -98.0,
+                2.0,
+                -82.0
+              ]
+            ],
+            "g": 220,
+            "i": 2,
+            "t": 2
+          },
+          {
+            "clsn1": [
+              [
+                1.0,
+                -88.0,
+                57.0,
+                -60.0
+              ],
+              [
+                0.0,
+                -82.0,
+                46.0,
+                -33.0
+              ]
+            ],
+            "clsn2": [
+              [
+                0.0,
+                -91.0,
+                19.0,
+                -73.0
+              ],
+              [
+                -15.0,
+                -77.0,
+                26.0,
+                3.0
+              ],
+              [
+                1.0,
+                -88.0,
+                57.0,
+                -60.0
+              ]
+            ],
+            "g": 220,
+            "i": 3,
+            "t": 3
+          },
+          {
+            "clsn2": [
+              [
+                -2.0,
+                -92.0,
+                17.0,
+                -74.0
+              ],
+              [
+                -15.0,
+                -77.0,
+                26.0,
+                3.0
+              ]
+            ],
+            "g": 220,
+            "i": 4,
+            "t": 3
+          },
+          {
+            "clsn2": [
+              [
+                -21.0,
+                -100.0,
+                21.0,
+                5.0
+              ]
+            ],
+            "g": 210,
+            "i": 4,
+            "t": 4
+          },
+          {
+            "clsn2": [
+              [
+                -34.0,
+                -36.0,
+                38.0,
+                2.0
+              ],
+              [
+                -20.0,
+                -100.0,
+                22.0,
+                2.0
+              ]
+            ],
+            "g": 210,
+            "i": 5,
+            "t": 3
+          }
+        ]
+      },
+      "60002": {
+        "frames": [
+          {
+            "clsn2": [
+              [
+                -15.0,
+                -103.0,
+                20.0,
+                -1.0
+              ]
+            ],
+            "g": 1000,
+            "i": 0,
+            "t": 3
+          },
+          {
+            "clsn2": [
+              [
+                -15.0,
+                -103.0,
+                20.0,
+                -1.0
+              ]
+            ],
+            "g": 5,
+            "i": 0,
+            "t": 22
+          },
+          {
+            "clsn2": [
+              [
+                -15.0,
+                -103.0,
+                20.0,
+                -1.0
+              ]
+            ],
+            "g": 5,
+            "i": 3,
+            "t": 6
+          },
+          {
+            "clsn2": [
+              [
+                -15.0,
+                -103.0,
+                20.0,
+                -1.0
+              ]
+            ],
+            "g": 5,
+            "i": 0,
+            "t": 2
+          },
+          {
+            "clsn2": [
+              [
+                -15.0,
+                -103.0,
+                20.0,
+                -1.0
+              ]
+            ],
+            "g": 5,
+            "i": 3,
+            "t": 2
+          },
+          {
+            "clsn2": [
+              [
+                -15.0,
+                -103.0,
+                20.0,
+                -1.0
+              ]
+            ],
+            "g": 0,
+            "i": 0,
+            "t": 3
+          }
+        ]
+      },
+      "60003": {
+        "frames": [
+          {
+            "clsn2": [
+              [
+                -22.0,
+                -89.0,
+                21.0,
+                4.0
+              ],
+              [
+                -9.0,
+                -104.0,
+                13.0,
+                -87.0
+              ]
+            ],
+            "g": 200,
+            "i": 0,
+            "t": 3
+          },
+          {
+            "clsn1": [
+              [
+                -6.0,
+                -94.0,
+                53.0,
+                -72.0
+              ],
+              [
+                0.0,
+                -82.0,
+                46.0,
+                -33.0
+              ]
+            ],
+            "clsn2": [
+              [
+                -6.0,
+                -94.0,
+                53.0,
+                -72.0
+              ],
+              [
+                -6.0,
+                -104.0,
+                12.0,
+                -87.0
+              ],
+              [
+                -22.0,
+                -88.0,
+                26.0,
+                1.0
+              ]
+            ],
+            "g": 200,
+            "i": 1,
+            "t": 3
+          },
+          {
+            "clsn2": [
+              [
+                -22.0,
+                -88.0,
+                26.0,
+                1.0
+              ],
+              [
+                -6.0,
+                -104.0,
+                12.0,
+                -87.0
+              ]
+            ],
+            "g": 200,
+            "i": 2,
+            "t": 6
+          },
+          {
+            "clsn2": [
+              [
+                -22.0,
+                -88.0,
+                26.0,
+                1.0
+              ],
+              [
+                -6.0,
+                -104.0,
+                12.0,
+                -87.0
+              ]
+            ],
+            "g": 200,
+            "i": 3,
+            "t": 3
+          },
+          {
+            "clsn2": [
+              [
+                -22.0,
+                -88.0,
+                26.0,
+                1.0
+              ],
+              [
+                -6.0,
+                -104.0,
+                12.0,
+                -87.0
+              ]
+            ],
+            "g": 200,
+            "i": 4,
+            "t": 3
+          },
+          {
+            "clsn2": [
+              [
+                -9.0,
+                -100.0,
+                9.0,
+                -83.0
+              ],
+              [
+                -22.0,
+                -88.0,
+                26.0,
+                1.0
+              ]
+            ],
+            "g": 210,
+            "i": 4,
+            "t": 3
+          }
+        ]
+      },
+      "60004": {
+        "frames": [
+          {
+            "clsn2": [
+              [
+                -28.0,
+                -69.0,
+                41.0,
+                0.0
+              ]
+            ],
+            "g": 451,
+            "i": 0,
+            "t": 2
+          },
+          {
+            "clsn2": [
+              [
+                -17.0,
+                -67.0,
+                52.0,
+                2.0
+              ]
+            ],
+            "g": 451,
+            "i": 1,
+            "t": 2
+          },
+          {
+            "clsn1": [
+              [
+                -7.0,
+                -110.0,
+                88.0,
+                -80.0
+              ],
+              [
+                0.0,
+                -82.0,
+                46.0,
+                -33.0
+              ]
+            ],
+            "clsn2": [
+              [
+                -7.0,
+                -110.0,
+                88.0,
+                -80.0
+              ],
+              [
+                9.0,
+                -82.0,
+                71.0,
+                5.0
+              ]
+            ],
+            "g": 451,
+            "i": 2,
+            "t": 3
+          },
+          {
+            "clsn1": [
+              [
+                41.0,
+                -82.0,
+                76.0,
+                -33.0
+              ],
+              [
+                76.0,
+                -99.0,
+                127.0,
+                -59.0
+              ],
+              [
+                0.0,
+                -82.0,
+                46.0,
+                -33.0
+              ]
+            ],
+            "clsn2": [
+              [
+                14.0,
+                -82.0,
+                76.0,
+                5.0
+              ],
+              [
+                76.0,
+                -99.0,
+                127.0,
+                -59.0
+              ]
+            ],
+            "g": 451,
+            "i": 3,
+            "t": 3
+          },
+          {
+            "clsn2": [
+              [
+                8.0,
+                -74.0,
+                80.0,
+                4.0
+              ]
+            ],
+            "g": 451,
+            "i": 4,
+            "t": 4
+          },
+          {
+            "clsn2": [
+              [
+                27.0,
+                -106.0,
+                61.0,
+                -43.0
+              ],
+              [
+                8.0,
+                -49.0,
+                80.0,
+                4.0
+              ]
+            ],
+            "g": 451,
+            "i": 5,
+            "t": 4
+          },
+          {
+            "clsn2": [
+              [
+                -22.0,
+                -63.0,
+                46.0,
+                6.0
+              ]
+            ],
+            "g": 451,
+            "i": 6,
+            "t": 4
+          },
+          {
+            "clsn2": [
+              [
+                -25.0,
+                -63.0,
+                42.0,
+                6.0
+              ]
+            ],
+            "g": 451,
+            "i": 7,
+            "t": 4
+          }
+        ]
+      },
+      "60005": {
+        "frames": [
+          {
+            "clsn2": [
+              [
+                -35.0,
+                -87.0,
+                1.0,
+                4.0
+              ],
+              [
+                -27.0,
+                -101.0,
+                -12.0,
+                -84.0
+              ],
+              [
+                1.0,
+                -61.0,
+                36.0,
+                -26.0
+              ]
+            ],
+            "g": 250,
+            "i": 1,
+            "t": 2
+          },
+          {
+            "clsn2": [
+              [
+                -42.0,
+                -94.0,
+                -7.0,
+                -59.0
+              ],
+              [
+                -24.0,
+                -61.0,
+                12.0,
+                1.0
+              ]
+            ],
+            "g": 250,
+            "i": 2,
+            "t": 2
+          },
+          {
+            "clsn2": [
+              [
+                -31.0,
+                -58.0,
+                4.0,
+                0.0
+              ],
+              [
+                -48.0,
+                -88.0,
+                -18.0,
+                -57.0
+              ]
+            ],
+            "g": 250,
+            "i": 3,
+            "t": 2
+          },
+          {
+            "clsn1": [
+              [
+                -7.0,
+                -74.0,
+                92.0,
+                -39.0
+              ],
+              [
+                0.0,
+                -82.0,
+                46.0,
+                -33.0
+              ]
+            ],
+            "clsn2": [
+              [
+                -22.0,
+                -87.0,
+                12.0,
+                0.0
+              ],
+              [
+                -7.0,
+                -74.0,
+                92.0,
+                -39.0
+              ]
+            ],
+            "g": 250,
+            "i": 4,
+            "t": 3
+          },
+          {
+            "clsn1": [
+              [
+                -7.0,
+                -74.0,
+                77.0,
+                -39.0
+              ],
+              [
+                0.0,
+                -82.0,
+                46.0,
+                -33.0
+              ]
+            ],
+            "clsn2": [
+              [
+                -7.0,
+                -74.0,
+                77.0,
+                -39.0
+              ],
+              [
+                -22.0,
+                -87.0,
+                12.0,
+                0.0
+              ]
+            ],
+            "g": 250,
+            "i": 5,
+            "t": 3
+          },
+          {
+            "clsn2": [
+              [
+                -7.0,
+                -64.0,
+                24.0,
+                -31.0
+              ],
+              [
+                -30.0,
+                -87.0,
+                -7.0,
+                0.0
+              ],
+              [
+                -45.0,
+                -94.0,
+                -19.0,
+                -57.0
+              ]
+            ],
+            "g": 250,
+            "i": 6,
+            "t": 5
+          },
+          {
+            "clsn2": [
+              [
+                -39.0,
+                -96.0,
+                -13.0,
+                -59.0
+              ],
+              [
+                -30.0,
+                -87.0,
+                -7.0,
+                0.0
+              ],
+              [
+                -7.0,
+                -64.0,
+                24.0,
+                -31.0
+              ]
+            ],
+            "g": 250,
+            "i": 7,
+            "t": 5
+          },
+          {
+            "clsn2": [
+              [
+                -19.0,
+                -100.0,
+                -2.0,
+                -80.0
+              ],
+              [
+                -28.0,
+                -88.0,
+                4.0,
+                -1.0
+              ],
+              [
+                4.0,
+                -55.0,
+                37.0,
+                -8.0
+              ]
+            ],
+            "g": 250,
+            "i": 8,
+            "t": 5
+          }
+        ]
+      },
       "61": {
         "frames": [
           {
@@ -20803,6 +23090,11 @@
       "es": "Espionaje de la Habitación Roja, acrobacias, brazaletes Widow's Bite y armas de fuego",
       "pt": "Espionagem da Sala Vermelha, acrobacia, braceletes Widow's Bite e armas de fogo"
     },
+    "motive": {
+      "en": "Someone mailed invitations to the deadliest people of every world. Natasha Romanoff came to find out who holds the address book.",
+      "es": "Alguien envió invitaciones a los más peligrosos de cada mundo. Natasha Romanoff vino a averiguar quién guarda esa lista.",
+      "pt": "Alguém mandou convites aos mais perigosos de todos os mundos. Natasha Romanoff veio descobrir quem tem essa lista de endereços."
+    },
     "nationality": {
       "en": "Russian",
       "es": "Rusa",
@@ -20823,6 +23115,53 @@
       "en": "The Black Widow",
       "es": "La Viuda Negra",
       "pt": "A Viúva Negra"
+    }
+  },
+  "rivals": {
+    "captainamerica_umf": {
+      "intro": "You still announce yourself before a fight. It's adorable.",
+      "kind": "teammate",
+      "taunt": "For you, Rogers, there's no difference. That's the problem.",
+      "translations": {
+        "es": {
+          "intro": "Aún te presentas antes de pelear. Qué tierno.",
+          "taunt": "Para ti, Rogers, no hay diferencia. Ese es el problema."
+        },
+        "pt": {
+          "intro": "Você ainda se apresenta antes de brigar. Que fofo.",
+          "taunt": "Para você, Rogers, não tem diferença. Esse é o problema."
+        }
+      }
+    },
+    "hawkeye_umf": {
+      "intro": "Clint. You lean on your left foot when you're lying.",
+      "kind": "friend",
+      "taunt": "Last time you recruited me, Barton. I still want the paperwork.",
+      "translations": {
+        "es": {
+          "intro": "Clint. Te apoyas en el pie izquierdo cuando mientes.",
+          "taunt": "El que me reclutó fuiste tú, Barton. Aún espero el papeleo."
+        },
+        "pt": {
+          "intro": "Clint. Você se apoia no pé esquerdo quando mente.",
+          "taunt": "Quem me recrutou foi você, Barton. Ainda espero a papelada."
+        }
+      }
+    },
+    "ironman_umf": {
+      "intro": "Your left knee joint sticks. I wrote it in the report.",
+      "kind": "teammate",
+      "taunt": "I wasn't filing, Stark. I was copying.",
+      "translations": {
+        "es": {
+          "intro": "La junta de tu rodilla izquierda se traba. Lo puse en el informe.",
+          "taunt": "No archivaba, Stark. Copiaba."
+        },
+        "pt": {
+          "intro": "A junta do seu joelho esquerdo trava. Pus no relatório.",
+          "taunt": "Eu não arquivava, Stark. Eu copiava."
+        }
+      }
     }
   },
   "scripts": {
@@ -21065,6 +23404,7 @@
       "[State 3510, pose]\ntype = ChangeAnim\ntrigger1 = time = 0\nvalue = ifelse(pos y < 0, 5030, 5001)\n",
       "[State 3510, buzz]\ntype = PalFX\ntrigger1 = time = 0\ntime = 30\nadd = 30,90,190\nmul = 190,220,256\nsinadd = 40,70,120,6\n",
       "[State 3510, fall]\ntype = SelfState\ntrigger1 = time > 90\nvalue = 5050\n",
+      "[Statedef -1]\n\n[State -1, diplomatic_handshake cancel]\ntype = ChangeState\nvalue = @move(diplomatic_handshake)\ntriggerall = !IsHelper && command = \"m_diplomatic_handshake\"\ntriggerall = StateType != A && Power >= 0\ntrigger1 = MoveContact && StateNo = [200, 499]\ntrigger2 = MoveContact && StateNo = @move(combo_1)\ntrigger3 = MoveContact && StateNo = @move(combo_2)\ntrigger4 = MoveContact && StateNo = @move(combo_3)\n\n[State -1, three_quiet_steps cancel]\ntype = ChangeState\nvalue = @move(three_quiet_steps)\ntriggerall = !IsHelper && command = \"m_three_quiet_steps\"\ntriggerall = StateType != A && Power >= 0\ntriggerall = Form >= 1\ntrigger1 = MoveContact && StateNo = [200, 499]\ntrigger2 = MoveContact && StateNo = @move(combo_1)\ntrigger3 = MoveContact && StateNo = @move(combo_2)\ntrigger4 = MoveContact && StateNo = @move(combo_3)\n\n[State -1, hourglass_circuit cancel]\ntype = ChangeState\nvalue = @move(hourglass_circuit)\ntriggerall = !IsHelper && command = \"m_hourglass_circuit\"\ntriggerall = StateType != A && Power >= 1000\ntriggerall = Form >= 2\ntrigger1 = MoveContact && StateNo = [200, 499]\ntrigger2 = MoveContact && StateNo = @move(combo_1)\ntrigger3 = MoveContact && StateNo = @move(combo_2)\ntrigger4 = MoveContact && StateNo = @move(combo_3)\n",
       "[Statedef -1]\n\n[State -1, shield_backup]\ntype = ChangeState\nvalue = 3300\ntriggerall = command = \"umf_shield_backup\"\ntriggerall = power >= 1000\ntrigger1 = statetype != A && ctrl\n\n"
     ],
     "commands": [
@@ -21200,6 +23540,63 @@
     ]
   },
   "series": "Marvel",
+  "speech": {
+    "intro": [
+      {
+        "en": "Four exits, two cameras, one of you. I like these numbers.",
+        "es": "Cuatro salidas, dos cámaras, uno como tú. Me gustan los números.",
+        "pt": "Quatro saídas, duas câmeras, um de você. Gosto desses números."
+      },
+      {
+        "en": "Tell me who sent you and we can both skip the bruises.",
+        "es": "Dime quién te envió y nos ahorramos los moretones.",
+        "pt": "Diga quem mandou você e nós dois pulamos os hematomas."
+      }
+    ],
+    "lowLife": [
+      {
+        "en": "Good. Now you think you've won. That's my favorite part.",
+        "es": "Bien. Ahora crees que ganaste. Es mi parte favorita.",
+        "pt": "Ótimo. Agora você acha que venceu. É a minha parte favorita."
+      }
+    ],
+    "taunt": [
+      {
+        "en": "You blink twice before every punch. Did nobody tell you?",
+        "es": "Parpadeas dos veces antes de cada golpe. ¿Nadie te avisó?",
+        "pt": "Você pisca duas vezes antes de cada soco. Ninguém avisou?"
+      },
+      {
+        "en": "Keep talking. You already gave me the password.",
+        "es": "Sigue hablando. Ya me diste la contraseña.",
+        "pt": "Continue falando. Você já me deu a senha."
+      }
+    ],
+    "transform": [
+      {
+        "en": "Interview's over. Gauntlets to full charge.",
+        "es": "Se acabó la entrevista. Brazaletes a plena carga.",
+        "pt": "Fim da entrevista. Braceletes em carga máxima."
+      },
+      {
+        "en": "I save this suit for snow, and for people I plan to finish.",
+        "es": "Guardo este traje para la nieve y para quien pienso detener.",
+        "pt": "Guardo este traje para a neve e para quem eu pretendo parar."
+      }
+    ],
+    "win": [
+      {
+        "en": "One less red line in the book. The book is still long.",
+        "es": "Una línea roja menos en el libro. El libro sigue siendo largo.",
+        "pt": "Uma linha vermelha a menos no livro. O livro ainda é longo."
+      },
+      {
+        "en": "Smile for the camera. The one you didn't notice.",
+        "es": "Sonríe a la cámara. La que no notaste.",
+        "pt": "Sorria para a câmera. Aquela que você não notou."
+      }
+    ]
+  },
   "stats": {
     "attack": 120.0,
     "defense": 110.0,
@@ -21225,6 +23622,6 @@
       12.0
     ]
   },
-  "taunt": "You're predictable. That's a compliment... for me.",
-  "winQuote": "The ledger's a little less red today."
+  "taunt": "You blink twice before every punch. Did nobody tell you?",
+  "winQuote": "One less red line in the book. The book is still long."
 }
