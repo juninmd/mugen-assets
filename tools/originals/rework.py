@@ -13,6 +13,7 @@ from pathlib import Path
 
 import recipe as recipes
 from kit import Kit
+from stamp import fingerprint
 from sprites import Sheet
 
 HERE = Path(__file__).resolve().parent
@@ -112,6 +113,8 @@ def main():
                 subprocess.run(["node", a.layout, out], check=True)
             if not a.loose:
                 pack(out, UMF / f"{name}_UMF.zip")
+                (HERE / "packed").mkdir(exist_ok=True)
+                (HERE / "packed" / f"{name}.txt").write_text(fingerprint(name) + "\n")
             print(name, "resized", sum(isinstance(v, float) for _, v in sheet.log), "dust", dict(sheet.log).get("specks"), "stains", dict(sheet.log).get("stains"), "poses", len(list((out / "sprites").glob("*.png"))))
 
 
