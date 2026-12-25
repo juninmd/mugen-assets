@@ -2779,6 +2779,18 @@
  },
  {
   "kind": "umf",
+  "name": "Lobo_UMF",
+  "pack": "DC Comics Mugenation Project",
+  "author": "Ultimate MUGEN (sprites: Buyog 2099)",
+  "title": "Lobo",
+  "parity": null,
+  "bytes": 1297371,
+  "sha256": "055f53b2f3d4491c46756b7b341e4be7bac4dc3523c46ea5f3dcd35721939cc2",
+  "zip": "umf/Lobo_UMF.zip",
+  "preview": "previews/umf/Lobo_UMF.png"
+ },
+ {
+  "kind": "umf",
   "name": "Loki_UMF",
   "pack": "Marvel Mugenation Project 2021",
   "author": "KaintheSupreme, Jarrot, Skhsato123 & Arkady (M.U.G.E.N); UMF conversion",
@@ -2836,6 +2848,18 @@
   "sha256": "21d4bbfb4e758d69a46c6defd1d02ca2fc87b1afbd610220d820c82a0531609c",
   "zip": "umf/Marlow_UMF.zip",
   "preview": "previews/umf/Marlow_UMF.png"
+ },
+ {
+  "kind": "umf",
+  "name": "MartianManhunter_UMF",
+  "pack": "DC Comics Mugenation Project",
+  "author": "Ultimate MUGEN (sprites: efrencortes)",
+  "title": "Martian Manhunter",
+  "parity": null,
+  "bytes": 952675,
+  "sha256": "3f6a47d86f96f4e593605361ca46d0a3dd6a3feec4f8d6de01c0190969a566e8",
+  "zip": "umf/MartianManhunter_UMF.zip",
+  "preview": "previews/umf/MartianManhunter_UMF.png"
  },
  {
   "kind": "umf",
@@ -3275,6 +3299,18 @@
  },
  {
   "kind": "umf",
+  "name": "superman_UMF",
+  "pack": "DC Comics Mugenation Project",
+  "author": "Ultimate MUGEN (sprites: Logansam)",
+  "title": "Superman",
+  "parity": null,
+  "bytes": 1173930,
+  "sha256": "2e00a5eb09522b7fe00d353163f0042996ddddd69602748ef93fea47069c9e4e",
+  "zip": "umf/superman_UMF.zip",
+  "preview": "previews/umf/superman_UMF.png"
+ },
+ {
+  "kind": "umf",
   "name": "Suzume_UMF",
   "pack": "Lutadores originais do Ultimate MUGEN",
   "author": "Ultimate MUGEN",
@@ -3344,6 +3380,18 @@
   "sha256": "4b7ea35fcc719281ff27743d8eac22b696a85d69776488980846b8e34b3ba78f",
   "zip": "umf/TheFlashnew52_UMF.zip",
   "preview": "previews/umf/TheFlashnew52_UMF.png"
+ },
+ {
+  "kind": "umf",
+  "name": "Thor_Odinson_UMF",
+  "pack": "Marvel Mugenation Project 2021",
+  "author": "Ultimate MUGEN (sprites: Loganir & BlackDragon)",
+  "title": "Thor",
+  "parity": null,
+  "bytes": 2435047,
+  "sha256": "884731985b025d8f0137bfcc58073dd50cd6cb5a57246abb2e84245e4549ecef",
+  "zip": "umf/Thor_Odinson_UMF.zip",
+  "preview": "previews/umf/Thor_Odinson_UMF.png"
  },
  {
   "kind": "umf",
@@ -3464,5 +3512,17 @@
   "sha256": "e1ab51e927955b785605459676b65b53c0fbd6541681f254de82327a9363beef",
   "zip": "umf/Wolverine_UMF.zip",
   "preview": "previews/umf/Wolverine_UMF.png"
+ },
+ {
+  "kind": "umf",
+  "name": "Wonder_Woman_New52_UMF",
+  "pack": "DC Comics Mugenation Project",
+  "author": "Ultimate MUGEN (sprites: Loganir)",
+  "title": "Wonder Woman",
+  "parity": null,
+  "bytes": 1560055,
+  "sha256": "559f5540af7e57b990fc937c424bb1f0140ac304aeeaed369f9f8b44575ca770",
+  "zip": "umf/Wonder_Woman_New52_UMF.zip",
+  "preview": "previews/umf/Wonder_Woman_New52_UMF.png"
  }
 ]
