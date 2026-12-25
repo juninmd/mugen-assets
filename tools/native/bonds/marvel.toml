@@ -312,3 +312,21 @@ a_opens = ["You were my best assistant. The filing was a disaster, though.", "Vo
 b_answers = ["I wasn't filing, Stark. I was copying.", "Eu não arquivava, Stark. Eu copiava.", "No archivaba, Stark. Copiaba."]
 b_opens = ["Your left knee joint sticks. I wrote it in the report.", "A junta do seu joelho esquerdo trava. Pus no relatório.", "La junta de tu rodilla izquierda se traba. Lo puse en el informe."]
 a_answers = ["That report again? I fixed the knee. Mostly.", "Aquele relatório de novo? Já arrumei o joelho. Quase todo.", "¿Otra vez ese informe? Ya arreglé la rodilla. Casi toda."]
+
+[[bond]]
+a = "Venom"
+b = "Carnage"
+kind = "family"
+a_opens = ["Our child. We should have eaten you the day you hatched.", "Nossa cria. Devíamos ter comido você no dia em que nasceu.", "Nuestra cría. Debimos comerte el día que naciste."]
+b_answers = ["Aw, Daddy came to visit! And he brought Eddie. Two for one!", "Olha, papai veio me ver! E trouxe o Eddie. Dois por um!", "¡Papá vino a verme! Y trajo a Eddie. ¡Dos por uno!"]
+b_opens = ["You went soft, old man. You protect them now. It's embarrassing.", "Você amoleceu, velho. Agora protege essa gente. Que vergonha.", "Te ablandaste, viejo. Ahora los proteges. Qué vergüenza."]
+a_answers = ["We are a parent. We are here to clean up our mess.", "Somos pais. Viemos limpar a nossa sujeira.", "Somos padres. Venimos a limpiar nuestro desastre."]
+
+[[bond]]
+a = "Spiderman"
+b = "Carnage"
+kind = "enemy"
+a_opens = ["Cletus, your cell misses you. It wrote me a letter and everything.", "Cletus, sua cela está com saudade. Até me escreveu uma carta.", "Cletus, tu celda te extraña. Hasta me escribió una carta."]
+b_answers = ["I left it a present, little spider. Took them a week to mop.", "Deixei um presente nela, aranhinha. Levaram uma semana esfregando.", "Le dejé un regalo, arañita. Tardaron una semana en limpiar."]
+b_opens = ["Tell a joke, spider! I love it when they die laughing.", "Conta uma piada, aranha! Adoro quando morrem de rir.", "¡Cuenta un chiste, araña! Me encanta cuando mueren de risa."]
+a_answers = ["Not for you. You're the one guy I don't joke with.", "Para você não. Você é o único com quem eu não brinco.", "Para ti no. Eres el único con quien no bromeo."]

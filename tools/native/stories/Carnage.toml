@@ -1,0 +1,44 @@
+motive = ["He heard that a tournament would gather every hero in one place, and laughed until the guards ran away.", "Soube que um torneio juntaria todos os heróis num lugar só e riu até os guardas fugirem.", "Supo que un torneo reuniría a todos los héroes en un solo lugar y rió hasta que los guardias huyeron."]
+
+[[forms]]
+name = "Unbound Host"
+element = "fire"
+emblem = "oni"
+color = "#ff3a1a"
+accent = "#ffd08a"
+line = ["The doctors said to let it out. So I'm letting it out!", "Os médicos me mandaram pôr para fora. Então vou pôr para fora!", "Los médicos me dijeron que lo sacara. ¡Pues lo estoy sacando!"]
+move = { do = "rise", name = "Straitjacket Snap", pose = 4900, speed = 9, seen = true }
+
+[[forms]]
+name = "Dark Carnage"
+element = "dark"
+emblem = "eclipse"
+color = "#a00820"
+accent = "#ffffff"
+line = ["The old god in the dark gave me his crown. It fits.", "O velho deus do escuro me deu a coroa dele. Serviu direitinho.", "El viejo dios de la oscuridad me dio su corona. Me queda bien."]
+move = { do = "nova", name = "Hymn to the Abyss", pose = 3904, size = 74 }
+
+[extra]
+do = "wave"
+name = "Red Tide"
+pose = 1300
+seen = true
+size = 24
+speed = 6
+
+[lines]
+intro = [
+  ["So many faces! I should have brought more red paint.", "Quanta gente! Eu devia ter trazido mais tinta vermelha.", "¡Cuánta gente! Debí traer más pintura roja."],
+  ["Nobody chained the door? Oh, that is so thoughtful.", "Ninguém trancou a porta? Que gentileza.", "¿Nadie cerró la puerta? Qué amables."],
+]
+taunt = [
+  ["You keep looking for a reason. There isn't one!", "Você fica procurando um motivo. Não tem motivo!", "Sigues buscando una razón. ¡No hay ninguna!"],
+  ["Scream a bit louder, they can't hear you in the back.", "Grita mais alto, o pessoal do fundo não ouviu.", "Grita más fuerte, los del fondo no te oyen."],
+]
+win = [
+  ["Carnage rules! Somebody write that on a wall. Never mind, I will.", "Carnage manda! Alguém escreva na parede. Deixa, eu escrevo.", "¡Carnage manda! Que alguien lo escriba en la pared. Ya lo hago yo."],
+  ["That was fun. Who's next in line for the fun?", "Foi divertido. Quem é o próximo da fila da diversão?", "Fue divertido. ¿Quién sigue en la fila de la diversión?"],
+]
+low = [
+  ["Is that my blood? Good. I do my best work with it.", "Isso é meu sangue? Ótimo. É com ele que trabalho melhor.", "¿Es mi sangre? Bien. Con ella hago mis mejores obras."],
+]

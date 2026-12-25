@@ -2,7 +2,7 @@
 
 CNS patches layered on the exact migration of a `chars/` fighter with `mugen2umf convert ... --extra tools/overlays/<name>_extra.json` (ultimate-mugen). An entry of `scripts.cns` in the extra file is read from this folder.
 
-- `goku_ssj4_extra.json` rebuilds `umf/Goku_SSJ4_UMF` from `chars/Goku_SS4.zip`.
+- `goku_ssj4_extra.json` rebuilds `umf/Goku_SSJ4_UMF` from `chars/Goku_SS4.zip`, which now lives in the git history: `python -c "import sys; sys.path.insert(0, 'tools/native'); from original import original; print(original('Goku_SS4'))"` prints the path of a copy.
 - `goku_ssj4_vision_extra.json` and the `goku_ssj4_vision_*.cns` files belong to `umf/Goku_SSJ4_Vision_UMF`.
 
 The engine tests of ultimate-mugen play some of these files. Its `fighters.lock.json` pins them in `scripts`, so after changing one run `node scripts/fetch-fighters.mjs --pin <commit>` there.

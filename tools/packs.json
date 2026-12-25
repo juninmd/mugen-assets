@@ -3,38 +3,7 @@
   "name": "Dragon Ball x Naruto Storm Budokai Mugen",
   "short": "Dragon Ball x Naruto",
   "url": "https://archive.org/details/dragon-ball-x-naruto-storm-budokai-mugen",
-  "chars": [
-   "Cell_Perfect_Form",
-   "Freezer_4_Form",
-   "Future_Trunks",
-   "Gohan_Teen_SS2",
-   "Gohan_Ultimate",
-   "Goku_Base",
-   "Goku_SS",
-   "Goku_SS2",
-   "Goku_SS3",
-   "Goku_SS4",
-   "Kid_Buu",
-   "Krilin",
-   "Piccolo",
-   "Trunks_Future_SS",
-   "Vegeta_Majin",
-   "Deidara",
-   "Hashirama",
-   "Hiruzen",
-   "Itachi",
-   "Jiraiya",
-   "Madara_Revived",
-   "Minato",
-   "Naruto_Sennin",
-   "Naruto_Start",
-   "Obito",
-   "Orochimaru",
-   "Pain",
-   "Sasuke_Akatsuki",
-   "Tobirama",
-   "Tsunade"
-  ],
+  "chars": [],
   "stages": [
    "Academia_Ninja",
    "Campo3",
@@ -82,25 +51,9 @@
   "short": "DC",
   "url": "https://archive.org/details/dc-comics-mugenation-project-for-android-pc-unotag.-7z",
   "chars": [
-   "Aquaman",
-   "Batman_Rebirth",
-   "Darkseid",
-   "GreenArrow_G",
-   "JohnStewartwil",
    "Lobo",
    "MartianManhunter",
-   "MvC2_Cyborg",
-   "MvC_DeathstrokeEO",
-   "MvC_Harley_Quinn",
-   "Nightwing_MvC",
-   "Shazam_G",
-   "Supergirl",
-   "TheFlashnew52",
-   "The_Joker",
    "Wonder_Woman_New52",
-   "bane",
-   "blackadam",
-   "doomsday",
    "superman"
   ],
   "stages": [
@@ -138,26 +91,7 @@
   "short": "Marvel",
   "url": "https://archive.org/details/marvel-mugenation-project-2021-for-android-pc.-7z",
   "chars": [
-   "BlackPanther",
-   "BlackWidow",
-   "CaptainAmerica",
-   "Cyclops",
-   "Deadpool",
-   "DoctorStrange",
-   "Doctor_Doom",
-   "Ghost_Rider",
-   "Hawkeye",
-   "IncredibleHulk",
-   "Ironman",
-   "Loki",
-   "Magneto",
-   "Silver_surfer",
-   "Spiderman",
-   "Storm",
-   "Thanos",
-   "Thor_Odinson",
-   "Venom",
-   "Wolverine"
+   "Thor_Odinson"
   ],
   "stages": [
    "AvengersDay_1.1Zoom",
@@ -167,6 +101,7 @@
    "xmagneto"
   ],
   "umf": [
+   "Carnage_UMF",
    "BlackPanther_UMF",
    "CaptainAmerica_UMF",
    "Cyclops_UMF",
@@ -192,10 +127,7 @@
   "name": "Ferchogt X's Mugen Characters",
   "short": "Ferchogt X",
   "url": "https://archive.org/details/ferchogt-x-mugen-characters",
-  "chars": [
-   "MvC2_Iori",
-   "MvC2_Sonson"
-  ],
+  "chars": [],
   "stages": [],
   "umf": [
    "MvC2_Iori_UMF",
@@ -206,9 +138,7 @@
   "name": "Buckus's Mugen Characters",
   "short": "Buckus",
   "url": "https://archive.org/details/Buckus-mugen-characters",
-  "chars": [
-   "Buckus_*"
-  ],
+  "chars": [],
   "stages": [],
   "umf": [
    "Buckus_*_UMF"
@@ -218,9 +148,7 @@
   "name": "Rikard's Mugen Characters",
   "short": "Rikard",
   "url": "https://archive.org/details/Rikard-mugen-characters",
-  "chars": [
-   "Rikard_*"
-  ],
+  "chars": [],
   "stages": [],
   "umf": [
    "Rikard_*_UMF"
@@ -230,9 +158,7 @@
   "name": "Choujin's Mugen Stuff",
   "short": "Choujin",
   "url": "https://archive.org/details/choujin-mugen-stuff",
-  "chars": [
-   "Choujin_*"
-  ],
+  "chars": [],
   "stages": [
    "Choujin_*"
   ],
@@ -271,9 +197,7 @@
   "name": "Goku SSJ4 por _Vision (enviado pelo dono do repositório)",
   "short": "Goku _Vision",
   "url": "",
-  "chars": [
-   "Goku_SSJ4_Vision"
-  ],
+  "chars": [],
   "stages": [],
   "umf": []
  },

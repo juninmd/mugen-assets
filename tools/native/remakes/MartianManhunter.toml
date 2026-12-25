@@ -1,5 +1,6 @@
 # Martian Manhunter from zero: a patient fighter with very long arms who is never where he was hit.
 name = "Martian Manhunter"
+credit = "efrencortes"
 series = "DC Comics"
 nation = "mars"
 team = "justice_league"

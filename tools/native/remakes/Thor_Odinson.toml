@@ -1,5 +1,6 @@
 # Thor from zero: the hammer decides the range, so he is slow up close and frightening one step away.
 name = "Thor"
+credit = "Loganir & BlackDragon"
 series = "Marvel Comics"
 nation = "asgard"
 team = "avengers"
