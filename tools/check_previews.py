@@ -85,6 +85,11 @@ def umf_problems(path, name, names):
             for key in ("extends", "spriteSet")
             if fighter.get(key, fighter.get("id")) != fighter.get("id")
         )
+        out.extend(
+            f"borrowed fighter: {arc} turns into {form['character']} with form {form.get('id')} (give it a form of its own)"
+            for form in (fighter.get("abilities") or {}).get("forms") or []
+            if form.get("character", fighter.get("id")) != fighter.get("id")
+        )
     if f"{name}/sprites/01_idle.png".lower() not in lower and f"{name}/sprites/meta.json".lower() not in lower:
         out.append(f"layout: umf/{name}.zip has no {name}/sprites/01_idle.png (or sprites/meta.json for an exact M.U.G.E.N pack)")
     if not os.path.isdir(folder):
