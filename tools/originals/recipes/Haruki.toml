@@ -1,0 +1,68 @@
+# Haruki Sumi: recipe read by rework.py. Coordinates are pixels of the 400x400 drawing.
+# The paper charms stay around him in the stance and the walk; elsewhere they flickered in and out from one frame to the next.
+airborne = ["special0", "ajab"]
+full = ["17_power2"]
+behind = ["16_power1", "17_power2"]
+alone = ["09_hit1", "10_hit2", "11_hit3", "12_fall1", "13_fall2", "15_power0", "cjab0", "crouch", "crouch0", "crouch1", "crouchGuard", "dfProp", "dfProp2", "getUp2", "getUp3", "hop", "jumpStart", "land", "run0", "run1", "run2", "run3", "sweep0", "hk1", "03_attack2", "ajab", "special0", "16_power1"]
+
+[scale]
+10_hit2 = 1.0
+
+[trim]
+idle0 = 1.1
+walk0 = 1.0
+guard = 1.08
+guardHit = 1.08
+hitL1 = 1.08
+hitL2 = 1.08
+hitL3 = 1.08
+hitLightImpact = 1.08
+hitLightRecoil = 1.08
+hitLowLightImpact = 1.08
+hitLowLightRecoil = 1.08
+hitCrouchImpact = 1.08
+hitCrouchRecoil = 1.08
+crouchGuardHit = 1.08
+cjab1 = 1.08
+
+[anims]
+powerUp = ["15_power0_pre*3", "15_power0*4", "powerup01*4", "16_power1*5", "17_power2_full*5"]
+
+[breathe]
+idle0 = ["idle0", {}]
+idle1 = ["idle0", { breathe = 1.4 }]
+idle2 = ["idle0", { breathe = 2.8, lean = 0.004 }]
+idle3 = ["idle0", { breathe = 4.0, lean = 0.007 }]
+
+[[split]]
+rules = [[262, 330, 0.05, 0.72]]
+white = true
+book = ["jab1", "str1", "guard", "lk1", "bar1", "win0"]
+sprites = ["hk1", "03_attack2", "ajab", "special0", "02_attack1", "05_projectile", "16_power1", "17_power2"]
+pale = 115
+protect = { 02_attack1 = [[262, 140, 290, 195]], hk1 = [[60, 0, 260, 250]], 03_attack2 = [[60, 0, 260, 250]] }
+
+[limb]
+jab1 = [181, 163, 306, 163]
+jab2 = [191, 159, 273, 159]
+str1 = [254, 167, 356, 185]
+lk1 = [156, 233, 309, 231]
+hk1 = [175, 195, 357, 118, 32]
+cjab1 = [209, 241, 292, 226]
+clk = [200, 330, 386, 378]
+sweep1 = [200, 330, 386, 378]
+ajab = [220, 119, 327, 60]
+akick = [215, 245, 389, 384]
+special0 = [220, 119, 327, 60]
+03_attack2 = [175, 195, 357, 118, 32]
+bar1 = [191, 122, 331, 118]
+bar2 = [209, 122, 327, 144]
+bar3 = [148, 200, 341, 200]
+02_attack1 = [170, 177, 270, 170]
+lowKick = [200, 330, 386, 378]
+airLowKick = [215, 245, 389, 384]
+
+# White steel and pale hair went with the effect here: what was inside their outline comes back.
+[refill]
+05_projectile = [[0, 0, 400, 400]]
+16_power1 = [[58, 140, 110, 190], [300, 148, 330, 170]]

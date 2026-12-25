@@ -1,0 +1,24 @@
+{
+ "haste": {
+  "meteor": 1,
+  "starburst": 1,
+  "stormSuper": 10,
+  "stormSuperUlt": 9,
+  "super": 14
+ },
+ "hitstun": {
+  "cjab": 15,
+  "clk": 15,
+  "hkick": 19,
+  "jab": 14,
+  "lunge": 24,
+  "strong": 19
+ },
+ "step": {
+  "ajab2": 4.5,
+  "hkick": 3.0,
+  "meteor": 3.0,
+  "strong": 6.0,
+  "sweep": 4.5
+ }
+}

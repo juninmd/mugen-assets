@@ -1,0 +1,69 @@
+# Kaito Arashi: recipe read by rework.py. Coordinates are pixels of the 400x400 drawing.
+airborne = ["04_special", "special0", "rise1", "rise2", "recover0", "kangarooKickImpact"]
+keep = ["win"]
+frozen = ["rise"]
+full = ["overhead0"]
+
+[swap]
+clk = "lowKick"
+sweep1 = "slide0"
+sweep0 = "crouch1"
+akick = "kangarooKickImpact"
+
+[graft]
+special0 = "04_special"
+lunge0 = "bar1"
+ult0 = "tk1"
+
+[anims]
+run = ["run0*3", "run01*2", "run1*3", "run2*3", "run23*2", "run3*3"]
+powerUp = ["powerup0*5", "powerup01*3", "powerup1*3", "powerup12*3", "powerup2*6"]
+
+[breathe]
+idle0 = ["idle0", {}]
+idle1 = ["idle0", { breathe = 1.4 }]
+idle2 = ["idle0", { breathe = 2.8, lean = 0.004 }]
+idle3 = ["idle0", { breathe = 4.0, lean = 0.007 }]
+
+[[split]]
+rules = ["cyan", "blue"]
+book = ["idle0", "jab1", "hk1", "guard", "walk0", "crouch"]
+sprites = ["lunge0", "ult0", "launch0", "overhead0", "dive0", "slide0"]
+pale = 115
+protect = { launch0 = [[0, 100, 250, 400]], overhead0 = [[0, 90, 250, 400]], dive0 = [[150, 0, 400, 400]], slide0 = [[0, 0, 290, 400], [290, 322, 400, 366]] }
+
+[[split]]
+rules = [[200, 290, 0.25, 0.55]]
+book = ["idle0", "jab1", "hk1", "guard", "walk0", "crouch"]
+sprites = ["tk1", "gale2"]
+pale = 115
+
+[[split]]
+rules = ["gold", "fire"]
+book = ["idle0", "jab1", "hk1", "04_special"]
+sprites = ["special0"]
+
+[limb]
+special0 = [223, 143, 271, 84]
+lunge0 = [192, 159, 317, 159]
+ult0 = [225, 209, 325, 195]
+kangarooKickImpact = [170, 205, 358, 214]
+jab1 = [226, 147, 333, 142]
+str1 = [230, 182, 305, 183]
+lk1 = [191, 240, 307, 280]
+hk1 = [170, 188, 320, 164]
+cjab1 = [211, 214, 324, 212]
+ajab = [193, 221, 299, 220]
+04_special = [223, 143, 271, 84]
+rise1 = [223, 143, 271, 84]
+tk1 = [225, 209, 325, 195]
+bar1 = [192, 159, 317, 159]
+bar2 = [217, 153, 292, 117]
+bar3 = [165, 185, 332, 157]
+03_attack2 = [170, 188, 320, 164]
+lowKick = [200, 345, 386, 374]
+slide0 = [190, 325, 370, 343]
+launch0 = [205, 122, 235, 56]
+overhead0 = [217, 130, 264, 90]
+dive0 = [218, 267, 340, 379]
+airLowKick = [215, 240, 364, 390]

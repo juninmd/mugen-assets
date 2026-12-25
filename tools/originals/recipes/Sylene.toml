@@ -1,0 +1,56 @@
+# Sylene Vashti: recipe read by rework.py. Coordinates are pixels of the 400x400 drawing.
+# Her robe, hair and ice share the same blues, so only what floats around her can be told apart from her.
+airborne = ["special4"]
+full = ["17_power2"]
+behind = ["16_power1", "17_power2"]
+float = ["02_attack1", "03_attack2", "05_projectile", "06_victory", "fl1", "special0", "special1", "special2", "special3", "special4", "special5", "special6", "special7", "16_power1"]
+alone = ["01_idle", "07_idle1", "08_idle2", "09_hit1", "10_hit2", "11_hit3", "15_power0"]
+
+[swap]
+# The white star of the blow covered the chest of these hit drawings, so a clean one leans back in their place.
+hitH3 = "hitB3"
+11_hit3 = "hitB3"
+dfReach0 = "14_lie"
+dfReach1 = "14_lie"
+
+[anims]
+powerUp = ["15_power0_pre*3", "15_power0*4", "powerup01*4", "16_power1*5", "17_power2_full*5"]
+
+[breathe]
+hitB3 = ["10_hit2", { lean = -0.09, squash = 0.96 }]
+idle0 = ["01_idle", {}]
+idle1 = ["01_idle", { breathe = 1.4 }]
+idle2 = ["01_idle", { breathe = 2.8, lean = 0.004 }]
+idle3 = ["01_idle", { breathe = 4.0, lean = 0.007 }]
+
+[scale]
+crouchGuardHit = 1.3
+
+[erase]
+11_hit3 = [[247, 40, 400, 212]]
+
+[cut]
+03_attack2 = [[0, 294, 170, 350], [212, 258, 400, 350], [332, 96, 400, 260], [300, 205, 400, 260], [205, 20, 330, 58]]
+
+[[tint]]
+sprites = ["sg_run_run0_fx", "sg_run_run1_fx", "sg_run_run2_fx", "sg_run_run3_fx", "special0", "special1", "special2", "special3", "special4", "special5", "special6", "special7", "win0", "win1", "05_projectile", "16_power1", "17_power2", "dfSit0", "dfSit1", "dfKneel1"]
+material = [270, 335, 0.18, 1.0, 0.1]
+grey = 0.95
+gain = [0.62, 0.9, 1.3]
+
+[limb]
+jab1 = [208, 163, 301, 164]
+str1 = [195, 165, 290, 178]
+lk1 = [190, 225, 353, 225]
+hk1 = [205, 235, 342, 150]
+cjab1 = [210, 221, 321, 224]
+clk = [185, 290, 317, 311]
+sweep1 = [190, 330, 345, 355]
+ajab = [222, 201, 317, 201]
+akick = [190, 262, 372, 236]
+special3 = [190, 222, 343, 218]
+special4 = [195, 216, 358, 202]
+gs0 = [209, 240, 260, 290]
+lowKick = [200, 335, 386, 381]
+airLowKick = [215, 240, 375, 385]
+03_attack2 = [215, 215, 335, 90]

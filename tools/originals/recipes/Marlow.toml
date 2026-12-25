@@ -1,0 +1,86 @@
+# Captain Marlow Reyes: recipe read by rework.py. Coordinates are pixels of the 400x400 drawing.
+airborne = ["04_special", "03_attack2", "hk2", "special3", "special4", "ws1", "str0"]
+full = ["17_power2"]
+behind = ["16_power1", "17_power2", "special2", "special3", "special4", "special6"]
+alone = ["16_power1", "09_hit1", "10_hit2", "11_hit3"]
+blades = ["jab1", "str1", "hk1", "hk2", "cjab1", "ajab", "02_attack1", "04_special", "special0", "special1", "special3", "special6", "03_attack2"]
+
+[anims]
+powerUp = ["15_power0_pre*3", "15_power0*4", "powerup01*4", "16_power1*5", "17_power2_full*5"]
+
+[star]
+11_hit3 = [[190, 40, 260, 200]]
+
+[erase]
+09_hit1 = [[165, 58, 215, 105]]
+10_hit2 = [[198, 45, 250, 115]]
+11_hit3 = [[205, 40, 290, 118], [190, 118, 290, 145], [205, 145, 270, 160], [222, 160, 260, 195]]
+
+[[split]]
+rules = [[160, 222, 0.12, 0.86]]
+book = ["jab1", "hk1", "walk0", "guard", "intro0"]
+sprites = ["04_special", "15_power0", "16_power1", "17_power2", "cjab1", "special1", "special2", "special3", "special4", "special5", "special6"]
+pale = 115
+protect = { 04_special = [[285, 0, 400, 110]] }
+
+[[split]]
+rules = [[160, 200, 0.1, 0.35]]
+sprites = ["str1", "02_attack1"]
+protect = { "*" = [[0, 0, 240, 400]] }
+
+[[split]]
+rules = [[195, 235, 0.12, 0.5]]
+white = true
+sprites = ["hk2", "03_attack2"]
+protect = { "*" = [[0, 0, 400, 232], [0, 0, 225, 400]] }
+
+[graft]
+16_power1 = "powerup01"
+04_special = "special4"
+str1 = "special1"
+02_attack1 = "special1"
+
+[swap]
+# The white star of the blow covered the chest of these hit drawings, so a clean one leans back in their place.
+hitH3 = "hitB3"
+11_hit3 = "hitB3"
+
+[breathe]
+hitB3 = ["10_hit2", { lean = -0.09, squash = 0.96 }]
+
+[limb]
+jab1 = [160, 160, 379, 213]
+str1 = [180, 190, 355, 265]
+lk1 = [200, 325, 385, 374]
+hk1 = [160, 160, 379, 213]
+hk2 = [210, 200, 350, 365]
+cjab1 = [180, 190, 355, 265]
+clk = [200, 325, 385, 374]
+sweep1 = [200, 325, 385, 374]
+ajab = [200, 190, 371, 187]
+akick = [225, 236, 380, 380]
+02_attack1 = [180, 190, 355, 265]
+special2 = [190, 200, 210, 20]
+04_special = [196, 170, 228, 14]
+special3 = [170, 144, 386, 73]
+special0 = [160, 160, 379, 213]
+03_attack2 = [210, 200, 350, 365]
+lowKick = [200, 325, 385, 374]
+airLowKick = [225, 236, 380, 380]
+special6 = [174, 190, 380, 204]
+special1 = [180, 190, 355, 265]
+
+# The second hit of the waterspout lost the rival; it now travels with them.
+[move.spout]
+moves = [{ at = 1, vel = [6.0, 0] }, { at = 4, vel = [3.6, -8.4] }]
+[move.ex_spout]
+moves = [{ at = 1, vel = [6.0, 0] }, { at = 4, vel = [3.8, -8.4] }]
+
+# White steel and pale hair went with the effect here: what was inside their outline comes back.
+[refill]
+03_attack2 = [[0, 0, 400, 400]]
+hk2 = [[0, 0, 400, 400]]
+special2 = [[200, 20, 235, 102]]
+special4 = [[212, 10, 242, 90]]
+special5 = [[0, 0, 400, 400]]
+special6 = [[270, 195, 380, 225]]

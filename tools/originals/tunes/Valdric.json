@@ -1,0 +1,29 @@
+{
+ "haste": {
+  "barrage": 3,
+  "barrageUlt": 4,
+  "lanceWall": 3,
+  "royalLance": 2,
+  "super": 9
+ },
+ "hitstun": {
+  "cjab": 15,
+  "clk": 15,
+  "hkick": 24,
+  "jab": 15,
+  "jab2": 13,
+  "launcher": 24,
+  "lkick": 15,
+  "lkick2": 13,
+  "string_b": 17,
+  "string_c": 24,
+  "strong": 19
+ },
+ "step": {
+  "bastion": 7.5,
+  "ex_sovereign": 3.0,
+  "hkick": 1.5,
+  "sovereign": 1.5,
+  "thronebreaker": 3.0
+ }
+}
