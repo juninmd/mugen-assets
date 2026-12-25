@@ -64,7 +64,7 @@ python -m http.server 8000 -d _site
 - `umf/<Nome>_UMF.zip` of a fighter that has a `tools/native/specs/<Nome>.toml` is generated: edit the spec and run `tools/native/build.py`, never the zip. `MUGEN2UMF` is the `mugen2umf` binary of ultimate-mugen (`cargo build --release -p mugen2umf`).
 - A native version never replaces the original: `chars/<Nome>.zip` stays untouched, and the pack carries the author's own texts in `author/` (without e-mail addresses), the credit in the JSON and the comparison with the original in `parity.md`.
 - Every new character in `chars/` needs a file in `specs/` (converted) or in `remakes/` (made from zero with its drawings), or `test_native_specs.py` fails.
-- Fighters in `remakes/` are never published in `umf/`: their artists ask for permission first. `remake.py` refuses to write inside the repository.
+- Fighters in `remakes/` use drawings whose artists ask for permission first. Their packs live in `umf/` only while this repository is private. Never pin them in the game's `fighters.lock.json`, never ship them in a public build, and keep the artist's name in the pack.
 - Do not commit `__pycache__/` (already in `.gitignore`).
 - The zips add up to more than 2 GB. Use the light clone above unless the task needs them.
 - The gallery (`site/index.html`) is one file with no build step or dependency; keep it that way.

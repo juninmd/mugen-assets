@@ -1,8 +1,9 @@
 """Rebuilds a fighter from its pictures alone: movement, timing, boxes, moves and sounds are all ours.
 
-Usage: python tools/native/remake.py --out <folder> [Name ...]   (no name rebuilds every file of remakes/)
-Needs MUGEN2UMF like build.py. Pictures come from chars/<Name>.zip on this machine; the result goes to the folder you name and never to umf/,
-because the authors of these pictures ask for permission before anyone hosts them.
+Usage: python tools/native/remake.py [Name ...]          (no name rebuilds every file of remakes/ into umf/<Name>_UMF.zip)
+       python tools/native/remake.py --out <folder> ...  (unpacked, to try a change)
+Needs MUGEN2UMF like build.py. The authors of these pictures ask for permission before anyone hosts them: the packs live here
+only while this repository is private, for the owner's own use, and must never go into the public game.
 """
 import argparse
 import copy
@@ -16,7 +17,7 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.dirname(HERE)]
-from build import ROOT, author, convert  # noqa: E402
+from build import ROOT, author, author_notes, convert, pack  # noqa: E402
 from bundle import FORM_ATTACK, FORM_DEFENSE, LEXICON, profile, read_toml, speech, three  # noqa: E402
 from effects import Effects  # noqa: E402
 from kit import BANK, KICK, STRIKE, SWING, slug  # noqa: E402
@@ -362,13 +363,15 @@ def fighter(name, spec, story, poses, bond_lines):
 
 NOTE = """{title} UMF
 
+Drawings by {credit}, from the M.U.G.E.N character in chars/{name}.zip. All credit for the art is theirs; their own texts are in author/.
+
 A native umf/2 fighter made from zero for ultimate-mugen: movement, timing, hit boxes, moves, effects, sounds, story and lines are ours.
-Only the drawings come from the M.U.G.E.N character by {credit}. No code, command, sound or number of that character is used.
+No code, command, sound or number of the original character is used.
 
-The author asks for permission before anyone hosts or reuses the drawings, so this pack is for the machine that built it.
-Do not publish it before the author agrees.
+The author asks for permission before anyone hosts or reuses the drawings. This pack is for personal use inside a private repository:
+do not publish it, and do not put it in the public game, before the author agrees.
 
-Rebuild: python tools/native/remake.py --out <folder> {name}
+Rebuild: python tools/native/remake.py {name}
 """
 
 
@@ -394,21 +397,26 @@ def build(name, out, plain=None):
         json.dump(made, fh, ensure_ascii=False, separators=(",", ":"))
     with open(os.path.join(out, "README.txt"), "w", encoding="utf-8") as fh:
         fh.write(NOTE.format(title=spec["name"], credit=spec["credit"], name=name))
+    author_notes(name, out)
     return out
+
+
+def make(name, target=None):
+    if target:
+        return build(name, os.path.join(target, f"{name}_UMF"))
+    with tempfile.TemporaryDirectory() as tmp:
+        return pack(name, build(name, os.path.join(tmp, "out")))
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("names", nargs="*")
-    ap.add_argument("--out", required=True)
+    ap.add_argument("--out", help="folder for unpacked fighters; without it the zips in umf/ are rebuilt")
     args = ap.parse_args()
-    target = os.path.abspath(args.out)
-    if os.path.commonpath([target, ROOT]) == ROOT:
-        ap.error("--out must be outside this repository: the authors have not agreed to their drawings being hosted")
     names = args.names or sorted(f[:-5] for f in os.listdir(REMAKES) if f.endswith(".toml"))
     failed = 0
     with ThreadPoolExecutor(os.cpu_count()) as pool:
-        for name, job in [(n, pool.submit(build, n, os.path.join(target, f"{n}_UMF"))) for n in names]:
+        for name, job in [(n, pool.submit(make, n, args.out and os.path.abspath(args.out))) for n in names]:
             try:
                 print("ok", job.result())
             except Exception as e:  # report and continue with the next fighter
