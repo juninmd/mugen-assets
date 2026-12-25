@@ -1,0 +1,62 @@
+[[bond]]
+a = "Goku_SSJ4"
+b = "Goku_SSJ4_Vision"
+kind = "rival"
+a_opens = ["Same fur, same tail. So which of us eats more?", "Mesmo pelo, mesmo rabo. Então qual de nós come mais?", "Mismo pelo, misma cola. ¿Y cuál de los dos come más?"]
+b_answers = ["Me. I'm eating for two, and one is a giant ape.", "Eu. Como por dois, e um deles é um macaco gigante.", "Yo. Como por dos, y uno es un simio gigante."]
+b_opens = ["You put your ape to sleep. Mine says that's rude.", "Você botou o seu macaco para dormir. O meu achou feio.", "Tú dormiste a tu simio. El mío dice que es de mala educación."]
+a_answers = ["He snored through three planets. We're both happier.", "Ele roncou por três planetas. Estamos os dois mais felizes.", "Roncó durante tres planetas. Los dos estamos mejor."]
+
+[[bond]]
+a = "Goku_SSJ4"
+b = "Vegeta_Majin"
+kind = "rival"
+a_opens = ["Lose the M, Vegeta. You were scarier without it.", "Tira esse M, Vegeta. Você dava mais medo sem ele.", "Quítate esa M, Vegeta. Sin ella dabas más miedo."]
+b_answers = ["And you grew fur. Neither of us gets to judge, clown.", "E você criou pelo. Nenhum de nós pode julgar, palhaço.", "Y a ti te salió pelo. Ninguno puede juzgar, payaso."]
+b_opens = ["The great ape is MY heritage too. How did you tame it?", "O grande macaco é MINHA herança também. Como o domou?", "El gran simio también es MI herencia. ¿Cómo lo domaste?"]
+a_answers = ["I asked nicely. You should try it once!", "Pedi com educação. Você devia tentar uma vez!", "Se lo pedí con educación. ¡Pruébalo una vez!"]
+
+[[bond]]
+a = "Goku_SSJ4"
+b = "Gohan_Ultimate"
+kind = "family"
+a_opens = ["You still study at night? Good. Now punch me.", "Ainda estuda de noite? Que bom. Agora me dá um soco.", "¿Aún estudias de noche? Bien. Ahora pégame."]
+b_answers = ["Dad, you were shorter than my daughter last week.", "Pai, semana passada você era menor que a minha filha.", "Papá, la semana pasada eras más bajo que mi hija."]
+b_opens = ["Mom says the fur stays outside the house.", "A mãe disse que esse pelo todo não entra em casa.", "Mamá dice que todo ese pelo no entra en casa."]
+a_answers = ["Then help me win. Winners get to use the door!", "Então me ajuda a vencer. Quem vence entra pela porta!", "Entonces ayúdame a ganar. ¡El que gana usa la puerta!"]
+
+[[bond]]
+a = "Goku_SSJ4"
+b = "Freezer_4_Form"
+kind = "enemy"
+a_opens = ["You feared a legend. There was a page after it.", "Você tinha medo de uma lenda. Faltou ler a outra página.", "Temías una leyenda. Había otra página después."]
+b_answers = ["A bigger monkey. How very imaginative of your people.", "Um macaco maior. Que imaginação a do seu povo.", "Un mono más grande. Qué imaginación la de tu pueblo."]
+b_opens = ["I burned a planet to be rid of that smell. Wet ape.", "Queimei um planeta para me livrar desse cheiro. Macaco.", "Quemé un planeta para librarme de ese olor. A simio."]
+a_answers = ["And it followed you home. Funny how that works.", "E o cheiro foi atrás de você. Engraçado, né?", "Y el olor te siguió a casa. Qué gracioso, ¿no?"]
+
+[[bond]]
+a = "Goku_SSJ4_Vision"
+b = "Krilin"
+kind = "friend"
+a_opens = ["Krillin! Which one of me did you see first?", "Kuririn! Qual de mim você viu primeiro?", "¡Krilin! ¿Cuál de mí viste primero?"]
+b_answers = ["The one behind me. It's always the one behind me.", "O que está atrás de mim. É sempre o de trás.", "El de atrás. Siempre es el que está atrás."]
+b_opens = ["Turtle school, lesson one: that's MY afterimage trick!", "Escola da Tartaruga, aula um: esse truque é MEU!", "Escuela Tortuga, lección uno: ¡ese truco es MÍO!"]
+a_answers = ["You did it first. I just never stopped doing it.", "Você fez primeiro. Eu só nunca mais parei de fazer.", "Tú lo hiciste primero. Yo solo no paré nunca."]
+
+[[bond]]
+a = "Goku_SSJ4_Vision"
+b = "Piccolo"
+kind = "teammate"
+a_opens = ["You blew up a moon once. My other half remembers.", "Você já explodiu uma lua. A minha outra metade lembra.", "Una vez volaste una luna. Mi otra mitad se acuerda."]
+b_answers = ["Tell him I have aim enough for another one.", "Diga a ele que ainda tenho mira para mais uma.", "Dile que aún tengo puntería para otra."]
+b_opens = ["Two minds in one body. I know that headache.", "Duas mentes num corpo só. Conheço essa dor de cabeça.", "Dos mentes en un cuerpo. Conozco ese dolor de cabeza."]
+a_answers = ["Does yours also argue about dinner?", "O seu também briga por causa do jantar?", "¿El tuyo también discute por la cena?"]
+
+[[bond]]
+a = "Goku_SSJ4_Vision"
+b = "Goku_Base"
+kind = "mentor"
+a_opens = ["Look at you, no gold, no fur. You'll love what's next.", "Olha só, sem dourado e sem pelo. Você vai adorar o resto.", "Mírate, sin dorado y sin pelo. Te va a encantar lo que viene."]
+b_answers = ["Whoa! I get the tail back? Tell me everything!", "Uau! Eu recupero o rabo? Me conta tudo!", "¡Vaya! ¿Recupero la cola? ¡Cuéntamelo todo!"]
+b_opens = ["Can you teach me the one where there's five of you?", "Me ensina aquele em que aparecem cinco de você?", "¿Me enseñas ese en el que salen cinco de ti?"]
+a_answers = ["Sure. Step one: be hungry in five places at once.", "Claro. Passo um: sinta fome em cinco lugares ao mesmo tempo.", "Claro. Paso uno: ten hambre en cinco sitios a la vez."]

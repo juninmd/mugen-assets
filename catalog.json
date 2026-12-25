@@ -2352,8 +2352,8 @@
    "data": "9/9",
    "moves": "20/20"
   },
-  "bytes": 14147296,
-  "sha256": "7dd00e98fe6c5e5afe813929d9ccb362fbe22ec0360d46e90987fefb4b89f3f2",
+  "bytes": 14147476,
+  "sha256": "bba3751b3712c342cc06e2db3f9cc4642b91c319e513608f7350a6c698ab5028",
   "zip": "umf/Freezer_4_Form_UMF.zip",
   "preview": "previews/umf/Freezer_4_Form_UMF.png"
  },
@@ -2428,8 +2428,8 @@
    "data": "9/9",
    "moves": "17/17"
   },
-  "bytes": 11886509,
-  "sha256": "1e7a4a637da3764831706ecc5ae94601e98f7193617f76b9dd50d45e6ebb089a",
+  "bytes": 11886679,
+  "sha256": "69e11632ceb31823370830bd6396b8a748b77afa0bbdc0c6038265969414bb65",
   "zip": "umf/Gohan_Ultimate_UMF.zip",
   "preview": "previews/umf/Gohan_Ultimate_UMF.png"
  },
@@ -2444,8 +2444,8 @@
    "data": "9/9",
    "moves": "17/17"
   },
-  "bytes": 9856287,
-  "sha256": "f21989ff9bc1e11755b264e61f0b4d049a078cecdf051b1f6000115db9ffd3d4",
+  "bytes": 9856472,
+  "sha256": "1b63322216265c3128e84d70a48a75b5320aa4875f12e69d9c4e65e3dba6ff26",
   "zip": "umf/Goku_Base_UMF.zip",
   "preview": "previews/umf/Goku_Base_UMF.png"
  },
@@ -2508,8 +2508,8 @@
    "data": "9/9",
    "moves": "20/20"
   },
-  "bytes": 19924951,
-  "sha256": "f3b29684658207bd95733ddc718e9d17d48b500141b93b98cecc88e3aee636da",
+  "bytes": 19928055,
+  "sha256": "6f91a1c055059452bf1d6cf17c88dfb95ef2e2f7204fc526fe002c4f0e576bb3",
   "zip": "umf/Goku_SSJ4_UMF.zip",
   "preview": "previews/umf/Goku_SSJ4_UMF.png"
  },
@@ -2524,8 +2524,8 @@
    "data": "9/9",
    "moves": "61/61"
   },
-  "bytes": 720947,
-  "sha256": "cd882eec5a529f2cd16dc6b1e428738ef4a443cfd74f09ed11195f827de10b0b",
+  "bytes": 723789,
+  "sha256": "b1618fe60c746ce3b140c3ca404e8f318c1b5c9dffc4a386e3855a5f8fcc95bb",
   "zip": "umf/Goku_SSJ4_Vision_UMF.zip",
   "preview": "previews/umf/Goku_SSJ4_Vision_UMF.png"
  },
@@ -2760,8 +2760,8 @@
    "data": "9/9",
    "moves": "18/18"
   },
-  "bytes": 10800995,
-  "sha256": "cd176de2d1619eb1579b9fe000c04eb83a16d2f71567cdcb235176ed983ef2ea",
+  "bytes": 10801177,
+  "sha256": "53d35ddc0af981237a02cbc8aea4ea8950d58c3879a2c78d32253683bab5923a",
   "zip": "umf/Krilin_UMF.zip",
   "preview": "previews/umf/Krilin_UMF.png"
  },
@@ -3112,8 +3112,8 @@
    "data": "9/9",
    "moves": "18/18"
   },
-  "bytes": 9376698,
-  "sha256": "2df85f933241871d45fe3101d184f0231b9d8e87a562d18fa678301a5f8342dc",
+  "bytes": 9376886,
+  "sha256": "54ae60ac73b684558bc681f7d81689d85f0bbb874fc62a04334c9ca1900feb32",
   "zip": "umf/Piccolo_UMF.zip",
   "preview": "previews/umf/Piccolo_UMF.png"
  },
@@ -3416,8 +3416,8 @@
    "data": "9/9",
    "moves": "17/17"
   },
-  "bytes": 11261832,
-  "sha256": "fbea625bb2c607a28a18df67994cf2cf26a805ec0c23fbe6452b3c7a60c9cc81",
+  "bytes": 11262037,
+  "sha256": "70c9406dc4c12f968b14e3c9f206c44d3dddcf321cb2434d2b7b4fec33bcc07e",
   "zip": "umf/Vegeta_Majin_UMF.zip",
   "preview": "previews/umf/Vegeta_Majin_UMF.png"
  },

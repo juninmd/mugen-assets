@@ -45,6 +45,7 @@
   "form": "Poder Total",
   "format": "umf/2",
   "id": "goku_ssj4_umf",
+  "intro": "I waited years for someone tall enough to hit me here.",
   "moves": [],
   "mugen": {
     "added": {
@@ -14906,6 +14907,129 @@
     }
   },
   "name": "Goku SSJ4",
+  "profile": {
+    "affiliation": {
+      "en": "Z Fighters",
+      "es": "Guerreros Z",
+      "pt": "Guerreiros Z"
+    },
+    "alignment": "hero",
+    "bio": {
+      "en": "Turned back into a boy by a careless wish, he crossed the galaxy, got his tail back and faced the golden ape inside him. He came out taller, calmer and covered in red fur.",
+      "es": "Un deseo descuidado lo volvió niño, cruzó la galaxia, recuperó la cola y encaró al simio dorado que llevaba dentro. Salió más alto, más sereno y cubierto de pelo rojo.",
+      "pt": "Virou criança de novo por um desejo descuidado, cruzou a galáxia, recuperou o rabo e encarou o macaco dourado dentro de si. Saiu de lá mais alto, mais calmo e de pelo vermelho."
+    },
+    "country": "saiyan",
+    "element": "fire",
+    "fightingStyle": {
+      "en": "Ki and martial arts",
+      "es": "Ki y artes marciales",
+      "pt": "Ki e artes marciais"
+    },
+    "motive": {
+      "en": "The rift smells like the ocean on a full moon. He wants to know who is howling on the other side, and if they fight well.",
+      "es": "La grieta huele a mar en noche de luna llena. Quiere saber quién aúlla al otro lado, y si pelea bien.",
+      "pt": "A fenda tem cheiro de mar em noite de lua cheia. Ele quer saber quem uiva do outro lado, e se luta bem."
+    },
+    "nationality": {
+      "en": "Saiyan",
+      "es": "Saiyajin",
+      "pt": "Saiyajin"
+    },
+    "origin": {
+      "en": "Planet Vegeta",
+      "es": "Planeta Vegeta",
+      "pt": "Planeta Vegeta"
+    },
+    "tags": [
+      "power",
+      "ki",
+      "beam"
+    ],
+    "title": {
+      "en": "The Ape Who Kept His Mind",
+      "es": "El Simio Que No Perdió la Cabeza",
+      "pt": "O Macaco Que Não Perdeu a Cabeça"
+    },
+    "weakness": "ice"
+  },
+  "rivals": {
+    "freezer_4_form_umf": {
+      "intro": "You feared a legend. There was a page after it.",
+      "kind": "enemy",
+      "taunt": "And it followed you home. Funny how that works.",
+      "translations": {
+        "es": {
+          "intro": "Temías una leyenda. Había otra página después.",
+          "taunt": "Y el olor te siguió a casa. Qué gracioso, ¿no?"
+        },
+        "pt": {
+          "intro": "Você tinha medo de uma lenda. Faltou ler a outra página.",
+          "taunt": "E o cheiro foi atrás de você. Engraçado, né?"
+        }
+      }
+    },
+    "gohan_ultimate_umf": {
+      "intro": "You still study at night? Good. Now punch me.",
+      "kind": "family",
+      "taunt": "Then help me win. Winners get to use the door!",
+      "translations": {
+        "es": {
+          "intro": "¿Aún estudias de noche? Bien. Ahora pégame.",
+          "taunt": "Entonces ayúdame a ganar. ¡El que gana usa la puerta!"
+        },
+        "pt": {
+          "intro": "Ainda estuda de noite? Que bom. Agora me dá um soco.",
+          "taunt": "Então me ajuda a vencer. Quem vence entra pela porta!"
+        }
+      }
+    },
+    "goku_ss3_umf": {
+      "intro": "You still burn everything at once. I learned to simmer.",
+      "kind": "rival",
+      "taunt": "I trained that out of it. Go on, grab it. See what happens.",
+      "translations": {
+        "es": {
+          "intro": "Tú aún lo quemas todo de golpe. Yo aprendí el fuego lento.",
+          "taunt": "La entrené hasta que no. Anda, agárrala. A ver qué pasa."
+        },
+        "pt": {
+          "intro": "Você ainda queima tudo de uma vez. Eu aprendi o fogo baixo.",
+          "taunt": "Treinei até passar. Vai, puxa. Vamos ver o que acontece."
+        }
+      }
+    },
+    "goku_ssj4_vision_umf": {
+      "intro": "Same fur, same tail. So which of us eats more?",
+      "kind": "rival",
+      "taunt": "He snored through three planets. We're both happier.",
+      "translations": {
+        "es": {
+          "intro": "Mismo pelo, misma cola. ¿Y cuál de los dos come más?",
+          "taunt": "Roncó durante tres planetas. Los dos estamos mejor."
+        },
+        "pt": {
+          "intro": "Mesmo pelo, mesmo rabo. Então qual de nós come mais?",
+          "taunt": "Ele roncou por três planetas. Estamos os dois mais felizes."
+        }
+      }
+    },
+    "vegeta_majin_umf": {
+      "intro": "Lose the M, Vegeta. You were scarier without it.",
+      "kind": "rival",
+      "taunt": "I asked nicely. You should try it once!",
+      "translations": {
+        "es": {
+          "intro": "Quítate esa M, Vegeta. Sin ella dabas más miedo.",
+          "taunt": "Se lo pedí con educación. ¡Pruébalo una vez!"
+        },
+        "pt": {
+          "intro": "Tira esse M, Vegeta. Você dava mais medo sem ele.",
+          "taunt": "Pedi com educação. Você devia tentar uma vez!"
+        }
+      }
+    }
+  },
   "scripts": {
     "cns": [
       "[Statedef 3050]\ntype    = S\nmovetype= A\nphysics = N\njuggle  = 2\nvelset = 10,0\nctrl = 0\nanim = 3050\nsprpriority = 3\n\n[State 3050, AssertSpecial]\ntype = AssertSpecial\ntrigger1 = 1\nflag = Unguardable\n\n[State 3050, AimX]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfv = 0\nvalue = (NearestFoe,Pos X - Pos X) * Facing\n\n[State 3050, AimY]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfv = 1\nvalue = NearestFoe,ScreenPos Y - 30 - ScreenPos Y\n\n[State 3050, Distance]\ntype = VarSet\ntrigger1 = 1\nfv = 3\nvalue = sqrt(Fvar(0)*Fvar(0) + Fvar(1)*Fvar(1)) + 0.01\n\n[State 3050, Speed]\ntype = VarSet\ntrigger1 = 1\nfv = 2\nvalue = ifelse(MoveContact && Fvar(3) < 90, 2 + Fvar(3) / 10.0, 10 + ifelse(Fvar(3) / 18.0 < Time * Time * 0.1, Fvar(3) / 18.0, Time * Time * 0.1))\n\n[State 3050, Seek]\ntype = VelSet\ntrigger1 = Time >= 1 && NearestFoe,Alive\nx = Vel X * 0.75 + 0.25 * Fvar(2) * Fvar(0) / Fvar(3)\ny = Vel Y * 0.75 + 0.25 * Fvar(2) * Fvar(1) / Fvar(3)\n\n[State 3050, TurnAround]\ntype = Turn\ntrigger1 = Vel X < -2\n\n[State 3050, KeepHeading]\ntype = VelSet\ntrigger1 = Vel X < -2\nx = -Vel X\n\n[State 3050, Pitch]\ntype = AngleDraw\ntrigger1 = 1\nvalue = atan(Vel Y / (abs(Vel X) + 0.01)) * 180 / pi\n\n[State 3050, AttackMulSet]\ntype = AttackMulSet\ntrigger1 = 1\nvalue = 1+root,fvar(2)+root,fvar(3)\n\n[State 3050, Trans]\ntype = Trans\ntrigger1 = 1\ntrans = add\n\n[State 3050, AssertSpecial]\ntype = AssertSpecial\ntrigger1 = 1\nflag = Noshadow\n\n[State 3050, PlaySnd]\ntype = PlaySnd\ntrigger1 = time = 0\nvalue = S0,40\nvolume = 999\n\n[State 200, 1]\ntype = HitDef\ntriggerall = hitcount < 100\ntrigger1 = 1\nattr = A, HA\nanimtype  = heavy\ndamage    = 5,2\nHitflag = MAFDE\nguardflag = MA\npausetime = 0,0\nsparkno = -1\nguard.sparkno = -1\nsparkxy = -15,0\nhitsound   = S5,ifelse(hitcount > 98,26,2666)\nguardsound = Sifelse(hitcount > 98,5,4),ifelse(hitcount > 98,26,1)\nground.type = High\nground.slidetime = 12\nground.hittime  = 15\nground.velocity = ifelse(hitcount > 98,-2,-1),ifelse(hitcount > 98,-15,0)\nair.velocity = ifelse(hitcount > 98,-2,-1),ifelse(hitcount > 98,-15,0)\nFall = ifelse(hitcount > 98,1,0)\nFall.recover = 0\ngetpower = 0,0\nsprpriority = 3\nPalFX.time = ifelse(hitcount > 98,30,0)\nPalFX.add = -200,-200,-200\nPalFX.mul = 256,256,256\nPalFX.sinadd = 50,50,50,50\nPalFX.invertall = 0\nPalFX.color = 256\n\n[State 0, EnvShake]\ntype = EnvShake\ntrigger1 = timemod = 5,0\ntime = 5\nampl = -14\n\n[State 0, Explosion]\ntype = Explod\ntriggerall = hitcount = 100\ntriggerall = numhelper(9022) = 0\ntrigger1 = movecontact = 1\nanim = 9022\nID = 9022\npos = 0,0\npostype = left\nfacing = 1\nvfacing = 1\nbindtime = -1\nremovetime = -2\nscale = 999,999\nsprpriority = 9\nontop = 1\nownpal = 1\nremoveongethit = 0\nignorehitpause = 1\nsupermove = 99999\npausemove = 99999\nsupermovetime = 99999\npausemovetime = 99999\n\n[State 0, Explosion]\ntype = Explod\ntriggerall = hitcount = 100\ntriggerall = numexplod(406) = 0\ntrigger1 = movecontact = 1\nanim = 410\nID = 406\npos = 0,-30\npostype = p2\nfacing = -1\nvfacing = 1\nbindtime = 1\nremovetime = -2\nscale = 3*Helper(999999),Fvar(16),3*Helper(999999),Fvar(16)\nsprpriority = 5\nontop = 1\nownpal = 1\n\n[State 0, Camara Lenta]\ntype = Helper\ntriggerall = hitcount = 100\nTriggerall = numhelper(590) = 0 && numenemy = 1\ntrigger1 = movehit = 1\nhelpertype = normal\nname = \"Camara Lenta\"\nID = 590\nstateno = 590\npos = 999,999\npostype = p1\nfacing = 1\nkeyctrl = 0\nownpal = 0\n\n[State 0, Luz]\ntype = Helper\ntriggerall = numhelper(595) = 0\ntrigger1 = hitcount = 100\nhelpertype = normal\nname = \"Luz\"\nID = 595\nstateno = 595\npos = 0,-30\npostype = p2\nfacing = -1\nkeyctrl = 0\nownpal = 1\nsize.xscale = 1*Helper(999999),Fvar(16)\nsize.yscale = 1*Helper(999999),Fvar(16)\nsupermovetime = 999\n\n[State 200, End]\ntype = Destroyself\ntrigger1 = root,stateno != 3000\ntrigger2 = hitcount = 100\ntrigger3 = Time > 300\n;-------------------------------------------------------------------------------\n",
@@ -15028,6 +15152,63 @@
     "override": true
   },
   "series": "Dragon Ball",
+  "speech": {
+    "intro": [
+      {
+        "en": "I waited years for someone tall enough to hit me here.",
+        "es": "Esperé años a alguien con altura para pegarme aquí.",
+        "pt": "Esperei anos por alguém com altura para me acertar aqui."
+      },
+      {
+        "en": "No rush. The moon is up all night.",
+        "es": "Sin prisa. La luna está ahí toda la noche.",
+        "pt": "Sem pressa. A lua fica no céu a noite toda."
+      }
+    ],
+    "lowLife": [
+      {
+        "en": "Heh. There it is. My heart hasn't jumped like this in years.",
+        "es": "Je. Ahí está. Hacía años que el corazón no me saltaba así.",
+        "pt": "Heh. Agora sim. Fazia anos que o coração não pulava assim."
+      }
+    ],
+    "taunt": [
+      {
+        "en": "Even the tail is bored. Look at it.",
+        "es": "Hasta la cola se aburre. Mírala.",
+        "pt": "Até o rabo está entediado. Olha só."
+      },
+      {
+        "en": "That was a good one. Now do it like you mean it.",
+        "es": "Esa estuvo bien. Ahora hazlo en serio.",
+        "pt": "Essa foi boa. Agora faz de novo, mas pra valer."
+      }
+    ],
+    "transform": [
+      {
+        "en": "Seven friends lent me a hand. I'll give it back later.",
+        "es": "Siete amigos me echaron una mano. Luego se la devuelvo.",
+        "pt": "Sete amigos me deram uma força. Depois eu devolvo."
+      },
+      {
+        "en": "Red was the warning. This is what comes after it.",
+        "es": "El rojo era el aviso. Esto es lo que viene después.",
+        "pt": "O vermelho era o aviso. Isto é o que vem depois."
+      }
+    ],
+    "win": [
+      {
+        "en": "You can still get stronger. So can I. Same time tomorrow?",
+        "es": "Aún puedes hacerte más fuerte. Yo también. ¿Mañana igual?",
+        "pt": "Ainda dá pra você ficar mais forte. Eu também. Amanhã de novo?"
+      },
+      {
+        "en": "Being a grown-up again has its perks. Reach, mostly.",
+        "es": "Ser adulto otra vez tiene ventajas. Sobre todo el alcance.",
+        "pt": "Ser adulto de novo tem vantagens. O alcance, principalmente."
+      }
+    ]
+  },
   "stats": {
     "attack": 100.0,
     "defense": 100.0,
@@ -15053,5 +15234,6 @@
       10.0
     ]
   },
-  "winQuote": "Ainda dá pra ficar mais forte."
+  "taunt": "Even the tail is bored. Look at it.",
+  "winQuote": "You can still get stronger. So can I. Same time tomorrow?"
 }
