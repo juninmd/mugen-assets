@@ -685,8 +685,8 @@
   "author": "Ultimate MUGEN",
   "title": "Alvor",
   "parity": null,
-  "bytes": 642231,
-  "sha256": "9d21163c188b5d51d781cfc122966db38ca1bbcc2b8a490eb532d820104cf08c",
+  "bytes": 642293,
+  "sha256": "d913a4108923d638bd1faa4df9fe4cbec06c365ca896163459c798a5851cb93b",
   "zip": "umf/Alvor_UMF.zip",
   "preview": "previews/umf/Alvor_UMF.png"
  },
@@ -1073,8 +1073,8 @@
   "author": "Ultimate MUGEN",
   "title": "Caburé",
   "parity": null,
-  "bytes": 921571,
-  "sha256": "711d62b25996aa21b0a0a093e40470d3843aadddc47f99745f0bec3f0e768f6e",
+  "bytes": 921633,
+  "sha256": "1245804a2e0ab7e0ce3fb352c9e3a0d67cbd28f2225aa24fb76702c8f4ab78d7",
   "zip": "umf/Cabure_UMF.zip",
   "preview": "previews/umf/Cabure_UMF.png"
  },
@@ -2497,8 +2497,8 @@
   "author": "Ultimate MUGEN",
   "title": "Véspera",
   "parity": null,
-  "bytes": 638723,
-  "sha256": "f7ed57c98cf245e818fcd31a4fd8a3a1245571c297071a394cc47a7298ec2ff0",
+  "bytes": 638784,
+  "sha256": "ab641a4c54baa13636295da8363d1b8ec691ecc8efae8f3aba298baa680f0b48",
   "zip": "umf/Vespera_UMF.zip",
   "preview": "previews/umf/Vespera_UMF.png"
  },
