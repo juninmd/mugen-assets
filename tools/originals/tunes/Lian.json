@@ -1,0 +1,21 @@
+{
+ "haste": {
+  "stormUlt": 6
+ },
+ "hitstun": {
+  "cjab": 15,
+  "clk": 15,
+  "hkick": 24,
+  "lunge": 24,
+  "strong": 19
+ },
+ "step": {
+  "dive": 6.0,
+  "flow": 6.0,
+  "hkick": 1.5,
+  "lotus": 6.0,
+  "petals": 3.0,
+  "phoenix": 4.5,
+  "strong": 4.5
+ }
+}

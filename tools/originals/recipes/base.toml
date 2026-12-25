@@ -1,0 +1,38 @@
+# What every original fighter shares. A fighter's own recipe wins; entries whose drawings do not exist are skipped.
+[swap]
+idle0 = "01_idle"
+hitH1 = "09_hit1"
+hitH2 = "10_hit2"
+hitH3 = "11_hit3"
+fall1 = "12_fall1"
+fall2 = "13_fall2"
+trip = "12_fall1"
+bounce = "13_fall2"
+lie = "14_lie"
+dead = "14_lie"
+powerup0 = "15_power0"
+powerup1 = "16_power1"
+powerup2 = "17_power2"
+powerup12 = "16_power1"
+
+[anims]
+idle = ["idle0*8", "idle1*7", "idle2*8", "idle3*9", "idle2*7", "idle1*7"]
+crouch = ["crouch*16", "crouchB*16"]
+jumpStart = ["landS*2", "land*2"]
+land = ["landS*2", "land*2", "idle0*1"]
+hop = ["hopS*2", "hop*4", "hop*-1"]
+run = ["run0*4", "run1*4", "run2*4", "run3*4"]
+turn = ["turnS*3", "turn*3"]
+win = ["win0*12", "win1*14"]
+hitCrouch = ["hitCrouchImpact*3", "hitCrouchRecoil*8", "crouch*3"]
+powerUp = ["15_power0_pre*3", "15_power0*4", "powerup01*4", "16_power1*5", "17_power2*5"]
+
+[breathe]
+idle0 = ["01_idle", {}]
+idle1 = ["01_idle", { breathe = 1.4 }]
+idle2 = ["01_idle", { breathe = 2.8, lean = 0.004 }]
+idle3 = ["01_idle", { breathe = 4.0, lean = 0.007 }]
+crouchB = ["crouch", { breathe = 2.6 }]
+landS = ["land", { squash = 0.93, lean = 0.012 }]
+hopS = ["hop", { squash = 0.94, lean = -0.02 }]
+turnS = ["turn", { squash = 0.97 }]

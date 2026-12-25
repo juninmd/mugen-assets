@@ -1,0 +1,45 @@
+# Bruno "Bulldozer" Volk: recipe read by rework.py. Coordinates are pixels of the 400x400 drawing.
+airborne = ["special1", "special4", "av1", "av2", "sl1", "sl2"]
+full = ["17_power2"]
+behind = ["16_power1", "17_power2"]
+
+[swap]
+av3 = "av2"
+dfReach0 = "dfLie"
+dfReach1 = "dfLie"
+
+[anims]
+powerUp = ["15_power0_pre*3", "15_power0*4", "powerup01*4", "16_power1*5", "17_power2_full*5"]
+
+[[split]]
+rules = ["fire"]
+book = ["01_idle", "jab1", "str1", "guard", "walk0", "crouch", "hk1"]
+sprites = ["02_attack1", "03_attack2", "04_special", "15_power0", "16_power1"]
+pale = 115
+
+[[split]]
+rules = ["fire", [0, 12, 0.8, 0.7]]
+book = ["01_idle", "jab1", "str1", "guard", "walk0", "crouch", "hk1"]
+sprites = ["17_power2"]
+pale = 115
+
+[erase]
+16_power1 = [[268, 202, 330, 310], [248, 184, 268, 202]]
+
+[limb]
+jab1 = [214, 156, 333, 150]
+str1 = [212, 156, 344, 154]
+lk1 = [192, 231, 329, 246]
+hk1 = [218, 181, 330, 111]
+cjab1 = [210, 223, 330, 249]
+clk = [191, 319, 337, 321]
+sweep1 = [187, 352, 342, 341, 30]
+ajab = [206, 185, 315, 191]
+akick = [184, 285, 333, 252]
+special1 = [228, 139, 337, 118]
+sl2 = [211, 140, 310, 71]
+sl1 = [227, 138, 332, 116]
+03_attack2 = [201, 130, 330, 120]
+04_special = [217, 130, 238, 61]
+lowKick = [207, 325, 389, 372]
+airLowKick = [215, 240, 364, 390]

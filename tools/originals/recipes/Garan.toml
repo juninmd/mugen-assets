@@ -1,0 +1,68 @@
+# Garan the Ashen Oni: recipe read by rework.py. Coordinates are pixels of the 400x400 drawing.
+airborne = ["bd1", "bd2", "da2", "special2", "special6"]
+behind = ["02_attack1", "04_special", "06_victory", "bd2", "da0", "ig0", "ig1", "special1", "special2", "special3", "special4", "special5", "special6"]
+
+[breathe]
+idle0 = ["jab0", {}]
+idle1 = ["jab0", { breathe = 1.4 }]
+idle2 = ["jab0", { breathe = 2.8, lean = 0.004 }]
+idle3 = ["jab0", { breathe = 4.0, lean = 0.007 }]
+
+[erase]
+09_hit1 = [[140, 0, 176, 36]]
+11_hit3 = [[205, 0, 360, 125]]
+
+[[split]]
+rules = [[262, 335, 0.05, 0.62]]
+book = ["jab0", "str0", "guard", "walk0", "crouch", "hk1", "cjab0"]
+sprites = ["09_hit1", "11_hit3"]
+drop = true
+pale = 115
+protect = { 09_hit1 = [[120, 20, 250, 110]] }
+
+[[split]]
+rules = [[262, 300, 0.22, 0.62]]
+book = ["jab0", "str0", "guard", "walk0", "crouch", "hk1", "cjab0"]
+sprites = ["12_fall1", "13_fall2", "02_attack1", "04_special", "06_victory", "bd2", "da0", "da1", "ho0", "ig0", "ig1", "special0", "special1", "special2", "special3", "special5", "special6"]
+pale = 115
+protect = { ig0 = [[150, 118, 260, 170]], special2 = [[140, 75, 200, 150]] }
+
+[[split]]
+rules = [[262, 335, 0.05, 0.62]]
+book = ["jab0", "str0", "guard", "walk0", "crouch", "hk1", "cjab0"]
+sprites = ["03_attack2"]
+
+[graft]
+03_attack2 = "ho2"
+
+[swap]
+special4 = "special5"
+special0 = "special5"
+hitH2 = "hitL2"
+
+[limb]
+jab1 = [247, 187, 388, 191]
+str1 = [228, 183, 381, 186]
+lk1 = [191, 266, 363, 248]
+hk1 = [200, 235, 340, 163]
+cjab1 = [226, 221, 363, 225]
+clk = [220, 330, 373, 309]
+sweep1 = [225, 348, 385, 356]
+ajab = [227, 203, 347, 209]
+akick = [200, 290, 325, 377]
+special1 = [183, 139, 191, 35]
+special2 = [235, 122, 265, 26]
+da1 = [225, 227, 350, 212]
+special6 = [215, 170, 284, 208]
+03_attack2 = [226, 170, 345, 160]
+lowKick = [230, 350, 386, 379]
+airLowKick = [215, 240, 350, 385]
+
+# White steel and pale hair went with the effect here: what was inside their outline comes back.
+[refill]
+04_special = [[0, 0, 400, 400]]
+09_hit1 = [[0, 0, 400, 400]]
+11_hit3 = [[0, 0, 400, 400]]
+12_fall1 = [[0, 0, 400, 400]]
+special2 = [[0, 0, 400, 400]]
+ig0 = [[150, 105, 205, 126]]

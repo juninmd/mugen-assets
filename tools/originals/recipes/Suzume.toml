@@ -1,0 +1,78 @@
+# Suzume Kagerou: recipe read by rework.py. Coordinates are pixels of the 400x400 drawing.
+airborne = ["special0", "special1", "special2", "sf1", "sf2", "sf3"]
+full = ["17_power2"]
+behind = ["16_power1", "17_power2"]
+float = ["03_attack2"]
+alone = ["09_hit1", "10_hit2", "11_hit3", "15_power0", "05_projectile", "slide0"]
+blades = ["kv1", "04_special"]
+
+[anims]
+powerUp = ["15_power0_pre*3", "15_power0*4", "powerup01*4", "16_power1*5", "17_power2_full*5"]
+
+[scale]
+crouchGuardHit = 1.4
+
+[erase]
+02_attack1 = [[336, 0, 400, 400], [240, 256, 400, 300]]
+
+[star]
+11_hit3 = [[200, 0, 400, 160]]
+
+[cut]
+slide0 = [
+  [0, 336, 99, 400], [99, 370, 102, 400], [102, 376, 106, 400], [106, 381, 112, 400], [112, 386, 120, 400], [120, 391, 130, 400], [130, 395, 400, 400], [150, 388, 172, 400],
+  [0, 300, 32, 345], [88, 336, 110, 343], [18, 174, 37, 180], [54, 153, 62, 160], [94, 150, 122, 154],
+  [0, 228, 98, 240], [30, 238, 70, 246], [0, 283, 58, 294], [0, 315, 50, 321], [118, 279, 136, 288],
+]
+
+[graft]
+04_special = "kv1"
+16_power1 = "powerup01"
+
+[[split]]
+rules = [[20, 60, 0.0, 0.8]]
+white = true
+sprites = ["02_attack1"]
+protect = { "*" = [[0, 0, 245, 400], [0, 0, 335, 262]] }
+
+[[split]]
+rules = [[340, 12, 0.5, 0.6]]
+book = ["01_idle", "jab1", "str1", "guard", "walk0"]
+sprites = ["04_special", "16_power1"]
+
+[[split]]
+rules = [[255, 300, 0.2, 0.75]]
+threads = [250, 300, 0.4, 0.5]
+sprites = ["special0", "special1", "special2"]
+
+[[split]]
+rules = [[290, 350, 0.2, 0.35]]
+sprites = ["overhead0"]
+protect = { "*" = [[0, 60, 262, 400]] }
+
+[limb]
+jab1 = [216, 168, 331, 172]
+str1 = [231, 178, 352, 180]
+lk1 = [190, 235, 349, 237]
+hk1 = [225, 215, 343, 97]
+cjab1 = [210, 247, 318, 264]
+clk = [190, 325, 362, 327]
+sweep1 = [200, 350, 358, 341]
+ajab = [205, 225, 308, 259]
+akick = [190, 290, 333, 379]
+sf1 = [240, 205, 315, 80]
+02_attack1 = [215, 222, 325, 240]
+04_special = [197, 173, 337, 187]
+03_attack2 = [215, 180, 373, 100]
+special1 = [235, 153, 365, 178]
+special0 = [240, 156, 343, 174]
+special2 = [244, 184, 310, 176]
+kv1 = [197, 173, 337, 187]
+lowKick = [190, 335, 386, 376]
+airLowKick = [190, 260, 364, 388]
+slide0 = [180, 320, 380, 368]
+overhead0 = [222, 176, 302, 142]
+
+# White steel and pale hair went with the effect here: what was inside their outline comes back.
+[refill]
+overhead0 = [[0, 0, 400, 400]]

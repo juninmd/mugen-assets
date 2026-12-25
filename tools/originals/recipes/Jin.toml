@@ -1,0 +1,60 @@
+# Jin Kazaguruma: recipe read by rework.py. Coordinates are pixels of the 400x400 drawing.
+# The wind around his hands was painted on some drawings and missing on others, so it only stays on the specials, as a layer.
+airborne = ["special0", "special1", "special2", "04_special"]
+full = ["17_power2"]
+behind = ["16_power1", "17_power2", "special0", "special1", "special2"]
+
+[graft]
+special1 = "special2"
+04_special = "special2"
+
+[swap]
+cjab1 = "lowKick"
+
+[anims]
+powerUp = ["15_power0_pre*3", "15_power0*4", "powerup01*4", "16_power1*5", "17_power2_full*5"]
+
+[breathe]
+idle0 = ["idle0", {}]
+idle1 = ["idle0", { breathe = 1.4 }]
+idle2 = ["idle0", { breathe = 2.8, lean = 0.004 }]
+idle3 = ["idle0", { breathe = 4.0, lean = 0.007 }]
+
+[[split]]
+rules = [[165, 200, 0.12, 0.6]]
+book = ["intro0", "guard", "jab0", "str0", "crouch0", "clk"]
+drop = true
+pale = 115
+sprites = ["09_hit1", "10_hit2", "11_hit3", "12_fall1", "13_fall2", "cjab0", "crouch", "crouch1", "dfProp", "dfProp2", "getUp2", "idle0", "jab1", "jumpStart", "land", "sweep0", "turn", "walk0", "walk1", "walk2", "walk3", "walk4", "walk5"]
+
+[[split]]
+rules = [[165, 200, 0.12, 0.6]]
+book = ["intro0", "guard", "jab0", "str0", "crouch0", "clk"]
+pale = 115
+sprites = ["02_attack1", "03_attack2", "04_special", "hk1", "str1", "05_projectile", "15_power0", "16_power1", "17_power2", "special0"]
+mend = ["04_special", "16_power1", "03_attack2", "hk1"]
+protect = { 04_special = [[215, 250, 250, 292]] }
+
+[[split]]
+rules = [[165, 200, 0.12, 0.28]]
+book = ["intro0", "guard", "jab0", "str0", "crouch0", "clk"]
+pale = 60
+sprites = ["special1", "special2"]
+
+[limb]
+jab1 = [186, 216, 294, 210]
+str1 = [225, 181, 331, 191]
+lk1 = [200, 325, 386, 380]
+hk1 = [200, 243, 353, 130]
+clk = [200, 325, 386, 380]
+sweep1 = [200, 325, 386, 380]
+ajab = [278, 210, 381, 217]
+akick = [191, 200, 356, 384]
+04_special = [209, 174, 313, 245]
+02_attack1 = [225, 181, 331, 191]
+03_attack2 = [200, 243, 353, 130]
+special1 = [209, 174, 313, 245]
+special0 = [223, 184, 339, 188]
+special2 = [209, 174, 313, 245]
+lowKick = [200, 325, 386, 380]
+airLowKick = [191, 200, 356, 384]
