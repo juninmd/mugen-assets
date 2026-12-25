@@ -23,6 +23,7 @@ python tools/originals/rework.py Akio Shion --from /tmp/before/umf --layout <ult
 | `recipes/base.toml` | poses and animations shared by all |
 | `scales/<Name>.json` | size of each pose compared with the idle one |
 | `tunes/<Name>.json` | numbers found by `tune.py`, do not edit by hand |
+| `forms/<Name>.json` | forms written from scratch, by the id of the old form they replace |
 | `draft.py` | writes a first recipe for a new fighter |
 
 `full = [...]` keeps a drawing with its painted aura, used only in the charge and burst frames. It never counts for the body boxes.

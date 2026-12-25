@@ -1,0 +1,17 @@
+{
+  "alvor": {
+    "voice": "bm_daniel",
+    "speed": 1.0,
+    "fx": "aecho=0.8:0.7:14:0.35"
+  },
+  "vespera": {
+    "voice": "af_bella",
+    "speed": 1.0,
+    "fx": "aecho=0.8:0.7:14:0.35"
+  },
+  "cabure": {
+    "voice": "am_eric",
+    "speed": 0.9,
+    "fx": "asetrate=16000*0.92,aresample=16000,aecho=0.8:0.6:45:0.25"
+  }
+}

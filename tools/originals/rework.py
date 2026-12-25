@@ -20,12 +20,25 @@ UMF = HERE.parents[1] / "umf"
 STAMP = (2026, 1, 1, 0, 0, 0)
 
 
+def swap_forms(doc, name):
+    """Replace the forms named in forms/<name>.json before anything else reads the fighter."""
+    path = HERE / "forms" / f"{name}.json"
+    if path.exists():
+        swaps = json.loads(path.read_text(encoding="utf-8"))
+        forms = doc["abilities"]["forms"]
+        missing = swaps.keys() - {f["id"] for f in forms}
+        if missing:
+            raise SystemExit(f"{path.name}: no form {', '.join(sorted(missing))}")
+        doc["abilities"]["forms"] = [swaps.get(f["id"], f) for f in forms]
+
+
 def prepare(name, source):
     """Everything up to the final frame list; the drawings are ready and only numbers are missing."""
     scales = json.loads((HERE / "scales" / f"{name}.json").read_text())
     root = source / f"{name}_UMF"
     data = next(root.glob("*.json"))
     doc = json.loads(data.read_text(encoding="utf-8"))
+    swap_forms(doc, name)
     recipe = recipes.load(name, doc, {p.stem for p in (root / "sprites").glob("*.png")})
     sheet = Sheet(root / "sprites", recipe, scales)
     sheet.clone()

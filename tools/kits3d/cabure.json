@@ -1,8 +1,6 @@
 {
   "format": "umf/2",
   "id": "cabure",
-  "extends": "kaito",
-  "spriteSet": "kaito",
   "name": "Caburé",
   "series": "Originais 3D",
   "author": "Ultimate MUGEN",
@@ -90,7 +88,19 @@
       15
     ]
   },
+  "passives": {
+    "signature": {
+      "name": "Voo Silencioso"
+    }
+  },
   "abilities": {
+    "charge": {
+      "auraColor": [
+        110,
+        95,
+        40
+      ]
+    },
     "forms": [
       {
         "id": "cabure_moon",
@@ -997,6 +1007,88 @@
         }
       ],
       "loop": 0
+    },
+    "fxVortex": {
+      "frames": [
+        {
+          "effect": {
+            "type": "pixel",
+            "shape": "vortex",
+            "element": "wind",
+            "color": "#ffcf5a",
+            "size": 24,
+            "length": 110,
+            "phase": 0,
+            "nohit": true
+          },
+          "ticks": 2
+        },
+        {
+          "effect": {
+            "type": "pixel",
+            "shape": "vortex",
+            "element": "wind",
+            "color": "#ffcf5a",
+            "size": 24,
+            "length": 110,
+            "phase": 0.16,
+            "nohit": true
+          },
+          "ticks": 2
+        },
+        {
+          "effect": {
+            "type": "pixel",
+            "shape": "vortex",
+            "element": "wind",
+            "color": "#ffcf5a",
+            "size": 24,
+            "length": 110,
+            "phase": 0.33,
+            "nohit": true
+          },
+          "ticks": 2
+        },
+        {
+          "effect": {
+            "type": "pixel",
+            "shape": "vortex",
+            "element": "wind",
+            "color": "#ffcf5a",
+            "size": 24,
+            "length": 110,
+            "phase": 0.5,
+            "nohit": true
+          },
+          "ticks": 2
+        },
+        {
+          "effect": {
+            "type": "pixel",
+            "shape": "vortex",
+            "element": "wind",
+            "color": "#ffcf5a",
+            "size": 24,
+            "length": 110,
+            "phase": 0.68,
+            "nohit": true
+          },
+          "ticks": 2
+        },
+        {
+          "effect": {
+            "type": "pixel",
+            "shape": "vortex",
+            "element": "wind",
+            "color": "#ffcf5a",
+            "size": 24,
+            "length": 110,
+            "phase": 0.86,
+            "nohit": true
+          },
+          "ticks": 2
+        }
+      ]
     }
   },
   "moves": [
@@ -1079,7 +1171,7 @@
     },
     {
       "id": "strong2",
-      "name": "Talon Fall",
+      "name": "Heavy Talon",
       "hits": [
         {
           "at": 2,
@@ -1126,7 +1218,7 @@
     },
     {
       "id": "lkick3",
-      "name": "Talon Fall",
+      "name": "Rising Talon",
       "hits": [
         {
           "at": 2,
@@ -1352,34 +1444,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "gale_slow",
-      "remove": true
-    },
-    {
-      "id": "gale_low",
-      "remove": true
-    },
-    {
-      "id": "gale_high",
-      "remove": true
-    },
-    {
-      "id": "kangaroo_kick",
-      "remove": true
-    },
-    {
-      "id": "halfmoon",
-      "remove": true
-    },
-    {
-      "id": "string_b",
-      "remove": true
-    },
-    {
-      "id": "string_c",
-      "remove": true
     },
     {
       "id": "gale",
