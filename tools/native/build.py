@@ -1,4 +1,4 @@
-"""Rebuilds the native fighters: chars/<Name>.zip + specs/<Name>.toml -> umf/<Name>_UMF.zip.
+"""Rebuilds the native fighters: original zip + specs/<Name>.toml -> umf/<Name>_UMF.zip.
 
 Usage: python tools/native/build.py [Name ...]   (no name rebuilds every spec)
 Needs MUGEN2UMF pointing at the `mugen2umf` binary of ultimate-mugen (cargo build --release -p mugen2umf) and ffmpeg.
@@ -15,6 +15,7 @@ from concurrent.futures import ThreadPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.dirname(HERE)]
 from bundle import LEXICON, native_layer, read_toml  # noqa: E402
+from original import original  # noqa: E402
 from pack_umf import STAMP  # noqa: E402
 from readme import readme  # noqa: E402
 from sounds import add_bank, compress  # noqa: E402
@@ -29,25 +30,20 @@ IN_JSON = re.compile(rb"((?:\\[nrt])*)" + EMAIL.pattern)
 
 
 def convert(name, out, title, layer=None, fighter=None):
-    cmd = [TOOL, "convert", "--src", os.path.join(ROOT, "chars", f"{name}.zip"), "--out", out, "--id", fighter or f"{name.lower()}_umf", "--name", title]
+    cmd = [TOOL, "convert", "--src", original(name), "--out", out, "--id", fighter or f"{name.lower()}_umf", "--name", title]
     done = subprocess.run(cmd + (["--extra", layer] if layer else []), capture_output=True, text=True)
     if done.returncode:
         raise RuntimeError(f"{name}: {(done.stderr or done.stdout).strip()[-600:]}")
 
 
-def author(name):
-    with open(os.path.join(ROOT, "catalog.json"), encoding="utf-8") as fh:
-        return next(e["author"] for e in json.load(fh) if e["kind"] == "chars" and e["name"] == name)
-
-
 def author_notes(name, out):
     """The texts the authors shipped travel with the fighter, byte for byte except for e-mail addresses."""
-    with zipfile.ZipFile(os.path.join(ROOT, "chars", f"{name}.zip")) as zf:
+    with zipfile.ZipFile(original(name)) as zf:
         for entry in sorted(e for e in zf.namelist() if e.lower().endswith(".txt")):
             os.makedirs(os.path.join(out, "author"), exist_ok=True)
             label = re.sub(r"[^\w. -]+", "_", os.path.basename(entry))
             with open(os.path.join(out, "author", label), "wb") as fh:
-                fh.write(EMAIL.sub(f"(address in chars/{name}.zip)".encode(), zf.read(entry)))
+                fh.write(EMAIL.sub(b"(address removed)", zf.read(entry)))
 
 
 def without_addresses(text):
@@ -58,7 +54,6 @@ def without_addresses(text):
 def build(name, out, plain=None):
     """Writes the finished bundle into `out`; `plain` is a folder with the exact conversion, when there is one already."""
     spec = read_toml(os.path.join(SPECS, f"{name}.toml"))
-    spec["credit"] = spec.get("credit") or author(name)
     with tempfile.TemporaryDirectory() as tmp:
         folder = plain or os.path.join(tmp, "plain")
         if not plain:
