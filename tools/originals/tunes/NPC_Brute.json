@@ -1,0 +1,20 @@
+{
+ "haste": {
+  "hkick": 1,
+  "quake": 6
+ },
+ "hitstun": {
+  "cjab": 15,
+  "jab": 15,
+  "string_a": 19,
+  "string_b": 19,
+  "string_c": 24,
+  "strong": 24
+ },
+ "step": {
+  "ironclaw": 4.5,
+  "lariat": 4.5,
+  "overhead": 7.5,
+  "string_c": 3.5
+ }
+}

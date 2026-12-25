@@ -1,0 +1,59 @@
+# Valdric Morn: recipe read by rework.py. Coordinates are pixels of the 400x400 drawing.
+# Fire and cloth share the same reds, so the two aura drawings stay whole and the clean stance gives them their boxes.
+airborne = ["04_special", "special2", "special4", "special5"]
+full = ["16_power1", "17_power2"]
+float = ["special2", "special3", "special4", "special5"]
+alone = ["09_hit1", "10_hit2", "11_hit3", "15_power0", "cjab0", "crouch", "crouch1", "getUp2", "jumpStart", "land", "sweep0", "06_victory"]
+
+[anims]
+powerUp = ["15_power0_pre*3", "15_power0*4", "powerup01*4", "16_power1_full*5", "17_power2_full*5"]
+
+[graft]
+16_power1 = "powerup01"
+17_power2 = "powerup01"
+
+[erase]
+05_projectile = [[252, 190, 400, 285]]
+10_hit2 = [[262, 45, 345, 98], [272, 98, 345, 150]]
+11_hit3 = [[235, 80, 300, 205]]
+
+[star]
+11_hit3 = [[198, 80, 300, 205]]
+10_hit2 = [[250, 45, 345, 150]]
+flip0 = [[0, 0, 400, 400]]
+flip1 = [[0, 0, 400, 400]]
+flip2 = [[0, 0, 400, 400]]
+flip3 = [[0, 0, 400, 400]]
+jumpTop = [[240, 260, 275, 310]]
+
+[cut]
+04_special = [[0, 350, 400, 400], [0, 280, 172, 400], [206, 298, 400, 400]]
+
+[[split]]
+rules = [[345, 32, 0.22, 0.7]]
+sprites = ["str1", "02_attack1", "hk1", "03_attack2"]
+protect = { str1 = [[0, 0, 268, 400], [0, 165, 352, 232]], 02_attack1 = [[0, 0, 268, 400], [0, 165, 352, 232]], hk1 = [[0, 0, 318, 400]], 03_attack2 = [[0, 0, 318, 400]] }
+
+[[tint]]
+sprites = ["jab0", "jab1", "sb1", "sb2"]
+material = [0, 360, 0.0, 0.42, 0.1]
+gain = [1.0, 0.62, 1.32]
+zones = { jab0 = [[60,60,200,215]], jab1 = [[50,60,205,215]], sb1 = [[60,60,255,215]], sb2 = [[50,60,205,215]] }
+
+[limb]
+jab1 = [237, 171, 338, 165]
+str1 = [237, 199, 336, 200]
+lk1 = [200, 325, 386, 377]
+hk1 = [207, 253, 345, 221]
+cjab1 = [250, 270, 300, 258]
+clk = [200, 325, 386, 377]
+sweep1 = [200, 325, 386, 377]
+ajab = [270, 161, 369, 157]
+akick = [210, 270, 390, 385]
+special2 = [238, 135, 290, 40]
+special3 = [232, 158, 275, 60]
+special4 = [191, 193, 354, 270]
+02_attack1 = [237, 199, 336, 200]
+lowKick = [200, 325, 386, 377]
+airLowKick = [210, 270, 390, 385]
+03_attack2 = [207, 253, 345, 221]

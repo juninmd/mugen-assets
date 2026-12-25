@@ -1,0 +1,12 @@
+# Byakuren: recipe read by rework.py. No drawing of him is changed or added: petals and auras are only told apart from the body to measure the boxes.
+plain = true
+dekey = false
+airborne = ["airGuard", "airRecover", "ajab", "akick", "fall1", "flyFwd0", "flyFwd1", "hitAir1", "jumpBack", "jumpDown", "jumpFwd", "jumpUp", "trip", "bounce"]
+lowKick = "clk"
+airLowKick = "akick"
+
+[[split]]
+rules = [[300, 358, 0.08, 0.6]]
+book = ["01_idle", "guard", "walk0", "cjab", "run0", "ajab"]
+boxesOnly = true
+sprites = ["02_attack1", "03_attack2", "04_special", "hk0", "sweep0", "senkei0", "shunpo0", "bankai0", "16_power1", "06_victory"]

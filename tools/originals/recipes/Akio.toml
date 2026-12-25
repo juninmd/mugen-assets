@@ -1,0 +1,171 @@
+# Akio Hoshi: recipe read by rework.py. Coordinates are pixels of the 400x400 drawing.
+airborne = ["special2", "special3", "special5", "02_attack1", "04_special"]
+speedLines = ["sg_run_mid_fx", "sg_run_run0_fx", "sg_run_run1_fx", "sg_run_run2_fx", "sg_run_run3_fx"]
+behind = ["special1", "special2", "special4", "special5", "04_special", "16_power1", "17_power2", "02_attack1", "dive0"]
+windup = ["jab0", "str0", "lk0", "hk0", "cjab0", "sweep0", "special0", "15_power0"]
+
+full = ["17_power2", "special2"]
+lowKick = "lk1"
+
+[scale]
+dive0 = 0.88
+slide0 = 0.93
+
+[swap]
+jumpStart = "landS"
+lowKick = "clk"
+
+[anims]
+run = ["sg_run_run0_fx*3", "run01*3", "sg_run_run1_fx*3", "sg_run_run2_fx*3", "sg_run_run3_fx*3"]
+win = ["win0*12", "06_victory*10", "victoryB*10", "06_victory*10", "victoryB*10", "win0*12", "win1*14"]
+
+burst = ["15_power0*4", "16_power1*2", { pose = "17_power2_full", ticks = 4, hit = { part = "handB", box = [-60, -112, 60, -4], fixed = true } }, "17_power2_full*2", "17_power2*1", "15_power0*7", "idle0*3"]
+
+[breathe]
+idle0 = ["jab0", {}]
+idle1 = ["jab0", { breathe = 1.4 }]
+idle2 = ["jab0", { breathe = 2.8, lean = 0.004 }]
+idle3 = ["jab0", { breathe = 4.0, lean = 0.007 }]
+victoryB = ["06_victory", { breathe = 3.0 }]
+
+[erase]
+launch0 = [[262, 40, 330, 250]]
+overhead0 = [[90, 0, 240, 42], [215, 0, 260, 62], [300, 40, 340, 260]]
+ult0 = [[262, 60, 400, 260], [240, 144, 264, 180]]
+special0 = [[258, 170, 300, 210]]
+slide0 = [[60, 386, 260, 400]]
+
+[rim]
+launch0 = [[222, 15, 270, 66]]
+overhead0 = [[240, 172, 300, 245]]
+ult0 = [[236, 118, 264, 150]]
+
+[[split]]
+rules = ["cyan"]
+sprites = ["special0", "special1", "special2", "special4", "special5", "04_special", "03_attack2", "02_attack1", "16_power1", "17_power2"]
+mend = ["special0", "special4", "16_power1", "03_attack2"]
+
+[[split]]
+rules = ["cyan"]
+white = true
+drop = true
+sprites = ["05_projectile", "01_idle", "07_idle1", "08_idle2", "09_hit1", "10_hit2", "11_hit3", "12_fall1", "13_fall2", "14_lie", "15_power0", "06_victory"]
+protect = { "*" = [[0, 290, 400, 400]], "12_fall1" = [[0, 100, 400, 400]], "13_fall2" = [[0, 200, 400, 400]] }
+
+[[split]]
+rules = ["fire", "cyan"]
+book = ["intro0", "intro1", "lose", "flyFwd0", "turn"]
+sprites = ["launch0", "overhead0", "dive0", "slide0", "ult0"]
+pale = 115
+ramp = [[20, 110, 200], [36, 160, 235], [79, 227, 255], [168, 244, 255], [240, 255, 255]]
+
+[[tint]]
+sprites = ["launch0", "overhead0", "dive0", "slide0", "ult0", "lose", "flyFwd0", "flyFwd1", "intro0", "intro1", "powerup01", "airLowKick"]
+material = [15, 60, 0.06, 0.46, 0.4]
+below = 0.62
+grey = 0.9
+
+[[tint]]
+sprites = ["launch0", "overhead0", "dive0", "slide0", "ult0", "lose", "flyFwd0", "flyFwd1", "intro0", "intro1"]
+material = [340, 8, 0.6, 1.0, 0.5]
+gain = [1.03, 0.85, 0.6]
+
+[limb.jab1]
+from = [252, 172]
+to = [332, 170]
+[limb.str1]
+from = [254, 182]
+to = [328, 182]
+[limb.cjab1]
+from = [240, 238]
+to = [324, 243]
+[limb.lk1]
+from = [190, 285]
+to = [362, 328]
+wide = 52
+hand = 62
+turn = 5
+[limb.hk1]
+from = [195, 218]
+to = [315, 158]
+hand = 52
+turn = 16
+[limb.clk]
+from = [200, 285]
+to = [366, 282]
+wide = 50
+hand = 90
+[limb.sweep1]
+from = [225, 318]
+to = [296, 312]
+wide = 40
+hand = 46
+turn = 8
+[limb.ajab]
+from = [215, 232]
+to = [276, 262]
+hand = 34
+[limb.akick]
+from = [205, 290]
+to = [322, 380]
+wide = 44
+hand = 56
+turn = 6
+[limb.airLowKick]
+from = [215, 240]
+to = [364, 390]
+wide = 60
+hand = 74
+turn = 6
+[limb.03_attack2]
+from = [235, 170]
+to = [350, 82]
+wide = 50
+hand = 60
+turn = 22
+[limb.special1]
+from = [250, 160]
+to = [324, 186]
+hand = 46
+[limb.special2]
+from = [230, 135]
+to = [252, 30]
+stretch = false
+[limb.launch0]
+from = [240, 150]
+to = [250, 25]
+wide = 44
+hand = 44
+in = 0.8
+out = 0.9
+[limb.overhead0]
+from = [215, 165]
+to = [292, 215]
+stretch = false
+turn = -30
+[limb.slide0]
+from = [250, 335]
+to = [392, 330]
+wide = 72
+hand = 60
+[limb.dive0]
+from = [235, 255]
+to = [348, 368]
+wide = 50
+hand = 66
+[limb.02_attack1]
+from = [240, 280]
+to = [292, 368]
+wide = 44
+hand = 44
+[limb.17_power2]
+from = [210, 200]
+to = [275, 240]
+stretch = false
+
+[move.comet]
+moves = [{ at = 1, vel = [6.0, 0] }, { at = 4, vel = [3.4, -9] }]
+[move.ex_comet]
+moves = [{ at = 1, vel = [7.0, 0] }, { at = 4, vel = [3.6, -9] }]
+[move.launcher]
+moves = [{ at = 2, vel = [4.0, 0] }, { at = 5, vel = [0.6, 0] }]

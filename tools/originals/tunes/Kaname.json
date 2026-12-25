@@ -1,0 +1,26 @@
+{
+ "haste": {
+  "petalStorm": 12,
+  "super": 10
+ },
+ "hitstun": {
+  "cjab": 15,
+  "clk": 15,
+  "hkick": 24,
+  "jab": 13,
+  "jab2": 13,
+  "launcher": 24,
+  "lkick": 15,
+  "lkick2": 13,
+  "lunge": 24,
+  "strong": 24
+ },
+ "step": {
+  "ex_hoarfrost": 1.5,
+  "hkick": 4.5,
+  "hoarfrost": 3.0,
+  "iai": 6.0,
+  "strong": 6.0,
+  "sweep": 4.5
+ }
+}

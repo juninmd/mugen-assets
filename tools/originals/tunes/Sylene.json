@@ -1,0 +1,21 @@
+{
+ "haste": {
+  "super": 8
+ },
+ "hitstun": {
+  "cjab": 15,
+  "clk": 15,
+  "hkick": 24,
+  "launcher": 24,
+  "strong": 24
+ },
+ "step": {
+  "clk": 3.0,
+  "ex_spire": 3.0,
+  "hkick": 6.0,
+  "spire": 4.5,
+  "strong": 6.0,
+  "strong2": 1.9,
+  "sweep": 6.0
+ }
+}

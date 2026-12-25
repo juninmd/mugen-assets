@@ -1,0 +1,22 @@
+{
+ "haste": {
+  "hkick": 2,
+  "super": 8
+ },
+ "hitstun": {
+  "cjab": 15,
+  "clk": 15,
+  "hkick": 22,
+  "jab": 15,
+  "lkick": 15,
+  "strong": 24
+ },
+ "step": {
+  "cleave": 3.0,
+  "hkick": 7.5,
+  "silentparry": 3.0,
+  "string_c": 7.5,
+  "sweep": 1.5,
+  "ult_eclipse": 3.0
+ }
+}

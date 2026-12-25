@@ -1,0 +1,119 @@
+"""Rebuild an original fighter from its packed zip and its recipe.
+
+python tools/originals/rework.py Akio --from <folder with the untouched zips> [--loose <folder>] [--layout <umf2-migrate.mjs of ultimate-mugen>]
+"""
+import argparse
+import json
+import re
+import shutil
+import subprocess
+import tempfile
+import zipfile
+from pathlib import Path
+
+import recipe as recipes
+from kit import Kit
+from sprites import Sheet
+
+HERE = Path(__file__).resolve().parent
+UMF = HERE.parents[1] / "umf"
+STAMP = (2026, 1, 1, 0, 0, 0)
+
+
+def prepare(name, source):
+    """Everything up to the final frame list; the drawings are ready and only numbers are missing."""
+    scales = json.loads((HERE / "scales" / f"{name}.json").read_text())
+    root = source / f"{name}_UMF"
+    data = next(root.glob("*.json"))
+    doc = json.loads(data.read_text(encoding="utf-8"))
+    recipe = recipes.load(name, doc, {p.stem for p in (root / "sprites").glob("*.png")})
+    sheet = Sheet(root / "sprites", recipe, scales)
+    sheet.clone()
+    sheet.split()
+    sheet.cut()
+    sheet.drift()
+    sheet.graft()
+    sheet.prune()
+    sheet.tidy()
+    sheet.tint()
+    sheet.ground()
+    kit = Kit(doc, sheet, recipe)
+    kit.rename()
+    sheet.breed()
+    kit.grow()
+    kit.renumber()
+    kit.low_kicks()
+    kit.patch()
+    return root, data, kit
+
+
+def finish(kit, name):
+    tunes = HERE / "tunes" / f"{name}.json"
+    kit.tune(json.loads(tunes.read_text()) if tunes.exists() else {})
+    kit.collide()
+    kit.paint()
+    kit.silence()
+    kit.settle()
+
+
+def dump(doc, path):
+    path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def rebuild(name, source, target):
+    root, data, kit = prepare(name, source)
+    finish(kit, name)
+    sheet, doc = kit.s, kit.d
+    out = target / f"{name}_UMF"
+    shutil.rmtree(out, ignore_errors=True)
+    (out / "sprites").mkdir(parents=True)
+    used = kit.used()
+    frames = sheet.save(out / "sprites", used)
+    shutil.copy(root / "sprites" / "portrait.png", out / "sprites")
+    voices = {tuple(s["snd"]) for m in kit.moves() for s in m.get("sounds", []) if not s.get("fight")}
+    kept = [p for p in sorted((root / "sprites").glob("snd_*")) if tuple(map(int, p.stem.split("_")[1:])) in voices]
+    for p in kept:
+        shutil.copy(p, out / "sprites")
+    meta = {k: v for k, v in sheet.meta.items() if k not in ("frames", "sounds")}
+    meta["frames"] = frames
+    meta["sounds"] = [list(map(int, p.stem.split("_")[1:])) for p in kept]
+    (out / "sprites" / "meta.json").write_text(json.dumps(meta, separators=(",", ":")))
+    dump(doc, out / data.name)
+    readme = (root / "README.txt").read_text(encoding="utf-8")
+    readme = re.sub(r"\d+ moves, \d+ PNG poses", f"{len(doc['moves'])} moves, {len(frames)} PNG poses", readme)
+    (out / "README.txt").write_text(readme, encoding="utf-8")
+    return out, sheet
+
+
+def pack(folder, zip_path):
+    with zipfile.ZipFile(zip_path, "w") as z:
+        for p in sorted(folder.rglob("*")):
+            if p.is_file():
+                info = zipfile.ZipInfo(str(p.relative_to(folder.parent)), STAMP)
+                info.compress_type = zipfile.ZIP_STORED if p.suffix in (".png", ".ogg") else zipfile.ZIP_DEFLATED
+                info.external_attr = 0o644 << 16
+                z.writestr(info, p.read_bytes())
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("names", nargs="+")
+    ap.add_argument("--from", dest="source", type=Path, required=True)
+    ap.add_argument("--loose", type=Path)
+    ap.add_argument("--layout", type=Path)
+    a = ap.parse_args()
+    for name in a.names:
+        with tempfile.TemporaryDirectory() as tmp:
+            source = Path(tmp) / "in"
+            with zipfile.ZipFile(a.source / f"{name}_UMF.zip") as z:
+                z.extractall(source)
+            out, sheet = rebuild(name, source, a.loose or Path(tmp) / "out")
+            if a.layout:
+                subprocess.run(["node", a.layout, out], check=True)
+            if not a.loose:
+                pack(out, UMF / f"{name}_UMF.zip")
+            print(name, "resized", sum(isinstance(v, float) for _, v in sheet.log), "dust", dict(sheet.log).get("specks"), "stains", dict(sheet.log).get("stains"), "poses", len(list((out / "sprites").glob("*.png"))))
+
+
+if __name__ == "__main__":
+    main()

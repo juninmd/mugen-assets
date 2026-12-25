@@ -1,0 +1,123 @@
+# Shion Kurogane: recipe read by rework.py. Coordinates are pixels of the 400x400 drawing.
+airborne = ["03_attack2", "04_special", "special1", "special4", "mr0", "mr2"]
+full = ["17_power2", "04_special"]
+behind = ["16_power1", "17_power2", "special0", "special1", "special2", "special4", "special5", "special6", "special7", "special8", "special9"]
+alone = ["ult0", "special5", "launch0", "09_hit1", "10_hit2", "11_hit3", "15_power0"]
+blades = ["jab1", "str1", "hk1", "hk2", "cjab1", "sweep1", "ajab", "akick", "02_attack1", "04_special", "special1", "special2", "special5", "special7", "special8", "sp1", "ult0", "dive0", "overhead0", "launch0"]
+
+[swap]
+dfReach1 = "dfReach0"
+
+[anims]
+# The raised blade passed over the rival, so the third kick of the chain uses his kick drawing.
+chain_lkick3 = ["lk0*2", { pose = "lk1", ticks = 3, hit = { part = "footF", radius = 16 } }, "lk1*2", "lk0*3", "idle0*2"]
+powerUp = ["15_power0_pre*3", "15_power0*4", "powerup01*4", "16_power1*5", "17_power2_full*5"]
+run = ["sg_run_run0_fx*4", "sg_run_run1_fx*4", "sg_run_run2_fx*4", "sg_run_run3_fx*4"]
+
+[erase]
+09_hit1 = [[156, 55, 205, 105]]
+05_projectile = [[368, 0, 400, 400]]
+10_hit2 = [[202, 50, 300, 150]]
+11_hit3 = [[188, 95, 290, 178], [205, 175, 230, 205]]
+
+[cut]
+slide0 = [[0, 300, 105, 400], [104, 350, 130, 400]]
+dive0 = [[0, 0, 104, 165]]
+ult0 = [[183, 80, 360, 165], [265, 262, 340, 330], [310, 215, 350, 262], [210, 310, 265, 345]]
+launch0 = [[228, 262, 300, 334]]
+04_special = [[265, 25, 332, 52], [338, 45, 360, 100]]
+
+[graft]
+16_power1 = "powerup01"
+04_special = "special1"
+launch0 = "hk1"
+ult0 = "special2"
+
+[[split]]
+rules = [[335, 20, 0.35, 0.62]]
+sprites = ["special1"]
+book = ["jab1", "str1", "hk1", "guard", "walk0", "intro0", "01_idle", "hitL2"]
+pale = 40
+threads = [330, 20, 0.35, 0.15]
+threadWidth = 4
+
+[[split]]
+rules = [[335, 20, 0.35, 0.62]]
+sprites = ["02_attack1", "cr0", "mr2", "special0", "special2", "dive0", "slide0"]
+pale = 60
+book = ["jab1", "str1", "hk1", "guard", "walk0", "intro0", "01_idle", "hitL2"]
+mend = ["02_attack1"]
+
+[[split]]
+rules = [[346, 352, 0.7, 0.93]]
+sprites = ["special7", "special8", "special9"]
+pale = 60
+
+[[split]]
+rules = [[344, 352, 0.6, 0.7]]
+sprites = ["special4", "special6"]
+pale = 60
+
+[[split]]
+rules = [[343, 353, 0.93, 0.38], [340, 358, 0.15, 0.85]]
+sprites = ["special5"]
+pale = 60
+
+[[split]]
+rules = [[355, 360, 0.97, 0.35], [343, 360, 0.5, 0.84]]
+sprites = ["16_power1", "17_power2"]
+pale = 60
+
+[[split]]
+rules = [[335, 30, 0.22, 0.28]]
+sprites = ["special3", "overhead0", "ult0", "launch0", "04_special", "03_attack2"]
+pale = 60
+protect = { special3 = [[0, 0, 250, 400]], overhead0 = [[0, 0, 235, 400], [0, 0, 280, 330]], ult0 = [[0, 0, 262, 400]], launch0 = [[0, 0, 262, 400]], 04_special = [[0, 0, 345, 95], [0, 95, 225, 400]], 03_attack2 = [[0, 0, 245, 400], [0, 150, 310, 400]] }
+
+# Some drawings had cream hair and a cream blade instead of white ones; faces and hands keep their colour.
+[[tint]]
+sprites = ["airGuard", "airGuardHit", "ajab", "akick", "akick0", "cr2", "flip0", "flip1", "flip3", "hop", "mr0", "sp1", "special7", "special8", "ss0"]
+material = [12, 48, 0.08, 0.34, 0.55]
+grey = 0.8
+gain = [0.96, 0.98, 1.04]
+spare = { airGuard = [[190, 198, 215, 215], [205, 175, 245, 245]], airGuardHit = [[175, 173, 205, 190], [205, 150, 250, 235]], ajab = [[105, 178, 135, 200], [180, 225, 215, 250], [130, 225, 160, 250]], akick = [[150, 83, 185, 110], [120, 110, 240, 215]], akick0 = [[215, 208, 235, 230], [195, 140, 235, 215]], cr2 = [[170, 143, 205, 160], [160, 190, 235, 270]], flip0 = [[180, 263, 215, 300], [140, 280, 235, 330]], flip1 = [[190, 163, 225, 190], [150, 130, 195, 200]], flip3 = [[215, 193, 240, 220], [235, 175, 275, 260]], hop = [[190, 173, 220, 195], [190, 160, 255, 235]], mr0 = [[260, 33, 300, 60], [185, 85, 250, 200]], sp1 = [[180, 93, 215, 120], [165, 140, 255, 235]], special7 = [[140, 103, 170, 125], [130, 120, 260, 200]], special8 = [[255, 53, 290, 80], [215, 150, 265, 240]], ss0 = [[330, 158, 365, 185], [235, 240, 320, 300]] }
+
+[limb]
+jab1 = [124, 192, 381, 192]
+str1 = [164, 210, 382, 358]
+lk1 = [170, 210, 332, 219]
+hk1 = [125, 179, 364, 17]
+hk2 = [196, 161, 378, 21]
+cjab1 = [164, 296, 381, 330]
+clk = [200, 320, 384, 320]
+sweep1 = [160, 335, 382, 354]
+ajab = [93, 235, 381, 247]
+akick = [152, 213, 384, 370]
+02_attack1 = [178, 270, 351, 279]
+04_special = [121, 158, 383, 66]
+special1 = [121, 158, 383, 66]
+special2 = [116, 221, 384, 204]
+overhead0 = [215, 180, 330, 375]
+special7 = [155, 192, 390, 298]
+sp1 = [135, 200, 384, 372]
+03_attack2 = [190, 180, 230, 40]
+special5 = [180, 200, 340, 365]
+special8 = [200, 180, 375, 365]
+ult0 = [116, 221, 384, 204]
+lowKick = [220, 325, 385, 378]
+airLowKick = [215, 240, 364, 390]
+slide0 = [205, 303, 381, 380]
+launch0 = [125, 179, 364, 17]
+dive0 = [206, 245, 362, 383]
+
+# White steel and pale hair went with the effect here: what was inside their outline comes back.
+[refill]
+03_attack2 = [[0, 0, 400, 400]]
+special0 = [[0, 0, 400, 400]]
+special1 = [[0, 0, 400, 400]]
+special2 = [[0, 0, 400, 400]]
+special3 = [[0, 0, 400, 400]]
+special4 = [[0, 0, 400, 400]]
+special5 = [[98, 98, 154, 114], [18, 255, 55, 286], [235, 269, 294, 326], [98, 275, 152, 297]]
+special6 = [[200, 18, 214, 130], [127, 212, 169, 243]]
+special8 = [[160, 15, 200, 40]]

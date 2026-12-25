@@ -1,0 +1,27 @@
+{
+ "haste": {
+  "brimstone": 4,
+  "hellorb": 4,
+  "snare": 4,
+  "super": 14
+ },
+ "hitstun": {
+  "cjab": 15,
+  "clk": 15,
+  "hkick": 24,
+  "jab": 15,
+  "jab2": 15,
+  "launcher": 24,
+  "lkick": 15,
+  "lkick2": 15,
+  "strong": 24
+ },
+ "step": {
+  "ascent": 3.0,
+  "brimstone": 7.0,
+  "ex_ascent": 3.0,
+  "hellorb": 7.5,
+  "hkick": 1.5,
+  "snare": 7.5
+ }
+}
