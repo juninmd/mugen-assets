@@ -79,7 +79,7 @@ Cada lutador convertido nasce de uma ficha curta em `tools/native/specs/<Nome>.t
 | `element`, `fx`, `color`, `form`, `passive` | elemento, cor dos efeitos, transformação e habilidade passiva |
 | `specials`, `super`, `ultimate` | golpes novos: `do` escolhe o modelo em `moves.py` e `pose` diz qual ação original do personagem é usada; `damage` compensa o autor que já corta o dano de combos longos |
 
-O `build.py` precisa do binário `mugen2umf` do ultimate-mugen (`cargo build --release -p mugen2umf`, caminho em `MUGEN2UMF`) e do `ffmpeg`. Ele escolhe sozinho um comando livre para cada golpe novo, para nunca tomar o lugar de um golpe do autor.
+O `build.py` precisa do binário `mugen2umf` do ultimate-mugen (`cargo build --release -p mugen2umf`, caminho em `MUGEN2UMF`), do `ffmpeg` e do `oxipng` (`cargo install oxipng`), que grava os mesmos desenhos em menos bytes. Ele escolhe sozinho um comando livre para cada golpe novo, para nunca tomar o lugar de um golpe do autor.
 
 A história do lutador fica em dois lugares, sempre em inglês, português e espanhol, e `python tools/native/story.py` confere tudo:
 

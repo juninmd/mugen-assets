@@ -1,7 +1,7 @@
 """Rebuilds the native fighters: original zip + specs/<Name>.toml -> umf/<Name>_UMF.zip.
 
 Usage: python tools/native/build.py [Name ...]   (no name rebuilds every spec)
-Needs MUGEN2UMF pointing at the `mugen2umf` binary of ultimate-mugen (cargo build --release -p mugen2umf) and ffmpeg.
+Needs MUGEN2UMF pointing at the `mugen2umf` binary of ultimate-mugen (cargo build --release -p mugen2umf), ffmpeg and oxipng.
 """
 import json
 import os
@@ -18,6 +18,7 @@ from bundle import LEXICON, native_layer, read_toml  # noqa: E402
 from look import dress  # noqa: E402
 from original import original  # noqa: E402
 from pack_umf import STAMP  # noqa: E402
+from pictures import squeeze  # noqa: E402
 from readme import readme  # noqa: E402
 from sounds import add_bank, compress  # noqa: E402
 from story import bonds, load, rivals  # noqa: E402
@@ -79,6 +80,7 @@ def build(name, out, plain=None):
         fh.write(readme(name, spec, out))
     author_notes(name, out)
     dress(os.path.join(out, "sprites"), spec)
+    squeeze(os.path.join(out, "sprites"))
     return out
 
 
