@@ -12,7 +12,7 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "native"))
-from build import EMAIL, author, without_addresses  # noqa: E402
+from build import EMAIL, without_addresses  # noqa: E402
 from bundle import LEXICON, paced, read_toml  # noqa: E402
 from inputs import assign, chord, parse, steals  # noqa: E402
 from kit import BANK, slug  # noqa: E402
@@ -27,12 +27,16 @@ REMADE = {os.path.basename(p)[:-5]: read_toml(p) for p in glob.glob(os.path.join
 EVERY = {**SPECS, **REMADE}
 HAND = os.path.join(HERE, "native", "hand")
 ALREADY_NATIVE = {"BlackWidow", "Goku_SS4", "Goku_SSJ4_Vision"}
+NOT_CONVERTED = {"Carnage"}
 
 
 class SpecsTest(unittest.TestCase):
-    def test_every_original_fighter_has_a_spec(self):
+    def test_chars_only_keeps_what_has_no_converted_version(self):
         chars = {os.path.basename(p)[:-4] for p in glob.glob(os.path.join(ROOT, "chars", "*.zip"))}
-        self.assertEqual(chars - ALREADY_NATIVE, set(EVERY))
+        self.assertEqual(chars, set(REMADE) | NOT_CONVERTED)
+
+    def test_every_spec_has_its_pack(self):
+        self.assertEqual([name for name in EVERY if not os.path.exists(os.path.join(ROOT, "umf", f"{name}_UMF.zip"))], [])
 
     def test_a_fighter_is_either_converted_or_remade(self):
         self.assertEqual(set(SPECS) & set(REMADE), set())
@@ -43,7 +47,7 @@ class SpecsTest(unittest.TestCase):
                 entries = zf.namelist()
                 note = zf.read(f"{name}_UMF/README.txt").decode()
                 made = json.loads(zf.read(f"{name}_UMF/{name.lower()}_umf.json"))
-            artist = spec.get("credit") or author(name)
+            artist = spec["credit"]
             self.assertIn(artist, note, name)
             self.assertIn(artist, made["author"], name)
             self.assertIn("do not put it in the public game", note, name)
@@ -84,7 +88,7 @@ class SpecsTest(unittest.TestCase):
 
     def test_the_original_author_is_always_named(self):
         for name, spec in EVERY.items():
-            self.assertTrue((spec.get("credit") or author(name)).strip(), f"{name} has no author to credit")
+            self.assertTrue(spec.get("credit", "").strip(), f"{name} has no author to credit")
 
     def test_each_fighter_brings_three_specials_a_super_and_an_ultimate_of_its_own(self):
         for name, spec in EVERY.items():

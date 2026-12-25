@@ -27,11 +27,11 @@ Nesse clone leve, `catalog.py --check`, `check_previews.py` e o teste das fichas
 
 ## Layout
 
-- `chars/<Nome>.zip` — `<Nome>/<Nome>.def` e os arquivos do personagem.
+- `chars/<Nome>.zip` — `<Nome>/<Nome>.def` e os arquivos do personagem. Só ficam aqui os que ainda não têm versão convertida.
 - `stages/<Nome>.zip` — caminhos relativos à raiz do MUGEN: `stages/*.def`, `stages/*.sff` e `sound/*` (música, quando existe).
 - `umf/<Nome>.zip` — lutador `umf/2` do ultimate-mugen: `<id>.json` e `sprites/` (`01_idle.png` ou `meta.json` + imagens). A pasta `umf/<Nome>/` é opcional; quando existe, o zip é gerado a partir dela por `python tools/pack_umf.py <Nome>` e o CI confere que os dois batem.
 - Os lutadores originais do Ultimate MUGEN (pack "Lutadores originais do Ultimate MUGEN" em `tools/packs.json`) moram aqui em `umf/`. O build do jogo baixa esses zips no commit fixado em `fighters.lock.json` do ultimate-mugen; quem quer só personagens M.U.G.E.N compila sem eles.
-- `umf/<Nome>_UMF.zip` com ficha em `tools/native/specs/` é a versão nativa do personagem de mesmo nome em `chars/`: golpes originais iguais aos do autor, tamanho acertado entre os lutadores, perfil em três idiomas e cinco habilidades novas tiradas da história dele, feitas com os próprios quadros do personagem. O original continua em `chars/`, e os créditos e textos do autor vão dentro do pacote.
+- `umf/<Nome>_UMF.zip` com ficha em `tools/native/specs/` é a versão nativa de um personagem de M.U.G.E.N: golpes originais iguais aos do autor, tamanho acertado entre os lutadores, perfil em três idiomas e cinco habilidades novas tiradas da história dele, feitas com os próprios quadros do personagem. Os créditos e textos do autor vão dentro do pacote. O zip original sai de `chars/` quando a versão nativa entra; ele continua no histórico do git, de onde `tools/native/original.py` o lê para refazer o pacote.
 - `previews/<chars|stages|umf>/<Nome>.png` — uma prévia por zip, mesmo nome.
 - `tools/` — gerador de prévias, empacotador UMF, leitor de `.sff`/`.def`, verificador, gerador do catálogo e testes.
 - `tools/packs.json` — pack de origem de cada zip (nomes exatos ou padrões `fnmatch`), com créditos.
@@ -49,7 +49,7 @@ Nesse clone leve, `catalog.py --check`, `check_previews.py` e o teste das fichas
 pip install -r tools/requirements.txt
 python tools/preview.py chars/NovoChar.zip stages/NovoStage.zip   # gera prévias
 python tools/pack_umf.py <Nome>                                   # reconstrói umf/<Nome>.zip a partir da pasta
-MUGEN2UMF=<caminho> python tools/native/build.py <Nome>            # refaz umf/<Nome>_UMF.zip a partir de chars/ e da ficha
+MUGEN2UMF=<caminho> python tools/native/build.py <Nome>            # refaz umf/<Nome>_UMF.zip a partir do original e da ficha
 python tools/check_previews.py                                    # confere zips, prévias, layout e .def
 python tools/catalog.py                                           # regenera catalog.json e as galerias abaixo
 python tools/catalog.py --check                                   # CI: falha se algo estiver desatualizado
@@ -127,16 +127,16 @@ Pack de origem de cada zip (mapa em `tools/packs.json`):
 
 | Pack | Conteúdo usado |
 |---|---|
-| [Dragon Ball x Naruto Storm Budokai Mugen](https://archive.org/details/dragon-ball-x-naruto-storm-budokai-mugen) | 30 chars, 8 stages (8 com música), 29 lutadores UMF |
-| [DC Comics Mugenation Project](https://archive.org/details/dc-comics-mugenation-project-for-android-pc-unotag.-7z) | 20 chars, 5 stages (5 com música), 20 lutadores UMF |
-| [Marvel Mugenation Project 2021](https://archive.org/details/marvel-mugenation-project-2021-for-android-pc.-7z) | 20 chars, 5 stages (4 com música), 19 lutadores UMF |
-| [Ferchogt X's Mugen Characters](https://archive.org/details/ferchogt-x-mugen-characters) | 2 chars, 2 lutadores UMF |
-| [Buckus's Mugen Characters](https://archive.org/details/Buckus-mugen-characters) | 16 chars, 16 lutadores UMF |
-| [Rikard's Mugen Characters](https://archive.org/details/Rikard-mugen-characters) | 3 chars, 3 lutadores UMF |
-| [Choujin's Mugen Stuff](https://archive.org/details/choujin-mugen-stuff) | 6 chars, 12 stages (0 com música), 6 lutadores UMF |
+| [Dragon Ball x Naruto Storm Budokai Mugen](https://archive.org/details/dragon-ball-x-naruto-storm-budokai-mugen) | 8 stages (8 com música), 29 lutadores UMF |
+| [DC Comics Mugenation Project](https://archive.org/details/dc-comics-mugenation-project-for-android-pc-unotag.-7z) | 4 chars, 5 stages (5 com música), 20 lutadores UMF |
+| [Marvel Mugenation Project 2021](https://archive.org/details/marvel-mugenation-project-2021-for-android-pc.-7z) | 2 chars, 5 stages (4 com música), 19 lutadores UMF |
+| [Ferchogt X's Mugen Characters](https://archive.org/details/ferchogt-x-mugen-characters) | 2 lutadores UMF |
+| [Buckus's Mugen Characters](https://archive.org/details/Buckus-mugen-characters) | 16 lutadores UMF |
+| [Rikard's Mugen Characters](https://archive.org/details/Rikard-mugen-characters) | 3 lutadores UMF |
+| [Choujin's Mugen Stuff](https://archive.org/details/choujin-mugen-stuff) | 12 stages (0 com música), 6 lutadores UMF |
 | [Pokemon Type Stage (MUGEN)](https://archive.org/details/pokemon-type-stage_202508) | 13 stages (13 com música) |
 | Stages avulsos no archive.org | 8 stages (5 com música) |
-| Goku SSJ4 por _Vision (enviado pelo dono do repositório) | 1 chars |
+| Goku SSJ4 por _Vision (enviado pelo dono do repositório) |  |
 | [Lutadores originais do Ultimate MUGEN](https://github.com/juninmd/ultimate-mugen) | 26 lutadores UMF |
 | [Conversões umf/2 com mugen2umf (ultimate-mugen)](https://github.com/juninmd/ultimate-mugen) | 3 lutadores UMF |
 
@@ -144,34 +144,11 @@ Personagens e stages pertencem aos seus autores originais (veja o readme dentro 
 
 Galeria com busca e filtros: https://juninmd.github.io/mugen-assets/ · catálogo legível por máquina: [`catalog.json`](catalog.json)
 
-## Personagens (98)
+## Personagens (6)
 
 <table>
-<tr><td align="center"><img src="previews/chars/Aquaman.png" width="200"><br><sub>Aquaman</sub></td><td align="center"><img src="previews/chars/bane.png" width="200"><br><sub>bane</sub></td><td align="center"><img src="previews/chars/Batman_Rebirth.png" width="200"><br><sub>Batman_Rebirth</sub></td><td align="center"><img src="previews/chars/blackadam.png" width="200"><br><sub>blackadam</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/BlackPanther.png" width="200"><br><sub>BlackPanther</sub></td><td align="center"><img src="previews/chars/BlackWidow.png" width="200"><br><sub>BlackWidow</sub></td><td align="center"><img src="previews/chars/Buckus_Asura.png" width="200"><br><sub>Buckus_Asura</sub></td><td align="center"><img src="previews/chars/Buckus_Axel.png" width="200"><br><sub>Buckus_Axel</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/Buckus_CapAmerica.png" width="200"><br><sub>Buckus_CapAmerica</sub></td><td align="center"><img src="previews/chars/Buckus_Cyclops.png" width="200"><br><sub>Buckus_Cyclops</sub></td><td align="center"><img src="previews/chars/Buckus_Dudley.png" width="200"><br><sub>Buckus_Dudley</sub></td><td align="center"><img src="previews/chars/Buckus_Eins.png" width="200"><br><sub>Buckus_Eins</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/Buckus_Gambit.png" width="200"><br><sub>Buckus_Gambit</sub></td><td align="center"><img src="previews/chars/Buckus_Ghostkick.png" width="200"><br><sub>Buckus_Ghostkick</sub></td><td align="center"><img src="previews/chars/Buckus_Haggar.png" width="200"><br><sub>Buckus_Haggar</sub></td><td align="center"><img src="previews/chars/Buckus_Marrow.png" width="200"><br><sub>Buckus_Marrow</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/Buckus_Ortega.png" width="200"><br><sub>Buckus_Ortega</sub></td><td align="center"><img src="previews/chars/Buckus_Scorp.png" width="200"><br><sub>Buckus_Scorp</sub></td><td align="center"><img src="previews/chars/Buckus_Sean.png" width="200"><br><sub>Buckus_Sean</sub></td><td align="center"><img src="previews/chars/Buckus_Tiger.png" width="200"><br><sub>Buckus_Tiger</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/Buckus_Yang.png" width="200"><br><sub>Buckus_Yang</sub></td><td align="center"><img src="previews/chars/Buckus_Yun.png" width="200"><br><sub>Buckus_Yun</sub></td><td align="center"><img src="previews/chars/CaptainAmerica.png" width="200"><br><sub>CaptainAmerica</sub></td><td align="center"><img src="previews/chars/Cell_Perfect_Form.png" width="200"><br><sub>Cell_Perfect_Form</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/Choujin_Android16.png" width="200"><br><sub>Choujin_Android16</sub></td><td align="center"><img src="previews/chars/Choujin_Biohazard.png" width="200"><br><sub>Choujin_Biohazard</sub></td><td align="center"><img src="previews/chars/Choujin_Bristol.png" width="200"><br><sub>Choujin_Bristol</sub></td><td align="center"><img src="previews/chars/Choujin_Daimaoh.png" width="200"><br><sub>Choujin_Daimaoh</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/Choujin_DrGero.png" width="200"><br><sub>Choujin_DrGero</sub></td><td align="center"><img src="previews/chars/Choujin_MrSatan.png" width="200"><br><sub>Choujin_MrSatan</sub></td><td align="center"><img src="previews/chars/Cyclops.png" width="200"><br><sub>Cyclops</sub></td><td align="center"><img src="previews/chars/Darkseid.png" width="200"><br><sub>Darkseid</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/Deadpool.png" width="200"><br><sub>Deadpool</sub></td><td align="center"><img src="previews/chars/Deidara.png" width="200"><br><sub>Deidara</sub></td><td align="center"><img src="previews/chars/Doctor_Doom.png" width="200"><br><sub>Doctor_Doom</sub></td><td align="center"><img src="previews/chars/DoctorStrange.png" width="200"><br><sub>DoctorStrange</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/doomsday.png" width="200"><br><sub>doomsday</sub></td><td align="center"><img src="previews/chars/Freezer_4_Form.png" width="200"><br><sub>Freezer_4_Form</sub></td><td align="center"><img src="previews/chars/Future_Trunks.png" width="200"><br><sub>Future_Trunks</sub></td><td align="center"><img src="previews/chars/Ghost_Rider.png" width="200"><br><sub>Ghost_Rider</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/Gohan_Teen_SS2.png" width="200"><br><sub>Gohan_Teen_SS2</sub></td><td align="center"><img src="previews/chars/Gohan_Ultimate.png" width="200"><br><sub>Gohan_Ultimate</sub></td><td align="center"><img src="previews/chars/Goku_Base.png" width="200"><br><sub>Goku_Base</sub></td><td align="center"><img src="previews/chars/Goku_SS.png" width="200"><br><sub>Goku_SS</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/Goku_SS2.png" width="200"><br><sub>Goku_SS2</sub></td><td align="center"><img src="previews/chars/Goku_SS3.png" width="200"><br><sub>Goku_SS3</sub></td><td align="center"><img src="previews/chars/Goku_SS4.png" width="200"><br><sub>Goku_SS4</sub></td><td align="center"><img src="previews/chars/Goku_SSJ4_Vision.png" width="200"><br><sub>Goku_SSJ4_Vision</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/GreenArrow_G.png" width="200"><br><sub>GreenArrow_G</sub></td><td align="center"><img src="previews/chars/Hashirama.png" width="200"><br><sub>Hashirama</sub></td><td align="center"><img src="previews/chars/Hawkeye.png" width="200"><br><sub>Hawkeye</sub></td><td align="center"><img src="previews/chars/Hiruzen.png" width="200"><br><sub>Hiruzen</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/IncredibleHulk.png" width="200"><br><sub>IncredibleHulk</sub></td><td align="center"><img src="previews/chars/Ironman.png" width="200"><br><sub>Ironman</sub></td><td align="center"><img src="previews/chars/Itachi.png" width="200"><br><sub>Itachi</sub></td><td align="center"><img src="previews/chars/Jiraiya.png" width="200"><br><sub>Jiraiya</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/JohnStewartwil.png" width="200"><br><sub>JohnStewartwil</sub></td><td align="center"><img src="previews/chars/Kid_Buu.png" width="200"><br><sub>Kid_Buu</sub></td><td align="center"><img src="previews/chars/Krilin.png" width="200"><br><sub>Krilin</sub></td><td align="center"><img src="previews/chars/Lobo.png" width="200"><br><sub>Lobo</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/Loki.png" width="200"><br><sub>Loki</sub></td><td align="center"><img src="previews/chars/Madara_Revived.png" width="200"><br><sub>Madara_Revived</sub></td><td align="center"><img src="previews/chars/Magneto.png" width="200"><br><sub>Magneto</sub></td><td align="center"><img src="previews/chars/MartianManhunter.png" width="200"><br><sub>MartianManhunter</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/Minato.png" width="200"><br><sub>Minato</sub></td><td align="center"><img src="previews/chars/MvC2_Cyborg.png" width="200"><br><sub>MvC2_Cyborg</sub></td><td align="center"><img src="previews/chars/MvC2_Iori.png" width="200"><br><sub>MvC2_Iori</sub></td><td align="center"><img src="previews/chars/MvC2_Sonson.png" width="200"><br><sub>MvC2_Sonson</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/MvC_DeathstrokeEO.png" width="200"><br><sub>MvC_DeathstrokeEO</sub></td><td align="center"><img src="previews/chars/MvC_Harley_Quinn.png" width="200"><br><sub>MvC_Harley_Quinn</sub></td><td align="center"><img src="previews/chars/Naruto_Sennin.png" width="200"><br><sub>Naruto_Sennin</sub></td><td align="center"><img src="previews/chars/Naruto_Start.png" width="200"><br><sub>Naruto_Start</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/Nightwing_MvC.png" width="200"><br><sub>Nightwing_MvC</sub></td><td align="center"><img src="previews/chars/Obito.png" width="200"><br><sub>Obito</sub></td><td align="center"><img src="previews/chars/Orochimaru.png" width="200"><br><sub>Orochimaru</sub></td><td align="center"><img src="previews/chars/Pain.png" width="200"><br><sub>Pain</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/Piccolo.png" width="200"><br><sub>Piccolo</sub></td><td align="center"><img src="previews/chars/Rikard_Kyashan.png" width="200"><br><sub>Rikard_Kyashan</sub></td><td align="center"><img src="previews/chars/Rikard_Mika.png" width="200"><br><sub>Rikard_Mika</sub></td><td align="center"><img src="previews/chars/Rikard_Sachiel.png" width="200"><br><sub>Rikard_Sachiel</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/Sasuke_Akatsuki.png" width="200"><br><sub>Sasuke_Akatsuki</sub></td><td align="center"><img src="previews/chars/Shazam_G.png" width="200"><br><sub>Shazam_G</sub></td><td align="center"><img src="previews/chars/Silver_surfer.png" width="200"><br><sub>Silver_surfer</sub></td><td align="center"><img src="previews/chars/Spiderman.png" width="200"><br><sub>Spiderman</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/Storm.png" width="200"><br><sub>Storm</sub></td><td align="center"><img src="previews/chars/Supergirl.png" width="200"><br><sub>Supergirl</sub></td><td align="center"><img src="previews/chars/superman.png" width="200"><br><sub>superman</sub></td><td align="center"><img src="previews/chars/Thanos.png" width="200"><br><sub>Thanos</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/The_Joker.png" width="200"><br><sub>The_Joker</sub></td><td align="center"><img src="previews/chars/TheFlashnew52.png" width="200"><br><sub>TheFlashnew52</sub></td><td align="center"><img src="previews/chars/Thor_Odinson.png" width="200"><br><sub>Thor_Odinson</sub></td><td align="center"><img src="previews/chars/Tobirama.png" width="200"><br><sub>Tobirama</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/Trunks_Future_SS.png" width="200"><br><sub>Trunks_Future_SS</sub></td><td align="center"><img src="previews/chars/Tsunade.png" width="200"><br><sub>Tsunade</sub></td><td align="center"><img src="previews/chars/Vegeta_Majin.png" width="200"><br><sub>Vegeta_Majin</sub></td><td align="center"><img src="previews/chars/Venom.png" width="200"><br><sub>Venom</sub></td></tr>
-<tr><td align="center"><img src="previews/chars/Wolverine.png" width="200"><br><sub>Wolverine</sub></td><td align="center"><img src="previews/chars/Wonder_Woman_New52.png" width="200"><br><sub>Wonder_Woman_New52</sub></td></tr>
+<tr><td align="center"><img src="previews/chars/Carnage.png" width="200"><br><sub>Carnage</sub></td><td align="center"><img src="previews/chars/Lobo.png" width="200"><br><sub>Lobo</sub></td><td align="center"><img src="previews/chars/MartianManhunter.png" width="200"><br><sub>MartianManhunter</sub></td><td align="center"><img src="previews/chars/superman.png" width="200"><br><sub>superman</sub></td></tr>
+<tr><td align="center"><img src="previews/chars/Thor_Odinson.png" width="200"><br><sub>Thor_Odinson</sub></td><td align="center"><img src="previews/chars/Wonder_Woman_New52.png" width="200"><br><sub>Wonder_Woman_New52</sub></td></tr>
 </table>
 
 ## Stages (51)
