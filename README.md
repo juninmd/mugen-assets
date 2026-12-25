@@ -79,6 +79,15 @@ Cada lutador convertido nasce de uma ficha curta em `tools/native/specs/<Nome>.t
 
 O `build.py` precisa do binário `mugen2umf` do ultimate-mugen (`cargo build --release -p mugen2umf`, caminho em `MUGEN2UMF`) e do `ffmpeg`. Ele escolhe sozinho um comando livre para cada golpe novo, para nunca tomar o lugar de um golpe do autor.
 
+A história do lutador fica em dois lugares, sempre em inglês, português e espanhol, e `python tools/native/story.py` confere tudo:
+
+| Arquivo | O que guarda |
+|---|---|
+| `tools/native/stories/<Nome>.toml` | por que ele entrou no torneio, as transformações (cada uma com um golpe só dela), o golpe extra e as falas de abertura, provocação, vitória, transformação e vida baixa |
+| `tools/native/bonds/<universo>.toml` | quem conhece quem: rival, inimigo, família, amigo, mestre, companheiro de time ou amor, com o diálogo dos dois lados |
+
+As fichas listadas em `AWAITING_AUTHOR` no `build.py` já montam na máquina de quem roda, mas não vão para `umf/`, porque o autor original pede autorização antes de hospedar o personagem dele.
+
 ## Adicionar conteúdo
 
 Todo zip em `chars/`, `stages/` ou `umf/` precisa de uma print em `previews/<chars|stages|umf>/<mesmo nome>.png` e de uma entrada em `tools/packs.json` com o pack de origem (nome exato ou padrão como `Buckus_*`). O CI bloqueia o PR se:
