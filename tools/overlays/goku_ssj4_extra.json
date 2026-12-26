@@ -16,7 +16,7 @@
     {"id": "SPECIAL 11", "name": "Super Kamehameha"},
     {"id": "SPECIAL 12", "name": "Instant Kamehameha"}
   ],
-  "scripts": {"override": true, "cns": ["goku_ssj4_ryuken.cns", "goku_ssj4_beam_kinds.cns", "goku_ssj4_beam_muzzle.cns", "goku_ssj4_beam_stream.cns", "goku_ssj4_ki_blast.cns", "goku_ssj4_energy_blast.cns", "goku_ssj4_close_waves.cns", "goku_ssj4_taiyoken.cns", "goku_ssj4_shunkan_ido.cns", "goku_ssj4_ki_teleport.cns", "goku_ssj4_afterimage.cns", "goku_ssj4_routes.cns", "goku_ssj4_genki_dama.cns", "goku_ssj4_genki_dama_sphere.cns", "goku_ssj4_genki_dama_burst.cns", "goku_ssj4_dragon_fist.cns", "goku_ssj4_dragon_fist_finish.cns", "goku_ssj4_zanzoken_counter.cns", "goku_ssj4_ki_barrage.cns", "goku_ssj4_meteor_kicks.cns", "goku_ssj4_meteor_rush.cns", "goku_ssj4_size_and_power.cns", "goku_ssj4_forms.cns"], "commands": [
+  "scripts": {"override": true, "cns": ["goku_ssj4_ryuken.cns", "goku_ssj4_beam_kinds.cns", "goku_ssj4_beam_muzzle.cns", "goku_ssj4_beam_stream.cns", "goku_ssj4_ki_blast.cns", "goku_ssj4_energy_blast.cns", "goku_ssj4_close_waves.cns", "goku_ssj4_taiyoken.cns", "goku_ssj4_shunkan_ido.cns", "goku_ssj4_ki_teleport.cns", "goku_ssj4_afterimage.cns", "goku_ssj4_routes.cns", "goku_ssj4_genki_dama.cns", "goku_ssj4_genki_dama_sphere.cns", "goku_ssj4_genki_dama_burst.cns", "goku_ssj4_dragon_fist.cns", "goku_ssj4_dragon_fist_finish.cns", "goku_ssj4_zanzoken_counter.cns", "goku_ssj4_ki_barrage.cns", "goku_ssj4_meteor_kicks.cns", "goku_ssj4_meteor_rush.cns", "goku_ssj4_aimed_kick.cns", "goku_ssj4_size_and_power.cns", "goku_ssj4_forms.cns"], "commands": [
     {"name": "ki_teleport", "input": "/x+y", "time": 1, "buffer": 1, "display": "Shunkan Ido (hold and aim)", "state": 1350},
     {"name": "genki_dama", "input": "/y+z", "time": 1, "buffer": 1, "display": "Genki Dama (hold: the more ki, the bigger)", "state": 3100, "cost": 1000},
     {"name": "genki_dama", "input": "/y+b", "time": 1, "buffer": 1},
@@ -25,6 +25,7 @@
     {"name": "dragon_fist", "input": "/x+z", "time": 1, "buffer": 1, "display": "Golpe do Dragao", "state": 3200, "cost": 1000},
     {"name": "dragon_fist", "input": "/x+a", "time": 1, "buffer": 1},
     {"name": "meteor_kicks", "input": "y", "time": 1, "buffer": 4, "display": "Chutes Meteoro", "state": 3300, "cost": 300},
+    {"name": "aimed_kick", "input": "b", "time": 1, "buffer": 4, "display": "Voadora Teleguiada (no ar)", "state": 610},
     {"name": "meteor_rush", "input": "x", "time": 1, "buffer": 4, "display": "Arrancada Meteoro", "state": 3600, "cost": 500},
     {"name": "ki_barrage", "input": "z", "time": 1, "buffer": 4, "display": "Rajada de Ki (hold)", "state": 3400, "cost": 200},
     {"name": "ki_barrage", "input": "/$D,y", "time": 1, "buffer": 1},

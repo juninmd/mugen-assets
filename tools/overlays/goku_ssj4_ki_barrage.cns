@@ -42,7 +42,7 @@ helpertype = normal
 name = "Ki Bullet"
 ID = 3410
 stateno = 3410
-pos = 40*Helper(999999),Fvar(16),(-36 + Random % 14)*Helper(999999),Fvar(16)
+pos = 40*Helper(999999),Fvar(16),(-36 + 6 * (floor(Time / 4) % 3))*Helper(999999),Fvar(16)
 postype = p1
 facing = 1
 keyctrl = 0
@@ -80,6 +80,10 @@ ctrl = 0
 anim = 405
 sprpriority = 3
 
+[State 3410, Turn To The Foe]
+type = Turn
+trigger1 = Time >= 3 && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < -8
+
 [State 3410, Aim X]
 type = VarSet
 trigger1 = NearestFoe,Alive
@@ -90,21 +94,37 @@ type = VarSet
 trigger1 = NearestFoe,Alive
 fvar(1) = NearestFoe,ScreenPos Y - 40 - ScreenPos Y
 
+[State 3410, Top Speed]
+type = VarSet
+trigger1 = Time = 0
+fvar(2) = ifelse(StageFrontEdgeDist > 2700, StageFrontEdgeDist / 60.0, 45)
+
+[State 3410, Distance]
+type = VarSet
+trigger1 = 1
+fvar(3) = sqrt(fvar(0) * fvar(0) + fvar(1) * fvar(1)) + .01
+
+[State 3410, Speed]
+type = VarSet
+trigger1 = 1
+fvar(4) = Min(Min(16 + Time * 2, fvar(2)), fvar(3))
+
 [State 3410, Launch]
 type = VelSet
 trigger1 = Time = 0
 x = 16
-y = 2 - Random % 5
+y = 3 * (floor(Root,Time / 4) % 3 - 1)
 
-[State 3410, Accelerate]
-type = VelAdd
-trigger1 = Vel X < 45
-x = 1 + Vel X * .06
-
-[State 3410, Track Height]
+[State 3410, Chase The Nearest Foe]
 type = VelSet
-trigger1 = Time > 3 && NearestFoe,Alive && fvar(0) > 10
-y = Vel Y * .7 + .3 * ifelse(Abs(fvar(1) / fvar(0)) < .8, fvar(1) / fvar(0), ifelse(fvar(1) > 0, .8, -.8)) * Vel X
+trigger1 = Time >= 3 && NearestFoe,Alive
+x = fvar(4) * fvar(0) / fvar(3)
+y = fvar(4) * fvar(1) / fvar(3)
+
+[State 3410, Point Where It Flies]
+type = AngleDraw
+trigger1 = 1
+value = -Atan(Vel Y / (Abs(Vel X) + .01)) * 180 / pi
 
 [State 3410, Cover The Whole Step]
 type = ResizeClsn
@@ -153,8 +173,8 @@ sprpriority = 2
 [State 3410, Burst]
 type = ChangeState
 trigger1 = MoveContact
-trigger2 = Pos Y >= -5 && fvar(0) <= 10
-trigger3 = StageFrontEdgeDist < -40
+trigger2 = Pos Y >= -5 && !(NearestFoe,Alive)
+trigger3 = StageFrontEdgeDist < -40 && !(NearestFoe,Alive)
 trigger4 = Time = 300
 value = 410
 

@@ -1,0 +1,160 @@
+[Statedef 610]
+type = A
+movetype = A
+physics = N
+juggle = 5
+poweradd = 100
+velset = 0,0
+ctrl = 0
+anim = 3301
+sprpriority = 3
+
+[State 610, Face The Foe]
+type = Turn
+trigger1 = Time = 0 && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < 0
+
+[State 610, Shout]
+type = PlaySnd
+trigger1 = Time = 0
+value = S0,12
+volume = 999
+
+[State 610, Dive Sound]
+type = PlaySnd
+trigger1 = Time = 0
+value = S5,8
+volume = 50
+
+[State 610, No One To Aim At X]
+type = VarSet
+trigger1 = Time = 0
+fvar(36) = 60
+
+[State 610, No One To Aim At Y]
+type = VarSet
+trigger1 = Time = 0
+fvar(37) = 60
+
+[State 610, Aim X]
+type = VarSet
+trigger1 = NearestFoe,Alive
+fvar(36) = (NearestFoe,Pos X - Pos X) * Facing
+
+[State 610, Aim Y]
+type = VarSet
+trigger1 = NearestFoe,Alive
+fvar(37) = NearestFoe,ScreenPos Y - 24*Helper(999999),Fvar(16) - ScreenPos Y
+
+[State 610, Distance]
+type = VarSet
+trigger1 = 1
+fvar(38) = sqrt(fvar(36) * fvar(36) + fvar(37) * fvar(37)) + .01
+
+[State 610, Speed]
+type = VarSet
+trigger1 = Time = 0
+fvar(39) = Max(18, Min(fvar(38) / 15.0, 45))
+
+[State 610, Dive At The Foe]
+type = VelSet
+trigger1 = Time < 24 && !MoveContact
+x = Min(fvar(39), fvar(38)) * fvar(36) / fvar(38)
+y = Min(fvar(39), fvar(38)) * fvar(37) / fvar(38)
+
+[State 610, Fall After The Dive]
+type = VelAdd
+trigger1 = Time >= 24
+y = .6
+
+[State 610, Foot First]
+type = AngleDraw
+trigger1 = 1
+value = 25 - Atan(Vel Y / (Abs(Vel X) + .01)) * 180 / pi
+
+[State 610, Trail]
+type = AfterImage
+trigger1 = Time = 0
+time = 26
+length = 10
+timegap = 1
+framegap = 2
+trans = add
+palbright = 10,10,10
+palcontrast = 225,255,255
+paladd = 0,0,0
+palmul = .75,.75,.75
+
+[State 610, Kick]
+type = HitDef
+triggerall = !MoveContact
+trigger1 = 1
+attr = A, NA
+animtype = medium
+damage = 34, 8
+hitflag = MAFDE
+guardflag = MA
+pausetime = 11,11
+sparkno = -1
+guard.sparkno = S7000
+hitsound = S1,14
+guardsound = S4,1
+ground.type = Trip
+ground.slidetime = 11
+ground.hittime = 13
+ground.velocity = -3,-4
+air.velocity = -2.2,-3.2
+fall = 1
+sprpriority = 2
+envshake.time = 6
+
+[State 610, Spark]
+type = Explod
+trigger1 = MoveContact = 1 && NumExplod(7001) = 0
+anim = 7010
+ID = 7001
+postype = p2
+pos = 0,-30
+facing = -1
+sprpriority = 5
+removetime = -2
+bindtime = 1
+ownpal = 1
+scale = .6*Helper(999999),Fvar(16),.6*Helper(999999),Fvar(16)
+ontop = 1
+ignorehitpause = 1
+
+[State 610, Bounce Off]
+type = ChangeState
+trigger1 = MoveContact
+value = 3350
+
+[State 610, Land]
+type = ChangeState
+trigger1 = Pos Y >= 0 && Vel Y > 0 && Time > 0
+value = 3303
+
+[State 610, Missed]
+type = ChangeState
+trigger1 = Time > 40
+value = 50
+ctrl = 1
+
+[Statedef 3350]
+type = A
+movetype = I
+physics = A
+ctrl = 0
+anim = 3302
+sprpriority = 2
+
+[State 3350, Back And Up]
+type = VelSet
+trigger1 = Time = 0
+x = -4
+y = -7
+
+[State 3350, Free To Dive Again]
+type = ChangeState
+trigger1 = Time >= 13
+value = 50
+ctrl = 1
