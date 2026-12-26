@@ -1998,8 +1998,8 @@
   "author": "Ultimate MUGEN",
   "title": "Sylene Vashti",
   "parity": null,
-  "bytes": 11757354,
-  "sha256": "9dbca7b18690dedabc28ec0975339ccb5bc988837a59f577deed6d8656f1eddf",
+  "bytes": 11794219,
+  "sha256": "28759a789751211a55d5ce41ce27c36c0d50d93558e6c5848d8e0fc30e5093c9",
   "zip": "umf/Sylene_UMF.zip",
   "preview": "previews/umf/Sylene_UMF.png"
  },
@@ -2106,8 +2106,8 @@
   "author": "Ultimate MUGEN",
   "title": "Valdric Morn",
   "parity": null,
-  "bytes": 9805602,
-  "sha256": "8815b6e5da3ecb1cdf4d37aada37faa5fd2f833802eac47faf33694d2b0111ac",
+  "bytes": 9876494,
+  "sha256": "9e316b489448cafd5eb5f06aedd750b8c6df29ca272fdc78405444c666ed13f0",
   "zip": "umf/Valdric_UMF.zip",
   "preview": "previews/umf/Valdric_UMF.png"
  },
@@ -2194,8 +2194,8 @@
   "author": "Ultimate MUGEN",
   "title": "VX-9 Volta",
   "parity": null,
-  "bytes": 6713217,
-  "sha256": "9872824ceca6c37151d97dcf7ec46c0e183b2b41bbfcf446b197d49e06460544",
+  "bytes": 6836527,
+  "sha256": "60833884c40bcb3f7a7a57e4d2215690db3cd31110134655e3c03ff2d3daa1bf",
   "zip": "umf/Volta_UMF.zip",
   "preview": "previews/umf/Volta_UMF.png"
  },
