@@ -10,6 +10,7 @@ import zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.dirname(HERE)]
+from balance import apply_document  # noqa: E402
 from bundle import LEXICON, profile, speech  # noqa: E402
 from ladder import links  # noqa: E402
 from pack_umf import build as zip_folder  # noqa: E402
@@ -61,8 +62,10 @@ def write_folder(name, found):
     path = os.path.join(ROOT, "umf", pack, f"{pack_id(name)}.json")
     with open(path, encoding="utf-8") as fh:
         layer = json.load(fh)
+    doc = tell(name, layer, found)
+    apply_document(doc, name)
     with open(path, "w", encoding="utf-8") as fh:
-        fh.write(json.dumps(tell(name, layer, found), indent=2, ensure_ascii=False, sort_keys=True))
+        fh.write(json.dumps(doc, indent=2, ensure_ascii=False, sort_keys=True))
     return zip_folder(pack)
 
 

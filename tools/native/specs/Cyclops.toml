@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "beam", name = "Mega Optic Sweep", pose = 3000, size = 17, damage = 370 }
 ultimate = { do = "beam", name = "Unrestrained Gaze", pose = 3400, size = 20, damage = 520 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Cyclops Ember Lance"
+newSuper = "Cyclops Ember Judgement"

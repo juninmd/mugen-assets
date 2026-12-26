@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "beam", name = "Sonic Disruptor", pose = 3000, size = 18 }
 ultimate = { do = "rain", name = "Boom Tube Barrage", pose = 3100, n = 10, size = 20 }
+
+[balance]
+archetype = "zoner"
+life = 970
+attack = 98
+defense = 102
+meterRegen = 0.32
+newSpecial = "Cyborg Volt Lance"
+newSuper = "Cyborg Volt Judgement"

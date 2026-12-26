@@ -32,3 +32,12 @@ specials = [
 ]
 super = { do = "rush", name = "Adamantium Cyclone", pose = [1000, 3204, 800, 1000, 3204, 3010], speed = 5 }
 ultimate = { do = "rush", name = "Weapon X Unleashed", pose = [1000, 800, 3204, 3000, 1000, 3204, 800, 3010], speed = 6 }
+
+[balance]
+archetype = "rushdown"
+life = 1000
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Wolverine Stone Rush"
+newSuper = "Wolverine Stone Tempest"

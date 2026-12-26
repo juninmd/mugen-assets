@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "beam", name = "Masenko Overdrive", pose = 1200, size = 15, element = "light", color = "#ffe86a" }
 ultimate = { do = "beam", name = "One-Armed Kamehameha", pose = 1400, size = 20, element = "light", color = "#8ad8ff" }
+
+[balance]
+archetype = "allrounder"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.40
+newSpecial = "Teen Gohan SSJ2 Volt Step"
+newSuper = "Teen Gohan SSJ2 Volt Art"

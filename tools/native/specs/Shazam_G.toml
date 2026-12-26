@@ -29,3 +29,12 @@ specials = [
 ]
 super = { do = "rush", name = "Fists of Hercules", pose = [200, 210, 230, 250, 1102], speed = 6 }
 ultimate = { do = "bolt", name = "Wrath of Zeus", pose = 3500, n = 7, size = 26 }
+
+[balance]
+archetype = "allrounder"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.40
+newSpecial = "Shazam Volt Step"
+newSuper = "Shazam Volt Art"

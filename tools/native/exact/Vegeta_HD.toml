@@ -90,3 +90,14 @@ intro = [["Old moves, same bruises. Shall we?", "Golpes antigos, mesmos hematoma
 taunt = [["Take your time. I enjoy watching you think.", "Sem pressa. Gosto de ver você pensando.", "Tómate tu tiempo. Me gusta verte pensar."], ["My shadow hits harder than that.", "A minha sombra bate mais forte que isso.", "Mi sombra pega más fuerte que eso."]]
 win = [["Age is only a number. So is your defeat.", "Idade é só um número. A sua derrota também.", "La edad es solo un número. Tu derrota también."], ["Next. And bring someone taller.", "Próximo. E tragam alguém mais alto.", "El siguiente. Y traigan a alguien más alto."]]
 low = [["A scratch. I have had worse from doors.", "Um arranhão. Já apanhei mais de portas.", "Un rasguño. Me han dado más duro las puertas."]]
+
+[[moves]]
+do = "rush"
+name = "Vegeta HD Volt Lance"
+pose = 2800
+
+[[moves]]
+do = "nova"
+name = "Vegeta HD Volt Judgement"
+pose = 210
+super = true

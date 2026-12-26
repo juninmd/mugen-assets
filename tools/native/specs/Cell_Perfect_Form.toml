@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "beam", name = "Cell Games Finale", pose = 1400, size = 17 }
 ultimate = { do = "nova", name = "Self-Destruction", pose = 1100, size = 80 }
+
+[balance]
+archetype = "allrounder"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.40
+newSpecial = "Perfect Cell Radiance Step"
+newSuper = "Perfect Cell Radiance Art"

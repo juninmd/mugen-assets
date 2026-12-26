@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "nova", name = "Steel Cage Explosion", pose = 3050 }
 ultimate = { do = "rush", name = "Title Defense", pose = [200, 210, 1000, 1150, 1201, 3060], speed = 5 }
+
+[balance]
+archetype = "bruiser"
+life = 1120
+attack = 108
+defense = 104
+meterRegen = 0.28
+newSpecial = "El Ortega Ember Breaker"
+newSuper = "El Ortega Ember Quake"

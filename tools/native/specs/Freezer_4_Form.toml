@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "pillar", name = "Nova Strike Eruption", pose = 1500, n = 4, size = 26 }
 ultimate = { do = "rain", name = "End of Planet Namek", pose = 1500, n = 1, size = 76 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Frieza Umbra Lance"
+newSuper = "Frieza Umbra Judgement"

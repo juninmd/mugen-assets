@@ -29,3 +29,12 @@ specials = [
 ]
 super = { do = "pillar", name = "Eight Wine Cups", pose = 3010, n = 5, size = 26 }
 ultimate = { do = "rush", name = "Forbidden 1211: Moonlit Maiden", pose = [200, 210, 1200, 1201, 1310, 1400, 1210], speed = 6 }
+
+[balance]
+archetype = "rushdown"
+life = 1000
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Iori Yagami Ember Rush"
+newSuper = "Iori Yagami Ember Tempest"

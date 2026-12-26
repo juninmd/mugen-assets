@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "rain", name = "C2 Carpet Bombing", pose = 1400, n = 8, shape = "impact", size = 18 }
 ultimate = { do = "nova", name = "C0 Ultimate Art", pose = 1100, size = 84 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 98
+defense = 100
+meterRegen = 0.32
+newSpecial = "Deidara Ember Lance"
+newSuper = "Deidara Ember Judgement"

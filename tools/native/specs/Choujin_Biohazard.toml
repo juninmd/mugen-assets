@@ -44,3 +44,12 @@ specials = [
 ]
 super = { do = "clones", name = "Undead March", pose = "none", body = 1010, n = 5, speed = 3, from = "back", time = 150 }
 ultimate = { do = "clones", name = "Tyrant Unleashed", pose = "none", body = 1310, n = 3, speed = 5, from = "back", time = 110 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Biohazard Horde Umbra Lance"
+newSuper = "Biohazard Horde Umbra Judgement"

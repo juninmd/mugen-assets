@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "rush", name = "Seven Mantis Stars", pose = [1000, 1003, 1007, 1100, 3000], speed = 5.5 }
 ultimate = { do = "clones", name = "Shadow of the Mantis", pose = 3000, body = 100, n = 5 }
+
+[balance]
+archetype = "rushdown"
+life = 940
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Yang Lee Gale Rush"
+newSuper = "Yang Lee Gale Tempest"

@@ -31,3 +31,12 @@ specials = [
 ]
 super = { do = "rush", name = "Shining Sword Attack", pose = [300, 310, 610, 200, 3001], speed = 6.5 }
 ultimate = { do = "beam", name = "Galick Gun of Hope", pose = 1400, size = 20, color = "#c88aff" }
+
+[balance]
+archetype = "rushdown"
+life = 1000
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Super Trunks Radiance Rush"
+newSuper = "Super Trunks Radiance Tempest"

@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "pillar", name = "Extending Staff", pose = 3200, n = 4, size = 22, element = "earth", color = "#ffd23a" }
 ultimate = { do = "wave", name = "Great Ape Flame", pose = 3100, n = 4, size = 52 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 100
+defense = 98
+meterRegen = 0.32
+newSpecial = "SonSon Ember Lance"
+newSuper = "SonSon Ember Judgement"

@@ -29,3 +29,12 @@ specials = [
 ]
 super = { do = "rain", name = "House of Cards", pose = 3000, n = 8, size = 12, damage = 285 }
 ultimate = { do = "nova", name = "New Sun", pose = 4000, size = 70 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Gambit Ember Lance"
+newSuper = "Gambit Ember Judgement"

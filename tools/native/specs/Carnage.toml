@@ -37,3 +37,12 @@ ultimate = { do = "rush", name = "Maximum Slaughter", pose = [200, 210, 220, 222
 sprite = [3002, 0]
 bust = [5, 45, 125, 185]
 face = [22, 62, 92, 132]
+
+[balance]
+archetype = "rushdown"
+life = 1000
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Carnage Umbra Rush"
+newSuper = "Carnage Umbra Tempest"

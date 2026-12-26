@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "rush", name = "Infinite Mass Rush", pose = [200, 210, 3001, 3002, 2650], speed = 9 }
 ultimate = { do = "rush", name = "Speed Force Barrage", pose = [200, 210, 220, 230, 2001, 3001, 3100, 3710, 4000], speed = 9 }
+
+[balance]
+archetype = "glass"
+life = 950
+attack = 112
+defense = 95
+meterRegen = 0.50
+newSpecial = "The Flash Volt Flurry"
+newSuper = "The Flash Volt Overdrive"

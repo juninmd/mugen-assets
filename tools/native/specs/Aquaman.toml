@@ -29,3 +29,12 @@ specials = [
 ]
 super = { do = "pillar", name = "Call of the Deep", pose = 3000, n = 4 }
 ultimate = { do = "wave", name = "Wrath of the Seven Seas", pose = 3500, n = 3, size = 58, speed = 6 }
+
+[balance]
+archetype = "allrounder"
+life = 1000
+attack = 106
+defense = 100
+meterRegen = 0.40
+newSpecial = "Aquaman Tide Step"
+newSuper = "Aquaman Tide Art"

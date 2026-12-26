@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "shot", name = "Destructo Disc Hexa", pose = 400, n = 6, shape = "crescent", size = 15, speed = 7, fan = 1.2 }
 ultimate = { do = "beam", name = "Turtle School Kamehameha", pose = 1400, size = 19, color = "#8ad8ff" }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 98
+defense = 100
+meterRegen = 0.32
+newSpecial = "Krillin Radiance Lance"
+newSuper = "Krillin Radiance Judgement"

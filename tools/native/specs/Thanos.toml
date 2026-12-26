@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "rain", name = "Moon of Titan", pose = 1020, n = 6, size = 34, element = "earth", color = "#b08ac8" }
 ultimate = { do = "nova", name = "The Snap", pose = 3000, size = 88, color = "#ffd86a" }
+
+[balance]
+archetype = "boss"
+life = 1400
+attack = 112
+defense = 108
+meterRegen = 0.24
+newSpecial = "Thanos Umbra Decree"
+newSuper = "Thanos Umbra Cataclysm"

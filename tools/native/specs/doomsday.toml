@@ -31,3 +31,12 @@ specials = [
 ]
 super = { do = "pillar", name = "Bone Eruption", pose = 440, n = 4, size = 32 }
 ultimate = { do = "rush", name = "Death of a Hero", pose = [210, 220, 230, 400, 240, 450, 430], speed = 6.5 }
+
+[balance]
+archetype = "boss"
+life = 1400
+attack = 112
+defense = 108
+meterRegen = 0.24
+newSpecial = "Doomsday Stone Decree"
+newSuper = "Doomsday Stone Cataclysm"

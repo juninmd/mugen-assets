@@ -29,3 +29,12 @@ specials = [
 ]
 super = { do = "beam", name = "Hell's Flash Zero", pose = 3000, size = 17, element = "light", color = "#ffe08a" }
 ultimate = { do = "pillar", name = "Volcanic Hell's Flash", pose = 3200, n = 5, size = 32 }
+
+[balance]
+archetype = "bruiser"
+life = 1120
+attack = 108
+defense = 110
+meterRegen = 0.28
+newSpecial = "Android 16 Stone Breaker"
+newSuper = "Android 16 Stone Quake"

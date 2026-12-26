@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "rain", name = "Quiver Emptier", pose = 3000, n = 9, shape = "bolt", size = 14 }
 ultimate = { do = "pillar", name = "Star City Justice", pose = 3001, n = 5, size = 28 }
+
+[balance]
+archetype = "zoner"
+life = 970
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Green Arrow Ember Lance"
+newSuper = "Green Arrow Ember Judgement"

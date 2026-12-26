@@ -60,3 +60,12 @@ photo = [
 look = [
   { act = 7, hair = ["#06070e", "#1a1e30", "#2c3350", "#b8c4e4"] },
 ]
+
+[balance]
+archetype = "allrounder"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.40
+newSpecial = "Goku Ultra Instinct Radiance Step"
+newSuper = "Goku Ultra Instinct Radiance Art"

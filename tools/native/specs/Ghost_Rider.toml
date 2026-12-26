@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "pillar", name = "Highway to Hell", pose = 3000, n = 4, size = 28 }
 ultimate = { do = "beam", name = "Zarathos Judgment", pose = 3050, size = 18 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Ghost Rider Ember Lance"
+newSuper = "Ghost Rider Ember Judgement"

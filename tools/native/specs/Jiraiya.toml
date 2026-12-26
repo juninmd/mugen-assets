@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "nova", name = "Massive Rasengan", pose = 1100, size = 60, color = "#6ac8ff", element = "wind" }
 ultimate = { do = "rain", name = "Toad Mountain Bath", pose = 1500, n = 10, size = 22 }
+
+[balance]
+archetype = "allrounder"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.40
+newSpecial = "Jiraiya Ember Step"
+newSuper = "Jiraiya Ember Art"

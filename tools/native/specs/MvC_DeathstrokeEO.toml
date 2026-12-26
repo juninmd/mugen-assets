@@ -31,3 +31,12 @@ specials = [
 ]
 super = { do = "rush", name = "Contract Killer", pose = [200, 210, 1000, 1100, 1120, 1300], speed = 6 }
 ultimate = { do = "shot", name = "Ravager Protocol", pose = 3000, n = 10, shape = "bolt", size = 9, speed = 10, fan = 0.7 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Deathstroke Ember Lance"
+newSuper = "Deathstroke Ember Judgement"

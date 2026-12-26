@@ -62,35 +62,60 @@
     ]
   },
   "stats": {
-    "airDashes": 2,
-    "life": 1000,
-    "power": 3000,
-    "attack": 110,
+    "airDashes": 1,
+    "airJumps": 1,
+    "attack": 106,
     "defense": 104,
-    "walk": [
-      4.4,
-      3.0
-    ],
-    "run": [
-      8.2,
-      5.4
-    ],
+    "height": 100,
     "jump": [
       -8.8,
       -2.8,
       0,
+      3
+    ],
+    "life": 1000,
+    "power": 3000,
+    "run": [
+      7.6,
+      5.4
+    ],
+    "walk": [
+      3.8,
       3.0
     ],
-    "airJumps": 1,
-    "height": 100,
     "width": [
       16,
       15
     ]
   },
   "passives": {
+    "meterRegen": 0.4,
     "signature": {
-      "name": "Voo Silencioso"
+      "decayDelaySeconds": 2.5,
+      "decayPerSecond": 14,
+      "drainOnSuper": true,
+      "gainHit": 6,
+      "gainHurt": 3,
+      "gainSpecial": 12,
+      "max": 100,
+      "name": "Voo Silencioso",
+      "tiers": [
+        {
+          "at": 34,
+          "attack": 1.08,
+          "speed": 1.04
+        },
+        {
+          "at": 67,
+          "attack": 1.18,
+          "speed": 1.08
+        },
+        {
+          "at": 100,
+          "attack": 1.32,
+          "speed": 1.12
+        }
+      ]
     }
   },
   "abilities": {
@@ -99,53 +124,65 @@
         110,
         95,
         40
-      ]
+      ],
+      "shake": true
+    },
+    "fly": {
+      "cost": 35,
+      "fwdAnim": "flyForward",
+      "input": "b+c",
+      "speed": 4
     },
     "forms": [
       {
-        "id": "cabure_moon",
-        "name": "Lua Cheia",
-        "cost": 1000,
         "attack": 1.3,
+        "cost": 1000,
         "defense": 1.2,
-        "replaceMoves": false,
+        "id": "cabure_moon",
         "moves": [
           {
-            "id": "moon_flight",
-            "name": "Full Moon Flight",
-            "input": "~D, DF, F, a+b",
-            "kind": "special",
             "anim": "gale",
             "cost": 300,
+            "id": "moon_flight",
+            "input": "~D, DF, F, a+b",
+            "kind": "special",
+            "name": "Full Moon Flight",
             "projectile": {
-              "at": 2,
               "anim": "owlMoonFx",
-              "hitAnim": "owlHit",
-              "speed": [
-                9,
-                0
-              ],
-              "offset": [
-                62,
-                -70
-              ],
-              "damage": 30,
-              "hits": 6,
-              "level": "heavy",
-              "removeTime": 90,
+              "at": 2,
+              "damage": 21.33,
               "element": "wind",
+              "hitAnim": "owlHit",
               "hitSound": [
                 210,
                 3
               ],
-              "ownSound": true,
-              "priority": 7,
-              "missTime": 3,
+              "hits": 6,
               "knockback": [
                 -5,
                 -2
+              ],
+              "level": "heavy",
+              "missTime": 3,
+              "offset": [
+                62,
+                -70
+              ],
+              "ownSound": true,
+              "priority": 1,
+              "removeTime": 90,
+              "speed": [
+                9,
+                0
               ]
             },
+            "quake": [
+              {
+                "amp": 3,
+                "at": 2,
+                "time": 12
+              }
+            ],
             "sounds": [
               {
                 "at": 1,
@@ -162,26 +199,21 @@
                 ]
               }
             ],
-            "quake": [
-              {
-                "at": 2,
-                "time": 12,
-                "amp": 3
-              }
-            ],
             "vfx": [
               {
-                "at": 2,
                 "anim": "fxSlash",
+                "at": 2,
+                "follow": true,
                 "offset": [
                   44,
                   -56
-                ],
-                "follow": true
+                ]
               }
             ]
           }
-        ]
+        ],
+        "name": "Lua Cheia",
+        "replaceMoves": false
       }
     ]
   },
@@ -1093,21 +1125,7 @@
   },
   "moves": [
     {
-      "id": "jab",
-      "name": "Quill Cut",
-      "hits": [
-        {
-          "at": 2,
-          "damage": 30,
-          "level": "light",
-          "hitstun": 14,
-          "pausetime": [
-            6,
-            6
-          ]
-        }
-      ],
-      "walk": "jab",
+      "anim": "jab",
       "cancels": [
         "strong",
         "lkick",
@@ -1118,48 +1136,226 @@
         "tempest",
         "dragon",
         "stormrush"
-      ]
-    },
-    {
-      "id": "jab2",
-      "name": "Returning Quill",
+      ],
       "hits": [
         {
           "at": 2,
-          "damage": 30,
+          "damage": 24.0,
+          "hitstun": 14,
           "level": "light",
-          "hitstun": 15,
           "pausetime": [
             6,
             6
           ]
         }
       ],
-      "walk": "chain_jab2"
-    },
-    {
-      "id": "jab3",
-      "name": "Talon Fall",
-      "hits": [
+      "id": "jab",
+      "input": "x",
+      "kind": "normal",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            3.84,
+            0
+          ]
+        },
         {
           "at": 2,
-          "damage": 46,
-          "level": "medium",
-          "knockback": [
-            -4,
+          "vel": [
+            2.33,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            1.11,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            -0.15,
             0
           ]
         }
       ],
-      "walk": "chain_jab3"
+      "name": "Quill Cut",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            0
+          ]
+        }
+      ]
     },
     {
-      "id": "strong",
-      "name": "Wide Feather",
+      "anim": "chain_jab2",
+      "cancels": [
+        "gale",
+        "rise"
+      ],
       "hits": [
         {
           "at": 2,
-          "damage": 58,
+          "damage": 24.0,
+          "hitstun": 15,
+          "level": "light",
+          "pausetime": [
+            6,
+            6
+          ]
+        }
+      ],
+      "id": "jab2",
+      "input": "x",
+      "kind": "normal",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            0.39,
+            0
+          ]
+        },
+        {
+          "at": 2,
+          "vel": [
+            0.56,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            0.06,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            -0.18,
+            0
+          ]
+        }
+      ],
+      "name": "Returning Quill",
+      "rekka": {
+        "after": [
+          "jab"
+        ],
+        "contact": true,
+        "window": [
+          1,
+          18
+        ]
+      },
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "anim": "chain_jab3",
+      "cancels": [
+        "gale",
+        "rise"
+      ],
+      "hits": [
+        {
+          "at": 2,
+          "damage": 46,
+          "hitstun": 18,
+          "knockback": [
+            -4,
+            0
+          ],
+          "level": "medium"
+        }
+      ],
+      "id": "jab3",
+      "input": "x",
+      "kind": "normal",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            2.84,
+            0
+          ]
+        },
+        {
+          "at": 2,
+          "vel": [
+            2.46,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            0.74,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            -0.05,
+            0
+          ]
+        }
+      ],
+      "name": "Talon Fall",
+      "rekka": {
+        "after": [
+          "jab2"
+        ],
+        "contact": true,
+        "window": [
+          1,
+          13
+        ]
+      },
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "anim": "strong",
+      "cancels": [
+        "hkick",
+        "sweep",
+        "gale",
+        "rise",
+        "tempest",
+        "typhoon",
+        "triad",
+        "dragon",
+        "ex_rise",
+        "ult_triad"
+      ],
+      "hits": [
+        {
+          "at": 2,
+          "damage": 46.0,
+          "hitstun": 18,
           "level": "medium",
           "pausetime": [
             10,
@@ -1167,90 +1363,40 @@
           ]
         }
       ],
-      "walk": "strong"
-    },
-    {
-      "id": "strong2",
-      "name": "Heavy Talon",
-      "hits": [
+      "id": "strong",
+      "input": "y",
+      "kind": "normal",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            0.14,
+            0
+          ]
+        },
         {
           "at": 2,
-          "damage": 56,
-          "level": "medium",
-          "knockback": [
-            -4,
+          "vel": [
+            0.58,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            0.02,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            -0.21,
             0
           ]
         }
       ],
-      "walk": "chain_strong2"
-    },
-    {
-      "id": "lkick",
-      "name": "Grass Reaper",
-      "hits": [
-        {
-          "at": 2,
-          "damage": 38,
-          "level": "light",
-          "guard": "low",
-          "hitstun": 15,
-          "pausetime": [
-            7,
-            7
-          ]
-        }
-      ],
-      "walk": "lkick"
-    },
-    {
-      "id": "lkick2",
-      "name": "Rising Quill",
-      "hits": [
-        {
-          "at": 2,
-          "damage": 34,
-          "level": "light",
-          "hitstun": 15
-        }
-      ],
-      "walk": "chain_lkick2"
-    },
-    {
-      "id": "lkick3",
-      "name": "Rising Talon",
-      "hits": [
-        {
-          "at": 2,
-          "damage": 50,
-          "level": "medium",
-          "knockback": [
-            -4,
-            0
-          ]
-        }
-      ],
-      "walk": "chain_lkick3"
-    },
-    {
-      "id": "hkick",
-      "name": "Great Feather",
-      "hits": [
-        {
-          "at": 2,
-          "damage": 76,
-          "level": "heavy",
-          "knockback": [
-            -4,
-            -1
-          ],
-          "pausetime": [
-            12,
-            12
-          ]
-        }
-      ],
-      "walk": "hkick",
+      "name": "Wide Feather",
       "sounds": [
         {
           "at": 1,
@@ -1262,216 +1408,1253 @@
       ]
     },
     {
-      "id": "cjab",
-      "name": "Low Quill",
-      "hits": [
-        {
-          "at": 2,
-          "damage": 26,
-          "level": "light",
-          "hitstun": 13
-        }
-      ]
-    },
-    {
-      "id": "cjab2",
-      "name": "Low Returning Quill",
-      "hits": [
-        {
-          "at": 2,
-          "damage": 26,
-          "level": "light",
-          "hitstun": 13
-        }
-      ]
-    },
-    {
-      "id": "clk",
-      "name": "Root Cutter",
-      "hits": [
-        {
-          "at": 2,
-          "damage": 32,
-          "level": "light",
-          "guard": "low",
-          "hitstun": 14
-        }
-      ]
-    },
-    {
-      "id": "sweep",
-      "name": "Burrow Sweep",
-      "hits": [
-        {
-          "at": 2,
-          "damage": 60,
-          "level": "heavy",
-          "guard": "low",
-          "launch": true,
-          "knockback": [
-            -2,
-            -3
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ajab",
-      "name": "Air Quill",
-      "hits": [
-        {
-          "at": 2,
-          "damage": 32,
-          "level": "light",
-          "guard": "high"
-        }
-      ]
-    },
-    {
-      "id": "ajab2",
-      "name": "Air Returning Quill",
-      "hits": [
-        {
-          "at": 2,
-          "damage": 32,
-          "level": "light",
-          "guard": "high"
-        }
-      ]
-    },
-    {
-      "id": "akick",
-      "name": "Air Great Feather",
-      "hits": [
-        {
-          "at": 2,
-          "damage": 62,
-          "level": "heavy",
-          "guard": "high"
-        }
-      ]
-    },
-    {
-      "id": "overhead",
-      "name": "Night Chop",
-      "hits": [
-        {
-          "at": 2,
-          "damage": 58,
-          "level": "medium",
-          "guard": "high"
-        }
-      ],
-      "walk": "overhead"
-    },
-    {
-      "id": "launcher",
-      "name": "Updraft Cut",
-      "hits": [
-        {
-          "at": 2,
-          "damage": 56,
-          "level": "heavy",
-          "launch": true,
-          "knockback": [
-            -1.5,
-            -8
-          ]
-        }
-      ],
-      "walk": "launcher"
-    },
-    {
-      "id": "lunge",
-      "name": "Swooping Cut",
-      "hits": [
-        {
-          "at": 2,
-          "damage": 52,
-          "level": "medium"
-        }
-      ],
-      "walk": "lunge"
-    },
-    {
-      "id": "string_a",
-      "name": "Feather Step",
-      "hits": [
-        {
-          "at": 2,
-          "damage": 44,
-          "level": "medium"
-        }
-      ],
-      "walk": "stringA",
+      "anim": "chain_strong2",
       "cancels": [
         "gale",
         "rise"
-      ]
-    },
-    {
-      "id": "divekick",
-      "name": "Pouncing Cut"
-    },
-    {
-      "id": "falcondive",
-      "name": "Moonlit Pounce"
-    },
-    {
-      "id": "slide",
-      "name": "Hollow Slide"
-    },
-    {
-      "id": "stormtoss",
-      "name": "Wing Buffet"
-    },
-    {
-      "id": "escape_burst",
-      "name": "Startled Flight"
-    },
-    {
-      "id": "storm_end",
-      "name": "Last Quill",
+      ],
       "hits": [
         {
           "at": 2,
-          "damage": 52,
-          "level": "heavy",
-          "launch": true,
+          "damage": 46.0,
+          "hitstun": 18,
           "knockback": [
-            -3,
-            -6
+            -4,
+            0
+          ],
+          "level": "medium"
+        }
+      ],
+      "id": "strong2",
+      "input": "y",
+      "kind": "normal",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            2.84,
+            0
+          ]
+        },
+        {
+          "at": 2,
+          "vel": [
+            2.46,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            0.56,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            -0.13,
+            0
+          ]
+        }
+      ],
+      "name": "Heavy Talon",
+      "rekka": {
+        "after": [
+          "strong"
+        ],
+        "contact": true,
+        "window": [
+          3,
+          28
+        ]
+      },
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            1
           ]
         }
       ]
     },
     {
-      "id": "gale",
-      "name": "Low Flight",
-      "projectile": {
+      "anim": "lkick",
+      "cancels": [
+        "strong",
+        "hkick",
+        "sweep",
+        "gale",
+        "rise",
+        "tempest",
+        "dragon"
+      ],
+      "hits": [
+        {
+          "at": 2,
+          "damage": 24.0,
+          "guard": "low",
+          "hitstun": 15,
+          "level": "light",
+          "pausetime": [
+            7,
+            7
+          ]
+        }
+      ],
+      "id": "lkick",
+      "input": "a",
+      "kind": "normal",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            1.11,
+            0
+          ]
+        },
+        {
+          "at": 2,
+          "vel": [
+            3.32,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            4.49,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            2.29,
+            0
+          ]
+        }
+      ],
+      "name": "Grass Reaper",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "anim": "chain_lkick2",
+      "cancels": [
+        "gale",
+        "rise"
+      ],
+      "hits": [
+        {
+          "at": 2,
+          "damage": 24.0,
+          "hitstun": 15,
+          "level": "light"
+        }
+      ],
+      "id": "lkick2",
+      "input": "a",
+      "kind": "normal",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            3.84,
+            0
+          ]
+        },
+        {
+          "at": 2,
+          "vel": [
+            2.33,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            1.11,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            -0.15,
+            0
+          ]
+        }
+      ],
+      "name": "Rising Quill",
+      "rekka": {
+        "after": [
+          "lkick"
+        ],
+        "contact": true,
+        "window": [
+          1,
+          20
+        ]
+      },
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "anim": "chain_lkick3",
+      "cancels": [
+        "gale",
+        "rise"
+      ],
+      "hits": [
+        {
+          "at": 2,
+          "damage": 46.0,
+          "hitstun": 18,
+          "knockback": [
+            -4,
+            0
+          ],
+          "level": "medium"
+        }
+      ],
+      "id": "lkick3",
+      "input": "a",
+      "kind": "normal",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            2.84,
+            0
+          ]
+        },
+        {
+          "at": 2,
+          "vel": [
+            2.46,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            0.56,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            -0.13,
+            0
+          ]
+        }
+      ],
+      "name": "Rising Talon",
+      "rekka": {
+        "after": [
+          "lkick2"
+        ],
+        "contact": true,
+        "window": [
+          1,
+          14
+        ]
+      },
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "anim": "hkick",
+      "cancels": [
+        "gale",
+        "rise",
+        "tempest",
+        "typhoon",
+        "triad",
+        "dragon",
+        "ex_rise",
+        "ult_triad"
+      ],
+      "hits": [
+        {
+          "at": 2,
+          "damage": 70.0,
+          "hitstun": 22,
+          "knockback": [
+            -4,
+            -1
+          ],
+          "level": "heavy",
+          "pausetime": [
+            12,
+            12
+          ]
+        }
+      ],
+      "id": "hkick",
+      "input": "b",
+      "kind": "normal",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            4.81,
+            0
+          ]
+        },
+        {
+          "at": 2,
+          "vel": [
+            4.26,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            0,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            0,
+            0
+          ]
+        }
+      ],
+      "name": "Great Feather",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "anim": "cjab",
+      "cancels": [
+        "strong",
+        "lkick",
+        "clk",
+        "sweep",
+        "gale",
+        "rise",
+        "tempest",
+        "dragon",
+        "ex_rise",
+        "typhoon",
+        "triad",
+        "ult_triad"
+      ],
+      "hits": [
+        {
+          "at": 2,
+          "damage": 24.0,
+          "hitstun": 13,
+          "level": "light"
+        }
+      ],
+      "id": "cjab",
+      "input": "x",
+      "kind": "normal",
+      "name": "Low Quill",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            0
+          ]
+        }
+      ],
+      "when": "crouch"
+    },
+    {
+      "anim": "chain_cjab2",
+      "cancels": [],
+      "hits": [
+        {
+          "at": 2,
+          "damage": 24.0,
+          "hitstun": 13,
+          "level": "light"
+        }
+      ],
+      "id": "cjab2",
+      "input": "x",
+      "kind": "normal",
+      "name": "Low Returning Quill",
+      "rekka": {
+        "after": [
+          "cjab"
+        ],
+        "contact": true,
+        "window": [
+          1,
+          17
+        ]
+      },
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            0
+          ]
+        }
+      ],
+      "when": "crouch"
+    },
+    {
+      "anim": "clk",
+      "cancels": [
+        "strong",
+        "hkick",
+        "sweep",
+        "gale",
+        "rise",
+        "tempest",
+        "dragon",
+        "ex_rise",
+        "typhoon",
+        "triad",
+        "ult_triad"
+      ],
+      "hits": [
+        {
+          "at": 2,
+          "damage": 24.0,
+          "guard": "low",
+          "hitstun": 14,
+          "level": "light"
+        }
+      ],
+      "id": "clk",
+      "input": "a",
+      "kind": "normal",
+      "name": "Root Cutter",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            0
+          ]
+        }
+      ],
+      "when": "crouch"
+    },
+    {
+      "anim": "sweep",
+      "hits": [
+        {
+          "at": 2,
+          "damage": 70.0,
+          "guard": "low",
+          "hitstun": 24,
+          "knockback": [
+            -2,
+            -3
+          ],
+          "launch": true,
+          "level": "heavy"
+        }
+      ],
+      "id": "sweep",
+      "input": "b",
+      "kind": "normal",
+      "name": "Burrow Sweep",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            1
+          ]
+        }
+      ],
+      "when": "crouch"
+    },
+    {
+      "anim": "ajab",
+      "hits": [
+        {
+          "at": 2,
+          "damage": 24.0,
+          "guard": "high",
+          "hitstun": 16,
+          "level": "light"
+        }
+      ],
+      "id": "ajab",
+      "input": "x",
+      "kind": "normal",
+      "name": "Air Quill",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            0
+          ]
+        }
+      ],
+      "when": "air"
+    },
+    {
+      "anim": "chain_ajab2",
+      "cancels": [],
+      "hits": [
+        {
+          "at": 2,
+          "damage": 24.0,
+          "guard": "high",
+          "hitstun": 16,
+          "level": "light"
+        }
+      ],
+      "id": "ajab2",
+      "input": "x",
+      "kind": "normal",
+      "name": "Air Returning Quill",
+      "rekka": {
+        "after": [
+          "ajab"
+        ],
+        "contact": true,
+        "window": [
+          1,
+          18
+        ]
+      },
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            0
+          ]
+        }
+      ],
+      "when": "air"
+    },
+    {
+      "anim": "akick",
+      "hits": [
+        {
+          "at": 2,
+          "damage": 70.0,
+          "guard": "high",
+          "hitstun": 22,
+          "level": "heavy"
+        }
+      ],
+      "id": "akick",
+      "input": "b",
+      "kind": "normal",
+      "name": "Air Great Feather",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            1
+          ]
+        }
+      ],
+      "when": "air"
+    },
+    {
+      "anim": "overhead",
+      "hits": [
+        {
+          "at": 2,
+          "damage": 46.0,
+          "guard": "high",
+          "hitstun": 18,
+          "level": "medium"
+        }
+      ],
+      "id": "overhead",
+      "input": "x+b",
+      "kind": "normal",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            3.85,
+            0
+          ]
+        },
+        {
+          "at": 2,
+          "vel": [
+            4.26,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            0,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            0,
+            0
+          ]
+        }
+      ],
+      "name": "Night Chop",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "anim": "launcher",
+      "cancels": [
+        "gale",
+        "tempest",
+        "dragon",
+        "stormrush",
+        "ex_rise",
+        "typhoon",
+        "triad",
+        "ult_triad"
+      ],
+      "hits": [
+        {
+          "at": 2,
+          "damage": 70.0,
+          "hitstun": 24,
+          "knockback": [
+            -1.5,
+            -8
+          ],
+          "launch": true,
+          "level": "heavy"
+        }
+      ],
+      "id": "launcher",
+      "input": "y",
+      "kind": "normal",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            0.71,
+            0
+          ]
+        },
+        {
+          "at": 2,
+          "vel": [
+            1.49,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            1.28,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            1.23,
+            0
+          ]
+        }
+      ],
+      "name": "Updraft Cut",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            1
+          ]
+        }
+      ],
+      "when": "crouch"
+    },
+    {
+      "afterimage": {
+        "at": 1,
+        "framegap": 2,
+        "length": 6,
+        "palAdd": [
+          15,
+          55,
+          95
+        ],
+        "palMul": [
+          0.85,
+          0.95,
+          1
+        ],
+        "time": 18,
+        "trans": "add"
+      },
+      "anim": "lunge",
+      "cancels": [
+        "ex_rise",
+        "typhoon",
+        "triad",
+        "ult_triad"
+      ],
+      "flash": {
         "at": 2,
-        "anim": "owlFx",
-        "hitAnim": "owlHit",
-        "speed": [
-          7.5,
+        "color": [
+          80,
+          185,
+          255
+        ],
+        "time": 4
+      },
+      "hits": [
+        {
+          "at": 2,
+          "damage": 46.0,
+          "hitstun": 18,
+          "level": "medium"
+        }
+      ],
+      "id": "lunge",
+      "input": "F+y",
+      "kind": "normal",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            11.01,
+            0
+          ]
+        },
+        {
+          "at": 2,
+          "vel": [
+            5.29,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            1.31,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            0.26,
+            0
+          ]
+        }
+      ],
+      "name": "Swooping Cut",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "anim": "stringA",
+      "cancels": [
+        "gale",
+        "rise"
+      ],
+      "hits": [
+        {
+          "at": 2,
+          "damage": 46.0,
+          "hitstun": 18,
+          "level": "medium"
+        }
+      ],
+      "id": "string_a",
+      "input": "B+x",
+      "kind": "normal",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            0.14,
+            0
+          ]
+        },
+        {
+          "at": 2,
+          "vel": [
+            0.58,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            0.05,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            -0.19,
+            0
+          ]
+        }
+      ],
+      "name": "Feather Step",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "anim": "divekick",
+      "hits": [
+        {
+          "at": 2,
+          "damage": 70.0,
+          "groundBounce": true,
+          "guard": "high",
+          "hitstun": 24,
+          "knockback": [
+            -1,
+            4
+          ],
+          "launch": true,
+          "level": "heavy"
+        }
+      ],
+      "id": "divekick",
+      "input": "y",
+      "kind": "normal",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            1.8,
+            2.5
+          ]
+        }
+      ],
+      "name": "Pouncing Cut",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            1
+          ]
+        }
+      ],
+      "when": "air"
+    },
+    {
+      "anim": "divekick",
+      "hits": [
+        {
+          "at": 2,
+          "damage": 46.0,
+          "guard": "high",
+          "hitstun": 18,
+          "level": "medium"
+        }
+      ],
+      "id": "falcondive",
+      "input": "F+b",
+      "kind": "normal",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            4.5,
+            2.2
+          ]
+        }
+      ],
+      "name": "Moonlit Pounce",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            0
+          ]
+        }
+      ],
+      "when": "air"
+    },
+    {
+      "anim": "slide",
+      "hits": [
+        {
+          "at": 3,
+          "damage": 70.0,
+          "guard": "low",
+          "hitstun": 24,
+          "knockback": [
+            -2,
+            -5
+          ],
+          "launch": true,
+          "level": "heavy"
+        }
+      ],
+      "id": "slide",
+      "input": "F+a",
+      "kind": "normal",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            3,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            1.2,
+            0
+          ]
+        }
+      ],
+      "name": "Hollow Slide",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            5
+          ]
+        }
+      ],
+      "when": "stand"
+    },
+    {
+      "anim": "stormToss",
+      "id": "stormtoss",
+      "input": "x+a",
+      "kind": "normal",
+      "name": "Wing Buffet",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            200,
+            5
+          ]
+        }
+      ],
+      "throw": {
+        "at": 1,
+        "bind": [
+          32,
           0
         ],
-        "offset": [
-          58,
-          -62
+        "damage": 24.0,
+        "launch": [
+          -4,
+          -6
+        ]
+      }
+    },
+    {
+      "afterimage": {
+        "at": 1,
+        "framegap": 2,
+        "length": 7,
+        "palAdd": [
+          23,
+          71,
+          78
         ],
-        "damage": 80,
-        "hits": 1,
-        "level": "medium",
-        "removeTime": 90,
+        "palMul": [
+          0.9,
+          0.95,
+          1
+        ],
+        "time": 20,
+        "trans": "add"
+      },
+      "anim": "burst",
+      "burst": true,
+      "cost": 500,
+      "flash": {
+        "at": 2,
+        "color": [
+          80,
+          185,
+          255
+        ],
+        "time": 4
+      },
+      "hits": [
+        {
+          "at": 3,
+          "damage": 34.0,
+          "hitSound": [
+            210,
+            6
+          ],
+          "hitstop": 12,
+          "hitstun": 24,
+          "knockback": [
+            -6,
+            -4
+          ],
+          "launch": true,
+          "level": "heavy",
+          "ownSound": true
+        }
+      ],
+      "id": "escape_burst",
+      "input": "x+a+b",
+      "invuln": [
+        1,
+        3
+      ],
+      "kind": "special",
+      "name": "Startled Flight",
+      "shake": {
+        "ampl": 4,
+        "at": 3,
+        "freq": 65,
+        "time": 8
+      },
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            210,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "snd": [
+            210,
+            9
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "anim": "fxNova",
+          "at": 3,
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "anim": "fxBlast",
+          "at": 3,
+          "behind": true,
+          "follow": true,
+          "offset": [
+            0,
+            -54
+          ]
+        }
+      ],
+      "when": "stand"
+    },
+    {
+      "anim": "tide",
+      "hits": [
+        {
+          "at": 2,
+          "damage": 84.0,
+          "hitstun": 24,
+          "knockback": [
+            -3,
+            -6
+          ],
+          "launch": true,
+          "level": "heavy"
+        }
+      ],
+      "id": "storm_end",
+      "input": "x",
+      "kind": "special",
+      "name": "Last Quill",
+      "rekka": {
+        "after": [
+          "stormrush"
+        ],
+        "contact": true,
+        "window": [
+          5,
+          18
+        ]
+      },
+      "sounds": [
+        {
+          "at": 4,
+          "snd": [
+            210,
+            4
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "anim": "fxStrike",
+          "at": 4,
+          "follow": true,
+          "offset": [
+            34,
+            -60
+          ]
+        }
+      ]
+    },
+    {
+      "afterimage": {
+        "at": 1,
+        "framegap": 2,
+        "length": 6,
+        "palAdd": [
+          60,
+          45,
+          10
+        ],
+        "palMul": [
+          0.8,
+          0.8,
+          0.6
+        ],
+        "time": 18,
+        "trans": "add"
+      },
+      "anim": "gale",
+      "cancels": [
+        "typhoon",
+        "triad",
+        "ult_triad"
+      ],
+      "flash": {
+        "at": 2,
+        "color": [
+          255,
+          207,
+          90
+        ],
+        "time": 4
+      },
+      "id": "gale",
+      "input": "~D, DF, F, x",
+      "kind": "special",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            4.62,
+            0
+          ]
+        },
+        {
+          "at": 2,
+          "vel": [
+            1.7,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            0,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            0.47,
+            0
+          ]
+        }
+      ],
+      "name": "Low Flight",
+      "projectile": {
+        "anim": "owlFx",
+        "at": 2,
+        "damage": 84.0,
         "element": "wind",
+        "hitAnim": "owlHit",
         "hitSound": [
           210,
           3
         ],
-        "ownSound": true
+        "hits": 1,
+        "level": "medium",
+        "offset": [
+          58,
+          -62
+        ],
+        "ownSound": true,
+        "removeTime": 90,
+        "speed": [
+          7.5,
+          0
+        ]
       },
-      "walk": "gale",
+      "simple": "sp1",
       "sounds": [
         {
           "at": 1,
@@ -1488,21 +2671,33 @@
           ]
         }
       ],
-      "flash": {
-        "at": 2,
-        "time": 4,
-        "color": [
-          255,
-          207,
-          90
-        ]
-      },
+      "vfx": [
+        {
+          "anim": "fxCharge",
+          "at": 1,
+          "follow": true,
+          "offset": [
+            -18,
+            -96
+          ],
+          "time": 12
+        },
+        {
+          "anim": "fxSlash",
+          "at": 2,
+          "follow": true,
+          "offset": [
+            44,
+            -56
+          ]
+        }
+      ]
+    },
+    {
       "afterimage": {
         "at": 1,
-        "time": 18,
-        "length": 6,
         "framegap": 2,
-        "trans": "add",
+        "length": 6,
         "palAdd": [
           60,
           45,
@@ -1512,61 +2707,77 @@
           0.8,
           0.8,
           0.6
-        ]
+        ],
+        "time": 18,
+        "trans": "add"
       },
-      "vfx": [
-        {
-          "at": 1,
-          "anim": "fxCharge",
-          "offset": [
-            -18,
-            -96
-          ],
-          "time": 12,
-          "follow": true
-        },
-        {
-          "at": 2,
-          "anim": "fxSlash",
-          "offset": [
-            44,
-            -56
-          ],
-          "follow": true
-        }
-      ],
+      "anim": "gale",
       "cancels": [
         "typhoon",
         "triad",
         "ult_triad"
-      ]
-    },
-    {
-      "id": "gale_barrage",
-      "name": "Three Owls",
-      "anim": "gale",
-      "projectile": {
+      ],
+      "flash": {
         "at": 2,
+        "color": [
+          255,
+          207,
+          90
+        ],
+        "time": 4
+      },
+      "id": "gale_barrage",
+      "input": "~D, DF, F, b",
+      "kind": "special",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            4.62,
+            0
+          ]
+        },
+        {
+          "at": 2,
+          "vel": [
+            1.7,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            0,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            0.47,
+            0
+          ]
+        }
+      ],
+      "name": "Three Owls",
+      "projectile": {
         "anim": "owlFx",
-        "hitAnim": "owlHit",
-        "speed": [
-          7,
-          0
-        ],
-        "offset": [
-          58,
-          -62
-        ],
-        "damage": 34,
-        "hits": 1,
-        "level": "medium",
-        "removeTime": 90,
+        "at": 2,
+        "damage": 28.0,
         "element": "wind",
+        "hitAnim": "owlHit",
         "hitSound": [
           210,
           3
         ],
+        "hits": 1,
+        "level": "medium",
+        "offset": [
+          58,
+          -62
+        ],
         "ownSound": true,
+        "removeTime": 90,
         "repeat": {
           "count": 3,
           "every": 5,
@@ -1578,9 +2789,12 @@
             0.5,
             0
           ]
-        }
+        },
+        "speed": [
+          7,
+          0
+        ]
       },
-      "walk": "gale",
       "sounds": [
         {
           "at": 1,
@@ -1597,21 +2811,33 @@
           ]
         }
       ],
-      "flash": {
-        "at": 2,
-        "time": 4,
-        "color": [
-          255,
-          207,
-          90
-        ]
-      },
+      "vfx": [
+        {
+          "anim": "fxCharge",
+          "at": 1,
+          "follow": true,
+          "offset": [
+            -18,
+            -96
+          ],
+          "time": 12
+        },
+        {
+          "anim": "fxSlash",
+          "at": 2,
+          "follow": true,
+          "offset": [
+            44,
+            -56
+          ]
+        }
+      ]
+    },
+    {
       "afterimage": {
         "at": 1,
-        "time": 18,
-        "length": 6,
         "framegap": 2,
-        "trans": "add",
+        "length": 6,
         "palAdd": [
           60,
           45,
@@ -1621,70 +2847,87 @@
           0.8,
           0.8,
           0.6
-        ]
+        ],
+        "time": 18,
+        "trans": "add"
       },
-      "vfx": [
+      "anim": "galeEx",
+      "cost": 250,
+      "flash": {
+        "at": 2,
+        "color": [
+          255,
+          207,
+          90
+        ],
+        "time": 4
+      },
+      "fx": "aura",
+      "id": "ex_gale",
+      "input": "~D, DF, F, x+y",
+      "kind": "special",
+      "moves": [
         {
           "at": 1,
-          "anim": "fxCharge",
-          "offset": [
-            -18,
-            -96
-          ],
-          "time": 12,
-          "follow": true
+          "vel": [
+            4.62,
+            0
+          ]
         },
         {
           "at": 2,
-          "anim": "fxSlash",
-          "offset": [
-            44,
-            -56
-          ],
-          "follow": true
+          "vel": [
+            1.7,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            0,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            0.47,
+            0
+          ]
         }
       ],
-      "cancels": [
-        "typhoon",
-        "triad",
-        "ult_triad"
-      ]
-    },
-    {
-      "id": "ex_gale",
       "name": "Great Owl",
       "projectile": [
         {
-          "at": 2,
           "anim": "owlBigFx",
-          "hitAnim": "owlHit",
-          "speed": [
-            8.5,
-            0
-          ],
-          "offset": [
-            62,
-            -66
-          ],
-          "damage": 44,
-          "hits": 3,
-          "level": "heavy",
-          "removeTime": 90,
+          "at": 2,
+          "damage": 42.67,
           "element": "wind",
+          "hitAnim": "owlHit",
           "hitSound": [
             210,
             3
           ],
-          "ownSound": true,
-          "priority": 3,
-          "missTime": 4,
+          "hits": 3,
           "knockback": [
             -5,
             -2
+          ],
+          "level": "heavy",
+          "missTime": 4,
+          "offset": [
+            62,
+            -66
+          ],
+          "ownSound": true,
+          "priority": 1,
+          "removeTime": 90,
+          "speed": [
+            8.5,
+            0
           ]
         }
       ],
-      "walk": "galeEx",
       "sounds": [
         {
           "at": 1,
@@ -1701,21 +2944,33 @@
           ]
         }
       ],
-      "flash": {
-        "at": 2,
-        "time": 4,
-        "color": [
-          255,
-          207,
-          90
-        ]
-      },
+      "vfx": [
+        {
+          "anim": "fxCharge",
+          "at": 1,
+          "follow": true,
+          "offset": [
+            -18,
+            -96
+          ],
+          "time": 12
+        },
+        {
+          "anim": "fxSlash",
+          "at": 2,
+          "follow": true,
+          "offset": [
+            44,
+            -56
+          ]
+        }
+      ]
+    },
+    {
       "afterimage": {
         "at": 1,
-        "time": 18,
-        "length": 6,
         "framegap": 2,
-        "trans": "add",
+        "length": 6,
         "palAdd": [
           60,
           45,
@@ -1725,69 +2980,102 @@
           0.8,
           0.8,
           0.6
-        ]
+        ],
+        "time": 18,
+        "trans": "add"
       },
-      "vfx": [
-        {
-          "at": 1,
-          "anim": "fxCharge",
-          "offset": [
-            -18,
-            -96
-          ],
-          "time": 12,
-          "follow": true
-        },
-        {
-          "at": 2,
-          "anim": "fxSlash",
-          "offset": [
-            44,
-            -56
-          ],
-          "follow": true
-        }
-      ]
-    },
-    {
-      "id": "dragon",
-      "name": "Climbing Owl",
+      "anim": "dragonPunch",
+      "cancels": [
+        "typhoon",
+        "triad",
+        "ult_triad"
+      ],
+      "flash": {
+        "at": 2,
+        "color": [
+          255,
+          207,
+          90
+        ],
+        "time": 4
+      },
+      "fx": "aura",
       "hits": [
         {
           "at": 2,
-          "damage": 34,
-          "level": "medium",
-          "element": "wind"
+          "damage": 31.0,
+          "element": "wind",
+          "hitstun": 18,
+          "level": "medium"
         }
       ],
+      "id": "dragon",
+      "input": "~D, DF, F, y",
+      "kind": "special",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            0.36,
+            0
+          ]
+        },
+        {
+          "at": 2,
+          "vel": [
+            1.49,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            1.24,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            1.34,
+            0
+          ]
+        }
+      ],
+      "name": "Climbing Owl",
       "projectile": {
-        "at": 2,
         "anim": "owlFx",
-        "hitAnim": "owlHit",
-        "speed": [
-          5.6,
-          -4.4
-        ],
-        "offset": [
-          50,
-          -84
-        ],
-        "damage": 58,
-        "hits": 1,
-        "level": "heavy",
-        "removeTime": 90,
+        "at": 2,
+        "damage": 53.0,
         "element": "wind",
+        "hitAnim": "owlHit",
         "hitSound": [
           210,
           3
         ],
-        "ownSound": true,
+        "hits": 1,
         "knockback": [
           -4,
           -4
+        ],
+        "level": "heavy",
+        "offset": [
+          50,
+          -84
+        ],
+        "ownSound": true,
+        "removeTime": 90,
+        "speed": [
+          5.6,
+          -4.4
         ]
       },
-      "walk": "dragonPunch",
+      "shake": {
+        "ampl": 4,
+        "at": 3,
+        "freq": 65,
+        "time": 8
+      },
       "sounds": [
         {
           "at": 1,
@@ -1804,57 +3092,55 @@
           ]
         }
       ],
-      "flash": {
-        "at": 2,
-        "time": 4,
-        "color": [
-          255,
-          207,
-          90
-        ]
-      },
-      "afterimage": {
-        "at": 1,
-        "time": 18,
-        "length": 6,
-        "framegap": 2,
-        "trans": "add",
-        "palAdd": [
-          60,
-          45,
-          10
-        ],
-        "palMul": [
-          0.8,
-          0.8,
-          0.6
-        ]
-      },
       "vfx": [
         {
-          "at": 1,
           "anim": "fxCharge",
+          "at": 1,
+          "follow": true,
           "offset": [
             -18,
             -96
           ],
-          "time": 12,
-          "follow": true
+          "time": 12
         },
         {
-          "at": 2,
           "anim": "fxSlash",
+          "at": 2,
+          "follow": true,
           "offset": [
             36,
             -84
-          ],
-          "follow": true
+          ]
         }
       ]
     },
     {
+      "anim": "rise",
+      "cancels": [
+        "typhoon",
+        "triad"
+      ],
+      "hits": [
+        {
+          "at": 2,
+          "damage": 84.0,
+          "element": "wind",
+          "hitstun": 24,
+          "knockback": [
+            -2,
+            -8
+          ],
+          "launch": true,
+          "level": "heavy"
+        }
+      ],
       "id": "rise",
-      "name": "Moonward Cut",
+      "input": "F, D, DF, y",
+      "invuln": [
+        1,
+        3
+      ],
+      "kind": "special",
       "moves": [
         {
           "at": 1,
@@ -1871,19 +3157,8 @@
           ]
         }
       ],
-      "hits": [
-        {
-          "at": 2,
-          "damage": 92,
-          "level": "heavy",
-          "launch": true,
-          "knockback": [
-            -2,
-            -8
-          ],
-          "element": "wind"
-        }
-      ],
+      "name": "Moonward Cut",
+      "simple": "sp2",
       "sounds": [
         {
           "at": 1,
@@ -1902,17 +3177,17 @@
       ],
       "vfx": [
         {
-          "at": 2,
           "anim": "fxSlash",
+          "at": 2,
+          "follow": true,
           "offset": [
             30,
             -84
-          ],
-          "follow": true
+          ]
         },
         {
-          "at": 2,
           "anim": "fxDust",
+          "at": 2,
           "offset": [
             0,
             0
@@ -1921,38 +3196,240 @@
       ]
     },
     {
-      "id": "ex_rise",
-      "name": "Great Moonward Cut"
-    },
-    {
-      "id": "tempest",
-      "name": "Turning Night",
+      "afterimage": {
+        "at": 1,
+        "framegap": 2,
+        "length": 7,
+        "palAdd": [
+          23,
+          71,
+          78
+        ],
+        "palMul": [
+          0.9,
+          0.95,
+          1
+        ],
+        "time": 20,
+        "trans": "add"
+      },
+      "anim": "riseEx",
+      "cancels": [
+        "typhoon",
+        "triad"
+      ],
+      "cost": 500,
+      "flash": {
+        "at": 2,
+        "color": [
+          80,
+          185,
+          255
+        ],
+        "time": 4
+      },
+      "fx": "aura",
       "hits": [
         {
           "at": 2,
-          "damage": 34,
-          "level": "medium",
+          "damage": 81.5,
+          "element": "wind",
+          "hitSound": [
+            210,
+            6
+          ],
+          "hitstun": 20,
+          "knockback": [
+            -1,
+            -3
+          ],
+          "launch": true,
+          "level": "heavy",
+          "ownSound": true
+        },
+        {
+          "at": 3,
+          "damage": 46.5,
+          "element": "wind",
+          "hitSound": [
+            210,
+            6
+          ],
+          "hitstun": 24,
+          "knockback": [
+            -3,
+            -8
+          ],
+          "launch": true,
+          "level": "heavy",
+          "ownSound": true
+        }
+      ],
+      "id": "ex_rise",
+      "input": "F, D, DF, y+b",
+      "invuln": [
+        1,
+        6
+      ],
+      "kind": "special",
+      "moves": [
+        {
+          "at": 2,
+          "vel": [
+            3.5,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            2.4,
+            -8.6
+          ]
+        }
+      ],
+      "name": "Great Moonward Cut",
+      "shake": {
+        "ampl": 4,
+        "at": 3,
+        "freq": 65,
+        "time": 8
+      },
+      "sounds": [
+        {
+          "at": 3,
+          "snd": [
+            210,
+            7
+          ]
+        },
+        {
+          "at": 2,
+          "snd": [
+            210,
+            4
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "anim": "fxStrike",
+          "at": 2,
+          "follow": true,
+          "offset": [
+            34,
+            -60
+          ]
+        },
+        {
+          "anim": "fxSlash",
+          "at": 3,
+          "follow": true,
+          "offset": [
+            24,
+            -84
+          ]
+        },
+        {
+          "anim": "fxRing",
+          "at": 3,
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "anim": "fxVortex",
+          "at": 3,
+          "offset": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "anim": "tempest",
+      "cancels": [
+        "typhoon",
+        "triad",
+        "ult_triad"
+      ],
+      "hits": [
+        {
+          "at": 2,
+          "damage": 29.8,
+          "element": "wind",
           "guard": "low",
-          "hitstun": 34,
+          "hitstun": 18,
           "knockback": [
             -1,
             0
           ],
-          "element": "wind"
+          "level": "medium"
         },
         {
           "at": 4,
-          "damage": 62,
-          "level": "heavy",
-          "launch": true,
+          "damage": 54.2,
+          "element": "wind",
+          "hitstun": 24,
           "knockback": [
             -5,
             -4
           ],
-          "element": "wind"
+          "launch": true,
+          "level": "heavy"
         }
       ],
-      "walk": "tempest",
+      "id": "tempest",
+      "input": "~D, DB, B, a",
+      "kind": "special",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            1.11,
+            0
+          ]
+        },
+        {
+          "at": 2,
+          "vel": [
+            3.32,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            2.43,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            2.53,
+            0
+          ]
+        },
+        {
+          "at": 5,
+          "vel": [
+            0.79,
+            0
+          ]
+        },
+        {
+          "at": 6,
+          "vel": [
+            0,
+            0
+          ]
+        }
+      ],
+      "name": "Turning Night",
+      "simple": "sp3",
       "sounds": [
         {
           "at": 1,
@@ -1971,41 +3448,109 @@
       ],
       "vfx": [
         {
-          "at": 2,
           "anim": "fxSlash",
+          "at": 2,
+          "follow": true,
           "offset": [
             44,
             -24
-          ],
-          "follow": true
+          ]
         },
         {
-          "at": 4,
           "anim": "fxSlash",
+          "at": 4,
+          "follow": true,
           "offset": [
             44,
             -56
-          ],
-          "follow": true
+          ]
         }
       ]
     },
     {
-      "id": "stormrush",
-      "name": "Silent Swoop",
+      "afterimage": {
+        "at": 1,
+        "framegap": 2,
+        "length": 6,
+        "palAdd": [
+          60,
+          45,
+          10
+        ],
+        "palMul": [
+          0.8,
+          0.8,
+          0.6
+        ],
+        "time": 18,
+        "trans": "add"
+      },
+      "anim": "stormRush",
+      "armor": {
+        "hits": 1,
+        "threshold": 75
+      },
+      "cancels": [
+        "typhoon",
+        "triad",
+        "ult_triad"
+      ],
+      "flash": {
+        "at": 2,
+        "color": [
+          80,
+          185,
+          255
+        ],
+        "time": 4
+      },
       "hits": [
         {
           "at": 2,
-          "damage": 88,
-          "level": "heavy",
+          "damage": 84.0,
+          "element": "wind",
+          "hitstun": 22,
           "knockback": [
             -4,
             -3
           ],
-          "element": "wind"
+          "level": "heavy"
         }
       ],
-      "walk": "stormRush",
+      "id": "stormrush",
+      "input": "~D, DB, B, x",
+      "kind": "special",
+      "moves": [
+        {
+          "at": 1,
+          "vel": [
+            18.72,
+            0
+          ]
+        },
+        {
+          "at": 2,
+          "vel": [
+            11.06,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            2.3,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            0.07,
+            0
+          ]
+        }
+      ],
+      "name": "Silent Swoop",
       "sounds": [
         {
           "at": 1,
@@ -2022,36 +3567,19 @@
           ]
         }
       ],
-      "afterimage": {
-        "at": 1,
-        "time": 18,
-        "length": 6,
-        "framegap": 2,
-        "trans": "add",
-        "palAdd": [
-          60,
-          45,
-          10
-        ],
-        "palMul": [
-          0.8,
-          0.8,
-          0.6
-        ]
-      },
       "vfx": [
         {
-          "at": 2,
           "anim": "fxSlash",
+          "at": 2,
+          "follow": true,
           "offset": [
             44,
             -56
-          ],
-          "follow": true
+          ]
         },
         {
-          "at": 1,
           "anim": "fxDust",
+          "at": 1,
           "offset": [
             -12,
             0
@@ -2060,50 +3588,10 @@
       ]
     },
     {
-      "id": "tide",
-      "name": "Watchful Eye",
-      "parry": {
-        "window": [
-          1,
-          1
-        ]
-      },
-      "hits": [
-        {
-          "at": 2,
-          "damage": 70,
-          "level": "heavy",
-          "launch": true,
-          "knockback": [
-            -3,
-            -6
-          ]
-        }
-      ],
-      "sounds": [
-        {
-          "at": 2,
-          "snd": [
-            210,
-            4
-          ]
-        }
-      ],
-      "flash": {
-        "at": 2,
-        "time": 4,
-        "color": [
-          255,
-          207,
-          90
-        ]
-      },
       "afterimage": {
         "at": 1,
-        "time": 18,
-        "length": 6,
         "framegap": 2,
-        "trans": "add",
+        "length": 6,
         "palAdd": [
           60,
           45,
@@ -2113,243 +3601,1103 @@
           0.8,
           0.8,
           0.6
-        ]
+        ],
+        "time": 18,
+        "trans": "add"
       },
-      "vfx": [
+      "anim": "tide",
+      "flash": {
+        "at": 2,
+        "color": [
+          255,
+          207,
+          90
+        ],
+        "time": 4
+      },
+      "hits": [
         {
           "at": 2,
+          "damage": 84.0,
+          "hitstun": 24,
+          "knockback": [
+            -3,
+            -6
+          ],
+          "launch": true,
+          "level": "heavy"
+        }
+      ],
+      "id": "tide",
+      "input": "~D, DB, B, b",
+      "kind": "special",
+      "name": "Watchful Eye",
+      "parry": {
+        "window": [
+          1,
+          1
+        ]
+      },
+      "sounds": [
+        {
+          "at": 2,
+          "snd": [
+            210,
+            4
+          ]
+        }
+      ],
+      "vfx": [
+        {
           "anim": "fxSlash",
+          "at": 2,
+          "follow": true,
           "offset": [
             40,
             -80
-          ],
-          "follow": true
+          ]
         }
       ]
     },
     {
+      "afterimage": {
+        "framegap": 2,
+        "length": 10,
+        "palContrast": [
+          140,
+          220,
+          255
+        ],
+        "time": 45,
+        "trans": "add"
+      },
+      "anim": "super",
+      "cost": 1000,
+      "flash": {
+        "at": 1,
+        "color": [
+          8,
+          16,
+          36
+        ],
+        "superMove": true,
+        "time": 12,
+        "under": true
+      },
+      "hits": [
+        {
+          "at": 3,
+          "damage": 38.2,
+          "element": "wind",
+          "hitSound": [
+            210,
+            6
+          ],
+          "hitstun": 16,
+          "knockback": [
+            -1.5,
+            0
+          ],
+          "level": "light",
+          "ownSound": true
+        },
+        {
+          "at": 4,
+          "damage": 38.2,
+          "element": "wind",
+          "hitSound": [
+            210,
+            6
+          ],
+          "hitstun": 16,
+          "knockback": [
+            -1.5,
+            0
+          ],
+          "level": "light",
+          "ownSound": true
+        },
+        {
+          "at": 5,
+          "damage": 38.2,
+          "element": "wind",
+          "hitSound": [
+            210,
+            6
+          ],
+          "hitstun": 16,
+          "knockback": [
+            -1.5,
+            0
+          ],
+          "level": "light",
+          "ownSound": true
+        },
+        {
+          "at": 6,
+          "damage": 38.2,
+          "element": "wind",
+          "hitSound": [
+            210,
+            6
+          ],
+          "hitstun": 16,
+          "knockback": [
+            -1.5,
+            0
+          ],
+          "level": "light",
+          "ownSound": true
+        },
+        {
+          "at": 7,
+          "damage": 38.2,
+          "element": "wind",
+          "hitSound": [
+            210,
+            6
+          ],
+          "hitstun": 16,
+          "knockback": [
+            -1.5,
+            0
+          ],
+          "level": "light",
+          "ownSound": true
+        },
+        {
+          "at": 8,
+          "damage": 38.2,
+          "element": "wind",
+          "hitSound": [
+            210,
+            6
+          ],
+          "hitstun": 16,
+          "knockback": [
+            -1.5,
+            0
+          ],
+          "level": "light",
+          "ownSound": true
+        },
+        {
+          "at": 9,
+          "damage": 100.8,
+          "element": "wind",
+          "hitSound": [
+            210,
+            12
+          ],
+          "hitstun": 24,
+          "knockback": [
+            -3,
+            -8
+          ],
+          "launch": true,
+          "level": "heavy",
+          "ownSound": true,
+          "shake": 10
+        }
+      ],
       "id": "typhoon",
-      "name": "Hundred Feathers"
+      "input": "~D, DF, F, D, DF, F, x",
+      "invuln": [
+        1,
+        3
+      ],
+      "kind": "super",
+      "moves": [
+        {
+          "at": 2,
+          "vel": [
+            6,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            4,
+            0
+          ]
+        },
+        {
+          "at": 4,
+          "vel": [
+            4,
+            0
+          ]
+        },
+        {
+          "at": 5,
+          "vel": [
+            4,
+            0
+          ]
+        },
+        {
+          "at": 6,
+          "vel": [
+            4,
+            0
+          ]
+        },
+        {
+          "at": 7,
+          "vel": [
+            4,
+            0
+          ]
+        },
+        {
+          "at": 8,
+          "vel": [
+            4,
+            0
+          ]
+        },
+        {
+          "at": 9,
+          "vel": [
+            2,
+            -8
+          ]
+        }
+      ],
+      "name": "Hundred Feathers",
+      "shake": {
+        "ampl": 5,
+        "at": 2,
+        "freq": 75,
+        "time": 18
+      },
+      "simple": "super",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            210,
+            10
+          ]
+        },
+        {
+          "at": 3,
+          "snd": [
+            210,
+            4
+          ]
+        },
+        {
+          "at": 4,
+          "snd": [
+            210,
+            5
+          ]
+        },
+        {
+          "at": 5,
+          "snd": [
+            210,
+            4
+          ]
+        },
+        {
+          "at": 6,
+          "snd": [
+            210,
+            5
+          ]
+        },
+        {
+          "at": 7,
+          "snd": [
+            210,
+            4
+          ]
+        },
+        {
+          "at": 8,
+          "snd": [
+            210,
+            5
+          ]
+        },
+        {
+          "at": 9,
+          "snd": [
+            210,
+            11
+          ]
+        }
+      ],
+      "superPause": {
+        "at": 1,
+        "darken": true,
+        "time": 22
+      },
+      "vfx": [
+        {
+          "anim": "fxGather",
+          "at": 1,
+          "behind": true,
+          "follow": true,
+          "offset": [
+            0,
+            -54
+          ],
+          "time": 30
+        },
+        {
+          "anim": "fxStrike",
+          "at": 3,
+          "follow": true,
+          "offset": [
+            34,
+            -60
+          ]
+        },
+        {
+          "anim": "fxStrike",
+          "at": 5,
+          "follow": true,
+          "offset": [
+            38,
+            -78
+          ]
+        },
+        {
+          "anim": "fxStrike",
+          "at": 7,
+          "follow": true,
+          "offset": [
+            36,
+            -44
+          ]
+        },
+        {
+          "anim": "fxBlast",
+          "at": 9,
+          "follow": true,
+          "offset": [
+            34,
+            -60
+          ]
+        },
+        {
+          "anim": "fxVortex",
+          "at": 9,
+          "offset": [
+            40,
+            0
+          ]
+        },
+        {
+          "anim": "fxNova",
+          "at": 9,
+          "offset": [
+            24,
+            0
+          ]
+        },
+        {
+          "anim": "fxDust",
+          "at": 9,
+          "offset": [
+            0,
+            0
+          ]
+        }
+      ]
     },
     {
+      "afterimage": {
+        "framegap": 2,
+        "length": 10,
+        "palContrast": [
+          140,
+          220,
+          255
+        ],
+        "time": 45,
+        "trans": "add"
+      },
+      "anim": "triad",
+      "cost": 1000,
+      "flash": {
+        "at": 1,
+        "color": [
+          8,
+          16,
+          36
+        ],
+        "superMove": true,
+        "time": 12,
+        "under": true
+      },
       "id": "triad",
+      "input": "~D, DB, B, D, DB, B, y",
+      "invuln": [
+        1,
+        3
+      ],
+      "kind": "super",
       "name": "Parliament",
       "projectile": [
         {
-          "at": 2,
           "anim": "owlBigFx",
+          "at": 2,
+          "damage": 22.0,
+          "element": "wind",
           "hitAnim": "owlHit",
-          "speed": [
-            6.4,
-            -1.1
+          "hitSound": [
+            210,
+            3
           ],
+          "hitflag": "MAFP",
+          "hits": 5,
+          "level": "medium",
+          "missTime": 3,
           "offset": [
             58,
             -88
           ],
-          "damage": 24,
-          "hits": 5,
-          "level": "medium",
+          "ownSound": true,
+          "priority": 4,
           "removeTime": 110,
+          "speed": [
+            6.4,
+            -1.1
+          ]
+        },
+        {
+          "anim": "owlBigFx",
+          "at": 2,
+          "damage": 22.0,
           "element": "wind",
+          "hitAnim": "owlHit",
           "hitSound": [
             210,
             3
           ],
-          "ownSound": true,
-          "priority": 6,
+          "hitflag": "MAFP",
+          "hits": 5,
+          "level": "medium",
           "missTime": 3,
-          "hitflag": "MAFP"
-        },
-        {
-          "at": 2,
-          "anim": "owlBigFx",
-          "hitAnim": "owlHit",
-          "speed": [
-            6.4,
-            0
-          ],
           "offset": [
             58,
             -66
           ],
-          "damage": 24,
-          "hits": 5,
-          "level": "medium",
+          "ownSound": true,
+          "priority": 4,
           "removeTime": 110,
+          "speed": [
+            6.4,
+            0
+          ]
+        },
+        {
+          "anim": "owlBigFx",
+          "at": 2,
+          "damage": 22.0,
           "element": "wind",
+          "hitAnim": "owlHit",
           "hitSound": [
             210,
             3
           ],
-          "ownSound": true,
-          "priority": 6,
+          "hitflag": "MAFP",
+          "hits": 5,
+          "level": "medium",
           "missTime": 3,
-          "hitflag": "MAFP"
-        },
-        {
-          "at": 2,
-          "anim": "owlBigFx",
-          "hitAnim": "owlHit",
-          "speed": [
-            6.4,
-            1.0
-          ],
           "offset": [
             58,
             -46
           ],
-          "damage": 24,
-          "hits": 5,
-          "level": "medium",
-          "removeTime": 110,
-          "element": "wind",
-          "hitSound": [
-            210,
-            3
-          ],
           "ownSound": true,
-          "priority": 6,
-          "missTime": 3,
-          "hitflag": "MAFP"
+          "priority": 4,
+          "removeTime": 110,
+          "speed": [
+            6.4,
+            1
+          ]
+        }
+      ],
+      "shake": {
+        "ampl": 5,
+        "at": 2,
+        "freq": 75,
+        "time": 18
+      },
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            210,
+            10
+          ]
+        },
+        {
+          "at": 4,
+          "snd": [
+            210,
+            11
+          ]
+        }
+      ],
+      "superPause": {
+        "at": 1,
+        "darken": true,
+        "time": 22
+      },
+      "vfx": [
+        {
+          "anim": "fxGather",
+          "at": 1,
+          "behind": true,
+          "follow": true,
+          "offset": [
+            0,
+            -54
+          ],
+          "time": 43
+        },
+        {
+          "anim": "fxNova",
+          "at": 4,
+          "offset": [
+            10,
+            0
+          ]
+        },
+        {
+          "anim": "fxBlast",
+          "at": 4,
+          "follow": true,
+          "offset": [
+            34,
+            -78
+          ]
         }
       ]
     },
     {
+      "afterimage": {
+        "framegap": 2,
+        "length": 10,
+        "palContrast": [
+          140,
+          220,
+          255
+        ],
+        "time": 45,
+        "trans": "add"
+      },
+      "anim": "triadUlt",
+      "cost": 3000,
+      "flash": {
+        "at": 1,
+        "color": [
+          8,
+          16,
+          36
+        ],
+        "superMove": true,
+        "time": 12,
+        "under": true
+      },
+      "fx": "aura",
       "id": "ult_triad",
+      "input": "~D, DF, F, D, DF, F, x+y",
+      "invuln": [
+        1,
+        7
+      ],
+      "kind": "super",
       "name": "Night of the Parliament",
       "projectile": [
         {
-          "at": 2,
           "anim": "owlKingFx",
+          "at": 2,
+          "damage": 60.3,
+          "element": "wind",
           "hitAnim": "owlHit",
-          "speed": [
-            4.2,
-            0
+          "hitSound": [
+            210,
+            3
           ],
+          "hitflag": "MAFP",
+          "hits": 9,
+          "level": "heavy",
+          "missTime": 3,
           "offset": [
             70,
             -78
           ],
-          "damage": 40,
-          "hits": 9,
-          "level": "heavy",
-          "removeTime": 140,
+          "ownSound": true,
+          "priority": 6,
+          "removeTime": 120,
+          "speed": [
+            4.2,
+            0
+          ]
+        },
+        {
+          "anim": "owlFx",
+          "at": 3,
+          "damage": 36.2,
           "element": "wind",
+          "hitAnim": "owlHit",
           "hitSound": [
             210,
             3
           ],
-          "ownSound": true,
-          "priority": 8,
+          "hitflag": "MAFP",
+          "hits": 2,
+          "level": "medium",
           "missTime": 3,
-          "hitflag": "MAFP"
-        },
-        {
-          "at": 3,
-          "anim": "owlFx",
-          "hitAnim": "owlHit",
+          "offset": [
+            40,
+            -70
+          ],
+          "ownSound": true,
+          "priority": 6,
+          "removeTime": 110,
           "speed": [
             6.5,
             -2.2
-          ],
-          "offset": [
-            40,
-            -70
-          ],
-          "damage": 24,
-          "hits": 2,
-          "level": "medium",
-          "removeTime": 110,
+          ]
+        },
+        {
+          "anim": "owlFx",
+          "at": 3,
+          "damage": 36.2,
           "element": "wind",
+          "hitAnim": "owlHit",
           "hitSound": [
             210,
             3
           ],
-          "ownSound": true,
-          "priority": 5,
+          "hitflag": "MAFP",
+          "hits": 2,
+          "level": "medium",
           "missTime": 3,
-          "hitflag": "MAFP"
-        },
-        {
-          "at": 3,
-          "anim": "owlFx",
-          "hitAnim": "owlHit",
+          "offset": [
+            40,
+            -70
+          ],
+          "ownSound": true,
+          "priority": 6,
+          "removeTime": 110,
           "speed": [
             7.1,
             -1.1
-          ],
-          "offset": [
-            40,
-            -70
-          ],
-          "damage": 24,
-          "hits": 2,
-          "level": "medium",
-          "removeTime": 110,
+          ]
+        },
+        {
+          "anim": "owlFx",
+          "at": 3,
+          "damage": 36.25,
           "element": "wind",
+          "hitAnim": "owlHit",
           "hitSound": [
             210,
             3
           ],
-          "ownSound": true,
-          "priority": 5,
+          "hitflag": "MAFP",
+          "hits": 2,
+          "level": "medium",
           "missTime": 3,
-          "hitflag": "MAFP"
-        },
-        {
-          "at": 3,
-          "anim": "owlFx",
-          "hitAnim": "owlHit",
+          "offset": [
+            40,
+            -70
+          ],
+          "ownSound": true,
+          "priority": 6,
+          "removeTime": 110,
           "speed": [
             7.7,
             1.1
-          ],
-          "offset": [
-            40,
-            -70
-          ],
-          "damage": 24,
-          "hits": 2,
-          "level": "medium",
-          "removeTime": 110,
-          "element": "wind",
-          "hitSound": [
-            210,
-            3
-          ],
-          "ownSound": true,
-          "priority": 5,
-          "missTime": 3,
-          "hitflag": "MAFP"
+          ]
         }
       ],
       "quake": [
         {
+          "amp": 4,
           "at": 2,
-          "time": 18,
-          "amp": 4
+          "time": 18
         }
       ],
-      "vfx": [
+      "shake": {
+        "ampl": 5,
+        "at": 2,
+        "freq": 75,
+        "time": 18
+      },
+      "sounds": [
         {
           "at": 1,
+          "snd": [
+            210,
+            13
+          ]
+        },
+        {
+          "at": 4,
+          "snd": [
+            210,
+            11
+          ]
+        }
+      ],
+      "superPause": {
+        "at": 1,
+        "darken": true,
+        "time": 22
+      },
+      "vfx": [
+        {
           "anim": "fxCharge",
+          "at": 1,
+          "follow": true,
           "offset": [
             -18,
             -96
           ],
-          "time": 12,
-          "follow": true
+          "time": 12
         },
         {
-          "at": 2,
           "anim": "fxSlash",
+          "at": 2,
+          "follow": true,
           "offset": [
             44,
             -56
+          ]
+        }
+      ]
+    },
+    {
+      "afterimage": {
+        "at": 1,
+        "framegap": 2,
+        "length": 7,
+        "palAdd": [
+          23,
+          71,
+          78
+        ],
+        "palMul": [
+          0.9,
+          0.95,
+          1
+        ],
+        "time": 20,
+        "trans": "add"
+      },
+      "anim": "riseEx",
+      "cancels": [
+        "typhoon",
+        "triad"
+      ],
+      "cost": 0,
+      "flash": {
+        "at": 2,
+        "color": [
+          80,
+          185,
+          255
+        ],
+        "time": 4
+      },
+      "fx": "aura",
+      "hits": [
+        {
+          "at": 2,
+          "damage": 53.5,
+          "element": "wind",
+          "hitSound": [
+            210,
+            6
           ],
-          "follow": true
+          "hitstun": 20,
+          "knockback": [
+            -1,
+            -3
+          ],
+          "launch": true,
+          "level": "heavy",
+          "ownSound": true
+        },
+        {
+          "at": 3,
+          "damage": 30.5,
+          "element": "wind",
+          "hitSound": [
+            210,
+            6
+          ],
+          "hitstun": 24,
+          "knockback": [
+            -3,
+            -8
+          ],
+          "launch": true,
+          "level": "heavy",
+          "ownSound": true
+        }
+      ],
+      "id": "cabure_gale_step",
+      "input": "~D, DF, F, z",
+      "invuln": [
+        1,
+        6
+      ],
+      "kind": "special",
+      "moves": [
+        {
+          "at": 2,
+          "vel": [
+            3.5,
+            0
+          ]
+        },
+        {
+          "at": 3,
+          "vel": [
+            2.4,
+            -8.6
+          ]
+        }
+      ],
+      "name": "Caburé Gale Step",
+      "shake": {
+        "ampl": 4,
+        "at": 3,
+        "freq": 65,
+        "time": 8
+      },
+      "sounds": [
+        {
+          "at": 3,
+          "snd": [
+            210,
+            7
+          ]
+        },
+        {
+          "at": 2,
+          "snd": [
+            210,
+            4
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "anim": "fxStrike",
+          "at": 2,
+          "follow": true,
+          "offset": [
+            34,
+            -60
+          ]
+        },
+        {
+          "anim": "fxSlash",
+          "at": 3,
+          "follow": true,
+          "offset": [
+            24,
+            -84
+          ]
+        },
+        {
+          "anim": "fxRing",
+          "at": 3,
+          "offset": [
+            0,
+            0
+          ]
+        },
+        {
+          "anim": "fxVortex",
+          "at": 3,
+          "offset": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "afterimage": {
+        "framegap": 2,
+        "length": 10,
+        "palContrast": [
+          140,
+          220,
+          255
+        ],
+        "time": 45,
+        "trans": "add"
+      },
+      "anim": "triad",
+      "cost": 1000,
+      "flash": {
+        "at": 1,
+        "color": [
+          8,
+          16,
+          36
+        ],
+        "superMove": true,
+        "time": 12,
+        "under": true
+      },
+      "id": "cabure_gale_art",
+      "input": "~D, DF, F, y+z",
+      "invuln": [
+        1,
+        3
+      ],
+      "kind": "super",
+      "name": "Caburé Gale Art",
+      "projectile": [
+        {
+          "anim": "owlBigFx",
+          "at": 2,
+          "damage": 22.0,
+          "element": "wind",
+          "hitAnim": "owlHit",
+          "hitSound": [
+            210,
+            3
+          ],
+          "hitflag": "MAFP",
+          "hits": 5,
+          "level": "medium",
+          "missTime": 3,
+          "offset": [
+            58,
+            -88
+          ],
+          "ownSound": true,
+          "priority": 4,
+          "removeTime": 110,
+          "speed": [
+            6.4,
+            -1.1
+          ]
+        },
+        {
+          "anim": "owlBigFx",
+          "at": 2,
+          "damage": 22.0,
+          "element": "wind",
+          "hitAnim": "owlHit",
+          "hitSound": [
+            210,
+            3
+          ],
+          "hitflag": "MAFP",
+          "hits": 5,
+          "level": "medium",
+          "missTime": 3,
+          "offset": [
+            58,
+            -66
+          ],
+          "ownSound": true,
+          "priority": 4,
+          "removeTime": 110,
+          "speed": [
+            6.4,
+            0
+          ]
+        },
+        {
+          "anim": "owlBigFx",
+          "at": 2,
+          "damage": 22.0,
+          "element": "wind",
+          "hitAnim": "owlHit",
+          "hitSound": [
+            210,
+            3
+          ],
+          "hitflag": "MAFP",
+          "hits": 5,
+          "level": "medium",
+          "missTime": 3,
+          "offset": [
+            58,
+            -46
+          ],
+          "ownSound": true,
+          "priority": 4,
+          "removeTime": 110,
+          "speed": [
+            6.4,
+            1
+          ]
+        }
+      ],
+      "shake": {
+        "ampl": 5,
+        "at": 2,
+        "freq": 75,
+        "time": 18
+      },
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            210,
+            10
+          ]
+        },
+        {
+          "at": 4,
+          "snd": [
+            210,
+            11
+          ]
+        }
+      ],
+      "superPause": {
+        "at": 1,
+        "darken": true,
+        "time": 22
+      },
+      "vfx": [
+        {
+          "anim": "fxGather",
+          "at": 1,
+          "behind": true,
+          "follow": true,
+          "offset": [
+            0,
+            -54
+          ],
+          "time": 43
+        },
+        {
+          "anim": "fxNova",
+          "at": 4,
+          "offset": [
+            10,
+            0
+          ]
+        },
+        {
+          "anim": "fxBlast",
+          "at": 4,
+          "follow": true,
+          "offset": [
+            34,
+            -78
+          ]
         }
       ]
     }

@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "nova", name = "Teleporting Rasengan", pose = 1002, size = 52, color = "#6ac8ff" }
 ultimate = { do = "rush", name = "Guiding Thunder", pose = [200, 210, 300, 310, 400, 410, 1002], speed = 9 }
+
+[balance]
+archetype = "rushdown"
+life = 1000
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Minato Namikaze Gale Rush"
+newSuper = "Minato Namikaze Gale Tempest"

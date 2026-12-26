@@ -22,13 +22,13 @@
                   -2.5
                 ],
                 "at": 3,
-                "damage": 18,
+                "damage": 23.8,
                 "element": "lightning",
                 "hitSound": [
                   7210,
                   6
                 ],
-                "hitstun": 20,
+                "hitstun": 16,
                 "knockback": [
                   -0.7,
                   0.0
@@ -42,13 +42,13 @@
                   -2.5
                 ],
                 "at": 8,
-                "damage": 18,
+                "damage": 23.8,
                 "element": "lightning",
                 "hitSound": [
                   7210,
                   6
                 ],
-                "hitstun": 20,
+                "hitstun": 16,
                 "knockback": [
                   -0.7,
                   0.0
@@ -62,12 +62,13 @@
                   -6.0
                 ],
                 "at": 13,
-                "damage": 25,
+                "damage": 33.04,
                 "element": "lightning",
                 "hitSound": [
                   7210,
                   6
                 ],
+                "hitstun": 24,
                 "knockback": [
                   -4.5,
                   -7.0
@@ -208,7 +209,7 @@
                 ],
                 "anim": "nova150_9adcff",
                 "at": 2,
-                "damage": 46,
+                "damage": 82.5,
                 "element": "lightning",
                 "hitAnim": "fx_blast_9adcff",
                 "hitSound": [
@@ -894,7 +895,7 @@
       "projectile": {
         "anim": "1012",
         "at": 5,
-        "damage": 38,
+        "damage": 66.0,
         "element": "lightning",
         "guardDamage": 5,
         "hitAnim": "901",
@@ -919,7 +920,7 @@
         ],
         "repeat": {
           "count": 5,
-          "damageStep": -3,
+          "damageStep": -5.21,
           "every": 3,
           "offsetStep": [
             0,
@@ -1015,7 +1016,7 @@
             -8.0
           ],
           "at": 1,
-          "damage": 75,
+          "damage": 122.88,
           "element": "lightning",
           "hitSound": [
             5,
@@ -1102,7 +1103,7 @@
           42,
           0
         ],
-        "damage": 62,
+        "damage": 80.64,
         "launch": [
           -4.5,
           -7.5
@@ -1129,13 +1130,13 @@
             -2.5
           ],
           "at": 2,
-          "damage": 22,
+          "damage": 26.88,
           "element": "lightning",
           "hitSound": [
             7210,
             6
           ],
-          "hitstun": 20,
+          "hitstun": 16,
           "knockback": [
             -0.7,
             0.0
@@ -1194,13 +1195,13 @@
             -2.5
           ],
           "at": 3,
-          "damage": 22,
+          "damage": 30.72,
           "element": "lightning",
           "hitSound": [
             7210,
             6
           ],
-          "hitstun": 20,
+          "hitstun": 16,
           "knockback": [
             -0.7,
             0.0
@@ -1269,12 +1270,13 @@
             -6.0
           ],
           "at": 4,
-          "damage": 35,
+          "damage": 46.08,
           "element": "lightning",
           "hitSound": [
             7210,
             6
           ],
+          "hitstun": 24,
           "knockback": [
             -4.5,
             -7.0
@@ -1334,6 +1336,246 @@
           ]
         }
       ]
+    },
+    {
+      "afterimage": {
+        "at": 1,
+        "length": 8,
+        "palAdd": [
+          20,
+          0,
+          0
+        ],
+        "time": 14,
+        "trans": "add"
+      },
+      "anim": "250",
+      "blink": {
+        "at": 1,
+        "gap": 26,
+        "to": "behind"
+      },
+      "cancels": [
+        "bite_overload"
+      ],
+      "cost": 0,
+      "explods": [
+        {
+          "anim": "1013",
+          "at": 1,
+          "pos": [
+            0.0,
+            -60.0
+          ],
+          "postype": "p2",
+          "priority": 6,
+          "removeTime": 8
+        },
+        {
+          "anim": "901",
+          "at": 5,
+          "pos": [
+            40.0,
+            -62.0
+          ],
+          "postype": "p1",
+          "priority": 6,
+          "removeTime": -2
+        }
+      ],
+      "hits": [
+        {
+          "airKnockback": [
+            -4.0,
+            -8.0
+          ],
+          "at": 1,
+          "damage": 80.64,
+          "element": "lightning",
+          "hitSound": [
+            5,
+            3
+          ],
+          "hitflag": "MAF",
+          "hitstun": 20,
+          "knockback": [
+            -4.0,
+            -4.0
+          ],
+          "level": "heavy",
+          "pausetime": [
+            8,
+            8
+          ],
+          "stun": 4,
+          "wallBounce": true
+        }
+      ],
+      "id": "black_widow_volt_lance",
+      "input": "~B, F, z",
+      "kind": "special",
+      "name": "Black Widow Volt Lance",
+      "note": "MCU: grapple line from the bracelets zips her behind the target for a spinning kick.",
+      "sounds": [
+        {
+          "at": 1,
+          "snd": [
+            8,
+            0
+          ]
+        },
+        {
+          "at": 2,
+          "snd": [
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "afterimage": {
+        "at": 1,
+        "framegap": 2,
+        "length": 8,
+        "time": 28,
+        "trans": "add"
+      },
+      "anim": "1030",
+      "cost": 1000,
+      "explods": [
+        {
+          "anim": "1003",
+          "at": 5,
+          "bind": 999,
+          "pos": [
+            32.0,
+            -55.0
+          ],
+          "postype": "p1",
+          "priority": 5,
+          "removeTime": -2
+        },
+        {
+          "anim": "901",
+          "at": 3,
+          "bind": 999,
+          "pos": [
+            30.0,
+            -55.0
+          ],
+          "postype": "p1",
+          "priority": 6,
+          "removeTime": -2
+        },
+        {
+          "anim": "1013",
+          "at": 5,
+          "bind": 10,
+          "pos": [
+            40.0,
+            -58.0
+          ],
+          "postype": "p1",
+          "priority": 6,
+          "removeTime": 12
+        }
+      ],
+      "id": "black_widow_volt_judgement",
+      "input": "~B, DB, D, DF, F, x+y",
+      "invuln": [
+        1,
+        3
+      ],
+      "kind": "super",
+      "name": "Black Widow Volt Judgement",
+      "note": "MCU: both gauntlets dump their charge as a fan of five electric bolts.",
+      "palFx": [
+        {
+          "add": [
+            30,
+            60,
+            140
+          ],
+          "at": 1,
+          "sinAdd": [
+            70,
+            90,
+            160,
+            6
+          ],
+          "time": 30
+        }
+      ],
+      "projectile": {
+        "anim": "1012",
+        "at": 5,
+        "damage": 66.0,
+        "element": "lightning",
+        "guardDamage": 5,
+        "hitAnim": "901",
+        "hitSound": [
+          172,
+          13
+        ],
+        "hitflag": "MAF",
+        "knockback": [
+          -4.0,
+          2.0
+        ],
+        "launch": true,
+        "offset": [
+          12.0,
+          -55.0
+        ],
+        "ownSound": true,
+        "pausetime": [
+          4,
+          4
+        ],
+        "repeat": {
+          "count": 5,
+          "damageStep": -5.21,
+          "every": 3,
+          "offsetStep": [
+            0,
+            -9
+          ]
+        },
+        "speed": [
+          17.0,
+          0.0
+        ],
+        "stun": 10
+      },
+      "sounds": [
+        {
+          "at": 2,
+          "snd": [
+            172,
+            6
+          ]
+        },
+        {
+          "at": 4,
+          "snd": [
+            172,
+            0
+          ]
+        },
+        {
+          "at": 5,
+          "snd": [
+            172,
+            13
+          ]
+        }
+      ],
+      "superPause": {
+        "at": 2,
+        "darken": true,
+        "time": 40
+      }
     }
   ],
   "mugen": {
@@ -23071,6 +23313,9 @@
     }
   },
   "name": "Black Widow",
+  "passives": {
+    "meterRegen": 0.32
+  },
   "profile": {
     "affiliation": {
       "en": "S.H.I.E.L.D., Avengers",
@@ -23644,24 +23889,26 @@
     ]
   },
   "stats": {
-    "attack": 120.0,
-    "defense": 110.0,
+    "airDashes": 1,
+    "airJumps": 1,
+    "attack": 106,
+    "defense": 102,
     "height": 92.0,
     "jump": [
-      -10.0,
+      -9.4,
       -4.5,
       0.0,
       4.4
     ],
-    "life": 1200.0,
-    "power": 3000.0,
+    "life": 1040,
+    "power": 3000,
     "run": [
-      9.5,
-      7.3
+      7.2,
+      5.4
     ],
     "walk": [
       3.4,
-      3.2
+      3.0
     ],
     "width": [
       16.0,

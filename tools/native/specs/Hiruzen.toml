@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "rush", name = "Enma Staff Combo", pose = [200, 300, 310, 320, 210], speed = 5 }
 ultimate = { do = "rain", name = "Five Element Barrage", pose = 1400, n = 10, size = 20 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 98
+defense = 100
+meterRegen = 0.32
+newSpecial = "Hiruzen Sarutobi Ember Lance"
+newSuper = "Hiruzen Sarutobi Ember Judgement"
