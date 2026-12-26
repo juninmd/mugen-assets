@@ -1,0 +1,24 @@
+name = "Vegeta HD"
+credit = "OverMind"
+series = "Dragon Ball Z"
+nation = "saiyan"
+team = "none"
+style = "ki"
+align = "anti-hero"
+tags = ["power", "ki", "beam"]
+weak = "earth"
+element = "lightning"
+emblem = "crown"
+color = "#8ad8ff"
+accent = "#ff4a6a"
+passive = "fury"
+scale = 1.6
+title = ["The Prince With a Grudge", "O Príncipe Rancoroso", "El Príncipe Rencoroso"]
+bio = ["The first draft of a sore loser, and proud of it. He keeps his older tricks because they still work.", "O primeiro rascunho de um mau perdedor, com muito orgulho. Guarda os truques antigos porque ainda funcionam.", "El primer borrador de un mal perdedor, y a mucha honra. Guarda sus viejos trucos porque aún funcionan."]
+motive = ["He heard a newer version of him is on the bracket. He takes that personally.", "Soube que uma versão mais nova dele está na chave. Levou para o lado pessoal.", "Supo que una versión más nueva de él está en la llave. Se lo tomó a pecho."]
+
+[lines]
+intro = [["Old moves, same bruises. Shall we?", "Golpes antigos, mesmos hematomas. Vamos?", "Golpes viejos, los mismos moretones. ¿Vamos?"], ["I was winning before you learned to block.", "Eu já ganhava antes de você aprender a defender.", "Yo ya ganaba antes de que supieras cubrirte."]]
+taunt = [["Take your time. I enjoy watching you think.", "Sem pressa. Gosto de ver você pensando.", "Tómate tu tiempo. Me gusta verte pensar."], ["My shadow hits harder than that.", "A minha sombra bate mais forte que isso.", "Mi sombra pega más fuerte que eso."]]
+win = [["Age is only a number. So is your defeat.", "Idade é só um número. A sua derrota também.", "La edad es solo un número. Tu derrota también."], ["Next. And bring someone taller.", "Próximo. E tragam alguém mais alto.", "El siguiente. Y traigan a alguien más alto."]]
+low = [["A scratch. I have had worse from doors.", "Um arranhão. Já apanhei mais de portas.", "Un rasguño. Me han dado más duro las puertas."]]

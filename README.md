@@ -138,6 +138,7 @@ Pack de origem de cada zip (mapa em `tools/packs.json`):
 | [Choujin's Mugen Stuff](https://archive.org/details/choujin-mugen-stuff) | 12 stages (0 com música), 6 lutadores UMF |
 | Stages avulsos no archive.org | 6 stages (3 com música) |
 | Goku SSJ4 por _Vision (enviado pelo dono do repositório) |  |
+| Vegeta HD por OverMind (enviado pelo dono do repositório) | 2 lutadores UMF |
 | [Lutadores originais do Ultimate MUGEN](https://github.com/juninmd/ultimate-mugen) | 26 lutadores UMF |
 | [Conversões umf/2 com mugen2umf (ultimate-mugen)](https://github.com/juninmd/ultimate-mugen) | 3 lutadores UMF |
 
@@ -162,7 +163,7 @@ Galeria com busca e filtros: https://juninmd.github.io/mugen-assets/ · catálog
 <tr><td align="center"><img src="previews/stages/tenkaichiHR.png" width="260"><br><sub>tenkaichiHR</sub></td><td align="center"><img src="previews/stages/WayneManorRuins_1.1Zoom.png" width="260"><br><sub>WayneManorRuins_1.1Zoom</sub></td><td align="center"><img src="previews/stages/xmagneto.png" width="260"><br><sub>xmagneto</sub></td></tr>
 </table>
 
-## Lutadores UMF (116)
+## Lutadores UMF (118)
 
 <table>
 <tr><td align="center"><img src="previews/umf/Akio_UMF.png" width="260"><br><sub>Akio_UMF</sub></td><td align="center"><img src="previews/umf/Alvor_UMF.png" width="260"><br><sub>Alvor_UMF</sub></td><td align="center"><img src="previews/umf/Aquaman_UMF.png" width="260"><br><sub>Aquaman_UMF<br>paridade IDENTICAL · 31/31 golpes</sub></td></tr>
@@ -202,7 +203,8 @@ Galeria com busca e filtros: https://juninmd.github.io/mugen-assets/ · catálog
 <tr><td align="center"><img src="previews/umf/Suzume_UMF.png" width="260"><br><sub>Suzume_UMF</sub></td><td align="center"><img src="previews/umf/Sylene_UMF.png" width="260"><br><sub>Sylene_UMF</sub></td><td align="center"><img src="previews/umf/Thanos_UMF.png" width="260"><br><sub>Thanos_UMF<br>paridade IDENTICAL · 35/35 golpes</sub></td></tr>
 <tr><td align="center"><img src="previews/umf/The_Joker_UMF.png" width="260"><br><sub>The_Joker_UMF<br>paridade IDENTICAL · 32/32 golpes</sub></td><td align="center"><img src="previews/umf/TheFlashnew52_UMF.png" width="260"><br><sub>TheFlashnew52_UMF<br>paridade IDENTICAL · 25/25 golpes</sub></td><td align="center"><img src="previews/umf/Tobirama_UMF.png" width="260"><br><sub>Tobirama_UMF<br>paridade IDENTICAL · 11/11 golpes</sub></td></tr>
 <tr><td align="center"><img src="previews/umf/Trunks_Future_SS_UMF.png" width="260"><br><sub>Trunks_Future_SS_UMF<br>paridade IDENTICAL · 17/17 golpes</sub></td><td align="center"><img src="previews/umf/Tsunade_UMF.png" width="260"><br><sub>Tsunade_UMF<br>paridade IDENTICAL · 12/12 golpes</sub></td><td align="center"><img src="previews/umf/Valdric_UMF.png" width="260"><br><sub>Valdric_UMF</sub></td></tr>
-<tr><td align="center"><img src="previews/umf/Vegeta_Majin_UMF.png" width="260"><br><sub>Vegeta_Majin_UMF<br>paridade IDENTICAL · 17/17 golpes</sub></td><td align="center"><img src="previews/umf/Venom_UMF.png" width="260"><br><sub>Venom_UMF<br>paridade IDENTICAL · 39/39 golpes</sub></td><td align="center"><img src="previews/umf/Vespera_UMF.png" width="260"><br><sub>Vespera_UMF</sub></td></tr>
-<tr><td align="center"><img src="previews/umf/Volta_UMF.png" width="260"><br><sub>Volta_UMF</sub></td><td align="center"><img src="previews/umf/Wolverine_UMF.png" width="260"><br><sub>Wolverine_UMF<br>paridade IDENTICAL · 32/32 golpes</sub></td></tr>
+<tr><td align="center"><img src="previews/umf/Vegeta_HD3_UMF.png" width="260"><br><sub>Vegeta_HD3_UMF<br>paridade IDENTICAL · 52/52 golpes</sub></td><td align="center"><img src="previews/umf/Vegeta_HD_UMF.png" width="260"><br><sub>Vegeta_HD_UMF<br>paridade IDENTICAL · 47/47 golpes</sub></td><td align="center"><img src="previews/umf/Vegeta_Majin_UMF.png" width="260"><br><sub>Vegeta_Majin_UMF<br>paridade IDENTICAL · 17/17 golpes</sub></td></tr>
+<tr><td align="center"><img src="previews/umf/Venom_UMF.png" width="260"><br><sub>Venom_UMF<br>paridade IDENTICAL · 39/39 golpes</sub></td><td align="center"><img src="previews/umf/Vespera_UMF.png" width="260"><br><sub>Vespera_UMF</sub></td><td align="center"><img src="previews/umf/Volta_UMF.png" width="260"><br><sub>Volta_UMF</sub></td></tr>
+<tr><td align="center"><img src="previews/umf/Wolverine_UMF.png" width="260"><br><sub>Wolverine_UMF<br>paridade IDENTICAL · 32/32 golpes</sub></td></tr>
 </table>
 <!-- catalog:end -->
