@@ -33,6 +33,26 @@ def swap_forms(doc, name):
         doc["abilities"]["forms"] = [swaps.get(f["id"], f) for f in forms]
 
 
+def add_extras(name, doc, sheet):
+    """Load extra sprites from tools/originals/extra/<name>/*.png after tidy() so clean art stays intact."""
+    extra = HERE / "extra" / name
+    if not extra.exists():
+        return
+    import numpy as np
+    from sprites import read
+    for path in sorted(extra.glob("*.png")):
+        arr = read(path)
+        stem = path.stem
+        sheet.art[stem] = arr
+        base_at = dict(sheet.at["01_idle"])
+        ys = np.where((arr[..., 3] > 0).sum(1) >= 3)[0]
+        if ys.size:
+            base_at["axisY"] = float(ys.max() + 1)
+        sheet.at[stem] = base_at
+    if "taunt0" in sheet.art and "taunt" not in doc["anims"]:
+        doc["anims"]["taunt"] = {"frames": ["taunt0*24", "idle0*4"]}
+
+
 def prepare(name, source):
     """Everything up to the final frame list; the drawings are ready and only numbers are missing."""
     scales = json.loads((HERE / "scales" / f"{name}.json").read_text())
@@ -51,6 +71,7 @@ def prepare(name, source):
     sheet.tidy()
     sheet.tint()
     sheet.ground()
+    add_extras(name, doc, sheet)
     kit = Kit(doc, sheet, recipe)
     kit.rename()
     sheet.breed()
