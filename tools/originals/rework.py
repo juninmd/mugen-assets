@@ -33,6 +33,32 @@ def swap_forms(doc, name):
         doc["abilities"]["forms"] = [swaps.get(f["id"], f) for f in forms]
 
 
+def swap_kit(doc, name):
+    """Apply kits/<name>.json: moves by id (null deletes a field), animations, form moves and helpers."""
+    path = HERE / "kits" / f"{name}.json"
+    if not path.exists():
+        return
+    kit = json.loads(path.read_text(encoding="utf-8"))
+    known = {m["id"]: m for m in doc["moves"]}
+    missing = set(kit["drop"]) - known.keys() | kit["forms"].keys() - {f["id"] for f in doc["abilities"]["forms"]}
+    if missing:
+        raise SystemExit(f"{path.name}: unknown {', '.join(sorted(missing))}")
+    for change in kit["moves"]:
+        move = known.setdefault(change["id"], {})
+        move.update(change)
+        for field in [k for k, v in move.items() if v is None]:
+            del move[field]
+    doc["moves"] = [m for m in known.values() if m["id"] not in kit["drop"]]
+    for form in doc["abilities"]["forms"]:
+        form["moves"] = kit["forms"].get(form["id"], form["moves"])
+    for anim in kit["unused"]:
+        doc["anims"].pop(anim, None)
+    for anim, frames in kit["anims"].items():
+        doc["anims"][anim] = {**{k: v for k, v in doc["anims"].get(anim, {}).items() if k != "frames"}, **frames}
+    for helper, change in kit["helpers"].items():
+        doc["helpers"][helper].update(change)
+
+
 def prepare(name, source):
     """Everything up to the final frame list; the drawings are ready and only numbers are missing."""
     scales = json.loads((HERE / "scales" / f"{name}.json").read_text())
@@ -40,6 +66,7 @@ def prepare(name, source):
     data = next(root.glob("*.json"))
     doc = json.loads(data.read_text(encoding="utf-8"))
     swap_forms(doc, name)
+    swap_kit(doc, name)
     recipe = recipes.load(name, doc, {p.stem for p in (root / "sprites").glob("*.png")})
     sheet = Sheet(root / "sprites", recipe, scales)
     sheet.clone()
