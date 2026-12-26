@@ -53,6 +53,20 @@ class OriginalTest(unittest.TestCase):
             with zipfile.ZipFile(original.original("Rival", self.cache)) as zf:
                 self.assertEqual(zf.namelist(), ["Hero/rival.def", "Hero/hero.sff"])
 
+    def test_a_source_lost_in_a_squash_is_fetched_by_its_full_commit(self):
+        full = self.git("rev-parse", "HEAD").decode().strip()
+        shallow = os.path.join(os.path.dirname(self.root), "shallow")
+        self.git("checkout", "-q", "--orphan", "squashed")
+        os.rename(self.zip, os.path.join(self.root, "umf.zip"))
+        self.commit()
+        self.git("config", "uploadpack.allowAnySHA1InWant", "true")
+        subprocess.run(["git", "clone", "-q", "--depth", "1", f"file://{self.root}", shallow], check=True, capture_output=True)
+        with mock.patch.object(original, "ROOT", shallow), mock.patch.dict(original.SQUASHED, {"Hero": full}):
+            with open(original.original("Hero", self.cache), "rb") as fh:
+                self.assertEqual(fh.read(), self.bytes)
+        for commit in original.SQUASHED.values():
+            self.assertRegex(commit, r"^[0-9a-f]{40}$")
+
     def test_an_unknown_name_says_how_to_reach_the_history(self):
         with self.assertRaisesRegex(FileNotFoundError, "git fetch --unshallow"):
             original.original("Nobody", self.cache)
