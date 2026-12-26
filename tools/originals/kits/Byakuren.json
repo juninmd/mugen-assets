@@ -75,27 +75,27 @@
    "frames": [
     {
      "pose": "walk0",
-     "ticks": 5
+     "ticks": 7
     },
     {
      "pose": "walk0b",
-     "ticks": 5
+     "ticks": 7
     },
     {
      "pose": "01_idle",
-     "ticks": 4
+     "ticks": 6
     },
     {
      "pose": "walk1",
-     "ticks": 5
+     "ticks": 7
     },
     {
      "pose": "walk1b",
-     "ticks": 5
+     "ticks": 7
     },
     {
      "pose": "idle1",
-     "ticks": 4
+     "ticks": 6
     }
    ]
   },
@@ -103,27 +103,27 @@
    "frames": [
     {
      "pose": "walk1b",
-     "ticks": 5
+     "ticks": 7
     },
     {
      "pose": "walk1",
-     "ticks": 5
+     "ticks": 7
     },
     {
      "pose": "01_idle",
-     "ticks": 4
+     "ticks": 6
     },
     {
      "pose": "walk0b",
-     "ticks": 5
+     "ticks": 7
     },
     {
      "pose": "walk0",
-     "ticks": 5
+     "ticks": 7
     },
     {
      "pose": "idle1",
-     "ticks": 4
+     "ticks": 6
     }
    ]
   },
