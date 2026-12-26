@@ -2122,8 +2122,8 @@
    "data": "9/9",
    "moves": "52/52"
   },
-  "bytes": 1191979,
-  "sha256": "551363f8aafafdcd18b890cbf8e29a22b8f9ec716677a00fd0ad3f6f16f3dbe8",
+  "bytes": 1326933,
+  "sha256": "40511d5016b500df737747dfa8ae517ae7ff1c1a401764c6aeb2df0885239ae9",
   "zip": "umf/Vegeta_HD3_UMF.zip",
   "preview": "previews/umf/Vegeta_HD3_UMF.png"
  },
@@ -2138,8 +2138,8 @@
    "data": "9/9",
    "moves": "47/47"
   },
-  "bytes": 680282,
-  "sha256": "9838d0a5e1b3d9fc21655ecb2fb54262ddfcc91b3d5d46ed33fd5c051c7fc61e",
+  "bytes": 815344,
+  "sha256": "b2ecf6c7862aa4db4213ac211e2ede46531e1f34596d6be3cbde3d35490ac909",
   "zip": "umf/Vegeta_HD_UMF.zip",
   "preview": "previews/umf/Vegeta_HD_UMF.png"
  },

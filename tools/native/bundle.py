@@ -9,7 +9,6 @@ from inputs import assign, chord
 from kit import slug
 from moves import Moves
 from poses import Poses
-from story import links
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SPEEDS = ("velocity.walk.fwd.x", "velocity.walk.back.x", "velocity.run.fwd.x", "velocity.run.back.x", "velocity.run.back.y", "velocity.run.fwd.y",
@@ -148,7 +147,7 @@ def awakened_forms(kit, story, original, typed):
 def speech(story):
     lines = story["lines"]
     out = {key: [three(line) for line in lines[mine]] for key, mine in (("intro", "intro"), ("taunt", "taunt"), ("win", "win"), ("lowLife", "low"))}
-    return {**out, "transform": [three(f["line"]) for f in [*story["forms"], *story.get("links", [])]]}
+    return {**out, "transform": [three(f["line"]) for f in story["forms"]]}
 
 
 def native_layer(spec, folder, base, story=None, rivalries=None):
@@ -195,4 +194,4 @@ def native_layer(spec, folder, base, story=None, rivalries=None):
             "form": spec["form"], "awakening": {"element": LEXICON["aura"].get(spec["element"], spec["element"]), "emblem": spec["emblem"], "color": spec["color"], "accent": spec["accent"]},
             "passives": LEXICON["passive"][spec["passive"]], **({"mugenScale": spec["scale"]} if spec["scale"] != 1 else {}),
             **({"mugenConstants": numbers} if numbers else {}), "mugenAnims": poses.made, "anims": fx.anims, "moves": built, "scripts": {"cns": cns},
-            **({"abilities": {"forms": [*forms, *links(story)]}, "speech": speech(story)} if story else {}), **({"rivals": rivalries} if rivalries else {})}
+            **({"abilities": {"forms": forms}, "speech": speech(story)} if story else {}), **({"rivals": rivalries} if rivalries else {})}

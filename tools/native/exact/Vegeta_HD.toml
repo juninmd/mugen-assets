@@ -13,9 +13,77 @@ color = "#8ad8ff"
 accent = "#ff4a6a"
 passive = "fury"
 scale = 1.6
+height = 104
+bank = "Vegeta_Majin_UMF"
+form = "Regent's Wrath"
 title = ["The Prince With a Grudge", "O Príncipe Rancoroso", "El Príncipe Rencoroso"]
 bio = ["The first draft of a sore loser, and proud of it. He keeps his older tricks because they still work.", "O primeiro rascunho de um mau perdedor, com muito orgulho. Guarda os truques antigos porque ainda funcionam.", "El primer borrador de un mal perdedor, y a mucha honra. Guarda sus viejos trucos porque aún funcionan."]
 motive = ["He heard a newer version of him is on the bracket. He takes that personally.", "Soube que uma versão mais nova dele está na chave. Levou para o lado pessoal.", "Supo que una versión más nueva de él está en la llave. Se lo tomó a pecho."]
+
+[[moves]]
+do = "wave"
+name = "Low Tide of Grudges"
+pose = 2800
+
+[[moves]]
+do = "throw"
+name = "Court Dismissal"
+pose = 210
+toss = 230
+
+[[moves]]
+do = "pillar"
+name = "Rising Verdict"
+pose = 2600
+
+[[moves]]
+do = "rush"
+name = "Seven Insults"
+pose = [200, 220, 210]
+times = 2
+speed = 6
+super = true
+
+[script]
+text = """
+[State -2, own colors]
+type = RemapPal
+trigger1 = !IsHelper && Form = 0
+source = 1,1
+dest = 1,1
+
+[State -2, first form colors]
+type = RemapPal
+trigger1 = !IsHelper && Form = 1
+source = 1,1
+dest = 1,11
+
+[State -2, last form colors]
+type = RemapPal
+trigger1 = !IsHelper && Form >= 2
+source = 1,1
+dest = 1,4
+"""
+
+[[forms]]
+id = "regents_wrath"
+name = "Regent's Wrath"
+element = "dark"
+emblem = "crown"
+color = "#b04aff"
+accent = "#ffd24a"
+line = ["I was being polite. That is over.", "Eu estava sendo educado. Acabou.", "Estaba siendo educado. Se acabó."]
+move = { do = "rise", name = "Heel of the Regent", pose = 430, speed = 9 }
+
+[[forms]]
+id = "sovereign_dusk"
+name = "Sovereign Dusk"
+element = "fire"
+emblem = "eclipse"
+color = "#ff4a3a"
+accent = "#ffb04a"
+line = ["Bow, or fall. The floor accepts both.", "Curve-se ou caia. O chão aceita os dois.", "Inclínate o cae. El suelo acepta ambas cosas."]
+move = { do = "nova", name = "Last Light of the Court", pose = 2000, size = 84, color = "#ff4a3a" }
 
 [lines]
 intro = [["Old moves, same bruises. Shall we?", "Golpes antigos, mesmos hematomas. Vamos?", "Golpes viejos, los mismos moretones. ¿Vamos?"], ["I was winning before you learned to block.", "Eu já ganhava antes de você aprender a defender.", "Yo ya ganaba antes de que supieras cubrirte."]]

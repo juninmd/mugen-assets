@@ -12,7 +12,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.dirname(HERE)]
 from bundle import profile, speech  # noqa: E402
 from pack_umf import build as zip_folder  # noqa: E402
-from story import AURAS, COUNTS, EMBLEMS, LINE, MOTIVE, bonds, links, load, pack_id, read, rivals, three_problem  # noqa: E402
+from story import AURAS, COUNTS, EMBLEMS, LINE, MOTIVE, bonds, pack_id, read, rivals, three_problem  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(HERE))
 WORDS = os.path.join(HERE, "words")
@@ -65,30 +65,21 @@ def write_folder(name, found):
     return zip_folder(pack)
 
 
-def linked(name, layer):
-    """The layer with the transformations into other fighters its story has today."""
-    story = load(name) or {}
-    forms = [f for f in layer.get("abilities", {}).get("forms", []) if "character" not in f]
-    if not story.get("links") and forms == layer.get("abilities", {}).get("forms", []):
-        return layer
-    return {**layer, "abilities": {**layer["abilities"], "forms": [*forms, *links(story)]}, "speech": speech(story)}
-
-
 def refresh_relations(name, found):
-    """Puts the relations and links of today in a pack that is only a zip; every other byte of its files stays."""
+    """Puts the relations of today in a pack that is only a zip; every other byte of its files stays."""
     path = os.path.join(ROOT, "umf", f"{name}_UMF.zip")
     entry = f"{name}_UMF/{pack_id(name)}.json"
     with zipfile.ZipFile(path) as old:
         text = old.read(entry).decode()
         layer = json.loads(text)
-        fresh = {**linked(name, layer), "rivals": rivals(name, found)}
-        if layer == fresh:
+        known = rivals(name, found)
+        if layer.get("rivals") == known:
             return False
         fd, tmp = tempfile.mkstemp(dir=os.path.dirname(path), suffix=".tmp.zip")
         os.close(fd)
         with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as new:
             for info in old.infolist():
-                data = json.dumps(fresh, **style(text)).encode() if info.filename == entry else old.read(info)
+                data = json.dumps({**layer, "rivals": known}, **style(text)).encode() if info.filename == entry else old.read(info)
                 new.writestr(info, data)
     os.replace(tmp, path)
     return True
