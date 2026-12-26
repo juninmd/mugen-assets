@@ -1,4 +1,6 @@
 # What every original fighter shares. A fighter's own recipe wins; entries whose drawings do not exist are skipped.
+add = ["crouchGuardEnd", "airGuardEnd", "dizzy"]
+
 [swap]
 idle0 = "01_idle"
 hitH1 = "09_hit1"
@@ -18,13 +20,18 @@ powerup12 = "16_power1"
 [anims]
 idle = ["idle0*9", "idle1*7", "idle2*8", "idle3*10", "idle2*7", "idle1*7"]
 crouch = ["crouch*16", "crouchB*16"]
+crouchTurn = ["crouchTurnS*3", "crouch*3"]
 jumpStart = ["landS*2", "land*2"]
 land = ["landS*2", "land*2", "idle0*1"]
 hop = ["hopS*2", "hop*4", "hop*-1"]
 run = ["run0*4", "run1*4", "run2*4", "run3*4"]
 turn = ["turnS*3", "turn*3"]
+guardEnd = ["guard*2", "guardEndS*2"]
+crouchGuardEnd = ["crouchGuard*2", "crouchGuardEndS*2"]
+airGuardEnd = ["airGuard*2", "airGuardEndS*2"]
 win = ["win0*12", "win1*14"]
 hitCrouch = ["hitCrouchImpact*3", "hitCrouchRecoil*8", "crouch*3"]
+dizzy = ["dizzyL*10", "hitLightRecoil*8", "dizzyR*10", "hitLightRecoil*8"]
 powerUp = ["15_power0_pre*3", "15_power0*4", "powerup01*4", "16_power1*5", "17_power2*5"]
 
 [breathe]
@@ -33,6 +40,12 @@ idle1 = ["01_idle", { breathe = 1.4 }]
 idle2 = ["01_idle", { breathe = 2.8, lean = 0.004 }]
 idle3 = ["01_idle", { breathe = 4.0, lean = 0.007 }]
 crouchB = ["crouch", { breathe = 2.6 }]
+crouchTurnS = ["crouch", { squash = 0.96, lean = 0.015 }]
 landS = ["land", { squash = 0.93, lean = 0.012 }]
 hopS = ["hop", { squash = 0.94, lean = -0.02 }]
 turnS = ["turn", { squash = 0.97 }]
+guardEndS = ["guard", { lean = -0.025, squash = 0.98 }]
+crouchGuardEndS = ["crouchGuard", { lean = -0.025, squash = 0.98 }]
+airGuardEndS = ["airGuard", { lean = -0.02, squash = 0.98 }]
+dizzyL = ["hitLightRecoil", { lean = -0.045, breathe = 1.5 }]
+dizzyR = ["hitLightRecoil", { lean = 0.045, breathe = 1.5 }]

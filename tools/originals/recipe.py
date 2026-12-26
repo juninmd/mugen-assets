@@ -52,9 +52,10 @@ def load(name, doc, have):
     born = have | set(r["breathe"]) | {n + "_pre" for n in r["windup"]}
     r["swap"] = {k: v for k, v in base["swap"].items() if k not in born and v in born} | own.get("swap", {})
     shared = {}
+    added = set(base.get("add", []))
     for k, frames in base["anims"].items():
         kept = [f for f, n in zip(frames, names(frames)) if n in born]
-        if k in doc["anims"] and k not in own.get("keep", []) and len(kept) > 1:
+        if (k in doc["anims"] or k in added) and k not in own.get("keep", []) and len(kept) > 1:
             shared[k] = kept
     if "run0" not in have or "run" in own.get("streaks", []):
         shared["run"] = [f"sg_run_run{i}_fx*4" for i in range(4) if f"sg_run_run{i}_fx" in have] or shared.get("run", [])
