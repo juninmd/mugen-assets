@@ -27,7 +27,7 @@ scale = 1,.75
 type = VelSet
 trigger1 = Time = 0
 x = 9
-y = 2 - random%9
+y = 2 - 2 * (floor(Root,Time / 3) % 5)
 
 [State 1550, Aim X]
 type = VarSet
@@ -47,7 +47,7 @@ fvar(2) = sqrt(fvar(0) * fvar(0) + fvar(1) * fvar(1)) + .01
 [State 1550, Speed]
 type = VarSet
 trigger1 = 1
-fvar(3) = ifelse(12 + fvar(2) / 12.0 < 10 + Time * Time * .5, 12 + fvar(2) / 12.0, 10 + Time * Time * .5)
+fvar(3) = Min(Min(12 + fvar(2) / 12.0, 10 + Time * Time * .5), fvar(2) + 4)
 
 [State 1550, Seek]
 type = VelSet
