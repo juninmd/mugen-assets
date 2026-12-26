@@ -2113,6 +2113,38 @@
  },
  {
   "kind": "umf",
+  "name": "Vegeta_HD3_UMF",
+  "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+  "author": "OverMind (M.U.G.E.N); UMF conversion",
+  "title": "Vegeta HD 3.0",
+  "parity": {
+   "result": "IDENTICAL",
+   "data": "9/9",
+   "moves": "52/52"
+  },
+  "bytes": 1191979,
+  "sha256": "551363f8aafafdcd18b890cbf8e29a22b8f9ec716677a00fd0ad3f6f16f3dbe8",
+  "zip": "umf/Vegeta_HD3_UMF.zip",
+  "preview": "previews/umf/Vegeta_HD3_UMF.png"
+ },
+ {
+  "kind": "umf",
+  "name": "Vegeta_HD_UMF",
+  "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+  "author": "OverMind (M.U.G.E.N); UMF conversion",
+  "title": "Vegeta HD",
+  "parity": {
+   "result": "IDENTICAL",
+   "data": "9/9",
+   "moves": "47/47"
+  },
+  "bytes": 680282,
+  "sha256": "9838d0a5e1b3d9fc21655ecb2fb54262ddfcc91b3d5d46ed33fd5c051c7fc61e",
+  "zip": "umf/Vegeta_HD_UMF.zip",
+  "preview": "previews/umf/Vegeta_HD_UMF.png"
+ },
+ {
+  "kind": "umf",
   "name": "Vegeta_Majin_UMF",
   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
   "author": "Mikel8888 (M.U.G.E.N); UMF conversion",
@@ -2122,8 +2154,8 @@
    "data": "9/9",
    "moves": "17/17"
   },
-  "bytes": 11262037,
-  "sha256": "70c9406dc4c12f968b14e3c9f206c44d3dddcf321cb2434d2b7b4fec33bcc07e",
+  "bytes": 11262288,
+  "sha256": "81ffe46910c00f71ac13df9ed3d55427ef7557480f8fd5dea327b4f95d401cac",
   "zip": "umf/Vegeta_Majin_UMF.zip",
   "preview": "previews/umf/Vegeta_Majin_UMF.png"
  },

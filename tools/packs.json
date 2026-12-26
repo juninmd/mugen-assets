@@ -167,6 +167,17 @@
   "umf": []
  },
  {
+  "name": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+  "short": "Vegeta HD",
+  "url": "",
+  "chars": [],
+  "stages": [],
+  "umf": [
+   "Vegeta_HD_UMF",
+   "Vegeta_HD3_UMF"
+  ]
+ },
+ {
   "name": "Lutadores originais do Ultimate MUGEN",
   "short": "Ultimate MUGEN",
   "url": "https://github.com/juninmd/ultimate-mugen",

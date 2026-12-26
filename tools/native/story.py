@@ -31,6 +31,12 @@ def bonds():
     return [b for path in sorted(glob.glob(os.path.join(BONDS, "*.toml"))) for b in read(path)["bond"]]
 
 
+def links(story):
+    """Transformations into another fighter (exact/<Name>.toml): no move of their own, they come after the forms of the story."""
+    return [{"id": f["id"], "name": f["name"], "character": f["character"], "characterForm": f["characterForm"], "cost": 1500, "attack": 1.3, "defense": 1.2,
+             "awakening": {k: f[k] for k in ("element", "emblem", "color", "accent")}} for f in story.get("links", [])]
+
+
 def three_problem(words, limit):
     if len(words) != 3 or not all(isinstance(w, str) and w.strip() for w in words):
         return "needs English, Portuguese and Spanish"
@@ -74,6 +80,8 @@ def problems(name, spec, story):
     for form in forms:
         out += [three_problem(form["line"], LINE), move_problem(form["move"], spec),
                 None if form["element"] in AURAS else f"aura {form['element']}", None if form["emblem"] in EMBLEMS else f"emblem {form['emblem']}"]
+    for form in story.get("links", []):
+        out += [three_problem(form["line"], LINE), None if form["element"] in AURAS and form["emblem"] in EMBLEMS else f"look of {form['name']}"]
     out.append(move_problem(story["extra"], spec))
     names = [story["extra"]["name"], *(f["move"]["name"] for f in forms)]
     out.append(None if len(set(names)) == len(names) else "repeats a move name")
