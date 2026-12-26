@@ -24,12 +24,12 @@ def compress(folder):
             os.remove(ogg)
 
 
-def add_bank(folder, source):
-    """Copies the group 210 sounds of an original fighter into this one, as group BANK."""
+def add_bank(folder, source, group=210):
+    """Copies the bank sounds of another fighter into this one, as group BANK (group 210 in an original fighter, BANK in a converted one)."""
     added = []
     with zipfile.ZipFile(source) as zf:
         for entry in zf.namelist():
-            m = re.search(r"/snd_210_(\d+)\.ogg$", entry)
+            m = re.search(rf"/snd_{group}_(\d+)\.ogg$", entry)
             if m:
                 with open(os.path.join(folder, f"snd_{BANK}_{m.group(1)}.ogg"), "wb") as fh:
                     fh.write(zf.read(entry))

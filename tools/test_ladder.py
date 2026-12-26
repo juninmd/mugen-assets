@@ -38,14 +38,21 @@ class LadderTest(unittest.TestCase):
         self.assertEqual([s["cost"] for s in steps_after("a", ladder)], [100, 100])
         self.assertEqual([s["cost"] for s in steps_after("b", ladder)], [40])
 
+    def test_a_step_can_open_a_form_that_the_other_fighter_has(self):
+        self.assertNotIn("characterForm", links("a", {}, [{"step": [step("a"), step("b")]}])[0])
+        self.assertEqual(links("a", {}, [{"step": [step("a"), step("b", form=2)]}])[0]["characterForm"], 2)
+        for one in (s for ladder in ladders() for s in ladder["step"] if "form" in s):
+            own = [f for f in forms(one["fighter"]) if "character" not in f]
+            self.assertIn(one["form"], range(1, len(own) + 1), one["fighter"])
+
     def test_each_pack_carries_the_links_of_its_ladder(self):
         for ladder in ladders():
             for one in ladder["step"]:
                 name = one["fighter"]
                 made = forms(name)
                 self.assertLess(len(made), SLOTS, f"{name}: the wheel also shows the fighter itself")
-                keys = ("character", "cost", "attack", "defense")
-                self.assertEqual([[f[k] for k in keys] for f in made if "character" in f], [[f[k] for k in keys] for f in links(name, {})], f"{name}: run tools/native/build.py or words.py")
+                keys = ("character", "characterForm", "cost", "attack", "defense")
+                self.assertEqual([[f.get(k) for k in keys] for f in made if "character" in f], [[f.get(k) for k in keys] for f in links(name, {})], f"{name}: run tools/native/build.py or words.py")
                 self.assertLessEqual(sum(f["cost"] for f in made), 3000, f"{name}: a full bar does not reach the last form")
 
 
