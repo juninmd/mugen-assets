@@ -12,7 +12,7 @@ sys.path.insert(0, str(ROOT / "tools" / "originals"))
 import extend  # noqa: E402
 from stamp import fingerprint  # noqa: E402
 
-KIT = json.loads((ROOT / "tools" / "originals" / "kits" / "Oboro.json").read_text(encoding="utf-8"))
+KIT = json.loads((ROOT / "tools" / "originals" / "moves" / "Oboro.json").read_text(encoding="utf-8"))
 SKILL_SOUND = re.compile(r"snd_210_|voice\.")
 
 

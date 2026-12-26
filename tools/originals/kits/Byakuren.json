@@ -1,0 +1,5144 @@
+{
+ "drop": [
+  "hishou_sakura",
+  "air_scatter"
+ ],
+ "unused": [
+  "frostArc",
+  "frostArcFx",
+  "hoarfrost",
+  "blinkCut",
+  "super",
+  "winterFangFx",
+  "winterFangHit",
+  "iai",
+  "trap",
+  "thousand",
+  "needleBeam",
+  "crimsonCannon",
+  "flashStep",
+  "petalStorm",
+  "frostArcEx",
+  "hoarfrostEx",
+  "thousandUlt",
+  "kido",
+  "bankai",
+  "airKick",
+  "danku",
+  "airScatter",
+  "hishou",
+  "tenshi",
+  "rikujoFx"
+ ],
+ "anims": {
+  "idle": {
+   "frames": [
+    {
+     "pose": "01_idle",
+     "ticks": 12
+    },
+    {
+     "pose": "idle1",
+     "ticks": 9
+    },
+    {
+     "pose": "idle2",
+     "ticks": 11
+    },
+    {
+     "pose": "idle1",
+     "ticks": 9
+    },
+    {
+     "pose": "01_idle",
+     "ticks": 12
+    },
+    {
+     "pose": "idle1",
+     "ticks": 9
+    },
+    {
+     "pose": "idle2",
+     "ticks": 11
+    },
+    {
+     "pose": "idle1",
+     "ticks": 9
+    },
+    {
+     "pose": "intro0",
+     "ticks": 5
+    }
+   ]
+  },
+  "walk": {
+   "frames": [
+    {
+     "pose": "walk0",
+     "ticks": 7
+    },
+    {
+     "pose": "walk0b",
+     "ticks": 7
+    },
+    {
+     "pose": "01_idle",
+     "ticks": 6
+    },
+    {
+     "pose": "walk1",
+     "ticks": 7
+    },
+    {
+     "pose": "walk1b",
+     "ticks": 7
+    },
+    {
+     "pose": "idle1",
+     "ticks": 6
+    }
+   ]
+  },
+  "walkBack": {
+   "frames": [
+    {
+     "pose": "walk1b",
+     "ticks": 7
+    },
+    {
+     "pose": "walk1",
+     "ticks": 7
+    },
+    {
+     "pose": "01_idle",
+     "ticks": 6
+    },
+    {
+     "pose": "walk0b",
+     "ticks": 7
+    },
+    {
+     "pose": "walk0",
+     "ticks": 7
+    },
+    {
+     "pose": "idle1",
+     "ticks": 6
+    }
+   ]
+  },
+  "run": {
+   "frames": [
+    {
+     "pose": "run0",
+     "ticks": 4
+    },
+    {
+     "pose": "run1",
+     "ticks": 4
+    },
+    {
+     "pose": "run2",
+     "ticks": 4
+    },
+    {
+     "pose": "run2b",
+     "ticks": 3
+    }
+   ]
+  },
+  "crouch": {
+   "frames": [
+    {
+     "pose": "crouch",
+     "ticks": 16
+    },
+    {
+     "pose": "crouchB",
+     "ticks": 16
+    }
+   ]
+  },
+  "turn": {
+   "frames": [
+    {
+     "pose": "land",
+     "ticks": 3
+    },
+    {
+     "pose": "01_idle",
+     "ticks": 2
+    }
+   ]
+  },
+  "land": {
+   "frames": [
+    {
+     "pose": "land",
+     "ticks": 4
+    },
+    {
+     "pose": "01_idle",
+     "ticks": 2
+    }
+   ]
+  },
+  "guardHit": {
+   "frames": [
+    {
+     "pose": "guard",
+     "ticks": 4
+    },
+    {
+     "pose": "guard",
+     "ticks": 3
+    },
+    {
+     "pose": "guard",
+     "ticks": -1
+    }
+   ]
+  },
+  "intro": {
+   "frames": [
+    {
+     "pose": "intro0",
+     "ticks": 26
+    },
+    {
+     "pose": "intro1",
+     "ticks": 18
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 16
+    },
+    {
+     "pose": "01_idle",
+     "ticks": 10
+    }
+   ]
+  },
+  "jab": {
+   "frames": [
+    {
+     "pose": "01_idle",
+     "ticks": 2
+    },
+    {
+     "pose": "02_attack1",
+     "ticks": 3,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "02_attack1",
+     "ticks": 3
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 3
+    }
+   ]
+  },
+  "strong": {
+   "frames": [
+    {
+     "pose": "15_power0",
+     "ticks": 4
+    },
+    {
+     "pose": "sweep0",
+     "ticks": 3
+    },
+    {
+     "pose": "03_attack2",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "03_attack2",
+     "ticks": 6
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 3
+    }
+   ]
+  },
+  "lkick": {
+   "frames": [
+    {
+     "pose": "01_idle",
+     "ticks": 2
+    },
+    {
+     "pose": "land",
+     "ticks": 2
+    },
+    {
+     "pose": "lk0",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "lk0",
+     "ticks": 4
+    },
+    {
+     "pose": "01_idle",
+     "ticks": 2
+    }
+   ]
+  },
+  "hkick": {
+   "frames": [
+    {
+     "pose": "crouch",
+     "ticks": 2
+    },
+    {
+     "pose": "sweep0",
+     "ticks": 4
+    },
+    {
+     "pose": "hk0",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "hk0",
+     "ticks": 6
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 5
+    }
+   ]
+  },
+  "sweep": {
+   "frames": [
+    {
+     "pose": "crouch",
+     "ticks": 3
+    },
+    {
+     "pose": "land",
+     "ticks": 3
+    },
+    {
+     "pose": "sweep0",
+     "ticks": 5,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "sweep0",
+     "ticks": 6
+    },
+    {
+     "pose": "crouch",
+     "ticks": 4
+    }
+   ]
+  },
+  "launcher": {
+   "frames": [
+    {
+     "pose": "crouch",
+     "ticks": 3
+    },
+    {
+     "pose": "sweep0",
+     "ticks": 3
+    },
+    {
+     "pose": "hk0",
+     "ticks": 5,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "hk0",
+     "ticks": 3
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 5
+    }
+   ]
+  },
+  "overhead": {
+   "frames": [
+    {
+     "pose": "jumpStart",
+     "ticks": 3
+    },
+    {
+     "pose": "jumpUp",
+     "ticks": 6
+    },
+    {
+     "pose": "03_attack2",
+     "ticks": 5,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "03_attack2",
+     "ticks": 4
+    },
+    {
+     "pose": "land",
+     "ticks": 4
+    }
+   ]
+  },
+  "drawThrow": {
+   "frames": [
+    {
+     "pose": "land",
+     "ticks": 2
+    },
+    {
+     "pose": "guard",
+     "ticks": 2
+    },
+    {
+     "pose": "02_attack1",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "02_attack1",
+     "ticks": 5
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 4
+    }
+   ]
+  },
+  "chain_jab2": {
+   "frames": [
+    {
+     "pose": "15_power0",
+     "ticks": 2
+    },
+    {
+     "pose": "senkei0",
+     "ticks": 3,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "senkei0",
+     "ticks": 3
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 2
+    }
+   ]
+  },
+  "chain_jab3": {
+   "frames": [
+    {
+     "pose": "sweep0",
+     "ticks": 2
+    },
+    {
+     "pose": "03_attack2",
+     "ticks": 3,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "03_attack2",
+     "ticks": 5
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 3
+    }
+   ]
+  },
+  "chain_lkick2": {
+   "frames": [
+    {
+     "pose": "crouch",
+     "ticks": 2
+    },
+    {
+     "pose": "lk0",
+     "ticks": 3,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "lk0",
+     "ticks": 4
+    },
+    {
+     "pose": "01_idle",
+     "ticks": 2
+    }
+   ]
+  },
+  "chain_lkick3": {
+   "frames": [
+    {
+     "pose": "sweep0",
+     "ticks": 2
+    },
+    {
+     "pose": "hk0",
+     "ticks": 3,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "hk0",
+     "ticks": 5
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 3
+    }
+   ]
+  },
+  "chain_strong2": {
+   "frames": [
+    {
+     "pose": "15_power0",
+     "ticks": 2
+    },
+    {
+     "pose": "hk0",
+     "ticks": 3,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "hk0",
+     "ticks": 4
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 3
+    }
+   ]
+  },
+  "chain_cjab2": {
+   "frames": [
+    {
+     "pose": "crouch",
+     "ticks": 1
+    },
+    {
+     "pose": "clk",
+     "ticks": 3,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "clk",
+     "ticks": 3
+    },
+    {
+     "pose": "crouch",
+     "ticks": 2
+    }
+   ]
+  },
+  "stringA": {
+   "frames": [
+    {
+     "pose": "shunpo0",
+     "ticks": 3
+    },
+    {
+     "pose": "02_attack1",
+     "ticks": 3,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "02_attack1",
+     "ticks": 3
+    },
+    {
+     "pose": "senkei0",
+     "ticks": 3,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 4
+    }
+   ]
+  },
+  "stringB": {
+   "frames": [
+    {
+     "pose": "crouch",
+     "ticks": 2
+    },
+    {
+     "pose": "cjab",
+     "ticks": 3,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "cjab",
+     "ticks": 2
+    },
+    {
+     "pose": "sweep0",
+     "ticks": 3,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "sweep0",
+     "ticks": 3
+    },
+    {
+     "pose": "03_attack2",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 5
+    }
+   ]
+  },
+  "stringC": {
+   "frames": [
+    {
+     "pose": "15_power0",
+     "ticks": 3
+    },
+    {
+     "pose": "sweep0",
+     "ticks": 3
+    },
+    {
+     "pose": "hk0",
+     "ticks": 5,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "hk0",
+     "ticks": 6
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 5
+    }
+   ]
+  },
+  "petalWind": {
+   "frames": [
+    {
+     "pose": "15_power0",
+     "ticks": 5
+    },
+    {
+     "pose": "04_special",
+     "ticks": 5
+    },
+    {
+     "pose": "04_special",
+     "ticks": 8
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 6
+    }
+   ]
+  },
+  "paleRay": {
+   "frames": [
+    {
+     "pose": "01_idle",
+     "ticks": 3
+    },
+    {
+     "pose": "kido0",
+     "ticks": 4
+    },
+    {
+     "pose": "05_projectile",
+     "ticks": 8
+    },
+    {
+     "pose": "05_projectile",
+     "ticks": 6
+    },
+    {
+     "pose": "01_idle",
+     "ticks": 4
+    }
+   ]
+  },
+  "blueHold": {
+   "frames": [
+    {
+     "pose": "01_idle",
+     "ticks": 3
+    },
+    {
+     "pose": "guard",
+     "ticks": 4
+    },
+    {
+     "pose": "kido0",
+     "ticks": 50
+    }
+   ]
+  },
+  "blueSmall": {
+   "frames": [
+    {
+     "pose": "kido0",
+     "ticks": 2
+    },
+    {
+     "pose": "05_projectile",
+     "ticks": 7
+    },
+    {
+     "pose": "kido0",
+     "ticks": 5
+    },
+    {
+     "pose": "01_idle",
+     "ticks": 4
+    }
+   ]
+  },
+  "blueLarge": {
+   "frames": [
+    {
+     "pose": "guard",
+     "ticks": 3
+    },
+    {
+     "pose": "kido0",
+     "ticks": 4
+    },
+    {
+     "pose": "05_projectile",
+     "ticks": 10
+    },
+    {
+     "pose": "kido0",
+     "ticks": 7
+    },
+    {
+     "pose": "01_idle",
+     "ticks": 5
+    }
+   ]
+  },
+  "seal": {
+   "frames": [
+    {
+     "pose": "01_idle",
+     "ticks": 3
+    },
+    {
+     "pose": "intro0",
+     "ticks": 4
+    },
+    {
+     "pose": "kido0",
+     "ticks": 8
+    },
+    {
+     "pose": "kido0",
+     "ticks": 6
+    },
+    {
+     "pose": "01_idle",
+     "ticks": 4
+    }
+   ]
+  },
+  "wall": {
+   "frames": [
+    {
+     "pose": "guard",
+     "ticks": 3
+    },
+    {
+     "pose": "guard",
+     "ticks": 4
+    },
+    {
+     "pose": "guard",
+     "ticks": 4
+    },
+    {
+     "pose": "02_attack1",
+     "ticks": 5,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "02_attack1",
+     "ticks": 6
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 5
+    }
+   ]
+  },
+  "shunpo": {
+   "frames": [
+    {
+     "pose": "land",
+     "ticks": 3
+    },
+    {
+     "pose": "jumpStart",
+     "ticks": 2
+    },
+    {
+     "pose": "02_attack1",
+     "ticks": 5,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "02_attack1",
+     "ticks": 5
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 4
+    }
+   ]
+  },
+  "palm": {
+   "frames": [
+    {
+     "pose": "jumpStart",
+     "ticks": 4
+    },
+    {
+     "pose": "land",
+     "ticks": 3
+    },
+    {
+     "pose": "kido0",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "kido0",
+     "ticks": 7
+    },
+    {
+     "pose": "01_idle",
+     "ticks": 4
+    }
+   ]
+  },
+  "stepCut": {
+   "frames": [
+    {
+     "pose": "land",
+     "ticks": 3
+    },
+    {
+     "pose": "jumpStart",
+     "ticks": 2
+    },
+    {
+     "pose": "shunpo0",
+     "ticks": 5,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "shunpo0",
+     "ticks": 5
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 5
+    }
+   ]
+  },
+  "garden": {
+   "frames": [
+    {
+     "pose": "15_power0",
+     "ticks": 5
+    },
+    {
+     "pose": "bankai0",
+     "ticks": 6
+    },
+    {
+     "pose": "bankai0",
+     "ticks": 10
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 6
+    }
+   ]
+  },
+  "rainCut": {
+   "frames": [
+    {
+     "pose": "jumpUp",
+     "ticks": 4
+    },
+    {
+     "pose": "akick",
+     "ticks": 4
+    },
+    {
+     "pose": "akick",
+     "ticks": 5
+    },
+    {
+     "pose": "akick",
+     "ticks": 5
+    },
+    {
+     "pose": "akick",
+     "ticks": 5
+    },
+    {
+     "pose": "jumpDown",
+     "ticks": -1
+    }
+   ]
+  },
+  "heron": {
+   "frames": [
+    {
+     "pose": "crouch",
+     "ticks": 2
+    },
+    {
+     "pose": "sweep0",
+     "ticks": 3
+    },
+    {
+     "pose": "hk0",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "ajab",
+     "ticks": 6,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "jumpDown",
+     "ticks": 9
+    },
+    {
+     "pose": "land",
+     "ticks": 6
+    }
+   ]
+  },
+  "halfmoon": {
+   "frames": [
+    {
+     "pose": "crouch",
+     "ticks": 4
+    },
+    {
+     "pose": "sweep0",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "sweep0",
+     "ticks": 5
+    },
+    {
+     "pose": "jumpStart",
+     "ticks": 3
+    },
+    {
+     "pose": "03_attack2",
+     "ticks": 5,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "03_attack2",
+     "ticks": 7
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 5
+    }
+   ]
+  },
+  "petalColumns": {
+   "frames": [
+    {
+     "pose": "16_power1",
+     "ticks": 6
+    },
+    {
+     "pose": "bankai0",
+     "ticks": 8
+    },
+    {
+     "pose": "bankai0",
+     "ticks": 6
+    },
+    {
+     "pose": "bankai0",
+     "ticks": 6
+    },
+    {
+     "pose": "bankai0",
+     "ticks": 6
+    },
+    {
+     "pose": "bankai0",
+     "ticks": 6
+    },
+    {
+     "pose": "bankai0",
+     "ticks": 6
+    },
+    {
+     "pose": "bankai0",
+     "ticks": 14
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 6
+    }
+   ]
+  },
+  "swordDance": {
+   "frames": [
+    {
+     "pose": "04_special",
+     "ticks": 7
+    },
+    {
+     "pose": "shunpo0",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 2
+    },
+    {
+     "pose": "hk0",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 2
+    },
+    {
+     "pose": "senkei0",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "jumpStart",
+     "ticks": 2
+    },
+    {
+     "pose": "shunpo0",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 2
+    },
+    {
+     "pose": "sweep0",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "jumpStart",
+     "ticks": 2
+    },
+    {
+     "pose": "03_attack2",
+     "ticks": 7,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "03_attack2",
+     "ticks": 12
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 6
+    }
+   ]
+  },
+  "skyBlades": {
+   "frames": [
+    {
+     "pose": "16_power1",
+     "ticks": 6
+    },
+    {
+     "pose": "04_special",
+     "ticks": 8
+    },
+    {
+     "pose": "04_special",
+     "ticks": 6
+    },
+    {
+     "pose": "04_special",
+     "ticks": 6
+    },
+    {
+     "pose": "04_special",
+     "ticks": 6
+    },
+    {
+     "pose": "04_special",
+     "ticks": 6
+    },
+    {
+     "pose": "04_special",
+     "ticks": 6
+    },
+    {
+     "pose": "04_special",
+     "ticks": 18
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 6
+    }
+   ]
+  },
+  "petalUlt": {
+   "frames": [
+    {
+     "pose": "16_power1",
+     "ticks": 8
+    },
+    {
+     "pose": "shunpo0",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "02_attack1",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "sweep0",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "hk0",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "senkei0",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "03_attack2",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 10
+    },
+    {
+     "pose": "intro1",
+     "ticks": 12
+    },
+    {
+     "pose": "bankai0",
+     "ticks": 10,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "bankai0",
+     "ticks": 22
+    },
+    {
+     "pose": "06_victory",
+     "ticks": 14
+    },
+    {
+     "pose": "01_idle",
+     "ticks": 4
+    }
+   ]
+  },
+  "burst": {
+   "frames": [
+    {
+     "pose": "15_power0",
+     "ticks": 5
+    },
+    {
+     "pose": "16_power1",
+     "ticks": 3
+    },
+    {
+     "pose": "16_power1",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "16_power1",
+     "ticks": 4
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 7
+    },
+    {
+     "pose": "01_idle",
+     "ticks": 4
+    }
+   ]
+  },
+  "tideCall": {
+   "frames": [
+    {
+     "pose": "15_power0",
+     "ticks": 5
+    },
+    {
+     "pose": "sweep0",
+     "ticks": 5
+    },
+    {
+     "pose": "sweep0",
+     "ticks": 8
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 8
+    }
+   ]
+  },
+  "domeCall": {
+   "frames": [
+    {
+     "pose": "15_power0",
+     "ticks": 4
+    },
+    {
+     "pose": "16_power1",
+     "ticks": 5
+    },
+    {
+     "pose": "16_power1",
+     "ticks": 24
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 7
+    }
+   ]
+  },
+  "cageCall": {
+   "frames": [
+    {
+     "pose": "04_special",
+     "ticks": 6
+    },
+    {
+     "pose": "senkei0",
+     "ticks": 5
+    },
+    {
+     "pose": "senkei0",
+     "ticks": 10
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 3
+    },
+    {
+     "pose": "intro1",
+     "ticks": 12
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 5
+    }
+   ]
+  },
+  "dive": {
+   "frames": [
+    {
+     "pose": "jumpUp",
+     "ticks": 3
+    },
+    {
+     "pose": "flyFwd0",
+     "ticks": 4
+    },
+    {
+     "pose": "akick",
+     "ticks": 12,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "jumpDown",
+     "ticks": -1
+    }
+   ]
+  },
+  "dawnLance": {
+   "frames": [
+    {
+     "pose": "15_power0",
+     "ticks": 5
+    },
+    {
+     "pose": "senkei0",
+     "ticks": 7
+    },
+    {
+     "pose": "senkei0",
+     "ticks": 22
+    },
+    {
+     "pose": "02_attack1",
+     "ticks": 6
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 7
+    }
+   ]
+  },
+  "whiteVerdict": {
+   "frames": [
+    {
+     "pose": "16_power1",
+     "ticks": 10
+    },
+    {
+     "pose": "shunpo0",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "hk0",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "senkei0",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "sweep0",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "02_attack1",
+     "ticks": 4,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "15_power0",
+     "ticks": 8
+    },
+    {
+     "pose": "03_attack2",
+     "ticks": 9,
+     "hit": {
+      "part": "handF",
+      "radius": 14
+     }
+    },
+    {
+     "pose": "03_attack2",
+     "ticks": 16
+    },
+    {
+     "pose": "06_victory",
+     "ticks": 12
+    },
+    {
+     "pose": "01_idle",
+     "ticks": 4
+    }
+   ]
+  },
+  "petalStormFx": {
+   "frames": [
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "crescent",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 20,
+      "phase": 0
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "crescent",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 20,
+      "phase": 0.25
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "crescent",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 20,
+      "phase": 0.5
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "crescent",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 20,
+      "phase": 0.75
+     },
+     "ticks": 3
+    }
+   ]
+  },
+  "petalGardenFx": {
+   "frames": [
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "vortex",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 20,
+      "length": 84,
+      "phase": 0
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "vortex",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 20,
+      "length": 84,
+      "phase": 0.25
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "vortex",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 20,
+      "length": 84,
+      "phase": 0.5
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "vortex",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 20,
+      "length": 84,
+      "phase": 0.75
+     },
+     "ticks": 3
+    }
+   ]
+  },
+  "petalColumnFx": {
+   "frames": [
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "pillar",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 24,
+      "length": 170,
+      "phase": 0.04
+     },
+     "ticks": 4
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "pillar",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 24,
+      "length": 170,
+      "phase": 0.2
+     },
+     "ticks": 4
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "pillar",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 24,
+      "length": 170,
+      "phase": 0.36
+     },
+     "ticks": 4
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "pillar",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 24,
+      "length": 170,
+      "phase": 0.52
+     },
+     "ticks": 4
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "pillar",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 24,
+      "length": 170,
+      "phase": 0.68
+     },
+     "ticks": 4
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "pillar",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 24,
+      "length": 170,
+      "phase": 0.84
+     },
+     "ticks": 4
+    }
+   ]
+  },
+  "petalTideFx": {
+   "frames": [
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "wave",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 38,
+      "phase": 0
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "wave",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 38,
+      "phase": 0.25
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "wave",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 38,
+      "phase": 0.5
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "wave",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 38,
+      "phase": 0.75
+     },
+     "ticks": 3
+    }
+   ]
+  },
+  "petalDomeFx": {
+   "frames": [
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "vortex",
+      "element": "wind",
+      "color": "#ffd6eb",
+      "size": 54,
+      "length": 128,
+      "phase": 0
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "vortex",
+      "element": "wind",
+      "color": "#ffd6eb",
+      "size": 54,
+      "length": 128,
+      "phase": 0.25
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "vortex",
+      "element": "wind",
+      "color": "#ffd6eb",
+      "size": 54,
+      "length": 128,
+      "phase": 0.5
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "vortex",
+      "element": "wind",
+      "color": "#ffd6eb",
+      "size": 54,
+      "length": 128,
+      "phase": 0.75
+     },
+     "ticks": 3
+    }
+   ]
+  },
+  "byakuraiFx": {
+   "frames": [
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "beam",
+      "element": "lightning",
+      "color": "#bfe6ff",
+      "size": 8,
+      "length": 230,
+      "phase": 0
+     },
+     "ticks": 2
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "beam",
+      "element": "lightning",
+      "color": "#bfe6ff",
+      "size": 8,
+      "length": 230,
+      "phase": 0.25
+     },
+     "ticks": 2
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "beam",
+      "element": "lightning",
+      "color": "#bfe6ff",
+      "size": 8,
+      "length": 230,
+      "phase": 0.5
+     },
+     "ticks": 2
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "beam",
+      "element": "lightning",
+      "color": "#bfe6ff",
+      "size": 8,
+      "length": 230,
+      "phase": 0.75
+     },
+     "ticks": 2
+    }
+   ]
+  },
+  "blueLargeFx": {
+   "frames": [
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "orb",
+      "element": "fire",
+      "color": "#3a8cff",
+      "size": 30,
+      "phase": 0
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "orb",
+      "element": "fire",
+      "color": "#3a8cff",
+      "size": 30,
+      "phase": 0.25
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "orb",
+      "element": "fire",
+      "color": "#3a8cff",
+      "size": 30,
+      "phase": 0.5
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "orb",
+      "element": "fire",
+      "color": "#3a8cff",
+      "size": 30,
+      "phase": 0.75
+     },
+     "ticks": 3
+    }
+   ]
+  },
+  "sealFx": {
+   "frames": [
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "pillar",
+      "element": "light",
+      "color": "#ffe27a",
+      "size": 18,
+      "length": 130,
+      "phase": 0.04
+     },
+     "ticks": 4
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "pillar",
+      "element": "light",
+      "color": "#ffe27a",
+      "size": 18,
+      "length": 130,
+      "phase": 0.2
+     },
+     "ticks": 4
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "pillar",
+      "element": "light",
+      "color": "#ffe27a",
+      "size": 18,
+      "length": 130,
+      "phase": 0.36
+     },
+     "ticks": 4
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "pillar",
+      "element": "light",
+      "color": "#ffe27a",
+      "size": 18,
+      "length": 130,
+      "phase": 0.52
+     },
+     "ticks": 4
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "pillar",
+      "element": "light",
+      "color": "#ffe27a",
+      "size": 18,
+      "length": 130,
+      "phase": 0.68
+     },
+     "ticks": 4
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "pillar",
+      "element": "light",
+      "color": "#ffe27a",
+      "size": 18,
+      "length": 130,
+      "phase": 0.84
+     },
+     "ticks": 4
+    }
+   ]
+  },
+  "bladeRightFx": {
+   "frames": [
+    {
+     "effect": {
+      "type": "kunai",
+      "size": 24,
+      "color": "#ff7ab8",
+      "color2": "#ffd6eb",
+      "phase": 0
+     },
+     "ticks": 3
+    }
+   ]
+  },
+  "bladeFallFx": {
+   "frames": [
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "bolt",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 14,
+      "length": 190,
+      "phase": 0.04
+     },
+     "ticks": 4
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "bolt",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 14,
+      "length": 190,
+      "phase": 0.2
+     },
+     "ticks": 4
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "bolt",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 14,
+      "length": 190,
+      "phase": 0.36
+     },
+     "ticks": 4
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "bolt",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 14,
+      "length": 190,
+      "phase": 0.52
+     },
+     "ticks": 4
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "bolt",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 14,
+      "length": 190,
+      "phase": 0.68
+     },
+     "ticks": 4
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "bolt",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 14,
+      "length": 190,
+      "phase": 0.84
+     },
+     "ticks": 4
+    }
+   ]
+  },
+  "shardFx": {
+   "frames": [
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "crescent",
+      "element": "wind",
+      "color": "#ffd6eb",
+      "size": 12,
+      "phase": 0
+     },
+     "ticks": 2
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "crescent",
+      "element": "wind",
+      "color": "#ffd6eb",
+      "size": 12,
+      "phase": 0.25
+     },
+     "ticks": 2
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "crescent",
+      "element": "wind",
+      "color": "#ffd6eb",
+      "size": 12,
+      "phase": 0.5
+     },
+     "ticks": 2
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "crescent",
+      "element": "wind",
+      "color": "#ffd6eb",
+      "size": 12,
+      "phase": 0.75
+     },
+     "ticks": 2
+    }
+   ]
+  },
+  "dawnLanceFx": {
+   "frames": [
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "beam",
+      "element": "light",
+      "color": "#fff4e6",
+      "size": 20,
+      "length": 300,
+      "phase": 0
+     },
+     "ticks": 2
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "beam",
+      "element": "light",
+      "color": "#fff4e6",
+      "size": 20,
+      "length": 300,
+      "phase": 0.25
+     },
+     "ticks": 2
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "beam",
+      "element": "light",
+      "color": "#fff4e6",
+      "size": 20,
+      "length": 300,
+      "phase": 0.5
+     },
+     "ticks": 2
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "beam",
+      "element": "light",
+      "color": "#fff4e6",
+      "size": 20,
+      "length": 300,
+      "phase": 0.75
+     },
+     "ticks": 2
+    }
+   ]
+  },
+  "fxNovaWhite": {
+   "frames": [
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "ring",
+      "element": "light",
+      "color": "#fff4e6",
+      "size": 56,
+      "phase": 0.04,
+      "nohit": true
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "ring",
+      "element": "light",
+      "color": "#fff4e6",
+      "size": 56,
+      "phase": 0.2,
+      "nohit": true
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "ring",
+      "element": "light",
+      "color": "#fff4e6",
+      "size": 56,
+      "phase": 0.36,
+      "nohit": true
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "ring",
+      "element": "light",
+      "color": "#fff4e6",
+      "size": 56,
+      "phase": 0.52,
+      "nohit": true
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "ring",
+      "element": "light",
+      "color": "#fff4e6",
+      "size": 56,
+      "phase": 0.68,
+      "nohit": true
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "ring",
+      "element": "light",
+      "color": "#fff4e6",
+      "size": 56,
+      "phase": 0.84,
+      "nohit": true
+     },
+     "ticks": 3
+    }
+   ]
+  },
+  "fxBloom": {
+   "frames": [
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "impact",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 46,
+      "phase": 0.04,
+      "nohit": true
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "impact",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 46,
+      "phase": 0.2,
+      "nohit": true
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "impact",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 46,
+      "phase": 0.36,
+      "nohit": true
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "impact",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 46,
+      "phase": 0.52,
+      "nohit": true
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "impact",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 46,
+      "phase": 0.68,
+      "nohit": true
+     },
+     "ticks": 3
+    },
+    {
+     "effect": {
+      "type": "pixel",
+      "shape": "impact",
+      "element": "wind",
+      "color": "#ff7ab8",
+      "size": 46,
+      "phase": 0.84,
+      "nohit": true
+     },
+     "ticks": 3
+    }
+   ]
+  }
+ },
+ "moves": [
+  {
+   "id": "jab",
+   "name": "Pommel Tap",
+   "cancels": [
+    "strong",
+    "lkick",
+    "cjab",
+    "clk",
+    "string_a",
+    "chire_sakuramai",
+    "hado_4_byakurai",
+    "shunpo_senka",
+    "voo_garca"
+   ]
+  },
+  {
+   "id": "strong",
+   "name": "Garden Cut",
+   "hits": [
+    {
+     "at": 3,
+     "damage": 80,
+     "level": "heavy",
+     "pausetime": [
+      10,
+      10
+     ]
+    }
+   ],
+   "cancels": [
+    "hkick",
+    "sweep",
+    "chire_sakuramai",
+    "hado_4_byakurai",
+    "shunpo_senka",
+    "voo_garca",
+    "bakudo_61_rikujokoro",
+    "bankai_kageyoshi",
+    "senkei_ouka_ranbu",
+    "tenshi_hanafubuki"
+   ]
+  },
+  {
+   "id": "lkick",
+   "hits": [
+    {
+     "at": 3,
+     "damage": 28,
+     "level": "light",
+     "pausetime": [
+      6,
+      6
+     ]
+    }
+   ],
+   "cancels": [
+    "strong",
+    "hkick",
+    "sweep",
+    "chire_sakuramai",
+    "hado_4_byakurai",
+    "shunpo_senka",
+    "voo_garca"
+   ]
+  },
+  {
+   "id": "hkick",
+   "name": "Rising Branch",
+   "cancels": [
+    "chire_sakuramai",
+    "hado_4_byakurai",
+    "shunpo_senka",
+    "voo_garca",
+    "bakudo_61_rikujokoro",
+    "bankai_kageyoshi",
+    "senkei_ouka_ranbu",
+    "tenshi_hanafubuki"
+   ]
+  },
+  {
+   "id": "cjab",
+   "cancels": [
+    "strong",
+    "lkick",
+    "clk",
+    "sweep",
+    "chire_sakuramai",
+    "hado_4_byakurai",
+    "shunpo_senka",
+    "voo_garca",
+    "bankai_kageyoshi",
+    "senkei_ouka_ranbu",
+    "tenshi_hanafubuki"
+   ]
+  },
+  {
+   "id": "clk",
+   "cancels": [
+    "strong",
+    "hkick",
+    "sweep",
+    "chire_sakuramai",
+    "hado_4_byakurai",
+    "shunpo_senka",
+    "voo_garca",
+    "bankai_kageyoshi",
+    "senkei_ouka_ranbu",
+    "tenshi_hanafubuki"
+   ]
+  },
+  {
+   "id": "akick",
+   "name": "Falling Thorn"
+  },
+  {
+   "id": "drawThrow",
+   "name": "Sheath Turn Throw"
+  },
+  {
+   "id": "slide",
+   "name": "Low Wind Slide"
+  },
+  {
+   "id": "launcher",
+   "cancels": [
+    "chire_sakuramai",
+    "hado_4_byakurai",
+    "voo_garca",
+    "bakudo_61_rikujokoro",
+    "bankai_kageyoshi",
+    "senkei_ouka_ranbu",
+    "tenshi_hanafubuki"
+   ]
+  },
+  {
+   "id": "jab2",
+   "name": "Second Thorn",
+   "cancels": [
+    "chire_sakuramai",
+    "shunpo_senka",
+    "hado_4_byakurai"
+   ]
+  },
+  {
+   "id": "jab3",
+   "name": "Closing Bloom",
+   "cancels": [
+    "chire_sakuramai",
+    "shunpo_senka",
+    "hado_4_byakurai",
+    "bankai_kageyoshi",
+    "senkei_ouka_ranbu",
+    "tenshi_hanafubuki"
+   ]
+  },
+  {
+   "id": "lkick3",
+   "name": "Rising Edge"
+  },
+  {
+   "id": "strong2",
+   "name": "Returning Branch",
+   "cancels": [
+    "chire_sakuramai",
+    "shunpo_senka",
+    "voo_garca",
+    "bankai_kageyoshi",
+    "senkei_ouka_ranbu",
+    "tenshi_hanafubuki"
+   ]
+  },
+  {
+   "id": "cjab2",
+   "name": "Kneeling Kick",
+   "hits": [
+    {
+     "at": 2,
+     "damage": 26,
+     "level": "light",
+     "guard": "low",
+     "knockback": [
+      -0.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "string_a",
+   "name": "Twin Thorn",
+   "hits": [
+    {
+     "at": 2,
+     "damage": 36,
+     "level": "medium",
+     "knockback": [
+      -0.5,
+      0
+     ]
+    },
+    {
+     "at": 4,
+     "damage": 26,
+     "level": "light",
+     "knockback": [
+      -0.8,
+      0
+     ]
+    }
+   ],
+   "moves": [
+    {
+     "at": 1,
+     "vel": [
+      3,
+      0
+     ]
+    },
+    {
+     "at": 3,
+     "vel": [
+      0.8,
+      0
+     ]
+    }
+   ],
+   "sounds": [
+    {
+     "at": 2,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    },
+    {
+     "at": 4,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    }
+   ],
+   "vfx": [],
+   "cancels": [
+    "string_b",
+    "string_c",
+    "chire_sakuramai",
+    "shunpo_senka"
+   ]
+  },
+  {
+   "id": "string_b",
+   "name": "Three Stems",
+   "hits": [
+    {
+     "at": 2,
+     "damage": 22,
+     "level": "light",
+     "guard": "mid",
+     "knockback": [
+      -0.5,
+      0
+     ]
+    },
+    {
+     "at": 4,
+     "damage": 26,
+     "level": "light",
+     "guard": "low",
+     "knockback": [
+      -0.5,
+      0
+     ]
+    },
+    {
+     "at": 6,
+     "damage": 38,
+     "level": "medium",
+     "knockback": [
+      -2.4,
+      0
+     ]
+    }
+   ],
+   "moves": [
+    {
+     "at": 1,
+     "vel": [
+      2.4,
+      0
+     ]
+    },
+    {
+     "at": 7,
+     "vel": [
+      0.4,
+      0
+     ]
+    }
+   ],
+   "sounds": [
+    {
+     "at": 2,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    },
+    {
+     "at": 4,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    },
+    {
+     "at": 6,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    }
+   ],
+   "vfx": [],
+   "cancels": [
+    "string_c",
+    "chire_sakuramai",
+    "shunpo_senka"
+   ]
+  },
+  {
+   "id": "string_c",
+   "name": "Uprooting Cut",
+   "hits": [
+    {
+     "at": 3,
+     "damage": 96,
+     "level": "heavy",
+     "launch": true,
+     "knockback": [
+      -1,
+      -6
+     ],
+     "hitstun": 22
+    }
+   ],
+   "moves": [
+    {
+     "at": 1,
+     "vel": [
+      2.5,
+      0
+     ]
+    },
+    {
+     "at": 3,
+     "vel": [
+      0.5,
+      0
+     ]
+    }
+   ],
+   "sounds": [
+    {
+     "at": 3,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    }
+   ],
+   "vfx": [
+    {
+     "at": 3,
+     "anim": "fxSlash",
+     "offset": [
+      34,
+      -60
+     ],
+     "follow": true
+    }
+   ],
+   "cancels": [
+    "chire_sakuramai",
+    "voo_garca",
+    "shunpo_senka"
+   ]
+  },
+  {
+   "id": "chire_sakuramai",
+   "name": "Vento de Pétalas",
+   "anim": "petalWind",
+   "projectile": {
+    "at": 3,
+    "anim": "petalStormFx",
+    "hitAnim": "frostHit",
+    "speed": [
+     3.6,
+     0
+    ],
+    "offset": [
+     48,
+     -54
+    ],
+    "damage": 21,
+    "level": "medium",
+    "hits": 4,
+    "missTime": 9,
+    "removeTime": 120,
+    "priority": 3,
+    "element": "wind"
+   },
+   "sounds": [
+    {
+     "at": 3,
+     "snd": [
+      5,
+      4
+     ],
+     "fight": true
+    }
+   ],
+   "vfx": [
+    {
+     "at": 2,
+     "anim": "fxCharge",
+     "offset": [
+      20,
+      -60
+     ],
+     "time": 10,
+     "follow": true
+    }
+   ],
+   "cancels": [
+    "bankai_kageyoshi",
+    "senkei_ouka_ranbu",
+    "tenshi_hanafubuki"
+   ]
+  },
+  {
+   "id": "hado_4_byakurai",
+   "name": "Raio Pálido",
+   "anim": "paleRay",
+   "projectile": {
+    "at": 3,
+    "anim": "byakuraiFx",
+    "hitAnim": "byakuraiHit",
+    "speed": [
+     0,
+     0
+    ],
+    "offset": [
+     56,
+     -78
+    ],
+    "damage": 62,
+    "level": "heavy",
+    "hits": 1,
+    "removeTime": 9,
+    "priority": 4,
+    "knockback": [
+     -4,
+     0
+    ]
+   },
+   "flash": null,
+   "sounds": [
+    {
+     "at": 3,
+     "snd": [
+      5,
+      4
+     ],
+     "fight": true
+    }
+   ],
+   "vfx": [],
+   "cancels": []
+  },
+  {
+   "id": "hado_33_sokatsui",
+   "name": "Chama Azul",
+   "anim": "blueHold",
+   "projectile": null,
+   "hits": [],
+   "holdRelease": {
+    "button": "x",
+    "tiers": [
+     {
+      "at": 0,
+      "to": "chama_curta"
+     },
+     {
+      "at": 26,
+      "to": "chama_plena"
+     }
+    ]
+   },
+   "shake": null,
+   "sounds": [],
+   "vfx": [
+    {
+     "at": 2,
+     "anim": "fxCharge",
+     "offset": [
+      44,
+      -74
+     ],
+     "time": 54,
+     "follow": true
+    }
+   ],
+   "cancels": []
+  },
+  {
+   "id": "chama_curta",
+   "name": "Chama Curta",
+   "input": "",
+   "kind": "special",
+   "anim": "blueSmall",
+   "projectile": {
+    "at": 2,
+    "anim": "sokatsuiFx",
+    "hitAnim": "sokatsuiHit",
+    "speed": [
+     6.6,
+     0
+    ],
+    "offset": [
+     52,
+     -72
+    ],
+    "damage": 63,
+    "level": "medium",
+    "hits": 1,
+    "removeTime": 80,
+    "element": "fire"
+   },
+   "sounds": [
+    {
+     "at": 2,
+     "snd": [
+      5,
+      4
+     ],
+     "fight": true
+    }
+   ]
+  },
+  {
+   "id": "chama_plena",
+   "name": "Chama Plena",
+   "input": "",
+   "kind": "special",
+   "anim": "blueLarge",
+   "projectile": {
+    "at": 3,
+    "anim": "blueLargeFx",
+    "hitAnim": "sokatsuiHit",
+    "speed": [
+     4.6,
+     0
+    ],
+    "offset": [
+     56,
+     -66
+    ],
+    "damage": 58,
+    "level": "heavy",
+    "hits": 2,
+    "launch": true,
+    "knockback": [
+     -4,
+     -6
+    ],
+    "removeTime": 130,
+    "priority": 4,
+    "element": "fire",
+    "scale": 1.0
+   },
+   "shake": {
+    "at": 3,
+    "time": 10,
+    "ampl": 4,
+    "freq": 60
+   },
+   "sounds": [
+    {
+     "at": 3,
+     "snd": [
+      5,
+      4
+     ],
+     "fight": true
+    }
+   ]
+  },
+  {
+   "id": "bakudo_61_rikujokoro",
+   "name": "Selo da Aurora",
+   "anim": "seal",
+   "cost": 250,
+   "projectile": {
+    "at": 3,
+    "anim": "sealFx",
+    "hitAnim": "rikujoHit",
+    "speed": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     0
+    ],
+    "damage": 23,
+    "level": "light",
+    "hits": 1,
+    "postype": "p2",
+    "stun": 46,
+    "knockback": [
+     0,
+     0
+    ],
+    "removeTime": 24,
+    "priority": 2
+   },
+   "followUp": null,
+   "flash": null,
+   "sounds": [
+    {
+     "at": 3,
+     "snd": [
+      5,
+      4
+     ],
+     "fight": true
+    }
+   ],
+   "vfx": [
+    {
+     "at": 2,
+     "anim": "fxCharge",
+     "offset": [
+      44,
+      -74
+     ],
+     "time": 10,
+     "follow": true
+    }
+   ],
+   "cancels": []
+  },
+  {
+   "id": "bakudo_81_danku",
+   "name": "Muralha Serena",
+   "anim": "wall",
+   "invuln": [
+    1,
+    2
+   ],
+   "parry": {
+    "window": [
+     1,
+     3
+    ]
+   },
+   "hits": [
+    {
+     "at": 4,
+     "damage": 74,
+     "level": "heavy",
+     "knockback": [
+      -6,
+      -2
+     ]
+    }
+   ],
+   "moves": [
+    {
+     "at": 1,
+     "vel": [
+      0,
+      0
+     ]
+    },
+    {
+     "at": 4,
+     "vel": [
+      3,
+      0
+     ]
+    },
+    {
+     "at": 5,
+     "vel": [
+      0,
+      0
+     ]
+    }
+   ],
+   "shake": {
+    "at": 4,
+    "time": 8,
+    "ampl": 4,
+    "freq": 60
+   },
+   "flash": null,
+   "sounds": [
+    {
+     "at": 4,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    }
+   ],
+   "vfx": [
+    {
+     "at": 4,
+     "anim": "fxSlash",
+     "offset": [
+      34,
+      -60
+     ],
+     "follow": true
+    }
+   ]
+  },
+  {
+   "id": "hado_1_sho",
+   "name": "Palma do Vento",
+   "anim": "palm",
+   "hits": [
+    {
+     "at": 3,
+     "damage": 51,
+     "level": "heavy",
+     "knockback": [
+      -9.5,
+      -3.5
+     ],
+     "launch": true,
+     "wallBounce": true
+    }
+   ],
+   "moves": [
+    {
+     "at": 1,
+     "vel": [
+      2.6,
+      0
+     ]
+    },
+    {
+     "at": 3,
+     "vel": [
+      0.4,
+      0
+     ]
+    }
+   ],
+   "flash": null,
+   "shake": {
+    "at": 3,
+    "time": 8,
+    "ampl": 4,
+    "freq": 70
+   },
+   "sounds": [
+    {
+     "at": 3,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    }
+   ],
+   "vfx": [
+    {
+     "at": 3,
+     "anim": "byakuraiHit",
+     "offset": [
+      58,
+      -76
+     ]
+    }
+   ],
+   "cancels": []
+  },
+  {
+   "id": "shunpo_senka",
+   "name": "Passo Relâmpago",
+   "anim": "stepCut",
+   "teleport": {
+    "at": 2,
+    "mode": "behind",
+    "offset": [
+     42,
+     0
+    ],
+    "turn": true
+   },
+   "afterimage": {
+    "at": 1,
+    "time": 24,
+    "length": 6,
+    "framegap": 2,
+    "trans": "add",
+    "palAdd": [
+     60,
+     8,
+     34
+    ],
+    "palMul": [
+     0.7,
+     0.5,
+     0.62
+    ]
+   },
+   "hits": [
+    {
+     "at": 3,
+     "damage": 84,
+     "level": "heavy",
+     "hitstun": 18,
+     "knockback": [
+      -3.5,
+      0
+     ]
+    }
+   ],
+   "sounds": [
+    {
+     "at": 3,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    }
+   ],
+   "vfx": [
+    {
+     "at": 1,
+     "anim": "fxDust",
+     "offset": [
+      -14,
+      0
+     ]
+    },
+    {
+     "at": 3,
+     "anim": "fxSlash",
+     "offset": [
+      34,
+      -60
+     ],
+     "follow": true
+    }
+   ],
+   "cancels": [
+    "bankai_kageyoshi",
+    "senkei_ouka_ranbu",
+    "tenshi_hanafubuki"
+   ]
+  },
+  {
+   "id": "jardim_suspenso",
+   "name": "Jardim Suspenso",
+   "input": "~D, DB, B, b",
+   "kind": "special",
+   "anim": "garden",
+   "projectile": {
+    "at": 3,
+    "anim": "petalGardenFx",
+    "hitAnim": "frostHit",
+    "speed": [
+     0,
+     0
+    ],
+    "offset": [
+     98,
+     0
+    ],
+    "damage": 18,
+    "level": "light",
+    "hits": 3,
+    "missTime": 20,
+    "removeTime": 100,
+    "priority": 2,
+    "element": "wind",
+    "knockback": [
+     -0.4,
+     0
+    ]
+   },
+   "sounds": [
+    {
+     "at": 3,
+     "snd": [
+      5,
+      4
+     ],
+     "fight": true
+    }
+   ],
+   "vfx": [
+    {
+     "at": 2,
+     "anim": "fxCharge",
+     "offset": [
+      30,
+      -24
+     ],
+     "time": 10
+    }
+   ]
+  },
+  {
+   "id": "chuva_corolas",
+   "name": "Chuva de Corolas",
+   "input": "~D, DF, F, b",
+   "kind": "special",
+   "when": "air",
+   "anim": "rainCut",
+   "projectile": [
+    {
+     "at": 3,
+     "anim": "shardFx",
+     "hitAnim": "frostHit",
+     "speed": [
+      2.2,
+      5.2
+     ],
+     "offset": [
+      30,
+      -34
+     ],
+     "damage": 23,
+     "level": "light",
+     "hits": 1,
+     "removeTime": 60
+    },
+    {
+     "at": 4,
+     "anim": "shardFx",
+     "hitAnim": "frostHit",
+     "speed": [
+      4.0,
+      5.2
+     ],
+     "offset": [
+      30,
+      -34
+     ],
+     "damage": 23,
+     "level": "light",
+     "hits": 1,
+     "removeTime": 60
+    },
+    {
+     "at": 5,
+     "anim": "shardFx",
+     "hitAnim": "frostHit",
+     "speed": [
+      5.8,
+      5.2
+     ],
+     "offset": [
+      30,
+      -34
+     ],
+     "damage": 23,
+     "level": "light",
+     "hits": 1,
+     "removeTime": 60
+    }
+   ],
+   "sounds": [
+    {
+     "at": 3,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    },
+    {
+     "at": 4,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    },
+    {
+     "at": 5,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    }
+   ]
+  },
+  {
+   "id": "voo_garca",
+   "name": "Voo da Garça",
+   "input": "F, D, DF, x",
+   "kind": "special",
+   "anim": "heron",
+   "invuln": [
+    1,
+    3
+   ],
+   "moves": [
+    {
+     "at": 1,
+     "vel": [
+      1.5,
+      0
+     ]
+    },
+    {
+     "at": 3,
+     "vel": [
+      2,
+      -6.4
+     ]
+    }
+   ],
+   "hits": [
+    {
+     "at": 3,
+     "damage": 48,
+     "level": "heavy",
+     "launch": true,
+     "knockback": [
+      -1.6,
+      -6.6
+     ],
+     "hitstun": 22
+    },
+    {
+     "at": 4,
+     "damage": 35,
+     "level": "medium",
+     "launch": true,
+     "knockback": [
+      -2.4,
+      -5
+     ]
+    }
+   ],
+   "sounds": [
+    {
+     "at": 3,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    },
+    {
+     "at": 4,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    }
+   ],
+   "vfx": [
+    {
+     "at": 3,
+     "anim": "fxDust",
+     "offset": [
+      -14,
+      0
+     ]
+    },
+    {
+     "at": 3,
+     "anim": "fxSlash",
+     "offset": [
+      30,
+      -74
+     ],
+     "follow": true
+    }
+   ],
+   "cancels": [
+    "bankai_kageyoshi",
+    "senkei_ouka_ranbu",
+    "tenshi_hanafubuki"
+   ]
+  },
+  {
+   "id": "escape_burst",
+   "name": "Explosão de Pétalas"
+  },
+  {
+   "id": "halfmoon",
+   "name": "Meia-Lua",
+   "hits": [
+    {
+     "at": 2,
+     "damage": 32,
+     "level": "medium",
+     "guard": "low",
+     "hitstun": 24,
+     "knockback": [
+      -0.6,
+      0
+     ]
+    },
+    {
+     "at": 5,
+     "damage": 49,
+     "level": "heavy",
+     "guard": "high",
+     "knockback": [
+      -3,
+      0
+     ]
+    }
+   ],
+   "moves": [
+    {
+     "at": 1,
+     "vel": [
+      2.4,
+      0
+     ]
+    },
+    {
+     "at": 4,
+     "vel": [
+      2.6,
+      0
+     ]
+    },
+    {
+     "at": 5,
+     "vel": [
+      0.6,
+      0
+     ]
+    }
+   ],
+   "sounds": [
+    {
+     "at": 2,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    },
+    {
+     "at": 5,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    }
+   ],
+   "vfx": [
+    {
+     "at": 5,
+     "anim": "fxSlash",
+     "offset": [
+      34,
+      -60
+     ],
+     "follow": true
+    }
+   ]
+  },
+  {
+   "id": "bankai_kageyoshi",
+   "name": "Cinco Colunas em Flor",
+   "anim": "petalColumns",
+   "hits": [],
+   "teleport": null,
+   "moves": [],
+   "superPause": {
+    "at": 1,
+    "time": 30,
+    "darken": true
+   },
+   "projectile": [
+    {
+     "at": 3,
+     "anim": "petalColumnFx",
+     "hitAnim": "frostHit",
+     "speed": [
+      0,
+      0
+     ],
+     "offset": [
+      58,
+      0
+     ],
+     "damage": 32,
+     "level": "heavy",
+     "hits": 2,
+     "missTime": 10,
+     "removeTime": 24,
+     "priority": 5,
+     "element": "wind",
+     "launch": false,
+     "knockback": [
+      -1.2,
+      -3
+     ]
+    },
+    {
+     "at": 4,
+     "anim": "petalColumnFx",
+     "hitAnim": "frostHit",
+     "speed": [
+      0,
+      0
+     ],
+     "offset": [
+      110,
+      0
+     ],
+     "damage": 32,
+     "level": "heavy",
+     "hits": 2,
+     "missTime": 10,
+     "removeTime": 24,
+     "priority": 5,
+     "element": "wind",
+     "launch": false,
+     "knockback": [
+      -1.2,
+      -3
+     ]
+    },
+    {
+     "at": 5,
+     "anim": "petalColumnFx",
+     "hitAnim": "frostHit",
+     "speed": [
+      0,
+      0
+     ],
+     "offset": [
+      162,
+      0
+     ],
+     "damage": 32,
+     "level": "heavy",
+     "hits": 2,
+     "missTime": 10,
+     "removeTime": 24,
+     "priority": 5,
+     "element": "wind",
+     "launch": false,
+     "knockback": [
+      -1.2,
+      -3
+     ]
+    },
+    {
+     "at": 6,
+     "anim": "petalColumnFx",
+     "hitAnim": "frostHit",
+     "speed": [
+      0,
+      0
+     ],
+     "offset": [
+      214,
+      0
+     ],
+     "damage": 32,
+     "level": "heavy",
+     "hits": 2,
+     "missTime": 10,
+     "removeTime": 24,
+     "priority": 5,
+     "element": "wind",
+     "launch": false,
+     "knockback": [
+      -1.2,
+      -3
+     ]
+    },
+    {
+     "at": 7,
+     "anim": "petalColumnFx",
+     "hitAnim": "frostHit",
+     "speed": [
+      0,
+      0
+     ],
+     "offset": [
+      266,
+      0
+     ],
+     "damage": 32,
+     "level": "heavy",
+     "hits": 2,
+     "missTime": 10,
+     "removeTime": 24,
+     "priority": 5,
+     "element": "wind",
+     "launch": true,
+     "knockback": [
+      -3,
+      -8
+     ]
+    }
+   ],
+   "flash": {
+    "at": 2,
+    "time": 6,
+    "color": [
+     255,
+     178,
+     218
+    ],
+    "under": true
+   },
+   "afterimage": {
+    "at": 1,
+    "time": 1,
+    "length": 6,
+    "framegap": 2,
+    "trans": "add",
+    "palAdd": [
+     60,
+     8,
+     34
+    ],
+    "palMul": [
+     0.7,
+     0.5,
+     0.62
+    ]
+   },
+   "shake": {
+    "at": 3,
+    "time": 30,
+    "ampl": 4,
+    "freq": 70
+   },
+   "sounds": [
+    {
+     "at": 3,
+     "snd": [
+      5,
+      4
+     ],
+     "fight": true
+    },
+    {
+     "at": 4,
+     "snd": [
+      5,
+      4
+     ],
+     "fight": true
+    },
+    {
+     "at": 5,
+     "snd": [
+      5,
+      4
+     ],
+     "fight": true
+    },
+    {
+     "at": 6,
+     "snd": [
+      5,
+      4
+     ],
+     "fight": true
+    },
+    {
+     "at": 7,
+     "snd": [
+      5,
+      4
+     ],
+     "fight": true
+    }
+   ],
+   "vfx": [
+    {
+     "at": 1,
+     "anim": "fxGather",
+     "offset": [
+      0,
+      -54
+     ],
+     "time": 30,
+     "follow": true,
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "senkei_ouka_ranbu",
+   "name": "Dança dos Seis Cortes",
+   "anim": "swordDance",
+   "projectile": null,
+   "superPause": {
+    "at": 1,
+    "time": 26,
+    "darken": true
+   },
+   "afterimage": {
+    "at": 1,
+    "time": 60,
+    "length": 6,
+    "framegap": 2,
+    "trans": "add",
+    "palAdd": [
+     60,
+     8,
+     34
+    ],
+    "palMul": [
+     0.7,
+     0.5,
+     0.62
+    ]
+   },
+   "teleport": [
+    {
+     "at": 2,
+     "mode": "front",
+     "offset": [
+      44,
+      0
+     ],
+     "turn": false
+    },
+    {
+     "at": 4,
+     "mode": "behind",
+     "offset": [
+      44,
+      0
+     ],
+     "turn": true
+    },
+    {
+     "at": 6,
+     "mode": "behind",
+     "offset": [
+      44,
+      0
+     ],
+     "turn": true
+    },
+    {
+     "at": 8,
+     "mode": "behind",
+     "offset": [
+      44,
+      0
+     ],
+     "turn": true
+    },
+    {
+     "at": 10,
+     "mode": "behind",
+     "offset": [
+      44,
+      0
+     ],
+     "turn": true
+    },
+    {
+     "at": 12,
+     "mode": "front",
+     "offset": [
+      44,
+      0
+     ],
+     "turn": false
+    }
+   ],
+   "moves": [],
+   "hits": [
+    {
+     "at": 2,
+     "damage": 44,
+     "level": "medium",
+     "hitstun": 24,
+     "knockback": [
+      0,
+      0
+     ]
+    },
+    {
+     "at": 4,
+     "damage": 44,
+     "level": "medium",
+     "hitstun": 24,
+     "knockback": [
+      0,
+      0
+     ]
+    },
+    {
+     "at": 6,
+     "damage": 44,
+     "level": "medium",
+     "hitstun": 24,
+     "knockback": [
+      0,
+      0
+     ]
+    },
+    {
+     "at": 8,
+     "damage": 44,
+     "level": "medium",
+     "hitstun": 24,
+     "knockback": [
+      0,
+      0
+     ]
+    },
+    {
+     "at": 10,
+     "damage": 44,
+     "level": "medium",
+     "hitstun": 24,
+     "knockback": [
+      0,
+      0
+     ]
+    },
+    {
+     "at": 12,
+     "damage": 150,
+     "level": "heavy",
+     "launch": true,
+     "knockback": [
+      -4,
+      -8
+     ]
+    }
+   ],
+   "flash": null,
+   "shake": {
+    "at": 12,
+    "time": 14,
+    "ampl": 6,
+    "freq": 70
+   },
+   "sounds": [
+    {
+     "at": 2,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    },
+    {
+     "at": 4,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    },
+    {
+     "at": 6,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    },
+    {
+     "at": 8,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    },
+    {
+     "at": 10,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    },
+    {
+     "at": 12,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    }
+   ],
+   "vfx": [
+    {
+     "at": 2,
+     "anim": "fxSlash",
+     "offset": [
+      34,
+      -60
+     ],
+     "follow": true
+    },
+    {
+     "at": 4,
+     "anim": "fxSlash",
+     "offset": [
+      34,
+      -60
+     ],
+     "follow": true
+    },
+    {
+     "at": 6,
+     "anim": "fxSlash",
+     "offset": [
+      34,
+      -60
+     ],
+     "follow": true
+    },
+    {
+     "at": 8,
+     "anim": "fxSlash",
+     "offset": [
+      34,
+      -60
+     ],
+     "follow": true
+    },
+    {
+     "at": 10,
+     "anim": "fxSlash",
+     "offset": [
+      34,
+      -60
+     ],
+     "follow": true
+    },
+    {
+     "at": 12,
+     "anim": "fxCleave",
+     "offset": [
+      34,
+      -60
+     ],
+     "follow": true
+    },
+    {
+     "at": 12,
+     "anim": "fxNova",
+     "offset": [
+      24,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tenshi_hanafubuki",
+   "name": "Tempestade Celeste",
+   "anim": "skyBlades",
+   "hits": [],
+   "teleport": null,
+   "moves": [],
+   "superPause": {
+    "at": 1,
+    "time": 26,
+    "darken": true
+   },
+   "flash": {
+    "at": 2,
+    "time": 6,
+    "color": [
+     255,
+     178,
+     218
+    ],
+    "under": true
+   },
+   "projectile": [
+    {
+     "at": 3,
+     "anim": "bladeFallFx",
+     "hitAnim": "frostHit",
+     "speed": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ],
+     "damage": 44,
+     "level": "medium",
+     "hits": 1,
+     "removeTime": 24,
+     "priority": 5,
+     "postype": "p2",
+     "element": "wind",
+     "knockback": [
+      -0.2,
+      0
+     ]
+    },
+    {
+     "at": 4,
+     "anim": "bladeFallFx",
+     "hitAnim": "frostHit",
+     "speed": [
+      0,
+      0
+     ],
+     "offset": [
+      -46,
+      0
+     ],
+     "damage": 44,
+     "level": "medium",
+     "hits": 1,
+     "removeTime": 24,
+     "priority": 5,
+     "postype": "p2",
+     "element": "wind",
+     "knockback": [
+      -0.2,
+      0
+     ]
+    },
+    {
+     "at": 5,
+     "anim": "bladeFallFx",
+     "hitAnim": "frostHit",
+     "speed": [
+      0,
+      0
+     ],
+     "offset": [
+      38,
+      0
+     ],
+     "damage": 44,
+     "level": "medium",
+     "hits": 1,
+     "removeTime": 24,
+     "priority": 5,
+     "postype": "p2",
+     "element": "wind",
+     "knockback": [
+      -0.2,
+      0
+     ]
+    },
+    {
+     "at": 6,
+     "anim": "bladeFallFx",
+     "hitAnim": "frostHit",
+     "speed": [
+      0,
+      0
+     ],
+     "offset": [
+      -20,
+      0
+     ],
+     "damage": 44,
+     "level": "medium",
+     "hits": 1,
+     "removeTime": 24,
+     "priority": 5,
+     "postype": "p2",
+     "element": "wind",
+     "knockback": [
+      -0.2,
+      0
+     ]
+    },
+    {
+     "at": 7,
+     "anim": "bladeFallFx",
+     "hitAnim": "frostHit",
+     "speed": [
+      0,
+      0
+     ],
+     "offset": [
+      14,
+      0
+     ],
+     "damage": 44,
+     "level": "medium",
+     "hits": 1,
+     "removeTime": 24,
+     "priority": 5,
+     "postype": "p2",
+     "element": "wind",
+     "knockback": [
+      -0.2,
+      0
+     ]
+    },
+    {
+     "at": 8,
+     "anim": "petalColumnFx",
+     "hitAnim": "fxBloom",
+     "speed": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ],
+     "damage": 63,
+     "level": "heavy",
+     "hits": 1,
+     "removeTime": 24,
+     "postype": "p2",
+     "launch": true,
+     "knockback": [
+      -2.5,
+      -8
+     ],
+     "priority": 5
+    }
+   ],
+   "shake": {
+    "at": 3,
+    "time": 34,
+    "ampl": 3,
+    "freq": 70
+   },
+   "sounds": [
+    {
+     "at": 3,
+     "snd": [
+      5,
+      4
+     ],
+     "fight": true
+    },
+    {
+     "at": 4,
+     "snd": [
+      5,
+      4
+     ],
+     "fight": true
+    },
+    {
+     "at": 5,
+     "snd": [
+      5,
+      4
+     ],
+     "fight": true
+    },
+    {
+     "at": 6,
+     "snd": [
+      5,
+      4
+     ],
+     "fight": true
+    },
+    {
+     "at": 7,
+     "snd": [
+      5,
+      4
+     ],
+     "fight": true
+    },
+    {
+     "at": 8,
+     "snd": [
+      5,
+      4
+     ],
+     "fight": true
+    }
+   ],
+   "vfx": [
+    {
+     "at": 1,
+     "anim": "fxGather",
+     "offset": [
+      0,
+      -54
+     ],
+     "time": 30,
+     "follow": true,
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "ult_hanagumo",
+   "name": "Juízo das Mil Pétalas",
+   "anim": "petalUlt",
+   "moves": [
+    {
+     "at": 2,
+     "vel": [
+      5,
+      0
+     ]
+    },
+    {
+     "at": 8,
+     "vel": [
+      -3,
+      0
+     ]
+    },
+    {
+     "at": 9,
+     "vel": [
+      0,
+      0
+     ]
+    }
+   ],
+   "hits": [
+    {
+     "at": 2,
+     "damage": 39,
+     "level": "light",
+     "hitstun": 26,
+     "knockback": [
+      -0.8,
+      0
+     ]
+    },
+    {
+     "at": 3,
+     "damage": 39,
+     "level": "light",
+     "hitstun": 26,
+     "knockback": [
+      -0.8,
+      0
+     ]
+    },
+    {
+     "at": 4,
+     "damage": 39,
+     "level": "light",
+     "hitstun": 26,
+     "knockback": [
+      -0.8,
+      0
+     ]
+    },
+    {
+     "at": 5,
+     "damage": 39,
+     "level": "light",
+     "hitstun": 26,
+     "knockback": [
+      -0.8,
+      0
+     ]
+    },
+    {
+     "at": 6,
+     "damage": 39,
+     "level": "light",
+     "hitstun": 26,
+     "knockback": [
+      -0.8,
+      0
+     ]
+    },
+    {
+     "at": 7,
+     "damage": 39,
+     "level": "medium",
+     "hitstun": 60,
+     "knockback": [
+      -0.4,
+      0
+     ]
+    }
+   ],
+   "projectile": {
+    "at": 10,
+    "anim": "petalColumnFx",
+    "hitAnim": "fxBloom",
+    "speed": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     0
+    ],
+    "damage": 220,
+    "level": "heavy",
+    "hits": 1,
+    "removeTime": 24,
+    "postype": "p2",
+    "launch": true,
+    "knockback": [
+     -3,
+     -9
+    ],
+    "priority": 6,
+    "scale": 1.5
+   },
+   "shake": {
+    "at": 10,
+    "time": 22,
+    "ampl": 7,
+    "freq": 75
+   },
+   "sounds": [
+    {
+     "at": 2,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    },
+    {
+     "at": 3,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    },
+    {
+     "at": 4,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    },
+    {
+     "at": 5,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    },
+    {
+     "at": 6,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    },
+    {
+     "at": 7,
+     "snd": [
+      0,
+      2
+     ],
+     "fight": true
+    },
+    {
+     "at": 10,
+     "snd": [
+      5,
+      4
+     ],
+     "fight": true
+    }
+   ],
+   "vfx": [
+    {
+     "at": 1,
+     "anim": "fxGather",
+     "offset": [
+      0,
+      -54
+     ],
+     "time": 30,
+     "follow": true,
+     "behind": true
+    },
+    {
+     "at": 2,
+     "anim": "fxSlash",
+     "offset": [
+      34,
+      -60
+     ],
+     "follow": true
+    },
+    {
+     "at": 3,
+     "anim": "fxSlash",
+     "offset": [
+      34,
+      -74
+     ],
+     "follow": true
+    },
+    {
+     "at": 4,
+     "anim": "fxSlash",
+     "offset": [
+      34,
+      -40
+     ],
+     "follow": true
+    },
+    {
+     "at": 5,
+     "anim": "fxSlash",
+     "offset": [
+      34,
+      -66
+     ],
+     "follow": true
+    },
+    {
+     "at": 6,
+     "anim": "fxSlash",
+     "offset": [
+      34,
+      -78
+     ],
+     "follow": true
+    },
+    {
+     "at": 7,
+     "anim": "fxCleave",
+     "offset": [
+      34,
+      -60
+     ],
+     "follow": true
+    },
+    {
+     "at": 10,
+     "anim": "fxNova",
+     "offset": [
+      24,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "forms": {
+  "byakuren_bankai": [
+   {
+    "id": "bankai_petal_wave",
+    "name": "Maré de Pétalas",
+    "input": "~D, DF, F, a+b",
+    "kind": "special",
+    "cost": 300,
+    "anim": "tideCall",
+    "projectile": {
+     "at": 3,
+     "anim": "petalTideFx",
+     "hitAnim": "frostHit",
+     "speed": [
+      5.4,
+      0
+     ],
+     "offset": [
+      60,
+      0
+     ],
+     "damage": 37,
+     "level": "heavy",
+     "hits": 3,
+     "missTime": 8,
+     "removeTime": 110,
+     "priority": 4,
+     "element": "wind",
+     "knockback": [
+      -3,
+      -3
+     ]
+    },
+    "shake": {
+     "at": 3,
+     "time": 12,
+     "ampl": 4,
+     "freq": 60
+    },
+    "sounds": [
+     {
+      "at": 3,
+      "snd": [
+       5,
+       4
+      ],
+      "fight": true
+     }
+    ],
+    "vfx": [
+     {
+      "at": 3,
+      "anim": "fxDust",
+      "offset": [
+       -14,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gokei_dome",
+    "name": "Cúpula de Pétalas",
+    "input": "~D, DB, B, a+b",
+    "kind": "special",
+    "cost": 400,
+    "anim": "domeCall",
+    "invuln": [
+     1,
+     3
+    ],
+    "projectile": {
+     "at": 3,
+     "anim": "petalDomeFx",
+     "hitAnim": "frostHit",
+     "speed": [
+      0,
+      0
+     ],
+     "offset": [
+      0,
+      0
+     ],
+     "damage": 32,
+     "level": "heavy",
+     "hits": 4,
+     "missTime": 6,
+     "removeTime": 30,
+     "priority": 5,
+     "element": "wind",
+     "launch": true,
+     "knockback": [
+      -3,
+      -5
+     ]
+    },
+    "sounds": [
+     {
+      "at": 3,
+      "snd": [
+       5,
+       4
+      ],
+      "fight": true
+     }
+    ],
+    "vfx": [
+     {
+      "at": 1,
+      "anim": "fxGather",
+      "offset": [
+       0,
+       -54
+      ],
+      "time": 14,
+      "follow": true,
+      "behind": true
+     }
+    ]
+   },
+   {
+    "id": "senkei_blade_cage",
+    "name": "Cerco de Espinhos",
+    "input": "D, D, y",
+    "kind": "special",
+    "cost": 350,
+    "anim": "cageCall",
+    "projectile": [
+     {
+      "at": 2,
+      "anim": "bladeRightFx",
+      "hitAnim": "frostHit",
+      "speed": [
+       9,
+       0
+      ],
+      "offset": [
+       -150,
+       -78
+      ],
+      "damage": 30,
+      "level": "light",
+      "hits": 1,
+      "postype": "p2",
+      "removeTime": 40,
+      "stun": 20,
+      "knockback": [
+       0,
+       0
+      ]
+     },
+     {
+      "at": 3,
+      "anim": "bladeRightFx",
+      "hitAnim": "frostHit",
+      "speed": [
+       9,
+       0
+      ],
+      "offset": [
+       -150,
+       -34
+      ],
+      "damage": 30,
+      "level": "light",
+      "hits": 1,
+      "postype": "p2",
+      "removeTime": 40,
+      "stun": 20,
+      "knockback": [
+       0,
+       0
+      ]
+     },
+     {
+      "at": 5,
+      "anim": "petalColumnFx",
+      "hitAnim": "fxBloom",
+      "speed": [
+       0,
+       0
+      ],
+      "offset": [
+       0,
+       0
+      ],
+      "damage": 67,
+      "level": "heavy",
+      "hits": 1,
+      "postype": "p2",
+      "removeTime": 24,
+      "launch": true,
+      "knockback": [
+       -2,
+       -8
+      ]
+     }
+    ],
+    "sounds": [
+     {
+      "at": 2,
+      "snd": [
+       0,
+       2
+      ],
+      "fight": true
+     },
+     {
+      "at": 3,
+      "snd": [
+       0,
+       2
+      ],
+      "fight": true
+     },
+     {
+      "at": 5,
+      "snd": [
+       5,
+       4
+      ],
+      "fight": true
+     }
+    ],
+    "vfx": [
+     {
+      "at": 1,
+      "anim": "fxCharge",
+      "offset": [
+       30,
+       -70
+      ],
+      "time": 10,
+      "follow": true
+     }
+    ]
+   }
+  ],
+  "byakuren_hakuteiken": [
+   {
+    "id": "hakuteiken_ascent",
+    "name": "Mergulho Alado",
+    "input": "~D, DF, F, a",
+    "kind": "special",
+    "when": "air",
+    "cost": 300,
+    "anim": "dive",
+    "afterimage": {
+     "at": 1,
+     "time": 36,
+     "length": 8,
+     "framegap": 2,
+     "trans": "add",
+     "palAdd": [
+      70,
+      62,
+      66
+     ],
+     "palMul": [
+      0.7,
+      0.67,
+      0.68
+     ]
+    },
+    "moves": [
+     {
+      "at": 2,
+      "vel": [
+       2,
+       -1.5
+      ]
+     },
+     {
+      "at": 3,
+      "vel": [
+       7.5,
+       9.5
+      ]
+     }
+    ],
+    "hits": [
+     {
+      "at": 3,
+      "damage": 104,
+      "level": "heavy",
+      "guard": "high",
+      "knockback": [
+       -5,
+       -4
+      ],
+      "launch": true
+     }
+    ],
+    "shake": {
+     "at": 3,
+     "time": 10,
+     "ampl": 4,
+     "freq": 75
+    },
+    "sounds": [
+     {
+      "at": 3,
+      "snd": [
+       0,
+       2
+      ],
+      "fight": true
+     }
+    ],
+    "vfx": [
+     {
+      "at": 3,
+      "anim": "fxSlash",
+      "offset": [
+       34,
+       -60
+      ],
+      "follow": true
+     }
+    ]
+   },
+   {
+    "id": "lanca_alvorada",
+    "name": "Lança da Alvorada",
+    "input": "F, D, DF, a+b",
+    "kind": "special",
+    "cost": 500,
+    "anim": "dawnLance",
+    "projectile": {
+     "at": 3,
+     "anim": "dawnLanceFx",
+     "hitAnim": "rikujoHit",
+     "speed": [
+      0,
+      0
+     ],
+     "offset": [
+      70,
+      -78
+     ],
+     "damage": 35,
+     "level": "heavy",
+     "hits": 4,
+     "missTime": 5,
+     "removeTime": 24,
+     "priority": 6,
+     "knockback": [
+      -1,
+      0
+     ]
+    },
+    "shake": {
+     "at": 3,
+     "time": 20,
+     "ampl": 4,
+     "freq": 70
+    },
+    "sounds": [
+     {
+      "at": 3,
+      "snd": [
+       5,
+       4
+      ],
+      "fight": true
+     }
+    ],
+    "vfx": [
+     {
+      "at": 1,
+      "anim": "fxCharge",
+      "offset": [
+       60,
+       -76
+      ],
+      "time": 12,
+      "follow": true
+     }
+    ]
+   },
+   {
+    "id": "shukei_hakuteiken",
+    "name": "Juízo Branco",
+    "input": "~D, DF, F, D, DF, F, a+b",
+    "kind": "super",
+    "cost": 2000,
+    "anim": "whiteVerdict",
+    "invuln": [
+     1,
+     2
+    ],
+    "superPause": {
+     "at": 1,
+     "time": 34,
+     "darken": true
+    },
+    "afterimage": {
+     "at": 1,
+     "time": 60,
+     "length": 8,
+     "framegap": 2,
+     "trans": "add",
+     "palAdd": [
+      70,
+      62,
+      66
+     ],
+     "palMul": [
+      0.7,
+      0.67,
+      0.68
+     ]
+    },
+    "moves": [
+     {
+      "at": 2,
+      "vel": [
+       7.5,
+       0
+      ]
+     },
+     {
+      "at": 7,
+      "vel": [
+       0,
+       0
+      ]
+     },
+     {
+      "at": 8,
+      "vel": [
+       9,
+       0
+      ]
+     },
+     {
+      "at": 9,
+      "vel": [
+       0,
+       0
+      ]
+     }
+    ],
+    "hits": [
+     {
+      "at": 2,
+      "damage": 51,
+      "level": "light",
+      "hitstun": 26,
+      "knockback": [
+       -0.8,
+       0
+      ]
+     },
+     {
+      "at": 3,
+      "damage": 51,
+      "level": "light",
+      "hitstun": 26,
+      "knockback": [
+       -0.8,
+       0
+      ]
+     },
+     {
+      "at": 4,
+      "damage": 51,
+      "level": "light",
+      "hitstun": 26,
+      "knockback": [
+       -0.8,
+       0
+      ]
+     },
+     {
+      "at": 5,
+      "damage": 51,
+      "level": "light",
+      "hitstun": 26,
+      "knockback": [
+       -0.8,
+       0
+      ]
+     },
+     {
+      "at": 6,
+      "damage": 51,
+      "level": "light",
+      "hitstun": 26,
+      "knockback": [
+       -0.8,
+       0
+      ]
+     },
+     {
+      "at": 8,
+      "damage": 229,
+      "level": "heavy",
+      "launch": true,
+      "knockback": [
+       -5,
+       -8
+      ]
+     }
+    ],
+    "shake": {
+     "at": 8,
+     "time": 20,
+     "ampl": 7,
+     "freq": 75
+    },
+    "flash": {
+     "at": 8,
+     "time": 6,
+     "color": [
+      255,
+      240,
+      250
+     ],
+     "under": true
+    },
+    "sounds": [
+     {
+      "at": 2,
+      "snd": [
+       0,
+       2
+      ],
+      "fight": true
+     },
+     {
+      "at": 3,
+      "snd": [
+       0,
+       2
+      ],
+      "fight": true
+     },
+     {
+      "at": 4,
+      "snd": [
+       0,
+       2
+      ],
+      "fight": true
+     },
+     {
+      "at": 5,
+      "snd": [
+       0,
+       2
+      ],
+      "fight": true
+     },
+     {
+      "at": 6,
+      "snd": [
+       0,
+       2
+      ],
+      "fight": true
+     },
+     {
+      "at": 8,
+      "snd": [
+       0,
+       2
+      ],
+      "fight": true
+     }
+    ],
+    "vfx": [
+     {
+      "at": 2,
+      "anim": "fxSlash",
+      "offset": [
+       34,
+       -60
+      ],
+      "follow": true
+     },
+     {
+      "at": 3,
+      "anim": "fxSlash",
+      "offset": [
+       34,
+       -60
+      ],
+      "follow": true
+     },
+     {
+      "at": 4,
+      "anim": "fxSlash",
+      "offset": [
+       34,
+       -60
+      ],
+      "follow": true
+     },
+     {
+      "at": 5,
+      "anim": "fxSlash",
+      "offset": [
+       34,
+       -60
+      ],
+      "follow": true
+     },
+     {
+      "at": 6,
+      "anim": "fxSlash",
+      "offset": [
+       34,
+       -60
+      ],
+      "follow": true
+     },
+     {
+      "at": 8,
+      "anim": "fxCleave",
+      "offset": [
+       34,
+       -60
+      ],
+      "follow": true
+     },
+     {
+      "at": 8,
+      "anim": "fxNovaWhite",
+      "offset": [
+       24,
+       0
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "helpers": {
+  "clones": {
+   "attackRange": 70,
+   "cost": 400
+  }
+ }
+}

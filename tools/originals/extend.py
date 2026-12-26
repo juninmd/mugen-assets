@@ -1,4 +1,4 @@
-"""Add hand-written moves, animations and colours (kits/<name>.json) to a fighter whose drawings are ready."""
+"""Add hand-written moves, animations and colours (moves/<name>.json) to a fighter whose drawings are ready."""
 import copy
 import json
 from pathlib import Path
@@ -45,7 +45,7 @@ def moves(mine, wanted):
 
 
 def extend(doc, name):
-    path = HERE / "kits" / f"{name}.json"
+    path = HERE / "moves" / f"{name}.json"
     if not path.exists():
         return
     kit = json.loads(path.read_text(encoding="utf-8"))
@@ -63,7 +63,7 @@ def extend(doc, name):
 
 def lift(doc, name):
     """The engine moves the drawing of a lifted frame and not its boxes, so the boxes are moved here."""
-    path = HERE / "kits" / f"{name}.json"
+    path = HERE / "moves" / f"{name}.json"
     if not path.exists():
         return
     for a in json.loads(path.read_text(encoding="utf-8")).get("anims", {}):
