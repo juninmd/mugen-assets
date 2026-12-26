@@ -6,6 +6,7 @@ import re
 import sys
 import tempfile
 import unittest
+import zipfile
 
 from PIL import Image
 
@@ -17,6 +18,7 @@ from inputs import assign, chord, parse, steals  # noqa: E402
 from kit import BANK, slug  # noqa: E402
 from ladder import climbs  # noqa: E402
 from moves import Moves  # noqa: E402
+from poses import Poses  # noqa: E402
 from remake import CORE, EX_COST, NOTE, Pictures, fighter  # noqa: E402
 import exact  # noqa: E402
 import words  # noqa: E402
@@ -99,12 +101,26 @@ class SpecsTest(unittest.TestCase):
             self.assertTrue(os.path.exists(os.path.join(ROOT, "umf", f"{name}_UMF.zip")), name)
             self.assertFalse(os.path.exists(os.path.join(ROOT, "chars", f"{name}.zip")), name)
 
-    def test_a_link_leads_to_a_form_that_the_other_fighter_has(self):
-        links = [f for spec in EXACT.values() for f in exact.forms(spec) if "character" in f]
-        targets = {pack_id(name): spec for name, spec in EXACT.items()}
-        for form in links:
-            self.assertIn(form["character"], targets)
-            self.assertLessEqual(form["characterForm"], len(targets[form["character"]]["forms"]))
+    def test_the_extra_moves_of_an_exact_fighter_are_in_its_pack_and_steal_no_command(self):
+        for name, spec in EXACT.items():
+            with zipfile.ZipFile(os.path.join(ROOT, "umf", f"{name}_UMF.zip")) as zf:
+                layer = json.loads(zf.read(f"{name}_UMF/{pack_id(name)}.json"))
+            built = [*layer["moves"], *(m for f in layer["abilities"]["forms"] for m in f.get("moves", []))]
+            wanted = [*spec["moves"], *(f["move"] for f in spec["forms"] if "move" in f)]
+            self.assertEqual({m["id"] for m in built}, {slug(m["name"]) for m in wanted}, name)
+            self.assertEqual(len({m["input"] for m in built}), len(built), name)
+            theirs = [parse(c) for c in exact.commands(layer["mugen"]["cmd"]["text"])]
+            self.assertEqual([m["id"] for m in built for t in theirs if t[0] and steals(parse(m["input"]), t)], [], name)
+
+    def test_a_second_look_keeps_the_timing_and_the_boxes_of_the_first(self):
+        poses = Poses.__new__(Poses)
+        poses.next, poses.sprites = 60001, {(10200, 0): {}, (10200, 1): {}}
+        poses.made = {"60000": {"frames": [{"g": 200, "i": i, "t": 3 + i, "clsn1": [[0, 0, 1, 1]]} for i in range(3)]}}
+        other = poses.made[exact.twin(poses, "60000", {"200": 10200})]["frames"]
+        self.assertEqual([(f["g"], f["i"], f["t"]) for f in other], [(10200, 0, 3), (10200, 1, 4), (10200, 1, 5)])
+        self.assertTrue(all(f["clsn1"] for f in other))
+        with self.assertRaises(ValueError):
+            exact.twin(poses, "60000", {})
 
     def test_both_sides_of_a_bond_can_speak_first(self):
         one = {"a": "Itachi", "b": "Pain", "kind": "teammate", "a_opens": ["1", "2", "3"], "b_answers": ["4", "5", "6"], "b_opens": ["7", "8", "9"], "a_answers": ["10", "11", "12"]}

@@ -32,8 +32,8 @@ def climbs(name, found=None):
 
 
 def links(name, aura, found=None):
-    """Forms of the pack: `character` is the fighter it becomes, whose own moves, scripts and art take over."""
-    return [{"id": pack_id(step["fighter"]), "name": step["name"], "character": pack_id(step["fighter"]), "cost": step["cost"], "attack": step["attack"], "defense": step["defense"],
+    """Forms of the pack: `character` is the fighter it becomes, whose own moves, scripts and art take over; `form` opens one of his own."""
+    return [{"id": pack_id(step["fighter"]), "name": step["name"], "character": pack_id(step["fighter"]), **({"characterForm": step["form"]} if "form" in step else {}), "cost": step["cost"], "attack": step["attack"], "defense": step["defense"],
              "awakening": {"element": aura.get(step["element"], step["element"]), **{key: step[key] for key in LOOK}}} for step in steps_after(name, found)]
 
 
