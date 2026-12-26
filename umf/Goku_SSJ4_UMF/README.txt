@@ -16,6 +16,7 @@ UMF layer on top (ultimate-mugen tools/mugen2umf/overlays, goku_ssj4_extra.json)
 - Zanzoken Counter: down and x (free). A blow or a shot hits only an afterimage and he answers from behind.
 - Ki charge: hold Start. The original route asked for power < 0, so it never opened. Ultimate MUGEN now opens it when the fighter loads.
 - Dragon Fist: x+z, a rush with the golden dragon that crosses the map. Costs 1000 power.
+- Body sprites redrawn at 3 times the pixel density from the author's own pixels (tools/detail). Sizes, boxes and moves are the same; the original sprites stay in the pack.
 - Transform button: Limit Breaker, then Super Saiyan 5 with silver hair and fur. Both are palettes (pal8.act, pal7.act) of the pack's own sprites. Each one makes every hit 1.3 times stronger.
 - New routes: Kamehameha x10, Energy Blast and Ki Blast in the air, cancels after a hit, and an AI that uses the long-range moves.
 - Skill afterimage trails through Statedef -2.

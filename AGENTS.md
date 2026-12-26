@@ -35,6 +35,7 @@ python -m http.server 8000 -d _site
 - `previews/<chars|stages|umf>/` - one PNG per zip, same name
 - `tools/` - packer, preview generator, `.sff`/`.def` readers, checker, catalog generator and tests
 - `tools/overlays/` - CNS patches and extra files that rebuild the converted Goku SSJ4; some are pinned by the engine tests of ultimate-mugen (see its README)
+- `tools/detail/` - redraws the body sprites of a converted fighter at 3 times the pixel density from its own pixels; one recipe per fighter (Goku SSJ4), see its README
 - `tools/kits3d/` - source kits of the 3D fighters built on ready-made clips (Alvor, Véspera, Caburé); `tools/roster3d/kit.py` in ultimate-mugen lays one over the neutral `base.json` and writes the UMF file and `model.json`; `voices.json` is their voice cast for `tools/voices/generate.py` there
 - `tools/native/` - turns a M.U.G.E.N character into a native fighter: `original.py` (finds the author's zip in `chars/` or in the git history), `specs/<Nome>.toml` (story, size, strength, new moves), `moves.py` (move templates), `lexicon.toml` (words in English, Portuguese and Spanish); `remake.py` + `remakes/<Nome>.toml` build a fighter from its drawings alone
 - `tools/originals/` - rebuilds the 22 original fighters from their old packs: `recipes/<Nome>.toml` (cleaning, blows), `tunes/` (combo numbers, generated); see its README
