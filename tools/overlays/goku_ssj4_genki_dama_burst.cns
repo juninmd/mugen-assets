@@ -13,6 +13,11 @@ type = RemoveExplod
 trigger1 = Time = 0
 id = 3111
 
+[State 3121, All The Energy At Once]
+type = VarSet
+trigger1 = Time = 0
+fvar(0) = fvar(0) * (1 + .6 * fvar(8))
+
 [State 3121, Blast]
 type = PlaySnd
 trigger1 = Time = 0
@@ -77,7 +82,7 @@ type = HitDef
 trigger1 = Time = 1
 attr = A, HA
 animtype = heavy
-damage = 90 + floor(160 * fvar(1) + 500 * fvar(8)), 30
+damage = 90 + floor(160 * fvar(1) + 2100 * fvar(8) * fvar(8)), 30
 hitflag = MAFDE
 guardflag = MA
 pausetime = 0,6

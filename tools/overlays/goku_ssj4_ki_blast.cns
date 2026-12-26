@@ -19,6 +19,10 @@ attr = SCA,NA,SA,HA,NP,SP,HP,NT,ST,HT
 stateno = 410
 time = 999
 
+[State 405, Turn To The Foe]
+type = Turn
+trigger1 = Time >= 3 && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < -8
+
 [State 405, Aim X]
 type = VarSet
 trigger1 = NearestFoe,Alive
@@ -34,21 +38,32 @@ type = VarSet
 trigger1 = Time = 0
 fvar(2) = ifelse(StageFrontEdgeDist > 2700, StageFrontEdgeDist / 60.0, 45)
 
+[State 405, Distance]
+type = VarSet
+trigger1 = 1
+fvar(3) = sqrt(fvar(0) * fvar(0) + fvar(1) * fvar(1)) + .01
+
+[State 405, Speed]
+type = VarSet
+trigger1 = 1
+fvar(4) = Min(Min(14 + Time * 2, fvar(2)), fvar(3))
+
 [State 405, Launch]
 type = VelSet
 trigger1 = Time = 0
 x = 14
-y = 1 - random%3
+y = 0
 
-[State 405, Accelerate]
-type = VelAdd
-trigger1 = Vel X < fvar(2)
-x = 1 + Vel X * .06
-
-[State 405, Track Height]
+[State 405, Chase The Nearest Foe]
 type = VelSet
-trigger1 = Time > 1 && NearestFoe,Alive && fvar(0) > 10
-y = Vel Y * .6 + .4 * ifelse(abs(fvar(1) / fvar(0)) < .8, fvar(1) / fvar(0), ifelse(fvar(1) > 0, .8, -.8)) * Vel X
+trigger1 = Time >= 3 && NearestFoe,Alive
+x = fvar(4) * fvar(0) / fvar(3)
+y = fvar(4) * fvar(1) / fvar(3)
+
+[State 405, Point Where It Flies]
+type = AngleDraw
+trigger1 = 1
+value = -Atan(Vel Y / (Abs(Vel X) + .01)) * 180 / pi
 
 [State 405, Cover The Whole Step]
 type = ResizeClsn
@@ -102,8 +117,8 @@ PalFX.color = 256
 [State 200, End]
 type = Changestate
 trigger1 = movecontact
-trigger2 = pos y >= -5 && fvar(0) <= 10
-trigger3 = StageFrontEdgeDist < -40
+trigger2 = pos y >= -5 && !(NearestFoe,Alive)
+trigger3 = StageFrontEdgeDist < -40 && !(NearestFoe,Alive)
 trigger4 = time = 500
 value = 410
 
@@ -128,6 +143,10 @@ attr = SCA,NA,SA,HA,NP,SP,HP,NT,ST,HT
 stateno = 410
 time = 999
 
+[State 625, Turn To The Foe]
+type = Turn
+trigger1 = Time >= 3 && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < -8
+
 [State 625, Aim X]
 type = VarSet
 trigger1 = NearestFoe,Alive
@@ -143,21 +162,32 @@ type = VarSet
 trigger1 = Time = 0
 fvar(2) = ifelse(StageFrontEdgeDist > 2700, StageFrontEdgeDist / 60.0, 45)
 
+[State 625, Distance]
+type = VarSet
+trigger1 = 1
+fvar(3) = sqrt(fvar(0) * fvar(0) + fvar(1) * fvar(1)) + .01
+
+[State 625, Speed]
+type = VarSet
+trigger1 = 1
+fvar(4) = Min(Min(14 + Time * 2, fvar(2)), fvar(3))
+
 [State 625, Launch]
 type = VelSet
 trigger1 = Time = 0
 x = 14
-y = 6 - random%3
+y = 4
 
-[State 625, Accelerate]
-type = VelAdd
-trigger1 = Vel X < fvar(2)
-x = 1 + Vel X * .06
-
-[State 625, Track Height]
+[State 625, Chase The Nearest Foe]
 type = VelSet
-trigger1 = Time > 1 && NearestFoe,Alive && fvar(0) > 10
-y = Vel Y * .6 + .4 * ifelse(abs(fvar(1) / fvar(0)) < .8, fvar(1) / fvar(0), ifelse(fvar(1) > 0, .8, -.8)) * Vel X
+trigger1 = Time >= 3 && NearestFoe,Alive
+x = fvar(4) * fvar(0) / fvar(3)
+y = fvar(4) * fvar(1) / fvar(3)
+
+[State 625, Point Where It Flies]
+type = AngleDraw
+trigger1 = 1
+value = -Atan(Vel Y / (Abs(Vel X) + .01)) * 180 / pi
 
 [State 625, Cover The Whole Step]
 type = ResizeClsn
@@ -211,7 +241,7 @@ PalFX.color = 256
 [State 200, End]
 type = Changestate
 trigger1 = movecontact
-trigger2 = pos y >= -5 && fvar(0) <= 10
-trigger3 = StageFrontEdgeDist < -40
+trigger2 = pos y >= -5 && !(NearestFoe,Alive)
+trigger3 = StageFrontEdgeDist < -40 && !(NearestFoe,Alive)
 trigger4 = time = 500
 value = 410
