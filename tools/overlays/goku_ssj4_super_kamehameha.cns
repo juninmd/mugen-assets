@@ -1,0 +1,235 @@
+[Statedef 1800]
+type = U
+movetype = A
+physics = N
+juggle = 2
+velset = 0,0
+ctrl = 0
+anim = 1405
+poweradd = -1000
+sprpriority = 2
+
+[State 1800, The Blast Of The First Button Never Left]
+type = PowerAdd
+trigger1 = Time = 0 && (PrevStateNo = 400 || PrevStateNo = 620)
+value = 200
+
+[State 1800, Nothing Charged Yet]
+type = VarSet
+trigger1 = Time = 0
+fvar(28) = 0
+
+[State 1800, Not Announced Yet]
+type = VarSet
+trigger1 = Time = 0
+var(31) = 0
+
+[State 1800, Face The Foe]
+type = Turn
+trigger1 = Time % 10 = 0 && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < 0
+
+[State 1800, Float To The Height Of The Foe]
+type = VelSet
+trigger1 = 1
+y = ifelse(NearestFoe,Alive, Max(Min((NearestFoe,ScreenPos Y - ScreenPos Y) * .1, 5), -5), 0)
+
+[State 1800, Never Below The Floor]
+type = PosSet
+trigger1 = Pos Y > 0
+y = 0
+
+[State 1800, Hold The Hands Back]
+type = ChangeAnim
+trigger1 = Time > 10 && AnimElemNo(0) > 5
+value = 1405
+elem = 6
+
+[State 1800, Charge]
+type = VarAdd
+trigger1 = Time > 20 && Power >= 14 && fvar(28) < 1
+fvar(28) = .0075
+
+[State 1800, Charging Spends Ki]
+type = PowerAdd
+trigger1 = Time > 20 && Power >= 14 && fvar(28) < 1
+value = -14
+
+[State 1800, Kame Hame]
+type = PlaySnd
+trigger1 = Time = 1
+value = S0,26
+volume = 999
+
+[State 1800, Ki Hum]
+type = PlaySnd
+trigger1 = Time % 60 = 8
+value = S5,17
+volume = 50
+channel = 3
+
+[State 1800, Ki In The Hands]
+type = Helper
+trigger1 = Time = 8
+name = "Beam Charge"
+id = 1831
+stateno = 1831
+pos = 0,0
+postype = p1
+ownpal = 1
+size.xscale = 1
+size.yscale = 1
+
+[State 1800, Aura]
+type = Explod
+trigger1 = Time = 1
+anim = 560
+id = 1800
+pos = 0,-46*Helper(999999),Fvar(16)
+sprpriority = 1
+removetime = -1
+bindtime = -1
+ownpal = 1
+scale = .7*Helper(999999),Fvar(16),.9*Helper(999999),Fvar(16)
+removeongethit = 1
+
+[State 1800, Aura Grows]
+type = ModifyExplod
+trigger1 = Time > 1
+id = 1800
+pos = 0,-(46 + 30 * fvar(28))*Helper(999999),Fvar(16)
+scale = (.7 + .7 * fvar(28))*Helper(999999),Fvar(16),(.9 + .7 * fvar(28))*Helper(999999),Fvar(16)
+
+[State 1800, Fully Charged]
+type = PlaySnd
+trigger1 = fvar(28) >= 1 && var(31) = 0
+value = S5,18
+volume = 80
+
+[State 1800, Fully Charged Ring]
+type = Explod
+trigger1 = fvar(28) >= 1 && var(31) = 0
+anim = 3113
+id = 3113
+pos = 0,-26*Helper(999999),Fvar(16)
+sprpriority = 4
+removetime = 20
+bindtime = 1
+ownpal = 1
+scale = 2,2
+trans = add
+
+[State 1800, Announce It Once]
+type = VarSet
+trigger1 = fvar(28) >= 1
+var(31) = 1
+
+[State 1800, The Ground Trembles]
+type = EnvShake
+trigger1 = fvar(28) > 0 && Time % 8 = 0
+time = 8
+ampl = -1 - floor(5 * fvar(28))
+
+[State 1800, Darken The World]
+type = BGPalFX
+trigger1 = 1
+time = 2
+add = -50 - floor(100 * fvar(28)), -50 - floor(110 * fvar(28)), -40 - floor(90 * fvar(28))
+
+[State 1800, Let Go]
+type = ChangeState
+triggerall = Time >= 24
+triggerall = AILevel = 0 || Time > 90
+trigger1 = command != "super_kamehameha"
+trigger2 = Time >= 480
+value = 1801
+
+[Statedef 1801]
+type = U
+movetype = A
+physics = N
+juggle = 2
+velset = 0,0
+ctrl = 0
+anim = 1405
+sprpriority = 2
+
+[State 1801, Clear The Aura]
+type = RemoveExplod
+trigger1 = Time = 0
+id = 1800
+
+[State 1801, Push The Ki]
+type = ChangeAnim
+trigger1 = Time = 0
+value = 1405
+elem = 7
+
+[State 1801, Ha]
+type = PlaySnd
+trigger1 = Time = 0 || Time = 1
+value = S0,7
+volume = 999
+
+[State 1801, Fire]
+type = Helper
+trigger1 = Time = 0
+name = "Super Kamehameha"
+id = 1850
+stateno = 1850
+pos = 0,0
+postype = p1
+ownpal = 1
+size.xscale = 1
+size.yscale = 1
+
+[State 1801, Dust]
+type = Explod
+trigger1 = Time = 0
+anim = 7022
+id = 1051
+pos = -10*Helper(999999),Fvar(16),0
+sprpriority = 2
+bindtime = 1
+removetime = -2
+ownpal = 1
+scale = (1 + fvar(28))*Helper(999999),Fvar(16),(1 + fvar(28))*Helper(999999),Fvar(16)
+
+[State 1801, The Camera Steps Back]
+type = Zoom
+trigger1 = fvar(28) > .3 && NumHelper(1850) > 0
+scale = 1 / (1 + .5 * fvar(28))
+time = 2
+lag = .8
+bound = 0
+
+[State 1801, The Beam Pushes Him Back]
+type = VelSet
+trigger1 = Time < 60
+x = -.6 * fvar(28)
+
+[State 1801, He Holds His Ground]
+type = VelSet
+trigger1 = Time >= 60
+x = 0
+
+[State 1801, Hold The Beam]
+type = ChangeAnim
+trigger1 = Time > 4 && NumHelper(1850) > 0
+value = 1405
+elem = 9
+
+[State 1801, Lower The Hands]
+type = ChangeState
+trigger1 = Time > 8 && NumHelper(1850) = 0
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1
+
+[Statedef -1]
+
+[State -1, Super Kamehameha]
+type = ChangeState
+value = 1800
+triggerall = command = "super_kamehameha" && command != "instant_kamehameha"
+triggerall = Power >= 1000 && NumHelper(1850) = 0
+trigger1 = Ctrl
+trigger2 = Time < 5 && (StateNo = 300 || StateNo = 400 || StateNo = 610 || StateNo = 620)

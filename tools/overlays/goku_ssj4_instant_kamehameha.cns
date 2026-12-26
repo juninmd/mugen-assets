@@ -1,0 +1,195 @@
+[Statedef 1700]
+type = U
+movetype = A
+physics = N
+juggle = 2
+velset = 0,0
+ctrl = 0
+anim = 1405
+poweradd = -1000
+sprpriority = 2
+
+[State 1700, The Blast Of The First Button Never Left]
+type = PowerAdd
+trigger1 = Time = 0 && (PrevStateNo = 400 || PrevStateNo = 620)
+value = 200
+
+[State 1700, Gather On The Move]
+type = ChangeAnim
+trigger1 = Time = 0
+value = 1405
+elem = 6
+
+[State 1700, Kame]
+type = PlaySnd
+trigger1 = Time = 0
+value = S0,11
+volume = 999
+
+[State 1700, Ki In The Hands]
+type = Helper
+trigger1 = Time = 1
+name = "Beam Charge"
+id = 1831
+stateno = 1831
+pos = 0,0
+postype = p1
+ownpal = 1
+size.xscale = 1
+size.yscale = 1
+
+[State 1700, Darken The World]
+type = BGPalFX
+trigger1 = Time < 80
+time = 2
+add = -70,-70,-50
+
+[State 1700, Out Of Phase]
+type = NotHitBy
+trigger1 = Time = [10,22]
+value = SCA
+time = 1
+
+[State 1700, Vanish Sound]
+type = PlaySnd
+trigger1 = Time = 12
+value = S5,22
+volume = 60
+
+[State 1700, Flash]
+type = Helper
+trigger1 = Time = 12 || Time = 17
+name = "Teleport"
+id = 580
+stateno = 580
+pos = 0,-30*Helper(999999),Fvar(16)
+postype = p1
+ownpal = 1
+size.xscale = .3*Helper(999999),Fvar(16)
+size.yscale = .3*Helper(999999),Fvar(16)
+
+[State 1700, Vanish]
+type = ChangeAnim
+trigger1 = Time = 12
+value = 9999
+
+[State 1700, Side Of The Foe]
+type = VarSet
+trigger1 = Time = 15 && NearestFoe,Alive
+fvar(36) = (NearestFoe,Pos X - Pos X) * Facing
+
+[State 1700, Behind It Or In Front At The Edge]
+type = VarSet
+trigger1 = Time = 15 && NearestFoe,Alive
+fvar(37) = ifelse(StageFrontEdgeDist - ScreenWidth / 2 - fvar(36) < ifelse(StageVar(Camera.BoundRight) > 1000, 130, -9999), -80, 80)
+
+[State 1700, Appear By The Foe]
+type = PosAdd
+trigger1 = Time = 16 && NearestFoe,Alive
+x = fvar(36) + fvar(37)
+y = NearestFoe,ScreenPos Y - ScreenPos Y
+
+[State 1700, Never Below The Floor]
+type = PosSet
+trigger1 = Pos Y > 0
+y = 0
+
+[State 1700, Face The Foe]
+type = Turn
+trigger1 = Time = 17 && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < 0
+
+[State 1700, Appear]
+type = ChangeAnim
+trigger1 = Time = 17
+value = 1405
+elem = 6
+
+[State 1700, Ha]
+type = PlaySnd
+trigger1 = Time = 22 || Time = 23
+value = S0,2
+volume = 999
+
+[State 1700, Fire]
+type = Helper
+trigger1 = Time = 22
+name = "Instant Kamehameha"
+id = 1750
+stateno = 1750
+pos = 0,0
+postype = p1
+ownpal = 1
+size.xscale = 1
+size.yscale = 1
+
+[State 1700, Push The Ki]
+type = ChangeAnim
+trigger1 = Time = 22
+value = 1405
+elem = 7
+
+[State 1700, Hold The Beam]
+type = ChangeAnim
+trigger1 = Time > 26 && NumHelper(1750) > 0
+value = 1405
+elem = 9
+
+[State 1700, Lower The Hands]
+type = ChangeState
+trigger1 = Time > 30 && NumHelper(1750) = 0
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1
+
+[Statedef 1831]
+type = A
+movetype = I
+physics = N
+ctrl = 0
+anim = 9999
+sprpriority = 3
+
+[State 1831, Appear]
+type = ChangeAnim
+trigger1 = Time = 0
+value = 1431
+
+[State 1831, In The Hands]
+type = BindToRoot
+trigger1 = 1
+pos = -12*Helper(999999),Fvar(16),-23*Helper(999999),Fvar(16)
+
+[State 1831, Size]
+type = AngleDraw
+trigger1 = 1
+scale = (.1 + Min(Time, 12) * .008 + .16 * (Root,StateNo = 1800) * Root,fvar(28))*Helper(999999),Fvar(16), (.1 + Min(Time, 12) * .008 + .16 * (Root,StateNo = 1800) * Root,fvar(28))*Helper(999999),Fvar(16)
+
+[State 1831, It Turns Red At Full Charge]
+type = ChangeAnim
+trigger1 = Root,StateNo = 1800 && Root,fvar(28) >= 1 && Anim != 1430
+value = 1430
+
+[State 1831, Glow]
+type = Trans
+trigger1 = 1
+trans = addalpha
+alpha = 256 * (Root,Anim != 9999), 256
+
+[State 1831, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 1831, Spent]
+type = DestroySelf
+trigger1 = Root,StateNo != 1800 && Root,StateNo != 1700
+trigger2 = NumHelper(1750) > 0 || Root,NumHelper(1750) > 0
+
+[Statedef -1]
+
+[State -1, Instant Kamehameha]
+type = ChangeState
+value = 1700
+triggerall = command = "instant_kamehameha" && command != "super_kamehameha"
+triggerall = Power >= 1000 && NumHelper(1750) = 0
+trigger1 = Ctrl
+trigger2 = Time < 5 && (StateNo = 200 || StateNo = 300 || StateNo = 600 || StateNo = 610)

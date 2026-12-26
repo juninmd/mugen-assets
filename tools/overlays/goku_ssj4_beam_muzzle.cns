@@ -145,4 +145,4 @@ add = -150,-150,-150
 [State 1480, End]
 type = DestroySelf
 trigger1 = Time >= var(21) + 20
-trigger2 = Root,NumHelper(1450) + Root,NumHelper(1750) + Root,NumHelper(1850) = 0
+trigger2 = Root,NumHelper(1750) + Root,NumHelper(1850) = 0
