@@ -64,6 +64,12 @@ lowKick = [220, 330, 386, 371]
 airLowKick = [220, 275, 365, 387]
 
 
+# Drawings that stand behind their own axis, in pixels to the front.
+[shift]
+04_special = 62
+05_projectile = 31
+cjab1 = 28
+
 # Loose hair and cloth: root x, y, tip x, y, width, and how far the tip goes.
 [strands]
 07_idle1 = [[180, 30, 125, 155, 26, 6, 1], [175, 215, 132, 345, 34, 5, 0], [250, 230, 274, 335, 20, 3, 0], [243, 165, 245, 250, 10, 3, 0]]
