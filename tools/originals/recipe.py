@@ -46,10 +46,11 @@ def load(name, doc, have):
         r["speedLines"] = []
         r.setdefault("windup", [])
         return r
+    drawn = set(own.get("pose", {}))
     windup = set(own.get("windup", [])) | openings(doc, have)
     r["windup"] = sorted((windup & have) - set(r["limb"]) - set(own.get("still", [])))
-    r["breathe"] = {k: v for k, v in base["breathe"].items() if v[0] in have and k not in have} | own.get("breathe", {})
-    born = have | set(r["breathe"]) | {n + "_pre" for n in r["windup"]}
+    r["breathe"] = {k: v for k, v in base["breathe"].items() if v[0] in have and k not in have | drawn} | own.get("breathe", {})
+    born = have | drawn | set(r["breathe"]) | {n + "_pre" for n in r["windup"]}
     r["swap"] = {k: v for k, v in base["swap"].items() if k not in born and v in born} | own.get("swap", {})
     shared = {}
     for k, frames in base["anims"].items():

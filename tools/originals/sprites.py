@@ -8,6 +8,7 @@ from scipy import ndimage as nd
 
 import boxes
 import colour
+import derive
 import layers
 import motion
 
@@ -30,6 +31,7 @@ class Sheet:
         self.folder, self.r = Path(folder), recipe
         self.meta = json.loads((self.folder / "meta.json").read_text())
         self.art, self.at, self.limbs, self.fx, self.worn, self.solid, self.log = {}, {}, {}, {}, {}, {}, []
+        self.props = {}
         for p in sorted(self.folder.glob("*.png")):
             if not p.stem.startswith("portrait"):
                 self.art[p.stem] = read(p)
@@ -229,6 +231,8 @@ class Sheet:
         frames = {}
         for n in sorted(used):
             a, at = (self.art[n], self.at[n]) if n in self.art else (self.fx[n[3:]], self.worn.get(n[3:], self.at[n[3:]]))
+            if self.r.get("unify") and n not in self.props and n in self.art:
+                at = {**at, "awakeningHair": derive.hair_box(a)}
             Image.fromarray(a).save(out / f"{n}.png", optimize=True)
-            frames[n] = {k: v if isinstance(v, list) else round(float(v), 2) for k, v in at.items()}
+            frames[n] = {k: v if isinstance(v, list) else round(float(v), 2) for k, v in at.items() if v is not None}
         return frames

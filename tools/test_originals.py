@@ -9,8 +9,10 @@ ROOT = Path(__file__).resolve().parents[1]
 RECIPES = ROOT / "tools" / "originals" / "recipes"
 NAMES = sorted(p.stem for p in RECIPES.glob("*.toml") if p.stem != "base")
 sys.path.insert(0, str(ROOT / "tools" / "originals"))
+import extend  # noqa: E402
 from stamp import fingerprint  # noqa: E402
 
+KIT = json.loads((ROOT / "tools" / "originals" / "moves" / "Oboro.json").read_text(encoding="utf-8"))
 SKILL_SOUND = re.compile(r"snd_210_|voice\.")
 
 
@@ -49,6 +51,25 @@ class OriginalsTest(unittest.TestCase):
                 files = {Path(n).stem for n in z.namelist() if n.endswith(".png")}
                 doc = json.loads(z.read(next(n for n in z.namelist() if n.count("/") == 1 and n.endswith(".json"))))
                 self.assertEqual(set(poses(doc)) - files, set())
+
+    def test_a_kit_changes_a_move_and_keeps_the_rest_of_it(self):
+        mine = [{"id": "jab", "input": "x", "teleport": 2}]
+        extend.moves(mine, [{"id": "jab", "teleport": None, "cancels": ["strong"]}, {"id": "lunge", "input": "F+y"}])
+        self.assertEqual(mine, [{"id": "jab", "input": "x", "cancels": ["strong"]}, {"id": "lunge", "input": "F+y"}])
+
+    def test_a_lifted_kit_frame_lifts_its_boxes(self):
+        lifted = next(a for a, f in KIT["anims"].items() if isinstance(f, list) and any(isinstance(x, str) and "@" in x for x in f))
+        frame = {"pose": "a", "offset": [0, -10.0], "hurt": [[0, -20, 5, 0]], "hit": {"box": [0, -20, 9, -5]}}
+        doc = {"anims": {a: {"frames": []} for a in KIT["anims"]}}
+        doc["anims"][lifted]["frames"] = [frame]
+        extend.lift(doc, "Oboro")
+        self.assertEqual((frame["hurt"], frame["hit"]["box"]), ([[0, -30.0, 5, -10.0]], [0, -30.0, 9, -15.0]))
+
+    def test_every_command_of_a_kit_is_its_own(self):
+        with pack("Oboro") as z:
+            doc = json.loads(z.read("Oboro_UMF/oboro.json"))
+        asked = [(m["input"], m.get("when"), str(m.get("rekka", {}).get("after"))) for m in doc["moves"]]
+        self.assertEqual(len(asked), len(set(asked)))
 
     def test_no_synthetic_voice_or_skill_sound_comes_back(self):
         for name in NAMES:
