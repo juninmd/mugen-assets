@@ -1,28 +1,18 @@
 motive = ["Baba gave him twenty-four hours among the living. He looked at the list of fighters and decided lunch could wait.", "A Vovó Uranai lhe deu vinte e quatro horas entre os vivos. Ele olhou a lista de lutadores e decidiu que o almoço podia esperar.", "Uranai Baba le dio veinticuatro horas entre los vivos. Miró la lista de luchadores y decidió que el almuerzo podía esperar."]
 
-[[forms]]
-name = "Ascended Saiyan"
-element = "lightning"
-emblem = "ki_blaze"
-color = "#ffe04a"
-accent = "#8ad8ff"
-line = ["Hear the crackle? I practiced it where nobody gets tired.", "Ouviu o estalo? Treinei onde ninguém se cansa.", "¿Oyes las chispas? Practiqué donde nadie se cansa."]
-move = { do = "rise", name = "Halo Breaker", pose = 210, speed = 9.5 }
-
-[[forms]]
-name = "Super Saiyan God"
-element = "fire"
-emblem = "dragon"
-color = "#ff4a5a"
-accent = "#ffc0a0"
-line = ["Five good hearts lent me theirs. I'll return them in one piece.", "Cinco corações bons me emprestaram os seus. Vou devolver inteiros.", "Cinco corazones buenos me prestaron el suyo. Los devolveré enteros."]
-move = { do = "pillar", name = "Ritual of Six Lights", pose = 1000, n = 6, element = "fire", color = "#ff4a5a" }
+forms = []
 
 [extra]
 do = "throw"
 name = "Afterlife Judo"
 pose = 300
 toss = 310
+
+[[more]]
+do = "rise"
+name = "Halo Breaker"
+pose = 210
+speed = 9.5
 
 [lines]
 intro = [["Don't mind the halo. It comes off at midnight.", "Não repara na auréola. Ela vence à meia-noite.", "No te fijes en la aureola. Vence a medianoche."], ["Seven years sparring with the dead. They never complain!", "Sete anos treinando com os mortos. Eles nunca reclamam!", "Siete años entrenando con muertos. ¡Nunca se quejan!"]]

@@ -16,6 +16,7 @@ from build import EMAIL, pack, without_addresses  # noqa: E402
 from bundle import LEXICON, paced, read_toml  # noqa: E402
 from inputs import assign, chord, parse, steals  # noqa: E402
 from kit import BANK, slug  # noqa: E402
+from ladder import climbs  # noqa: E402
 from moves import Moves  # noqa: E402
 from poses import Poses  # noqa: E402
 from remake import CORE, EX_COST, NOTE, Pictures, fighter  # noqa: E402
@@ -67,7 +68,7 @@ class SpecsTest(unittest.TestCase):
             self.assertIn("do not put it in the public game", note, name)
 
     def test_every_spec_has_a_complete_story(self):
-        self.assertEqual([p for name, spec in EVERY.items() for p in (problems(name, spec, load(name)) if load(name) else [f"{name} has no story"])], [])
+        self.assertEqual([p for name, spec in EVERY.items() for p in (problems(name, spec, load(name), climbs(name)) if load(name) else [f"{name} has no story"])], [])
 
     def test_a_fighter_with_a_hand_made_layer_tells_a_story_too(self):
         for path in glob.glob(os.path.join(HAND, "*.toml")):

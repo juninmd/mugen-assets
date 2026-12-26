@@ -26,6 +26,48 @@
         "defense": 1.25,
         "id": "ssj5",
         "name": "Super Saiyajin 5"
+      },
+      {
+        "attack": 1.9,
+        "awakening": {
+          "accent": "#ffc0a0",
+          "color": "#ff4a5a",
+          "element": "fire",
+          "emblem": "eclipse"
+        },
+        "character": "goku_god_umf",
+        "cost": 400,
+        "defense": 1.25,
+        "id": "goku_god_umf",
+        "name": "Super Saiyan God"
+      },
+      {
+        "attack": 2.4,
+        "awakening": {
+          "accent": "#e0f8ff",
+          "color": "#3ac8ff",
+          "element": "water",
+          "emblem": "dragon"
+        },
+        "character": "goku_blue_umf",
+        "cost": 300,
+        "defense": 1.3,
+        "id": "goku_blue_umf",
+        "name": "Super Saiyan Blue"
+      },
+      {
+        "attack": 2.6,
+        "awakening": {
+          "accent": "#8ab8ff",
+          "color": "#e0ecff",
+          "element": "light",
+          "emblem": "moon"
+        },
+        "character": "goku_ui_umf",
+        "cost": 300,
+        "defense": 1.35,
+        "id": "goku_ui_umf",
+        "name": "Ultra Instinct"
       }
     ]
   },
@@ -15508,6 +15550,21 @@
         "en": "Red was the warning. This is what comes after it.",
         "es": "El rojo era el aviso. Esto es lo que viene después.",
         "pt": "O vermelho era o aviso. Isto é o que vem depois."
+      },
+      {
+        "en": "Five good hearts lent me theirs. I'll return them in one piece.",
+        "es": "Cinco corazones buenos me prestaron el suyo. Los devolveré enteros.",
+        "pt": "Cinco corações bons me emprestaram os seus. Vou devolver inteiros."
+      },
+      {
+        "en": "Anger outside, still water inside. Whis was right.",
+        "es": "Ira por fuera, agua quieta por dentro. Whis tenía razón.",
+        "pt": "Raiva por fora, água parada por dentro. O Whis tinha razão."
+      },
+      {
+        "en": "My head went quiet. Even my stomach did.",
+        "es": "Mi cabeza quedó en silencio. Hasta mi estómago.",
+        "pt": "Minha cabeça ficou quieta. Até minha barriga ficou."
       }
     ],
     "win": [

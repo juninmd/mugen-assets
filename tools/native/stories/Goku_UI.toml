@@ -1,0 +1,30 @@
+motive = ["The rift hums at the same pitch as the arena where his universe almost ended. His feet were moving before he heard it.", "A fenda zumbe no mesmo tom da arena onde seu universo quase acabou. Os pés dele andaram antes de ele ouvir.", "La grieta zumba en el mismo tono que la arena donde casi acabó su universo. Sus pies se movieron antes de oírla."]
+
+[[forms]]
+name = "True Ultra Instinct"
+element = "dark"
+emblem = "moon"
+color = "#8a9cff"
+accent = "#ffffff"
+line = ["I don't have to empty my heart. It can come along.", "Não preciso esvaziar o coração. Ele pode vir junto.", "No tengo que vaciar el corazón. Puede venir conmigo."]
+move = { do = "nova", name = "Heartbeat Made Whole", pose = 1000, seen = true, element = "dark", color = "#8a9cff" }
+
+[extra]
+do = "shot"
+name = "Ki Left in the Footprint"
+pose = 1000
+n = 3
+size = 12
+seen = true
+
+[[more]]
+do = "pillar"
+name = "Moonlit Column"
+pose = 1400
+n = 2
+
+[lines]
+intro = [["You already threw the first punch. I'm standing behind it.", "Você já deu o primeiro soco. Eu estou atrás dele.", "Ya lanzaste el primer golpe. Estoy detrás de él."], ["Please, don't speak. The next second is very loud.", "Por favor, não fale. O próximo segundo é bem barulhento.", "Por favor, no hables. El próximo segundo hace mucho ruido."]]
+taunt = [["That was good. My arm liked it.", "Essa foi boa. Meu braço gostou.", "Esa estuvo buena. A mi brazo le gustó."], ["You are aiming at where I was thinking of being.", "Você mira onde eu estava pensando em estar.", "Apuntas a donde yo pensaba estar."]]
+win = [["Oh! It's over? I was just starting to listen.", "Ué! Acabou? Eu estava começando a escutar.", "¡Oh! ¿Ya acabó? Empezaba a escuchar."], ["Everybody I love is still here. That's enough for today.", "Todo mundo que eu amo ainda está aqui. Por hoje, basta.", "Todos los que amo siguen aquí. Por hoy, basta."]]
+low = [["The silence is cracking. My heart wants to shout too!", "O silêncio está rachando. Meu coração também quer gritar!", "El silencio se agrieta. ¡Mi corazón también quiere gritar!"]]

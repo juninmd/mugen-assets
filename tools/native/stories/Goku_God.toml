@@ -1,0 +1,22 @@
+motive = ["Beerus slept through the first bell and owes him a rematch. The rift is the only ring that might survive one.", "Bills dormiu no primeiro gongo e lhe deve uma revanche. A fenda é o único ringue que talvez aguente uma.", "Bills se durmió en la primera campana y le debe la revancha. La grieta es el único ring que quizá la aguante."]
+forms = []
+
+[extra]
+do = "counter"
+name = "Borrowed Mercy"
+stance = 0
+pose = 310
+seen = true
+
+[[more]]
+do = "throw"
+name = "Six Hands Toss"
+pose = 200
+toss = 310
+seen = true
+
+[lines]
+intro = [["It's warm, isn't it? That's five people cheering at once.", "Quentinho, né? São cinco pessoas torcendo ao mesmo tempo.", "¿Calentito, no? Son cinco personas animando a la vez."], ["You can't feel my ki anymore? Good. Now use your eyes!", "Não sente mais o meu ki? Ótimo. Agora use os olhos!", "¿Ya no sientes mi ki? Bien. ¡Ahora usa los ojos!"]]
+taunt = [["A god of destruction hit me harder, and he was eating pudding.", "Um deus da destruição me bateu mais forte, e comendo pudim.", "Un dios de la destrucción me pegó más fuerte, y comía budín."], ["The flames don't burn. They just want to see who's fighting.", "As chamas não queimam. Só querem ver quem está lutando.", "Las llamas no queman. Solo quieren ver quién pelea."]]
+win = [["I'd give the light back now, but I'm still using it.", "Eu devolveria a luz agora, mas ainda estou usando.", "Devolvería la luz ahora, pero aún la estoy usando."], ["You fought a god and you're still talking! That's amazing!", "Você lutou com um deus e ainda está falando! Que incrível!", "¡Peleaste con un dios y sigues hablando! ¡Increíble!"]]
+low = [["It's fading... No, wait. The warmth stayed inside!", "Está sumindo... Não, espera. O calor ficou aqui dentro!", "Se apaga... No, espera. ¡El calor se quedó dentro!"]]

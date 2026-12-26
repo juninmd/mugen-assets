@@ -16,6 +16,7 @@ from bundle import LEXICON, awakened_forms, cancels, commands, constants, paced,
 from effects import Effects  # noqa: E402
 from inputs import assign  # noqa: E402
 from kit import BANK  # noqa: E402
+from ladder import links  # noqa: E402
 from moves import Moves  # noqa: E402
 from pictures import squeeze  # noqa: E402
 from poses import Poses  # noqa: E402
@@ -109,7 +110,7 @@ def added(spec, folder, mugen):
     return layered, own, [cancels([*built, *unlocked], since), "[Statedef -2]\n\n" + "\n".join([*kit.script, *script])]
 
 
-def layer(spec, folder, base, rivalries):
+def layer(spec, folder, base, rivalries, name=None):
     first = {key: spec["lines"][at][0][0] for key, at in (("intro", "intro"), ("taunt", "taunt"), ("winQuote", "win"))}
     more, own, cns = added(spec, folder, base["mugen"])
     if "script" in spec:
@@ -118,8 +119,8 @@ def layer(spec, folder, base, rivalries):
             "author": f"{spec['credit']} (M.U.G.E.N); UMF conversion", "profile": {**profile(spec), "motive": three(spec["motive"])},
             "element": spec["element"], "awakening": look(spec), "passives": LEXICON["passive"][spec["passive"]],
             "mugenScale": spec["scale"], "mugenConstants": paced(constants(base["mugen"]["cns"]["text"]), spec["scale"]), **more,
-            "speech": speech({"forms": [], **spec}), "rivals": rivalries,
-            **({"form": spec["form"], "abilities": {"forms": forms(spec, own)}} if "forms" in spec else {}),
+            "speech": speech({"forms": [], **spec}, name), "rivals": rivalries,
+            **({"form": spec["form"], "abilities": {"forms": [*forms(spec, own), *links(name, LEXICON["aura"])]}} if "forms" in spec else {}),
             **({"scripts": {"cns": cns}} if cns else {})}
 
 
@@ -146,7 +147,7 @@ def make(name, out):
             base = json.load(fh)
         extra = os.path.join(tmp, "extra.json")
         with open(extra, "w", encoding="utf-8") as fh:
-            json.dump(layer(spec, plain, base, rivals(name, bonds())), fh, ensure_ascii=False)
+            json.dump(layer(spec, plain, base, rivals(name, bonds()), name), fh, ensure_ascii=False)
         build.convert(name, out, spec["name"], extra)
     path = os.path.join(out, f"{name.lower()}_umf.json")
     with open(path, "rb") as fh:

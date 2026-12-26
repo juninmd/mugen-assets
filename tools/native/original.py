@@ -9,6 +9,7 @@ import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CACHE = os.path.join(tempfile.gettempdir(), "mugen-assets-originals")
+BANKS = "75ec742"
 SHARED = {"Carnage": ("Venom", "carnage.def")}
 # PR 76 went into main as one squashed commit, so its two sources live only in the commits of that PR (refs/pull/76/head).
 SQUASHED = dict.fromkeys(("Vegeta_HD", "Vegeta_HD3"), "b6780be90806b43542b1b5f5d90d80d78a650504")
@@ -32,6 +33,17 @@ def from_history(name):
     if not removed or blob.returncode:
         raise FileNotFoundError(f"{name}: no original in chars/ nor in the history; in a shallow clone run: git fetch --unshallow")
     return blob.stdout
+
+
+def bank(name, cache=CACHE):
+    """Zip of an original fighter as it was when its sounds still dressed the converted ones (group 210)."""
+    copy = os.path.join(cache, f"{BANKS}-{name}.zip")
+    if not os.path.exists(copy):
+        blob = git("cat-file", "blob", f"{BANKS}:umf/{name}.zip")
+        if blob.returncode:
+            raise FileNotFoundError(f"{name}: not in {BANKS}; in a shallow clone run: git fetch --unshallow")
+        keep(copy, save(blob.stdout))
+    return copy
 
 
 def keep(target, write):

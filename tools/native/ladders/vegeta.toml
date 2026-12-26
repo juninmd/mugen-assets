@@ -1,0 +1,36 @@
+# The transformations of Vegeta in order. Each fighter turns into every one that comes after it.
+# cost is the meter to climb that step alone: the wheel adds up the steps it skips, and a full bar holds 3000.
+# attack and defense replace those of the form before (they do not add up), on top of the strength of the fighter itself.
+
+[[step]]
+fighter = "Vegeta_HD"
+
+[[step]]
+fighter = "Vegeta_Majin"
+name = "Majin Vegeta"
+cost = 400
+attack = 1.2
+defense = 1.1
+element = "dark"
+emblem = "crown"
+color = "#c83aff"
+accent = "#ffd24a"
+line = ["One little mark, and I stop pretending to be polite.", "Uma marquinha, e eu paro de fingir educação.", "Una marquita, y dejo de fingir modales."]
+
+# The form of the author inside the 3.0 pack: his scripts read `form` in the Form trigger.
+[[step]]
+fighter = "Vegeta_HD3"
+form = 1
+name = "Super Saiyan 4"
+cost = 600
+attack = 1.7
+defense = 1.35
+element = "fire"
+emblem = "ape"
+color = "#ff4a3a"
+accent = "#ffd24a"
+line = ["No mark, no master. Only the beast and me.", "Sem marca, sem dono. Só a fera e eu.", "Sin marca, sin dueño. Solo la bestia y yo."]
+
+# His two forms of his own cost the rest of the bar.
+[cost.Vegeta_Majin]
+Vegeta_HD3 = 1000
