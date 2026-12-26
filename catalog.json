@@ -1818,8 +1818,8 @@
   "author": "Ultimate MUGEN",
   "title": "Mikazuki Oboro",
   "parity": null,
-  "bytes": 8109403,
-  "sha256": "15f9f96bc99a86ee55afd6ad7682fa7d80694e8313feb299dea368a961334b33",
+  "bytes": 7395242,
+  "sha256": "45c1e1202cda14baa8cd80794c87b30d42f0735a088ffdb9ef490259373099f1",
   "zip": "umf/Oboro_UMF.zip",
   "preview": "previews/umf/Oboro_UMF.png"
  },

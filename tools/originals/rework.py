@@ -11,7 +11,10 @@ import tempfile
 import zipfile
 from pathlib import Path
 
+import derive
 import recipe as recipes
+import unify
+from extend import extend, lift
 from kit import Kit
 from stamp import fingerprint
 from sprites import Sheet
@@ -42,15 +45,22 @@ def prepare(name, source):
     swap_forms(doc, name)
     recipe = recipes.load(name, doc, {p.stem for p in (root / "sprites").glob("*.png")})
     sheet = Sheet(root / "sprites", recipe, scales)
+    same = unify.twins(sheet.art)
+    unify.share(recipe, same)
+    derive.props(sheet, recipe, raw=True)
     sheet.clone()
     sheet.split()
     sheet.cut()
     sheet.drift()
     sheet.graft()
     sheet.prune()
+    unify.clean(sheet, recipe)
     sheet.tidy()
+    unify.apply(sheet, recipe)
     sheet.tint()
+    derive.poses(sheet, recipe)
     sheet.ground()
+    derive.props(sheet, recipe, raw=False)
     kit = Kit(doc, sheet, recipe)
     kit.rename()
     sheet.breed()
@@ -58,6 +68,7 @@ def prepare(name, source):
     kit.renumber()
     kit.low_kicks()
     kit.patch()
+    extend(doc, name)
     return root, data, kit
 
 
@@ -65,6 +76,7 @@ def finish(kit, name):
     tunes = HERE / "tunes" / f"{name}.json"
     kit.tune(json.loads(tunes.read_text()) if tunes.exists() else {})
     kit.collide()
+    lift(kit.d, name)
     kit.paint()
     kit.silence()
     kit.settle()
