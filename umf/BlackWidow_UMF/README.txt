@@ -7,10 +7,13 @@ non-commercial use.
 Exact migration: the original CNS, ST, CMD and AIR travel unchanged inside the UMF json (`mugen` block) and every SFF
 sprite, palette and sound is in sprites/. The engine loads it through the same code as the M.U.G.E.N pack, so every move
 plays tick for tick like the original: parity.md shows 9/9 data sections and 43/43 moves IDENTICAL.
+Only Eat Lead is retuned on purpose, by the layer below; parity.md compares the conversion before that layer.
 
 UMF additions (tools/black_widow_extra.json), MCU-inspired, using only the pack's own sprites and sounds:
 - Widow's Bite: Overload (F, D, DF, x+y, 1 bar): a fan of five electric bolts (native UMF move on action 1030).
 - Widow's Line (B, F, c): grapple line, zips behind the opponent into a shocking roundhouse (native UMF move on action 250).
+- Eat Lead (D, DF, F, x+y, 1 bar), retuned: the bullets pin the opponent on their feet instead of launching them, each one hits
+  twice as hard, and she ends the burst with a grenade that knocks them away (states 3000, 3002-3004).
 - S.H.I.E.L.D. Backup (D, DB, B, a+b, 1 bar): the Hyper4 the authors left commented out in the .cmd, unlocked.
 - Live Wire (F, D, DF, a): rising electric strike, invulnerable on the way up, two hits, anti-air (states 90200-90206).
 - Baton Storm (F, D, DF, b): three advancing baton strikes (states 90210-90212).
