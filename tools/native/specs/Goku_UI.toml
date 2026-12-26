@@ -1,0 +1,62 @@
+name = "Goku Ultra Instinct"
+from = "Goku_Base"
+credit = "Mikel8888"
+series = "Dragon Ball Super"
+nation = "saiyan"
+team = "z_fighters"
+style = "ki"
+align = "hero"
+tags = ["technique", "ki", "combo"]
+title = ["The Body That Thinks for Itself", "O Corpo Que Pensa Sozinho", "El Cuerpo Que Piensa Solo"]
+bio = [
+  "With his universe about to vanish, his mind let go and his body kept fighting. Even the gods of destruction stood up to watch.",
+  "Com seu universo prestes a sumir, a mente soltou as rédeas e o corpo seguiu lutando. Até os deuses da destruição se levantaram.",
+  "Con su universo a punto de desaparecer, la mente se soltó y el cuerpo siguió peleando. Hasta los dioses de la destrucción se pusieron de pie.",
+]
+quotes = ["...", "I didn't dodge that. My body did.", "This silence belongs to all of us."]
+element = "light"
+weak = "dark"
+color = "#dce6ff"
+accent = "#8ab8ff"
+emblem = "moon"
+form = "True Ultra Instinct"
+passive = "focus"
+height = 85
+scale = 1.85
+attack = 2
+script = """
+[State -2, Silver Colors]
+type = RemapPal
+trigger1 = !IsHelper && Form != 1
+source = 1,1
+dest = 1,1
+
+[State -2, True Colors]
+type = RemapPal
+trigger1 = !IsHelper && Form = 1
+source = 1,1
+dest = 1,7
+"""
+specials = [
+  { do = "counter", name = "Body Moves First", stance = 0, pose = 310 },
+  { do = "blink", name = "Already Elsewhere", pose = 210 },
+  { do = "rise", name = "Silver Updraft", pose = 300, speed = 9.5 },
+]
+super = { do = "beam", name = "Silent Kamehameha", pose = 1400, size = 18 }
+ultimate = { do = "rush", name = "A Thousand Quiet Blows", pose = [200, 300, 210, 310, 200, 300, 210, 310], speed = 7 }
+
+[paint]
+hair = ["#2e3654", "#8792ba", "#c4cee6", "#ffffff"]
+tint = [
+  { groups = [550, 560, 570, 575, 1260, 1681, 3030, 3040, 3050, 7052, 9007, 9008], ramp = ["#000000", "#141a3c", "#4a58a8", "#a8b4f0", "#e4ecff", "#ffffff"] },
+]
+photo = [
+  { sprite = [9000, 1], kind = "ink", ramp = ["#20263c", "#c0cae4", "#e6ecfa", "#ffffff"], box = [0, 0, 120, 75] },
+  { sprite = [9000, 2], kind = "ink", ramp = ["#20263c", "#c0cae4", "#e6ecfa", "#ffffff"], box = [0, 0, 300, 190] },
+  { sprite = [9000, 0], kind = "ink", ramp = ["#20263c", "#c0cae4", "#e6ecfa", "#ffffff"], box = [0, 0, 25, 12] },
+  { sprite = [9000, 3], kind = "flame", ramp = ["#000000", "#141a3c", "#4a58a8", "#a8b4f0", "#e4ecff", "#ffffff"], keep = [[195, 120, 545, 200], [60, 180, 600, 200]] },
+  { sprite = [9000, 3], kind = "ink", ramp = ["#20263c", "#c0cae4", "#e6ecfa", "#ffffff"], box = [205, 0, 395, 62] },
+]
+look = [
+  { act = 7, hair = ["#06070e", "#1a1e30", "#2c3350", "#b8c4e4"] },
+]

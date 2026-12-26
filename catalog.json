@@ -1214,10 +1214,42 @@
    "data": "9/9",
    "moves": "17/17"
   },
-  "bytes": 9856472,
-  "sha256": "1b63322216265c3128e84d70a48a75b5320aa4875f12e69d9c4e65e3dba6ff26",
+  "bytes": 9856040,
+  "sha256": "22610080245597e3619ba32dfdcf9f801059bad2419c9f2a734781e90e741afd",
   "zip": "umf/Goku_Base_UMF.zip",
   "preview": "previews/umf/Goku_Base_UMF.png"
+ },
+ {
+  "kind": "umf",
+  "name": "Goku_Blue_UMF",
+  "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+  "author": "Mikel8888 (M.U.G.E.N); UMF conversion",
+  "title": "Goku Super Saiyan Blue",
+  "parity": {
+   "result": "IDENTICAL",
+   "data": "9/9",
+   "moves": "17/17"
+  },
+  "bytes": 9771694,
+  "sha256": "32e86d7f3308f8f93c690061dc22fd773a78a9ad49da82646150e0c2a021e0d0",
+  "zip": "umf/Goku_Blue_UMF.zip",
+  "preview": "previews/umf/Goku_Blue_UMF.png"
+ },
+ {
+  "kind": "umf",
+  "name": "Goku_God_UMF",
+  "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+  "author": "Mikel8888 (M.U.G.E.N); UMF conversion",
+  "title": "Goku Super Saiyan God",
+  "parity": {
+   "result": "IDENTICAL",
+   "data": "9/9",
+   "moves": "17/17"
+  },
+  "bytes": 9174306,
+  "sha256": "17a9d7eac4dfa798d5b2aa6e7df9a9ad1d632e02046eb0ddf00e3e2f180aa6c8",
+  "zip": "umf/Goku_God_UMF.zip",
+  "preview": "previews/umf/Goku_God_UMF.png"
  },
  {
   "kind": "umf",
@@ -1230,8 +1262,8 @@
    "data": "9/9",
    "moves": "17/17"
   },
-  "bytes": 10134245,
-  "sha256": "e55d4347c5bfe53d77cccff4719b28c2c4281278a6da4ecb16f1d4dcc4447a0b",
+  "bytes": 10133369,
+  "sha256": "3f21b512a398476c2a441d3978e79042fac165f4114cc64729a72f1e6d74f41a",
   "zip": "umf/Goku_SS2_UMF.zip",
   "preview": "previews/umf/Goku_SS2_UMF.png"
  },
@@ -1246,8 +1278,8 @@
    "data": "9/9",
    "moves": "17/17"
   },
-  "bytes": 10519121,
-  "sha256": "483ab65d8b1ee5c601265b655b832816ed392e777dac8a26f05e6a49aafc4482",
+  "bytes": 10518996,
+  "sha256": "77f359d5ed7ea5128e0e0404ed57a090e52f1667eb11054b996eef0b1b2bea52",
   "zip": "umf/Goku_SS3_UMF.zip",
   "preview": "previews/umf/Goku_SS3_UMF.png"
  },
@@ -1262,8 +1294,8 @@
    "data": "9/9",
    "moves": "17/17"
   },
-  "bytes": 10498395,
-  "sha256": "a994d938c7a87da8562bf619d7e60ffbad3f969ee2d14f027bc4e87f4d1dac29",
+  "bytes": 10498219,
+  "sha256": "6ba10938295e2479bd0323ad3277473d9abebb7bea1b653c433420778073a5fa",
   "zip": "umf/Goku_SS_UMF.zip",
   "preview": "previews/umf/Goku_SS_UMF.png"
  },
@@ -1278,8 +1310,8 @@
    "data": "9/9",
    "moves": "20/20"
   },
-  "bytes": 12423909,
-  "sha256": "b164d99a7e5082e9dbb170f1ee81ff6827d688f803b17b6e3d1940bf8f21ea28",
+  "bytes": 12424352,
+  "sha256": "b8d948b7bcdde4c8dace84550bbf08138b1b9354ac94f10d496da91016e3c4ec",
   "zip": "umf/Goku_SSJ4_UMF.zip",
   "preview": "previews/umf/Goku_SSJ4_UMF.png"
  },
@@ -1298,6 +1330,22 @@
   "sha256": "288dafc4fd470b1033eb489d2304606ecc4739592453a8f0b1d765bc434de326",
   "zip": "umf/Goku_SSJ4_Vision_UMF.zip",
   "preview": "previews/umf/Goku_SSJ4_Vision_UMF.png"
+ },
+ {
+  "kind": "umf",
+  "name": "Goku_UI_UMF",
+  "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+  "author": "Mikel8888 (M.U.G.E.N); UMF conversion",
+  "title": "Goku Ultra Instinct",
+  "parity": {
+   "result": "IDENTICAL",
+   "data": "9/9",
+   "moves": "17/17"
+  },
+  "bytes": 9166071,
+  "sha256": "208ab6d2efeecd0e3e55926d05e4d22c1aa1061a0dfda4f0d7b8f21f4e5d5c2e",
+  "zip": "umf/Goku_UI_UMF.zip",
+  "preview": "previews/umf/Goku_UI_UMF.png"
  },
  {
   "kind": "umf",

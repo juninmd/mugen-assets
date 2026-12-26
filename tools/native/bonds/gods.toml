@@ -1,0 +1,26 @@
+[[bond]]
+a = "Goku_God"
+b = "Goku_Blue"
+kind = "teammate"
+a_opens = ["You're what happens if I do this and get angry on top?", "Você é o que acontece se eu fizer isto e ficar bravo por cima?", "¿Tú eres lo que pasa si hago esto y encima me enojo?"]
+b_answers = ["Not angry. Focused! ...Okay, a little angry.", "Bravo, não. Concentrado! ...Tá, um pouquinho bravo.", "Enojado no. ¡Concentrado! ...Bueno, un poquito enojado."]
+b_opens = ["I miss being red. The ceiling was lower, but it was cozy.", "Sinto falta de ser vermelho. O teto era baixo, mas aconchegante.", "Extraño ser rojo. El techo era bajo, pero acogedor."]
+a_answers = ["Come visit! There are five other people in here.", "Vem visitar! Tem mais cinco pessoas aqui dentro.", "¡Ven de visita! Hay otras cinco personas aquí dentro."]
+
+[[bond]]
+a = "Goku_Blue"
+b = "Goku_UI"
+kind = "teammate"
+a_opens = ["How do I get there? Give me a hint, I'm asking nicely!", "Como eu chego aí? Dá uma dica, estou pedindo com jeitinho!", "¿Cómo llego ahí? ¡Dame una pista, te lo pido bien!"]
+b_answers = ["You stop asking.", "É só parar de perguntar.", "Deja de preguntar."]
+b_opens = ["Your shoulders are still thinking.", "Seus ombros ainda estão pensando.", "Tus hombros siguen pensando."]
+a_answers = ["They're thinking about lunch! Are yours not?!", "Estão pensando no almoço! Os seus não?!", "¡Piensan en el almuerzo! ¡¿Los tuyos no?!"]
+
+[[bond]]
+a = "Goku_God"
+b = "Goku_UI"
+kind = "teammate"
+a_opens = ["We've got the same hair again! I thought we'd lost it.", "Nosso cabelo voltou ao formato de sempre! Achei que tinha sumido.", "¡Volvió nuestro peinado de siempre! Creí que se había perdido."]
+b_answers = ["It got tired of standing up.", "Ele cansou de ficar em pé.", "Se cansó de estar de pie."]
+b_opens = ["Your warmth is still in here. I never put it down.", "Seu calor ainda está aqui. Eu nunca o deixei para trás.", "Tu calor sigue aquí. Nunca lo solté."]
+a_answers = ["Aw! Then I can stop worrying and hit you for real!", "Que bom! Então posso parar de me preocupar e bater de verdade!", "¡Qué bueno! ¡Entonces ya puedo pegarte de verdad!"]

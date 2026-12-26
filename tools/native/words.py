@@ -10,7 +10,8 @@ import zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.dirname(HERE)]
-from bundle import profile, speech  # noqa: E402
+from bundle import LEXICON, profile, speech  # noqa: E402
+from ladder import links  # noqa: E402
 from pack_umf import build as zip_folder  # noqa: E402
 from story import AURAS, COUNTS, EMBLEMS, LINE, MOTIVE, bonds, pack_id, read, rivals, three_problem  # noqa: E402
 
@@ -41,17 +42,17 @@ def problems(name):
 
 def forms(name, told, layer):
     """The transformations the pack has, in its order; one written with a name in the words file is new."""
-    have = {f["id"]: f for f in layer.get("abilities", {}).get("forms", [])}
+    have = {f["id"]: f for f in layer.get("abilities", {}).get("forms", []) if "character" not in f}
     if stray := [i for i in have if i not in [f["id"] for f in told["forms"]]]:
         raise ValueError(f"{name} has no line for the form {stray[0]}")
     return [{**FORM, "id": f["id"], "name": f["name"], "awakening": {k: f[k] for k in ("accent", "color", "element", "emblem")}} if "name" in f
-            else have[f["id"]] for f in told["forms"]]
+            else have[f["id"]] for f in told["forms"]] + links(name, LEXICON["aura"])
 
 
 def tell(name, layer, found):
     told = read(os.path.join(WORDS, f"{name}.toml"))
     first = {key: told["lines"][at][0][0] for key, at in (("intro", "intro"), ("taunt", "taunt"), ("winQuote", "win"))}
-    return {**layer, **first, "profile": {**profile(told), "motive": dict(zip(("en", "pt", "es"), told["motive"]))}, "speech": speech(told),
+    return {**layer, **first, "profile": {**profile(told), "motive": dict(zip(("en", "pt", "es"), told["motive"]))}, "speech": speech(told, name),
             "rivals": rivals(name, found), "abilities": {**layer.get("abilities", {}), "forms": forms(name, told, layer)}}
 
 

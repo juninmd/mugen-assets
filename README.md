@@ -77,6 +77,7 @@ Cada lutador convertido nasce de uma ficha curta em `tools/native/specs/<Nome>.t
 | `palette`, `portrait` | cor inicial e retrato tirado de um desenho do próprio personagem, quando o do pacote é de outro |
 | `bio`, `title`, `quotes`, `nation`, `team`, `style` | perfil; as palavras comuns vêm de `lexicon.toml` |
 | `element`, `fx`, `color`, `form`, `passive` | elemento, cor dos efeitos, transformação e habilidade passiva |
+| `from`, `[paint]` | lutador feito com os desenhos de outro da mesma ficha: `repaint.py` troca a cor do cabelo, dos olhos, das auras e do retrato sem mover nenhum pixel |
 | `specials`, `super`, `ultimate` | golpes novos: `do` escolhe o modelo em `moves.py` e `pose` diz qual ação original do personagem é usada; `damage` compensa o autor que já corta o dano de combos longos |
 
 O `build.py` precisa do binário `mugen2umf` do ultimate-mugen (`cargo build --release -p mugen2umf`, caminho em `MUGEN2UMF`), do `ffmpeg` e do `oxipng` (`cargo install oxipng`), que grava os mesmos desenhos em menos bytes. Ele escolhe sozinho um comando livre para cada golpe novo, para nunca tomar o lugar de um golpe do autor.
@@ -87,6 +88,20 @@ A história do lutador fica em dois lugares, sempre em inglês, português e esp
 |---|---|
 | `tools/native/stories/<Nome>.toml` | por que ele entrou no torneio, as transformações (cada uma com um golpe só dela), o golpe extra e as falas de abertura, provocação, vitória, transformação e vida baixa |
 | `tools/native/bonds/<universo>.toml` | quem conhece quem: rival, inimigo, família, amigo, mestre, companheiro de time ou amor, com o diálogo dos dois lados |
+
+### Transformações entre lutadores
+
+`tools/native/ladders/<nome>.toml` põe os lutadores de um mesmo personagem em ordem, e cada um se transforma em todos os que vêm depois. Goku começa na forma base e chega ao Instinto Superior passando por Super Saiyajin 1, 2, 3 e 4, God e Blue. A forma ligada é o lutador de verdade: golpes, desenhos, scripts, sons e retrato são os dele, e na roda (`T`) cada opção mostra esse lutador.
+
+| Campo do degrau | O que define |
+|---|---|
+| `fighter` | nome da ficha do lutador |
+| `cost` | ki para subir só esse degrau; a roda soma os degraus pulados |
+| `attack`, `defense` | multiplicam a força do próprio lutador e não acumulam com a forma anterior |
+| `element`, `emblem`, `color`, `accent` | aura e cor da transformação |
+| `line` | fala em inglês, português e espanhol |
+
+`[cost.<Nome>]` muda o preço para quem tem formas próprias no caminho. A roda mostra no máximo oito opções, contando a forma atual. Quem não instalou um dos lutadores apenas não vê aquela opção. As ligações precisam do Ultimate MUGEN com suporte a `characterForm`.
 
 A Black Widow tem golpes escritos à mão em `tools/black_widow_extra.json`; `python tools/native/hand.py` soma a esses golpes a história dela, com as mesmas formas, combo, falas e relações dos outros.
 
@@ -130,7 +145,7 @@ Pack de origem de cada zip (mapa em `tools/packs.json`):
 
 | Pack | Conteúdo usado |
 |---|---|
-| [Dragon Ball x Naruto Storm Budokai Mugen](https://archive.org/details/dragon-ball-x-naruto-storm-budokai-mugen) | 8 stages (8 com música), 29 lutadores UMF |
+| [Dragon Ball x Naruto Storm Budokai Mugen](https://archive.org/details/dragon-ball-x-naruto-storm-budokai-mugen) | 8 stages (8 com música), 32 lutadores UMF |
 | [DC Comics Mugenation Project](https://archive.org/details/dc-comics-mugenation-project-for-android-pc-unotag.-7z) | 5 stages (5 com música), 16 lutadores UMF |
 | [Marvel Mugenation Project 2021](https://archive.org/details/marvel-mugenation-project-2021-for-android-pc.-7z) | 5 stages (4 com música), 18 lutadores UMF |
 | [Ferchogt X's Mugen Characters](https://archive.org/details/ferchogt-x-mugen-characters) | 2 lutadores UMF |
@@ -162,7 +177,7 @@ Galeria com busca e filtros: https://juninmd.github.io/mugen-assets/ · catálog
 <tr><td align="center"><img src="previews/stages/tenkaichiHR.png" width="260"><br><sub>tenkaichiHR</sub></td><td align="center"><img src="previews/stages/WayneManorRuins_1.1Zoom.png" width="260"><br><sub>WayneManorRuins_1.1Zoom</sub></td><td align="center"><img src="previews/stages/xmagneto.png" width="260"><br><sub>xmagneto</sub></td></tr>
 </table>
 
-## Lutadores UMF (116)
+## Lutadores UMF (119)
 
 <table>
 <tr><td align="center"><img src="previews/umf/Akio_UMF.png" width="260"><br><sub>Akio_UMF</sub></td><td align="center"><img src="previews/umf/Alvor_UMF.png" width="260"><br><sub>Alvor_UMF</sub></td><td align="center"><img src="previews/umf/Aquaman_UMF.png" width="260"><br><sub>Aquaman_UMF<br>paridade IDENTICAL · 31/31 golpes</sub></td></tr>
@@ -182,8 +197,9 @@ Galeria com busca e filtros: https://juninmd.github.io/mugen-assets/ · catálog
 <tr><td align="center"><img src="previews/umf/DoctorStrange_UMF.png" width="260"><br><sub>DoctorStrange_UMF<br>paridade IDENTICAL · 42/42 golpes</sub></td><td align="center"><img src="previews/umf/doomsday_UMF.png" width="260"><br><sub>doomsday_UMF<br>paridade IDENTICAL · 29/29 golpes</sub></td><td align="center"><img src="previews/umf/Freezer_4_Form_UMF.png" width="260"><br><sub>Freezer_4_Form_UMF<br>paridade IDENTICAL · 20/20 golpes</sub></td></tr>
 <tr><td align="center"><img src="previews/umf/Future_Trunks_UMF.png" width="260"><br><sub>Future_Trunks_UMF<br>paridade IDENTICAL · 17/17 golpes</sub></td><td align="center"><img src="previews/umf/Garan_UMF.png" width="260"><br><sub>Garan_UMF</sub></td><td align="center"><img src="previews/umf/Ghost_Rider_UMF.png" width="260"><br><sub>Ghost_Rider_UMF<br>paridade IDENTICAL · 37/37 golpes</sub></td></tr>
 <tr><td align="center"><img src="previews/umf/Gohan_Teen_SS2_UMF.png" width="260"><br><sub>Gohan_Teen_SS2_UMF<br>paridade IDENTICAL · 17/17 golpes</sub></td><td align="center"><img src="previews/umf/Gohan_Ultimate_UMF.png" width="260"><br><sub>Gohan_Ultimate_UMF<br>paridade IDENTICAL · 17/17 golpes</sub></td><td align="center"><img src="previews/umf/Goku_Base_UMF.png" width="260"><br><sub>Goku_Base_UMF<br>paridade IDENTICAL · 17/17 golpes</sub></td></tr>
-<tr><td align="center"><img src="previews/umf/Goku_SS2_UMF.png" width="260"><br><sub>Goku_SS2_UMF<br>paridade IDENTICAL · 17/17 golpes</sub></td><td align="center"><img src="previews/umf/Goku_SS3_UMF.png" width="260"><br><sub>Goku_SS3_UMF<br>paridade IDENTICAL · 17/17 golpes</sub></td><td align="center"><img src="previews/umf/Goku_SS_UMF.png" width="260"><br><sub>Goku_SS_UMF<br>paridade IDENTICAL · 17/17 golpes</sub></td></tr>
-<tr><td align="center"><img src="previews/umf/Goku_SSJ4_UMF.png" width="260"><br><sub>Goku_SSJ4_UMF<br>paridade IDENTICAL · 20/20 golpes</sub></td><td align="center"><img src="previews/umf/Goku_SSJ4_Vision_UMF.png" width="260"><br><sub>Goku_SSJ4_Vision_UMF<br>paridade IDENTICAL · 61/61 golpes</sub></td><td align="center"><img src="previews/umf/GreenArrow_G_UMF.png" width="260"><br><sub>GreenArrow_G_UMF<br>paridade IDENTICAL · 16/16 golpes</sub></td></tr>
+<tr><td align="center"><img src="previews/umf/Goku_Blue_UMF.png" width="260"><br><sub>Goku_Blue_UMF<br>paridade IDENTICAL · 17/17 golpes</sub></td><td align="center"><img src="previews/umf/Goku_God_UMF.png" width="260"><br><sub>Goku_God_UMF<br>paridade IDENTICAL · 17/17 golpes</sub></td><td align="center"><img src="previews/umf/Goku_SS2_UMF.png" width="260"><br><sub>Goku_SS2_UMF<br>paridade IDENTICAL · 17/17 golpes</sub></td></tr>
+<tr><td align="center"><img src="previews/umf/Goku_SS3_UMF.png" width="260"><br><sub>Goku_SS3_UMF<br>paridade IDENTICAL · 17/17 golpes</sub></td><td align="center"><img src="previews/umf/Goku_SS_UMF.png" width="260"><br><sub>Goku_SS_UMF<br>paridade IDENTICAL · 17/17 golpes</sub></td><td align="center"><img src="previews/umf/Goku_SSJ4_UMF.png" width="260"><br><sub>Goku_SSJ4_UMF<br>paridade IDENTICAL · 20/20 golpes</sub></td></tr>
+<tr><td align="center"><img src="previews/umf/Goku_SSJ4_Vision_UMF.png" width="260"><br><sub>Goku_SSJ4_Vision_UMF<br>paridade IDENTICAL · 61/61 golpes</sub></td><td align="center"><img src="previews/umf/Goku_UI_UMF.png" width="260"><br><sub>Goku_UI_UMF<br>paridade IDENTICAL · 17/17 golpes</sub></td><td align="center"><img src="previews/umf/GreenArrow_G_UMF.png" width="260"><br><sub>GreenArrow_G_UMF<br>paridade IDENTICAL · 16/16 golpes</sub></td></tr>
 <tr><td align="center"><img src="previews/umf/Haruki_UMF.png" width="260"><br><sub>Haruki_UMF</sub></td><td align="center"><img src="previews/umf/Hashirama_UMF.png" width="260"><br><sub>Hashirama_UMF<br>paridade IDENTICAL · 13/13 golpes</sub></td><td align="center"><img src="previews/umf/Hawkeye_UMF.png" width="260"><br><sub>Hawkeye_UMF<br>paridade IDENTICAL · 41/41 golpes</sub></td></tr>
 <tr><td align="center"><img src="previews/umf/Hiruzen_UMF.png" width="260"><br><sub>Hiruzen_UMF<br>paridade IDENTICAL · 11/11 golpes</sub></td><td align="center"><img src="previews/umf/Ichigo3D_UMF.png" width="260"><br><sub>Ichigo3D_UMF</sub></td><td align="center"><img src="previews/umf/IncredibleHulk_UMF.png" width="260"><br><sub>IncredibleHulk_UMF<br>paridade IDENTICAL · 46/46 golpes</sub></td></tr>
 <tr><td align="center"><img src="previews/umf/Ironman_UMF.png" width="260"><br><sub>Ironman_UMF<br>paridade IDENTICAL · 34/34 golpes</sub></td><td align="center"><img src="previews/umf/Itachi_UMF.png" width="260"><br><sub>Itachi_UMF<br>paridade IDENTICAL · 12/12 golpes</sub></td><td align="center"><img src="previews/umf/Jin_UMF.png" width="260"><br><sub>Jin_UMF</sub></td></tr>

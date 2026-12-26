@@ -1,0 +1,96 @@
+# The transformations of Goku in order. Each fighter turns into every one that comes after it.
+# cost is the meter to climb that step alone: the wheel adds up the steps it skips, and a full bar holds 3000.
+# attack and defense replace those of the form before (they do not add up), on top of the strength of the fighter itself.
+
+[[step]]
+fighter = "Goku_Base"
+
+[[step]]
+fighter = "Goku_SS"
+name = "Super Saiyan"
+cost = 300
+attack = 1.15
+defense = 1.05
+element = "light"
+emblem = "ki_blaze"
+color = "#ffd83a"
+accent = "#fff6c8"
+line = ["You made me remember Namek. Bad idea.", "Você me fez lembrar de Namekusei. Má ideia.", "Me hiciste recordar Namek. Mala idea."]
+
+[[step]]
+fighter = "Goku_SS2"
+name = "Super Saiyan 2"
+cost = 300
+attack = 1.3
+defense = 1.1
+element = "lightning"
+emblem = "ki_blaze"
+color = "#ffe04a"
+accent = "#8ad8ff"
+line = ["Hear the crackle? I practiced it where nobody gets tired.", "Ouviu o estalo? Treinei onde ninguém se cansa.", "¿Oyes las chispas? Practiqué donde nadie se cansa."]
+
+[[step]]
+fighter = "Goku_SS3"
+name = "Super Saiyan 3"
+cost = 400
+attack = 1.5
+defense = 1.15
+element = "light"
+emblem = "dragon"
+color = "#ffc82a"
+accent = "#fff0a0"
+line = ["Hold on to something. The ocean usually complains.", "Segure-se em alguma coisa. O mar costuma reclamar.", "Agárrate de algo. El mar suele quejarse."]
+
+[[step]]
+fighter = "Goku_SSJ4"
+name = "Super Saiyan 4"
+cost = 500
+attack = 1.05
+defense = 1.15
+element = "fire"
+emblem = "ape"
+color = "#ff3a4a"
+accent = "#ffc82a"
+line = ["I looked at the moon, and it finally knew my name.", "Olhei para a lua, e ela enfim soube o meu nome.", "Miré la luna, y por fin supo mi nombre."]
+
+[[step]]
+fighter = "Goku_God"
+name = "Super Saiyan God"
+cost = 500
+attack = 1.9
+defense = 1.25
+element = "fire"
+emblem = "eclipse"
+color = "#ff4a5a"
+accent = "#ffc0a0"
+line = ["Five good hearts lent me theirs. I'll return them in one piece.", "Cinco corações bons me emprestaram os seus. Vou devolver inteiros.", "Cinco corazones buenos me prestaron el suyo. Los devolveré enteros."]
+
+[[step]]
+fighter = "Goku_Blue"
+name = "Super Saiyan Blue"
+cost = 500
+attack = 2.4
+defense = 1.3
+element = "water"
+emblem = "dragon"
+color = "#3ac8ff"
+accent = "#e0f8ff"
+line = ["Anger outside, still water inside. Whis was right.", "Raiva por fora, água parada por dentro. O Whis tinha razão.", "Ira por fuera, agua quieta por dentro. Whis tenía razón."]
+
+[[step]]
+fighter = "Goku_UI"
+name = "Ultra Instinct"
+cost = 500
+attack = 2.6
+defense = 1.35
+element = "light"
+emblem = "moon"
+color = "#e0ecff"
+accent = "#8ab8ff"
+line = ["My head went quiet. Even my stomach did.", "Minha cabeça ficou quieta. Até minha barriga ficou.", "Mi cabeza quedó en silencio. Hasta mi estómago."]
+
+# His two forms of his own are on the way, so the steps after them cost less.
+[cost.Goku_SSJ4]
+Goku_God = 400
+Goku_Blue = 300
+Goku_UI = 300

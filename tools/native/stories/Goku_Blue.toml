@@ -1,0 +1,27 @@
+motive = ["Whis asked for a dessert that does not exist in twelve universes. The rift swallowed a thirteenth menu.", "Whis pediu uma sobremesa que não existe em doze universos. A fenda engoliu um décimo terceiro cardápio.", "Whis pidió un postre que no existe en doce universos. La grieta se tragó un decimotercer menú."]
+
+[[forms]]
+name = "Super Saiyan Blue Kaio-ken"
+element = "fire"
+emblem = "ki_blaze"
+color = "#ff4a9a"
+accent = "#9ae8ff"
+line = ["King Kai, Whis, forgive me. I'm stacking your homework!", "Senhor Kaioh, Whis, perdão. Vou juntar as duas lições!", "Kaio, Whis, perdón. ¡Voy a juntar las dos lecciones!"]
+move = { do = "rush", name = "Blue Blitz Times Ten", pose = [200, 210, 310], times = 2, speed = 7.5, element = "fire", color = "#ff4a9a" }
+
+[extra]
+do = "rise"
+name = "Sky Without Ripples"
+pose = 210
+speed = 9.5
+
+[[more]]
+do = "blink"
+name = "Two Fingers to the Forehead"
+pose = 310
+
+[lines]
+intro = [["Whis says I relax too much in fights. Let's test that!", "O Whis diz que eu relaxo demais na luta. Vamos testar!", "Whis dice que me relajo demasiado al pelear. ¡A probarlo!"], ["The blue one burns quieter. Look close, don't blink.", "O azul queima mais quieto. Olhe bem e não pisque.", "El azul arde más callado. Mira bien y no parpadees."]]
+taunt = [["Your ki is leaking everywhere. Want a bucket?", "Seu ki está vazando por todo lado. Quer um balde?", "Tu ki gotea por todas partes. ¿Quieres un balde?"], ["Vegeta got here the same day I did. Don't ask him about it.", "O Vegeta chegou aqui no mesmo dia que eu. Não pergunte a ele.", "Vegeta llegó aquí el mismo día que yo. No le preguntes."]]
+win = [["I still had half a breath left. Let's go again!", "Ainda me sobrou meio fôlego. Vamos de novo!", "Aún me quedó medio aliento. ¡Vamos otra vez!"], ["Train with an angel for a year. Bring good food, though.", "Treine um ano com um anjo. Mas leve comida boa.", "Entrena un año con un ángel. Pero lleva comida rica."]]
+low = [["Calm heart, calm heart... Ah, forget it, this is too fun!", "Coração calmo, coração calmo... Ah, isto é divertido demais!", "Corazón en calma, en calma... ¡Bah, esto es muy divertido!"]]

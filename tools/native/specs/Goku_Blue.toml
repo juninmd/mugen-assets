@@ -1,0 +1,61 @@
+name = "Goku Super Saiyan Blue"
+from = "Goku_SS"
+credit = "Mikel8888"
+series = "Dragon Ball Super"
+nation = "saiyan"
+team = "z_fighters"
+style = "ki"
+align = "hero"
+tags = ["rushdown", "ki", "combo"]
+title = ["The Calm of a God, the Rage of a Saiyan", "A Calma de um Deus, a Fúria de um Saiyajin", "La Calma de un Dios, la Furia de un Saiyajin"]
+bio = [
+  "He took the ki of the gods and turned Super Saiyan on top of it. Whis taught him to keep every drop inside, and the gold went blue.",
+  "Pegou o ki dos deuses e virou Super Saiyajin por cima. Whis lhe ensinou a não deixar escapar uma gota, e o dourado ficou azul.",
+  "Tomó el ki de los dioses y se hizo Super Saiyajin encima. Whis le enseñó a no perder ni una gota, y el dorado se volvió azul.",
+]
+quotes = ["The name's too long, so we call it Blue.", "Not a drop of ki wasted. See?", "Let's see how far this goes!"]
+element = "water"
+weak = "lightning"
+color = "#3ac8ff"
+accent = "#e0f8ff"
+emblem = "dragon"
+form = "Super Saiyan Blue Kaio-ken"
+passive = "energy"
+height = 91
+scale = 1.85
+attack = 2
+script = """
+[State -2, Blue Colors]
+type = RemapPal
+trigger1 = !IsHelper && Form != 1
+source = 1,1
+dest = 1,1
+
+[State -2, Kaio-ken Colors]
+type = RemapPal
+trigger1 = !IsHelper && Form = 1
+source = 1,1
+dest = 1,7
+"""
+specials = [
+  { do = "nova", name = "Azure Stillness", pose = 1000 },
+  { do = "throw", name = "Whirlpool Toss", pose = 200, toss = 310 },
+  { do = "shot", name = "Volley Without Waste", pose = 1000, n = 4, size = 11, fan = 1.2 },
+]
+super = { do = "beam", name = "Kamehameha of the Gods", pose = 1400, size = 18 }
+ultimate = { do = "rush", name = "Blue Dragon Fist", pose = [200, 210, 300, 310, 1500, 1200], speed = 8 }
+
+[paint]
+dye = { 224 = "#e8ffff", 232 = "#7fe6ff", 235 = "#26b4f4", 239 = "#1478d8", 242 = "#0c3a86", 246 = "#1aa0e8" }
+tint = [
+  { groups = [2550, 2560, 25150, 320], ramp = ["#000000", "#04204a", "#0a5cb8", "#24b0ff", "#9ceaff", "#ffffff"] },
+]
+photo = [
+  { sprite = [9000, 1], kind = "gold", ramp = ["#04102e", "#0a3a8c", "#1284da", "#3cc0fa", "#c4f6ff"], box = [0, 0, 120, 96] },
+  { sprite = [9000, 2], kind = "gold", ramp = ["#04102e", "#0a3a8c", "#1284da", "#3cc0fa", "#c4f6ff"], box = [0, 0, 300, 232] },
+  { sprite = [9000, 0], kind = "gold", ramp = ["#04102e", "#0a3a8c", "#1284da", "#3cc0fa", "#c4f6ff"], box = [0, 0, 25, 17] },
+  { sprite = [9000, 3], kind = "gold", ramp = ["#04102e", "#0a3a8c", "#1284da", "#3cc0fa", "#c4f6ff"], keep = [[138, 0, 188, 200], [188, 30, 200, 200], [200, 165, 235, 200], [412, 128, 496, 200]] },
+]
+look = [
+  { act = 7, wash = ["#ff2a3a", 0.3], dye = { 224 = "#ffd6ee", 232 = "#ff86c0", 235 = "#e8489a", 239 = "#b01e74", 242 = "#5c0c44" } },
+]
