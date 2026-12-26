@@ -249,3 +249,30 @@ a_opens = ["You got the tail back! Does it still hurt when grabbed?", "Você rec
 b_answers = ["I trained that out of it. Go on, grab it. See what happens.", "Treinei até passar. Vai, puxa. Vamos ver o que acontece.", "La entrené hasta que no. Anda, agárrala. A ver qué pasa."]
 b_opens = ["You still burn everything at once. I learned to simmer.", "Você ainda queima tudo de uma vez. Eu aprendi o fogo baixo.", "Tú aún lo quemas todo de golpe. Yo aprendí el fuego lento."]
 a_answers = ["Simmer? Great, now I'm hungry! Let's do this quick!", "Fogo baixo? Pronto, fiquei com fome! Vamos logo com isso!", "¿Fuego lento? ¡Genial, ya me dio hambre! ¡Hagámoslo rápido!"]
+
+[[bond]]
+a = "Vegeta_HD"
+b = "Vegeta_HD3"
+kind = "rival"
+a_opens = ["So you are the newer one. You still stand like me.", "Então você é o mais novo. Ainda tem a minha postura.", "Así que eres el nuevo. Aún tienes mi postura."]
+b_answers = ["I stand like you. I hit like me.", "A postura é sua. O soco é meu.", "La postura es tuya. El golpe es mío."]
+b_opens = ["Step aside, old draft. The page has turned.", "Saia da frente, rascunho. A página virou.", "Apártate, borrador. Ya pasaron la página."]
+a_answers = ["Then read this one twice.", "Então leia esta duas vezes.", "Entonces lee esta dos veces."]
+
+[[bond]]
+a = "Vegeta_HD"
+b = "Vegeta_Majin"
+kind = "rival"
+a_opens = ["Two of us in one ring. One too many.", "Dois de nós no mesmo ringue. Um está sobrando.", "Dos de nosotros en un ring. Sobra uno."]
+b_answers = ["Agreed. You may leave first.", "Concordo. Pode sair primeiro.", "De acuerdo. Sal tú primero."]
+b_opens = ["That mark looks better on me.", "Essa marca fica melhor em mim.", "Esa marca me queda mejor a mí."]
+a_answers = ["Come closer and compare.", "Chegue mais perto e compare.", "Acércate y compara."]
+
+[[bond]]
+a = "Vegeta_HD3"
+b = "Vegeta_Majin"
+kind = "rival"
+a_opens = ["You stopped halfway. I grew a tail.", "Você parou no meio do caminho. Eu criei um rabo.", "Te quedaste a medias. A mí me salió cola."]
+b_answers = ["I stopped nowhere. Watch closely.", "Eu não parei em lugar nenhum. Preste atenção.", "No me quedé en ninguna parte. Mira bien."]
+b_opens = ["Fur. How low we have sunk.", "Pelo. A que ponto nós chegamos.", "Pelo. Qué bajo hemos caído."]
+a_answers = ["Say that again from the floor.", "Repita isso do chão.", "Repítelo desde el suelo."]
