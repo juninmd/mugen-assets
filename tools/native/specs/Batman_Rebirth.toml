@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "rush", name = "Fear Takedown", pose = [200, 210, 220, 240, 3202], speed = 5 }
 ultimate = { do = "rain", name = "Bat Swarm", pose = 3000, n = 12, shape = "crescent", size = 16 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Batman Umbra Lance"
+newSuper = "Batman Umbra Judgement"

@@ -11,6 +11,7 @@ import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.dirname(HERE)]
+import balance  # noqa: E402
 import build  # noqa: E402
 from bundle import LEXICON, awakened_forms, cancels, commands, constants, paced, profile, read_toml, speech, three  # noqa: E402
 from effects import Effects  # noqa: E402
@@ -155,6 +156,7 @@ def make(name, out):
     json.loads(clean)
     with open(path, "wb") as fh:
         fh.write(clean)
+    balance.apply_folder(out, name)
     compress(os.path.join(out, "sprites"))
     if "moves" in spec:
         add_bank(os.path.join(out, "sprites"), os.path.join(build.ROOT, "umf", spec["bank"] + ".zip"), BANK)

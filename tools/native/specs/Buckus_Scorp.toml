@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "rush", name = "Sandstorm Roda", pose = [1151, 1101, 1000, 1151, 1250], speed = 5 }
 ultimate = { do = "pillar", name = "Desert Mirage", pose = 3000, n = 5, size = 26 }
+
+[balance]
+archetype = "rushdown"
+life = 930
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Scorp Stone Rush"
+newSuper = "Scorp Stone Tempest"

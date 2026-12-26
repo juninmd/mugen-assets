@@ -31,3 +31,12 @@ specials = [
 ]
 super = { do = "rush", name = "Katana-Rama Remix", pose = [1300, 1310, 1320, 223, 1401], speed = 5.5 }
 ultimate = { do = "shot", name = "Shut Up and Bullets", pose = 3000, n = 12, shape = "bolt", size = 8, speed = 9, fan = 0.7 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Deadpool Ember Lance"
+newSuper = "Deadpool Ember Judgement"

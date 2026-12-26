@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "rush", name = "Trapeze Combo", pose = [200, 210, 1010, 1080, 1400, 1710], speed = 6 }
 ultimate = { do = "rush", name = "Blüdhaven Blackout", pose = [200, 210, 230, 800, 1000, 1010, 1500, 3001], speed = 7 }
+
+[balance]
+archetype = "rushdown"
+life = 1000
+attack = 110
+defense = 99
+meterRegen = 0.45
+newSpecial = "Nightwing Volt Rush"
+newSuper = "Nightwing Volt Tempest"

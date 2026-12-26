@@ -7,6 +7,7 @@ import json
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 import zipfile
 from pathlib import Path
@@ -20,6 +21,8 @@ from stamp import fingerprint
 from sprites import Sheet
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent))
+import balance  # noqa: E402
 UMF = HERE.parents[1] / "umf"
 STAMP = (2026, 1, 1, 0, 0, 0)
 
@@ -107,6 +110,7 @@ def finish(kit, name):
     kit.paint()
     kit.silence()
     kit.settle()
+    balance.apply_document(kit.d, name)
 
 
 def dump(doc, path):

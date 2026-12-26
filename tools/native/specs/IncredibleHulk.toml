@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "pillar", name = "World War Hulk", pose = 3000, n = 4, size = 34, damage = 385 }
 ultimate = { do = "pillar", name = "Worldbreaker", pose = 1450, n = 4, size = 30, damage = 455 }
+
+[balance]
+archetype = "bruiser"
+life = 1120
+attack = 108
+defense = 104
+meterRegen = 0.28
+newSpecial = "Hulk Stone Breaker"
+newSuper = "Hulk Stone Quake"

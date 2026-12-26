@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "rush", name = "Campaign Trail", pose = [200, 210, 1051, 1100, 1211], speed = 5 }
 ultimate = { do = "pillar", name = "Metro City Earthquake", pose = 3000, n = 5, size = 30 }
+
+[balance]
+archetype = "bruiser"
+life = 1120
+attack = 108
+defense = 104
+meterRegen = 0.28
+newSpecial = "Mike Haggar Stone Breaker"
+newSuper = "Mike Haggar Stone Quake"

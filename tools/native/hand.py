@@ -9,6 +9,7 @@ import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.dirname(HERE)]
+import balance  # noqa: E402
 import build  # noqa: E402
 from bundle import awakened_forms, cancels, commands, constants, read_toml, signature_combo, speech, three  # noqa: E402
 from effects import Effects  # noqa: E402
@@ -62,6 +63,7 @@ def make(name, out):
         with open(merged, "w", encoding="utf-8") as fh:
             json.dump(told(name, spec, layer, plain, mugen), fh, ensure_ascii=False)
         build.convert(name, out, spec["name"], merged, fighter=spec["id"])
+    balance.apply_folder(out, name)
     compress(os.path.join(out, "sprites"))
     add_bank(os.path.join(out, "sprites"), os.path.join(build.ROOT, "umf", build.LEXICON["bank"][spec["element"]] + ".zip"))
     squeeze(os.path.join(out, "sprites"))

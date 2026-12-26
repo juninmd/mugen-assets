@@ -29,3 +29,12 @@ specials = [
 ]
 super = { do = "beam", name = "Photon Overload", pose = 3000, size = 16 }
 ultimate = { do = "rain", name = "Red Ribbon Protocol", pose = 3100, n = 10, size = 20 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 98
+defense = 100
+meterRegen = 0.32
+newSpecial = "Dr. Gero Volt Lance"
+newSuper = "Dr. Gero Volt Judgement"

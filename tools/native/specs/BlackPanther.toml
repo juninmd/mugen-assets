@@ -38,3 +38,12 @@ specials = [
 ]
 super = { do = "nova", name = "Kinetic Burst", pose = 3200, color = "#c08aff" }
 ultimate = { do = "rush", name = "Bast's Judgment", pose = [1100, 1300, 200, 230, 1100, 3002, 3200], speed = 6 }
+
+[balance]
+archetype = "rushdown"
+life = 1000
+attack = 104
+defense = 98
+meterRegen = 0.45
+newSpecial = "Black Panther Umbra Rush"
+newSuper = "Black Panther Umbra Tempest"

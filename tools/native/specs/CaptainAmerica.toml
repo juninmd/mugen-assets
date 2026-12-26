@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "bolt", name = "Worthy Thunder", pose = 3000, n = 4, element = "lightning", color = "#8ad8ff" }
 ultimate = { do = "rush", name = "Endgame Assault", pose = [200, 210, 625, 1100, 1201, 1400, 3300], speed = 6, damage = 395 }
+
+[balance]
+archetype = "allrounder"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.40
+newSpecial = "Captain America Radiance Step"
+newSuper = "Captain America Radiance Art"

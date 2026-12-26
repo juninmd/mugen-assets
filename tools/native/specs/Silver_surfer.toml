@@ -29,3 +29,12 @@ specials = [
 ]
 super = { do = "nova", name = "Power Cosmic", pose = 1200, size = 64, damage = 400 }
 ultimate = { do = "rain", name = "Meteor Herald", pose = 3200, n = 10, size = 26, color = "#8ac8ff", damage = 680 }
+
+[balance]
+archetype = "zoner"
+life = 1040
+attack = 106
+defense = 102
+meterRegen = 0.32
+newSpecial = "Silver Surfer Radiance Lance"
+newSuper = "Silver Surfer Radiance Judgement"

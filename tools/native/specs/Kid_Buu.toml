@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "rain", name = "Mystic Ball Tantrum", pose = 1100, n = 9, size = 16 }
 ultimate = { do = "rain", name = "Planet Burst", pose = 1500, n = 1, size = 80 }
+
+[balance]
+archetype = "rushdown"
+life = 1000
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Kid Buu Umbra Rush"
+newSuper = "Kid Buu Umbra Tempest"

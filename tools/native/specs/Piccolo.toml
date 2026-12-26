@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "beam", name = "Special Beam Cannon Zero", pose = 1300, size = 14, color = "#ffd23a" }
 ultimate = { do = "rain", name = "Hellzone Grenade", pose = 1500, n = 12, size = 18 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Piccolo Radiance Lance"
+newSuper = "Piccolo Radiance Judgement"

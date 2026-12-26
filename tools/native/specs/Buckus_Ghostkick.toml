@@ -31,3 +31,12 @@ specials = [
 ]
 super = { do = "rush", name = "Blizzard Legs", pose = [1150, 1101, 200, 230, 1301], speed = 5 }
 ultimate = { do = "pillar", name = "Phantom Avalanche", pose = 3000, n = 5 }
+
+[balance]
+archetype = "rushdown"
+life = 940
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Ghostkick Frost Rush"
+newSuper = "Ghostkick Frost Tempest"
