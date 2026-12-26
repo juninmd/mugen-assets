@@ -53,6 +53,19 @@ def add_extras(name, doc, sheet):
         doc["anims"]["taunt"] = {"frames": ["taunt0*24", "idle0*4"]}
 
 
+def wire_dizzy(doc, sheet):
+    """When a fighter has a custom dizzy0 sprite, sway dizzyL/dizzyR from it instead of hitLightRecoil."""
+    if "dizzy0" not in sheet.art:
+        return
+    import motion
+    from kit import loose
+    src = sheet.art["dizzy0"]
+    floor, unit = sheet.floor("dizzy0"), sheet.unit("dizzy0")
+    sheet.add("dizzyL", motion.bend(src, floor, lean=-0.04, breathe=1.5, unit=unit), "dizzy0")
+    sheet.add("dizzyR", motion.bend(src, floor, lean=0.04, breathe=1.5, unit=unit), "dizzy0")
+    doc["anims"]["dizzy"] = {"frames": [loose(f) for f in ("dizzyL*10", "dizzy0*8", "dizzyR*10", "dizzy0*8")]}
+
+
 def prepare(name, source):
     """Everything up to the final frame list; the drawings are ready and only numbers are missing."""
     scales = json.loads((HERE / "scales" / f"{name}.json").read_text())
@@ -75,6 +88,7 @@ def prepare(name, source):
     kit = Kit(doc, sheet, recipe)
     kit.rename()
     sheet.breed()
+    wire_dizzy(doc, sheet)
     kit.grow()
     kit.renumber()
     kit.low_kicks()
