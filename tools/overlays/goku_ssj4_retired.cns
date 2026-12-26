@@ -1,0 +1,64 @@
+[Statedef 1000]
+type = U
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 0
+
+[State 1000, Ki Liberation Gave Way To The Explosive Wave]
+type = ChangeState
+trigger1 = 1
+value = ifelse(Power >= 1500, 1600, 3500)
+
+[Statedef 1300]
+type = U
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 0
+
+[State 1300, The Strike Out Of Nowhere Is The Instant Kamehameha]
+type = ChangeState
+trigger1 = 1
+value = ifelse(Power >= 1000, 1700, 3600)
+
+[Statedef 1400]
+type = U
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 0
+
+[State 1400, One Charged Kamehameha]
+type = ChangeState
+trigger1 = 1
+value = ifelse(Power >= 1000, 1800, 3400)
+
+[Statedef 1500]
+type = U
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 0
+
+[State 1500, The Energy Blast Gave Way To The Barrage]
+type = ChangeState
+trigger1 = 1
+value = 3400
+
+[Statedef 3000]
+type = U
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 0
+
+[State 3000, One Dragon]
+type = ChangeState
+trigger1 = 1
+value = 3200

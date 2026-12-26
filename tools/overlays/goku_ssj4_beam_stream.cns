@@ -40,7 +40,7 @@ fvar(22) = Parent,fvar(22)
 [State 1481, Reach To Stage Edge]
 type = VarSet
 trigger1 = Time = 0
-fvar(24) = ifelse(Root,StageFrontEdgeDist > 700, Root,StageFrontEdgeDist + 60, 760)
+fvar(24) = Max(ifelse(Root,StageFrontEdgeDist > 700, Root,StageFrontEdgeDist + 60, 760), fvar(20) + 120)
 
 [State 1481, Speed]
 type = VarSet
@@ -184,7 +184,7 @@ keyctrl = 0
 [State 1481, End]
 type = DestroySelf
 trigger1 = Time >= var(21) + 20
-trigger2 = Root,NumHelper(1450) + Root,NumHelper(1750) + Root,NumHelper(1850) = 0
+trigger2 = Root,NumHelper(1750) + Root,NumHelper(1850) = 0
 
 [Statedef 1485]
 type = S

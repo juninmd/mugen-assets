@@ -158,3 +158,35 @@ type = ChangeState
 trigger1 = Time >= 13
 value = 50
 ctrl = 1
+
+[Statedef 3303]
+type = S
+movetype = I
+physics = S
+velset = 0,0
+ctrl = 0
+anim = 47
+sprpriority = 2
+
+[State 3303, Never Below The Floor]
+type = PosSet
+trigger1 = Pos Y > 0
+y = 0
+
+[State 3303, Landing Sound]
+type = PlaySnd
+trigger1 = Time = 0
+value = S40,1
+volume = 50
+
+[State 3303, Quake]
+type = EnvShake
+trigger1 = Time = 0
+time = 8
+ampl = -4
+
+[State 3303, Done]
+type = ChangeState
+trigger1 = Time >= 9
+value = 0
+ctrl = 1
