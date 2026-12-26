@@ -1,0 +1,537 @@
+[Statedef 3900]
+type = U
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 3900
+poweradd = -1500
+sprpriority = 2
+
+[State 3900, The Blast Of The First Button Never Left]
+type = PowerAdd
+trigger1 = Time = 0 && (PrevStateNo = 400 || PrevStateNo = 620)
+value = 200
+
+[State 3900, Out Of Reach]
+type = NotHitBy
+trigger1 = 1
+value = SCA
+time = 2
+
+[State 3900, Focus]
+type = SuperPause
+trigger1 = Time = 1
+time = 20
+movetime = 20
+anim = -1
+sound = -1
+darken = 0
+unhittable = 1
+
+[State 3900, Darken The World]
+type = BGPalFX
+trigger1 = 1
+time = 2
+add = -110,-100,-70
+
+[State 3900, Call]
+type = PlaySnd
+trigger1 = Time = 1
+value = S950,1
+volume = 60
+
+[State 3900, The Guardian Answers]
+type = Helper
+trigger1 = Time = 8
+name = "Silver Guardian"
+id = 3950
+stateno = 3950
+pos = 0,0
+postype = p1
+ownpal = 1
+size.xscale = 1.75*Helper(999999),Fvar(16)
+size.yscale = 1.75*Helper(999999),Fvar(16)
+supermovetime = 99
+
+[State 3900, Roar]
+type = PlaySnd
+trigger1 = Time = 24 || Time = 25
+value = S0,40
+volume = 999
+
+[State 3900, Quake]
+type = EnvShake
+trigger1 = Time = 24
+time = 24
+ampl = -9
+
+[State 3900, Ten Seconds]
+type = VarSet
+trigger1 = Time = 24
+var(34) = 600
+
+[State 3900, Fight With It]
+type = ChangeState
+trigger1 = Time >= 46
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1
+
+[Statedef 3910]
+type = U
+movetype = A
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 3910
+sprpriority = 2
+
+[State 3910, The Blast Of The First Button Never Left]
+type = PowerAdd
+trigger1 = Time = 0 && (PrevStateNo = 400 || PrevStateNo = 620)
+value = 200
+
+[State 3910, Out Of Reach]
+type = NotHitBy
+trigger1 = Time < 50
+value = SCA
+time = 2
+
+[State 3910, Fists Up]
+type = PlaySnd
+trigger1 = Time = 0
+value = S0,31
+volume = 999
+
+[State 3910, Darken The World]
+type = BGPalFX
+trigger1 = Time < 44
+time = 2
+add = -120,-110,-80
+
+[State 3910, The Last Blow]
+type = VarSet
+trigger1 = Time = 40
+var(34) = 0
+
+[State 3910, Done]
+type = ChangeState
+trigger1 = Time >= 58
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1
+
+[Statedef 3950]
+type = A
+movetype = I
+physics = N
+juggle = 0
+ctrl = 0
+anim = 9999
+sprpriority = -3
+
+[State 3950, Silver Fur]
+type = RemapPal
+trigger1 = Time = 0
+source = 1,1
+dest = 1,7
+
+[State 3950, Made Of Ki]
+type = PalFX
+trigger1 = 1
+time = 2
+add = 20,50,120
+mul = 200,220,256
+color = 60
+
+[State 3950, Same Side As Him]
+type = Turn
+trigger1 = Facing != Root,Facing
+
+[State 3950, Around Him]
+type = BindToRoot
+trigger1 = 1
+pos = -20*Helper(999999),Fvar(16), 0
+
+[State 3950, It Mirrors His Moves]
+type = ChangeAnim
+trigger1 = Root,Anim != 9999 && (Anim != Root,Anim || AnimElemNo(0) != Root,AnimElemNo(0))
+value = Root,Anim
+elem = Root,AnimElemNo(0)
+
+[State 3950, It Fades In And Out]
+type = VarSet
+trigger1 = 1
+fvar(0) = ifelse(Time < 24, Time / 24.0, ifelse(Root,var(34) > 40 || Root,StateNo = 3900, 1, .35 + .65 * Abs(Sin(Time * .25))))
+
+[State 3950, Translucent]
+type = Trans
+trigger1 = 1
+trans = addalpha
+alpha = floor(190 * fvar(0)), 256 - floor(130 * fvar(0))
+
+[State 3950, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 3950, Silver Flames]
+type = Helper
+trigger1 = Time = 1
+name = "Silver Flames"
+id = 3952
+stateno = 3952
+pos = 0,0
+postype = p1
+ownpal = 1
+size.xscale = 1.15*Helper(999999),Fvar(16)
+size.yscale = 1.35*Helper(999999),Fvar(16)
+
+[State 3950, Behind Him]
+type = SprPriority
+trigger1 = 1
+value = -3
+
+[State 3950, Hum]
+type = PlaySnd
+trigger1 = Time % 90 = 20
+value = S5,15
+volume = 30
+channel = 5
+
+[State 3950, Roar Wave]
+type = HitDef
+trigger1 = Time = 24
+attr = A, SA
+animtype = heavy
+damage = 30, 10
+hitflag = MAFDE
+guardflag = MA
+pausetime = 0,8
+sparkno = -1
+guard.sparkno = -1
+hitsound = S5,12
+guardsound = S4,1
+ground.type = High
+ground.slidetime = 20
+ground.hittime = 24
+ground.velocity = -10,-7
+air.velocity = -10,-7
+fall = 1
+air.juggle = 0
+getpower = 0,0
+
+[State 3950, On The Attack]
+type = StateTypeSet
+trigger1 = 1
+movetype = ifelse(Root,MoveType = A, A, I)
+
+[State 3950, Giant Blow]
+type = HitDef
+triggerall = Time > 30 && Root,MoveType = A && Root,StateNo = [200,699]
+trigger1 = AnimElemTime(AnimElemNo(0)) = 0
+attr = A, SA
+animtype = heavy
+damage = 26, 6
+hitflag = MAFDE
+guardflag = MA
+pausetime = 0,8
+sparkno = -1
+guard.sparkno = -1
+hitsound = S5,12
+guardsound = S4,1
+ground.type = High
+ground.slidetime = 14
+ground.hittime = 20
+ground.velocity = -5,-2
+air.velocity = -4,-4
+fall = 0
+air.juggle = 0
+getpower = 0,0
+sprpriority = -3
+envshake.time = 8
+envshake.ampl = -5
+
+[State 3950, Last Blow]
+type = ChangeState
+trigger1 = Root,StateNo = 3910
+value = 3960
+
+[State 3950, Gone]
+type = ChangeState
+trigger1 = Time > 40 && (Root,var(34) <= 0 || Root,Form < 2 || !(Root,Alive))
+value = 3951
+
+[Statedef 3951]
+type = A
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+sprpriority = 1
+
+[State 3951, Fade Out]
+type = Trans
+trigger1 = 1
+trans = addalpha
+alpha = 190 - Time * 9, 126 + Time * 6
+
+[State 3951, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 3951, End]
+type = DestroySelf
+trigger1 = Time >= 20
+
+[Statedef 3952]
+type = A
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 560
+sprpriority = -4
+
+[State 3952, Silver]
+type = PalFX
+trigger1 = 1
+time = 2
+mul = 150,190,256
+color = 0
+
+[State 3952, Around The Guardian]
+type = BindToRoot
+trigger1 = 1
+pos = -20*Helper(999999),Fvar(16), -56*Helper(999999),Fvar(16)
+
+[State 3952, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 3952, End]
+type = DestroySelf
+trigger1 = Root,NumHelper(3950) = 0 || Root,StateNo = 3910
+trigger2 = Root,var(34) <= 0 && Root,StateNo != 3900
+
+[Statedef 3960]
+type = A
+movetype = A
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 3910
+sprpriority = 4
+
+[State 3960, Same Look]
+type = PalFX
+trigger1 = 1
+time = 2
+add = 40,70,140
+mul = 210,230,256
+color = 60
+
+[State 3960, Aim X]
+type = VarSet
+trigger1 = NearestFoe,Alive
+fvar(1) = (NearestFoe,Pos X - Pos X) * Facing - 60*Helper(999999),Fvar(16)
+
+[State 3960, Aim Y]
+type = VarSet
+trigger1 = 1
+fvar(2) = ifelse(NearestFoe,Alive, NearestFoe,ScreenPos Y, Root,ScreenPos Y) - ScreenPos Y
+
+[State 3960, Leap At The Nearest Foe]
+type = VelSet
+trigger1 = Time < 40
+x = ifelse(NearestFoe,Alive, fvar(1) * .12, 0)
+y = (fvar(2) - ifelse(Time < 26, 60, 0)) * ifelse(Time < 26, .12, .3)
+
+[State 3960, Land]
+type = VelSet
+trigger1 = Time >= 40
+x = 0
+y = 0
+
+[State 3960, Size]
+type = AngleDraw
+trigger1 = 1
+scale = 1 + .3 * Min(Time, 26) / 26.0, 1 + .3 * Min(Time, 26) / 26.0
+
+[State 3960, Translucent]
+type = Trans
+trigger1 = 1
+trans = addalpha
+alpha = ifelse(Time < 44, 200, Max(200 - (Time - 44) * 9, 0)), ifelse(Time < 44, 120, Min(120 + (Time - 44) * 6, 256))
+
+[State 3960, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 3960, Hammer Fists]
+type = Helper
+trigger1 = Time = 38
+name = "Hammer Wave"
+id = 3961
+stateno = 3961
+pos = 60*Helper(999999),Fvar(16),-20*Helper(999999),Fvar(16)
+postype = p1
+ownpal = 1
+size.xscale = 1
+size.yscale = 1
+
+[State 3960, End]
+type = DestroySelf
+trigger1 = Time >= 66
+
+[Statedef 3961]
+type = A
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 3110
+sprpriority = 5
+
+[State 3961, Impact]
+type = PlaySnd
+trigger1 = Time = 0
+value = S5,26
+volume = 90
+
+[State 3961, Quake]
+type = EnvShake
+trigger1 = Time = 0
+time = 40
+ampl = -14
+
+[State 3961, Shock Ring]
+type = Explod
+trigger1 = Time = 0 || Time = 5 || Time = 10
+anim = 3113
+id = 3113
+pos = 0,0
+sprpriority = 5
+removetime = 18
+bindtime = 1
+ownpal = 1
+scale = 3,1.4
+trans = add
+
+[State 3961, Rings Grow]
+type = ModifyExplod
+trigger1 = 1
+id = 3113
+scale = 3 + Time * .5, 1.4 + Time * .2
+
+[State 3961, Dust]
+type = Explod
+trigger1 = Time < 12 && Time % 3 = 0
+anim = 7022
+id = 3962
+pos = floor((Time - 6) * 26), 0
+sprpriority = 5
+removetime = -2
+bindtime = 1
+ownpal = 1
+scale = 2.6,2.6
+
+[State 3961, Expand]
+type = AngleDraw
+trigger1 = 1
+scale = .3 + Time * .02, .3 + Time * .02
+
+[State 3961, Fade]
+type = Trans
+trigger1 = 1
+trans = addalpha
+alpha = Max(110 - Time * 7, 0), 256
+
+[State 3961, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 3961, Hammer Blow]
+type = HitDef
+trigger1 = Time = 1
+attr = A, HA
+animtype = heavy
+damage = 1100, 200
+hitflag = MAFDE
+guardflag = MA
+pausetime = 0,14
+sparkno = -1
+guard.sparkno = -1
+hitsound = S5,12
+guardsound = S4,1
+ground.type = High
+ground.slidetime = 24
+ground.hittime = 30
+ground.velocity = -5,-13
+air.velocity = -5,-13
+fall = 1
+fall.recover = 0
+air.juggle = 0
+getpower = 0,0
+
+[State 3961, End]
+type = DestroySelf
+trigger1 = Time = 22
+
+[Statedef -1]
+
+[State -1, Hammer Of The Guardian]
+type = ChangeState
+value = 3910
+triggerall = command = "silver_guardian" && var(34) > 0 && NumHelper(3950) > 0
+trigger1 = Ctrl
+trigger2 = Time < 5 && (StateNo = 200 || StateNo = 400 || StateNo = 600 || StateNo = 620)
+
+[State -1, Silver Guardian]
+type = ChangeState
+value = 3900
+triggerall = command = "silver_guardian" && Form >= 2
+triggerall = Power >= 1500 && NumHelper(3950) = 0
+trigger1 = Ctrl
+trigger2 = Time < 5 && (StateNo = 200 || StateNo = 400 || StateNo = 600 || StateNo = 620)
+
+[Statedef -2]
+
+[State -2, The Guardian Does Not Stay Forever]
+type = VarAdd
+trigger1 = !IsHelper && var(34) > 0
+var(34) = -1
+
+[State -2, Gone With The Round]
+type = VarSet
+trigger1 = !IsHelper && (RoundState != 2 || Form < 2)
+var(34) = 0
+
+[State -2, The Guardian Takes The Blows]
+type = HitOverride
+trigger1 = !IsHelper && var(34) > 0
+attr = SCA,AA,AP
+slot = 1
+stateno = -1
+keepstate = 1
+armorhits = 99
+armorchip = 35
+time = 1
+
+[State -2, Call The Guardian]
+type = ChangeState
+triggerall = AILevel > 0 && RoundState = 2 && Ctrl && !IsHelper
+triggerall = Form >= 2 && Power >= 1500 && NumHelper(3950) = 0
+trigger1 = Random < (AILevel * 100) / 20
+value = 3900
+
+[State -2, Hammer A Foe Before The Guardian Goes]
+type = ChangeState
+triggerall = AILevel > 0 && RoundState = 2 && Ctrl && !IsHelper
+triggerall = NumHelper(3950) > 0 && var(34) = [1,200]
+trigger1 = Random < (AILevel * 100) / 20
+value = 3910

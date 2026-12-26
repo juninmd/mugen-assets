@@ -1,0 +1,280 @@
+[Statedef 3800]
+type = S
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 3800
+sprpriority = 2
+
+[State 3800, Stay Afloat]
+type = StateTypeSet
+trigger1 = Pos Y < 0
+statetype = A
+physics = N
+
+[State 3800, Face The Foe]
+type = Turn
+trigger1 = Time = 0 && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < 0
+
+[State 3800, The Side He Grabs It On]
+type = VarSet
+trigger1 = Time = 1
+var(32) = Facing
+
+[State 3800, Shout]
+type = PlaySnd
+trigger1 = Time = 0
+value = S0,13
+volume = 999
+
+[State 3800, Lunge]
+type = VelSet
+trigger1 = Time = 5
+x = ifelse(NearestFoe,Alive, Max(Min((NearestFoe,Pos X - Pos X) * Facing - 20*Helper(999999),Fvar(16), 150), 0) / 7.0, 8)
+y = ifelse(NearestFoe,Alive, Max(Min(NearestFoe,ScreenPos Y - ScreenPos Y, 60), -60) / 7.0, 0)
+
+[State 3800, Reach Out]
+type = VelSet
+trigger1 = Time = 12
+x = 0
+y = 0
+
+[State 3800, Never Below The Floor]
+type = PosSet
+trigger1 = Pos Y > 0
+y = 0
+
+[State 3800, Grab]
+type = HitDef
+trigger1 = Time = 6 || Time = 9 || Time = 12
+attr = S, NT
+damage = 10, 0
+hitflag = MA
+guardflag =
+priority = 5, Hit
+pausetime = 0,0
+sparkno = -1
+hitsound = S5,8
+p1stateno = 3801
+p2stateno = 3850
+p2getp1state = 1
+p2facing = 1
+fall = 0
+numhits = 0
+getpower = 0,0
+air.juggle = 0
+
+[State 3800, Too Heavy To Lift]
+type = ChangeState
+trigger1 = MoveHit
+value = 3802
+
+[State 3800, Missed]
+type = ChangeState
+trigger1 = Time > 24
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1
+
+[Statedef 3801]
+type = U
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 3801
+sprpriority = 1
+
+[State 3801, First Turn]
+type = VarSet
+trigger1 = Time = 0
+fvar(27) = 0
+
+[State 3801, Spin Faster And Faster]
+type = VarAdd
+trigger1 = 1
+fvar(27) = .14 + Time * .006
+
+[State 3801, Out Of Reach]
+type = NotHitBy
+trigger1 = 1
+value = SCA
+time = 2
+
+[State 3801, Lift]
+type = VelSet
+trigger1 = 1
+y = ifelse(Time < 20 && Pos Y > -20, -1.5, 0)
+
+[State 3801, Turn With The Foe]
+type = Turn
+trigger1 = Time > 0 && Cos(fvar(27)) * Facing * var(32) < 0
+
+[State 3801, By The Feet]
+type = TargetBind
+trigger1 = 1
+time = 2
+pos = Floor((16 + 34 * Abs(Cos(fvar(27))))*Helper(999999),Fvar(16)), Floor((-20 + 5 * Sin(fvar(27)))*Helper(999999),Fvar(16))
+
+[State 3801, Wind]
+type = PlaySnd
+trigger1 = Time % 14 = 1
+value = S5,5
+volume = 70
+
+[State 3801, Whirl]
+type = Explod
+trigger1 = Time % 10 = 4
+anim = 7022
+id = 3801
+pos = 0,0
+postype = p1
+sprpriority = 0
+removetime = -2
+bindtime = 1
+ownpal = 1
+scale = (.4 + Time * .012)*Helper(999999),Fvar(16),(.3 + Time * .008)*Helper(999999),Fvar(16)
+
+[State 3801, Let Go]
+type = ChangeState
+trigger1 = Time >= 54
+value = 3802
+
+[Statedef 3802]
+type = U
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 3802
+sprpriority = 3
+
+[State 3802, Out Of Reach]
+type = NotHitBy
+trigger1 = Time < 10
+value = SCA
+time = 1
+
+[State 3802, Toward The Side He Grabbed It On, Or The Side Held]
+type = Turn
+trigger1 = Time = 0 && Facing != var(32) * ifelse(var(32) * ((command = "holdfwd") - (command = "holdback")) * Facing < 0, -1, 1)
+
+[State 3802, Shout]
+type = PlaySnd
+trigger1 = Time = 0
+value = S0,14
+volume = 999
+
+[State 3802, In Front Of Him]
+type = TargetBind
+trigger1 = Time = 0
+time = 1
+pos = Floor(44*Helper(999999),Fvar(16)), Floor(-20*Helper(999999),Fvar(16))
+
+[State 3802, The Foe Can Be Hit Again]
+type = TargetState
+trigger1 = Time = 0
+value = 3851
+
+[State 3802, Hurl]
+type = HitDef
+trigger1 = Time = 1
+attr = S, HA
+animtype = heavy
+damage = 170, 30
+hitflag = MAFDE
+guardflag =
+pausetime = 4,8
+sparkno = -1
+hitsound = S5,12
+ground.type = High
+ground.slidetime = 20
+ground.hittime = 30
+air.hittime = 40
+ground.velocity = -16,-7
+air.velocity = -16,-7
+fall = 1
+fall.recover = 0
+air.juggle = 0
+getpower = 0,0
+sprpriority = 2
+fall.envshake.time = 14
+fall.envshake.ampl = -8
+
+[State 3802, Quake]
+type = EnvShake
+trigger1 = Time = 2
+time = 12
+ampl = -7
+
+[State 3802, Done]
+type = ChangeState
+trigger1 = Time >= 24
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1
+
+[Statedef 3850]
+type = A
+movetype = H
+physics = N
+velset = 0,0
+ctrl = 0
+sprpriority = 2
+
+[State 3850, Helpless]
+type = ChangeAnim
+trigger1 = Time = 0
+value = ifelse(SelfAnimExist(5050), 5050, 5000)
+
+[State 3850, Only He Holds It]
+type = NotHitBy
+trigger1 = 1
+value = SCA
+time = 1
+
+[State 3850, Stretched Out]
+type = AngleDraw
+trigger1 = 1
+value = 0
+
+[State 3850, Slipped Away]
+type = SelfState
+trigger1 = Time > 90
+value = 5050
+ctrl = 0
+
+[Statedef 3851]
+type = A
+movetype = H
+physics = N
+velset = 0,0
+ctrl = 0
+sprpriority = 2
+
+[State 3851, Slipped Away]
+type = SelfState
+trigger1 = Time > 4
+value = 5050
+ctrl = 0
+
+[Statedef -1]
+
+[State -1, Giant Swing]
+type = ChangeState
+value = 3800
+triggerall = command = "giant_swing" && command != "holddown"
+triggerall = StateNo != 3700 || Time > 12
+trigger1 = Ctrl
+trigger2 = StateNo = [200,399] && MoveContact
+
+[Statedef -2]
+
+[State -2, Giant Swing On A Near Foe]
+type = ChangeState
+triggerall = AILevel > 0 && RoundState = 2 && Ctrl && !IsHelper
+triggerall = P2BodyDist X < 60 && Abs(P2BodyDist Y) < 40 && P2StateType != L
+trigger1 = Random < (AILevel * 100) / 24
+value = 3800

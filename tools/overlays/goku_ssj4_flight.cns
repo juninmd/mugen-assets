@@ -1,0 +1,146 @@
+[Statedef 3700]
+type = A
+movetype = I
+physics = N
+ctrl = 1
+anim = 3700
+sprpriority = 2
+
+[State 3700, Free Flight]
+type = VarSet
+trigger1 = Time = 0
+var(33) = 1
+
+[State 3700, Take Off]
+type = PosAdd
+trigger1 = Time = 0 && Pos Y >= 0
+y = -12
+
+[State 3700, Take Off Sound]
+type = PlaySnd
+trigger1 = Time = 0 && PrevStateNo != [600,699]
+value = S5,22
+volume = 40
+
+[State 3700, Forward Or Back]
+type = VarSet
+trigger1 = 1
+fvar(24) = (command = "holdfwd") - (command = "holdback")
+
+[State 3700, Up Or Down]
+type = VarSet
+trigger1 = 1
+fvar(25) = (command = "holddown") - (command = "holdup")
+
+[State 3700, Gather Speed]
+type = VarSet
+trigger1 = 1
+fvar(26) = ifelse(fvar(24) = 0 && fvar(25) = 0, 0, Min(fvar(26) + .5, 16))
+
+[State 3700, Steer]
+type = VelSet
+trigger1 = 1
+x = Vel X * .8 + fvar(24) * (6 + fvar(26)) * .2 * ifelse(fvar(25) != 0, .75, 1)
+y = Vel Y * .8 + fvar(25) * (6 + fvar(26)) * .2 * ifelse(fvar(24) != 0, .75, 1)
+
+[State 3700, Hover]
+type = VelAdd
+trigger1 = fvar(24) = 0 && fvar(25) = 0
+y = Sin(GameTime * .1) * .06
+
+[State 3700, Not Above The Sky]
+type = VelSet
+trigger1 = Vel Y < 0 && ScreenPos Y < 130 && StageVar(Camera.BoundRight) <= 1000
+y = 0
+
+[State 3700, Face The Foe]
+type = Turn
+trigger1 = NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < -40
+
+[State 3700, Fly Pose]
+type = ChangeAnim
+trigger1 = Anim != 3701 && fvar(24) > 0 && Vel X > 4
+value = 3701
+
+[State 3700, Hover Pose]
+type = ChangeAnim
+trigger1 = Anim != 3700 && (fvar(24) <= 0 || Vel X <= 4)
+value = 3700
+
+[State 3700, Speed Trail]
+type = AfterImage
+trigger1 = Time % 20 = 0 && Abs(Vel X) + Abs(Vel Y) > 9
+time = 20
+length = 7
+timegap = 1
+framegap = 2
+trans = add1
+palbright = 0,0,0
+palcontrast = 120,80,20
+paladd = 0,0,0
+palmul = .8,.7,.6
+
+[State 3700, Touch The Floor]
+type = ChangeState
+trigger1 = Time > 8 && Pos Y >= 0 && command = "holddown"
+value = 3702
+ctrl = 1
+
+[State 3700, Never Below The Floor]
+type = PosSet
+trigger1 = Pos Y > -2
+y = -2
+
+[Statedef 3702]
+type = A
+movetype = I
+physics = A
+ctrl = 1
+anim = 50
+sprpriority = 2
+
+[State 3702, The Flight Is Over]
+type = VarSet
+trigger1 = Time = 0
+var(33) = 0
+
+[State 3702, Fall]
+type = ChangeState
+trigger1 = Time >= 5
+value = 50
+ctrl = 1
+
+[Statedef -1]
+
+[State -1, Stop Flying]
+type = ChangeState
+value = 3702
+triggerall = command = "flight"
+trigger1 = StateNo = 3700 && Time > 15
+
+[State -1, Fly]
+type = ChangeState
+value = 3700
+triggerall = command = "flight" && StateNo != 3700 && StateNo != 3702
+trigger1 = Ctrl
+
+[Statedef -2]
+
+[State -2, A Blow Ends The Flight]
+type = VarSet
+trigger1 = !IsHelper && var(33) = 1
+trigger1 = MoveType = H || RoundState != 2 || (StateType != A && Ctrl)
+var(33) = 0
+
+[State -2, Back To The Flight After A Move]
+type = ChangeState
+trigger1 = !IsHelper && var(33) = 1 && StateNo = 50 && Ctrl
+value = 3700
+
+[State -2, Fly To A Foe That Is Far Above]
+type = ChangeState
+triggerall = AILevel > 0 && RoundState = 2 && Ctrl && !IsHelper && StateNo != 3700
+triggerall = Power >= 1500
+triggerall = P2Dist Y < -160
+trigger1 = Random < (AILevel * 100) / 60
+value = 3600
