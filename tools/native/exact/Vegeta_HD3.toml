@@ -1,0 +1,65 @@
+name = "Vegeta HD 3.0"
+credit = "OverMind"
+series = "Dragon Ball Z"
+nation = "saiyan"
+team = "none"
+style = "ki"
+align = "anti-hero"
+tags = ["power", "ki", "beam"]
+weak = "earth"
+element = "lightning"
+emblem = "crown"
+color = "#8ad8ff"
+accent = "#ffe04a"
+form = "Super Saiyan 4"
+passive = "fury"
+scale = 1.6
+title = ["The Prince Off the Leash", "O Príncipe Sem Coleira", "El Príncipe Sin Correa"]
+bio = ["A prince who counts every defeat and forgives none of them. When the count gets too long, the fur comes out.", "Um príncipe que conta cada derrota e não perdoa nenhuma. Quando a conta fica longa demais, o pelo aparece.", "Un príncipe que cuenta cada derrota y no perdona ninguna. Cuando la cuenta se alarga, le sale el pelo."]
+motive = ["Someone on the bracket is stronger than him. He came to correct the bracket.", "Alguém na chave é mais forte que ele. Ele veio corrigir a chave.", "Alguien en la llave es más fuerte que él. Vino a corregir la llave."]
+
+[script]
+text = """
+[State -2, awakened look]
+type = VarSet
+trigger1 = !IsHelper && Form >= 1 && Var(9) = 0
+v = 9
+value = 1
+ignorehitpause = 1
+
+[State -2, awakened mark]
+type = VarSet
+trigger1 = !IsHelper && Form >= 1
+v = 20
+value = 1
+ignorehitpause = 1
+
+[State -2, back to the first look]
+type = VarSet
+trigger1 = !IsHelper && Form = 0 && Var(20) = 1
+v = 9
+value = 0
+ignorehitpause = 1
+
+[State -2, mark off]
+type = VarSet
+trigger1 = !IsHelper && Form = 0 && Var(20) = 1 && Var(9) = 0
+v = 20
+value = 0
+ignorehitpause = 1
+"""
+
+[[forms]]
+id = "ssj4"
+name = "Super Saiyan 4"
+element = "fire"
+emblem = "ape"
+color = "#ff4a3a"
+accent = "#ffd24a"
+line = ["You asked for the beast. Mind the tail.", "Você pediu a fera. Cuidado com o rabo.", "Pediste a la bestia. Cuidado con la cola."]
+
+[lines]
+intro = [["Stand straight. I dislike hitting people who slouch.", "Fique reto. Não gosto de bater em gente torta.", "Ponte derecho. No me gusta pegarle a gente encorvada."], ["One minute. I have training after this.", "Um minuto. Tenho treino depois disto.", "Un minuto. Tengo entrenamiento después."]]
+taunt = [["Was that the attack, or the warm-up for it?", "Isso foi o ataque ou o aquecimento?", "¿Eso fue el ataque o el calentamiento?"], ["I have had sparring dummies with better footwork.", "Já treinei com bonecos que pisavam melhor.", "He entrenado con muñecos que pisaban mejor."]]
+win = [["Write the result down. Use large letters.", "Anote o resultado. Com letras grandes.", "Anota el resultado. Con letras grandes."], ["Adequate. That is the nicest word I own.", "Adequado. É a palavra mais gentil que tenho.", "Aceptable. Es la palabra más amable que tengo."]]
+low = [["Good. Now it is worth my full attention.", "Ótimo. Agora vale a minha atenção inteira.", "Bien. Ahora merece toda mi atención."]]
