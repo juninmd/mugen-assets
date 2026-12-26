@@ -6,6 +6,7 @@ import re
 import sys
 import tempfile
 import unittest
+import zipfile
 
 from PIL import Image
 
@@ -17,6 +18,8 @@ from inputs import assign, chord, parse, steals  # noqa: E402
 from kit import BANK, slug  # noqa: E402
 from moves import Moves  # noqa: E402
 from remake import CORE, EX_COST, NOTE, Pictures, fighter  # noqa: E402
+import exact  # noqa: E402
+import story  # noqa: E402
 import words  # noqa: E402
 from story import bond_problems, bonds, load, own_moves, pack_id, problems, rivals  # noqa: E402
 from withheld import WITHHELD  # noqa: E402
@@ -27,6 +30,7 @@ REMADE = {os.path.basename(p)[:-5]: read_toml(p) for p in glob.glob(os.path.join
 EVERY = {**SPECS, **REMADE}
 HAND = os.path.join(HERE, "native", "hand")
 ALREADY_NATIVE = {"BlackWidow", "Goku_SS4", "Goku_SSJ4_Vision"}
+EXACT = {name: exact.spec_of(name) for name in exact.names()}
 
 
 class SpecsTest(unittest.TestCase):
@@ -86,8 +90,31 @@ class SpecsTest(unittest.TestCase):
 
     def test_every_fighter_knows_at_least_two_others_and_each_pair_is_written_once(self):
         found = bonds()
-        self.assertEqual(bond_problems(found, set(EVERY) | ALREADY_NATIVE | {"Goku_SSJ4"}), [])
-        self.assertEqual([n for n in EVERY if len(rivals(n, found)) < 2], [])
+        self.assertEqual(bond_problems(found, set(EVERY) | set(EXACT) | ALREADY_NATIVE | {"Goku_SSJ4"}), [])
+        self.assertEqual([n for n in [*EVERY, *EXACT] if len(rivals(n, found)) < 2], [])
+
+    def test_a_fighter_with_only_the_moves_of_its_author_is_complete_and_credited(self):
+        for name, spec in EXACT.items():
+            self.assertEqual(exact.problems(name), [])
+            self.assertTrue(spec["credit"].strip(), name)
+            self.assertTrue(os.path.exists(os.path.join(ROOT, "umf", f"{name}_UMF.zip")), name)
+            self.assertFalse(os.path.exists(os.path.join(ROOT, "chars", f"{name}.zip")), name)
+
+    def test_a_link_leads_to_a_form_that_the_other_fighter_has(self):
+        links = [f for spec in EXACT.values() for f in exact.forms(spec) if "character" in f]
+        links += [f for name in EVERY for f in story.links(load(name) or {})]
+        targets = {pack_id(name): spec for name, spec in EXACT.items()}
+        for form in links:
+            self.assertIn(form["character"], targets)
+            self.assertLessEqual(form["characterForm"], len(targets[form["character"]]["forms"]))
+
+    def test_the_links_of_a_story_are_in_its_pack(self):
+        for name in EVERY:
+            if wanted := story.links(load(name) or {}):
+                with zipfile.ZipFile(os.path.join(ROOT, "umf", f"{name}_UMF.zip")) as zf:
+                    layer = json.loads(zf.read(f"{name}_UMF/{pack_id(name)}.json"))
+                self.assertEqual([f for f in layer["abilities"]["forms"] if "character" in f], wanted)
+                self.assertEqual(len(layer["speech"]["transform"]), len(layer["abilities"]["forms"]), name)
 
     def test_both_sides_of_a_bond_can_speak_first(self):
         one = {"a": "Itachi", "b": "Pain", "kind": "teammate", "a_opens": ["1", "2", "3"], "b_answers": ["4", "5", "6"], "b_opens": ["7", "8", "9"], "a_answers": ["10", "11", "12"]}
