@@ -31,12 +31,6 @@ def bonds():
     return [b for path in sorted(glob.glob(os.path.join(BONDS, "*.toml"))) for b in read(path)["bond"]]
 
 
-def links(story):
-    """Transformations into another fighter (exact/<Name>.toml): no move of their own, they come after the forms of the story."""
-    return [{"id": f["id"], "name": f["name"], "character": f["character"], "characterForm": f["characterForm"], "cost": 1500, "attack": 1.3, "defense": 1.2,
-             "awakening": {k: f[k] for k in ("element", "emblem", "color", "accent")}} for f in story.get("links", [])]
-
-
 def three_problem(words, limit):
     if len(words) != 3 or not all(isinstance(w, str) and w.strip() for w in words):
         return "needs English, Portuguese and Spanish"
@@ -72,18 +66,22 @@ def move_problem(move, spec):
     return None
 
 
-def problems(name, spec, story):
+def extras(story):
+    """Moves of the story that need no transformation."""
+    return [story["extra"], *story.get("more", [])]
+
+
+def problems(name, spec, story, climbs=None):
+    """`climbs` are the names of the forms that turn the fighter into another one (ladder.py); a fighter on no ladder has none."""
     out = [three_problem(story["motive"], MOTIVE)]
     forms = story["forms"]
-    out.append(None if 2 <= len(forms) <= 3 else "needs two or three forms")
-    out.append(None if spec["form"] in [f["name"] for f in forms] else f"the form {spec['form']!r} of the spec is missing")
+    out.append(None if len(forms) <= 3 and (len(forms) >= 2 or climbs is not None and forms + climbs) else "needs two or three forms")
+    out.append(None if spec["form"] in [*(f["name"] for f in forms), *(climbs or [])] else f"the form {spec['form']!r} of the spec is missing")
     for form in forms:
         out += [three_problem(form["line"], LINE), move_problem(form["move"], spec),
                 None if form["element"] in AURAS else f"aura {form['element']}", None if form["emblem"] in EMBLEMS else f"emblem {form['emblem']}"]
-    for form in story.get("links", []):
-        out += [three_problem(form["line"], LINE), None if form["element"] in AURAS and form["emblem"] in EMBLEMS else f"look of {form['name']}"]
-    out.append(move_problem(story["extra"], spec))
-    names = [story["extra"]["name"], *(f["move"]["name"] for f in forms)]
+    out += [move_problem(move, spec) for move in extras(story)]
+    names = [*(move["name"] for move in extras(story)), *(f["move"]["name"] for f in forms)]
     out.append(None if len(set(names)) == len(names) else "repeats a move name")
     for kind, count in COUNTS.items():
         lines = story["lines"][kind]
@@ -124,8 +122,9 @@ def rivals(name, found):
 
 
 if __name__ == "__main__":
+    from ladder import climbs
     specs = {os.path.basename(p)[:-5]: read(p) for folder in ("specs", "remakes") for p in glob.glob(os.path.join(HERE, folder, "*.toml"))}
-    found = [p for name, spec in sorted(specs.items()) if (story := load(name)) for p in problems(name, spec, story)] + bond_problems(bonds(), set(specs) | {"BlackWidow", "Goku_SSJ4", "Goku_SSJ4_Vision"})
+    found = [p for name, spec in sorted(specs.items()) if (story := load(name)) for p in problems(name, spec, story, climbs(name))] + bond_problems(bonds(), set(specs) | {"BlackWidow", "Goku_SSJ4", "Goku_SSJ4_Vision"})
     import words
     found += [p for name in words.names() for p in words.problems(name)]
     print("\n".join(found) or "ok")

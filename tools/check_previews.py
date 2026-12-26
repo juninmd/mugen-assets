@@ -58,6 +58,19 @@ def def_problems(zf, names, kind, name, warnings):
     return out
 
 
+def umf_ids(folder):
+    """Ids of the fighters of umf/: the name of the one JSON beside the sprites of each zip."""
+    out = set()
+    for f in os.listdir(folder):
+        if f.lower().endswith(".zip"):
+            try:
+                with zipfile.ZipFile(os.path.join(folder, f)) as zf:
+                    out.update(n.split("/")[1][:-5] for n in zf.namelist() if n.count("/") == 1 and n.endswith(".json"))
+            except ZIP_ERRORS:
+                continue
+    return out
+
+
 def umf_problems(path, name, names):
     out = []
     folder = os.path.join(os.path.dirname(path), name)
@@ -85,10 +98,12 @@ def umf_problems(path, name, names):
             for key in ("extends", "spriteSet")
             if fighter.get(key, fighter.get("id")) != fighter.get("id")
         )
+        others = {form["character"]: form.get("id") for form in (fighter.get("abilities") or {}).get("forms") or [] if form.get("character", fighter.get("id")) != fighter.get("id")}
+        hosted = umf_ids(os.path.dirname(path)) if others else set()
         out.extend(
-            f"borrowed fighter: {arc} turns into {form['character']} with form {form.get('id')} (give it a form of its own)"
-            for form in (fighter.get("abilities") or {}).get("forms") or []
-            if form.get("character", fighter.get("id")) != fighter.get("id")
+            f"unknown fighter: {arc} turns into {other} with form {form}, and no zip of umf/ has that id"
+            for other, form in others.items()
+            if other not in hosted
         )
     if f"{name}/sprites/01_idle.png".lower() not in lower and f"{name}/sprites/meta.json".lower() not in lower:
         out.append(f"layout: umf/{name}.zip has no {name}/sprites/01_idle.png (or sprites/meta.json for an exact M.U.G.E.N pack)")

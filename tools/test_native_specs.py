@@ -6,7 +6,6 @@ import re
 import sys
 import tempfile
 import unittest
-import zipfile
 
 from PIL import Image
 
@@ -16,10 +15,10 @@ from build import EMAIL, pack, without_addresses  # noqa: E402
 from bundle import LEXICON, paced, read_toml  # noqa: E402
 from inputs import assign, chord, parse, steals  # noqa: E402
 from kit import BANK, slug  # noqa: E402
+from ladder import climbs  # noqa: E402
 from moves import Moves  # noqa: E402
 from remake import CORE, EX_COST, NOTE, Pictures, fighter  # noqa: E402
 import exact  # noqa: E402
-import story  # noqa: E402
 import words  # noqa: E402
 from story import bond_problems, bonds, load, own_moves, pack_id, problems, rivals  # noqa: E402
 from withheld import WITHHELD  # noqa: E402
@@ -67,7 +66,7 @@ class SpecsTest(unittest.TestCase):
             self.assertIn("do not put it in the public game", note, name)
 
     def test_every_spec_has_a_complete_story(self):
-        self.assertEqual([p for name, spec in EVERY.items() for p in (problems(name, spec, load(name)) if load(name) else [f"{name} has no story"])], [])
+        self.assertEqual([p for name, spec in EVERY.items() for p in (problems(name, spec, load(name), climbs(name)) if load(name) else [f"{name} has no story"])], [])
 
     def test_a_fighter_with_a_hand_made_layer_tells_a_story_too(self):
         for path in glob.glob(os.path.join(HAND, "*.toml")):
@@ -102,19 +101,10 @@ class SpecsTest(unittest.TestCase):
 
     def test_a_link_leads_to_a_form_that_the_other_fighter_has(self):
         links = [f for spec in EXACT.values() for f in exact.forms(spec) if "character" in f]
-        links += [f for name in EVERY for f in story.links(load(name) or {})]
         targets = {pack_id(name): spec for name, spec in EXACT.items()}
         for form in links:
             self.assertIn(form["character"], targets)
             self.assertLessEqual(form["characterForm"], len(targets[form["character"]]["forms"]))
-
-    def test_the_links_of_a_story_are_in_its_pack(self):
-        for name in EVERY:
-            if wanted := story.links(load(name) or {}):
-                with zipfile.ZipFile(os.path.join(ROOT, "umf", f"{name}_UMF.zip")) as zf:
-                    layer = json.loads(zf.read(f"{name}_UMF/{pack_id(name)}.json"))
-                self.assertEqual([f for f in layer["abilities"]["forms"] if "character" in f], wanted)
-                self.assertEqual(len(layer["speech"]["transform"]), len(layer["abilities"]["forms"]), name)
 
     def test_both_sides_of_a_bond_can_speak_first(self):
         one = {"a": "Itachi", "b": "Pain", "kind": "teammate", "a_opens": ["1", "2", "3"], "b_answers": ["4", "5", "6"], "b_opens": ["7", "8", "9"], "a_answers": ["10", "11", "12"]}

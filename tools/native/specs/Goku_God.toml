@@ -1,0 +1,47 @@
+name = "Goku Super Saiyan God"
+from = "Goku_Base"
+credit = "Mikel8888"
+series = "Dragon Ball Super"
+nation = "saiyan"
+team = "z_fighters"
+style = "ki"
+align = "hero"
+tags = ["balanced", "ki", "technique"]
+title = ["The God Born of Five Hearts", "O Deus Nascido de Cinco Corações", "El Dios Nacido de Cinco Corazones"]
+bio = [
+  "Five Saiyans of pure heart lent him their light so he could stand before Beerus. He lost the fight and kept the warmth of it.",
+  "Cinco Saiyajins de coração puro lhe deram sua luz para enfrentar Bills. Ele perdeu a luta e ficou com o calor dela.",
+  "Cinco Saiyajin de corazón puro le dieron su luz para enfrentar a Bills. Perdió la pelea y se quedó con su calor.",
+]
+quotes = ["So this is the ki of a god!", "I can feel all five of them.", "I can't sense you either. Fair is fair!"]
+element = "fire"
+weak = "water"
+color = "#ff4a5a"
+accent = "#ffc0a0"
+emblem = "eclipse"
+form = "Super Saiyan Blue"
+passive = "regen"
+height = 85
+scale = 1.85
+attack = 2
+specials = [
+  { do = "pillar", name = "Ritual of Six Lights", pose = 1000, n = 6 },
+  { do = "blink", name = "Heat Haze Step", pose = 210 },
+  { do = "wave", name = "Crimson Tide", pose = 1400, size = 46 },
+]
+super = { do = "beam", name = "God Kamehameha", pose = 1400, size = 17, color = "#ff5a4a" }
+ultimate = { do = "nova", name = "Three Blows That Shook Everything", pose = 1000, size = 74, hits = 3 }
+
+[paint]
+hair = ["#3a0612", "#8e1230", "#c81e40", "#f0506a"]
+tint = [
+  { groups = [550, 560, 570, 575, 1260, 1681, 3030, 3040, 3050], ramp = ["#000000", "#4a0410", "#a80f22", "#f0402a", "#ffb060", "#fff2c8"] },
+  { groups = [7052, 9007, 9008, 8200], ramp = ["#000000", "#4a0410", "#a80f22", "#f0402a", "#ffb060", "#fff2c8"] },
+]
+photo = [
+  { sprite = [9000, 1], kind = "ink", ramp = ["#1a0008", "#b81a3c", "#e8486a", "#ff9aa2"], box = [0, 0, 120, 75] },
+  { sprite = [9000, 2], kind = "ink", ramp = ["#1a0008", "#b81a3c", "#e8486a", "#ff9aa2"], box = [0, 0, 300, 190] },
+  { sprite = [9000, 0], kind = "ink", ramp = ["#1a0008", "#b81a3c", "#e8486a", "#ff9aa2"], box = [0, 0, 25, 12] },
+  { sprite = [9000, 3], kind = "flame", ramp = ["#000000", "#4a0410", "#a80f22", "#f0402a", "#ffb060", "#fff2c8"], keep = [[195, 120, 545, 200], [60, 180, 600, 200]] },
+  { sprite = [9000, 3], kind = "ink", ramp = ["#1a0008", "#b81a3c", "#e8486a", "#ff9aa2"], box = [205, 0, 395, 62] },
+]

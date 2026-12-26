@@ -7,9 +7,10 @@ import tomllib
 from effects import Effects
 from inputs import assign, chord
 from kit import slug
+from ladder import links, steps_after
 from moves import Moves
 from poses import Poses
-from story import links
+from story import extras
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SPEEDS = ("velocity.walk.fwd.x", "velocity.walk.back.x", "velocity.run.fwd.x", "velocity.run.back.x", "velocity.run.back.y", "velocity.run.fwd.y",
@@ -145,13 +146,13 @@ def awakened_forms(kit, story, original, typed):
     return forms, since, [m for _, m in built]
 
 
-def speech(story):
+def speech(story, name=None):
     lines = story["lines"]
     out = {key: [three(line) for line in lines[mine]] for key, mine in (("intro", "intro"), ("taunt", "taunt"), ("win", "win"), ("lowLife", "low"))}
-    return {**out, "transform": [three(f["line"]) for f in [*story["forms"], *story.get("links", [])]]}
+    return {**out, "transform": [three(f["line"]) for f in [*story["forms"], *steps_after(name)]]}
 
 
-def native_layer(spec, folder, base, story=None, rivalries=None):
+def native_layer(spec, folder, base, story=None, rivalries=None, name=None):
     mugen = base["mugen"]
     with open(os.path.join(folder, "sprites", "meta.json")) as fh:
         meta = json.load(fh)
@@ -175,10 +176,12 @@ def native_layer(spec, folder, base, story=None, rivalries=None):
     original = commands(mugen["cmd"]["text"])
     forms, since, unlocked = [], {}, []
     if story:
-        extra = kit.build(story["extra"], "special")
-        extra["input"] = assign([extra["id"]], [], [], [*original, *(m["input"] for m in built)])[extra["id"]]
-        built.append(extra)
+        for told in extras(story):
+            extra = kit.build(told, "special")
+            extra["input"] = assign([extra["id"]], [], [], [*original, *(m["input"] for m in built)])[extra["id"]]
+            built.append(extra)
         forms, since, unlocked = awakened_forms(kit, story, original, [m["input"] for m in built])
+        forms += links(name, LEXICON["aura"])
         built += signature_combo(kit, poses, spec, original)
     numbers = {k: v for k, v in paced(found, spec["scale"]).items()} if spec["scale"] != 1 else {}
     if spec.get("attack"):
@@ -195,4 +198,4 @@ def native_layer(spec, folder, base, story=None, rivalries=None):
             "form": spec["form"], "awakening": {"element": LEXICON["aura"].get(spec["element"], spec["element"]), "emblem": spec["emblem"], "color": spec["color"], "accent": spec["accent"]},
             "passives": LEXICON["passive"][spec["passive"]], **({"mugenScale": spec["scale"]} if spec["scale"] != 1 else {}),
             **({"mugenConstants": numbers} if numbers else {}), "mugenAnims": poses.made, "anims": fx.anims, "moves": built, "scripts": {"cns": cns},
-            **({"abilities": {"forms": [*forms, *links(story)]}, "speech": speech(story)} if story else {}), **({"rivals": rivalries} if rivalries else {})}
+            **({"abilities": {"forms": forms}, "speech": speech(story, name)} if story else {}), **({"rivals": rivalries} if rivalries else {})}
