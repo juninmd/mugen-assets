@@ -8,6 +8,9 @@ HERE = Path(__file__).resolve().parent
 def fingerprint(name):
     files = [HERE / "recipes" / "base.toml", HERE / "recipes" / f"{name}.toml"]
     files += [HERE / kind / f"{name}.json" for kind in ("scales", "tunes", "forms")]
+    extra = HERE / "extra" / name
+    if extra.exists():
+        files += sorted(extra.glob("*.png"))
     total = hashlib.sha256()
     for path in files:
         if path.exists():
