@@ -66,6 +66,79 @@ def wire_dizzy(doc, sheet):
     doc["anims"]["dizzy"] = {"frames": [loose(f) for f in ("dizzyL*10", "dizzy0*8", "dizzyR*10", "dizzy0*8")]}
 
 
+def wire_move_extras(doc, sheet):
+    """Give moves that reuse another move's animation their own animation when dedicated sprites exist."""
+    import copy
+    import motion
+    from kit import sprite
+    by_id = {m["id"]: m for m in doc["moves"]}
+    anims = doc["anims"]
+
+    def make_variants(stem):
+        src = sheet.art[stem]
+        floor, unit = sheet.floor(stem), sheet.unit(stem)
+        sheet.add(stem + "_pre", motion.bend(src, floor, lean=-0.035, squash=0.96, unit=unit), stem)
+        sheet.add(stem + "_hold", motion.bend(src, floor, lean=0.02, squash=0.985, unit=unit), stem)
+        sheet.add(stem + "_out", motion.bend(src, floor, lean=-0.015, squash=0.99, unit=unit), stem)
+
+    swaps = [
+        ("slide", "slide0", "footF"),
+        ("overhead", "overhead0", "handF"),
+        ("launcher", "launch0", "handF"),
+        ("divekick", "dive0", "footF"),
+    ]
+    for mid, stem, part in swaps:
+        if stem not in sheet.art or mid not in by_id:
+            continue
+        move = by_id[mid]
+        src_anim = move["anim"]
+        if src_anim == mid or src_anim not in anims:
+            continue
+        make_variants(stem)
+        frames = copy.deepcopy(anims[src_anim]["frames"])
+        hit_idx = [i for i, f in enumerate(frames) if f.get("hit")]
+        first_hit = hit_idx[0] if hit_idx else len(frames) // 2
+        last_hit = hit_idx[-1] if hit_idx else first_hit
+        for i, f in enumerate(frames):
+            if "effect" in f:
+                continue
+            if i < first_hit:
+                f["pose"] = stem + "_pre"
+            elif i <= last_hit:
+                f["pose"] = stem
+                if f.get("hit"):
+                    f["hit"] = {k: v for k, v in f["hit"].items() if k != "box"}
+                    f["hit"]["part"] = part
+            elif i == last_hit + 1:
+                f["pose"] = stem + "_hold"
+            elif i < len(frames) - 1:
+                f["pose"] = stem + "_out"
+        anims[mid] = {"frames": frames}
+        move["anim"] = mid
+
+    if "ult0" in sheet.art:
+        ult = next((m for m in doc["moves"] if m["id"].startswith("ult_")), None)
+        if ult and ult["anim"] != ult["id"] and ult["anim"] in anims:
+            make_variants("ult0")
+            frames = copy.deepcopy(anims[ult["anim"]]["frames"])
+            remap = {
+                "16_power1_pre": "ult0_pre",
+                "16_power1": "ult0",
+                "04_special_in": "ult0_pre",
+                "04_special_full": "ult0",
+                "04_special_out": "ult0_hold",
+            }
+            for f in frames:
+                p = sprite(f)
+                if p in remap:
+                    f["pose"] = remap[p]
+                    if f.get("hit"):
+                        f["hit"] = {k: v for k, v in f["hit"].items() if k != "box"}
+                        f["hit"]["part"] = "handF"
+            anims[ult["id"]] = {"frames": frames}
+            ult["anim"] = ult["id"]
+
+
 def prepare(name, source):
     """Everything up to the final frame list; the drawings are ready and only numbers are missing."""
     scales = json.loads((HERE / "scales" / f"{name}.json").read_text())
@@ -93,6 +166,7 @@ def prepare(name, source):
     kit.renumber()
     kit.low_kicks()
     kit.patch()
+    wire_move_extras(doc, sheet)
     return root, data, kit
 
 
