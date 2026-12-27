@@ -138,6 +138,28 @@ def wire_move_extras(doc, sheet):
             anims[ult["id"]] = {"frames": frames}
             ult["anim"] = ult["id"]
 
+    if "draw0" in sheet.art and "draw" in anims:
+        anims["draw"] = {"frames": [{"pose": "draw0", "ticks": -1}]}
+
+    anim_remaps = [
+        ("corvos", "corvos0", {"06_victory_pre": "corvos0_pre", "06_victory": "corvos0", "win0": "corvos0_out"}),
+        ("corvosEx", "corvos0", {"06_victory_pre": "corvos0_pre", "06_victory": "corvos0", "win0": "corvos0_out"}),
+        ("kageCounter", "counter0", {"guard_pre": "counter0_pre", "guard": "counter0", "crouchGuard": "counter0"}),
+        ("tsukuyomi", "tsukuyomi0", {"15_power0_pre": "tsukuyomi0_pre", "15_power0": "tsukuyomi0"}),
+        ("super", "susanoo0", {"16_power1_pre": "susanoo0_pre", "16_power1": "susanoo0"}),
+    ]
+    made = set()
+    for aname, stem, mapping in anim_remaps:
+        if stem not in sheet.art or aname not in anims:
+            continue
+        if stem not in made:
+            make_variants(stem)
+            made.add(stem)
+        for f in anims[aname]["frames"]:
+            p = sprite(f)
+            if p in mapping:
+                f["pose"] = mapping[p]
+
 
 def prepare(name, source):
     """Everything up to the final frame list; the drawings are ready and only numbers are missing."""
