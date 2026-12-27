@@ -88,7 +88,92 @@
   "format": "umf/2",
   "id": "goku_ssj4_umf",
   "intro": "I waited years for someone tall enough to hit me here.",
-  "moves": [],
+  "moves": [
+    {
+      "anim": "3601",
+      "cost": 0,
+      "hits": [
+        {
+          "airKnockback": [
+            -2.0,
+            -4.0
+          ],
+          "at": 1,
+          "damage": 84.0,
+          "hitstun": 18,
+          "knockback": [
+            -2.5,
+            0.0
+          ],
+          "level": "medium"
+        }
+      ],
+      "id": "goku_ssj4_spirit_step",
+      "input": "~D, DF, F, x",
+      "kind": "special",
+      "name": "Goku SSJ4 Spirit Step"
+    },
+    {
+      "afterimage": {
+        "at": 1,
+        "framegap": 2,
+        "length": 8,
+        "time": 28,
+        "trans": "add"
+      },
+      "anim": "1450",
+      "cost": 1000,
+      "hits": [
+        {
+          "airKnockback": [
+            -0.7,
+            -2.0
+          ],
+          "at": 1,
+          "damage": 110.0,
+          "hitstun": 16,
+          "knockback": [
+            -0.7,
+            0.0
+          ],
+          "level": "light"
+        },
+        {
+          "airKnockback": [
+            -0.7,
+            -2.0
+          ],
+          "at": 3,
+          "damage": 110.0,
+          "hitstun": 16,
+          "knockback": [
+            -0.7,
+            0.0
+          ],
+          "level": "light"
+        },
+        {
+          "airKnockback": [
+            -2.5,
+            -5.0
+          ],
+          "at": 5,
+          "damage": 110.0,
+          "hitstun": 24,
+          "knockback": [
+            -3.0,
+            -6.0
+          ],
+          "launch": true,
+          "level": "heavy"
+        }
+      ],
+      "id": "goku_ssj4_spirit_art",
+      "input": "~D, DF, F, x+y",
+      "kind": "super",
+      "name": "Goku SSJ4 Spirit Art"
+    }
+  ],
   "mugen": {
     "added": {
       "anims": [
@@ -15234,6 +15319,9 @@
     }
   },
   "name": "Goku SSJ4",
+  "passives": {
+    "meterRegen": 0.4
+  },
   "profile": {
     "affiliation": {
       "en": "Z Fighters",
@@ -15581,8 +15669,10 @@
     ]
   },
   "stats": {
-    "attack": 100.0,
-    "defense": 100.0,
+    "airDashes": 1,
+    "airJumps": 1,
+    "attack": 100,
+    "defense": 100,
     "height": 40.0,
     "jump": [
       -9.0,
@@ -15590,15 +15680,15 @@
       0.0,
       4.0
     ],
-    "life": 1000.0,
-    "power": 3000.0,
+    "life": 1000,
+    "power": 3000,
     "run": [
-      0.0,
-      0.0
+      6.88,
+      5.64
     ],
     "walk": [
-      4.0,
-      4.0
+      3.8,
+      3.2
     ],
     "width": [
       10.0,

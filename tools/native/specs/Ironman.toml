@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "beam", name = "Overcharged Unibeam", pose = 1250, size = 18 }
 ultimate = { do = "rain", name = "House Party Protocol", pose = 3100, n = 12, shape = "bolt", size = 18 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Iron Man Volt Lance"
+newSuper = "Iron Man Volt Judgement"

@@ -31,3 +31,12 @@ specials = [
 ]
 super = { do = "rain", name = "Hailstorm Fury", pose = 3000, n = 11, size = 15, element = "ice", color = "#a8e8ff", damage = 365 }
 ultimate = { do = "bolt", name = "Goddess of the Tempest", pose = 3100, n = 7, size = 26, damage = 400 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Storm Volt Lance"
+newSuper = "Storm Volt Judgement"

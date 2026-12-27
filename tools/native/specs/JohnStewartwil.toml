@@ -29,3 +29,12 @@ specials = [
 ]
 super = { do = "rain", name = "Orbital Battery", pose = 3000, n = 8, size = 18 }
 ultimate = { do = "beam", name = "Blackest Night Breaker", pose = 3400, size = 20 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Green Lantern John Stewart Radiance Lance"
+newSuper = "Green Lantern John Stewart Radiance Judgement"

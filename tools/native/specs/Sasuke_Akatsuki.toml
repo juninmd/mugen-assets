@@ -31,3 +31,12 @@ specials = [
 ]
 super = { do = "bolt", name = "Kirin", pose = 1400, n = 3, size = 26 }
 ultimate = { do = "rush", name = "Chidori Blade Storm", pose = [200, 210, 300, 310, 1200, 1210, 420], speed = 7 }
+
+[balance]
+archetype = "rushdown"
+life = 1000
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Sasuke Uchiha Volt Rush"
+newSuper = "Sasuke Uchiha Volt Tempest"

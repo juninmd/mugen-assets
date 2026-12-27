@@ -31,3 +31,12 @@ specials = [
 ]
 super = { do = "nova", name = "Seventy-Two Hours", pose = 310, size = 62 }
 ultimate = { do = "pillar", name = "Amaterasu Inferno", pose = 1400, n = 6, size = 32 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 98
+defense = 100
+meterRegen = 0.32
+newSpecial = "Itachi Uchiha Ember Lance"
+newSuper = "Itachi Uchiha Ember Judgement"

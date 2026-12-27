@@ -29,3 +29,12 @@ specials = [
 ]
 super = { do = "rush", name = "Genei Assault", pose = [200, 210, 300, 350, 1000, 1300], speed = 5.5 }
 ultimate = { do = "bolt", name = "Heavenly Dragon Descent", pose = 3050, n = 6 }
+
+[balance]
+archetype = "rushdown"
+life = 940
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Yun Lee Volt Rush"
+newSuper = "Yun Lee Volt Tempest"

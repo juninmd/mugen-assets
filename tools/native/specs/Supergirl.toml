@@ -31,3 +31,12 @@ specials = [
 ]
 super = { do = "beam", name = "Heat Vision Max", pose = 1025, size = 15 }
 ultimate = { do = "rush", name = "Solar Meteor", pose = [200, 210, 1100, 1104, 1150, 3203], speed = 8 }
+
+[balance]
+archetype = "rushdown"
+life = 1000
+attack = 110
+defense = 99
+meterRegen = 0.45
+newSpecial = "Supergirl Ember Rush"
+newSuper = "Supergirl Ember Tempest"

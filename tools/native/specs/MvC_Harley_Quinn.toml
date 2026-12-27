@@ -31,3 +31,12 @@ specials = [
 ]
 super = { do = "rush", name = "Roller Derby Riot", pose = [200, 210, 1100, 1400, 1800], speed = 6 }
 ultimate = { do = "rain", name = "Big Top Finale", pose = 3000, n = 12, shape = "impact", size = 18 }
+
+[balance]
+archetype = "rushdown"
+life = 1000
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Harley Quinn Ember Rush"
+newSuper = "Harley Quinn Ember Tempest"

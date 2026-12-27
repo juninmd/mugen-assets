@@ -32,3 +32,12 @@ specials = [
 ]
 super = { do = "pillar", name = "Mountain Breaker", pose = 1400, n = 4, size = 32, element = "earth", color = "#c8a06a" }
 ultimate = { do = "rush", name = "One Hundred Healings Fist", pose = [200, 210, 220, 300, 310, 1100, 1500], speed = 6.5 }
+
+[balance]
+archetype = "allrounder"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.40
+newSpecial = "Tsunade Stone Step"
+newSuper = "Tsunade Stone Art"

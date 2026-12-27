@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "shot", name = "Power of the Pantheon", pose = 1117, n = 1, size = 36, speed = 7, shape = "orb" }
 ultimate = { do = "bolt", name = "Fury of Six Gods", pose = 1123, n = 6, size = 30 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Black Adam Volt Lance"
+newSuper = "Black Adam Volt Judgement"

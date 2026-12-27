@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "pillar", name = "Wood Cutting Jutsu", pose = 310, n = 5, size = 26, element = "earth", color = "#a88a5a" }
 ultimate = { do = "wave", name = "Uchiha Flame Formation", pose = 1100, n = 4, size = 54, element = "fire", color = "#ff5a2a" }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 98
+defense = 100
+meterRegen = 0.32
+newSpecial = "Obito Uchiha Umbra Lance"
+newSuper = "Obito Uchiha Umbra Judgement"

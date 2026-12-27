@@ -29,3 +29,12 @@ specials = [
 ]
 super = { do = "shot", name = "Tiger Cannon", pose = 3000, n = 1, size = 46, speed = 6, shape = "orb" }
 ultimate = { do = "rush", name = "Emperor's Return", pose = [200, 210, 1100, 1103, 1200, 1150, 3061], speed = 5.5 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Sagat Ember Lance"
+newSuper = "Sagat Ember Judgement"

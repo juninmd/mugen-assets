@@ -121,3 +121,14 @@ intro = [["Stand straight. I dislike hitting people who slouch.", "Fique reto. N
 taunt = [["Was that the attack, or the warm-up for it?", "Isso foi o ataque ou o aquecimento?", "¿Eso fue el ataque o el calentamiento?"], ["I have had sparring dummies with better footwork.", "Já treinei com bonecos que pisavam melhor.", "He entrenado con muñecos que pisaban mejor."]]
 win = [["Write the result down. Use large letters.", "Anote o resultado. Com letras grandes.", "Anota el resultado. Con letras grandes."], ["Adequate. That is the nicest word I own.", "Adequado. É a palavra mais gentil que tenho.", "Aceptable. Es la palabra más amable que tengo."]]
 low = [["Good. Now it is worth my full attention.", "Ótimo. Agora vale a minha atenção inteira.", "Bien. Ahora merece toda mi atención."]]
+
+[[moves]]
+do = "rush"
+name = "Vegeta HD 3.0 Volt Lance"
+pose = 230
+
+[[moves]]
+do = "nova"
+name = "Vegeta HD 3.0 Volt Judgement"
+pose = 2600
+super = true

@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "pillar", name = "Crimson Bands of Cyttorak", pose = 3000, n = 4, color = "#ff3a3a", size = 26 }
 ultimate = { do = "clones", name = "Images of Ikonn", pose = 3100, body = 20, n = 6 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 106
+defense = 100
+meterRegen = 0.32
+newSpecial = "Doctor Strange Radiance Lance"
+newSuper = "Doctor Strange Radiance Judgement"

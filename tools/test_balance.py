@@ -1,0 +1,239 @@
+"""Every UMF fighter stays inside its archetype budget, has its new kit and keeps valid references."""
+import copy
+import glob
+import json
+import os
+import sys
+import unittest
+import zipfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path[:0] = [HERE, os.path.join(HERE, "native")]
+import balance  # noqa: E402
+import balance_rules as R  # noqa: E402
+import inputs  # noqa: E402
+
+UMF = os.path.join(ROOT, "umf")
+
+
+def pack_paths():
+    return sorted(glob.glob(os.path.join(UMF, "*_UMF.zip")))
+
+
+def fighter_name(path):
+    return os.path.basename(path)[:-8]
+
+
+class BudgetRulesTest(unittest.TestCase):
+    def test_every_archetype_has_a_complete_budget(self):
+        needed = {"life", "attack", "defense", "walk_fwd", "walk_back", "run_fwd", "run_back", "jump_y",
+                  "air_jumps", "air_dashes", "speed", "meter_regen", "special_mult", "super_mult", "normal_mult"}
+        for name, budget in R.ARCHETYPES.items():
+            self.assertLessEqual(needed, set(budget), name)
+            for key in ("life", "attack", "defense", "walk_fwd", "walk_back", "run_fwd", "run_back", "jump_y", "speed"):
+                lo, hi = budget[key]
+                self.assertLessEqual(lo, hi, f"{name}.{key}")
+
+    def test_archetype_tradeoffs_are_explicit(self):
+        a, r, g = R.ARCHETYPES["allrounder"], R.ARCHETYPES["rushdown"], R.ARCHETYPES["glass"]
+        b, z, boss = R.ARCHETYPES["bruiser"], R.ARCHETYPES["zoner"], R.ARCHETYPES["boss"]
+        self.assertLess(g["life"][1], r["life"][1])
+        self.assertLess(r["life"][1], a["life"][1])
+        self.assertGreater(r["run_fwd"][0], a["run_fwd"][0])
+        self.assertGreater(g["run_fwd"][0], r["run_fwd"][0])
+        self.assertGreater(b["life"][0], a["life"][1])
+        self.assertGreaterEqual(b["defense"][0], a["defense"][1])
+        self.assertGreater(b["attack"][0], a["attack"][1])
+        self.assertLessEqual(b["run_fwd"][1], a["run_fwd"][0])
+        self.assertLess(z["special_mult"], a["special_mult"])
+        self.assertGreater(boss["life"][0], b["life"][1])
+        self.assertLess(boss["meter_regen"], a["meter_regen"])
+
+    def test_new_move_names_are_unique_per_fighter(self):
+        for path in pack_paths() or [None]:
+            if path is None:
+                self.skipTest("zips are not in this clone")
+            with zipfile.ZipFile(path) as zf:
+                entry = next(n for n in zf.namelist() if n.count("/") == 1 and n.endswith(".json"))
+                doc = json.loads(zf.read(entry))
+            name = fighter_name(path)
+            moves = R.new_moves(name, doc)
+            self.assertEqual([m["kind"] for m in moves], ["special", "super"], name)
+            self.assertEqual(len({m["id"] for m in moves}), 2, name)
+
+
+class RosterBalanceTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        paths = pack_paths()
+        if not paths:
+            raise unittest.SkipTest("zips are not in this clone")
+        cls.entries = {}
+        for path in paths:
+            name = fighter_name(path)
+            with zipfile.ZipFile(path) as zf:
+                entry = next(n for n in zf.namelist() if n.count("/") == 1 and n.endswith(".json"))
+                doc = json.loads(zf.read(entry))
+                meta_path = f"{name}_UMF/sprites/meta.json"
+                meta = json.loads(zf.read(meta_path)) if meta_path in zf.namelist() else {}
+                files = {os.path.splitext(os.path.basename(n))[0] for n in zf.namelist() if "/sprites/" in n and "/snd_" in n}
+            sounds = {tuple(map(int, f.split("_")[1:3])) for f in files}
+            sounds |= {tuple(s) if isinstance(s, list) else s for s in meta.get("sounds", [])}
+            anims = set(doc.get("anims") or {}) | set((doc.get("mugen") or {}).get("anims") or {}) | set(doc.get("mugenAnims") or {})
+            cls.entries[name] = (doc, anims, sounds)
+
+    def test_every_pack_is_idempotent_and_inside_its_budget(self):
+        for name, (doc, _anims, _sounds) in self.entries.items():
+            with self.subTest(name):
+                again = copy.deepcopy(doc)
+                balance.apply_document(again, name)
+                self.assertEqual(json.dumps(again, sort_keys=True), json.dumps(doc, sort_keys=True), name)
+                arch = R.classify(name, doc)
+                b = R.ARCHETYPES[arch]
+                s = doc["stats"]
+                for key, statkey in (("life", "life"), ("attack", "attack"), ("defense", "defense")):
+                    lo, hi = b[key]
+                    self.assertGreaterEqual(s[statkey], lo, f"{name}.{statkey}")
+                    self.assertLessEqual(s[statkey], hi, f"{name}.{statkey}")
+                for key, idx, field in (("walk_fwd", 0, "walk"), ("walk_back", 1, "walk"),
+                                        ("run_fwd", 0, "run"), ("run_back", 1, "run")):
+                    lo, hi = b[key]
+                    self.assertTrue(lo <= s[field][idx] <= hi, f"{name}.{key}={s[field][idx]}")
+                self.assertTrue(b["jump_y"][0] <= s["jump"][0] <= b["jump_y"][1], name)
+                for key, statkey in (("air_jumps", "airJumps"), ("air_dashes", "airDashes")):
+                    expected = b[key]
+                    if isinstance(expected, tuple):
+                        self.assertTrue(expected[0] <= s[statkey] <= expected[1], f"{name}.{statkey}")
+                    else:
+                        self.assertEqual(s[statkey], expected, name)
+                self.assertEqual(s["power"], R.POWER_MAX, name)
+                self.assertAlmostEqual(doc["passives"]["meterRegen"], b["meter_regen"], places=3, msg=name)
+                if "speed" in doc:
+                    lo, hi = b["speed"]
+                    self.assertTrue(lo <= doc["speed"] <= hi, f"{name}.speed")
+
+    def test_every_fighter_has_its_new_special_and_super(self):
+        for name, (doc, anims, sounds) in self.entries.items():
+            with self.subTest(name):
+                expected = R.new_moves(name, doc)
+                moves = {m.get("id"): m for m in doc.get("moves") or []}
+                for spec in expected:
+                    self.assertIn(spec["id"], moves, name)
+                    move = moves[spec["id"]]
+                    self.assertEqual(move["name"], spec["name"])
+                    self.assertEqual(move["kind"], spec["kind"])
+                    self.assertEqual(move["cost"], spec["cost"])
+                    self.assertTrue(move.get("input"))
+                    self.assertIsNotNone(move.get("anim"), f"{name}:{move['id']}")
+                    self.assertIn(str(move["anim"]), anims, f"{name}:{move['id']}")
+                special, super_move = expected
+                self.assertNotEqual(moves[special["id"]]["input"], moves[super_move["id"]]["input"])
+
+    def test_damage_costs_and_hitstun_follow_the_budget(self):
+        for name, (doc, _anims, _sounds) in self.entries.items():
+            with self.subTest(name):
+                arch = R.classify(name, doc)
+                b = R.ARCHETYPES[arch]
+                for move in doc.get("moves") or []:
+                    kind = move.get("kind")
+                    if kind == "special" and move.get("cost") is not None:
+                        self.assertIn(move["cost"], (0, 250, 500), f"{name}:{move.get('id')}")
+                    if kind == "super":
+                        self.assertIn(move["cost"], (1000, 3000), f"{name}:{move.get('id')}")
+                    target = balance._target_damage(move, arch, b)
+                    total = balance.move_damage(move)
+                    if target is not None and total > 0:
+                        self.assertLessEqual(abs(total - target), 1.0,
+                                             f"{name}:{move.get('id')} {total} != {target}")
+                    for hit in move.get("hits") or []:
+                        if "hitstun" in hit:
+                            self.assertTrue(12 <= hit["hitstun"] <= 24, f"{name}:{move.get('id')}")
+                for form in (doc.get("abilities") or {}).get("forms") or []:
+                    if "character" not in form:
+                        if isinstance(form.get("attack"), (int, float)):
+                            self.assertTrue(1.15 <= form["attack"] <= 1.35, f"{name}:{form.get('id')}")
+                        if isinstance(form.get("defense"), (int, float)):
+                            self.assertTrue(1.10 <= form["defense"] <= 1.30, f"{name}:{form.get('id')}")
+
+    def test_new_inputs_do_not_conflict_with_any_command(self):
+        for name, (doc, _anims, _sounds) in self.entries.items():
+            with self.subTest(name):
+                expected = R.new_moves(name, doc)
+                new_ids = {m["id"] for m in expected}
+                taken = []
+                for move in doc.get("moves") or []:
+                    if move.get("id") in new_ids:
+                        continue
+                    if move.get("input"):
+                        taken.append(inputs.parse(move["input"]))
+                for form in (doc.get("abilities") or {}).get("forms") or []:
+                    for move in form.get("moves") or []:
+                        if move.get("input"):
+                            taken.append(inputs.parse(move["input"]))
+                for value in (doc.get("abilities") or {}).values():
+                    if isinstance(value, dict) and isinstance(value.get("input"), str):
+                        taken.append(inputs.parse(value["input"]))
+                for command in (doc.get("scripts") or {}).get("commands") or []:
+                    if isinstance(command, dict) and command.get("input"):
+                        taken.append(inputs.parse(command["input"]))
+                text = ((doc.get("mugen") or {}).get("cmd") or {}).get("text") or ""
+                import re
+                taken += [inputs.parse(c) for c in re.findall(r"(?im)^\s*command\s*=\s*([^\r\n]+)", text)]
+                taken = [t for t in taken if t[0] and t[1]]
+                moves = {m.get("id"): m for m in doc.get("moves") or []}
+                for spec in expected:
+                    ours = inputs.parse(moves[spec["id"]]["input"])
+                    self.assertFalse(any(ours == t or inputs.steals(ours, t) for t in taken),
+                                     f"{name}:{spec['id']} {moves[spec['id']]['input']} conflicts")
+
+    def test_every_move_reference_exists_in_the_pack(self):
+        for name, (doc, anims, sounds) in self.entries.items():
+            with self.subTest(name):
+                all_moves = [*(doc.get("moves") or []),
+                             *(m for f in (doc.get("abilities") or {}).get("forms") or [] for m in f.get("moves") or [])]
+                for move in all_moves:
+                    if move.get("anim") is not None:
+                        self.assertIn(str(move["anim"]), anims, f"{name}:{move.get('id')}")
+                    for vfx in move.get("vfx") or []:
+                        self.assertIn(str(vfx.get("anim")), anims, f"{name}:{move.get('id')}")
+                    projectiles = move.get("projectile") or []
+                    if isinstance(projectiles, dict):
+                        projectiles = [projectiles]
+                    for projectile in projectiles:
+                        for key in ("anim", "hitAnim"):
+                            if projectile.get(key) is not None:
+                                self.assertIn(str(projectile[key]), anims, f"{name}:{move.get('id')}")
+                    for sound in move.get("sounds") or []:
+                        if not sound.get("fight"):
+                            self.assertIn(tuple(sound["snd"]), sounds, f"{name}:{move.get('id')}")
+
+    def test_sources_carry_the_same_budget_and_new_moves(self):
+        import tomllib
+        specs = glob.glob(os.path.join(ROOT, "tools", "native", "specs", "*.toml"))
+        for path in specs:
+            name = os.path.basename(path)[:-5]
+            if name not in self.entries:
+                continue
+            doc = self.entries[name][0]
+            with open(path, encoding="utf-8") as fh:
+                spec = tomllib.loads(fh.read())
+            block = spec.get("balance")
+            self.assertIsInstance(block, dict, name)
+            self.assertEqual(block["life"], doc["stats"]["life"], name)
+            self.assertEqual(block["attack"], doc["stats"]["attack"], name)
+            self.assertEqual(block["defense"], doc["stats"]["defense"], name)
+        for path in glob.glob(os.path.join(ROOT, "tools", "kits3d", "*.json")):
+            with open(path, encoding="utf-8") as fh:
+                kit = json.load(fh)
+            if "id" not in kit:
+                continue
+            match = next((n for n in self.entries if n.lower() == kit["id"] or n.lower().startswith(kit["id"] + "_")), None)
+            if match:
+                doc = self.entries[match][0]
+                self.assertEqual(kit["stats"], doc["stats"], match)
+                self.assertEqual(len(kit["moves"]), len(doc["moves"]), match)
+
+
+if __name__ == "__main__":
+    unittest.main()

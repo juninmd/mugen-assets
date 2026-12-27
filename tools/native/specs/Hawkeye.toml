@@ -29,3 +29,12 @@ specials = [
 ]
 super = { do = "rain", name = "Gimlet Barrage", pose = 3000, n = 8, shape = "bolt", size = 14, damage = 310 }
 ultimate = { do = "rush", name = "Ronin's Path", pose = [200, 210, 220, 240, 1200, 1300, 1302], speed = 6, damage = 375 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Hawkeye Volt Lance"
+newSuper = "Hawkeye Volt Judgement"

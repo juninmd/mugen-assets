@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "pillar", name = "Fire Pits of Apokolips", pose = 3000, n = 4, size = 30 }
 ultimate = { do = "beam", name = "Omega Sanction", pose = 3000, size = 18 }
+
+[balance]
+archetype = "boss"
+life = 1400
+attack = 112
+defense = 108
+meterRegen = 0.24
+newSpecial = "Darkseid Umbra Decree"
+newSuper = "Darkseid Umbra Cataclysm"

@@ -29,3 +29,12 @@ specials = [
 ]
 super = { do = "shot", name = "Hadou Festival", pose = 3000, n = 5, fan = 1.2, size = 16 }
 ultimate = { do = "rush", name = "Champion of the Future", pose = [200, 210, 1100, 1200, 1050, 3080], speed = 5.5 }
+
+[balance]
+archetype = "rushdown"
+life = 1000
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Sean Matsuda Radiance Rush"
+newSuper = "Sean Matsuda Radiance Tempest"

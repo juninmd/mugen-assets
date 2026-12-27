@@ -29,3 +29,12 @@ specials = [
 ]
 super = { do = "beam", name = "Wide-Angle Blast", pose = 3000, size = 16 }
 ultimate = { do = "rain", name = "Phoenix Barrage", pose = 3060, n = 10, size = 22 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Cyclops (SF3) Ember Lance"
+newSuper = "Cyclops (SF3) Ember Judgement"

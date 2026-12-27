@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "beam", name = "Kamehameha x10", pose = 1400, size = 20, color = "#8ad8ff" }
 ultimate = { do = "rush", name = "Dragon Fist Explosion", pose = [200, 210, 300, 310, 1500, 1200], speed = 8 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Goku Super Saiyan 3 Radiance Lance"
+newSuper = "Goku Super Saiyan 3 Radiance Judgement"

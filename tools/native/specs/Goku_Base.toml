@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "beam", name = "Kaio-ken Kamehameha", pose = 1400, size = 16 }
 ultimate = { do = "rain", name = "Spirit Bomb", pose = 1000, n = 1, size = 76 }
+
+[balance]
+archetype = "allrounder"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.40
+newSpecial = "Goku Radiance Step"
+newSuper = "Goku Radiance Art"

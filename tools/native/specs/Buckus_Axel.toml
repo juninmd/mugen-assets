@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "rush", name = "Dragon Smash", pose = [200, 210, 230, 1000, 1112], speed = 5 }
 ultimate = { do = "pillar", name = "Rage of the Streets", pose = 3000, n = 5 }
+
+[balance]
+archetype = "rushdown"
+life = 1000
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Axel Stone Ember Rush"
+newSuper = "Axel Stone Ember Tempest"

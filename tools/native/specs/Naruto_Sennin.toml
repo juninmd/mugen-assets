@@ -31,3 +31,12 @@ specials = [
 ]
 super = { do = "clones", name = "Sage Clone Charge", pose = 3000, body = 100, n = 5, speed = 7 }
 ultimate = { do = "nova", name = "Planetary Rasengan", pose = 3500, size = 84, color = "#8ad8ff" }
+
+[balance]
+archetype = "allrounder"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.40
+newSpecial = "Naruto Sage Mode Gale Step"
+newSuper = "Naruto Sage Mode Gale Art"

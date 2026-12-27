@@ -45,3 +45,12 @@ photo = [
   { sprite = [9000, 3], kind = "flame", ramp = ["#000000", "#4a0410", "#a80f22", "#f0402a", "#ffb060", "#fff2c8"], keep = [[195, 120, 545, 200], [60, 180, 600, 200]] },
   { sprite = [9000, 3], kind = "ink", ramp = ["#1a0008", "#b81a3c", "#e8486a", "#ff9aa2"], box = [205, 0, 395, 62] },
 ]
+
+[balance]
+archetype = "allrounder"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.40
+newSpecial = "Goku Super Saiyan God Ember Step"
+newSuper = "Goku Super Saiyan God Ember Art"

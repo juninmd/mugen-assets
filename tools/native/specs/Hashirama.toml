@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "pillar", name = "Deep Forest Bloom", pose = 1100, n = 5, size = 30 }
 ultimate = { do = "nova", name = "Several Thousand Hands", pose = 1400, size = 84 }
+
+[balance]
+archetype = "allrounder"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.40
+newSpecial = "Hashirama Senju Stone Step"
+newSuper = "Hashirama Senju Stone Art"

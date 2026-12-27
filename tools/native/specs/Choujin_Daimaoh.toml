@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "nova", name = "Explosive Demon Wave", pose = 1100, size = 62 }
 ultimate = { do = "beam", name = "Annihilation of the Capital", pose = 2000, size = 17 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 98
+defense = 100
+meterRegen = 0.32
+newSpecial = "Piccolo Daimaoh Umbra Lance"
+newSuper = "Piccolo Daimaoh Umbra Judgement"

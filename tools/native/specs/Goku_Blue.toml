@@ -59,3 +59,12 @@ photo = [
 look = [
   { act = 7, wash = ["#ff2a3a", 0.3], dye = { 224 = "#ffd6ee", 232 = "#ff86c0", 235 = "#e8489a", 239 = "#b01e74", 242 = "#5c0c44" } },
 ]
+
+[balance]
+archetype = "rushdown"
+life = 1000
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Goku Super Saiyan Blue Tide Rush"
+newSuper = "Goku Super Saiyan Blue Tide Tempest"

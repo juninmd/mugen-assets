@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "beam", name = "Mystic Kamehameha", pose = 1400, size = 17 }
 ultimate = { do = "nova", name = "Beast Awakening", pose = 1100, size = 78 }
+
+[balance]
+archetype = "allrounder"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.40
+newSpecial = "Ultimate Gohan Radiance Step"
+newSuper = "Ultimate Gohan Radiance Art"

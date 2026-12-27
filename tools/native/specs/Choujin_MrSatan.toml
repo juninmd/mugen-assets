@@ -29,3 +29,12 @@ specials = [
 ]
 super = { do = "rush", name = "Megaton Punch Rush", pose = [200, 210, 250, 260, 2100], speed = 5 }
 ultimate = { do = "rain", name = "Jet Pack Fireworks", pose = 3300, n = 10, shape = "impact", size = 20 }
+
+[balance]
+archetype = "bruiser"
+life = 1120
+attack = 108
+defense = 104
+meterRegen = 0.28
+newSpecial = "Mr. Satan Ember Breaker"
+newSuper = "Mr. Satan Ember Quake"

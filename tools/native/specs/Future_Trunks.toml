@@ -31,3 +31,12 @@ specials = [
 ]
 super = { do = "rush", name = "Heat Dome Rush", pose = [200, 210, 610, 200, 610], speed = 6 }
 ultimate = { do = "beam", name = "Final Hope Slash", pose = 1400, size = 18 }
+
+[balance]
+archetype = "allrounder"
+life = 1000
+attack = 100
+defense = 100
+meterRegen = 0.40
+newSpecial = "Future Trunks Radiance Step"
+newSuper = "Future Trunks Radiance Art"

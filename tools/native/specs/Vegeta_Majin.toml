@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "beam", name = "Galick Gun Majin", pose = 1000, size = 17, color = "#c86aff" }
 ultimate = { do = "nova", name = "Pride's Last Flame", pose = 1300, size = 92 }
+
+[balance]
+archetype = "zoner"
+life = 970
+attack = 100
+defense = 98
+meterRegen = 0.32
+newSpecial = "Majin Vegeta Volt Lance"
+newSuper = "Majin Vegeta Volt Judgement"

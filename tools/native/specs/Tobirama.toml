@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "pillar", name = "Water Dragon Jutsu", pose = 1100, n = 5, size = 28 }
 ultimate = { do = "wave", name = "Great Waterfall", pose = 1200, n = 4, size = 60 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 98
+defense = 100
+meterRegen = 0.32
+newSpecial = "Tobirama Senju Tide Lance"
+newSuper = "Tobirama Senju Tide Judgement"

@@ -31,3 +31,12 @@ specials = [
 ]
 super = { do = "rush", name = "Osteo Frenzy", pose = [200, 1050, 230, 1202, 1151], speed = 5.5 }
 ultimate = { do = "rain", name = "Bone Cathedral", pose = 3002, n = 12, shape = "crescent", size = 16 }
+
+[balance]
+archetype = "rushdown"
+life = 940
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Marrow Stone Rush"
+newSuper = "Marrow Stone Tempest"

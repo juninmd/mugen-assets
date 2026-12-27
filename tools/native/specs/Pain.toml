@@ -31,3 +31,12 @@ specials = [
 ]
 super = { do = "pillar", name = "Asura Missiles", pose = 1400, n = 5, size = 24, element = "fire", color = "#ff7a2a" }
 ultimate = { do = "rain", name = "Planetary Devastation", pose = 1600, n = 6, size = 40, color = "#b08a6a" }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 98
+defense = 100
+meterRegen = 0.32
+newSpecial = "Pain Stone Lance"
+newSuper = "Pain Stone Judgement"

@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "beam", name = "Electromagnetic Rail", pose = 1270, size = 17, damage = 380 }
 ultimate = { do = "rain", name = "Asteroid M", pose = 3500, n = 8, size = 30, element = "earth", color = "#a88ac8", damage = 395 }
+
+[balance]
+archetype = "zoner"
+life = 970
+attack = 100
+defense = 100
+meterRegen = 0.32
+newSpecial = "Magneto Volt Lance"
+newSuper = "Magneto Volt Judgement"

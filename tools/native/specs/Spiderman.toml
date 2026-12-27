@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "rain", name = "Web Bomb Barrage", pose = 1700, n = 9, size = 15, color = "#f0f4ff" }
 ultimate = { do = "rush", name = "Great Responsibility", pose = [200, 210, 220, 1200, 1210, 1480, 1500, 1600], speed = 8 }
+
+[balance]
+archetype = "rushdown"
+life = 1000
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Spider-Man Gale Rush"
+newSuper = "Spider-Man Gale Tempest"

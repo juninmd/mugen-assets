@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "beam", name = "Sparking Kamehameha", pose = 1400, size = 17 }
 ultimate = { do = "rush", name = "Meteor Smash", pose = [200, 210, 300, 310, 1500, 1200], speed = 7 }
+
+[balance]
+archetype = "rushdown"
+life = 1000
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Goku Super Saiyan 2 Volt Rush"
+newSuper = "Goku Super Saiyan 2 Volt Tempest"

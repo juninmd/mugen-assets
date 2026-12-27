@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "rush", name = "Susanoo Blades", pose = [400, 310, 600, 1400], speed = 5.5, color = "#6a8aff" }
 ultimate = { do = "rain", name = "Heavenly Shaking Star", pose = 1500, n = 2, size = 64, element = "earth", color = "#c88a5a" }
+
+[balance]
+archetype = "boss"
+life = 1400
+attack = 112
+defense = 108
+meterRegen = 0.24
+newSpecial = "Madara Uchiha Ember Decree"
+newSuper = "Madara Uchiha Ember Cataclysm"

@@ -14,6 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.dirname(HERE)]
+import balance  # noqa: E402
 from bundle import LEXICON, native_layer, read_toml  # noqa: E402
 from look import dress  # noqa: E402
 from original import bank, original  # noqa: E402
@@ -76,6 +77,7 @@ def build(name, out, plain=None):
     json.loads(clean)
     with open(fighter, "wb") as fh:
         fh.write(clean)
+    balance.apply_folder(out, name)
     kind = spec.get("fx", spec["element"]) + ("_blade" if spec.get("blade") else "")
     compress(os.path.join(out, "sprites"))
     add_bank(os.path.join(out, "sprites"), bank(LEXICON["bank"][kind]))

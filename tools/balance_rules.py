@@ -1,0 +1,138 @@
+"""Shared balance budgets, archetypes and deterministic new-ability names for the UMF roster."""
+import re
+import unicodedata
+
+BOSS = {"Oboro", "Darkseid", "Madara_Revived", "Thanos", "doomsday", "Goku_SSJ4_Vision"}
+GLASS = {"Akio", "Ichigo3D", "TheFlashnew52", "Suzume", "Jin"}
+RUSHDOWN = {
+    "BlackPanther", "Byakuren", "Buckus_Asura", "Buckus_Axel", "Buckus_Dudley", "Buckus_Eins",
+    "Buckus_Ghostkick", "Buckus_Marrow", "Buckus_Scorp", "Buckus_Sean", "Buckus_Yang", "Buckus_Yun",
+    "Carnage", "Goku_Blue", "Goku_SS2", "Kaname", "Kid_Buu", "Lian", "Marlow", "Minato", "MvC2_Iori",
+    "MvC_Harley_Quinn", "Naruto_Start", "Nightwing_MvC", "Sasuke_Akatsuki", "Shion", "Spiderman",
+    "Supergirl", "Trunks_Future_SS", "Volta", "Wolverine",
+}
+BRUISER = {
+    "Bruno", "Buckus_Haggar", "Buckus_Ortega", "Choujin_Android16", "Choujin_MrSatan", "Daichi",
+    "Garan", "IncredibleHulk", "bane", "Venom", "Vespera",
+}
+ZONER = {
+    "Batman_Rebirth", "BlackWidow", "Buckus_Cyclops", "Buckus_Gambit", "Buckus_Tiger",
+    "Choujin_Biohazard", "Choujin_Bristol", "Choujin_Daimaoh", "Choujin_DrGero", "Cyclops", "Deadpool",
+    "Deidara", "DoctorStrange", "Doctor_Doom", "Freezer_4_Form", "Ghost_Rider", "Goku_SS3",
+    "GreenArrow_G", "Haruki", "Hawkeye", "Hiruzen", "Ironman", "Itachi", "JohnStewartwil", "Krilin",
+    "Magneto", "MvC2_Cyborg", "MvC2_Sonson", "MvC_DeathstrokeEO", "Obito", "Orochimaru", "Pain",
+    "Piccolo", "Silver_surfer", "Storm", "Sylene", "The_Joker", "Tobirama", "Valdric", "Vegeta_HD",
+    "Vegeta_HD3", "Vegeta_Majin", "blackadam",
+}
+NPC = {"NPC_Brute", "NPC_Colossus", "NPC_Phantom", "NPC_Razor", "NPC_Spitfire"}
+
+# Every budget is inclusive. Speeds are the fighter's own units used by stats.walk/run/jump.
+ARCHETYPES = {
+    "allrounder": {
+        "life": (990, 1060), "attack": (100, 106), "defense": (100, 104),
+        "walk_fwd": (3.1, 3.8), "walk_back": (2.6, 3.2), "run_fwd": (6.4, 7.6), "run_back": (4.8, 5.8),
+        "jump_y": (-9.4, -8.8), "air_jumps": 1, "air_dashes": 1, "speed": (1.0, 1.12),
+        "meter_regen": 0.40, "special_mult": 1.00, "super_mult": 1.00, "normal_mult": 1.00,
+    },
+    "rushdown": {
+        "life": (930, 1000), "attack": (104, 110), "defense": (94, 99),
+        "walk_fwd": (3.8, 4.6), "walk_back": (2.8, 3.4), "run_fwd": (7.8, 9.0), "run_back": (5.4, 6.6),
+        "jump_y": (-9.8, -9.0), "air_jumps": 1, "air_dashes": 2, "speed": (1.08, 1.20),
+        "meter_regen": 0.45, "special_mult": 0.94, "super_mult": 0.94, "normal_mult": 0.96,
+    },
+    "glass": {
+        "life": (880, 950), "attack": (112, 120), "defense": (90, 95),
+        "walk_fwd": (4.2, 5.2), "walk_back": (3.0, 3.8), "run_fwd": (9.0, 10.5), "run_back": (6.0, 7.4),
+        "jump_y": (-10.0, -9.2), "air_jumps": 2, "air_dashes": 2, "speed": (1.12, 1.25),
+        "meter_regen": 0.50, "special_mult": 1.12, "super_mult": 1.14, "normal_mult": 1.06,
+    },
+    "bruiser": {
+        "life": (1120, 1280), "attack": (108, 118), "defense": (104, 112),
+        "walk_fwd": (2.6, 3.3), "walk_back": (2.0, 2.7), "run_fwd": (5.2, 6.4), "run_back": (3.8, 4.8),
+        "jump_y": (-9.0, -8.2), "air_jumps": 0, "air_dashes": 0, "speed": (0.92, 1.04),
+        "meter_regen": 0.28, "special_mult": 1.10, "super_mult": 1.12, "normal_mult": 1.10,
+    },
+    "zoner": {
+        "life": (970, 1040), "attack": (98, 106), "defense": (98, 102),
+        "walk_fwd": (2.8, 3.5), "walk_back": (2.3, 3.0), "run_fwd": (6.0, 7.2), "run_back": (4.4, 5.4),
+        "jump_y": (-9.4, -8.8), "air_jumps": 1, "air_dashes": 1, "speed": (1.0, 1.10),
+        "meter_regen": 0.32, "special_mult": 0.96, "super_mult": 1.00, "normal_mult": 0.98,
+    },
+    "boss": {
+        "life": (1400, 1550), "attack": (112, 122), "defense": (108, 114),
+        "walk_fwd": (2.4, 3.2), "walk_back": (2.0, 2.8), "run_fwd": (5.4, 6.8), "run_back": (4.2, 5.2),
+        "jump_y": (-9.2, -8.4), "air_jumps": 1, "air_dashes": 1, "speed": (1.0, 1.18),
+        "meter_regen": 0.24, "special_mult": 1.05, "super_mult": 1.10, "normal_mult": 1.05,
+    },
+    "npc": {
+        "life": (500, 1300), "attack": (75, 100), "defense": (92, 108),
+        "walk_fwd": (1.7, 3.0), "walk_back": (1.5, 2.5), "run_fwd": (3.5, 6.5), "run_back": (2.8, 5.0),
+        "jump_y": (-9.2, -7.5), "air_jumps": (0, 1), "air_dashes": (0, 1), "speed": (0.90, 1.25),
+        "meter_regen": 0.15, "special_mult": 0.85, "super_mult": 0.90, "normal_mult": 0.85,
+    },
+}
+
+TIERS = {
+    "normal_light": 24.0, "normal_medium": 46.0, "normal_heavy": 70.0,
+    "combo_light": 28.0, "combo_medium": 32.0, "combo_heavy": 48.0,
+    "special_free": 84.0, "special_ex": 128.0, "escape": 34.0,
+    "super": 330.0, "ult": 760.0, "throw": 85.0,
+}
+POWER_MAX = 3000
+MOTIFS = {
+    "fire": "Ember", "water": "Tide", "lightning": "Volt", "ice": "Frost", "earth": "Stone",
+    "wind": "Gale", "light": "Radiance", "shadow": "Umbra", "dark": "Umbra", "ki_blaze": "Blaze",
+    "neutral": "Spirit", "ki": "Spirit",
+}
+TEMPLATES = {
+    "allrounder": ("{} {} Step", "{} {} Art"),
+    "rushdown": ("{} {} Rush", "{} {} Tempest"),
+    "glass": ("{} {} Flurry", "{} {} Overdrive"),
+    "bruiser": ("{} {} Breaker", "{} {} Quake"),
+    "zoner": ("{} {} Lance", "{} {} Judgement"),
+    "boss": ("{} {} Decree", "{} {} Cataclysm"),
+    "npc": ("{} {} Strike", "{} {} Burst"),
+}
+
+
+def slug(name):
+    plain = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "_", plain).strip("_")
+
+
+def classify(name, doc):
+    if name in NPC or doc.get("npc"):
+        return "npc"
+    tags = (doc.get("profile") or {}).get("tags") or []
+    if name in BOSS or doc.get("boss") or "boss" in tags:
+        return "boss"
+    if name in GLASS:
+        return "glass"
+    if name in RUSHDOWN:
+        return "rushdown"
+    if name in BRUISER:
+        return "bruiser"
+    if name in ZONER:
+        return "zoner"
+    return "allrounder"
+
+
+def motif(doc):
+    element = doc.get("element")
+    if not element:
+        awakening = doc.get("awakening") or {}
+        element = awakening.get("element")
+    return MOTIFS.get(element, "Spirit")
+
+
+def new_moves(name, doc):
+    """The two deterministic new abilities of a fighter: a special and a super."""
+    arch = classify(name, doc)
+    who = doc.get("name") or name.replace("_", " ")
+    word = motif(doc)
+    special_name = TEMPLATES[arch][0].format(who, word)
+    super_name = TEMPLATES[arch][1].format(who, word)
+    return [
+        {"kind": "special", "name": special_name, "id": slug(special_name), "cost": 0},
+        {"kind": "super", "name": super_name, "id": slug(super_name), "cost": 1000},
+    ]

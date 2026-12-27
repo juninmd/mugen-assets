@@ -31,3 +31,12 @@ specials = [
 ]
 super = { do = "pillar", name = "Ten Thousand Snakes", pose = 1100, n = 5, size = 26, color = "#6ae04a", element = "earth" }
 ultimate = { do = "rush", name = "Kusanagi Unsheathed", pose = [200, 210, 220, 300, 320, 400, 1000], speed = 6 }
+
+[balance]
+archetype = "zoner"
+life = 1000
+attack = 98
+defense = 100
+meterRegen = 0.32
+newSpecial = "Orochimaru Gale Lance"
+newSuper = "Orochimaru Gale Judgement"
