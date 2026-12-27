@@ -826,8 +826,8 @@
   "author": "Ultimate MUGEN",
   "title": "Kuchiki Byakuya",
   "parity": null,
-  "bytes": 6173759,
-  "sha256": "dc2264241496369df7e96745c0c80dc63c9d9194a42e32742faa10df9b18ef9e",
+  "bytes": 6173825,
+  "sha256": "e459436e9b78168714268d50ea0cb09144841f40f0271c949af286ec96958141",
   "zip": "umf/Byakuren_UMF.zip",
   "preview": "previews/umf/Byakuren_UMF.png"
  },
