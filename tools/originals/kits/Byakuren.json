@@ -458,7 +458,7 @@
      "ticks": 3
     },
     {
-     "pose": "15_power0",
+     "pose": "01_idle",
      "ticks": 2
     }
    ]
@@ -538,7 +538,7 @@
   "chain_strong2": {
    "frames": [
     {
-     "pose": "15_power0",
+     "pose": "sweep0",
      "ticks": 2
     },
     {
@@ -578,7 +578,7 @@
      "ticks": 3
     },
     {
-     "pose": "crouch",
+     "pose": "land",
      "ticks": 2
     }
    ]
@@ -702,7 +702,7 @@
      "ticks": 8
     },
     {
-     "pose": "15_power0",
+     "pose": "01_idle",
      "ticks": 6
     }
    ]
@@ -946,7 +946,7 @@
      "ticks": 10
     },
     {
-     "pose": "15_power0",
+     "pose": "01_idle",
      "ticks": 6
     }
    ]
@@ -1338,7 +1338,7 @@
   "tideCall": {
    "frames": [
     {
-     "pose": "15_power0",
+     "pose": "crouch",
      "ticks": 5
     },
     {
@@ -1370,7 +1370,7 @@
      "ticks": 24
     },
     {
-     "pose": "15_power0",
+     "pose": "01_idle",
      "ticks": 7
     }
    ]
