@@ -145,8 +145,11 @@ def wire_move_extras(doc, sheet):
         ("corvos", "corvos0", {"06_victory_pre": "corvos0_pre", "06_victory": "corvos0", "win0": "corvos0_out"}),
         ("corvosEx", "corvos0", {"06_victory_pre": "corvos0_pre", "06_victory": "corvos0", "win0": "corvos0_out"}),
         ("kageCounter", "counter0", {"guard_pre": "counter0_pre", "guard": "counter0", "crouchGuard": "counter0"}),
+        ("espelhoStrike", "counter0", {"airGuard_pre": "counter0_pre", "airGuard": "counter0"}),
         ("tsukuyomi", "tsukuyomi0", {"15_power0_pre": "tsukuyomi0_pre", "15_power0": "tsukuyomi0"}),
         ("super", "susanoo0", {"16_power1_pre": "susanoo0_pre", "16_power1": "susanoo0"}),
+        ("kyoka", "tsukuyomi0", {"airGuard": "tsukuyomi0"}),
+        ("ult_eclipse", "tsukuyomi0", {"airGuard": "tsukuyomi0"}),
     ]
     made = set()
     for aname, stem, mapping in anim_remaps:
