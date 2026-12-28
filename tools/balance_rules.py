@@ -79,6 +79,13 @@ ARCHETYPES = {
     },
 }
 
+# Oboro closes the arcade ladder: he keeps the budget of a boss, but outruns and outhits the whole original roster.
+OWN_BUDGETS = {
+    "Oboro": {
+        "attack": (126, 130), "walk_fwd": (5.4, 5.6), "run_fwd": (10.6, 11.0), "run_back": (6.6, 7.4), "speed": (1.4, 1.4),
+    },
+}
+
 TIERS = {
     "normal_light": 24.0, "normal_medium": 46.0, "normal_heavy": 70.0,
     "combo_light": 28.0, "combo_medium": 32.0, "combo_heavy": 48.0,
@@ -128,7 +135,7 @@ def budget_of(name, doc):
     """The budget of the class, with the strength of the universe in place of the one of the class."""
     known = LEVELS.get(name)
     if not known:
-        return ARCHETYPES[classify(name, doc)]
+        return {**ARCHETYPES[classify(name, doc)], **OWN_BUDGETS.get(name, {})}
     budget = ARCHETYPES[known.get("budget") or classify(name, doc)]
     return {**budget, "attack": (known["level"], known["level"]), "level": known["level"] / 100, "strength": attack_constant(known) / 100 * known.get("script", 1.0)}
 

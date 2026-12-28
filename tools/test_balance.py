@@ -102,6 +102,25 @@ class UniverseLevelsTest(unittest.TestCase):
                 self.assertEqual(fight["data.life"], doc["stats"]["life"], f"{name}: the menus and the fight disagree")
 
 
+class FinalBossTest(unittest.TestCase):
+    def test_the_final_boss_outruns_and_outhits_the_original_roster(self):
+        stats = {}
+        for path in pack_paths() or [None]:
+            if path is None:
+                self.skipTest("zips are not in this clone")
+            with zipfile.ZipFile(path) as zf:
+                doc = json.loads(zf.read(next(n for n in zf.namelist() if n.count("/") == 1 and n.endswith(".json"))))
+            if "mugen" not in doc:
+                stats[fighter_name(path)] = doc["stats"]
+        boss = stats.pop("Oboro")
+        self.assertGreater(len(stats), 15)
+        for name, rival in stats.items():
+            self.assertGreater(boss["walk"][0], rival["walk"][0], name)
+            self.assertGreater(boss["run"][0], rival["run"][0], name)
+            self.assertGreater(boss["attack"], rival["attack"], name)
+            self.assertGreater(boss["life"], rival["life"], name)
+
+
 class RosterBalanceTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
