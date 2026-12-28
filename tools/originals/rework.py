@@ -146,8 +146,13 @@ def wire_move_extras(doc, sheet):
         ("corvosEx", "corvos0", {"06_victory_pre": "corvos0_pre", "06_victory": "corvos0", "win0": "corvos0_out"}),
         ("kageCounter", "counter0", {"guard_pre": "counter0_pre", "guard": "counter0", "crouchGuard": "counter0"}),
         ("espelhoStrike", "counter0", {"airGuard_pre": "counter0_pre", "airGuard": "counter0"}),
+        ("espelhoStrike", "espelho0", {"counter0_pre": "espelho0_pre", "counter0": "espelho0"}),
+        ("amaterasu", "amaterasu0", {"jab0_pre": "amaterasu0_pre", "jab0": "amaterasu0"}),
+        ("amaterasuEx", "amaterasu0", {"jab0_pre": "amaterasu0_pre", "jab0": "amaterasu0"}),
+        ("seize", "seize0", {"jab1": "seize0", "str1": "seize0_hold", "str1_out": "seize0_out"}),
         ("tsukuyomi", "tsukuyomi0", {"15_power0_pre": "tsukuyomi0_pre", "15_power0": "tsukuyomi0"}),
         ("super", "susanoo0", {"16_power1_pre": "susanoo0_pre", "16_power1": "susanoo0"}),
+        ("kyoka", "kyoka0", {"16_power1_pre": "kyoka0_pre", "16_power1": "kyoka0"}),
         ("kyoka", "tsukuyomi0", {"airGuard": "tsukuyomi0"}),
         ("ult_eclipse", "tsukuyomi0", {"airGuard": "tsukuyomi0"}),
     ]
