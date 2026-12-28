@@ -45,6 +45,8 @@ jobs:
         run: python tools/stage_guide.py --check
       - name: Zip inventory matches catalog.json and the zips
         run: python tools/zip_inventory.py --check
+      - name: Evolution tree matches ladders, cards.json and catalog.json
+        run: python tools/evolution_tree.py --check
       - name: Scale ruler matches specs and roster ranking
         run: python tools/scale_ruler.py --check
       - name: Install preview dependencies
