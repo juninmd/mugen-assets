@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mugen-assets · régua de escala</title>
+<meta name="description" content="Régua de escala dos lutadores nativos UMF: altura, scale e comparação proporcional lado a lado.">
+<style>
+:root{color-scheme:dark;--bg:#120b1c;--panel:#22173a;--ink:#f3eefc;--mut:#b9add6;--line:rgb(255 255 255/.14);--acc:#c6ff3d;--px:2.4}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header,main{max-width:1240px;margin:auto;padding:16px max(4vw,16px)}
+main{padding-bottom:96px}
+h1{font-size:clamp(26px,4vw,40px);margin:8px 0 4px}
+h2{font-size:20px;margin:0 0 10px}
+.mut{color:var(--mut)}
+input[type=search],select{min-height:44px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit}
+input[type=search]{width:100%}
+select{padding:8px 12px;border-radius:10px}
+.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:12px 0}
+.controls .field{display:grid;gap:4px;font-size:14px}
+.controls .field>span,.controls label{color:var(--mut)}
+.btn{min-height:40px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:none;color:inherit;font:inherit;font-size:14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.btn.pri{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:700}
+#compare{margin:14px 0 18px;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+#compare[hidden]{display:none}
+.cmp-head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px}
+.cmp-head h2{margin:0;margin-right:auto}
+.pins{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.pin{border:1px solid var(--line);border-radius:10px;padding:8px;display:grid;grid-template-columns:76px minmax(0,1fr);gap:8px;align-items:start}
+.pin img{width:76px;height:auto;aspect-ratio:16/9;object-fit:cover;background:#0c0714;border-radius:6px}
+.pin h3{margin:0;font-size:15px;overflow-wrap:anywhere}
+.pin p{margin:0;font-size:13px;color:var(--mut)}
+.pin button{justify-self:start;min-height:30px;padding:2px 9px;border-radius:8px;border:1px solid var(--line);background:none;color:inherit;font:inherit;font-size:12px;cursor:pointer}
+.delta{overflow-x:auto;margin-top:12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--mut);font-weight:600}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.stagewrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--panel);margin-top:12px}
+.ruler{position:relative;display:flex;align-items:flex-end;gap:6px;width:max-content;min-width:100%;padding:44px 14px 44px 46px;height:var(--stage-h)}
+.guide{position:absolute;left:0;right:0;border-top:1px dashed rgb(255 255 255/.22);pointer-events:none;z-index:0}
+.guide b{position:absolute;left:6px;top:-20px;font:11px/1 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--mut);background:var(--panel);padding:2px 3px}
+.guide.ref{border-top-color:var(--acc);border-top-width:2px}
+.guide.ref b{color:var(--acc)}
+.ground{position:absolute;left:0;right:0;bottom:36px;border-top:2px solid var(--ink);z-index:0}
+.fighter{position:relative;z-index:1;flex:none;width:124px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px}
+.pinbtn{position:absolute;top:-30px;left:50%;transform:translateX(-50%);width:34px;height:30px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:700 15px/1 system-ui,sans-serif;cursor:pointer}
+.pinbtn[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.sp{width:112px;height:calc(var(--h) * 1px);overflow:hidden;border-radius:8px 8px 0 0;background:#0c0714;border:1px solid var(--line);border-bottom:0;display:flex;align-items:flex-end;justify-content:center}
+.sp img{display:block;width:100%;height:calc(var(--h) * 1px);object-fit:cover;transform:scaleX(var(--scale));transform-origin:bottom center}
+.fighter b{font-size:12px;line-height:1.2;text-align:center;overflow-wrap:anywhere}
+.fighter small{font-size:11px;color:var(--mut);font-variant-numeric:tabular-nums;text-align:center}
+.empty{padding:30px;color:var(--mut)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+<h1>Régua de escala</h1>
+<p class="mut"><a href="index.html">← Galeria</a> · os lutadores nativos UMF em pé, na mesma régua (113 = humano treinado). Dados de <a href="scale-ruler.json">scale-ruler.json</a>.</p>
+<p class="mut" id="totals" aria-live="polite">Carregando…</p>
+<label class="mut" for="q">Buscar por nome, série, elemento, alinhamento ou título</label>
+<input type="search" id="q" autocomplete="off" placeholder="Ex.: Aquaman, Goku, fire, hero">
+<div class="controls">
+<label class="field"><span>Elemento</span><select id="element"><option value="">Todos</option></select></label>
+<label class="field"><span>Série</span><select id="series"><option value="">Todas</option></select></label>
+<label class="field"><span>Alinhamento</span><select id="align"><option value="">Todos</option></select></label>
+</div>
+<p class="mut" id="pin-count" aria-live="polite">0 de 3 fixados</p>
+</header>
+<main>
+<section id="compare" hidden aria-label="Comparação de altura">
+<div class="cmp-head"><h2>Comparação</h2><button type="button" class="btn pri" id="copy-link">Copiar link</button></div>
+<div class="pins" id="pins"></div>
+<div class="delta" id="delta"></div>
+</section>
+<div class="stagewrap" id="stagewrap">
+<div class="ruler" id="ruler"><p class="empty">Carregando…</p></div>
+</div>
+<p class="mut" id="count" aria-live="polite"></p>
+</main>
+<script>
+{
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const plain = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[_-]+/g, " ");
+const $ = (id) => document.getElementById(id);
+const PX = 2.4, REF = 113, MAX_PINS = 3, HEAD_UNITS = REF / 7.5;
+const GUIDES = [100, 113, 130, 150];
+const safePreview = (p, f) => (/^previews\/umf\/[A-Za-z0-9_.-]+\.png$/.test(String(p || "")) && !String(p).includes(".."))
+  ? p : `previews/umf/${encodeURIComponent(f)}.png`;
+const fmt = (n, d = 2) => Number(n || 0).toLocaleString("pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d });
+const signed = (n, d = 1) => `${n > 0 ? "+" : n < 0 ? "−" : ""}${fmt(Math.abs(n), d)}`;
+let fighters = [], byName = new Map(), pins = [], query = "", element = "", series = "", align = "";
+
+const filtered = () => {
+  const words = plain(query).split(/\s+/).filter(Boolean);
+  return fighters.filter((f) => {
+    if (element && f.element !== element) return false;
+    if (series && f.series !== series) return false;
+    if (align && f.align !== align) return false;
+    if (!words.length) return true;
+    f._text ??= plain([f.n, f.f, f.series, f.element, f.align, f.title_pt].join(" "));
+    return words.every((w) => f._text.includes(w));
+  });
+};
+const option = (v, label) => `<option value="${esc(v)}">${esc(label || v || "—")}</option>`;
+const fillSelects = () => {
+  const values = (key) => [...new Set(fighters.map((f) => f[key]).filter(Boolean))].sort((a, b) => a.localeCompare(b, "pt-BR"));
+  $("element").innerHTML = option("", "Todos") + values("element").map((v) => option(v)).join("");
+  $("series").innerHTML = option("", "Todas") + values("series").map((v) => option(v)).join("");
+  $("align").innerHTML = option("", "Todos") + values("align").map((v) => option(v)).join("");
+};
+const pinLabel = (f, on) => `${on ? "Remover" : "Fixar"} ${f.n} ${on ? "da" : "na"} comparação`;
+const fighterHtml = (f) => {
+  const on = pins.includes(f.f);
+  const h = Number(f.height) * PX;
+  const src = safePreview(f.preview, f.f);
+  const alt = `Retrato de ${f.n}: altura ${f.height}, escala ${f.scale}`;
+  return `<article class="fighter" data-f="${esc(f.f)}">` +
+    `<button type="button" class="pinbtn" data-pin="${esc(f.f)}" aria-pressed="${String(on)}" aria-label="${esc(pinLabel(f, on))}">${on ? "✓" : "+"}</button>` +
+    `<div class="sp" style="--h:${h.toFixed(1)}; --scale:${Number(f.scale).toFixed(3)}">` +
+    `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async" width="112" height="${Math.round(h)}"></div>` +
+    `<b>${esc(f.n)}</b><small>${esc(f.height)} · ×${esc(f.scale)}</small></article>`;
+};
+const renderRuler = () => {
+  const shown = filtered();
+  const maxH = Math.max(158, ...shown.map((f) => Number(f.height) || 0));
+  const stage = $("ruler");
+  stage.style.setProperty("--stage-h", `${Math.ceil(maxH * PX + 100)}px`);
+  const guides = GUIDES.map((v) => {
+    const bottom = 36 + v * PX;
+    return `<div class="guide${v === REF ? " ref" : ""}" style="bottom:${bottom.toFixed(1)}px"><b>${v}${v === REF ? " ref" : ""}</b></div>`;
+  }).join("");
+  const html = guides + '<div class="ground"></div>' +
+    (shown.map(fighterHtml).join("") || '<p class="empty">Nenhum lutador encontrado.</p>');
+  stage.innerHTML = html;
+  $("count").textContent = `${shown.length} de ${fighters.length} lutadores · referência ${REF} · cabeça ≈ ${fmt(HEAD_UNITS, 1)} unidades`;
+};
+const syncPinButtons = () => {
+  for (const b of document.querySelectorAll("#ruler .pinbtn")) {
+    const f = byName.get(b.dataset.pin), on = pins.includes(b.dataset.pin);
+    if (!f) continue;
+    b.setAttribute("aria-pressed", String(on));
+    b.setAttribute("aria-label", pinLabel(f, on));
+    b.textContent = on ? "✓" : "+";
+  }
+};
+const renderCompare = () => {
+  $("pin-count").textContent = `${pins.length} de ${MAX_PINS} fixados`;
+  const list = pins.map((name) => byName.get(name)).filter(Boolean);
+  $("compare").hidden = !list.length;
+  if (!list.length) return;
+  $("pins").innerHTML = list.map((f) => {
+    const src = safePreview(f.preview, f.f);
+    return `<div class="pin"><img src="${esc(src)}" alt="Prévia de ${esc(f.n)}" width="76" height="43" loading="lazy" decoding="async">` +
+      `<div><h3>${esc(f.n)}</h3><p>${esc(f.height)} un. · scale ×${esc(f.scale)} · ratio ${esc(fmt(f.ratio, 2))}×</p>` +
+      `<p><a href="index.html?item=umf/${encodeURIComponent(f.f)}">abrir ficha</a></p>` +
+      `<button type="button" data-unpin="${esc(f.f)}" aria-label="Remover ${esc(f.n)} da comparação">Remover</button></div></div>`;
+  }).join("");
+  if (list.length < 2) {
+    $("delta").innerHTML = '<p class="mut">Fixe mais um lutador para ver Δ altura, Δ scale e a diferença em cabeças.</p>';
+    return;
+  }
+  const base = list[0];
+  const rows = list.map((f) => {
+    const dh = Number(f.height) - Number(base.height);
+    const ds = Number(f.scale) - Number(base.scale);
+    const heads = dh / HEAD_UNITS;
+    return `<tr><td>${esc(f.n)}</td><td class="num">${esc(f.height)}</td><td class="num">×${esc(f.scale)}</td>` +
+      `<td class="num">${esc(fmt(f.ratio, 2))}×</td><td class="num">${esc(f.f === base.f ? "—" : signed(dh, 0))}</td>` +
+      `<td class="num">${esc(f.f === base.f ? "—" : signed(ds, 2))}</td>` +
+      `<td class="num">${esc(f.f === base.f ? "—" : signed(heads, 1))}</td></tr>`;
+  }).join("");
+  $("delta").innerHTML = `<table><thead><tr><th scope="col">Lutador</th><th scope="col" class="num">Altura</th>` +
+    `<th scope="col" class="num">Scale</th><th scope="col" class="num">Ratio</th>` +
+    `<th scope="col" class="num">Δ altura</th><th scope="col" class="num">Δ scale</th><th scope="col" class="num">Δ cabeças</th>` +
+    `</tr></thead><tbody>${rows}</tbody></table>`;
+};
+const saveUrl = () => {
+  const params = new URLSearchParams();
+  if (pins.length) params.set("cmp", pins.join(","));
+  const qs = params.toString();
+  history.replaceState(history.state, "", qs ? `?${qs}` : location.pathname);
+};
+const togglePin = (name) => {
+  if (!byName.has(name)) return;
+  if (pins.includes(name)) pins = pins.filter((p) => p !== name);
+  else if (pins.length < MAX_PINS) pins = [...pins, name];
+  else return;
+  saveUrl();
+  syncPinButtons();
+  renderCompare();
+};
+const readUrl = () => {
+  const params = new URLSearchParams(location.search);
+  query = params.get("q") || "";
+  const known = (id, list) => list.includes(params.get(id) || "") ? (params.get(id) || "") : "";
+  element = known("element", [...new Set(fighters.map((f) => f.element).filter(Boolean))]);
+  series = known("series", [...new Set(fighters.map((f) => f.series).filter(Boolean))]);
+  align = known("align", [...new Set(fighters.map((f) => f.align).filter(Boolean))]);
+  $("q").value = query;
+  $("element").value = element;
+  $("series").value = series;
+  $("align").value = align;
+  pins = String(params.get("cmp") || "").split(",").filter((name, i, all) => byName.has(name) && all.indexOf(name) === i).slice(0, MAX_PINS);
+  renderRuler();
+  renderCompare();
+};
+$("q").addEventListener("input", (e) => { query = e.target.value; renderRuler(); });
+$("element").addEventListener("change", (e) => { element = e.target.value; renderRuler(); });
+$("series").addEventListener("change", (e) => { series = e.target.value; renderRuler(); });
+$("align").addEventListener("change", (e) => { align = e.target.value; renderRuler(); });
+$("ruler").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-pin]");
+  if (b) togglePin(b.dataset.pin);
+});
+$("pins").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-unpin]");
+  if (b) togglePin(b.dataset.unpin);
+});
+$("copy-link").addEventListener("click", async () => {
+  const url = new URL(location.href);
+  url.search = pins.length ? `?cmp=${pins.map(encodeURIComponent).join(",")}` : "";
+  try { await navigator.clipboard.writeText(url.toString()); } catch (_) { /* clipboard may be unavailable */ }
+  const btn = $("copy-link");
+  btn.textContent = "Link copiado";
+  setTimeout(() => { btn.textContent = "Copiar link"; }, 1600);
+});
+addEventListener("popstate", readUrl);
+fetch("scale-ruler.json")
+  .then((r) => {
+    if (!r.ok) throw new Error(String(r.status));
+    return r.json();
+  })
+  .then((data) => {
+    fighters = Array.isArray(data.fighters) ? data.fighters : [];
+    byName = new Map(fighters.map((f) => [f.f, f]));
+    const t = data.totals || {};
+    $("totals").textContent = `${t.fighters ?? fighters.length} lutadores nativos · altura ${t.minHeight ?? "—"}–${t.maxHeight ?? "—"} · ` +
+      `scale ×${t.minScale ?? "—"}–×${t.maxScale ?? "—"} · referência ${data.reference ?? REF}`;
+    fillSelects();
+    readUrl();
+  })
+  .catch(() => {
+    $("totals").textContent = "Não foi possível carregar scale-ruler.json.";
+    $("ruler").innerHTML = '<p class="empty">Dados indisponíveis.</p>';
+  });
+document.currentScript.textContent = "";
+}
+</script>
+</body>
+</html>

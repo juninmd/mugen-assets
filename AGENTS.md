@@ -1,6 +1,6 @@
 # AGENTS.md
 
-MUGEN characters and stages packed as `.zip` files for [ultimate-mugen](https://github.com/juninmd/ultimate-mugen). Content only, no application code.
+MUGEN characters and stages packed as `.zip` files for [ultimate-mugen](https://github.com/juninmd/ultimate-mugen). Content only, no application code. The [Raio-X dos zips](https://juninmd.github.io/mugen-assets/inventory.html) shows the contents, compression and 3D/audio requirements of every zip.
 
 ## Stack
 
@@ -20,7 +20,11 @@ python tools/cards.py [--check]                           # regenerate/check car
 python tools/move_index.py [--check]                      # regenerate/check move-index.json (global UMF move index)
 python tools/roster_ranking.py [--check]                  # regenerate/check roster-ranking.json (UMF roster ranking)
 python tools/voice_lines.py [--check]                     # regenerate/check voice-lines.json (UMF fighter lines)
+python tools/bond_map.py [--check]                        # regenerate/check bond-map.json (UMF bond map)
+python tools/manual.py [--check]                          # regenerate/check manual.json (mechanics manual and glossary)
 python tools/pack_atlas.py [--check]                      # regenerate/check pack-atlas.json (pack atlas for the gallery)
+python tools/stage_guide.py [--check]                     # regenerate/check stage-guide.json (guia de trilhas dos estágios)
+python tools/zip_inventory.py [--check]                   # regenerate/check zip-inventory.json (zip inventory for the gallery)
 python tools/install_plan.py [--check]                    # regenerate/check install/*.sh (verified download plans)
 python -m unittest discover -s tools -p "test_*.py"       # CI: tests for the checker and preview
 
@@ -29,7 +33,7 @@ git clone --depth 1 --filter=blob:none --no-checkout https://github.com/juninmd/
 git sparse-checkout set --no-cone '/*' '!/chars/' '!/stages/' '!/umf/' && git checkout
 
 # Gallery at http://localhost:8000, assembled like pages.yml
-mkdir -p _site && cp site/index.html site/packs.html site/roster.html site/lines.html catalog.json cards.json roster-ranking.json voice-lines.json tools/packs.json pack-atlas.json _site/ && cp -r previews install _site/
+mkdir -p _site && cp site/index.html site/packs.html site/stages.html site/moves.html site/roster.html site/lines.html site/bonds.html site/inventory.html site/manual.html site/scale-ruler.html site/meter-combo-lab.html catalog.json cards.json move-index.json roster-ranking.json voice-lines.json bond-map.json manual.json tools/packs.json pack-atlas.json stage-guide.json zip-inventory.json scale-ruler.json meter-combo-lab.json _site/ && cp -r previews install _site/
 python -m http.server 8000 -d _site
 ```
 
@@ -54,13 +58,22 @@ python -m http.server 8000 -d _site
 - `voice-lines.json` - generated from `tools/native/stories/*.toml`, `tools/native/words/*.toml` and `cards.json`/`catalog.json`: opening/taunt/win/low lines and motives of the hosted UMF fighters in PT/EN/ES (withheld fighters excluded)
 - `site/lines.html` - "Falas dos lutadores" page published by `pages.yml`, searchable in three languages, filterable by moment and view, URL state
 - `tools/voice_lines.py` - generates and `--check`s `voice-lines.json` from the story TOMLs, `cards.json` and `catalog.json`
+- `tools/bond_map.py` - generates and `--check`s `bond-map.json` from `tools/native/bonds/*.toml`, `catalog.json` and `cards.json`; `site/bonds.html` is the published bond map page
+- `site/manual.html` - mechanics manual and trilingual glossary page published by `pages.yml`, with search and URL state
+- `tools/manual.py` - generates and `--check`s `manual.json` from `cards.json`, `catalog.json`, `move-index.json`, `roster-ranking.json`, `tools/native/lexicon.toml`, `tools/levels.toml`, `tools/balance_rules.py` and `tools/native/specs/*.toml`
+- `manual.json` - generated mechanics manual: numpad notation, move kinds, elements, passives, archetypes, strength levels and PT/EN/ES glossary
 - `site/moves.html` - global UMF move index page published by `pages.yml`, searchable by numpad/original command and filterable by kind
 - `tools/move_index.py` - generates and `--check`s `move-index.json` from `cards.json` and `catalog.json`
 - `tools/pack_atlas.py` - generates and `--check`s `pack-atlas.json` from `catalog.json` and `tools/packs.json`
 - `pack-atlas.json` - generated from `catalog.json` and `tools/packs.json`: per-pack zips, bytes by kind, music, authors and cover previews
+- `tools/stage_guide.py` - generates and `--check`s `stage-guide.json` from `catalog.json`, `tools/packs.json` and `stages/*.zip`
+- `stage-guide.json` - generated from `catalog.json`, `tools/packs.json` and `stages/*.zip`: per-stage declared track, status (ok/silent/missing), format and bytes
+- `zip-inventory.json` - generated from `catalog.json` and each zip: files, extensions, categories, uncompressed bytes, ratio, largest files, README/.def excerpt and 3D/voice/light/heavy flags
+- `site/inventory.html` - static Raio-X dos zips page published by `pages.yml`, searchable/filterable/sortable
+- `tools/zip_inventory.py` - generates and `--check`s `zip-inventory.json` from `catalog.json` and the zips
 - `install/` - generated verified download plans: one `<NN>-<slug>.sh` per pack plus `all.sh`
 - `tools/install_plan.py` - generates and `--check`s `install/*.sh` from `catalog.json` and `tools/packs.json`
-- `site/` - static gallery and pack atlas (`site/packs.html`) deployed to GitHub Pages by `pages.yml` from `catalog.json`, `pack-atlas.json`, `previews/` and `install/`
+- `site/` - static gallery, pack atlas (`site/packs.html`) and stage music guide (`site/stages.html`) deployed to GitHub Pages by `pages.yml` from `catalog.json`, `pack-atlas.json`, `stage-guide.json`, `previews/` and `install/`
 - `.github/workflows/` - previews (PR and push), pages (gallery), SAST (semgrep), gitleaks
 
 ## Conventions
@@ -73,8 +86,12 @@ python -m http.server 8000 -d _site
 - `cards.json` is generated from `umf/*.zip` by `tools/cards.py` and checked in `previews.yml`: edit the fighter zips or the generator, never `cards.json` by hand.
 - `move-index.json` is generated from `cards.json` and `catalog.json` by `tools/move_index.py` and checked in `previews.yml`: never edit it by hand.
 - `roster-ranking.json` is generated from `cards.json` and `catalog.json` by `tools/roster_ranking.py` and checked in `previews.yml`: never edit it by hand.
+- `bond-map.json` is generated from `tools/native/bonds/*.toml`, `catalog.json` and `cards.json` by `tools/bond_map.py` and checked in `previews.yml`: never edit it by hand. It never publishes withheld links/dialogue.
+- `manual.json` is generated by `tools/manual.py` and checked in `previews.yml`: never edit `manual.json` by hand.
 - `pack-atlas.json` is generated from `catalog.json` and `tools/packs.json` by `tools/pack_atlas.py` and checked in `previews.yml`: never edit it by hand. It carries no SHA-256 or download URLs; `install/` and SHA-256 belong to `tools/install_plan.py`.
 - `voice-lines.json` is generated from `tools/native/stories/*.toml`, `tools/native/words/*.toml`, `cards.json` and `catalog.json` by `tools/voice_lines.py` and checked in `previews.yml`: never edit it by hand; withheld characters never appear in it.
+- `stage-guide.json` is generated from `catalog.json`, `tools/packs.json` and `stages/*.zip` by `tools/stage_guide.py` and checked in `previews.yml`: never edit it by hand.
+- `zip-inventory.json` is generated from `catalog.json` and the zips by `tools/zip_inventory.py` and checked in `previews.yml`: never edit it by hand.
 - `install/*.sh` is generated from `catalog.json` and `tools/packs.json` by `tools/install_plan.py` and checked in `previews.yml`: never edit those scripts by hand.
 - Zip only: upload each character as one whole `.zip`. Do not also commit an extracted folder duplicating the zip's content; the zip keeps the repo organized and grouped. Existing folders are not deleted without an explicit request.
 - `check_previews.py` compares a `umf/<Nome>.zip` with `umf/<Nome>/` only when that folder exists; zip-only UMF packs are valid.
