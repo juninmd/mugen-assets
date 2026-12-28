@@ -16,6 +16,7 @@ python tools/pack_umf.py <Nome>                           # rebuild umf/<Nome>.z
 MUGEN2UMF=<path> python tools/native/build.py [Nome ...]  # rebuild umf/<Nome>_UMF.zip from the original + its spec (needs ffmpeg and oxipng: cargo install oxipng)
 python tools/check_previews.py                            # CI gate: preview per zip, layout, .def refs, 50 MB
 python tools/catalog.py                                   # regenerate catalog.json and README galleries (--check in CI)
+python tools/cards.py [--check]                           # regenerate/check cards.json (UMF fighter cards for the gallery)
 python -m unittest discover -s tools -p "test_*.py"       # CI: tests for the checker and preview
 
 # Light clone (~40 MB) for gallery, tools and docs work. Checks that read the zips fail in it.
@@ -23,7 +24,7 @@ git clone --depth 1 --filter=blob:none --no-checkout https://github.com/juninmd/
 git sparse-checkout set --no-cone '/*' '!/chars/' '!/stages/' '!/umf/' && git checkout
 
 # Gallery at http://localhost:8000, assembled like pages.yml
-mkdir -p _site && cp site/index.html catalog.json tools/packs.json _site/ && cp -r previews _site/
+mkdir -p _site && cp site/index.html catalog.json cards.json tools/packs.json _site/ && cp -r previews _site/
 python -m http.server 8000 -d _site
 ```
 
@@ -40,6 +41,7 @@ python -m http.server 8000 -d _site
 - `tools/originals/` - rebuilds the 22 original fighters from their old packs: `recipes/<Nome>.toml` (cleaning, blows), `tunes/` (combo numbers, generated); see its README
 - `tools/packs.json` - pack of origin for every zip (names or fnmatch patterns); credits come from here
 - `catalog.json` - generated: one record per zip (author, pack, size, sha256, music, UMF parity)
+- `cards.json` - generated from `umf/*.zip`: stats, passives, forms and command sheet of every UMF fighter for the gallery card
 - `site/` - static gallery deployed to GitHub Pages by `pages.yml` from `catalog.json` and `previews/`
 - `.github/workflows/` - previews (PR and push), pages (gallery), SAST (semgrep), gitleaks
 
@@ -50,6 +52,7 @@ python -m http.server 8000 -d _site
 - `pack_umf.py` uses fixed timestamps for reproducible zips; keep it that way.
 - Credit: every zip needs its pack in `tools/packs.json`; `catalog.py --check` fails otherwise.
 - The README from `<!-- catalog:start -->` down is generated: edit `tools/catalog.py` or `tools/packs.json`, never the tables.
+- `cards.json` is generated from `umf/*.zip` by `tools/cards.py` and checked in `previews.yml`: edit the fighter zips or the generator, never `cards.json` by hand.
 - Zip only: upload each character as one whole `.zip`. Do not also commit an extracted folder duplicating the zip's content; the zip keeps the repo organized and grouped. Existing folders are not deleted without an explicit request.
 - `check_previews.py` compares a `umf/<Nome>.zip` with `umf/<Nome>/` only when that folder exists; zip-only UMF packs are valid.
 

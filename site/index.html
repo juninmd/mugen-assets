@@ -33,6 +33,20 @@ dt{color:var(--mut)}dd{margin:0;overflow-wrap:anywhere}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .btn{min-height:44px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:none;color:inherit;font:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
 .btn.pri{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:700}
+.ficha{margin-top:16px;padding-top:12px;border-top:1px solid var(--line);display:grid;gap:12px}
+.ficha h3{font-size:15px;margin:0}
+.ficha .stat{display:grid;grid-template-columns:64px minmax(0,1fr) 44px;align-items:center;gap:8px;font-size:14px}
+.ficha .bar{height:8px;border-radius:999px;background:rgb(255 255 255/.1);overflow:hidden}
+.ficha .bar i{display:block;height:100%;background:var(--acc);border-radius:inherit}
+.ficha .stat b{text-align:right;font-variant-numeric:tabular-nums}
+.ficha .meta{font-size:13px;color:var(--mut);margin:0;line-height:1.7}
+.ficha .meta strong{color:var(--ink);font-weight:600}
+.ficha .tablewrap{overflow-x:auto}
+.ficha table{width:100%;border-collapse:collapse;font-size:13px}
+.ficha th,.ficha td{text-align:left;padding:6px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+.ficha th{color:var(--mut);font-weight:600}
+.ficha .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ficha code{font:12px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--acc)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -55,7 +69,7 @@ const KINDS = [["chars", "Personagens"], ["stages", "Stages"], ["umf", "UMF"], [
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const mb = (b) => (b / 1048576).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + " MB";
 const $ = (id) => document.getElementById(id);
-let items = [], shortName = {}, kind = "", pack = "", q = "", lastGrid = "";
+let items = [], shortName = {}, cards = {}, kind = "", pack = "", q = "", lastGrid = "", moveFilter = "", active = null;
 
 const chips = (el, list) => {
   el.innerHTML = list.map(([v, l]) => `<button type="button" data-v="${esc(v)}" aria-pressed="false">${esc(l)}</button>`).join("");
@@ -95,7 +109,7 @@ function render() {
 // Busca, filtros e pacote aberto ficam no endereço: dá para compartilhar, e o Voltar fecha os detalhes.
 const idOf = (it) => `${it.kind}/${it.name}`;
 const urlFor = (item) => {
-  const params = new URLSearchParams(Object.entries({ q, tipo: kind, pack, item }).filter(([, v]) => v));
+  const params = new URLSearchParams(Object.entries({ q, tipo: kind, pack, item, golpes: item ? moveFilter : "" }).filter(([, v]) => v));
   return params.size ? `?${params}` : location.pathname;
 };
 const saveFilters = () => history.replaceState(history.state, "", urlFor(""));
@@ -107,17 +121,56 @@ function readUrl() {
   q = $("q").value.trim().toLowerCase();
   kind = value("tipo", KINDS.map(([v]) => v));
   pack = value("pack", items.map((it) => it.pack));
+  moveFilter = value("golpes", ["normal", "special", "super", "movement"]);
   syncChips();
   const i = items.findIndex((it) => idOf(it) === params.get("item"));
   if (i >= 0) open(i);
-  else $("det").close();
+  else { active = null; $("det").close(); }
   renderGrid();
 }
 
 function show(i) {
+  moveFilter = "";
   history.pushState({ fromGrid: true }, "", urlFor(idOf(items[i])));
   open(i);
 }
+
+const KIND_LABEL = { normal: "Normal", special: "Especial", super: "Super", movement: "Movimento" };
+const list = (v) => (Array.isArray(v) ? v.join(" / ") : String(v ?? "—"));
+const bar = (label, value, max) => {
+  const pct = Math.max(0, Math.min(100, (Number(value) || 0) / max * 100));
+  return `<div class="stat"><span>${esc(label)}</span><span class="bar" aria-hidden="true"><i style="width:${pct.toFixed(1)}%"></i></span><b>${esc(value ?? "—")}</b></div>`;
+};
+const moveRows = (c) => (c.moves || []).filter((m) => !moveFilter || m.k === moveFilter).map((m) =>
+  `<tr><td><code>${esc(m.i || "—")}</code></td><td>${esc(m.n)}</td><td>${esc(KIND_LABEL[m.k] || m.k || "—")}</td>` +
+  `<td class="num">${esc(m.d)}</td><td class="num">${esc(m.c ?? "—")}</td></tr>`).join("") ||
+  '<tr><td colspan="5" class="mut">Sem golpes.</td></tr>';
+const ficha = (c) => {
+  const s = c.stats || {};
+  const forms = (c.forms || []).length ? `<p class="meta"><strong>Formas (${esc(c.forms.length)}):</strong> ` +
+    `${c.forms.map((f) => `${esc(f.n)} (${esc(f.c)})`).join(", ")}</p>` : "";
+  const kinds = [["", "Todos"], ["normal", "Normais"], ["special", "Especiais"], ["super", "Super"]]
+    .concat((c.moves || []).some((m) => m.k === "movement") ? [["movement", "Movimento"]] : []);
+  if (moveFilter && !kinds.some(([v]) => v === moveFilter)) moveFilter = "";
+  const chips = kinds.map(([v, l]) => `<button type="button" data-g="${esc(v)}" aria-pressed="${String(v === moveFilter)}">${esc(l)}</button>`).join("");
+  const meta = [
+    `<strong>Caminhada / Corrida</strong> ${esc(list(s.walk))} / ${esc(list(s.run))}`,
+    `<strong>Pulo</strong> ${esc(list(s.jump))}`,
+    `<strong>Aires (salto/dash)</strong> ${esc(s.airJumps ?? 0)} / ${esc(s.airDashes ?? 0)}`,
+    `<strong>Regeneração</strong> ${esc(s.meterRegen ?? "—")}`,
+    `<strong>Poder</strong> ${esc(s.power ?? "—")}`,
+    `<strong>Elemento</strong> ${esc(c.element ?? "—")}`,
+    c.signature ? `<strong>Assinatura</strong> ${esc(c.signature)}` : "",
+  ].filter(Boolean).join(" · ");
+  return `<section class="ficha" aria-label="Ficha do lutador">` +
+    `<h3>Estatísticas</h3>${bar("Vida", s.life, 1550)}${bar("Ataque", s.attack, 122)}${bar("Defesa", s.defense, 114)}` +
+    `<p class="meta">${meta}</p>${forms}` +
+    `<h3>Golpes (${esc((c.moves || []).length)})</h3>` +
+    `<div class="chips" role="group" aria-label="Filtrar golpes" id="ficha-chips">${chips}</div>` +
+    `<div class="tablewrap"><table><thead><tr><th>Comando</th><th>Golpe</th><th>Tipo</th>` +
+    `<th class="num">Dano</th><th class="num">Custo</th></tr></thead>` +
+    `<tbody id="ficha-rows">${moveRows(c)}</tbody></table></div></section>`;
+};
 
 function open(i) {
   const it = items[i];
@@ -125,8 +178,10 @@ function open(i) {
     ["Autor", it.author || "não informado"], ["Pack", it.pack], ["Tamanho", mb(it.bytes)], ["SHA-256", it.sha256]];
   if (it.kind === "stages") rows.push(["Música", it.music || "sem música"]);
   if (it.parity) rows.push(["Paridade", `${it.parity.result}: golpes ${it.parity.moves}, dados ${it.parity.data}`]);
+  const c = cards[it.name];
+  active = c ? { it, c } : null;
   $("det-body").innerHTML = `<h2 id="det-t">${esc(it.name)}</h2><img src="${esc(it.preview)}" alt="Prévia de ${esc(it.name)}">` +
-    `<dl>${rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
+    `<dl>${rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>` + (c ? ficha(c) : "");
   $("det-dl").href = `${REPO}/raw/main/${it.zip.split("/").map(encodeURIComponent).join("/")}`;
   $("det-link").textContent = "Copiar link";
   if (!$("det").open) $("det").showModal();
@@ -136,7 +191,16 @@ $("q").addEventListener("input", (e) => { q = e.target.value.trim().toLowerCase(
 $("kinds").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { kind = kind === b.dataset.v ? "" : b.dataset.v; saveFilters(); syncChips(); renderGrid(); } });
 $("packs").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { pack = pack === b.dataset.v ? "" : b.dataset.v; saveFilters(); syncChips(); renderGrid(); } });
 $("grid").addEventListener("click", (e) => { const b = e.target.closest(".card"); if (b) show(+b.dataset.i); });
+$("det-body").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-g]");
+  if (!b || !active) return;
+  moveFilter = b.dataset.g;
+  for (const btn of $("ficha-chips").children) btn.setAttribute("aria-pressed", String(btn.dataset.g === moveFilter));
+  $("ficha-rows").innerHTML = moveRows(active.c);
+  history.replaceState(history.state, "", urlFor(idOf(active.it)));
+});
 $("det").addEventListener("close", () => {
+  active = null;
   if (!new URLSearchParams(location.search).has("item")) return;
   if (history.state?.fromGrid) history.back();
   else saveFilters();
@@ -149,9 +213,11 @@ addEventListener("popstate", readUrl);
 $("det-x").addEventListener("click", () => $("det").close());
 $("det").addEventListener("click", (e) => { if (e.target === $("det")) $("det").close(); });
 
-Promise.all([fetch("catalog.json").then((r) => r.json()), fetch("packs.json").then((r) => r.json()).catch(() => [])])
-  .then(([cat, packs]) => {
+Promise.all([fetch("catalog.json").then((r) => r.json()), fetch("packs.json").then((r) => r.json()).catch(() => []),
+  fetch("cards.json").then((r) => r.json()).catch(() => ({}))])
+  .then(([cat, packs, cardMap]) => {
     items = cat;
+    cards = cardMap || {};
     shortName = Object.fromEntries(packs.map((p) => [p.name, p.short || p.name]));
     render();
   })
