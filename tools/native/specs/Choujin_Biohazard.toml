@@ -48,7 +48,7 @@ ultimate = { do = "clones", name = "Tyrant Unleashed", pose = "none", body = 131
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 100
+attack = 98
 defense = 100
 meterRegen = 0.32
 newSpecial = "Biohazard Horde Umbra Lance"

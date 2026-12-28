@@ -34,7 +34,7 @@ ultimate = { do = "clones", name = "Images of Ikonn", pose = 3100, body = 20, n 
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 106
+attack = 146
 defense = 100
 meterRegen = 0.32
 newSpecial = "Doctor Strange Radiance Lance"

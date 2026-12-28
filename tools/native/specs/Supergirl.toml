@@ -35,7 +35,7 @@ ultimate = { do = "rush", name = "Solar Meteor", pose = [200, 210, 1100, 1104, 1
 [balance]
 archetype = "rushdown"
 life = 1000
-attack = 110
+attack = 150
 defense = 99
 meterRegen = 0.45
 newSpecial = "Supergirl Ember Rush"

@@ -34,7 +34,7 @@ ultimate = { do = "nova", name = "Pride's Last Flame", pose = 1300, size = 92 }
 [balance]
 archetype = "zoner"
 life = 970
-attack = 100
+attack = 151
 defense = 98
 meterRegen = 0.32
 newSpecial = "Majin Vegeta Volt Lance"

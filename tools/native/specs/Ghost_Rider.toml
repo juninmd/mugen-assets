@@ -34,7 +34,7 @@ ultimate = { do = "beam", name = "Zarathos Judgment", pose = 3050, size = 18 }
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 100
+attack = 138
 defense = 100
 meterRegen = 0.32
 newSpecial = "Ghost Rider Ember Lance"

@@ -35,7 +35,7 @@ ultimate = { do = "shot", name = "Ravager Protocol", pose = 3000, n = 10, shape 
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 100
+attack = 104
 defense = 100
 meterRegen = 0.32
 newSpecial = "Deathstroke Ember Lance"

@@ -33,7 +33,7 @@ ultimate = { do = "wave", name = "Wrath of the Seven Seas", pose = 3500, n = 3, 
 [balance]
 archetype = "allrounder"
 life = 1000
-attack = 106
+attack = 130
 defense = 100
 meterRegen = 0.40
 newSpecial = "Aquaman Tide Step"

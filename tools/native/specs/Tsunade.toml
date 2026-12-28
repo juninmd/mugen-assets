@@ -36,7 +36,7 @@ ultimate = { do = "rush", name = "One Hundred Healings Fist", pose = [200, 210, 
 [balance]
 archetype = "allrounder"
 life = 1000
-attack = 100
+attack = 112
 defense = 100
 meterRegen = 0.40
 newSpecial = "Tsunade Stone Step"

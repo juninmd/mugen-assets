@@ -1,6 +1,13 @@
 """Shared balance budgets, archetypes and deterministic new-ability names for the UMF roster."""
+import os
 import re
+import tomllib
 import unicodedata
+
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "levels.toml"), "rb") as _fh:
+    LEVELS = tomllib.load(_fh)
+# A super grows less than a blow with the level: a full bar must not be worth two whole lives.
+SUPER_CURVE = 0.75
 
 BOSS = {"Oboro", "Darkseid", "Madara_Revived", "Thanos", "doomsday", "Goku_SSJ4_Vision"}
 GLASS = {"Akio", "Ichigo3D", "TheFlashnew52", "Suzume", "Jin"}
@@ -115,6 +122,20 @@ def classify(name, doc):
     if name in ZONER:
         return "zoner"
     return "allrounder"
+
+
+def budget_of(name, doc):
+    """The budget of the class, with the strength of the universe in place of the one of the class."""
+    known = LEVELS.get(name)
+    if not known:
+        return ARCHETYPES[classify(name, doc)]
+    budget = ARCHETYPES[known.get("budget") or classify(name, doc)]
+    return {**budget, "attack": (known["level"], known["level"]), "level": known["level"] / 100, "strength": attack_constant(known) / 100 * known.get("script", 1.0)}
+
+
+def attack_constant(known):
+    """The `data.attack` the fight multiplies every blow of a converted fighter by."""
+    return round(known["level"] * known["gain"])
 
 
 def motif(doc):

@@ -63,7 +63,7 @@ look = [
 [balance]
 archetype = "rushdown"
 life = 1000
-attack = 104
+attack = 172
 defense = 99
 meterRegen = 0.45
 newSpecial = "Goku Super Saiyan Blue Tide Rush"

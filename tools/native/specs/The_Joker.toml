@@ -34,7 +34,7 @@ ultimate = { do = "rain", name = "The Killing Joke", pose = 4049, n = 12, shape 
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 100
+attack = 88
 defense = 100
 meterRegen = 0.32
 newSpecial = "The Joker Ember Lance"

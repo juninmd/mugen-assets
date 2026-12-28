@@ -34,7 +34,7 @@ ultimate = { do = "beam", name = "Annihilation of the Capital", pose = 2000, siz
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 98
+attack = 129
 defense = 100
 meterRegen = 0.32
 newSpecial = "Piccolo Daimaoh Umbra Lance"

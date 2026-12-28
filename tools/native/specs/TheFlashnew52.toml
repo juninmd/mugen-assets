@@ -34,7 +34,7 @@ ultimate = { do = "rush", name = "Speed Force Barrage", pose = [200, 210, 220, 2
 [balance]
 archetype = "glass"
 life = 950
-attack = 112
+attack = 140
 defense = 95
 meterRegen = 0.50
 newSpecial = "The Flash Volt Flurry"

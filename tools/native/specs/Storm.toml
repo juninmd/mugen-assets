@@ -35,7 +35,7 @@ ultimate = { do = "bolt", name = "Goddess of the Tempest", pose = 3100, n = 7, s
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 100
+attack = 126
 defense = 100
 meterRegen = 0.32
 newSpecial = "Storm Volt Lance"

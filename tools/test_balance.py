@@ -63,6 +63,45 @@ class BudgetRulesTest(unittest.TestCase):
             self.assertEqual(len({m["id"] for m in moves}), 2, name)
 
 
+class UniverseLevelsTest(unittest.TestCase):
+    def level(self, name):
+        return R.LEVELS[name]["level"]
+
+    def universe(self, *series):
+        found = {}
+        for path in glob.glob(os.path.join(ROOT, "tools", "native", "specs", "*.toml")):
+            with open(path, encoding="utf-8") as fh:
+                line = next(text for text in fh if text.startswith("series"))
+            if line.split('"')[1] in series:
+                found[os.path.basename(path)[:-5]] = self.level(os.path.basename(path)[:-5])
+        return found
+
+    def test_dragon_ball_stands_above_naruto(self):
+        ninjas = self.universe("Naruto")
+        warriors = self.universe("Dragon Ball", "Dragon Ball Z", "Dragon Ball Super")
+        warriors.pop("Choujin_MrSatan")
+        self.assertGreater(len(ninjas), 10)
+        self.assertGreater(len(warriors), 10)
+        self.assertGreater(min(warriors.values()), max(ninjas.values()))
+
+    def test_each_transformation_of_goku_is_stronger_than_the_one_before(self):
+        climb = [self.level(f"Goku_{form}") for form in ("Base", "SS", "SS2", "SS3", "God", "Blue", "UI")]
+        self.assertEqual(climb, sorted(set(climb)))
+        self.assertAlmostEqual(self.level("Goku_SSJ4"), self.level("Goku_Blue"), delta=3)
+        self.assertGreater(self.level("Goku_SSJ4"), self.level("Goku_SS3"))
+
+    def test_every_converted_fighter_has_a_level(self):
+        for path in pack_paths():
+            with zipfile.ZipFile(path) as zf:
+                doc = json.loads(zf.read(next(n for n in zf.namelist() if n.count("/") == 1 and n.endswith(".json"))))
+            name = fighter_name(path)
+            self.assertEqual("mugen" in doc, name in R.LEVELS, name)
+            if name in R.LEVELS:
+                fight = doc["mugen"]["constants"]
+                self.assertEqual(doc["stats"]["attack"], self.level(name), name)
+                self.assertEqual(fight["data.life"], doc["stats"]["life"], f"{name}: the menus and the fight disagree")
+
+
 class RosterBalanceTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -90,7 +129,7 @@ class RosterBalanceTest(unittest.TestCase):
                 balance.apply_document(again, name)
                 self.assertEqual(json.dumps(again, sort_keys=True), json.dumps(doc, sort_keys=True), name)
                 arch = R.classify(name, doc)
-                b = R.ARCHETYPES[arch]
+                b = R.budget_of(name, doc)
                 s = doc["stats"]
                 for key, statkey in (("life", "life"), ("attack", "attack"), ("defense", "defense")):
                     lo, hi = b[key]
@@ -134,7 +173,7 @@ class RosterBalanceTest(unittest.TestCase):
         for name, (doc, _anims, _sounds) in self.entries.items():
             with self.subTest(name):
                 arch = R.classify(name, doc)
-                b = R.ARCHETYPES[arch]
+                b = R.budget_of(name, doc)
                 for move in doc.get("moves") or []:
                     kind = move.get("kind")
                     if kind == "special" and move.get("cost") is not None:

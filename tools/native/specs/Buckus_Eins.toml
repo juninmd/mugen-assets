@@ -33,7 +33,7 @@ ultimate = { do = "bolt", name = "Prototype Storm", pose = 3000, n = 6 }
 [balance]
 archetype = "rushdown"
 life = 1000
-attack = 104
+attack = 97
 defense = 99
 meterRegen = 0.45
 newSpecial = "Eins Volt Rush"

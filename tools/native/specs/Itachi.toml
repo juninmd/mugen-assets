@@ -35,7 +35,7 @@ ultimate = { do = "pillar", name = "Amaterasu Inferno", pose = 1400, n = 6, size
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 98
+attack = 115
 defense = 100
 meterRegen = 0.32
 newSpecial = "Itachi Uchiha Ember Lance"

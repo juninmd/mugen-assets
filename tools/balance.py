@@ -22,6 +22,8 @@ ROOT = os.path.dirname(HERE)
 sys.path[:0] = [HERE, os.path.join(HERE, "native")]
 import inputs  # noqa: E402
 import balance_rules as R  # noqa: E402
+from ladder import steps_after  # noqa: E402
+from story import pack_id  # noqa: E402
 
 SPECIALS_EXTRA = [("~B, DB, D, DF, F", "b+c"), ("~D, DF, F, D, DB, B", "x+z"),
                   ("~F, DF, D, DB, B", "y+c"), ("F, D, DF, D, DF, F", "a+c")]
@@ -93,6 +95,15 @@ def _scale_piece(value, factor):
 
 
 def _target_damage(move, arch, budget):
+    """Damage written in the move: what it must take, over the strength the fight multiplies it by."""
+    base = _class_damage(move, budget)
+    if base is None or "level" not in budget:
+        return base
+    curve = R.SUPER_CURVE if move.get("kind") == "super" else 1
+    return base * budget["level"] ** curve / budget["strength"]
+
+
+def _class_damage(move, budget):
     kind = move.get("kind")
     mid = str(move.get("id", ""))
     if kind == "normal":
@@ -202,14 +213,32 @@ def balance_move(move, arch, budget, in_form=False):
     return move
 
 
-def _rebalance_forms(doc):
+def _rebalance_forms(doc, name):
+    steps = {pack_id(step["fighter"]): step for step in steps_after(name)}
     for form in (doc.get("abilities") or {}).get("forms") or []:
         if "character" in form:
+            step = steps.get(form["character"], form)
+            form["attack"], form["defense"] = step["attack"], step["defense"]
             continue
         for key, bounds in (("attack", (1.15, 1.35)), ("defense", (1.10, 1.30))):
             value = form.get(key)
             if isinstance(value, (int, float)):
                 form[key] = _clamp_round(value, bounds, 2)
+
+
+def _level_fighter(doc, name):
+    """The strength of the universe, in the numbers the fight reads of a converted fighter."""
+    known, mugen = R.LEVELS.get(name), doc.get("mugen")
+    if not known or not mugen:
+        return
+    constants = mugen.setdefault("constants", {})
+    constants["data.attack"] = float(R.attack_constant(known))
+    constants["data.life"] = float(doc["stats"]["life"])
+    walk = re.search(r"(?im)^\s*walk\.fwd\s*=\s*([\d.]+)", (mugen.get("cns") or {}).get("text") or "")
+    if walk:
+        constants.setdefault("velocity.walk.fwd.x", float(walk[1]))
+    if "super" in known:
+        doc["stats"]["superDamage"] = known["super"]
 
 
 def _balance_stats(doc, arch, budget):
@@ -451,9 +480,10 @@ def _add_abilities(doc, name, arch, budget):
 def apply_document(doc, name):
     """Balances one fighter document in place and returns the new abilities it carries."""
     arch = R.classify(name, doc)
-    budget = R.ARCHETYPES[arch]
+    budget = R.budget_of(name, doc)
     _balance_stats(doc, arch, budget)
-    _rebalance_forms(doc)
+    _level_fighter(doc, name)
+    _rebalance_forms(doc, name)
     for move in doc.get("moves") or []:
         balance_move(move, arch, budget)
     for form in (doc.get("abilities") or {}).get("forms") or []:

@@ -41,7 +41,7 @@ face = [22, 62, 92, 132]
 [balance]
 archetype = "rushdown"
 life = 1000
-attack = 104
+attack = 120
 defense = 99
 meterRegen = 0.45
 newSpecial = "Carnage Umbra Rush"
