@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mugen-assets · atlas de packs</title>
+<meta name="description" content="Visão geral dos packs do mugen-assets: prévias, tamanho, tipos, autores e origem de cada pacote.">
+<style>
+:root{color-scheme:dark;--bg:#120b1c;--panel:#22173a;--ink:#f3eefc;--mut:#b9add6;--line:rgb(255 255 255/.14);--acc:#c6ff3d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header,main{max-width:1240px;margin:auto;padding:16px max(4vw,16px)}
+h1{font-size:clamp(26px,4vw,40px);margin:8px 0 4px}
+.mut{color:var(--mut)}
+input[type=search]{width:100%;min-height:44px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{display:grid;gap:10px;align-content:start;padding:14px;border-radius:14px;border:1px solid var(--line);background:var(--panel)}
+.card:hover{border-color:var(--acc)}
+.card h2{font-size:20px;margin:0}
+.card .name{margin:0;font-size:14px}
+.mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.mosaic img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#0c0714;border-radius:8px}
+.meta{font-size:14px;margin:0}
+details{font-size:14px}
+summary{cursor:pointer;min-height:32px}
+details ul{margin:6px 0 0;padding-left:20px;color:var(--mut);overflow-wrap:anywhere}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:2px}
+.btn{min-height:44px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:none;color:inherit;font:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.btn.pri{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:700}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<h1>Atlas de packs</h1>
+<p class="mut"><a href="index.html">← Galeria</a> · origem, prévias e créditos de cada pacote. Dados de <a href="pack-atlas.json">pack-atlas.json</a>.</p>
+<p class="mut" id="totals" aria-live="polite">Carregando…</p>
+<label class="mut" for="f">Buscar por pack ou autor</label>
+<input type="search" id="f" autocomplete="off" placeholder="Ex.: Dragon Ball, Marvel, Caburé">
+<p class="mut" id="count" aria-live="polite">Carregando…</p>
+</header>
+<main><div class="grid" id="packs"></div></main>
+<script>
+{
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const mb = (b) => (b / 1048576).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + " MB";
+const $ = (id) => document.getElementById(id);
+const plain = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[_-]+/g, " ");
+const KIND_LABEL = { chars: "personagens", stages: "stages", umf: "UMF" };
+let packs = [], q = "";
+
+const safeUrl = (url) => (/^https:\/\/\S+$/.test(String(url ?? "")) ? url : "");
+const card = (p) => {
+  const covers = (p.covers || []).slice(0, 6).map((cover) => {
+    const src = /^previews\//.test(cover) ? cover : "previews/" + cover;
+    return `<img src="${esc(src)}" alt="" loading="lazy" decoding="async">`;
+  }).join("");
+  const kinds = Object.entries(p.kinds || {}).map(([kind, value]) =>
+    `${esc(value.zips)} ${esc(KIND_LABEL[kind] || kind)} · ${esc(mb(value.bytes))}`).join(" · ");
+  const authors = p.authors || [];
+  const url = safeUrl(p.url);
+  return `<article class="card">` +
+    `<h2>${esc(p.short || p.name)}</h2>` +
+    `<p class="mut name">${esc(p.name)}</p>` +
+    (covers ? `<div class="mosaic">${covers}</div>` : "") +
+    `<p class="meta mut">${esc(p.zips)} zips · ${esc(mb(p.bytes))}` +
+    (kinds ? ` · ${kinds}` : "") + ` · ${esc(p.music ?? 0)} com música</p>` +
+    (authors.length ? `<details><summary>Autores (${esc(authors.length)})</summary>` +
+      `<ul>${authors.map((author) => `<li>${esc(author)}</li>`).join("")}</ul></details>` : "") +
+    `<div class="row">` +
+    (url ? `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Origem</a>` : "") +
+    `<a class="btn pri" href="index.html?pack=${encodeURIComponent(p.name)}">Ver na galeria</a>` +
+    `</div></article>`;
+};
+
+function renderCards() {
+  const words = plain(q).split(/\s+/).filter(Boolean);
+  const shown = packs.filter((p) => {
+    p._text ??= plain([p.name, p.short, p.url, ...(p.authors || [])].join(" "));
+    return words.every((word) => p._text.includes(word));
+  });
+  $("count").textContent = `${shown.length} de ${packs.length} packs · ` +
+    `${shown.reduce((n, p) => n + p.zips, 0)} zips · ${mb(shown.reduce((n, p) => n + p.bytes, 0))}`;
+  $("packs").innerHTML = shown.map(card).join("") || '<p class="mut">Nenhum pack encontrado.</p>';
+}
+
+function render(atlas) {
+  packs = atlas.packs || [];
+  $("totals").textContent = `${packs.length} packs · ${atlas.zips} zips · ${mb(atlas.bytes)} no total`;
+  renderCards();
+}
+
+$("f").addEventListener("input", (e) => { q = e.target.value.trim(); renderCards(); });
+fetch("pack-atlas.json").then((r) => r.json()).then(render)
+  .catch(() => { $("count").textContent = "Não foi possível carregar pack-atlas.json."; });
+}
+</script>
+</body>
+</html>

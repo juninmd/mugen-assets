@@ -18,6 +18,7 @@ python tools/check_previews.py                            # CI gate: preview per
 python tools/catalog.py                                   # regenerate catalog.json and README galleries (--check in CI)
 python tools/cards.py [--check]                           # regenerate/check cards.json (UMF fighter cards for the gallery)
 python tools/move_index.py [--check]                      # regenerate/check move-index.json (global UMF move index)
+python tools/pack_atlas.py [--check]                      # regenerate/check pack-atlas.json (pack atlas for the gallery)
 python tools/install_plan.py [--check]                    # regenerate/check install/*.sh (verified download plans)
 python -m unittest discover -s tools -p "test_*.py"       # CI: tests for the checker and preview
 
@@ -26,7 +27,7 @@ git clone --depth 1 --filter=blob:none --no-checkout https://github.com/juninmd/
 git sparse-checkout set --no-cone '/*' '!/chars/' '!/stages/' '!/umf/' && git checkout
 
 # Gallery at http://localhost:8000, assembled like pages.yml
-mkdir -p _site && cp site/index.html catalog.json cards.json tools/packs.json _site/ && cp -r previews install _site/
+mkdir -p _site && cp site/index.html site/packs.html catalog.json cards.json tools/packs.json pack-atlas.json _site/ && cp -r previews install _site/
 python -m http.server 8000 -d _site
 ```
 
@@ -47,9 +48,11 @@ python -m http.server 8000 -d _site
 - `move-index.json` - generated from `cards.json` + `catalog.json`: every UMF move with original command, numpad command, kind, damage, cost and fighter
 - `site/moves.html` - global UMF move index page published by `pages.yml`, searchable by numpad/original command and filterable by kind
 - `tools/move_index.py` - generates and `--check`s `move-index.json` from `cards.json` and `catalog.json`
+- `tools/pack_atlas.py` - generates and `--check`s `pack-atlas.json` from `catalog.json` and `tools/packs.json`
+- `pack-atlas.json` - generated from `catalog.json` and `tools/packs.json`: per-pack zips, bytes by kind, music, authors and cover previews
 - `install/` - generated verified download plans: one `<NN>-<slug>.sh` per pack plus `all.sh`
 - `tools/install_plan.py` - generates and `--check`s `install/*.sh` from `catalog.json` and `tools/packs.json`
-- `site/` - static gallery deployed to GitHub Pages by `pages.yml` from `catalog.json`, `previews/` and `install/`
+- `site/` - static gallery and pack atlas (`site/packs.html`) deployed to GitHub Pages by `pages.yml` from `catalog.json`, `pack-atlas.json`, `previews/` and `install/`
 - `.github/workflows/` - previews (PR and push), pages (gallery), SAST (semgrep), gitleaks
 
 ## Conventions
@@ -61,6 +64,7 @@ python -m http.server 8000 -d _site
 - The README from `<!-- catalog:start -->` down is generated: edit `tools/catalog.py` or `tools/packs.json`, never the tables.
 - `cards.json` is generated from `umf/*.zip` by `tools/cards.py` and checked in `previews.yml`: edit the fighter zips or the generator, never `cards.json` by hand.
 - `move-index.json` is generated from `cards.json` and `catalog.json` by `tools/move_index.py` and checked in `previews.yml`: never edit it by hand.
+- `pack-atlas.json` is generated from `catalog.json` and `tools/packs.json` by `tools/pack_atlas.py` and checked in `previews.yml`: never edit it by hand. It carries no SHA-256 or download URLs; `install/` and SHA-256 belong to `tools/install_plan.py`.
 - `install/*.sh` is generated from `catalog.json` and `tools/packs.json` by `tools/install_plan.py` and checked in `previews.yml`: never edit those scripts by hand.
 - Zip only: upload each character as one whole `.zip`. Do not also commit an extracted folder duplicating the zip's content; the zip keeps the repo organized and grouped. Existing folders are not deleted without an explicit request.
 - `check_previews.py` compares a `umf/<Nome>.zip` with `umf/<Nome>/` only when that folder exists; zip-only UMF packs are valid.
@@ -86,4 +90,4 @@ python -m http.server 8000 -d _site
 - Every fighter in `remakes/` is withheld: `remake.py --out <folder>` builds it on your own machine from the author's zip in `chars/`, which must not be committed.
 - Do not commit `__pycache__/` (already in `.gitignore`).
 - The zips add up to more than 2 GB. Use the light clone above unless the task needs them.
-- The gallery (`site/index.html`) is one file with no build step or dependency; keep it that way.
+- The gallery (`site/index.html`) and the pack atlas (`site/packs.html`) are single files with no build step or dependency; keep them that way.
