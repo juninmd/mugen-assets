@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mugen-assets · árvore de transformações</title>
+<meta name="description" content="Árvore de transformações dos lutadores UMF: cadeias, custo de meter acumulado, falas em PT/EN/ES e quais zips precisam estar instalados.">
+<style>
+:root{color-scheme:dark;--bg:#120b1c;--panel:#22173a;--ink:#f3eefc;--mut:#b9add6;--line:rgb(255 255 255/.14);--acc:#c6ff3d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header,main{max-width:1240px;margin:auto;padding:16px max(4vw,16px)}
+main{padding-bottom:96px}
+h1{font-size:clamp(26px,4vw,40px);margin:4px 0 2px}
+h2{font-size:20px;margin:0}
+h3{font-size:16px;margin:0}
+.mut{color:var(--mut)}
+header p{margin:6px 0}
+header label{display:block;margin-top:6px}
+input[type=search]{width:100%;min-height:44px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit}
+.chips{display:inline-flex;flex-wrap:wrap;gap:8px;margin:6px 12px 6px 0;vertical-align:middle}
+.chips button,.controls button{min-height:36px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+.controls button{border-radius:10px}
+.chips button[aria-pressed=true],.controls button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.chain{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:14px;margin:12px 0;display:grid;gap:10px}
+.head{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:baseline;justify-content:space-between}
+.warn{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:#1a102c}
+.warn p{margin:0;flex:1 1 260px}
+.btn{min-height:44px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:none;color:inherit;font:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.btn.pri{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:700}
+.meter{display:grid;gap:6px}
+.meter-top{display:flex;justify-content:space-between;gap:8px;font-size:13px;flex-wrap:wrap}
+.track{position:relative;height:14px;border-radius:999px;background:rgb(255 255 255/.1)}
+.track i{display:block;height:100%;background:var(--acc);border-radius:inherit;transition:width .2s ease}
+.track .full{position:absolute;right:0;top:-4px;bottom:-4px;width:2px;background:var(--ink);border-radius:2px}
+.chain-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:8px}
+.node{position:relative;display:grid;gap:3px;text-align:left;padding:6px;border-radius:12px;border:1px solid var(--line);background:#1a102c;color:inherit;font:inherit;cursor:pointer}
+.node:hover{border-color:var(--acc)}
+.node[aria-pressed=true]{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.node img{width:100%;height:64px;object-fit:contain;background:#0c0714;border-radius:8px}
+.node strong{font-size:13px;overflow-wrap:anywhere}
+.node small{color:var(--mut);font-size:11px;overflow-wrap:anywhere}
+.node .line1{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;font-size:12px}
+.swatch{position:absolute;top:12px;left:12px;width:14px;height:14px;border-radius:50%;background:var(--c);border:2px solid #0c0714;box-shadow:0 0 0 1px var(--line)}
+.badge{display:inline-block;background:var(--acc);color:var(--bg);font-size:11px;font-weight:700;border-radius:6px;padding:1px 6px;text-decoration:none}
+.badge.dim{background:rgb(255 255 255/.12);color:var(--ink);font-weight:600}
+.warnbadge{background:transparent;color:var(--acc);border:1px solid var(--acc);font-weight:600;justify-self:start;font-size:10px}
+.detail{border-top:1px solid var(--line);padding-top:10px;display:grid;gap:6px}
+.quote{margin:0;padding:10px 12px;border-left:3px solid var(--acc);background:#0c0714;border-radius:0 8px 8px 0}
+.quote:not(.active){display:none}
+.quote strong{display:inline-block;margin-right:6px;color:var(--acc);font-size:12px;text-transform:uppercase}
+.note,.small{margin:0;font-size:13px;color:var(--mut)}
+.note strong{color:var(--ink)}
+.row,.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.controls{margin:12px 0}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:middle;overflow-wrap:anywhere}
+th{color:var(--mut);font-weight:600;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.thumb{width:64px;height:36px;object-fit:contain;background:#0c0714;border-radius:4px;display:block}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+<p class="mut"><a href="index.html">← Galeria</a></p>
+<h1>Árvore de transformações</h1>
+<p class="mut" id="totals" aria-live="polite">Carregando…</p>
+<p class="mut">Custo de cada salto, acumulado da barra e quais zips precisam estar instalados para cada forma existir. Dados de <a href="evolution-tree.json">evolution-tree.json</a>.</p>
+<div class="chips" role="group" aria-label="Cadeia" id="chain"></div>
+<div class="chips" role="group" aria-label="Idioma da fala" id="lang"></div>
+<div class="chips" role="group" aria-label="Visão" id="view"></div>
+<label class="mut" for="q">Buscar forma, lutador, fala de transformação ou série</label>
+<input type="search" id="q" autocomplete="off" placeholder="Ex.: Goku, lua, Luz Estelar">
+<p class="mut" id="count" aria-live="polite">Carregando…</p>
+<p class="mut" id="error" role="alert" hidden></p>
+</header>
+<main id="main"><p class="mut">Carregando…</p></main>
+<script>
+{
+const REPO = "https://github.com/juninmd/mugen-assets";
+const LANGS = [["pt", "Português"], ["en", "English"], ["es", "Español"]];
+const TAGS = { pt: "pt-BR", en: "en", es: "es" };
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const plain = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[_-]+/g, " ");
+const $ = (id) => document.getElementById(id);
+const num = (n) => Number(n || 0).toLocaleString("pt-BR");
+const mb = (b) => (Number(b || 0) / 1048576).toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + " MB";
+const quoteZip = (p) => String(p ?? "").split("/").map((seg) =>
+  encodeURIComponent(seg).replace(/[!'()*]/g, (c) => "%" + c.charCodeAt(0).toString(16).toUpperCase())).join("/");
+const fichaHref = (id) => `index.html?item=${encodeURIComponent(id)}`;
+const zipHref = (zip) => `${REPO}/raw/main/${quoteZip(zip)}`;
+const selectHref = (c) => `index.html?sel=${encodeURIComponent(c.zips.join(","))}`;
+const shortId = (id) => String(id ?? "").replace(/^umf\//, "").replace(/_UMF$/, "");
+const shortPart = (name) => {
+  const parts = String(name ?? "").split("_");
+  return parts.length > 1 ? parts.slice(1).join("_") : parts[0];
+};
+const safeColor = (c) => (/^#[0-9a-fA-F]{3,8}$/.test(String(c ?? "")) ? c : "transparent");
+const defaultStep = (c) => (c.steps.find((s) => s.overrides && s.overrides.length) || c.steps[c.steps.length - 1]).fighter;
+let data = null, chains = [], forms = [], deps = {}, totals = {};
+let chainFilter = "", lang = "pt", view = "chains", query = "", sort = "desc", focusKey = null;
+const selected = new Map();
+const hayStep = (s) => plain([s.fighter, s.title, s.series, s.element, s.emblem, s.pack, s.line ? Object.values(s.line).join(" ") : ""].join(" "));
+const hayForm = (f) => plain([f.name, f.fighter, f.title, f.series, f.pack, f.id].join(" "));
+const terms = () => plain(query).split(/\s+/).filter(Boolean);
+const chips = () => {
+  const chainList = [["", "Todas"]].concat(chains.map((c) => [c.id, c.name]));
+  $("chain").innerHTML = chainList.map(([v, l]) => `<button type="button" data-c="${esc(v)}" aria-pressed="false">${esc(l)}</button>`).join("");
+  $("lang").innerHTML = LANGS.map(([v, l]) => `<button type="button" data-l="${esc(v)}" aria-pressed="false" aria-label="${esc(l)}">${esc(v.toUpperCase())}</button>`).join("");
+  $("view").innerHTML = [["chains", "Cadeias"], ["forms", "Todas as formas"]].map(([v, l]) => `<button type="button" data-v="${esc(v)}" aria-pressed="false">${esc(l)}</button>`).join("");
+};
+const syncChips = () => {
+  for (const b of $("chain").children) b.setAttribute("aria-pressed", String(b.dataset.c === chainFilter));
+  for (const b of $("lang").children) b.setAttribute("aria-pressed", String(b.dataset.l === lang));
+  for (const b of $("view").children) b.setAttribute("aria-pressed", String(b.dataset.v === view));
+};
+const node = (s, c, sel) => {
+  const needed = deps[s.id] || [];
+  const badge = s.required
+    ? `<span class="badge" title="Por que essa forma não aparece? Instale: ${esc(needed.join(", "))}">+${esc(num(s.cost))}</span>`
+    : '<span class="badge dim">base</span>';
+  const meta = [s.element ? `elemento ${s.element}` : "", s.emblem ? `emblema ${s.emblem}` : ""].filter(Boolean).join(" · ");
+  const need = s.required
+    ? `<span class="warnbadge badge" title="Por que essa forma não aparece? Instale: ${esc(needed.join(", "))}">precisa de ${esc(shortId(needed[0] || ""))}${needed.length > 1 ? ` +${needed.length - 1}` : ""}</span>`
+    : "";
+  return `<button type="button" class="node" data-chain="${esc(c.id)}" data-step="${esc(s.fighter)}" aria-pressed="${String(sel.fighter === s.fighter)}">` +
+    `<span class="swatch" style="--c:${esc(safeColor(s.color))}" aria-hidden="true"></span>` +
+    `<img src="${esc(s.preview)}" alt="" width="160" height="90" loading="lazy" decoding="async">` +
+    `<strong>${esc(s.title)}</strong><small>${esc(s.fighter)}</small>` +
+    `<span class="line1">${badge}<span class="mut">${esc(num(s.cumulative))} / ${esc(num(c.power))}</span></span>` +
+    `<small>${esc(meta)}</small>${need}</button>`;
+};
+const detail = (s, c) => {
+  if (!s) return "";
+  const lines = s.line
+    ? LANGS.map(([id, label]) => `<p class="quote${id === lang ? " active" : ""}" lang="${TAGS[id]}">` +
+      `<strong>${esc(label)}</strong>${esc(s.line[id] || "")}</p>`).join("")
+    : '<p class="mut">A forma base não é uma transformação: escolha um passo para ver a fala.</p>';
+  const note = s.overrides && s.overrides.length
+    ? `<p class="note"><strong>De ${esc(shortPart(s.fighter))}:</strong> ` +
+      `${s.overrides.map((o) => `${esc(shortPart(o.fighter))} ${esc(num(o.cost))}`).join(" · ")} = ${esc(num(s.override_total))}</p>` : "";
+  const needed = s.required && deps[s.id]
+    ? `<p class="note" title="Por que essa forma não aparece?">Para esta forma aparecer, instale também: ${esc(deps[s.id].join(", "))}.</p>` : "";
+  return `<div class="detail" aria-live="polite"><h3>${esc(s.title)} <span class="mut">(${esc(s.fighter)})</span></h3>` +
+    `${lines}${note}${needed}<div class="row"><a class="btn" href="${esc(fichaHref(s.id))}">Ver ficha</a>` +
+    `<a class="btn" href="${esc(zipHref(s.zip))}" target="_blank" rel="noopener noreferrer">Baixar zip</a></div></div>`;
+};
+const renderChains = () => {
+  const words = terms();
+  let nodes = 0, shownChains = 0;
+  const sections = chains.filter((c) => !chainFilter || c.id === chainFilter).map((c) => {
+    const visible = c.steps.filter((s) => !words.length || words.every((w) => hayStep(s).includes(w)));
+    if (words.length && !visible.length) return "";
+    shownChains += 1;
+    nodes += visible.length;
+    const selFighter = selected.get(c.id) || defaultStep(c);
+    const sel = c.steps.find((s) => s.fighter === selFighter) || c.steps[c.steps.length - 1];
+    const base = c.steps[0];
+    const hidden = c.steps.filter((s) => s.required);
+    const hiddenBytes = hidden.reduce((n, s) => n + Number(s.bytes || 0), 0);
+    const pct = Math.max(0, Math.min(100, (Number(sel.cumulative) || 0) / (Number(c.power) || 1) * 100));
+    return `<section class="chain" aria-labelledby="ch-${esc(c.id)}">` +
+      `<div class="head"><h2 id="ch-${esc(c.id)}">${esc(c.name)}</h2>` +
+      `<span class="mut">${esc(num(c.steps.length))} zips · ${esc(mb(c.bytes))} · barra cheia ${esc(num(c.power))}</span></div>` +
+      `<div class="warn" role="note"><p><strong>${esc(base.fighter)}</strong> sozinho deixa <strong>${esc(num(hidden.length))} formas escondidas (${esc(mb(hiddenBytes))})</strong>.</p>` +
+      `<a class="btn pri" href="${esc(selectHref(c))}">Selecionar cadeia (${esc(num(c.steps.length))} zips · ${esc(mb(c.bytes))})</a></div>` +
+      `<div class="meter" role="progressbar" aria-label="Custo acumulado da cadeia ${esc(c.name)}" aria-valuemin="0" aria-valuemax="${esc(c.power)}" aria-valuenow="${esc(sel.cumulative)}">` +
+      `<div class="meter-top"><span class="mut">0</span><span>acumulado <strong>${esc(num(sel.cumulative))}</strong> / ${esc(num(c.power))} (${esc(Math.round(pct))}%)</span>` +
+      `<span class="mut">${esc(num(c.power))}</span></div>` +
+      `<div class="track"><i style="width:${pct.toFixed(1)}%"></i><span class="full" title="Barra cheia"></span></div></div>` +
+      `<div class="chain-grid">${visible.map((s) => node(s, c, sel)).join("") || '<p class="mut">Nenhum passo encontrado.</p>'}</div>` +
+      `${detail(sel, c)}</section>`;
+  }).join("");
+  $("count").textContent = `${num(nodes)} de ${num(chains.reduce((n, c) => n + c.steps.length, 0))} passos em ${num(shownChains)} cadeia(s)`;
+  $("main").innerHTML = sections || '<p class="mut">Nenhuma cadeia encontrada.</p>';
+};
+const renderForms = () => {
+  const words = terms();
+  const shown = forms.filter((f) => !words.length || words.every((w) => hayForm(f).includes(w)));
+  shown.sort((a, b) => {
+    const diff = sort === "asc" ? a.cost - b.cost : b.cost - a.cost;
+    return diff || String(a.name).localeCompare(String(b.name), "pt-BR");
+  });
+  const rows = shown.map((f) => `<tr>` +
+    `<td><img class="thumb" src="${esc(f.preview)}" alt="" width="64" height="36" loading="lazy" decoding="async"></td>` +
+    `<td><strong>${esc(f.name)}</strong><br><small class="mut">${esc(f.title)} · ${esc(f.series || "—")}</small></td>` +
+    `<td>${esc(f.fighter)}<br><small class="mut">${esc(f.element || "—")}</small></td>` +
+    `<td class="num">${esc(num(f.cost))}</td><td class="num">${esc(num(f.moves))}</td>` +
+    `<td>${f.chain ? `<a class="badge" href="?v=chains&c=${encodeURIComponent(f.chain)}">cadeia</a>` : '<span class="mut">—</span>'}</td>` +
+    `<td><a href="${esc(fichaHref(f.id))}">Ver ficha</a> · ` +
+    `<a href="${esc(zipHref(f.id + ".zip"))}" target="_blank" rel="noopener noreferrer">Baixar zip</a></td></tr>`).join("") ||
+    '<tr><td colspan="7" class="mut">Nenhuma forma encontrada.</td></tr>';
+  $("count").textContent = `${num(shown.length)} de ${num(forms.length)} formas em ${num(totals.fighters || 0)} lutadores UMF`;
+  $("main").innerHTML = `<div class="controls"><button type="button" data-sort aria-pressed="${sort === "asc"}">` +
+    `Custo: ${sort === "asc" ? "menor primeiro" : "maior primeiro"}</button></div>` +
+    `<div class="tablewrap"><table><thead><tr><th scope="col">Prévia</th><th scope="col">Forma</th>` +
+    `<th scope="col">Lutador</th><th scope="col" class="num">Custo</th><th scope="col" class="num">Golpes extras</th>` +
+    `<th scope="col">Cadeia</th><th scope="col">Links</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+};
+const render = () => {
+  if (!data) return;
+  if (view === "forms") renderForms(); else renderChains();
+  if (focusKey) {
+    const target = [...document.querySelectorAll(".node")].find((n) =>
+      n.dataset.chain === focusKey.chain && n.dataset.step === focusKey.step);
+    if (target) target.focus();
+    focusKey = null;
+  }
+};
+const saveUrl = () => {
+  const params = new URLSearchParams();
+  if (view !== "chains") params.set("v", view);
+  if (chainFilter) params.set("c", chainFilter);
+  if (lang !== "pt") params.set("l", lang);
+  if (query.trim()) params.set("q", query.trim());
+  const qs = params.toString();
+  history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
+};
+const readUrl = () => {
+  const params = new URLSearchParams(location.search);
+  const rawV = params.get("v") || "chains";
+  const rawC = params.get("c") || "";
+  const rawL = params.get("l") || "pt";
+  view = ["chains", "forms"].includes(rawV) ? rawV : "chains";
+  chainFilter = chains.some((c) => c.id === rawC) ? rawC : "";
+  lang = LANGS.some(([id]) => id === rawL) ? rawL : "pt";
+  query = params.get("q") || "";
+  $("q").value = query;
+  syncChips();
+  render();
+};
+$("q").addEventListener("input", (e) => { query = e.target.value; saveUrl(); render(); });
+$("chain").addEventListener("click", (e) => { const b = e.target.closest("button[data-c]"); if (b) { chainFilter = b.dataset.c; syncChips(); saveUrl(); render(); } });
+$("lang").addEventListener("click", (e) => { const b = e.target.closest("button[data-l]"); if (b) { lang = b.dataset.l; syncChips(); saveUrl(); render(); } });
+$("view").addEventListener("click", (e) => { const b = e.target.closest("button[data-v]"); if (b) { view = b.dataset.v; syncChips(); saveUrl(); render(); } });
+$("main").addEventListener("click", (e) => {
+  const b = e.target.closest(".node");
+  if (b) {
+    selected.set(b.dataset.chain, b.dataset.step);
+    focusKey = { chain: b.dataset.chain, step: b.dataset.step };
+    render();
+    return;
+  }
+  if (e.target.closest("[data-sort]")) { sort = sort === "asc" ? "desc" : "asc"; render(); }
+});
+addEventListener("popstate", readUrl);
+const fail = (msg) => {
+  $("error").hidden = false;
+  $("error").textContent = msg;
+  $("count").textContent = "";
+  $("main").innerHTML = `<p class="mut">${esc(msg)}</p>`;
+};
+chips();
+fetch("evolution-tree.json").then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); }).then((d) => {
+    data = d;
+    chains = Array.isArray(d.chains) ? d.chains : [];
+    forms = Array.isArray(d.forms) ? d.forms : [];
+    deps = d.dependencies || {};
+    totals = d.totals || {};
+    for (const c of chains) if (!selected.has(c.id)) selected.set(c.id, defaultStep(c));
+    $("totals").textContent = `${num(totals.chains)} cadeias · ${num(totals.chain_zips)} zips · ${mb(totals.chain_bytes)} · ` +
+      `${num(totals.steps)} passos · ${num(totals.lines)} falas · ${num(totals.forms)} formas`;
+    chips();
+    readUrl();
+  }).catch(() => fail("Não foi possível carregar evolution-tree.json."));
+document.currentScript.textContent = "";
+}
+</script>
+</body>
+</html>
