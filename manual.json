@@ -1,0 +1,4268 @@
+{
+ "archetypes": [
+  {
+   "budget": {
+    "air_dashes": 1,
+    "air_jumps": 1,
+    "attack": [
+     100,
+     106
+    ],
+    "defense": [
+     100,
+     104
+    ],
+    "jump_y": [
+     -9.4,
+     -8.8
+    ],
+    "life": [
+     990,
+     1060
+    ],
+    "meter_regen": 0.4,
+    "normal_mult": 1.0,
+    "run_back": [
+     4.8,
+     5.8
+    ],
+    "run_fwd": [
+     6.4,
+     7.6
+    ],
+    "special_mult": 1.0,
+    "speed": [
+     1.0,
+     1.12
+    ],
+    "super_mult": 1.0,
+    "walk_back": [
+     2.6,
+     3.2
+    ],
+    "walk_fwd": [
+     3.1,
+     3.8
+    ]
+   },
+   "fighters": 20,
+   "id": "allrounder",
+   "pt": "Equilibrado",
+   "sample": [
+    "Alvor_UMF",
+    "Aquaman_UMF",
+    "Buckus_CapAmerica_UMF"
+   ]
+  },
+  {
+   "budget": {
+    "air_dashes": 2,
+    "air_jumps": 1,
+    "attack": [
+     104,
+     110
+    ],
+    "defense": [
+     94,
+     99
+    ],
+    "jump_y": [
+     -9.8,
+     -9.0
+    ],
+    "life": [
+     930,
+     1000
+    ],
+    "meter_regen": 0.45,
+    "normal_mult": 0.96,
+    "run_back": [
+     5.4,
+     6.6
+    ],
+    "run_fwd": [
+     7.8,
+     9.0
+    ],
+    "special_mult": 0.94,
+    "speed": [
+     1.08,
+     1.2
+    ],
+    "super_mult": 0.94,
+    "walk_back": [
+     2.8,
+     3.4
+    ],
+    "walk_fwd": [
+     3.8,
+     4.6
+    ]
+   },
+   "fighters": 31,
+   "id": "rushdown",
+   "pt": "Rushdown / pressão",
+   "sample": [
+    "BlackPanther_UMF",
+    "Buckus_Asura_UMF",
+    "Buckus_Axel_UMF"
+   ]
+  },
+  {
+   "budget": {
+    "air_dashes": 2,
+    "air_jumps": 2,
+    "attack": [
+     112,
+     120
+    ],
+    "defense": [
+     90,
+     95
+    ],
+    "jump_y": [
+     -10.0,
+     -9.2
+    ],
+    "life": [
+     880,
+     950
+    ],
+    "meter_regen": 0.5,
+    "normal_mult": 1.06,
+    "run_back": [
+     6.0,
+     7.4
+    ],
+    "run_fwd": [
+     9.0,
+     10.5
+    ],
+    "special_mult": 1.12,
+    "speed": [
+     1.12,
+     1.25
+    ],
+    "super_mult": 1.14,
+    "walk_back": [
+     3.0,
+     3.8
+    ],
+    "walk_fwd": [
+     4.2,
+     5.2
+    ]
+   },
+   "fighters": 5,
+   "id": "glass",
+   "pt": "Glass cannon / frágil",
+   "sample": [
+    "Akio_UMF",
+    "Ichigo3D_UMF",
+    "Jin_UMF"
+   ]
+  },
+  {
+   "budget": {
+    "air_dashes": 0,
+    "air_jumps": 0,
+    "attack": [
+     108,
+     118
+    ],
+    "defense": [
+     104,
+     112
+    ],
+    "jump_y": [
+     -9.0,
+     -8.2
+    ],
+    "life": [
+     1120,
+     1280
+    ],
+    "meter_regen": 0.28,
+    "normal_mult": 1.1,
+    "run_back": [
+     3.8,
+     4.8
+    ],
+    "run_fwd": [
+     5.2,
+     6.4
+    ],
+    "special_mult": 1.1,
+    "speed": [
+     0.92,
+     1.04
+    ],
+    "super_mult": 1.12,
+    "walk_back": [
+     2.0,
+     2.7
+    ],
+    "walk_fwd": [
+     2.6,
+     3.3
+    ]
+   },
+   "fighters": 11,
+   "id": "bruiser",
+   "pt": "Bruiser / tanque",
+   "sample": [
+    "Bruno_UMF",
+    "Buckus_Haggar_UMF",
+    "Buckus_Ortega_UMF"
+   ]
+  },
+  {
+   "budget": {
+    "air_dashes": 1,
+    "air_jumps": 1,
+    "attack": [
+     98,
+     106
+    ],
+    "defense": [
+     98,
+     102
+    ],
+    "jump_y": [
+     -9.4,
+     -8.8
+    ],
+    "life": [
+     970,
+     1040
+    ],
+    "meter_regen": 0.32,
+    "normal_mult": 0.98,
+    "run_back": [
+     4.4,
+     5.4
+    ],
+    "run_fwd": [
+     6.0,
+     7.2
+    ],
+    "special_mult": 0.96,
+    "speed": [
+     1.0,
+     1.1
+    ],
+    "super_mult": 1.0,
+    "walk_back": [
+     2.3,
+     3.0
+    ],
+    "walk_fwd": [
+     2.8,
+     3.5
+    ]
+   },
+   "fighters": 43,
+   "id": "zoner",
+   "pt": "Zoner / controle de distância",
+   "sample": [
+    "Batman_Rebirth_UMF",
+    "BlackWidow_UMF",
+    "Buckus_Cyclops_UMF"
+   ]
+  },
+  {
+   "budget": {
+    "air_dashes": 1,
+    "air_jumps": 1,
+    "attack": [
+     112,
+     122
+    ],
+    "defense": [
+     108,
+     114
+    ],
+    "jump_y": [
+     -9.2,
+     -8.4
+    ],
+    "life": [
+     1400,
+     1550
+    ],
+    "meter_regen": 0.24,
+    "normal_mult": 1.05,
+    "run_back": [
+     4.2,
+     5.2
+    ],
+    "run_fwd": [
+     5.4,
+     6.8
+    ],
+    "special_mult": 1.05,
+    "speed": [
+     1.0,
+     1.18
+    ],
+    "super_mult": 1.1,
+    "walk_back": [
+     2.0,
+     2.8
+    ],
+    "walk_fwd": [
+     2.4,
+     3.2
+    ]
+   },
+   "fighters": 6,
+   "id": "boss",
+   "pt": "Chefe",
+   "sample": [
+    "Darkseid_UMF",
+    "Goku_SSJ4_Vision_UMF",
+    "Madara_Revived_UMF"
+   ]
+  },
+  {
+   "budget": {
+    "air_dashes": [
+     0,
+     1
+    ],
+    "air_jumps": [
+     0,
+     1
+    ],
+    "attack": [
+     75,
+     100
+    ],
+    "defense": [
+     92,
+     108
+    ],
+    "jump_y": [
+     -9.2,
+     -7.5
+    ],
+    "life": [
+     500,
+     1300
+    ],
+    "meter_regen": 0.15,
+    "normal_mult": 0.85,
+    "run_back": [
+     2.8,
+     5.0
+    ],
+    "run_fwd": [
+     3.5,
+     6.5
+    ],
+    "special_mult": 0.85,
+    "speed": [
+     0.9,
+     1.25
+    ],
+    "super_mult": 0.9,
+    "walk_back": [
+     1.5,
+     2.5
+    ],
+    "walk_fwd": [
+     1.7,
+     3.0
+    ]
+   },
+   "fighters": 5,
+   "id": "npc",
+   "pt": "NPC / treino",
+   "sample": [
+    "NPC_Brute_UMF",
+    "NPC_Colossus_UMF",
+    "NPC_Phantom_UMF"
+   ]
+  }
+ ],
+ "elements": [
+  {
+   "color": "#c69c6d",
+   "fighters": 11,
+   "id": "earth",
+   "motif": "Stone",
+   "pt": "Terra",
+   "t": "earth terra stone"
+  },
+  {
+   "color": "#ff6b4a",
+   "fighters": 25,
+   "id": "fire",
+   "motif": "Ember",
+   "pt": "Fogo",
+   "t": "fire fogo ember"
+  },
+  {
+   "color": "#7fe3ff",
+   "fighters": 3,
+   "id": "ice",
+   "motif": "Frost",
+   "pt": "Gelo",
+   "t": "ice gelo frost"
+  },
+  {
+   "color": "#ffd23d",
+   "fighters": 20,
+   "id": "lightning",
+   "motif": "Volt",
+   "pt": "Raio",
+   "t": "lightning raio volt"
+  },
+  {
+   "color": "#b9add6",
+   "fighters": 2,
+   "id": "neutral",
+   "motif": "Spirit",
+   "pt": "Neutro",
+   "t": "neutral neutro spirit"
+  },
+  {
+   "color": "#2fb4e8",
+   "fighters": 4,
+   "id": "water",
+   "motif": "Tide",
+   "pt": "Água",
+   "t": "water agua tide"
+  },
+  {
+   "color": "#9be7a1",
+   "fighters": 10,
+   "id": "wind",
+   "motif": "Gale",
+   "pt": "Vento",
+   "t": "wind vento gale"
+  }
+ ],
+ "generated_by": "tools/manual.py",
+ "glossary": [
+  {
+   "en": "Amazon warfare",
+   "es": "Combate amazona",
+   "fighters": 0,
+   "group": "style",
+   "id": "amazon",
+   "pt": "Combate amazona",
+   "sample": [],
+   "t": "style amazon amazon warfare combate amazona combate amazona"
+  },
+  {
+   "en": "Archery and trick arrows",
+   "es": "Arco y flechas especiales",
+   "fighters": 2,
+   "group": "style",
+   "id": "archery",
+   "pt": "Arco e flechas especiais",
+   "sample": [
+    "GreenArrow_G_UMF",
+    "Hawkeye_UMF"
+   ],
+   "t": "style archery archery and trick arrows arco e flechas especiais arco y flechas especiales archery and trick arrows arco e flechas especiais arco y flechas especiales archery and trick arrows arco e flechas especiais arco y flechas especiales"
+  },
+  {
+   "en": "Bone blades",
+   "es": "Cuchillas de hueso",
+   "fighters": 1,
+   "group": "style",
+   "id": "bone",
+   "pt": "Lâminas de osso",
+   "sample": [
+    "Buckus_Marrow_UMF"
+   ],
+   "t": "style bone bone blades laminas de osso cuchillas de hueso bone blades laminas de osso cuchillas de hueso"
+  },
+  {
+   "en": "Brawling, hook and heavy guns",
+   "es": "Pelea, gancho y armas pesadas",
+   "fighters": 0,
+   "group": "style",
+   "id": "bounty",
+   "pt": "Briga, gancho e armas pesadas",
+   "sample": [],
+   "t": "style bounty brawling, hook and heavy guns briga, gancho e armas pesadas pelea, gancho y armas pesadas"
+  },
+  {
+   "en": "Boxing",
+   "es": "Boxeo",
+   "fighters": 1,
+   "group": "style",
+   "id": "boxing",
+   "pt": "Boxe",
+   "sample": [
+    "Buckus_Dudley_UMF"
+   ],
+   "t": "style boxing boxing boxe boxeo boxing boxe boxeo"
+  },
+  {
+   "en": "Bo staff and kinetic cards",
+   "es": "Bastón y cartas cinéticas",
+   "fighters": 1,
+   "group": "style",
+   "id": "cards",
+   "pt": "Bastão e cartas cinéticas",
+   "sample": [
+    "Buckus_Gambit_UMF"
+   ],
+   "t": "style cards bo staff and kinetic cards bastao e cartas cineticas baston y cartas cineticas bo staff and kinetic cards bastao e cartas cineticas baston y cartas cineticas"
+  },
+  {
+   "en": "Claws and animal instinct",
+   "es": "Garras e instinto animal",
+   "fighters": 2,
+   "group": "style",
+   "id": "claws",
+   "pt": "Garras e instinto animal",
+   "sample": [
+    "BlackPanther_UMF",
+    "Wolverine_UMF"
+   ],
+   "t": "style claws claws and animal instinct garras e instinto animal garras e instinto animal claws and animal instinct garras e instinto animal garras e instinto animal claws and animal instinct garras e instinto animal garras e instinto animal"
+  },
+  {
+   "en": "Cosmic energy",
+   "es": "Energía cósmica",
+   "fighters": 3,
+   "group": "style",
+   "id": "cosmic",
+   "pt": "Energia cósmica",
+   "sample": [
+    "Darkseid_UMF",
+    "Silver_surfer_UMF",
+    "Thanos_UMF"
+   ],
+   "t": "style cosmic cosmic energy energia cosmica energia cosmica cosmic energy energia cosmica energia cosmica cosmic energy energia cosmica energia cosmica cosmic energy energia cosmica energia cosmica"
+  },
+  {
+   "en": "Flight, strength and heat vision",
+   "es": "Vuelo, fuerza y visión de calor",
+   "fighters": 3,
+   "group": "style",
+   "id": "flying",
+   "pt": "Voo, força e visão de calor",
+   "sample": [
+    "Shazam_G_UMF",
+    "Supergirl_UMF",
+    "blackadam_UMF"
+   ],
+   "t": "style flying flight, strength and heat vision voo, forca e visao de calor vuelo, fuerza y vision de calor flight, strength and heat vision voo, forca e visao de calor vuelo, fuerza y vision de calor flight, strength and heat vision voo, forca e visao de calor vuelo, fuerza y vision de calor flight, strength and heat vision voo, forca e visao de calor vuelo, fuerza y vision de calor"
+  },
+  {
+   "en": "Swords and firearms",
+   "es": "Espadas y armas de fuego",
+   "fighters": 3,
+   "group": "style",
+   "id": "guns",
+   "pt": "Espadas e armas de fogo",
+   "sample": [
+    "Choujin_Bristol_UMF",
+    "Deadpool_UMF",
+    "MvC_DeathstrokeEO_UMF"
+   ],
+   "t": "style guns swords and firearms espadas e armas de fogo espadas y armas de fuego swords and firearms espadas e armas de fogo espadas y armas de fuego swords and firearms espadas e armas de fogo espadas y armas de fuego swords and firearms espadas e armas de fogo espadas y armas de fuego"
+  },
+  {
+   "en": "Hammer and thunder",
+   "es": "Martillo y trueno",
+   "fighters": 0,
+   "group": "style",
+   "id": "hammer",
+   "pt": "Martelo e trovão",
+   "sample": [],
+   "t": "style hammer hammer and thunder martelo e trovao martillo y trueno"
+  },
+  {
+   "en": "Hellfire and chain",
+   "es": "Fuego infernal y cadena",
+   "fighters": 1,
+   "group": "style",
+   "id": "hellfire",
+   "pt": "Fogo infernal e corrente",
+   "sample": [
+    "Ghost_Rider_UMF"
+   ],
+   "t": "style hellfire hellfire and chain fogo infernal e corrente fuego infernal y cadena hellfire and chain fogo infernal e corrente fuego infernal y cadena"
+  },
+  {
+   "en": "Karate",
+   "es": "Karate",
+   "fighters": 1,
+   "group": "style",
+   "id": "karate",
+   "pt": "Caratê",
+   "sample": [
+    "Buckus_Sean_UMF"
+   ],
+   "t": "style karate karate carate karate karate carate karate"
+  },
+  {
+   "en": "Ki and martial arts",
+   "es": "Ki y artes marciales",
+   "fighters": 16,
+   "group": "style",
+   "id": "ki",
+   "pt": "Ki e artes marciais",
+   "sample": [
+    "Cell_Perfect_Form_UMF",
+    "Choujin_Daimaoh_UMF",
+    "Freezer_4_Form_UMF"
+   ],
+   "t": "style ki ki and martial arts ki e artes marciais ki y artes marciales ki and martial arts ki e artes marciais ki y artes marciales ki and martial arts ki e artes marciais ki y artes marciales ki and martial arts ki e artes marciais ki y artes marciales ki and martial arts ki e artes marciais ki y artes marciales ki and martial arts ki e artes marciais ki y artes marciales ki and martial arts ki e artes marciais ki y artes marciales ki and martial arts ki e artes marciais ki y artes marciales ki and martial arts ki e artes marciais ki y artes marciales ki and martial arts ki e artes marciais ki y artes marciales ki and martial arts ki e artes marciais ki y artes marciales ki and martial arts ki e artes marciais ki y artes marciales ki and martial arts ki e artes marciais ki y artes marciales ki and martial arts ki e artes marciais ki y artes marciales ki and martial arts ki e artes marciais ki y artes marciales ki and martial arts ki e artes marciais ki y artes marciales ki and martial arts ki e artes marciais ki y artes marciales"
+  },
+  {
+   "en": "Sword and ki",
+   "es": "Espada y ki",
+   "fighters": 2,
+   "group": "style",
+   "id": "ki_sword",
+   "pt": "Espada e ki",
+   "sample": [
+    "Future_Trunks_UMF",
+    "Trunks_Future_SS_UMF"
+   ],
+   "t": "style ki sword sword and ki espada e ki espada y ki sword and ki espada e ki espada y ki sword and ki espada e ki espada y ki"
+  },
+  {
+   "en": "Escrima sticks and acrobatics",
+   "es": "Bastones de escrima y acrobacia",
+   "fighters": 1,
+   "group": "style",
+   "id": "kobudo",
+   "pt": "Bastões de escrima e acrobacia",
+   "sample": [
+    "Nightwing_MvC_UMF"
+   ],
+   "t": "style kobudo escrima sticks and acrobatics bastoes de escrima e acrobacia bastones de escrima y acrobacia escrima sticks and acrobatics bastoes de escrima e acrobacia bastones de escrima y acrobacia"
+  },
+  {
+   "en": "Kung fu",
+   "es": "Kung fu",
+   "fighters": 2,
+   "group": "style",
+   "id": "kungfu",
+   "pt": "Kung fu",
+   "sample": [
+    "Buckus_Yang_UMF",
+    "Buckus_Yun_UMF"
+   ],
+   "t": "style kungfu kung fu kung fu kung fu kung fu kung fu kung fu kung fu kung fu kung fu"
+  },
+  {
+   "en": "Sorcery",
+   "es": "Hechicería",
+   "fighters": 1,
+   "group": "style",
+   "id": "magic",
+   "pt": "Feitiçaria",
+   "sample": [
+    "DoctorStrange_UMF"
+   ],
+   "t": "style magic sorcery feiticaria hechiceria sorcery feiticaria hechiceria"
+  },
+  {
+   "en": "Magnetism",
+   "es": "Magnetismo",
+   "fighters": 1,
+   "group": "style",
+   "id": "magnetism",
+   "pt": "Magnetismo",
+   "sample": [
+    "Magneto_UMF"
+   ],
+   "t": "style magnetism magnetism magnetismo magnetismo magnetism magnetismo magnetismo"
+  },
+  {
+   "en": "Instinct and blue moonfire",
+   "es": "Instinto y fuego azul de la luna",
+   "fighters": 0,
+   "group": "style",
+   "id": "moonfire",
+   "pt": "Instinto e fogo azul da lua",
+   "sample": [],
+   "t": "style moonfire instinct and blue moonfire instinto e fogo azul da lua instinto y fuego azul de la luna"
+  },
+  {
+   "en": "Martial arts and gadgets",
+   "es": "Artes marciales y artefactos",
+   "fighters": 1,
+   "group": "style",
+   "id": "ninja_gear",
+   "pt": "Artes marciais e apetrechos",
+   "sample": [
+    "Batman_Rebirth_UMF"
+   ],
+   "t": "style ninja gear martial arts and gadgets artes marciais e apetrechos artes marciales y artefactos martial arts and gadgets artes marciais e apetrechos artes marciales y artefactos"
+  },
+  {
+   "en": "Ninjutsu",
+   "es": "Ninjutsu",
+   "fighters": 15,
+   "group": "style",
+   "id": "ninjutsu",
+   "pt": "Ninjutsu",
+   "sample": [
+    "Deidara_UMF",
+    "Hashirama_UMF",
+    "Hiruzen_UMF"
+   ],
+   "t": "style ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu ninjutsu"
+  },
+  {
+   "en": "Optic blasts and martial arts",
+   "es": "Rayos ópticos y artes marciales",
+   "fighters": 2,
+   "group": "style",
+   "id": "optic",
+   "pt": "Rajadas ópticas e artes marciais",
+   "sample": [
+    "Buckus_Cyclops_UMF",
+    "Cyclops_UMF"
+   ],
+   "t": "style optic optic blasts and martial arts rajadas opticas e artes marciais rayos opticos y artes marciales optic blasts and martial arts rajadas opticas e artes marciais rayos opticos y artes marciales optic blasts and martial arts rajadas opticas e artes marciais rayos opticos y artes marciales"
+  },
+  {
+   "en": "Telepathy and shapeshifting",
+   "es": "Telepatía y metamorfosis",
+   "fighters": 0,
+   "group": "style",
+   "id": "psychic",
+   "pt": "Telepatia e metamorfose",
+   "sample": [],
+   "t": "style psychic telepathy and shapeshifting telepatia e metamorfose telepatia y metamorfosis"
+  },
+  {
+   "en": "Power ring constructs",
+   "es": "Construcciones del anillo de poder",
+   "fighters": 1,
+   "group": "style",
+   "id": "ring",
+   "pt": "Construtos do anel de poder",
+   "sample": [
+    "JohnStewartwil_UMF"
+   ],
+   "t": "style ring power ring constructs construtos do anel de poder construcciones del anillo de poder power ring constructs construtos do anel de poder construcciones del anillo de poder"
+  },
+  {
+   "en": "Shield and military combat",
+   "es": "Escudo y combate militar",
+   "fighters": 2,
+   "group": "style",
+   "id": "shield",
+   "pt": "Escudo e combate militar",
+   "sample": [
+    "Buckus_CapAmerica_UMF",
+    "CaptainAmerica_UMF"
+   ],
+   "t": "style shield shield and military combat escudo e combate militar escudo y combate militar shield and military combat escudo e combate militar escudo y combate militar shield and military combat escudo e combate militar escudo y combate militar"
+  },
+  {
+   "en": "Super speed",
+   "es": "Supervelocidad",
+   "fighters": 1,
+   "group": "style",
+   "id": "speed",
+   "pt": "Supervelocidade",
+   "sample": [
+    "TheFlashnew52_UMF"
+   ],
+   "t": "style speed super speed supervelocidade supervelocidad super speed supervelocidade supervelocidad"
+  },
+  {
+   "en": "Magic staff",
+   "es": "Bastón mágico",
+   "fighters": 1,
+   "group": "style",
+   "id": "staff",
+   "pt": "Bastão mágico",
+   "sample": [
+    "MvC2_Sonson_UMF"
+   ],
+   "t": "style staff magic staff bastao magico baston magico magic staff bastao magico baston magico"
+  },
+  {
+   "en": "Street fighting",
+   "es": "Pelea callejera",
+   "fighters": 3,
+   "group": "style",
+   "id": "street",
+   "pt": "Briga de rua",
+   "sample": [
+    "Buckus_Asura_UMF",
+    "Buckus_Axel_UMF",
+    "Buckus_Eins_UMF"
+   ],
+   "t": "style street street fighting briga de rua pelea callejera street fighting briga de rua pelea callejera street fighting briga de rua pelea callejera street fighting briga de rua pelea callejera"
+  },
+  {
+   "en": "Superhuman strength and brawling",
+   "es": "Fuerza sobrehumana y pelea",
+   "fighters": 2,
+   "group": "style",
+   "id": "strength",
+   "pt": "Força sobre-humana e briga",
+   "sample": [
+    "IncredibleHulk_UMF",
+    "doomsday_UMF"
+   ],
+   "t": "style strength superhuman strength and brawling forca sobre humana e briga fuerza sobrehumana y pelea superhuman strength and brawling forca sobre humana e briga fuerza sobrehumana y pelea superhuman strength and brawling forca sobre humana e briga fuerza sobrehumana y pelea"
+  },
+  {
+   "en": "Symbiote",
+   "es": "Simbionte",
+   "fighters": 2,
+   "group": "style",
+   "id": "symbiote",
+   "pt": "Simbionte",
+   "sample": [
+    "Carnage_UMF",
+    "Venom_UMF"
+   ],
+   "t": "style symbiote symbiote simbionte simbionte symbiote simbionte simbionte symbiote simbionte simbionte"
+  },
+  {
+   "en": "Kicks and taekwondo",
+   "es": "Patadas y taekwondo",
+   "fighters": 3,
+   "group": "style",
+   "id": "taekwondo",
+   "pt": "Chutes e taekwondo",
+   "sample": [
+    "Buckus_Ghostkick_UMF",
+    "Buckus_Scorp_UMF",
+    "Buckus_Tiger_UMF"
+   ],
+   "t": "style taekwondo kicks and taekwondo chutes e taekwondo patadas y taekwondo kicks and taekwondo chutes e taekwondo patadas y taekwondo kicks and taekwondo chutes e taekwondo patadas y taekwondo kicks and taekwondo chutes e taekwondo patadas y taekwondo"
+  },
+  {
+   "en": "Powered armor and weapons",
+   "es": "Armadura y armas",
+   "fighters": 5,
+   "group": "style",
+   "id": "tech",
+   "pt": "Armadura e armas",
+   "sample": [
+    "Choujin_Android16_UMF",
+    "Choujin_DrGero_UMF",
+    "Doctor_Doom_UMF"
+   ],
+   "t": "style tech powered armor and weapons armadura e armas armadura y armas powered armor and weapons armadura e armas armadura y armas powered armor and weapons armadura e armas armadura y armas powered armor and weapons armadura e armas armadura y armas powered armor and weapons armadura e armas armadura y armas powered armor and weapons armadura e armas armadura y armas"
+  },
+  {
+   "en": "Tricks and explosives",
+   "es": "Trucos y explosivos",
+   "fighters": 2,
+   "group": "style",
+   "id": "tricks",
+   "pt": "Truques e explosivos",
+   "sample": [
+    "MvC_Harley_Quinn_UMF",
+    "The_Joker_UMF"
+   ],
+   "t": "style tricks tricks and explosives truques e explosivos trucos y explosivos tricks and explosives truques e explosivos trucos y explosivos tricks and explosives truques e explosivos trucos y explosivos"
+  },
+  {
+   "en": "Trident and command of the seas",
+   "es": "Tridente y dominio de los mares",
+   "fighters": 1,
+   "group": "style",
+   "id": "trident",
+   "pt": "Tridente e domínio dos mares",
+   "sample": [
+    "Aquaman_UMF"
+   ],
+   "t": "style trident trident and command of the seas tridente e dominio dos mares tridente y dominio de los mares trident and command of the seas tridente e dominio dos mares tridente y dominio de los mares"
+  },
+  {
+   "en": "Living dead",
+   "es": "Muertos vivientes",
+   "fighters": 1,
+   "group": "style",
+   "id": "undead",
+   "pt": "Mortos-vivos",
+   "sample": [
+    "Choujin_Biohazard_UMF"
+   ],
+   "t": "style undead living dead mortos vivos muertos vivientes living dead mortos vivos muertos vivientes"
+  },
+  {
+   "en": "Weather control",
+   "es": "Control del clima",
+   "fighters": 1,
+   "group": "style",
+   "id": "weather",
+   "pt": "Controle do clima",
+   "sample": [
+    "Storm_UMF"
+   ],
+   "t": "style weather weather control controle do clima control del clima weather control controle do clima control del clima"
+  },
+  {
+   "en": "Webs and agility",
+   "es": "Telarañas y agilidad",
+   "fighters": 1,
+   "group": "style",
+   "id": "web",
+   "pt": "Teias e agilidade",
+   "sample": [
+    "Spiderman_UMF"
+   ],
+   "t": "style web webs and agility teias e agilidade telaranas y agilidad webs and agility teias e agilidade telaranas y agilidad"
+  },
+  {
+   "en": "Pro wrestling",
+   "es": "Lucha libre",
+   "fighters": 4,
+   "group": "style",
+   "id": "wrestling",
+   "pt": "Luta livre",
+   "sample": [
+    "Buckus_Haggar_UMF",
+    "Buckus_Ortega_UMF",
+    "Choujin_MrSatan_UMF"
+   ],
+   "t": "style wrestling pro wrestling luta livre lucha libre pro wrestling luta livre lucha libre pro wrestling luta livre lucha libre pro wrestling luta livre lucha libre pro wrestling luta livre lucha libre"
+  },
+  {
+   "en": "Yagami style and purple flames",
+   "es": "Estilo Yagami y llamas púrpuras",
+   "fighters": 1,
+   "group": "style",
+   "id": "yagami",
+   "pt": "Estilo Yagami e chamas púrpuras",
+   "sample": [
+    "MvC2_Iori_UMF"
+   ],
+   "t": "style yagami yagami style and purple flames estilo yagami e chamas purpuras estilo yagami y llamas purpuras yagami style and purple flames estilo yagami e chamas purpuras estilo yagami y llamas purpuras"
+  },
+  {
+   "en": "Akatsuki",
+   "es": "Akatsuki",
+   "fighters": 5,
+   "group": "team",
+   "id": "akatsuki",
+   "pt": "Akatsuki",
+   "sample": [
+    "Deidara_UMF",
+    "Itachi_UMF",
+    "Obito_UMF"
+   ],
+   "t": "team akatsuki akatsuki akatsuki akatsuki akatsuki akatsuki akatsuki akatsuki akatsuki akatsuki akatsuki akatsuki akatsuki akatsuki akatsuki akatsuki akatsuki akatsuki akatsuki"
+  },
+  {
+   "en": "Asgard",
+   "es": "Asgard",
+   "fighters": 0,
+   "group": "team",
+   "id": "asgard",
+   "pt": "Asgard",
+   "sample": [],
+   "t": "team asgard asgard asgard asgard"
+  },
+  {
+   "en": "Avengers",
+   "es": "Vengadores",
+   "fighters": 8,
+   "group": "team",
+   "id": "avengers",
+   "pt": "Vingadores",
+   "sample": [
+    "BlackPanther_UMF",
+    "Buckus_CapAmerica_UMF",
+    "CaptainAmerica_UMF"
+   ],
+   "t": "team avengers avengers vingadores vengadores avengers vingadores vengadores avengers vingadores vengadores avengers vingadores vengadores avengers vingadores vengadores avengers vingadores vengadores avengers vingadores vengadores avengers vingadores vengadores avengers vingadores vengadores"
+  },
+  {
+   "en": "Bat Family",
+   "es": "Bat-Familia",
+   "fighters": 2,
+   "group": "team",
+   "id": "bat_family",
+   "pt": "Bat-Família",
+   "sample": [
+    "Batman_Rebirth_UMF",
+    "Nightwing_MvC_UMF"
+   ],
+   "t": "team bat family bat family bat familia bat familia bat family bat familia bat familia bat family bat familia bat familia"
+  },
+  {
+   "en": "Brotherhood of Mutants",
+   "es": "Hermandad de Mutantes",
+   "fighters": 1,
+   "group": "team",
+   "id": "brotherhood",
+   "pt": "Irmandade de Mutantes",
+   "sample": [
+    "Magneto_UMF"
+   ],
+   "t": "team brotherhood brotherhood of mutants irmandade de mutantes hermandad de mutantes brotherhood of mutants irmandade de mutantes hermandad de mutantes"
+  },
+  {
+   "en": "Gotham underworld",
+   "es": "Bajos fondos de Gotham",
+   "fighters": 2,
+   "group": "team",
+   "id": "gotham",
+   "pt": "Submundo de Gotham",
+   "sample": [
+    "The_Joker_UMF",
+    "bane_UMF"
+   ],
+   "t": "team gotham gotham underworld submundo de gotham bajos fondos de gotham gotham underworld submundo de gotham bajos fondos de gotham gotham underworld submundo de gotham bajos fondos de gotham"
+  },
+  {
+   "en": "Heralds of Galactus",
+   "es": "Heraldos de Galactus",
+   "fighters": 1,
+   "group": "team",
+   "id": "heralds",
+   "pt": "Arautos de Galactus",
+   "sample": [
+    "Silver_surfer_UMF"
+   ],
+   "t": "team heralds heralds of galactus arautos de galactus heraldos de galactus heralds of galactus arautos de galactus heraldos de galactus"
+  },
+  {
+   "en": "Justice League",
+   "es": "Liga de la Justicia",
+   "fighters": 6,
+   "group": "team",
+   "id": "justice_league",
+   "pt": "Liga da Justiça",
+   "sample": [
+    "Aquaman_UMF",
+    "GreenArrow_G_UMF",
+    "MvC2_Cyborg_UMF"
+   ],
+   "t": "team justice league justice league liga da justica liga de la justicia justice league liga da justica liga de la justicia justice league liga da justica liga de la justicia justice league liga da justica liga de la justicia justice league liga da justica liga de la justicia justice league liga da justica liga de la justicia justice league liga da justica liga de la justicia"
+  },
+  {
+   "en": "Hidden Leaf Village",
+   "es": "Aldea Oculta de la Hoja",
+   "fighters": 8,
+   "group": "team",
+   "id": "konoha",
+   "pt": "Vila Oculta da Folha",
+   "sample": [
+    "Hashirama_UMF",
+    "Hiruzen_UMF",
+    "Jiraiya_UMF"
+   ],
+   "t": "team konoha hidden leaf village vila oculta da folha aldea oculta de la hoja hidden leaf village vila oculta da folha aldea oculta de la hoja hidden leaf village vila oculta da folha aldea oculta de la hoja hidden leaf village vila oculta da folha aldea oculta de la hoja hidden leaf village vila oculta da folha aldea oculta de la hoja hidden leaf village vila oculta da folha aldea oculta de la hoja hidden leaf village vila oculta da folha aldea oculta de la hoja hidden leaf village vila oculta da folha aldea oculta de la hoja hidden leaf village vila oculta da folha aldea oculta de la hoja"
+  },
+  {
+   "en": "Green Lantern Corps",
+   "es": "Cuerpo de Linternas Verdes",
+   "fighters": 1,
+   "group": "team",
+   "id": "lanterns",
+   "pt": "Tropa dos Lanternas Verdes",
+   "sample": [
+    "JohnStewartwil_UMF"
+   ],
+   "t": "team lanterns green lantern corps tropa dos lanternas verdes cuerpo de linternas verdes green lantern corps tropa dos lanternas verdes cuerpo de linternas verdes"
+  },
+  {
+   "en": "Metro City",
+   "es": "Metro City",
+   "fighters": 2,
+   "group": "team",
+   "id": "metro_city",
+   "pt": "Metro City",
+   "sample": [
+    "Buckus_Haggar_UMF",
+    "Buckus_Ortega_UMF"
+   ],
+   "t": "team metro city metro city metro city metro city metro city metro city metro city metro city metro city metro city"
+  },
+  {
+   "en": "Fights alone",
+   "es": "Lucha en solitario",
+   "fighters": 19,
+   "group": "team",
+   "id": "none",
+   "pt": "Luta sozinho|Luta sozinha",
+   "sample": [
+    "Buckus_Asura_UMF",
+    "Buckus_Axel_UMF",
+    "Buckus_Eins_UMF"
+   ],
+   "t": "team none fights alone luta sozinho|luta sozinha lucha en solitario fights alone luta sozinho lucha en solitario fights alone luta sozinho lucha en solitario fights alone luta sozinho lucha en solitario fights alone luta sozinha lucha en solitario fights alone luta sozinha lucha en solitario fights alone luta sozinho lucha en solitario fights alone luta sozinho lucha en solitario fights alone luta sozinho lucha en solitario fights alone luta sozinho lucha en solitario fights alone luta sozinho lucha en solitario fights alone luta sozinho lucha en solitario fights alone luta sozinho lucha en solitario fights alone luta sozinho lucha en solitario fights alone luta sozinha lucha en solitario fights alone luta sozinho lucha en solitario fights alone luta sozinho lucha en solitario fights alone luta sozinho lucha en solitario fights alone luta sozinho lucha en solitario fights alone luta sozinho lucha en solitario"
+  },
+  {
+   "en": "Own empire",
+   "es": "Imperio propio",
+   "fighters": 7,
+   "group": "team",
+   "id": "own_empire",
+   "pt": "Império próprio",
+   "sample": [
+    "Choujin_Daimaoh_UMF",
+    "Darkseid_UMF",
+    "Doctor_Doom_UMF"
+   ],
+   "t": "team own empire own empire imperio proprio imperio propio own empire imperio proprio imperio propio own empire imperio proprio imperio propio own empire imperio proprio imperio propio own empire imperio proprio imperio propio own empire imperio proprio imperio propio own empire imperio proprio imperio propio own empire imperio proprio imperio propio"
+  },
+  {
+   "en": "Red Ribbon Army",
+   "es": "Ejército Red Ribbon",
+   "fighters": 3,
+   "group": "team",
+   "id": "red_ribbon",
+   "pt": "Exército Red Ribbon",
+   "sample": [
+    "Cell_Perfect_Form_UMF",
+    "Choujin_Android16_UMF",
+    "Choujin_DrGero_UMF"
+   ],
+   "t": "team red ribbon red ribbon army exercito red ribbon ejercito red ribbon red ribbon army exercito red ribbon ejercito red ribbon red ribbon army exercito red ribbon ejercito red ribbon red ribbon army exercito red ribbon ejercito red ribbon"
+  },
+  {
+   "en": "Rival Schools",
+   "es": "Rival Schools",
+   "fighters": 0,
+   "group": "team",
+   "id": "rivals",
+   "pt": "Rival Schools",
+   "sample": [],
+   "t": "team rivals rival schools rival schools rival schools"
+  },
+  {
+   "en": "World Warriors",
+   "es": "Guerreros Mundiales",
+   "fighters": 5,
+   "group": "team",
+   "id": "street_fighter",
+   "pt": "Guerreiros Mundiais",
+   "sample": [
+    "Buckus_Dudley_UMF",
+    "Buckus_Sean_UMF",
+    "Buckus_Tiger_UMF"
+   ],
+   "t": "team street fighter world warriors guerreiros mundiais guerreros mundiales world warriors guerreiros mundiais guerreros mundiales world warriors guerreiros mundiais guerreros mundiales world warriors guerreiros mundiais guerreros mundiales world warriors guerreiros mundiais guerreros mundiales world warriors guerreiros mundiais guerreros mundiales"
+  },
+  {
+   "en": "Suicide Squad",
+   "es": "Escuadrón Suicida",
+   "fighters": 1,
+   "group": "team",
+   "id": "suicide_squad",
+   "pt": "Esquadrão Suicida",
+   "sample": [
+    "MvC_Harley_Quinn_UMF"
+   ],
+   "t": "team suicide squad suicide squad esquadrao suicida escuadron suicida suicide squad esquadrao suicida escuadron suicida"
+  },
+  {
+   "en": "X-Men",
+   "es": "X-Men",
+   "fighters": 6,
+   "group": "team",
+   "id": "x_men",
+   "pt": "X-Men",
+   "sample": [
+    "Buckus_Cyclops_UMF",
+    "Buckus_Gambit_UMF",
+    "Buckus_Marrow_UMF"
+   ],
+   "t": "team x men x men x men x men x men x men x men x men x men x men x men x men x men x men x men x men x men x men x men x men x men x men"
+  },
+  {
+   "en": "Z Fighters",
+   "es": "Guerreros Z",
+   "fighters": 13,
+   "group": "team",
+   "id": "z_fighters",
+   "pt": "Guerreiros Z",
+   "sample": [
+    "Future_Trunks_UMF",
+    "Gohan_Teen_SS2_UMF",
+    "Gohan_Ultimate_UMF"
+   ],
+   "t": "team z fighters z fighters guerreiros z guerreros z z fighters guerreiros z guerreros z z fighters guerreiros z guerreros z z fighters guerreiros z guerreros z z fighters guerreiros z guerreros z z fighters guerreiros z guerreros z z fighters guerreiros z guerreros z z fighters guerreiros z guerreros z z fighters guerreiros z guerreros z z fighters guerreiros z guerreros z z fighters guerreiros z guerreros z z fighters guerreiros z guerreros z z fighters guerreiros z guerreros z z fighters guerreiros z guerreros z"
+  },
+  {
+   "en": "Asgardian",
+   "es": "Asgardiano",
+   "fighters": 0,
+   "group": "nation",
+   "id": "asgard",
+   "pt": "Asgardiano",
+   "sample": [],
+   "t": "nation asgard asgardian asgardiano asgardiano"
+  },
+  {
+   "en": "Atlantean",
+   "es": "Atlante",
+   "fighters": 1,
+   "group": "nation",
+   "id": "atlantis",
+   "pt": "Atlante",
+   "sample": [
+    "Aquaman_UMF"
+   ],
+   "t": "nation atlantis atlantean atlante atlante atlantean atlante atlante"
+  },
+  {
+   "en": "Brazilian",
+   "es": "Brasileño|Brasileña",
+   "fighters": 3,
+   "group": "nation",
+   "id": "br",
+   "pt": "Brasileiro|Brasileira",
+   "sample": [
+    "Buckus_Ortega_UMF",
+    "Buckus_Scorp_UMF",
+    "Buckus_Sean_UMF"
+   ],
+   "t": "nation br brazilian brasileiro|brasileira brasileno|brasilena brazilian brasileiro brasileno brazilian brasileira brasilena brazilian brasileiro brasileno"
+  },
+  {
+   "en": "Canadian",
+   "es": "Canadiense",
+   "fighters": 2,
+   "group": "nation",
+   "id": "ca",
+   "pt": "Canadense",
+   "sample": [
+    "Deadpool_UMF",
+    "Wolverine_UMF"
+   ],
+   "t": "nation ca canadian canadense canadiense canadian canadense canadiense canadian canadense canadiense"
+  },
+  {
+   "en": "Chinese",
+   "es": "Chino|China",
+   "fighters": 4,
+   "group": "nation",
+   "id": "cn",
+   "pt": "Chinês|Chinesa",
+   "sample": [
+    "Buckus_Ghostkick_UMF",
+    "Buckus_Yang_UMF",
+    "Buckus_Yun_UMF"
+   ],
+   "t": "nation cn chinese chines|chinesa chino|china chinese chinesa china chinese chines chino chinese chines chino chinese chinesa china"
+  },
+  {
+   "en": "Alien",
+   "es": "Alienígena",
+   "fighters": 5,
+   "group": "nation",
+   "id": "cosmos",
+   "pt": "Alienígena",
+   "sample": [
+    "Darkseid_UMF",
+    "Freezer_4_Form_UMF",
+    "Kid_Buu_UMF"
+   ],
+   "t": "nation cosmos alien alienigena alienigena alien alienigena alienigena alien alienigena alienigena alien alienigena alienigena alien alienigena alienigena alien alienigena alienigena"
+  },
+  {
+   "en": "German",
+   "es": "Alemán",
+   "fighters": 2,
+   "group": "nation",
+   "id": "de",
+   "pt": "Alemão",
+   "sample": [
+    "Buckus_Eins_UMF",
+    "Magneto_UMF"
+   ],
+   "t": "nation de german alemao aleman german alemao aleman german alemao aleman"
+  },
+  {
+   "en": "Earthling",
+   "es": "Terrícola",
+   "fighters": 6,
+   "group": "nation",
+   "id": "earthling",
+   "pt": "Terráqueo",
+   "sample": [
+    "Choujin_MrSatan_UMF",
+    "Future_Trunks_UMF",
+    "Gohan_Teen_SS2_UMF"
+   ],
+   "t": "nation earthling earthling terraqueo terricola earthling terraqueo terricola earthling terraqueo terricola earthling terraqueo terricola earthling terraqueo terricola earthling terraqueo terricola earthling terraqueo terricola"
+  },
+  {
+   "en": "French",
+   "es": "Francés",
+   "fighters": 0,
+   "group": "nation",
+   "id": "fr",
+   "pt": "Francês",
+   "sample": [],
+   "t": "nation fr french frances frances"
+  },
+  {
+   "en": "British",
+   "es": "Británico|Británica",
+   "fighters": 2,
+   "group": "nation",
+   "id": "gb",
+   "pt": "Britânico|Britânica",
+   "sample": [
+    "Buckus_Dudley_UMF",
+    "Choujin_Bristol_UMF"
+   ],
+   "t": "nation gb british britanico|britanica britanico|britanica british britanico britanico british britanico britanico"
+  },
+  {
+   "en": "Japanese",
+   "es": "Japonés|Japonesa",
+   "fighters": 2,
+   "group": "nation",
+   "id": "jp",
+   "pt": "Japonês|Japonesa",
+   "sample": [
+    "Buckus_Asura_UMF",
+    "MvC2_Iori_UMF"
+   ],
+   "t": "nation jp japanese japones|japonesa japones|japonesa japanese japones japones japanese japones japones"
+  },
+  {
+   "en": "Kahndaqi",
+   "es": "Kahndaquí",
+   "fighters": 1,
+   "group": "nation",
+   "id": "kahndaq",
+   "pt": "Kahndaqui",
+   "sample": [
+    "blackadam_UMF"
+   ],
+   "t": "nation kahndaq kahndaqi kahndaqui kahndaqui kahndaqi kahndaqui kahndaqui"
+  },
+  {
+   "en": "Kenyan",
+   "es": "Keniana",
+   "fighters": 1,
+   "group": "nation",
+   "id": "kenya",
+   "pt": "Queniana",
+   "sample": [
+    "Storm_UMF"
+   ],
+   "t": "nation kenya kenyan queniana keniana kenyan queniana keniana"
+  },
+  {
+   "en": "Kryptonian",
+   "es": "Kryptoniano|Kryptoniana",
+   "fighters": 2,
+   "group": "nation",
+   "id": "krypton",
+   "pt": "Kryptoniano|Kryptoniana",
+   "sample": [
+    "Supergirl_UMF",
+    "doomsday_UMF"
+   ],
+   "t": "nation krypton kryptonian kryptoniano|kryptoniana kryptoniano|kryptoniana kryptonian kryptoniana kryptoniana kryptonian kryptoniano kryptoniano"
+  },
+  {
+   "en": "Artificial being",
+   "es": "Ser artificial",
+   "fighters": 3,
+   "group": "nation",
+   "id": "lab",
+   "pt": "Ser artificial",
+   "sample": [
+    "Cell_Perfect_Form_UMF",
+    "Choujin_Android16_UMF",
+    "Choujin_DrGero_UMF"
+   ],
+   "t": "nation lab artificial being ser artificial ser artificial artificial being ser artificial ser artificial artificial being ser artificial ser artificial artificial being ser artificial ser artificial"
+  },
+  {
+   "en": "Latverian",
+   "es": "Latveriano",
+   "fighters": 1,
+   "group": "nation",
+   "id": "latveria",
+   "pt": "Latveriano",
+   "sample": [
+    "Doctor_Doom_UMF"
+   ],
+   "t": "nation latveria latverian latveriano latveriano latverian latveriano latveriano"
+  },
+  {
+   "en": "Leaf shinobi",
+   "es": "Ninja de la Hoja",
+   "fighters": 13,
+   "group": "nation",
+   "id": "leaf",
+   "pt": "Ninja da Folha",
+   "sample": [
+    "Hashirama_UMF",
+    "Hiruzen_UMF",
+    "Itachi_UMF"
+   ],
+   "t": "nation leaf leaf shinobi ninja da folha ninja de la hoja leaf shinobi ninja da folha ninja de la hoja leaf shinobi ninja da folha ninja de la hoja leaf shinobi ninja da folha ninja de la hoja leaf shinobi ninja da folha ninja de la hoja leaf shinobi ninja da folha ninja de la hoja leaf shinobi ninja da folha ninja de la hoja leaf shinobi ninja da folha ninja de la hoja leaf shinobi ninja da folha ninja de la hoja leaf shinobi ninja da folha ninja de la hoja leaf shinobi ninja da folha ninja de la hoja leaf shinobi ninja da folha ninja de la hoja leaf shinobi ninja da folha ninja de la hoja leaf shinobi ninja da folha ninja de la hoja"
+  },
+  {
+   "en": "Martian",
+   "es": "Marciano",
+   "fighters": 0,
+   "group": "nation",
+   "id": "mars",
+   "pt": "Marciano",
+   "sample": [],
+   "t": "nation mars martian marciano marciano"
+  },
+  {
+   "en": "Namekian",
+   "es": "Namekiano",
+   "fighters": 2,
+   "group": "nation",
+   "id": "namek",
+   "pt": "Namekuseijin",
+   "sample": [
+    "Choujin_Daimaoh_UMF",
+    "Piccolo_UMF"
+   ],
+   "t": "nation namek namekian namekuseijin namekiano namekian namekuseijin namekiano namekian namekuseijin namekiano"
+  },
+  {
+   "en": "Rain shinobi",
+   "es": "Ninja de la Lluvia",
+   "fighters": 1,
+   "group": "nation",
+   "id": "rain",
+   "pt": "Ninja da Chuva",
+   "sample": [
+    "Pain_UMF"
+   ],
+   "t": "nation rain rain shinobi ninja da chuva ninja de la lluvia rain shinobi ninja da chuva ninja de la lluvia"
+  },
+  {
+   "en": "Saiyan",
+   "es": "Saiyajin",
+   "fighters": 8,
+   "group": "nation",
+   "id": "saiyan",
+   "pt": "Saiyajin",
+   "sample": [
+    "Goku_Base_UMF",
+    "Goku_Blue_UMF",
+    "Goku_God_UMF"
+   ],
+   "t": "nation saiyan saiyan saiyajin saiyajin saiyan saiyajin saiyajin saiyan saiyajin saiyajin saiyan saiyajin saiyajin saiyan saiyajin saiyajin saiyan saiyajin saiyajin saiyan saiyajin saiyajin saiyan saiyajin saiyajin saiyan saiyajin saiyajin"
+  },
+  {
+   "en": "Stone shinobi",
+   "es": "Ninja de la Roca",
+   "fighters": 1,
+   "group": "nation",
+   "id": "stone",
+   "pt": "Ninja da Pedra",
+   "sample": [
+    "Deidara_UMF"
+   ],
+   "t": "nation stone stone shinobi ninja da pedra ninja de la roca stone shinobi ninja da pedra ninja de la roca"
+  },
+  {
+   "en": "Thai",
+   "es": "Tailandés",
+   "fighters": 1,
+   "group": "nation",
+   "id": "thai",
+   "pt": "Tailandês",
+   "sample": [
+    "Buckus_Tiger_UMF"
+   ],
+   "t": "nation thai thai tailandes tailandes thai tailandes tailandes"
+  },
+  {
+   "en": "Amazon",
+   "es": "Amazona",
+   "fighters": 0,
+   "group": "nation",
+   "id": "themyscira",
+   "pt": "Amazona",
+   "sample": [],
+   "t": "nation themyscira amazon amazona amazona"
+  },
+  {
+   "en": "Unknown",
+   "es": "Desconocida",
+   "fighters": 1,
+   "group": "nation",
+   "id": "unknown",
+   "pt": "Desconhecida",
+   "sample": [
+    "Choujin_Biohazard_UMF"
+   ],
+   "t": "nation unknown unknown desconhecida desconocida unknown desconhecida desconocida"
+  },
+  {
+   "en": "American",
+   "es": "Estadounidense",
+   "fighters": 27,
+   "group": "nation",
+   "id": "us",
+   "pt": "Americano|Americana",
+   "sample": [
+    "Batman_Rebirth_UMF",
+    "Buckus_Axel_UMF",
+    "Buckus_CapAmerica_UMF"
+   ],
+   "t": "nation us american americano|americana estadounidense american americano estadounidense american americano estadounidense american americano estadounidense american americano estadounidense american americano estadounidense american americano estadounidense american americana estadounidense american americano estadounidense american americano estadounidense american americano estadounidense american americano estadounidense american americano estadounidense american americano estadounidense american americano estadounidense american americano estadounidense american americano estadounidense american americano estadounidense american americano estadounidense american americano estadounidense american americana estadounidense american americano estadounidense american americano estadounidense american americano estadounidense american americano estadounidense american americano estadounidense american americano estadounidense american americano estadounidense"
+  },
+  {
+   "en": "Wakandan",
+   "es": "Wakandiano",
+   "fighters": 1,
+   "group": "nation",
+   "id": "wakanda",
+   "pt": "Wakandano",
+   "sample": [
+    "BlackPanther_UMF"
+   ],
+   "t": "nation wakanda wakandan wakandano wakandiano wakandan wakandano wakandiano"
+  }
+ ],
+ "kinds": [
+  {
+   "desc": "Ataques básicos do autor, sem custo de ki.",
+   "example": {
+    "f": "Vespera_UMF",
+    "n": "Meteor Dive",
+    "p": "y"
+   },
+   "id": "normal",
+   "maxDamage": 77,
+   "minDamage": 0,
+   "moves": 626,
+   "pt": "Golpe normal",
+   "withCost": 0
+  },
+  {
+   "desc": "Golpes com comando direcional ou de carga; alguns gastam ki (EX).",
+   "example": {
+    "f": "Suzume_UMF",
+    "n": "Lightning Palm",
+    "p": "~214y"
+   },
+   "id": "special",
+   "maxDamage": 143.36,
+   "minDamage": 0,
+   "moves": 1108,
+   "pt": "Golpe especial",
+   "withCost": 106
+  },
+  {
+   "desc": "Golpes que gastam a barra de ki, com custo em pontos.",
+   "example": {
+    "f": "Buckus_Ortega_UMF",
+    "n": "Title Defense",
+    "p": "~214236x+y"
+   },
+   "id": "super",
+   "maxDamage": 1048.53,
+   "minDamage": 0,
+   "moves": 384,
+   "pt": "Super",
+   "withCost": 384
+  },
+  {
+   "desc": "Corridas, esquivas e transições sem dano.",
+   "example": {
+    "f": "Ichigo3D_UMF",
+    "n": "Shunpo Sky Step",
+    "p": "88"
+   },
+   "id": "movement",
+   "maxDamage": 0,
+   "minDamage": 0,
+   "moves": 4,
+   "pt": "Movimento",
+   "withCost": 0
+  }
+ ],
+ "levels": [
+  {
+   "budget": null,
+   "dataAttack": 460,
+   "gain": 2.53,
+   "id": "Goku_UI_UMF",
+   "level": 182,
+   "name": "Goku UI",
+   "preview": "previews/umf/Goku_UI_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Super",
+   "super": null,
+   "t": "goku ui umf goku ui dragon ball super 182 2.53 460"
+  },
+  {
+   "budget": null,
+   "dataAttack": 363,
+   "gain": 2.11,
+   "id": "Goku_Blue_UMF",
+   "level": 172,
+   "name": "Goku Blue",
+   "preview": "previews/umf/Goku_Blue_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Super",
+   "super": null,
+   "t": "goku blue umf goku blue dragon ball super 172 2.11 363"
+  },
+  {
+   "budget": null,
+   "dataAttack": 100,
+   "gain": 0.59,
+   "id": "Goku_SSJ4_UMF",
+   "level": 170,
+   "name": "Goku SSJ4",
+   "preview": "previews/umf/Goku_SSJ4_UMF.png",
+   "script": 4.0,
+   "series": "Dragon Ball",
+   "super": 1060,
+   "t": "goku ssj4 umf goku ssj4 dragon ball 170 0.59 100"
+  },
+  {
+   "budget": null,
+   "dataAttack": 170,
+   "gain": 1.0,
+   "id": "Goku_SSJ4_Vision_UMF",
+   "level": 170,
+   "name": "Goku SSJ4 Vision",
+   "preview": "previews/umf/Goku_SSJ4_Vision_UMF.png",
+   "script": null,
+   "series": "Dragon Ball",
+   "super": 1060,
+   "t": "goku ssj4 vision umf goku ssj4 vision dragon ball 170 1.0 170"
+  },
+  {
+   "budget": null,
+   "dataAttack": 415,
+   "gain": 2.53,
+   "id": "Goku_God_UMF",
+   "level": 164,
+   "name": "Goku God",
+   "preview": "previews/umf/Goku_God_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Super",
+   "super": null,
+   "t": "goku god umf goku god dragon ball super 164 2.53 415"
+  },
+  {
+   "budget": null,
+   "dataAttack": 405,
+   "gain": 2.53,
+   "id": "Gohan_Ultimate_UMF",
+   "level": 160,
+   "name": "Gohan Ultimate",
+   "preview": "previews/umf/Gohan_Ultimate_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": null,
+   "t": "gohan ultimate umf gohan ultimate dragon ball z 160 2.53 405"
+  },
+  {
+   "budget": null,
+   "dataAttack": 400,
+   "gain": 2.53,
+   "id": "Goku_SS3_UMF",
+   "level": 158,
+   "name": "Goku SS3",
+   "preview": "previews/umf/Goku_SS3_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": null,
+   "t": "goku ss3 umf goku ss3 dragon ball z 158 2.53 400"
+  },
+  {
+   "budget": null,
+   "dataAttack": 312,
+   "gain": 2.0,
+   "id": "Kid_Buu_UMF",
+   "level": 156,
+   "name": "Kid Buu",
+   "preview": "previews/umf/Kid_Buu_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": null,
+   "t": "kid buu umf kid buu dragon ball z 156 2.0 312"
+  },
+  {
+   "budget": null,
+   "dataAttack": 139,
+   "gain": 0.89,
+   "id": "Silver_surfer_UMF",
+   "level": 156,
+   "name": "Silver surfer",
+   "preview": "previews/umf/Silver_surfer_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "silver surfer umf silver surfer marvel comics 156 0.89 139"
+  },
+  {
+   "budget": null,
+   "dataAttack": 308,
+   "gain": 2.0,
+   "id": "Goku_SS2_UMF",
+   "level": 154,
+   "name": "Goku SS2",
+   "preview": "previews/umf/Goku_SS2_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": null,
+   "t": "goku ss2 umf goku ss2 dragon ball z 154 2.0 308"
+  },
+  {
+   "budget": null,
+   "dataAttack": 122,
+   "gain": 0.8,
+   "id": "Darkseid_UMF",
+   "level": 152,
+   "name": "Darkseid",
+   "preview": "previews/umf/Darkseid_UMF.png",
+   "script": null,
+   "series": "DC Comics",
+   "super": null,
+   "t": "darkseid umf darkseid dc comics 152 0.8 122"
+  },
+  {
+   "budget": null,
+   "dataAttack": 243,
+   "gain": 1.6,
+   "id": "blackadam_UMF",
+   "level": 152,
+   "name": "blackadam",
+   "preview": "previews/umf/blackadam_UMF.png",
+   "script": null,
+   "series": "DC Comics",
+   "super": null,
+   "t": "blackadam umf blackadam dc comics 152 1.6 243"
+  },
+  {
+   "budget": null,
+   "dataAttack": 302,
+   "gain": 2.0,
+   "id": "Vegeta_Majin_UMF",
+   "level": 151,
+   "name": "Vegeta Majin",
+   "preview": "previews/umf/Vegeta_Majin_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": null,
+   "t": "vegeta majin umf vegeta majin dragon ball z 151 2.0 302"
+  },
+  {
+   "budget": null,
+   "dataAttack": 379,
+   "gain": 2.53,
+   "id": "Gohan_Teen_SS2_UMF",
+   "level": 150,
+   "name": "Gohan Teen SS2",
+   "preview": "previews/umf/Gohan_Teen_SS2_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": null,
+   "t": "gohan teen ss2 umf gohan teen ss2 dragon ball z 150 2.53 379"
+  },
+  {
+   "budget": null,
+   "dataAttack": 150,
+   "gain": 1.0,
+   "id": "Shazam_G_UMF",
+   "level": 150,
+   "name": "Shazam G",
+   "preview": "previews/umf/Shazam_G_UMF.png",
+   "script": null,
+   "series": "DC Comics",
+   "super": null,
+   "t": "shazam g umf shazam g dc comics 150 1.0 150"
+  },
+  {
+   "budget": null,
+   "dataAttack": 182,
+   "gain": 1.21,
+   "id": "Supergirl_UMF",
+   "level": 150,
+   "name": "Supergirl",
+   "preview": "previews/umf/Supergirl_UMF.png",
+   "script": null,
+   "series": "DC Comics",
+   "super": null,
+   "t": "supergirl umf supergirl dc comics 150 1.21 182"
+  },
+  {
+   "budget": null,
+   "dataAttack": 296,
+   "gain": 2.0,
+   "id": "Cell_Perfect_Form_UMF",
+   "level": 148,
+   "name": "Cell Perfect Form",
+   "preview": "previews/umf/Cell_Perfect_Form_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": null,
+   "t": "cell perfect form umf cell perfect form dragon ball z 148 2.0 296"
+  },
+  {
+   "budget": null,
+   "dataAttack": 115,
+   "gain": 0.78,
+   "id": "Thanos_UMF",
+   "level": 148,
+   "name": "Thanos",
+   "preview": "previews/umf/Thanos_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "thanos umf thanos marvel comics 148 0.78 115"
+  },
+  {
+   "budget": null,
+   "dataAttack": 242,
+   "gain": 1.66,
+   "id": "DoctorStrange_UMF",
+   "level": 146,
+   "name": "DoctorStrange",
+   "preview": "previews/umf/DoctorStrange_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "doctorstrange umf doctorstrange marvel comics 146 1.66 242"
+  },
+  {
+   "budget": null,
+   "dataAttack": 185,
+   "gain": 1.27,
+   "id": "doomsday_UMF",
+   "level": 146,
+   "name": "doomsday",
+   "preview": "previews/umf/doomsday_UMF.png",
+   "script": null,
+   "series": "DC Comics",
+   "super": null,
+   "t": "doomsday umf doomsday dc comics 146 1.27 185"
+  },
+  {
+   "budget": null,
+   "dataAttack": 111,
+   "gain": 0.77,
+   "id": "IncredibleHulk_UMF",
+   "level": 144,
+   "name": "IncredibleHulk",
+   "preview": "previews/umf/IncredibleHulk_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "incrediblehulk umf incrediblehulk marvel comics 144 0.77 111"
+  },
+  {
+   "budget": null,
+   "dataAttack": 288,
+   "gain": 2.0,
+   "id": "Trunks_Future_SS_UMF",
+   "level": 144,
+   "name": "Trunks Future SS",
+   "preview": "previews/umf/Trunks_Future_SS_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": null,
+   "t": "trunks future ss umf trunks future ss dragon ball z 144 2.0 288"
+  },
+  {
+   "budget": null,
+   "dataAttack": 158,
+   "gain": 1.1,
+   "id": "Vegeta_HD3_UMF",
+   "level": 144,
+   "name": "Vegeta HD3",
+   "preview": "previews/umf/Vegeta_HD3_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": 990,
+   "t": "vegeta hd3 umf vegeta hd3 dragon ball z 144 1.1 158"
+  },
+  {
+   "budget": null,
+   "dataAttack": 158,
+   "gain": 1.1,
+   "id": "Vegeta_HD_UMF",
+   "level": 144,
+   "name": "Vegeta HD",
+   "preview": "previews/umf/Vegeta_HD_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": 990,
+   "t": "vegeta hd umf vegeta hd dragon ball z 144 1.1 158"
+  },
+  {
+   "budget": null,
+   "dataAttack": 302,
+   "gain": 2.11,
+   "id": "Goku_SS_UMF",
+   "level": 143,
+   "name": "Goku SS",
+   "preview": "previews/umf/Goku_SS_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": null,
+   "t": "goku ss umf goku ss dragon ball z 143 2.11 302"
+  },
+  {
+   "budget": null,
+   "dataAttack": 284,
+   "gain": 2.0,
+   "id": "Freezer_4_Form_UMF",
+   "level": 142,
+   "name": "Freezer 4 Form",
+   "preview": "previews/umf/Freezer_4_Form_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": null,
+   "t": "freezer 4 form umf freezer 4 form dragon ball z 142 2.0 284"
+  },
+  {
+   "budget": null,
+   "dataAttack": 142,
+   "gain": 1.0,
+   "id": "JohnStewartwil_UMF",
+   "level": 142,
+   "name": "JohnStewartwil",
+   "preview": "previews/umf/JohnStewartwil_UMF.png",
+   "script": null,
+   "series": "DC Comics",
+   "super": null,
+   "t": "johnstewartwil umf johnstewartwil dc comics 142 1.0 142"
+  },
+  {
+   "budget": null,
+   "dataAttack": 224,
+   "gain": 1.6,
+   "id": "TheFlashnew52_UMF",
+   "level": 140,
+   "name": "TheFlashnew52",
+   "preview": "previews/umf/TheFlashnew52_UMF.png",
+   "script": null,
+   "series": "DC Comics",
+   "super": null,
+   "t": "theflashnew52 umf theflashnew52 dc comics 140 1.6 224"
+  },
+  {
+   "budget": null,
+   "dataAttack": 110,
+   "gain": 0.8,
+   "id": "Choujin_Android16_UMF",
+   "level": 138,
+   "name": "Choujin Android16",
+   "preview": "previews/umf/Choujin_Android16_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": null,
+   "t": "choujin android16 umf choujin android16 dragon ball z 138 0.8 110"
+  },
+  {
+   "budget": null,
+   "dataAttack": 110,
+   "gain": 0.8,
+   "id": "Ghost_Rider_UMF",
+   "level": 138,
+   "name": "Ghost Rider",
+   "preview": "previews/umf/Ghost_Rider_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "ghost rider umf ghost rider marvel comics 138 0.8 110"
+  },
+  {
+   "budget": null,
+   "dataAttack": 349,
+   "gain": 2.53,
+   "id": "Goku_Base_UMF",
+   "level": 138,
+   "name": "Goku Base",
+   "preview": "previews/umf/Goku_Base_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": null,
+   "t": "goku base umf goku base dragon ball z 138 2.53 349"
+  },
+  {
+   "budget": null,
+   "dataAttack": 128,
+   "gain": 0.95,
+   "id": "Doctor_Doom_UMF",
+   "level": 135,
+   "name": "Doctor Doom",
+   "preview": "previews/umf/Doctor_Doom_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "doctor doom umf doctor doom marvel comics 135 0.95 128"
+  },
+  {
+   "budget": null,
+   "dataAttack": 270,
+   "gain": 2.0,
+   "id": "Piccolo_UMF",
+   "level": 135,
+   "name": "Piccolo",
+   "preview": "previews/umf/Piccolo_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": null,
+   "t": "piccolo umf piccolo dragon ball z 135 2.0 270"
+  },
+  {
+   "budget": null,
+   "dataAttack": 268,
+   "gain": 2.0,
+   "id": "Future_Trunks_UMF",
+   "level": 134,
+   "name": "Future Trunks",
+   "preview": "previews/umf/Future_Trunks_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": null,
+   "t": "future trunks umf future trunks dragon ball z 134 2.0 268"
+  },
+  {
+   "budget": null,
+   "dataAttack": 172,
+   "gain": 1.28,
+   "id": "Magneto_UMF",
+   "level": 134,
+   "name": "Magneto",
+   "preview": "previews/umf/Magneto_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "magneto umf magneto marvel comics 134 1.28 172"
+  },
+  {
+   "budget": null,
+   "dataAttack": 105,
+   "gain": 0.8,
+   "id": "Choujin_DrGero_UMF",
+   "level": 131,
+   "name": "Choujin DrGero",
+   "preview": "previews/umf/Choujin_DrGero_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": null,
+   "t": "choujin drgero umf choujin drgero dragon ball z 131 0.8 105"
+  },
+  {
+   "budget": null,
+   "dataAttack": 143,
+   "gain": 1.1,
+   "id": "Aquaman_UMF",
+   "level": 130,
+   "name": "Aquaman",
+   "preview": "previews/umf/Aquaman_UMF.png",
+   "script": null,
+   "series": "DC Comics",
+   "super": null,
+   "t": "aquaman umf aquaman dc comics 130 1.1 143"
+  },
+  {
+   "budget": null,
+   "dataAttack": 274,
+   "gain": 2.11,
+   "id": "Krilin_UMF",
+   "level": 130,
+   "name": "Krilin",
+   "preview": "previews/umf/Krilin_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": null,
+   "t": "krilin umf krilin dragon ball z 130 2.11 274"
+  },
+  {
+   "budget": null,
+   "dataAttack": 83,
+   "gain": 0.64,
+   "id": "Choujin_Daimaoh_UMF",
+   "level": 129,
+   "name": "Choujin Daimaoh",
+   "preview": "previews/umf/Choujin_Daimaoh_UMF.png",
+   "script": null,
+   "series": "Dragon Ball",
+   "super": null,
+   "t": "choujin daimaoh umf choujin daimaoh dragon ball 129 0.64 83"
+  },
+  {
+   "budget": null,
+   "dataAttack": 151,
+   "gain": 1.2,
+   "id": "Storm_UMF",
+   "level": 126,
+   "name": "Storm",
+   "preview": "previews/umf/Storm_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "storm umf storm marvel comics 126 1.2 151"
+  },
+  {
+   "budget": null,
+   "dataAttack": 140,
+   "gain": 1.13,
+   "id": "Ironman_UMF",
+   "level": 124,
+   "name": "Ironman",
+   "preview": "previews/umf/Ironman_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "ironman umf ironman marvel comics 124 1.13 140"
+  },
+  {
+   "budget": "zoner",
+   "dataAttack": 244,
+   "gain": 2.0,
+   "id": "Madara_Revived_UMF",
+   "level": 122,
+   "name": "Madara Revived",
+   "preview": "previews/umf/Madara_Revived_UMF.png",
+   "script": null,
+   "series": "Naruto",
+   "super": null,
+   "t": "madara revived umf madara revived naruto 122 2.0 244"
+  },
+  {
+   "budget": null,
+   "dataAttack": 145,
+   "gain": 1.19,
+   "id": "MvC2_Cyborg_UMF",
+   "level": 122,
+   "name": "MvC2 Cyborg",
+   "preview": "previews/umf/MvC2_Cyborg_UMF.png",
+   "script": null,
+   "series": "DC Comics",
+   "super": null,
+   "t": "mvc2 cyborg umf mvc2 cyborg dc comics 122 1.19 145"
+  },
+  {
+   "budget": null,
+   "dataAttack": 130,
+   "gain": 1.08,
+   "id": "Carnage_UMF",
+   "level": 120,
+   "name": "Carnage",
+   "preview": "previews/umf/Carnage_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "carnage umf carnage marvel comics 120 1.08 130"
+  },
+  {
+   "budget": null,
+   "dataAttack": 240,
+   "gain": 2.0,
+   "id": "Hashirama_UMF",
+   "level": 120,
+   "name": "Hashirama",
+   "preview": "previews/umf/Hashirama_UMF.png",
+   "script": null,
+   "series": "Naruto",
+   "super": null,
+   "t": "hashirama umf hashirama naruto 120 2.0 240"
+  },
+  {
+   "budget": null,
+   "dataAttack": 299,
+   "gain": 2.53,
+   "id": "Naruto_Sennin_UMF",
+   "level": 118,
+   "name": "Naruto Sennin",
+   "preview": "previews/umf/Naruto_Sennin_UMF.png",
+   "script": null,
+   "series": "Naruto",
+   "super": null,
+   "t": "naruto sennin umf naruto sennin naruto 118 2.53 299"
+  },
+  {
+   "budget": null,
+   "dataAttack": 196,
+   "gain": 1.66,
+   "id": "Venom_UMF",
+   "level": 118,
+   "name": "Venom",
+   "preview": "previews/umf/Venom_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "venom umf venom marvel comics 118 1.66 196"
+  },
+  {
+   "budget": null,
+   "dataAttack": 234,
+   "gain": 2.0,
+   "id": "Obito_UMF",
+   "level": 117,
+   "name": "Obito",
+   "preview": "previews/umf/Obito_UMF.png",
+   "script": null,
+   "series": "Naruto",
+   "super": null,
+   "t": "obito umf obito naruto 117 2.0 234"
+  },
+  {
+   "budget": null,
+   "dataAttack": 293,
+   "gain": 2.53,
+   "id": "Minato_UMF",
+   "level": 116,
+   "name": "Minato",
+   "preview": "previews/umf/Minato_UMF.png",
+   "script": null,
+   "series": "Naruto",
+   "super": null,
+   "t": "minato umf minato naruto 116 2.53 293"
+  },
+  {
+   "budget": null,
+   "dataAttack": 232,
+   "gain": 2.0,
+   "id": "Pain_UMF",
+   "level": 116,
+   "name": "Pain",
+   "preview": "previews/umf/Pain_UMF.png",
+   "script": null,
+   "series": "Naruto",
+   "super": null,
+   "t": "pain umf pain naruto 116 2.0 232"
+  },
+  {
+   "budget": null,
+   "dataAttack": 230,
+   "gain": 2.0,
+   "id": "Itachi_UMF",
+   "level": 115,
+   "name": "Itachi",
+   "preview": "previews/umf/Itachi_UMF.png",
+   "script": null,
+   "series": "Naruto",
+   "super": null,
+   "t": "itachi umf itachi naruto 115 2.0 230"
+  },
+  {
+   "budget": null,
+   "dataAttack": 230,
+   "gain": 2.0,
+   "id": "Sasuke_Akatsuki_UMF",
+   "level": 115,
+   "name": "Sasuke Akatsuki",
+   "preview": "previews/umf/Sasuke_Akatsuki_UMF.png",
+   "script": null,
+   "series": "Naruto",
+   "super": null,
+   "t": "sasuke akatsuki umf sasuke akatsuki naruto 115 2.0 230"
+  },
+  {
+   "budget": null,
+   "dataAttack": 147,
+   "gain": 1.29,
+   "id": "Spiderman_UMF",
+   "level": 114,
+   "name": "Spiderman",
+   "preview": "previews/umf/Spiderman_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "spiderman umf spiderman marvel comics 114 1.29 147"
+  },
+  {
+   "budget": null,
+   "dataAttack": 226,
+   "gain": 2.0,
+   "id": "Tobirama_UMF",
+   "level": 113,
+   "name": "Tobirama",
+   "preview": "previews/umf/Tobirama_UMF.png",
+   "script": null,
+   "series": "Naruto",
+   "super": null,
+   "t": "tobirama umf tobirama naruto 113 2.0 226"
+  },
+  {
+   "budget": null,
+   "dataAttack": 112,
+   "gain": 1.0,
+   "id": "Buckus_Cyclops_UMF",
+   "level": 112,
+   "name": "Buckus Cyclops",
+   "preview": "previews/umf/Buckus_Cyclops_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "buckus cyclops umf buckus cyclops marvel comics 112 1.0 112"
+  },
+  {
+   "budget": null,
+   "dataAttack": 196,
+   "gain": 1.75,
+   "id": "Cyclops_UMF",
+   "level": 112,
+   "name": "Cyclops",
+   "preview": "previews/umf/Cyclops_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "cyclops umf cyclops marvel comics 112 1.75 196"
+  },
+  {
+   "budget": null,
+   "dataAttack": 224,
+   "gain": 2.0,
+   "id": "Jiraiya_UMF",
+   "level": 112,
+   "name": "Jiraiya",
+   "preview": "previews/umf/Jiraiya_UMF.png",
+   "script": null,
+   "series": "Naruto",
+   "super": null,
+   "t": "jiraiya umf jiraiya naruto 112 2.0 224"
+  },
+  {
+   "budget": null,
+   "dataAttack": 216,
+   "gain": 1.93,
+   "id": "Tsunade_UMF",
+   "level": 112,
+   "name": "Tsunade",
+   "preview": "previews/umf/Tsunade_UMF.png",
+   "script": null,
+   "series": "Naruto",
+   "super": null,
+   "t": "tsunade umf tsunade naruto 112 1.93 216"
+  },
+  {
+   "budget": null,
+   "dataAttack": 222,
+   "gain": 2.0,
+   "id": "Hiruzen_UMF",
+   "level": 111,
+   "name": "Hiruzen",
+   "preview": "previews/umf/Hiruzen_UMF.png",
+   "script": null,
+   "series": "Naruto",
+   "super": null,
+   "t": "hiruzen umf hiruzen naruto 111 2.0 222"
+  },
+  {
+   "budget": null,
+   "dataAttack": 222,
+   "gain": 2.0,
+   "id": "Orochimaru_UMF",
+   "level": 111,
+   "name": "Orochimaru",
+   "preview": "previews/umf/Orochimaru_UMF.png",
+   "script": null,
+   "series": "Naruto",
+   "super": null,
+   "t": "orochimaru umf orochimaru naruto 111 2.0 222"
+  },
+  {
+   "budget": null,
+   "dataAttack": 191,
+   "gain": 1.75,
+   "id": "Wolverine_UMF",
+   "level": 109,
+   "name": "Wolverine",
+   "preview": "previews/umf/Wolverine_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "wolverine umf wolverine marvel comics 109 1.75 191"
+  },
+  {
+   "budget": null,
+   "dataAttack": 86,
+   "gain": 0.8,
+   "id": "Buckus_Asura_UMF",
+   "level": 108,
+   "name": "Buckus Asura",
+   "preview": "previews/umf/Buckus_Asura_UMF.png",
+   "script": null,
+   "series": "Capcom / Buckus",
+   "super": null,
+   "t": "buckus asura umf buckus asura capcom / buckus 108 0.8 86"
+  },
+  {
+   "budget": null,
+   "dataAttack": 108,
+   "gain": 1.0,
+   "id": "Buckus_Gambit_UMF",
+   "level": 108,
+   "name": "Buckus Gambit",
+   "preview": "previews/umf/Buckus_Gambit_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "buckus gambit umf buckus gambit marvel comics 108 1.0 108"
+  },
+  {
+   "budget": null,
+   "dataAttack": 86,
+   "gain": 0.8,
+   "id": "Deadpool_UMF",
+   "level": 108,
+   "name": "Deadpool",
+   "preview": "previews/umf/Deadpool_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "deadpool umf deadpool marvel comics 108 0.8 86"
+  },
+  {
+   "budget": null,
+   "dataAttack": 158,
+   "gain": 1.46,
+   "id": "MvC2_Iori_UMF",
+   "level": 108,
+   "name": "MvC2 Iori",
+   "preview": "previews/umf/MvC2_Iori_UMF.png",
+   "script": null,
+   "series": "The King of Fighters",
+   "super": null,
+   "t": "mvc2 iori umf mvc2 iori the king of fighters 108 1.46 158"
+  },
+  {
+   "budget": null,
+   "dataAttack": 108,
+   "gain": 1.0,
+   "id": "bane_UMF",
+   "level": 108,
+   "name": "bane",
+   "preview": "previews/umf/bane_UMF.png",
+   "script": null,
+   "series": "DC Comics",
+   "super": null,
+   "t": "bane umf bane dc comics 108 1.0 108"
+  },
+  {
+   "budget": null,
+   "dataAttack": 214,
+   "gain": 2.0,
+   "id": "Deidara_UMF",
+   "level": 107,
+   "name": "Deidara",
+   "preview": "previews/umf/Deidara_UMF.png",
+   "script": null,
+   "series": "Naruto",
+   "super": null,
+   "t": "deidara umf deidara naruto 107 2.0 214"
+  },
+  {
+   "budget": null,
+   "dataAttack": 103,
+   "gain": 0.97,
+   "id": "Batman_Rebirth_UMF",
+   "level": 106,
+   "name": "Batman Rebirth",
+   "preview": "previews/umf/Batman_Rebirth_UMF.png",
+   "script": null,
+   "series": "DC Comics",
+   "super": null,
+   "t": "batman rebirth umf batman rebirth dc comics 106 0.97 103"
+  },
+  {
+   "budget": null,
+   "dataAttack": 89,
+   "gain": 0.84,
+   "id": "BlackPanther_UMF",
+   "level": 106,
+   "name": "BlackPanther",
+   "preview": "previews/umf/BlackPanther_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "blackpanther umf blackpanther marvel comics 106 0.84 89"
+  },
+  {
+   "budget": null,
+   "dataAttack": 106,
+   "gain": 1.0,
+   "id": "Buckus_Tiger_UMF",
+   "level": 106,
+   "name": "Buckus Tiger",
+   "preview": "previews/umf/Buckus_Tiger_UMF.png",
+   "script": null,
+   "series": "Street Fighter",
+   "super": null,
+   "t": "buckus tiger umf buckus tiger street fighter 106 1.0 106"
+  },
+  {
+   "budget": null,
+   "dataAttack": 192,
+   "gain": 1.85,
+   "id": "Buckus_CapAmerica_UMF",
+   "level": 104,
+   "name": "Buckus CapAmerica",
+   "preview": "previews/umf/Buckus_CapAmerica_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "buckus capamerica umf buckus capamerica marvel comics 104 1.85 192"
+  },
+  {
+   "budget": null,
+   "dataAttack": 142,
+   "gain": 1.37,
+   "id": "CaptainAmerica_UMF",
+   "level": 104,
+   "name": "CaptainAmerica",
+   "preview": "previews/umf/CaptainAmerica_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "captainamerica umf captainamerica marvel comics 104 1.37 142"
+  },
+  {
+   "budget": null,
+   "dataAttack": 158,
+   "gain": 1.52,
+   "id": "MvC2_Sonson_UMF",
+   "level": 104,
+   "name": "MvC2 Sonson",
+   "preview": "previews/umf/MvC2_Sonson_UMF.png",
+   "script": null,
+   "series": "Capcom",
+   "super": null,
+   "t": "mvc2 sonson umf mvc2 sonson capcom 104 1.52 158"
+  },
+  {
+   "budget": null,
+   "dataAttack": 198,
+   "gain": 1.9,
+   "id": "MvC_DeathstrokeEO_UMF",
+   "level": 104,
+   "name": "MvC DeathstrokeEO",
+   "preview": "previews/umf/MvC_DeathstrokeEO_UMF.png",
+   "script": null,
+   "series": "DC Comics",
+   "super": null,
+   "t": "mvc deathstrokeeo umf mvc deathstrokeeo dc comics 104 1.9 198"
+  },
+  {
+   "budget": null,
+   "dataAttack": 263,
+   "gain": 2.53,
+   "id": "Naruto_Start_UMF",
+   "level": 104,
+   "name": "Naruto Start",
+   "preview": "previews/umf/Naruto_Start_UMF.png",
+   "script": null,
+   "series": "Naruto",
+   "super": null,
+   "t": "naruto start umf naruto start naruto 104 2.53 263"
+  },
+  {
+   "budget": null,
+   "dataAttack": 83,
+   "gain": 0.81,
+   "id": "Buckus_Ortega_UMF",
+   "level": 103,
+   "name": "Buckus Ortega",
+   "preview": "previews/umf/Buckus_Ortega_UMF.png",
+   "script": null,
+   "series": "Capcom / Buckus",
+   "super": null,
+   "t": "buckus ortega umf buckus ortega capcom / buckus 103 0.81 83"
+  },
+  {
+   "budget": null,
+   "dataAttack": 88,
+   "gain": 0.86,
+   "id": "Buckus_Haggar_UMF",
+   "level": 102,
+   "name": "Buckus Haggar",
+   "preview": "previews/umf/Buckus_Haggar_UMF.png",
+   "script": null,
+   "series": "Final Fight",
+   "super": null,
+   "t": "buckus haggar umf buckus haggar final fight 102 0.86 88"
+  },
+  {
+   "budget": null,
+   "dataAttack": 100,
+   "gain": 1.0,
+   "id": "Buckus_Marrow_UMF",
+   "level": 100,
+   "name": "Buckus Marrow",
+   "preview": "previews/umf/Buckus_Marrow_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "buckus marrow umf buckus marrow marvel comics 100 1.0 100"
+  },
+  {
+   "budget": null,
+   "dataAttack": 100,
+   "gain": 1.0,
+   "id": "Buckus_Scorp_UMF",
+   "level": 100,
+   "name": "Buckus Scorp",
+   "preview": "previews/umf/Buckus_Scorp_UMF.png",
+   "script": null,
+   "series": "Capcom / Buckus",
+   "super": null,
+   "t": "buckus scorp umf buckus scorp capcom / buckus 100 1.0 100"
+  },
+  {
+   "budget": null,
+   "dataAttack": 137,
+   "gain": 1.38,
+   "id": "Nightwing_MvC_UMF",
+   "level": 99,
+   "name": "Nightwing MvC",
+   "preview": "previews/umf/Nightwing_MvC_UMF.png",
+   "script": null,
+   "series": "DC Comics",
+   "super": null,
+   "t": "nightwing mvc umf nightwing mvc dc comics 99 1.38 137"
+  },
+  {
+   "budget": null,
+   "dataAttack": 112,
+   "gain": 1.14,
+   "id": "Buckus_Axel_UMF",
+   "level": 98,
+   "name": "Buckus Axel",
+   "preview": "previews/umf/Buckus_Axel_UMF.png",
+   "script": null,
+   "series": "Streets of Rage",
+   "super": null,
+   "t": "buckus axel umf buckus axel streets of rage 98 1.14 112"
+  },
+  {
+   "budget": null,
+   "dataAttack": 98,
+   "gain": 1.0,
+   "id": "Buckus_Yang_UMF",
+   "level": 98,
+   "name": "Buckus Yang",
+   "preview": "previews/umf/Buckus_Yang_UMF.png",
+   "script": null,
+   "series": "Street Fighter III",
+   "super": null,
+   "t": "buckus yang umf buckus yang street fighter iii 98 1.0 98"
+  },
+  {
+   "budget": null,
+   "dataAttack": 98,
+   "gain": 1.0,
+   "id": "Buckus_Yun_UMF",
+   "level": 98,
+   "name": "Buckus Yun",
+   "preview": "previews/umf/Buckus_Yun_UMF.png",
+   "script": null,
+   "series": "Street Fighter III",
+   "super": null,
+   "t": "buckus yun umf buckus yun street fighter iii 98 1.0 98"
+  },
+  {
+   "budget": null,
+   "dataAttack": 98,
+   "gain": 1.0,
+   "id": "Choujin_Biohazard_UMF",
+   "level": 98,
+   "name": "Choujin Biohazard",
+   "preview": "previews/umf/Choujin_Biohazard_UMF.png",
+   "script": null,
+   "series": "Capcom",
+   "super": null,
+   "t": "choujin biohazard umf choujin biohazard capcom 98 1.0 98"
+  },
+  {
+   "budget": null,
+   "dataAttack": 97,
+   "gain": 1.0,
+   "id": "Buckus_Dudley_UMF",
+   "level": 97,
+   "name": "Buckus Dudley",
+   "preview": "previews/umf/Buckus_Dudley_UMF.png",
+   "script": null,
+   "series": "Street Fighter III",
+   "super": null,
+   "t": "buckus dudley umf buckus dudley street fighter iii 97 1.0 97"
+  },
+  {
+   "budget": null,
+   "dataAttack": 97,
+   "gain": 1.0,
+   "id": "Buckus_Eins_UMF",
+   "level": 97,
+   "name": "Buckus Eins",
+   "preview": "previews/umf/Buckus_Eins_UMF.png",
+   "script": null,
+   "series": "Capcom / Buckus",
+   "super": null,
+   "t": "buckus eins umf buckus eins capcom / buckus 97 1.0 97"
+  },
+  {
+   "budget": null,
+   "dataAttack": 111,
+   "gain": 1.14,
+   "id": "Buckus_Ghostkick_UMF",
+   "level": 97,
+   "name": "Buckus Ghostkick",
+   "preview": "previews/umf/Buckus_Ghostkick_UMF.png",
+   "script": null,
+   "series": "Capcom / Buckus",
+   "super": null,
+   "t": "buckus ghostkick umf buckus ghostkick capcom / buckus 97 1.14 111"
+  },
+  {
+   "budget": null,
+   "dataAttack": 80,
+   "gain": 0.83,
+   "id": "Choujin_Bristol_UMF",
+   "level": 96,
+   "name": "Choujin Bristol",
+   "preview": "previews/umf/Choujin_Bristol_UMF.png",
+   "script": null,
+   "series": "Choujin",
+   "super": null,
+   "t": "choujin bristol umf choujin bristol choujin 96 0.83 80"
+  },
+  {
+   "budget": null,
+   "dataAttack": 120,
+   "gain": 1.28,
+   "id": "GreenArrow_G_UMF",
+   "level": 94,
+   "name": "GreenArrow G",
+   "preview": "previews/umf/GreenArrow_G_UMF.png",
+   "script": null,
+   "series": "DC Comics",
+   "super": null,
+   "t": "greenarrow g umf greenarrow g dc comics 94 1.28 120"
+  },
+  {
+   "budget": null,
+   "dataAttack": 92,
+   "gain": 1.0,
+   "id": "Buckus_Sean_UMF",
+   "level": 92,
+   "name": "Buckus Sean",
+   "preview": "previews/umf/Buckus_Sean_UMF.png",
+   "script": null,
+   "series": "Street Fighter III",
+   "super": null,
+   "t": "buckus sean umf buckus sean street fighter iii 92 1.0 92"
+  },
+  {
+   "budget": null,
+   "dataAttack": 92,
+   "gain": 1.0,
+   "id": "Hawkeye_UMF",
+   "level": 92,
+   "name": "Hawkeye",
+   "preview": "previews/umf/Hawkeye_UMF.png",
+   "script": null,
+   "series": "Marvel Comics",
+   "super": null,
+   "t": "hawkeye umf hawkeye marvel comics 92 1.0 92"
+  },
+  {
+   "budget": null,
+   "dataAttack": 108,
+   "gain": 1.2,
+   "id": "BlackWidow_UMF",
+   "level": 90,
+   "name": "BlackWidow",
+   "preview": "previews/umf/BlackWidow_UMF.png",
+   "script": null,
+   "series": "Marvel",
+   "super": null,
+   "t": "blackwidow umf blackwidow marvel 90 1.2 108"
+  },
+  {
+   "budget": null,
+   "dataAttack": 117,
+   "gain": 1.33,
+   "id": "MvC_Harley_Quinn_UMF",
+   "level": 88,
+   "name": "MvC Harley Quinn",
+   "preview": "previews/umf/MvC_Harley_Quinn_UMF.png",
+   "script": null,
+   "series": "DC Comics",
+   "super": null,
+   "t": "mvc harley quinn umf mvc harley quinn dc comics 88 1.33 117"
+  },
+  {
+   "budget": null,
+   "dataAttack": 141,
+   "gain": 1.6,
+   "id": "The_Joker_UMF",
+   "level": 88,
+   "name": "The Joker",
+   "preview": "previews/umf/The_Joker_UMF.png",
+   "script": null,
+   "series": "DC Comics",
+   "super": null,
+   "t": "the joker umf the joker dc comics 88 1.6 141"
+  },
+  {
+   "budget": null,
+   "dataAttack": 66,
+   "gain": 0.8,
+   "id": "Choujin_MrSatan_UMF",
+   "level": 82,
+   "name": "Choujin MrSatan",
+   "preview": "previews/umf/Choujin_MrSatan_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Z",
+   "super": null,
+   "t": "choujin mrsatan umf choujin mrsatan dragon ball z 82 0.8 66"
+  }
+ ],
+ "notation": {
+  "commands": [
+   {
+    "c": 195,
+    "example": {
+     "f": "Alvor_UMF",
+     "i": "x+a",
+     "k": "normal",
+     "n": "Whirl Throw"
+    },
+    "p": "x+a",
+    "t": "x+a x+a whirl throw alvor umf normal"
+   },
+   {
+    "c": 168,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "x",
+     "k": "normal",
+     "n": "Air Rapid Jab"
+    },
+    "p": "x",
+    "t": "x x air rapid jab akio umf normal"
+   },
+   {
+    "c": 100,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "y",
+     "k": "normal",
+     "n": "Follow-up Strike"
+    },
+    "p": "y",
+    "t": "y y follow up strike akio umf normal"
+   },
+   {
+    "c": 94,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "a",
+     "k": "normal",
+     "n": "Low Snap"
+    },
+    "p": "a",
+    "t": "a a low snap akio umf normal"
+   },
+   {
+    "c": 87,
+    "example": {
+     "f": "Aquaman_UMF",
+     "i": "~D, DB, B, D, DF, F, x+y",
+     "k": "super",
+     "n": "Wrath of the Seven Seas"
+    },
+    "p": "~214236x+y",
+    "t": "~214236x+y ~d, db, b, d, df, f, x+y wrath of the seven seas aquaman umf super"
+   },
+   {
+    "c": 83,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "x+b",
+     "k": "normal",
+     "n": "Falling Star Chop"
+    },
+    "p": "x+b",
+    "t": "x+b x+b falling star chop akio umf normal"
+   },
+   {
+    "c": 79,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "b",
+     "k": "normal",
+     "n": "Comet Kick"
+    },
+    "p": "b",
+    "t": "b b comet kick akio umf normal"
+   },
+   {
+    "c": 58,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "~D, DF, F, y+z",
+     "k": "super",
+     "n": "Akio Hoshi Ember Overdrive"
+    },
+    "p": "~236y+z",
+    "t": "~236y+z ~d, df, f, y+z akio hoshi ember overdrive akio umf super"
+   },
+   {
+    "c": 49,
+    "example": {
+     "f": "Aquaman_UMF",
+     "i": "~B, D, DB, y",
+     "k": "special",
+     "n": "Neptune's Geyser"
+    },
+    "p": "~421y",
+    "t": "~421y ~b, d, db, y neptune's geyser aquaman umf special"
+   },
+   {
+    "c": 48,
+    "example": {
+     "f": "Carnage_UMF",
+     "i": "~F, D, DF, z",
+     "k": "special",
+     "n": "Bone Shard Volley"
+    },
+    "p": "~623z",
+    "t": "~623z ~f, d, df, z bone shard volley carnage umf special"
+   },
+   {
+    "c": 46,
+    "example": {
+     "f": "Cell_Perfect_Form_UMF",
+     "i": "~F, D, DF, x",
+     "k": "special",
+     "n": "Instant Perfection"
+    },
+    "p": "~623x",
+    "t": "~623x ~f, d, df, x instant perfection cell perfect form umf special"
+   },
+   {
+    "c": 44,
+    "example": {
+     "f": "Cell_Perfect_Form_UMF",
+     "i": "~F, D, DF, y",
+     "k": "special",
+     "n": "Namekian Cells"
+    },
+    "p": "~623y",
+    "t": "~623y ~f, d, df, y namekian cells cell perfect form umf special"
+   },
+   {
+    "c": 42,
+    "example": {
+     "f": "Cell_Perfect_Form_UMF",
+     "i": "~D, DB, B, z",
+     "k": "special",
+     "n": "Barrage of Discs"
+    },
+    "p": "~214z",
+    "t": "~214z ~d, db, b, z barrage of discs cell perfect form umf special"
+   },
+   {
+    "c": 41,
+    "example": {
+     "f": "Aquaman_UMF",
+     "i": "~B, D, DB, x",
+     "k": "special",
+     "n": "Tidal Crash"
+    },
+    "p": "~421x",
+    "t": "~421x ~b, d, db, x tidal crash aquaman umf special"
+   },
+   {
+    "c": 38,
+    "example": {
+     "f": "Aquaman_UMF",
+     "i": "~B, D, DB, z",
+     "k": "special",
+     "n": "Atlantean Charge"
+    },
+    "p": "~421z",
+    "t": "~421z ~b, d, db, z atlantean charge aquaman umf special"
+   },
+   {
+    "c": 37,
+    "example": {
+     "f": "Buckus_Cyclops_UMF",
+     "i": "~D, DB, B, a+b",
+     "k": "super",
+     "n": "Cyclops (SF3) Ember Judgement"
+    },
+    "p": "~214a+b",
+    "t": "~214a+b ~d, db, b, a+b cyclops (sf3) ember judgement buckus cyclops umf super"
+   },
+   {
+    "c": 34,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "~D, DF, F, z",
+     "k": "special",
+     "n": "Akio Hoshi Ember Flurry"
+    },
+    "p": "~236z",
+    "t": "~236z ~d, df, f, z akio hoshi ember flurry akio umf special"
+   },
+   {
+    "c": 31,
+    "example": {
+     "f": "Buckus_CapAmerica_UMF",
+     "i": "y+b",
+     "k": "special",
+     "n": "Captain America (SF3) Combo 1"
+    },
+    "p": "y+b",
+    "t": "y+b y+b captain america (sf3) combo 1 buckus capamerica umf special"
+   },
+   {
+    "c": 29,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "~D, DB, B, a",
+     "k": "special",
+     "n": "Meteor Heel"
+    },
+    "p": "~214a",
+    "t": "~214a ~d, db, b, a meteor heel akio umf special"
+   },
+   {
+    "c": 28,
+    "example": {
+     "f": "Buckus_Axel_UMF",
+     "i": "~D, DF, F, a+b",
+     "k": "super",
+     "n": "Dragon Smash"
+    },
+    "p": "~236a+b",
+    "t": "~236a+b ~d, df, f, a+b dragon smash buckus axel umf super"
+   },
+   {
+    "c": 28,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "~D, DF, F, x",
+     "k": "special",
+     "n": "Star Burst"
+    },
+    "p": "~236x",
+    "t": "~236x ~d, df, f, x star burst akio umf special"
+   },
+   {
+    "c": 28,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "~D, DF, F, x+y",
+     "k": "special",
+     "n": "Star Burst EX"
+    },
+    "p": "~236x+y",
+    "t": "~236x+y ~d, df, f, x+y star burst ex akio umf special"
+   },
+   {
+    "c": 26,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "B+x",
+     "k": "normal",
+     "n": "Star Flurry"
+    },
+    "p": "4+x",
+    "t": "4+x b+x star flurry akio umf normal"
+   },
+   {
+    "c": 26,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "~D, DF, F, D, DF, F, x",
+     "k": "super",
+     "n": "Nova Cannon"
+    },
+    "p": "~236236x",
+    "t": "~236236x ~d, df, f, d, df, f, x nova cannon akio umf super"
+   },
+   {
+    "c": 26,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "~D, DF, F, D, DF, F, x+y",
+     "k": "super",
+     "n": "Supernova Barrage"
+    },
+    "p": "~236236x+y",
+    "t": "~236236x+y ~d, df, f, d, df, f, x+y supernova barrage akio umf super"
+   },
+   {
+    "c": 26,
+    "example": {
+     "f": "Batman_Rebirth_UMF",
+     "i": "~B, DB, D, DF, F, a+b",
+     "k": "super",
+     "n": "Fear Takedown"
+    },
+    "p": "~41236a+b",
+    "t": "~41236a+b ~b, db, d, df, f, a+b fear takedown batman rebirth umf super"
+   },
+   {
+    "c": 25,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "F+a",
+     "k": "normal",
+     "n": "Comet Slide"
+    },
+    "p": "6+a",
+    "t": "6+a f+a comet slide akio umf normal"
+   },
+   {
+    "c": 24,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "F, D, DF, y+b",
+     "k": "special",
+     "n": "Comet Uppercut EX"
+    },
+    "p": "623y+b",
+    "t": "623y+b f, d, df, y+b comet uppercut ex akio umf special"
+   },
+   {
+    "c": 24,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "~D, DB, B, D, DB, B, y",
+     "k": "super",
+     "n": "Comet Storm"
+    },
+    "p": "~214214y",
+    "t": "~214214y ~d, db, b, d, db, b, y comet storm akio umf super"
+   },
+   {
+    "c": 24,
+    "example": {
+     "f": "Batman_Rebirth_UMF",
+     "i": "~B, DB, D, DF, F, b+c",
+     "k": "super",
+     "n": "Batman Umbra Judgement"
+    },
+    "p": "~41236b+c",
+    "t": "~41236b+c ~b, db, d, df, f, b+c batman umbra judgement batman rebirth umf super"
+   },
+   {
+    "c": 23,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "B+a",
+     "k": "normal",
+     "n": "Spark Chain"
+    },
+    "p": "4+a",
+    "t": "4+a b+a spark chain akio umf normal"
+   },
+   {
+    "c": 23,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "B+y",
+     "k": "normal",
+     "n": "Falling Comet Kick"
+    },
+    "p": "4+y",
+    "t": "4+y b+y falling comet kick akio umf normal"
+   },
+   {
+    "c": 23,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "F+y",
+     "k": "normal",
+     "n": "Lunge Strike"
+    },
+    "p": "6+y",
+    "t": "6+y f+y lunge strike akio umf normal"
+   },
+   {
+    "c": 23,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "x+a+b",
+     "k": "special",
+     "n": "Starlight Burst"
+    },
+    "p": "x+a+b",
+    "t": "x+a+b x+a+b starlight burst akio umf special"
+   },
+   {
+    "c": 23,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "~D, DB, B, x",
+     "k": "special",
+     "n": "Star Burst Low"
+    },
+    "p": "~214x",
+    "t": "~214x ~d, db, b, x star burst low akio umf special"
+   },
+   {
+    "c": 23,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "~B, DB, D, DF, F, a+x",
+     "k": "special",
+     "n": "Meia-Lua"
+    },
+    "p": "~41236a+x",
+    "t": "~41236a+x ~b, db, d, df, f, a+x meia lua akio umf special"
+   },
+   {
+    "c": 23,
+    "example": {
+     "f": "Batman_Rebirth_UMF",
+     "i": "~B, F, z",
+     "k": "special",
+     "n": "Rooftop Interrogation"
+    },
+    "p": "~46z",
+    "t": "~46z ~b, f, z rooftop interrogation batman rebirth umf special"
+   },
+   {
+    "c": 22,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "F+b",
+     "k": "normal",
+     "n": "Falcon Dive"
+    },
+    "p": "6+b",
+    "t": "6+b f+b falcon dive akio umf normal"
+   },
+   {
+    "c": 22,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "F, D, DF, y",
+     "k": "special",
+     "n": "Comet Uppercut"
+    },
+    "p": "623y",
+    "t": "623y f, d, df, y comet uppercut akio umf special"
+   },
+   {
+    "c": 22,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "~D, DB, B, b",
+     "k": "special",
+     "n": "Falling Star"
+    },
+    "p": "~214b",
+    "t": "~214b ~d, db, b, b falling star akio umf special"
+   },
+   {
+    "c": 22,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "~D, DF, F, b",
+     "k": "special",
+     "n": "Star Burst Barrage"
+    },
+    "p": "~236b",
+    "t": "~236b ~d, df, f, b star burst barrage akio umf special"
+   },
+   {
+    "c": 20,
+    "example": {
+     "f": "Buckus_Dudley_UMF",
+     "i": "~D, DF, F, b+c",
+     "k": "super",
+     "n": "Dudley Gale Tempest"
+    },
+    "p": "~236b+c",
+    "t": "~236b+c ~d, df, f, b+c dudley gale tempest buckus dudley umf super"
+   },
+   {
+    "c": 18,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "~D, DB, B, y",
+     "k": "special",
+     "n": "Star Burst Slow"
+    },
+    "p": "~214y",
+    "t": "~214y ~d, db, b, y star burst slow akio umf special"
+   },
+   {
+    "c": 15,
+    "example": {
+     "f": "Aquaman_UMF",
+     "i": "~D, D, z",
+     "k": "special",
+     "n": "Trident Parry"
+    },
+    "p": "~22z",
+    "t": "~22z ~d, d, z trident parry aquaman umf special"
+   },
+   {
+    "c": 14,
+    "example": {
+     "f": "BlackPanther_UMF",
+     "i": "~B, DB, D, DF, F, z",
+     "k": "special",
+     "n": "Panther Leap"
+    },
+    "p": "~41236z",
+    "t": "~41236z ~b, db, d, df, f, z panther leap blackpanther umf special"
+   },
+   {
+    "c": 13,
+    "example": {
+     "f": "BlackPanther_UMF",
+     "i": "~F, DF, D, DB, B, x",
+     "k": "special",
+     "n": "Energy Daggers"
+    },
+    "p": "~63214x",
+    "t": "~63214x ~f, df, d, db, b, x energy daggers blackpanther umf special"
+   },
+   {
+    "c": 12,
+    "example": {
+     "f": "Alvor_UMF",
+     "i": "~D, DF, F, y",
+     "k": "special",
+     "n": "Climbing Crest"
+    },
+    "p": "~236y",
+    "t": "~236y ~d, df, f, y climbing crest alvor umf special"
+   },
+   {
+    "c": 11,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "~D, DF, B, y",
+     "k": "special",
+     "n": "Star Burst High"
+    },
+    "p": "~234y",
+    "t": "~234y ~d, df, b, y star burst high akio umf special"
+   },
+   {
+    "c": 11,
+    "example": {
+     "f": "Batman_Rebirth_UMF",
+     "i": "~F, D, DF, a",
+     "k": "special",
+     "n": "Batman Umbra Lance"
+    },
+    "p": "~623a",
+    "t": "~623a ~f, d, df, a batman umbra lance batman rebirth umf special"
+   },
+   {
+    "c": 10,
+    "example": {
+     "f": "Bruno_UMF",
+     "i": "~F, DF, D, DB, B, y",
+     "k": "special",
+     "n": "Skyhook Lariat"
+    },
+    "p": "~63214y",
+    "t": "~63214y ~f, df, d, db, b, y skyhook lariat bruno umf special"
+   },
+   {
+    "c": 8,
+    "example": {
+     "f": "Buckus_Asura_UMF",
+     "i": "~D, DB, B, y+z",
+     "k": "super",
+     "n": "Wrath Combo"
+    },
+    "p": "~214y+z",
+    "t": "~214y+z ~d, db, b, y+z wrath combo buckus asura umf super"
+   },
+   {
+    "c": 8,
+    "example": {
+     "f": "Buckus_Axel_UMF",
+     "i": "~B, D, DB, a",
+     "k": "special",
+     "n": "Grand Rising"
+    },
+    "p": "~421a",
+    "t": "~421a ~b, d, db, a grand rising buckus axel umf special"
+   },
+   {
+    "c": 7,
+    "example": {
+     "f": "Aquaman_UMF",
+     "i": "~F, D, DF, b",
+     "k": "special",
+     "n": "Aquaman Tide Step"
+    },
+    "p": "~623b",
+    "t": "~623b ~f, d, df, b aquaman tide step aquaman umf special"
+   },
+   {
+    "c": 6,
+    "example": {
+     "f": "Byakuren_UMF",
+     "i": "",
+     "k": "special",
+     "n": "Chama Curta"
+    },
+    "p": "",
+    "t": "chama curta byakuren umf special"
+   },
+   {
+    "c": 6,
+    "example": {
+     "f": "Bruno_UMF",
+     "i": "D, D, y",
+     "k": "special",
+     "n": "Iron Claw"
+    },
+    "p": "22y",
+    "t": "22y d, d, y iron claw bruno umf special"
+   },
+   {
+    "c": 6,
+    "example": {
+     "f": "Buckus_CapAmerica_UMF",
+     "i": "~D, DB, B, b+c",
+     "k": "super",
+     "n": "Howling Commando"
+    },
+    "p": "~214b+c",
+    "t": "~214b+c ~d, db, b, b+c howling commando buckus capamerica umf super"
+   },
+   {
+    "c": 6,
+    "example": {
+     "f": "Kaito_UMF",
+     "i": "~D, DF, F, a",
+     "k": "special",
+     "n": "Gale Fist Low"
+    },
+    "p": "~236a",
+    "t": "~236a ~d, df, f, a gale fist low kaito umf special"
+   },
+   {
+    "c": 6,
+    "example": {
+     "f": "Buckus_Axel_UMF",
+     "i": "~B, D, DB, c",
+     "k": "special",
+     "n": "Curbside Suplex"
+    },
+    "p": "~421c",
+    "t": "~421c ~b, d, db, c curbside suplex buckus axel umf special"
+   },
+   {
+    "c": 5,
+    "example": {
+     "f": "Byakuren_UMF",
+     "i": "D, D, a",
+     "k": "special",
+     "n": "Palma do Vento"
+    },
+    "p": "22a",
+    "t": "22a d, d, a palma do vento byakuren umf special"
+   },
+   {
+    "c": 5,
+    "example": {
+     "f": "NPC_Razor_UMF",
+     "i": "D, D, b",
+     "k": "special",
+     "n": "Flash Cat Burst"
+    },
+    "p": "22b",
+    "t": "22b d, d, b flash cat burst npc razor umf special"
+   },
+   {
+    "c": 5,
+    "example": {
+     "f": "BlackWidow_UMF",
+     "i": "~B, F, c",
+     "k": "special",
+     "n": "Widow's Line"
+    },
+    "p": "~46c",
+    "t": "~46c ~b, f, c widow's line blackwidow umf special"
+   },
+   {
+    "c": 5,
+    "example": {
+     "f": "BlackPanther_UMF",
+     "i": "~F, DF, D, DB, B, z",
+     "k": "special",
+     "n": "Black Panther Umbra Rush"
+    },
+    "p": "~63214z",
+    "t": "~63214z ~f, df, d, db, b, z black panther umbra rush blackpanther umf special"
+   },
+   {
+    "c": 4,
+    "example": {
+     "f": "Byakuren_UMF",
+     "i": "D, D, x",
+     "k": "special",
+     "n": "Passo Relâmpago"
+    },
+    "p": "22x",
+    "t": "22x d, d, x passo relampago byakuren umf special"
+   },
+   {
+    "c": 4,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "x+y",
+     "k": "normal",
+     "n": "Stellar Hurl"
+    },
+    "p": "x+y",
+    "t": "x+y x+y stellar hurl akio umf normal"
+   },
+   {
+    "c": 4,
+    "example": {
+     "f": "Buckus_Asura_UMF",
+     "i": "~B, F, a",
+     "k": "special",
+     "n": "Mantra Barrage"
+    },
+    "p": "~46a",
+    "t": "~46a ~b, f, a mantra barrage buckus asura umf special"
+   },
+   {
+    "c": 4,
+    "example": {
+     "f": "Buckus_Cyclops_UMF",
+     "i": "~F, D, DF, c",
+     "k": "special",
+     "n": "Danger Room Drill"
+    },
+    "p": "~623c",
+    "t": "~623c ~f, d, df, c danger room drill buckus cyclops umf special"
+   },
+   {
+    "c": 3,
+    "example": {
+     "f": "Daichi_UMF",
+     "i": "a+b",
+     "k": "normal",
+     "n": "Mountain Clutch"
+    },
+    "p": "a+b",
+    "t": "a+b a+b mountain clutch daichi umf normal"
+   },
+   {
+    "c": 3,
+    "example": {
+     "f": "Choujin_Daimaoh_UMF",
+     "i": "z+c",
+     "k": "special",
+     "n": "Piccolo Daimaoh Combo 1"
+    },
+    "p": "z+c",
+    "t": "z+c z+c piccolo daimaoh combo 1 choujin daimaoh umf special"
+   },
+   {
+    "c": 3,
+    "example": {
+     "f": "Choujin_Bristol_UMF",
+     "i": "~D, DB, B, x+y",
+     "k": "super",
+     "n": "Midnight in Bristol"
+    },
+    "p": "~214x+y",
+    "t": "~214x+y ~d, db, b, x+y midnight in bristol choujin bristol umf super"
+   },
+   {
+    "c": 3,
+    "example": {
+     "f": "Buckus_Asura_UMF",
+     "i": "~B, DB, D, DF, F, c",
+     "k": "special",
+     "n": "Asura Ember Rush"
+    },
+    "p": "~41236c",
+    "t": "~41236c ~b, db, d, df, f, c asura ember rush buckus asura umf special"
+   },
+   {
+    "c": 3,
+    "example": {
+     "f": "Buckus_Asura_UMF",
+     "i": "~B, DB, D, DF, F, y+z",
+     "k": "super",
+     "n": "Asura Ember Tempest"
+    },
+    "p": "~41236y+z",
+    "t": "~41236y+z ~b, db, d, df, f, y+z asura ember tempest buckus asura umf super"
+   },
+   {
+    "c": 3,
+    "example": {
+     "f": "Buckus_Asura_UMF",
+     "i": "~B, F, b",
+     "k": "special",
+     "n": "Swallowed Anger"
+    },
+    "p": "~46b",
+    "t": "~46b ~b, f, b swallowed anger buckus asura umf special"
+   },
+   {
+    "c": 2,
+    "example": {
+     "f": "Oboro_UMF",
+     "i": "F, D, DF, b",
+     "k": "special",
+     "n": "Asa Negra"
+    },
+    "p": "623b",
+    "t": "623b f, d, df, b asa negra oboro umf special"
+   },
+   {
+    "c": 2,
+    "example": {
+     "f": "Byakuren_UMF",
+     "i": "F, D, DF, x",
+     "k": "special",
+     "n": "Voo da Garça"
+    },
+    "p": "623x",
+    "t": "623x f, d, df, x voo da garca byakuren umf special"
+   },
+   {
+    "c": 2,
+    "example": {
+     "f": "Jin_UMF",
+     "i": "F, F, a",
+     "k": "special",
+     "n": "Gust Dash"
+    },
+    "p": "66a",
+    "t": "66a f, f, a gust dash jin umf special"
+   },
+   {
+    "c": 2,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "F, F, y",
+     "k": "special",
+     "n": "Starlight Dash"
+    },
+    "p": "66y",
+    "t": "66y f, f, y starlight dash akio umf special"
+   },
+   {
+    "c": 2,
+    "example": {
+     "f": "Oboro_UMF",
+     "i": "x+z",
+     "k": "special",
+     "n": "Eclipse Burst"
+    },
+    "p": "x+z",
+    "t": "x+z x+z eclipse burst oboro umf special"
+   },
+   {
+    "c": 2,
+    "example": {
+     "f": "Jin_UMF",
+     "i": "y+a",
+     "k": "normal",
+     "n": "Shadow Hold"
+    },
+    "p": "y+a",
+    "t": "y+a y+a shadow hold jin umf normal"
+   },
+   {
+    "c": 2,
+    "example": {
+     "f": "Marlow_UMF",
+     "i": "~D, DB, B, D, DB, B, x",
+     "k": "super",
+     "n": "Kraken Anchor"
+    },
+    "p": "~214214x",
+    "t": "~214214x ~d, db, b, d, db, b, x kraken anchor marlow umf super"
+   },
+   {
+    "c": 2,
+    "example": {
+     "f": "Buckus_CapAmerica_UMF",
+     "i": "~D, DB, B, D, DF, F, a+b",
+     "k": "super",
+     "n": "Avengers Assemble"
+    },
+    "p": "~214236a+b",
+    "t": "~214236a+b ~d, db, b, d, df, f, a+b avengers assemble buckus capamerica umf super"
+   },
+   {
+    "c": 2,
+    "example": {
+     "f": "Byakuren_UMF",
+     "i": "~D, DF, F, D, DF, F, y",
+     "k": "super",
+     "n": "Cinco Colunas em Flor"
+    },
+    "p": "~236236y",
+    "t": "~236236y ~d, df, f, d, df, f, y cinco colunas em flor byakuren umf super"
+   },
+   {
+    "c": 2,
+    "example": {
+     "f": "Buckus_Marrow_UMF",
+     "i": "~D, DF, F, c",
+     "k": "special",
+     "n": "Tunnel Ambush"
+    },
+    "p": "~236c",
+    "t": "~236c ~d, df, f, c tunnel ambush buckus marrow umf special"
+   },
+   {
+    "c": 2,
+    "example": {
+     "f": "Valdric_UMF",
+     "i": "~40$B, F, y",
+     "k": "special",
+     "n": "Sovereign Rise"
+    },
+    "p": "~40$4, 6y",
+    "t": "~40$4, 6y ~40$b, f, y sovereign rise valdric umf special"
+   },
+   {
+    "c": 2,
+    "example": {
+     "f": "Buckus_Eins_UMF",
+     "i": "~B, DB, D, DF, F, a",
+     "k": "special",
+     "n": "Eins Volt Rush"
+    },
+    "p": "~41236a",
+    "t": "~41236a ~b, db, d, df, f, a eins volt rush buckus eins umf special"
+   },
+   {
+    "c": 2,
+    "example": {
+     "f": "BlackWidow_UMF",
+     "i": "~B, F, x",
+     "k": "special",
+     "n": "Diplomatic Handshake"
+    },
+    "p": "~46x",
+    "t": "~46x ~b, f, x diplomatic handshake blackwidow umf special"
+   },
+   {
+    "c": 2,
+    "example": {
+     "f": "BlackWidow_UMF",
+     "i": "~F, D, DF, x+y",
+     "k": "super",
+     "n": "Widow's Bite: Overload"
+    },
+    "p": "~623x+y",
+    "t": "~623x+y ~f, d, df, x+y widow's bite: overload blackwidow umf super"
+   },
+   {
+    "c": 2,
+    "example": {
+     "f": "Buckus_Cyclops_UMF",
+     "i": "~F, DF, D, DB, B, a",
+     "k": "special",
+     "n": "Read the Angles"
+    },
+    "p": "~63214a",
+    "t": "~63214a ~f, df, d, db, b, a read the angles buckus cyclops umf special"
+   },
+   {
+    "c": 2,
+    "example": {
+     "f": "Buckus_Axel_UMF",
+     "i": "~F, DF, D, DB, B, b",
+     "k": "special",
+     "n": "Axel Stone Ember Rush"
+    },
+    "p": "~63214b",
+    "t": "~63214b ~f, df, d, db, b, b axel stone ember rush buckus axel umf special"
+   },
+   {
+    "c": 2,
+    "example": {
+     "f": "Aquaman_UMF",
+     "i": "~F, DF, D, DB, B, x+y",
+     "k": "super",
+     "n": "Call of the Deep"
+    },
+    "p": "~63214x+y",
+    "t": "~63214x+y ~f, df, d, db, b, x+y call of the deep aquaman umf super"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Lian_UMF",
+     "i": "D, DB, B, b",
+     "k": "special",
+     "n": "Flowing Silk Kicks"
+    },
+    "p": "214b",
+    "t": "214b d, db, b, b flowing silk kicks lian umf special"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Ichigo3D_UMF",
+     "i": "D, U",
+     "k": "movement",
+     "n": "Shunpo Rise"
+    },
+    "p": "28",
+    "t": "28 d, u shunpo rise ichigo3d umf movement"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Ichigo3D_UMF",
+     "i": "B, B",
+     "k": "movement",
+     "n": "Shunpo Retreat"
+    },
+    "p": "44",
+    "t": "44 b, b shunpo retreat ichigo3d umf movement"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Volta_UMF",
+     "i": "B, F, x",
+     "k": "special",
+     "n": "Volt Blink"
+    },
+    "p": "46x",
+    "t": "46x b, f, x volt blink volta umf special"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Ichigo3D_UMF",
+     "i": "F, F",
+     "k": "movement",
+     "n": "Shunpo"
+    },
+    "p": "66",
+    "t": "66 f, f shunpo ichigo3d umf movement"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Ichigo3D_UMF",
+     "i": "U, U",
+     "k": "movement",
+     "n": "Shunpo Sky Step"
+    },
+    "p": "88",
+    "t": "88 u, u shunpo sky step ichigo3d umf movement"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Shazam_G_UMF",
+     "i": "~D, DB, B, c",
+     "k": "special",
+     "n": "Strength of Atlas"
+    },
+    "p": "~214c",
+    "t": "~214c ~d, db, b, c strength of atlas shazam g umf special"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Oboro_UMF",
+     "i": "~D, DB, B, y+b",
+     "k": "special",
+     "n": "Amaterasu EX"
+    },
+    "p": "~214y+b",
+    "t": "~214y+b ~d, db, b, y+b amaterasu ex oboro umf special"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Thanos_UMF",
+     "i": "~D, D, a",
+     "k": "special",
+     "n": "Space Stone Step"
+    },
+    "p": "~22a",
+    "t": "~22a ~d, d, a space stone step thanos umf special"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Thanos_UMF",
+     "i": "~D, D, b",
+     "k": "special",
+     "n": "Time Stone Rewind"
+    },
+    "p": "~22b",
+    "t": "~22b ~d, d, b time stone rewind thanos umf special"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Thanos_UMF",
+     "i": "~D, D, c",
+     "k": "special",
+     "n": "Sanctuary Charge"
+    },
+    "p": "~22c",
+    "t": "~22c ~d, d, c sanctuary charge thanos umf special"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Vegeta_HD_UMF",
+     "i": "~D, D, x",
+     "k": "special",
+     "n": "Rising Verdict"
+    },
+    "p": "~22x",
+    "t": "~22x ~d, d, x rising verdict vegeta hd umf special"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "BlackWidow_UMF",
+     "i": "~B, DB, D, DF, F, x+y",
+     "k": "super",
+     "n": "Black Widow Volt Judgement"
+    },
+    "p": "~41236x+y",
+    "t": "~41236x+y ~b, db, d, df, f, x+y black widow volt judgement blackwidow umf super"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Vegeta_HD3_UMF",
+     "i": "~B, DB, D, DF, F, y",
+     "k": "special",
+     "n": "Vegeta HD 3.0 Volt Lance"
+    },
+    "p": "~41236y",
+    "t": "~41236y ~b, db, d, df, f, y vegeta hd 3.0 volt lance vegeta hd3 umf special"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Buckus_Gambit_UMF",
+     "i": "~B, D, DB, a+b",
+     "k": "special",
+     "n": "Gambit Ember Lance"
+    },
+    "p": "~421a+b",
+    "t": "~421a+b ~b, d, db, a+b gambit ember lance buckus gambit umf special"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Buckus_Axel_UMF",
+     "i": "~B, D, DB, b",
+     "k": "special",
+     "n": "Street Combo"
+    },
+    "p": "~421b",
+    "t": "~421b ~b, d, db, b street combo buckus axel umf special"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Buckus_Gambit_UMF",
+     "i": "~F, D, DF, a+b",
+     "k": "special",
+     "n": "Bourbon Street Vault"
+    },
+    "p": "~623a+b",
+    "t": "~623a+b ~f, d, df, a+b bourbon street vault buckus gambit umf special"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Thanos_UMF",
+     "i": "~F, D, DF, b+c",
+     "k": "special",
+     "n": "Thanos Umbra Decree"
+    },
+    "p": "~623b+c",
+    "t": "~623b+c ~f, d, df, b+c thanos umbra decree thanos umf special"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Buckus_Cyclops_UMF",
+     "i": "~F, DF, D, DB, B, c",
+     "k": "special",
+     "n": "Cyclops (SF3) Ember Lance"
+    },
+    "p": "~63214c",
+    "t": "~63214c ~f, df, d, db, b, c cyclops (sf3) ember lance buckus cyclops umf special"
+   },
+   {
+    "c": 1,
+    "example": {
+     "f": "Aquaman_UMF",
+     "i": "~F, DF, D, DB, B, y+z",
+     "k": "super",
+     "n": "Aquaman Tide Art"
+    },
+    "p": "~63214y+z",
+    "t": "~63214y+z ~f, df, d, db, b, y+z aquaman tide art aquaman umf super"
+   }
+  ],
+  "directions": {
+   "1": "DB",
+   "2": "D",
+   "3": "DF",
+   "4": "B",
+   "5": "Neutro",
+   "6": "F",
+   "7": "UB",
+   "8": "U",
+   "9": "UF"
+  },
+  "symbols": {
+   "$": "hold durante o comando",
+   "+": "botões simultâneos",
+   ",": "sequência",
+   "~": "charge (segure e solte)"
+  }
+ },
+ "passives": [
+  {
+   "en": "Energy",
+   "es": "Energía",
+   "fighters": 15,
+   "id": "energy",
+   "params": {
+    "meterRegen": 1.0
+   },
+   "pt": "Energia",
+   "sample": [
+    "Buckus_Cyclops_UMF",
+    "Buckus_Gambit_UMF",
+    "Cyclops_UMF"
+   ],
+   "t": "energy energy energia energia meterregen 1.0"
+  },
+  {
+   "en": "Focus",
+   "es": "Enfoque",
+   "fighters": 13,
+   "id": "focus",
+   "params": {
+    "meterRegen": 0.5,
+    "stacks": {
+     "damageGain": 0.02,
+     "maxStacks": 8
+    }
+   },
+   "pt": "Foco",
+   "sample": [
+    "Batman_Rebirth_UMF",
+    "Buckus_Sean_UMF",
+    "Choujin_Bristol_UMF"
+   ],
+   "t": "focus focus foco enfoque meterregen 0.5 stacks {'damagegain': 0.02, 'maxstacks': 8}"
+  },
+  {
+   "en": "Fury",
+   "es": "Furia",
+   "fighters": 7,
+   "id": "fury",
+   "params": {
+    "rage": {
+     "exponent": 1.4,
+     "maxMultiplier": 1.8,
+     "startRatio": 0.6
+    }
+   },
+   "pt": "Fúria",
+   "sample": [
+    "Carnage_UMF",
+    "Gohan_Teen_SS2_UMF",
+    "Goku_SS3_UMF"
+   ],
+   "t": "fury fury furia furia rage {'maxmultiplier': 1.8, 'startratio': 0.6, 'exponent': 1.4}"
+  },
+  {
+   "en": "Haste",
+   "es": "Prisa",
+   "fighters": 12,
+   "id": "haste",
+   "params": {
+    "meterRegen": 0.3,
+    "stacks": {
+     "damageGain": 0.01,
+     "maxStacks": 8,
+     "speedGain": 0.02
+    }
+   },
+   "pt": "Pressa",
+   "sample": [
+    "BlackPanther_UMF",
+    "Buckus_Dudley_UMF",
+    "Buckus_Eins_UMF"
+   ],
+   "t": "haste haste pressa prisa meterregen 0.3 stacks {'speedgain': 0.02, 'damagegain': 0.01, 'maxstacks': 8}"
+  },
+  {
+   "en": "Healing",
+   "es": "Sanación",
+   "fighters": 6,
+   "id": "healing",
+   "params": {
+    "lifeRegen": 0.25
+   },
+   "pt": "Cura",
+   "sample": [
+    "Deadpool_UMF",
+    "Hashirama_UMF",
+    "Kid_Buu_UMF"
+   ],
+   "t": "healing healing cura sanacion liferegen 0.25"
+  },
+  {
+   "en": "Limitless",
+   "es": "Sin límites",
+   "fighters": 8,
+   "id": "limitless",
+   "params": {
+    "meterRegen": 0.4,
+    "rage": {
+     "maxMultiplier": 1.4,
+     "startRatio": 0.6
+    }
+   },
+   "pt": "Sem limites",
+   "sample": [
+    "Future_Trunks_UMF",
+    "Gohan_Ultimate_UMF",
+    "Goku_Base_UMF"
+   ],
+   "t": "limitless limitless sem limites sin limites meterregen 0.4 rage {'maxmultiplier': 1.4, 'startratio': 0.6}"
+  },
+  {
+   "en": "Rage",
+   "es": "Rabia",
+   "fighters": 9,
+   "id": "rage",
+   "params": {
+    "meterRegen": 0.2,
+    "rage": {
+     "maxMultiplier": 1.5,
+     "startRatio": 0.7
+    }
+   },
+   "pt": "Raiva",
+   "sample": [
+    "Buckus_Asura_UMF",
+    "Buckus_Axel_UMF",
+    "Buckus_Ortega_UMF"
+   ],
+   "t": "rage rage raiva rabia meterregen 0.2 rage {'maxmultiplier': 1.5, 'startratio': 0.7}"
+  },
+  {
+   "en": "Regeneration",
+   "es": "Regeneración",
+   "fighters": 8,
+   "id": "regen",
+   "params": {
+    "lifeRegen": 0.12,
+    "meterRegen": 0.2
+   },
+   "pt": "Regeneração",
+   "sample": [
+    "Buckus_Marrow_UMF",
+    "Cell_Perfect_Form_UMF",
+    "Choujin_Biohazard_UMF"
+   ],
+   "t": "regen regeneration regeneracao regeneracion liferegen 0.12 meterregen 0.2"
+  },
+  {
+   "en": "Showtime",
+   "es": "Hora del espectáculo",
+   "fighters": 3,
+   "id": "showtime",
+   "params": {
+    "enrageTime": {
+     "maxMultiplier": 1.4,
+     "rampSeconds": 40,
+     "startSeconds": 20
+    },
+    "meterRegen": 0.6
+   },
+   "pt": "Hora do show",
+   "sample": [
+    "Choujin_MrSatan_UMF",
+    "MvC_Harley_Quinn_UMF",
+    "The_Joker_UMF"
+   ],
+   "t": "showtime showtime hora do show hora del espectaculo enragetime {'maxmultiplier': 1.4, 'startseconds': 20, 'rampseconds': 40} meterregen 0.6"
+  },
+  {
+   "en": "Wall",
+   "es": "Muro",
+   "fighters": 9,
+   "id": "wall",
+   "params": {
+    "lifeRegen": 0.05,
+    "stacks": {
+     "defenceGain": 0.02,
+     "maxStacks": 10
+    }
+   },
+   "pt": "Muralha",
+   "sample": [
+    "Aquaman_UMF",
+    "Buckus_CapAmerica_UMF",
+    "Buckus_Haggar_UMF"
+   ],
+   "t": "wall wall muralha muro liferegen 0.05 stacks {'defencegain': 0.02, 'maxstacks': 10}"
+  }
+ ],
+ "tiers": {
+  "combo_heavy": 48.0,
+  "combo_light": 28.0,
+  "combo_medium": 32.0,
+  "escape": 34.0,
+  "normal_heavy": 70.0,
+  "normal_light": 24.0,
+  "normal_medium": 46.0,
+  "powerMax": 3000,
+  "special_ex": 128.0,
+  "special_free": 84.0,
+  "super": 330.0,
+  "throw": 85.0,
+  "ult": 760.0
+ },
+ "totals": {
+  "archetypes": 7,
+  "commands": 109,
+  "elements": 7,
+  "glossaryTerms": 86,
+  "kinds": 4,
+  "levels": 95,
+  "moves": 2122,
+  "nations": 27,
+  "passives": 10,
+  "styles": 40,
+  "teams": 19
+ },
+ "version": 1
+}
