@@ -2,7 +2,7 @@
 
 Personagens, stages e lutadores UMF empacotados em `.zip` para o [ultimate-mugen](https://github.com/juninmd/ultimate-mugen). Conteúdo apenas: ferramentas Python geram prévias, catálogo e a galeria estática. O [Atlas de packs](https://juninmd.github.io/mugen-assets/packs.html) reúne origem, prévias e créditos de cada pacote.
 
-**[Abrir a galeria](https://juninmd.github.io/mugen-assets/)**: busca, filtros por tipo e por pack, créditos, download de cada zip e, nos lutadores UMF, a ficha com atributos, formas e lista de golpes. Quer procurar um golpe entre todos os lutadores? Use o [**Índice de golpes**](https://juninmd.github.io/mugen-assets/moves.html): busca global por comando numpad ou original, filtro por tipo e link direto para a ficha do lutador. Para comparar atributos antes de baixar, use o [**Ranking do roster**](https://juninmd.github.io/mugen-assets/roster.html): ordene os 121 lutadores UMF, filtre por série/elemento e compare dois lado a lado. Antes de montar o roster, explore o [**Mapa de vínculos**](https://juninmd.github.io/mugen-assets/bonds.html): 159 vínculos entre os 95 lutadores UMF com história, rede em SVG e diálogos trilíngues (23 vínculos de 9 personagens não hospedados omitidos).
+**[Abrir a galeria](https://juninmd.github.io/mugen-assets/)**: busca, filtros por tipo e por pack, créditos, download de cada zip e, nos lutadores UMF, a ficha com atributos, formas e lista de golpes. Quer procurar um golpe entre todos os lutadores? Use o [**Índice de golpes**](https://juninmd.github.io/mugen-assets/moves.html): busca global por comando numpad ou original, filtro por tipo e link direto para a ficha do lutador. Para comparar atributos antes de baixar, use o [**Ranking do roster**](https://juninmd.github.io/mugen-assets/roster.html): ordene os 121 lutadores UMF, filtre por série/elemento e compare dois lado a lado. Antes de montar o roster, explore o [**Mapa de vínculos**](https://juninmd.github.io/mugen-assets/bonds.html): 159 vínculos entre os 95 lutadores UMF com história, rede em SVG e diálogos trilíngues (23 vínculos de 9 personagens não hospedados omitidos). Antes de baixar, abra também o [**Raio-X dos zips**](https://juninmd.github.io/mugen-assets/inventory.html): conteúdo, compressão e requisitos 3D/áudio de cada zip.
 
 [![Galeria filtrada pelos lutadores do Ultimate MUGEN](docs/screenshots/gallery.png)](https://juninmd.github.io/mugen-assets/)
 
@@ -55,8 +55,11 @@ Nesse clone leve, `catalog.py --check`, `check_previews.py` e o teste das fichas
 - `site/roster.html` — ranking do roster com busca, filtros, ordenação e comparação de dois lutadores lado a lado.
 - `tools/bond_map.py`, `bond-map.json` e `site/bonds.html` — gerador/verificador, dados e página do mapa de vínculos (rivalidades, alianças e diálogos entre os lutadores UMF com história).
 - `pack-atlas.json` — gerado de `catalog.json` + `tools/packs.json`: por pack, zips, MB por tipo, música, autores e prévias do mosaico.
+- `zip-inventory.json` — gerado de `catalog.json` + cada zip: arquivos, extensões, categorias, tamanho descompactado, compressão, maiores arquivos, trecho do README/DEF e flags 3D/voz/leve/pesado. Nunca editar `zip-inventory.json` à mão.
+- `tools/zip_inventory.py` — gera `zip-inventory.json` e o `--check` usado no CI a partir de `catalog.json` e dos zips.
 - `site/index.html` — galeria estática publicada no GitHub Pages por `.github/workflows/pages.yml`.
 - `site/packs.html` — atlas estático de packs com busca por pack/autor, mosaico de prévias, créditos e link de origem.
+- `site/inventory.html` — Raio-X dos zips: busca, filtros por 3D/voz/áudio/leve/pesado, ordenação e detalhes do conteúdo de cada zip.
 
 ## Requisitos
 
@@ -80,6 +83,8 @@ python tools/roster_ranking.py [--check]                         # regenera/conf
 python tools/bond_map.py [--check]                              # regenera/confere bond-map.json (mapa de vínculos dos lutadores UMF)
 python tools/pack_atlas.py                                       # regenera pack-atlas.json (atlas de packs)
 python tools/pack_atlas.py --check                               # CI: falha se pack-atlas.json estiver desatualizado
+python tools/zip_inventory.py                                    # regenera zip-inventory.json (raio-x dos zips)
+python tools/zip_inventory.py --check                            # CI: falha se zip-inventory.json estiver desatualizado
 python -m unittest discover -s tools -p "test_*.py"               # testes das ferramentas
 ```
 
