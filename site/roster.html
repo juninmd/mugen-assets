@@ -164,7 +164,8 @@ const compareFighters = (a, b) => {
     d = (Number(a[sort]) || 0) - (Number(b[sort]) || 0);
   }
   if (d !== 0) return dir === "asc" ? d : -d;
-  return String(a.f).localeCompare(String(b.f), "pt-BR", { sensitivity: "base" });
+  const tie = String(a.f).localeCompare(String(b.f), "pt-BR", { sensitivity: "base" });
+  return dir === "asc" ? tie : -tie;
 };
 const filteredSorted = () => {
   const words = plain(query).split(/\s+/).filter(Boolean);
