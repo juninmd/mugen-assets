@@ -1,6 +1,6 @@
 # AGENTS.md
 
-MUGEN characters and stages packed as `.zip` files for [ultimate-mugen](https://github.com/juninmd/ultimate-mugen). Content only, no application code.
+MUGEN characters and stages packed as `.zip` files for [ultimate-mugen](https://github.com/juninmd/ultimate-mugen). Content only, no application code. The [Raio-X dos zips](https://juninmd.github.io/mugen-assets/inventory.html) shows the contents, compression and 3D/audio requirements of every zip.
 
 ## Stack
 
@@ -20,6 +20,7 @@ python tools/cards.py [--check]                           # regenerate/check car
 python tools/move_index.py [--check]                      # regenerate/check move-index.json (global UMF move index)
 python tools/roster_ranking.py [--check]                  # regenerate/check roster-ranking.json (UMF roster ranking)
 python tools/pack_atlas.py [--check]                      # regenerate/check pack-atlas.json (pack atlas for the gallery)
+python tools/zip_inventory.py [--check]                   # regenerate/check zip-inventory.json (zip inventory for the gallery)
 python tools/install_plan.py [--check]                    # regenerate/check install/*.sh (verified download plans)
 python -m unittest discover -s tools -p "test_*.py"       # CI: tests for the checker and preview
 
@@ -54,6 +55,9 @@ python -m http.server 8000 -d _site
 - `tools/move_index.py` - generates and `--check`s `move-index.json` from `cards.json` and `catalog.json`
 - `tools/pack_atlas.py` - generates and `--check`s `pack-atlas.json` from `catalog.json` and `tools/packs.json`
 - `pack-atlas.json` - generated from `catalog.json` and `tools/packs.json`: per-pack zips, bytes by kind, music, authors and cover previews
+- `zip-inventory.json` - generated from `catalog.json` and each zip: files, extensions, categories, uncompressed bytes, ratio, largest files, README/.def excerpt and 3D/voice/light/heavy flags
+- `site/inventory.html` - static Raio-X dos zips page published by `pages.yml`, searchable/filterable/sortable
+- `tools/zip_inventory.py` - generates and `--check`s `zip-inventory.json` from `catalog.json` and the zips
 - `install/` - generated verified download plans: one `<NN>-<slug>.sh` per pack plus `all.sh`
 - `tools/install_plan.py` - generates and `--check`s `install/*.sh` from `catalog.json` and `tools/packs.json`
 - `site/` - static gallery and pack atlas (`site/packs.html`) deployed to GitHub Pages by `pages.yml` from `catalog.json`, `pack-atlas.json`, `previews/` and `install/`
@@ -70,6 +74,7 @@ python -m http.server 8000 -d _site
 - `move-index.json` is generated from `cards.json` and `catalog.json` by `tools/move_index.py` and checked in `previews.yml`: never edit it by hand.
 - `roster-ranking.json` is generated from `cards.json` and `catalog.json` by `tools/roster_ranking.py` and checked in `previews.yml`: never edit it by hand.
 - `pack-atlas.json` is generated from `catalog.json` and `tools/packs.json` by `tools/pack_atlas.py` and checked in `previews.yml`: never edit it by hand. It carries no SHA-256 or download URLs; `install/` and SHA-256 belong to `tools/install_plan.py`.
+- `zip-inventory.json` is generated from `catalog.json` and the zips by `tools/zip_inventory.py` and checked in `previews.yml`: never edit it by hand.
 - `install/*.sh` is generated from `catalog.json` and `tools/packs.json` by `tools/install_plan.py` and checked in `previews.yml`: never edit those scripts by hand.
 - Zip only: upload each character as one whole `.zip`. Do not also commit an extracted folder duplicating the zip's content; the zip keeps the repo organized and grouped. Existing folders are not deleted without an explicit request.
 - `check_previews.py` compares a `umf/<Nome>.zip` with `umf/<Nome>/` only when that folder exists; zip-only UMF packs are valid.

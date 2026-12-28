@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mugen-assets · raio-x dos zips</title>
+<meta name="description" content="Inventário dos zips do mugen-assets: arquivos, tamanho descompactado, compressão, conteúdo 3D, voz e áudio.">
+<style>
+:root{color-scheme:dark;--bg:#120b1c;--panel:#22173a;--ink:#f3eefc;--mut:#b9add6;--line:rgb(255 255 255/.14);--acc:#c6ff3d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header,main{max-width:1240px;margin:auto;padding:16px max(4vw,16px)}
+main{padding-bottom:96px}
+h1{font-size:clamp(26px,4vw,40px);margin:8px 0 4px}
+.mut{color:var(--mut)}
+input[type=search],select{min-height:44px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit}
+input[type=search]{width:100%}
+.controls{display:flex;flex-wrap:wrap;align-items:end;gap:10px;margin:12px 0}
+.controls label{display:grid;gap:4px;font-size:14px}
+#dir{min-height:44px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:none;color:inherit;font:inherit;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chips button{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+th{color:var(--mut);font-weight:600;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pv{width:48px;height:27px;object-fit:contain;background:#0c0714;border-radius:4px;display:block}
+.nm{display:grid;gap:2px;min-width:220px}
+.nm a{font-weight:600}
+.nm small{color:var(--mut);font-size:13px}
+.badges{display:flex;flex-wrap:wrap;gap:4px}
+.badge{display:inline-block;background:var(--acc);color:var(--bg);font-size:12px;font-weight:700;border-radius:6px;padding:1px 6px}
+.badge.dim{background:rgb(255 255 255/.12);color:var(--ink);font-weight:600}
+.ratio{display:flex;align-items:center;gap:8px;min-width:120px}
+.bar{flex:1;height:8px;border-radius:999px;background:rgb(255 255 255/.1);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc);border-radius:inherit}
+.ratio b{font-variant-numeric:tabular-nums;white-space:nowrap}
+details{margin-top:4px}
+summary{cursor:pointer;min-height:32px;color:var(--acc)}
+.det{display:grid;gap:6px;padding:8px 0;font-size:13px}
+.det .cats{display:flex;flex-wrap:wrap;gap:6px}
+.det .chip{border:1px solid var(--line);border-radius:999px;padding:1px 8px;color:var(--mut)}
+.det .ext{margin:0;color:var(--mut)}
+.det ol{margin:0;padding-left:18px}
+.det li{overflow-wrap:anywhere}
+.det pre{margin:0;padding:8px;border-radius:8px;background:#0c0714;color:var(--ink);white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+<h1>Raio-X dos zips</h1>
+<p class="mut"><a href="index.html">← Galeria</a> · o que vem dentro de cada zip: arquivos, compressão, 3D e áudio. Dados de <a href="zip-inventory.json">zip-inventory.json</a>.</p>
+<p class="mut" id="totals" aria-live="polite">Carregando…</p>
+<label class="mut" for="q">Buscar por nome, pack, caminho ou trecho</label>
+<input type="search" id="q" autocomplete="off" placeholder="Ex.: Venom, 3D, sprites, Choujin">
+<div class="chips" role="group" aria-label="Filtro" id="cats"></div>
+<div class="controls">
+<label class="mut" for="sort">Ordenar por
+<select id="sort">
+<option value="raw">Tamanho descompactado</option>
+<option value="ratio">Compressão</option>
+<option value="files">Arquivos</option>
+<option value="name">Nome</option>
+</select>
+</label>
+<button type="button" id="dir" aria-label="Direção decrescente">↓ Decrescente</button>
+</div>
+<p class="mut" id="count" aria-live="polite">Carregando…</p>
+</header>
+<main>
+<div class="tablewrap">
+<table>
+<thead><tr><th scope="col">Prévia</th><th scope="col">Nome</th><th scope="col" class="num">Compactado</th><th scope="col" class="num">Descompactado</th><th scope="col">Compressão</th><th scope="col" class="num">Arquivos</th><th scope="col">Flags</th></tr></thead>
+<tbody id="rows"><tr><td colspan="7" class="mut">Carregando…</td></tr></tbody>
+</table>
+</div>
+</main>
+<script>
+{
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const plain = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[_-]+/g, " ");
+const $ = (id) => document.getElementById(id);
+const mb = (b) => (Number(b || 0) / 1e6).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + " MB";
+const num = (n) => Number(n || 0).toLocaleString("pt-BR");
+const ratioText = (r) => Number(r || 0).toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + "×";
+const FILTERS = [["", "Todos"], ["3d", "3D (GLB)"], ["voice", "Com voz"], ["audio", "Com áudio"], ["light", "Leve (<1 MB)"], ["heavy", "Pesado (>10 MB)"]];
+const KINDS = { chars: "Personagem", stages: "Stage", umf: "UMF" };
+const CAT_LABEL = { sprites: "Sprites", audio: "Áudio", data: "Dados", defs: "DEF/SFF", model3d: "3D", other: "Outros" };
+const CATS = {
+  "": () => true,
+  "3d": (z) => !!z.flags?.["3d"],
+  "voice": (z) => !!z.flags?.voice,
+  "audio": (z) => (z.cats?.audio || 0) > 0,
+  "light": (z) => !!z.flags?.light,
+  "heavy": (z) => !!z.flags?.heavy,
+};
+const SORTS = {
+  raw: (z) => Number(z.rawBytes || 0),
+  ratio: (z) => Number(z.ratio || 0),
+  files: (z) => Number(z.files || 0),
+  name: (z) => plain(z.name),
+};
+let zips = [], totals = {}, query = "", cat = "", sort = "raw", dir = "desc";
+
+const chips = () => {
+  $("cats").innerHTML = FILTERS.map(([v, l]) =>
+    `<button type="button" data-c="${esc(v)}" aria-pressed="${String(v === cat)}">${esc(l)}</button>`).join("");
+};
+const syncChips = () => {
+  for (const b of $("cats").children) b.setAttribute("aria-pressed", String(b.dataset.c === cat));
+  $("sort").value = sort;
+  $("dir").textContent = dir === "desc" ? "↓ Decrescente" : "↑ Crescente";
+  $("dir").setAttribute("aria-label", dir === "desc" ? "Direção decrescente" : "Direção crescente");
+};
+const matches = (z) => {
+  if (!CATS[cat](z)) return false;
+  const words = plain(query).split(/\s+/).filter(Boolean);
+  if (!words.length) return true;
+  z._text ??= plain([
+    z.name, z.pack, KIND_LABEL(z.kind), z.zip, z.excerpt,
+    Object.keys(z.ext || {}).join(" "),
+    ...(z.largest || []).map((f) => f.path),
+  ].join(" "));
+  return words.every((w) => z._text.includes(w));
+};
+const KIND_LABEL = (k) => KINDS[k] || k;
+const badge = (text, dim) => `<span class="badge${dim ? " dim" : ""}">${esc(text)}</span>`;
+const details = (z) => {
+  const cats = Object.entries(CAT_LABEL).map(([k, l]) =>
+    `<span class="chip">${esc(l)} ${esc(num(z.cats?.[k] || 0))}</span>`).join("");
+  const ext = Object.entries(z.ext || {}).sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0])))
+    .map(([k, v]) => `${esc(k)}: ${esc(num(v))}`).join(" · ");
+  const top = (z.largest || []).map((f) =>
+    `<li><code>${esc(f.path)}</code> · ${esc(mb(f.bytes))}</li>`).join("");
+  return `<details><summary>Conteúdo (${esc(num(z.files))} arquivos)</summary><div class="det">` +
+    `<div class="cats">${cats}</div><p class="ext">${ext || "—"}</p>` +
+    (top ? `<ol>${top}</ol>` : "") +
+    `<pre>${esc(z.excerpt) || "—"}</pre></div></details>`;
+};
+const row = (z) => {
+  const flags = z.flags || {};
+  const badges = [
+    flags["3d"] ? badge("3D") : "",
+    flags.voice ? badge("Voz") : "",
+    flags.light ? badge("Leve") : "",
+    flags.heavy ? badge("Pesado") : "",
+  ].filter(Boolean).join("") || badge("—", true);
+  const href = `index.html?item=${encodeURIComponent(z.kind)}/${encodeURIComponent(z.name)}`;
+  const packHref = `index.html?pack=${encodeURIComponent(z.pack)}`;
+  const max = Number(totals.maxRatio || 1) || 1;
+  const pct = Math.max(0, Math.min(100, Math.round((Number(z.ratio || 0) / max) * 100)));
+  return `<tr>` +
+    `<td><img class="pv" src="${esc(z.preview)}" alt="" width="48" height="27" loading="lazy" decoding="async"></td>` +
+    `<td><div class="nm"><a href="${esc(href)}">${esc(z.name)}</a>` +
+    `<small>${esc(KIND_LABEL(z.kind))} · <a href="${esc(packHref)}">${esc(z.pack)}</a></small>` +
+    details(z) + `</div></td>` +
+    `<td class="num">${esc(mb(z.bytes))}</td>` +
+    `<td class="num">${esc(mb(z.rawBytes))}</td>` +
+    `<td><div class="ratio"><span class="bar" aria-hidden="true"><i style="width:${pct}%"></i></span>` +
+    `<b>${esc(ratioText(z.ratio))}</b></div></td>` +
+    `<td class="num">${esc(num(z.files))}</td>` +
+    `<td><div class="badges">${badges}</div></td></tr>`;
+};
+const render = () => {
+  const key = SORTS[sort] || SORTS.raw;
+  const shown = zips.filter(matches).slice().sort((a, b) => {
+    const av = key(a), bv = key(b);
+    let cmp = typeof av === "string" ? av.localeCompare(bv, "pt-BR") : av - bv;
+    if (!cmp && sort !== "name") cmp = plain(a.name).localeCompare(plain(b.name), "pt-BR");
+    else if (!cmp) cmp = String(a.kind).localeCompare(String(b.kind)) || String(a.name).localeCompare(String(b.name));
+    return dir === "desc" ? -cmp : cmp;
+  });
+  $("count").textContent = `${num(shown.length)} de ${num(zips.length)} zips · ` +
+    `${mb(shown.reduce((n, z) => n + Number(z.bytes || 0), 0))} compactados · ` +
+    `${mb(shown.reduce((n, z) => n + Number(z.rawBytes || 0), 0))} descompactados`;
+  $("rows").innerHTML = shown.map(row).join("") ||
+    '<tr><td colspan="7" class="mut">Nenhum zip encontrado.</td></tr>';
+};
+const saveUrl = () => {
+  const params = new URLSearchParams();
+  if (query.trim()) params.set("q", query.trim());
+  if (cat) params.set("cat", cat);
+  if (sort !== "raw") params.set("sort", sort);
+  if (dir !== "desc") params.set("dir", dir);
+  const qs = params.toString();
+  history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
+};
+const readUrl = () => {
+  const params = new URLSearchParams(location.search);
+  const rawQ = params.get("q") || "";
+  const rawCat = params.get("cat") || "";
+  const rawSort = params.get("sort") || "raw";
+  const rawDir = params.get("dir") || "desc";
+  query = rawQ;
+  cat = FILTERS.some(([v]) => v === rawCat) ? rawCat : "";
+  sort = Object.prototype.hasOwnProperty.call(SORTS, rawSort) ? rawSort : "raw";
+  dir = rawDir === "asc" ? "asc" : "desc";
+  $("q").value = rawQ;
+  syncChips();
+  render();
+};
+$("q").addEventListener("input", (e) => { query = e.target.value; saveUrl(); render(); });
+$("cats").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-c]");
+  if (!b) return;
+  cat = b.dataset.c;
+  syncChips();
+  saveUrl();
+  render();
+});
+$("sort").addEventListener("change", (e) => {
+  sort = Object.prototype.hasOwnProperty.call(SORTS, e.target.value) ? e.target.value : "raw";
+  saveUrl();
+  render();
+});
+$("dir").addEventListener("click", () => {
+  dir = dir === "desc" ? "asc" : "desc";
+  syncChips();
+  saveUrl();
+  render();
+});
+addEventListener("popstate", readUrl);
+const fail = (msg) => {
+  $("count").textContent = msg;
+  $("rows").innerHTML = `<tr><td colspan="7" class="mut">${esc(msg)}</td></tr>`;
+};
+chips();
+fetch("zip-inventory.json")
+  .then((r) => {
+    if (!r.ok) throw new Error(String(r.status));
+    return r.json();
+  })
+  .then((data) => {
+    totals = data.totals || {};
+    zips = Array.isArray(data.zips) ? data.zips : [];
+    $("totals").textContent = `${num(totals.zips)} zips · ${mb(totals.bytes)} compactados · ` +
+      `${mb(totals.rawBytes)} descompactados · ${num(totals.files)} arquivos · ` +
+      `${num(totals.threeD)} em 3D · ${num(totals.light)} leves · ${num(totals.heavy)} pesados · ` +
+      `máx. ${ratioText(totals.maxRatio)}`;
+    readUrl();
+  })
+  .catch(() => fail("Não foi possível carregar zip-inventory.json."));
+document.currentScript.textContent = "";
+}
+</script>
+</body>
+</html>
