@@ -34,7 +34,7 @@ ultimate = { do = "rush", name = "Great Responsibility", pose = [200, 210, 220, 
 [balance]
 archetype = "rushdown"
 life = 1000
-attack = 104
+attack = 114
 defense = 99
 meterRegen = 0.45
 newSpecial = "Spider-Man Gale Rush"

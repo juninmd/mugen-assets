@@ -34,7 +34,7 @@ ultimate = { do = "nova", name = "Destructor Form", pose = 3000, size = 70 }
 [balance]
 archetype = "rushdown"
 life = 930
-attack = 104
+attack = 108
 defense = 99
 meterRegen = 0.45
 newSpecial = "Asura Ember Rush"

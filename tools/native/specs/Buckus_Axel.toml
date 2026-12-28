@@ -34,7 +34,7 @@ ultimate = { do = "pillar", name = "Rage of the Streets", pose = 3000, n = 5 }
 [balance]
 archetype = "rushdown"
 life = 1000
-attack = 104
+attack = 98
 defense = 99
 meterRegen = 0.45
 newSpecial = "Axel Stone Ember Rush"

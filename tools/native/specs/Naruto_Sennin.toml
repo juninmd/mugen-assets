@@ -35,7 +35,7 @@ ultimate = { do = "nova", name = "Planetary Rasengan", pose = 3500, size = 84, c
 [balance]
 archetype = "allrounder"
 life = 1000
-attack = 100
+attack = 118
 defense = 100
 meterRegen = 0.40
 newSpecial = "Naruto Sage Mode Gale Step"

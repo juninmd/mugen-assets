@@ -35,7 +35,7 @@ ultimate = { do = "shot", name = "Shut Up and Bullets", pose = 3000, n = 12, sha
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 100
+attack = 108
 defense = 100
 meterRegen = 0.32
 newSpecial = "Deadpool Ember Lance"

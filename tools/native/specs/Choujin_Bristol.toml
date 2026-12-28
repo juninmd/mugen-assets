@@ -33,7 +33,7 @@ ultimate = { do = "nova", name = "Midnight in Bristol", pose = 3000, size = 76, 
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 100
+attack = 96
 defense = 100
 meterRegen = 0.32
 newSpecial = "Bristol Umbra Lance"

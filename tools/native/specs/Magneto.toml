@@ -34,7 +34,7 @@ ultimate = { do = "rain", name = "Asteroid M", pose = 3500, n = 8, size = 30, el
 [balance]
 archetype = "zoner"
 life = 970
-attack = 100
+attack = 134
 defense = 100
 meterRegen = 0.32
 newSpecial = "Magneto Volt Lance"

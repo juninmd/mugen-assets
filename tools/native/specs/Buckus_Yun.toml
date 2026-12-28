@@ -33,7 +33,7 @@ ultimate = { do = "bolt", name = "Heavenly Dragon Descent", pose = 3050, n = 6 }
 [balance]
 archetype = "rushdown"
 life = 940
-attack = 104
+attack = 98
 defense = 99
 meterRegen = 0.45
 newSpecial = "Yun Lee Volt Rush"

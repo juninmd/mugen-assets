@@ -34,7 +34,7 @@ ultimate = { do = "rain", name = "End of Planet Namek", pose = 1500, n = 1, size
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 100
+attack = 142
 defense = 100
 meterRegen = 0.32
 newSpecial = "Frieza Umbra Lance"

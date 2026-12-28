@@ -89,6 +89,10 @@ A história do lutador fica em dois lugares, sempre em inglês, português e esp
 | `tools/native/stories/<Nome>.toml` | por que ele entrou no torneio, as transformações (cada uma com um golpe só dela), o golpe extra e as falas de abertura, provocação, vitória, transformação e vida baixa |
 | `tools/native/bonds/<universo>.toml` | quem conhece quem: rival, inimigo, família, amigo, mestre, companheiro de time ou amor, com o diálogo dos dois lados |
 
+### Níveis de força
+
+`tools/levels.toml` diz a força de cada lutador convertido, universo por universo: 100 é um campeão humano, os ninjas de Naruto ficam entre 104 e 122, os guerreiros de Dragon Ball começam em 129 e o Instinto Superior chega a 182. `python tools/balance.py --write` leva a tabela para dentro dos pacotes: força dos golpes, dano dos supers, vida e os números que o jogo mostra na escolha e na tela de versus. `gain` é outra coisa: corrige a escala do autor original, que pode ter escrito um soco fraco de 15 ou de 60.
+
 ### Transformações entre lutadores
 
 `tools/native/ladders/<nome>.toml` põe os lutadores de um mesmo personagem em ordem, e cada um se transforma em todos os que vêm depois. Goku começa na forma base e chega ao Instinto Superior passando por Super Saiyajin 1, 2, 3 e 4, God e Blue. A forma ligada é o lutador de verdade: golpes, desenhos, scripts, sons e retrato são os dele, e na roda (`T`) cada opção mostra esse lutador.
@@ -97,7 +101,7 @@ A história do lutador fica em dois lugares, sempre em inglês, português e esp
 |---|---|
 | `fighter` | nome da ficha do lutador |
 | `cost` | ki para subir só esse degrau; a roda soma os degraus pulados |
-| `attack`, `defense` | multiplicam a força do próprio lutador e não acumulam com a forma anterior |
+| `attack`, `defense` | multiplicam a força do lutador em que ele se transforma e não acumulam com a forma anterior; `attack` fica em 1.0, porque a força de cada um já está em `tools/levels.toml` |
 | `element`, `emblem`, `color`, `accent` | aura e cor da transformação |
 | `line` | fala em inglês, português e espanhol |
 

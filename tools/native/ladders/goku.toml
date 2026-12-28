@@ -1,6 +1,7 @@
 # The transformations of Goku in order. Each fighter turns into every one that comes after it.
 # cost is the meter to climb that step alone: the wheel adds up the steps it skips, and a full bar holds 3000.
-# attack and defense replace those of the form before (they do not add up), on top of the strength of the fighter itself.
+# attack and defense replace those of the form before (they do not add up), on top of the strength of the fighter it becomes:
+# tools/levels.toml already says how much stronger each one is, so attack stays at 1.0.
 
 [[step]]
 fighter = "Goku_Base"
@@ -9,7 +10,7 @@ fighter = "Goku_Base"
 fighter = "Goku_SS"
 name = "Super Saiyan"
 cost = 300
-attack = 1.15
+attack = 1.0
 defense = 1.05
 element = "light"
 emblem = "ki_blaze"
@@ -21,7 +22,7 @@ line = ["You made me remember Namek. Bad idea.", "VocÃª me fez lembrar de Nameku
 fighter = "Goku_SS2"
 name = "Super Saiyan 2"
 cost = 300
-attack = 1.3
+attack = 1.0
 defense = 1.1
 element = "lightning"
 emblem = "ki_blaze"
@@ -33,7 +34,7 @@ line = ["Hear the crackle? I practiced it where nobody gets tired.", "Ouviu o es
 fighter = "Goku_SS3"
 name = "Super Saiyan 3"
 cost = 400
-attack = 1.5
+attack = 1.0
 defense = 1.15
 element = "light"
 emblem = "dragon"
@@ -45,7 +46,7 @@ line = ["Hold on to something. The ocean usually complains.", "Segure-se em algu
 fighter = "Goku_SSJ4"
 name = "Super Saiyan 4"
 cost = 500
-attack = 1.05
+attack = 1.0
 defense = 1.15
 element = "fire"
 emblem = "ape"
@@ -57,7 +58,7 @@ line = ["I looked at the moon, and it finally knew my name.", "Olhei para a lua,
 fighter = "Goku_God"
 name = "Super Saiyan God"
 cost = 500
-attack = 1.9
+attack = 1.0
 defense = 1.25
 element = "fire"
 emblem = "eclipse"
@@ -69,7 +70,7 @@ line = ["Five good hearts lent me theirs. I'll return them in one piece.", "Cinc
 fighter = "Goku_Blue"
 name = "Super Saiyan Blue"
 cost = 500
-attack = 2.4
+attack = 1.0
 defense = 1.3
 element = "water"
 emblem = "dragon"
@@ -81,7 +82,7 @@ line = ["Anger outside, still water inside. Whis was right.", "Raiva por fora, Ã
 fighter = "Goku_UI"
 name = "Ultra Instinct"
 cost = 500
-attack = 2.6
+attack = 1.0
 defense = 1.35
 element = "light"
 emblem = "moon"

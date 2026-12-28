@@ -1,0 +1,117 @@
+# How strong each converted fighter is, universe by universe. tools/balance.py applies it to every pack.
+#
+# level: strength of the blows, 100 being a trained human champion. It becomes `stats.attack`, the number the menus show,
+#        and life, supers and transformations are weighed against it.
+# gain:  what the hits written by the author have to be multiplied by to reach the same scale: some authors wrote a light
+#        punch of 15, others of 60. It is not strength, and no menu shows it.
+# script: strength his own scripts add on every blow, when they set it themselves; the added moves are divided by it.
+# super: what the strongest super counts for in the menus, for a fighter whose own one lives in a script (a charge or an
+#        instant kill has no single number). Without it the menus add up the hits of the supers in `moves`.
+# budget: class whose life and supers it gets, when it is not the one that names its moves (tools/balance_rules.py).
+#
+# The original fighters of the game are not here: they keep the budget of their class (tools/balance_rules.py).
+
+# Dragon Ball
+Goku_UI = { level = 182, gain = 2.53 }
+Goku_SSJ4 = { level = 170, gain = 0.59, script = 4.0, super = 1060 }
+Goku_SSJ4_Vision = { level = 170, gain = 1.0, super = 1060 }
+Goku_Blue = { level = 172, gain = 2.11 }
+Goku_God = { level = 164, gain = 2.53 }
+Gohan_Ultimate = { level = 160, gain = 2.53 }
+Goku_SS3 = { level = 158, gain = 2.53 }
+Kid_Buu = { level = 156, gain = 2.0 }
+Goku_SS2 = { level = 154, gain = 2.0 }
+Vegeta_Majin = { level = 151, gain = 2.0 }
+Gohan_Teen_SS2 = { level = 150, gain = 2.53 }
+Cell_Perfect_Form = { level = 148, gain = 2.0 }
+Goku_SS = { level = 143, gain = 2.11 }
+Trunks_Future_SS = { level = 144, gain = 2.0 }
+Vegeta_HD = { level = 144, gain = 1.1, super = 990 }
+Vegeta_HD3 = { level = 144, gain = 1.1, super = 990 }
+Freezer_4_Form = { level = 142, gain = 2.0 }
+Goku_Base = { level = 138, gain = 2.53 }
+Choujin_Android16 = { level = 138, gain = 0.8 }
+Piccolo = { level = 135, gain = 2.0 }
+Future_Trunks = { level = 134, gain = 2.0 }
+Choujin_DrGero = { level = 131, gain = 0.8 }
+Krilin = { level = 130, gain = 2.11 }
+Choujin_Daimaoh = { level = 129, gain = 0.64 }
+Choujin_MrSatan = { level = 82, gain = 0.8 }
+
+# Naruto
+Madara_Revived = { level = 122, gain = 2.0, budget = "zoner" }
+Hashirama = { level = 120, gain = 2.0 }
+Naruto_Sennin = { level = 118, gain = 2.53 }
+Obito = { level = 117, gain = 2.0 }
+Pain = { level = 116, gain = 2.0 }
+Minato = { level = 116, gain = 2.53 }
+Itachi = { level = 115, gain = 2.0 }
+Sasuke_Akatsuki = { level = 115, gain = 2.0 }
+Tobirama = { level = 113, gain = 2.0 }
+Jiraiya = { level = 112, gain = 2.0 }
+Tsunade = { level = 112, gain = 1.93 }
+Hiruzen = { level = 111, gain = 2.0 }
+Orochimaru = { level = 111, gain = 2.0 }
+Deidara = { level = 107, gain = 2.0 }
+Naruto_Start = { level = 104, gain = 2.53 }
+
+# Marvel
+Silver_surfer = { level = 156, gain = 0.89 }
+Thanos = { level = 148, gain = 0.78 }
+DoctorStrange = { level = 146, gain = 1.66 }
+IncredibleHulk = { level = 144, gain = 0.77 }
+Ghost_Rider = { level = 138, gain = 0.8 }
+Doctor_Doom = { level = 135, gain = 0.95 }
+Magneto = { level = 134, gain = 1.28 }
+Storm = { level = 126, gain = 1.2 }
+Ironman = { level = 124, gain = 1.13 }
+Carnage = { level = 120, gain = 1.08 }
+Venom = { level = 118, gain = 1.66 }
+Spiderman = { level = 114, gain = 1.29 }
+Cyclops = { level = 112, gain = 1.75 }
+Buckus_Cyclops = { level = 112, gain = 1.0 }
+Wolverine = { level = 109, gain = 1.75 }
+Deadpool = { level = 108, gain = 0.8 }
+Buckus_Gambit = { level = 108, gain = 1.0 }
+BlackPanther = { level = 106, gain = 0.84 }
+CaptainAmerica = { level = 104, gain = 1.37 }
+Buckus_CapAmerica = { level = 104, gain = 1.85 }
+Buckus_Marrow = { level = 100, gain = 1.0 }
+Hawkeye = { level = 92, gain = 1.0 }
+BlackWidow = { level = 90, gain = 1.2 }
+
+# DC
+Darkseid = { level = 152, gain = 0.8 }
+doomsday = { level = 146, gain = 1.27 }
+blackadam = { level = 152, gain = 1.6 }
+Supergirl = { level = 150, gain = 1.21 }
+Shazam_G = { level = 150, gain = 1.0 }
+JohnStewartwil = { level = 142, gain = 1.0 }
+TheFlashnew52 = { level = 140, gain = 1.6 }
+Aquaman = { level = 130, gain = 1.1 }
+MvC2_Cyborg = { level = 122, gain = 1.19 }
+bane = { level = 108, gain = 1.0 }
+Batman_Rebirth = { level = 106, gain = 0.97 }
+MvC_DeathstrokeEO = { level = 104, gain = 1.9 }
+Nightwing_MvC = { level = 99, gain = 1.38 }
+GreenArrow_G = { level = 94, gain = 1.28 }
+The_Joker = { level = 88, gain = 1.6 }
+MvC_Harley_Quinn = { level = 88, gain = 1.33 }
+
+# Street Fighter, The King of Fighters, Final Fight and other arcade worlds
+MvC2_Iori = { level = 108, gain = 1.46 }
+Buckus_Asura = { level = 108, gain = 0.8 }
+Buckus_Tiger = { level = 106, gain = 1.0 }
+MvC2_Sonson = { level = 104, gain = 1.52 }
+Buckus_Ortega = { level = 103, gain = 0.81 }
+Buckus_Haggar = { level = 102, gain = 0.86 }
+Buckus_Scorp = { level = 100, gain = 1.0 }
+Buckus_Yun = { level = 98, gain = 1.0 }
+Buckus_Yang = { level = 98, gain = 1.0 }
+Buckus_Axel = { level = 98, gain = 1.14 }
+Choujin_Biohazard = { level = 98, gain = 1.0 }
+Buckus_Eins = { level = 97, gain = 1.0 }
+Buckus_Dudley = { level = 97, gain = 1.0 }
+Buckus_Ghostkick = { level = 97, gain = 1.14 }
+Choujin_Bristol = { level = 96, gain = 0.83 }
+Buckus_Sean = { level = 92, gain = 1.0 }

@@ -34,7 +34,7 @@ ultimate = { do = "rush", name = "Endgame Assault", pose = [200, 210, 625, 1100,
 [balance]
 archetype = "allrounder"
 life = 1000
-attack = 100
+attack = 104
 defense = 100
 meterRegen = 0.40
 newSpecial = "Captain America Radiance Step"

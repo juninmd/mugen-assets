@@ -33,7 +33,7 @@ ultimate = { do = "beam", name = "Blackest Night Breaker", pose = 3400, size = 2
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 100
+attack = 142
 defense = 100
 meterRegen = 0.32
 newSpecial = "Green Lantern John Stewart Radiance Lance"

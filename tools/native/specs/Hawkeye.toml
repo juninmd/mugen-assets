@@ -33,7 +33,7 @@ ultimate = { do = "rush", name = "Ronin's Path", pose = [200, 210, 220, 240, 120
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 100
+attack = 92
 defense = 100
 meterRegen = 0.32
 newSpecial = "Hawkeye Volt Lance"

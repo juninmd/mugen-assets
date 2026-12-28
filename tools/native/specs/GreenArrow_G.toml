@@ -34,7 +34,7 @@ ultimate = { do = "pillar", name = "Star City Justice", pose = 3001, n = 5, size
 [balance]
 archetype = "zoner"
 life = 970
-attack = 100
+attack = 94
 defense = 100
 meterRegen = 0.32
 newSpecial = "Green Arrow Ember Lance"

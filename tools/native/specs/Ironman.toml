@@ -34,7 +34,7 @@ ultimate = { do = "rain", name = "House Party Protocol", pose = 3100, n = 12, sh
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 100
+attack = 124
 defense = 100
 meterRegen = 0.32
 newSpecial = "Iron Man Volt Lance"

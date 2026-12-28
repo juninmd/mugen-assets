@@ -35,7 +35,7 @@ ultimate = { do = "rain", name = "Big Top Finale", pose = 3000, n = 12, shape = 
 [balance]
 archetype = "rushdown"
 life = 1000
-attack = 104
+attack = 88
 defense = 99
 meterRegen = 0.45
 newSpecial = "Harley Quinn Ember Rush"

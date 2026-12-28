@@ -34,7 +34,7 @@ ultimate = { do = "rain", name = "Boom Tube Barrage", pose = 3100, n = 10, size 
 [balance]
 archetype = "zoner"
 life = 970
-attack = 98
+attack = 122
 defense = 102
 meterRegen = 0.32
 newSpecial = "Cyborg Volt Lance"

@@ -34,7 +34,7 @@ ultimate = { do = "rush", name = "Meteor Smash", pose = [200, 210, 300, 310, 150
 [balance]
 archetype = "rushdown"
 life = 1000
-attack = 104
+attack = 154
 defense = 99
 meterRegen = 0.45
 newSpecial = "Goku Super Saiyan 2 Volt Rush"
