@@ -27,7 +27,8 @@ python tools/originals/rework.py Akio Shion --from /tmp/before/umf --layout <ult
 | `forms/<Name>.json` | forms written from scratch, by the id of the old form they replace |
 | `kits/<Name>.json` | a move list rebuilt by hand: `moves` by id (`null` deletes a field), `drop`, `anims`, `unused`, form moves and `helpers` |
 | `moves/<Name>.json` | hand-written moves, animations, forms and colors added once the new poses exist, in short form. A frame is `pose*ticks`, `!` marks the one that hits (`!footF` names the limb) and `@8` lifts it 8 units |
-| `packed/<Name>.txt` | fingerprint of the recipe, scales, tunes, forms, kit and moves that built the committed zip; a test fails when one changed and the zip did not |
+| `extra/<Name>/*.png` | finished drawings added on top of the old pack (`tauntPose`, `dizzy0`); a name the old pack already has stops the build |
+| `packed/<Name>.txt` | fingerprint of the recipe, scales, tunes, forms, kit, moves and extra drawings that built the committed zip; a test fails when one changed and the zip did not |
 | `draft.py` | writes a first recipe for a new fighter |
 
 `full = [...]` keeps a drawing with its painted aura, used only in the charge and burst frames. It never counts for the body boxes.

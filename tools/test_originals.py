@@ -52,6 +52,13 @@ class OriginalsTest(unittest.TestCase):
                 doc = json.loads(z.read(next(n for n in z.namelist() if n.count("/") == 1 and n.endswith(".json"))))
                 self.assertEqual(set(poses(doc)) - files, set())
 
+    def test_the_taunt_drawing_stays_out_of_the_stance_and_the_blows(self):
+        for name in sorted(p.name for p in (ROOT / "tools" / "originals" / "extra").iterdir()):
+            with self.subTest(name), pack(name) as z:
+                doc = json.loads(z.read(next(n for n in z.namelist() if n.count("/") == 1 and n.endswith(".json"))))
+                self.assertEqual([a for a, v in doc["anims"].items() if "tauntPose" in poses({"anims": {a: v}})], ["taunt"])
+                self.assertNotEqual(z.read(f"{name}_UMF/sprites/01_idle.png"), z.read(f"{name}_UMF/sprites/tauntPose.png"))
+
     def test_a_kit_changes_a_move_and_keeps_the_rest_of_it(self):
         mine = [{"id": "jab", "input": "x", "teleport": 2}]
         extend.moves(mine, [{"id": "jab", "teleport": None, "cancels": ["strong"]}, {"id": "lunge", "input": "F+y"}])

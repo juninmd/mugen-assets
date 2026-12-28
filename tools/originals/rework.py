@@ -65,6 +65,41 @@ def swap_kit(doc, name):
         doc["helpers"][helper].update(change)
 
 
+def add_extras(name, doc, sheet):
+    """Load extra/<name>/*.png after tidy() so clean art stays intact. An extra never replaces a drawing of the old pack."""
+    extra = HERE / "extra" / name
+    if not extra.exists():
+        return
+    import numpy as np
+    from sprites import read
+    for path in sorted(extra.glob("*.png")):
+        arr = read(path)
+        stem = path.stem
+        if stem in sheet.art:
+            raise SystemExit(f"{name}: extra/{path.name} would replace a drawing other moves use, give it another name")
+        sheet.art[stem] = arr
+        base_at = dict(sheet.at["01_idle"])
+        ys = np.where((arr[..., 3] > 0).sum(1) >= 3)[0]
+        if ys.size:
+            base_at["axisY"] = float(ys.max() + 1)
+        sheet.at[stem] = base_at
+    if "tauntPose" in sheet.art and "taunt" not in doc["anims"]:
+        doc["anims"]["taunt"] = {"frames": ["tauntPose*24", "idle0*4"]}
+
+
+def wire_dizzy(doc, sheet):
+    """When a fighter has a custom dizzy0 sprite, sway dizzyL/dizzyR from it instead of hitLightRecoil."""
+    if "dizzy0" not in sheet.art:
+        return
+    import motion
+    from kit import loose
+    src = sheet.art["dizzy0"]
+    floor, unit = sheet.floor("dizzy0"), sheet.unit("dizzy0")
+    sheet.add("dizzyL", motion.bend(src, floor, lean=-0.04, breathe=1.5, unit=unit), "dizzy0")
+    sheet.add("dizzyR", motion.bend(src, floor, lean=0.04, breathe=1.5, unit=unit), "dizzy0")
+    doc["anims"]["dizzy"] = {"frames": [loose(f) for f in ("dizzyL*10", "dizzy0*8", "dizzyR*10", "dizzy0*8")]}
+
+
 def prepare(name, source):
     """Everything up to the final frame list; the drawings are ready and only numbers are missing."""
     scales = json.loads((HERE / "scales" / f"{name}.json").read_text())
@@ -86,6 +121,7 @@ def prepare(name, source):
     sheet.prune()
     unify.clean(sheet, recipe)
     sheet.tidy()
+    add_extras(name, doc, sheet)
     unify.apply(sheet, recipe)
     sheet.tint()
     derive.poses(sheet, recipe)
@@ -94,6 +130,7 @@ def prepare(name, source):
     kit = Kit(doc, sheet, recipe)
     kit.rename()
     sheet.breed()
+    wire_dizzy(doc, sheet)
     kit.grow()
     kit.renumber()
     kit.low_kicks()
