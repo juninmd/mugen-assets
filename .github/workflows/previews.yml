@@ -39,6 +39,8 @@ jobs:
         run: python tools/pack_atlas.py --check
       - name: Zip inventory matches catalog.json and the zips
         run: python tools/zip_inventory.py --check
+      - name: Author credits match catalog, packs and withheld list
+        run: python tools/credits.py --check
       - name: Install preview dependencies
         run: pip install -r tools/requirements.txt
       - name: Unit tests for the checker

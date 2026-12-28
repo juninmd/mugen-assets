@@ -22,6 +22,7 @@ python tools/roster_ranking.py [--check]                  # regenerate/check ros
 python tools/bond_map.py [--check]                        # regenerate/check bond-map.json (UMF bond map)
 python tools/pack_atlas.py [--check]                      # regenerate/check pack-atlas.json (pack atlas for the gallery)
 python tools/zip_inventory.py [--check]                   # regenerate/check zip-inventory.json (zip inventory for the gallery)
+python tools/credits.py [--check]                         # regenerate/check credits.json (authors, packs and withheld characters)
 python tools/install_plan.py [--check]                    # regenerate/check install/*.sh (verified download plans)
 python -m unittest discover -s tools -p "test_*.py"       # CI: tests for the checker and preview
 
@@ -60,6 +61,9 @@ python -m http.server 8000 -d _site
 - `zip-inventory.json` - generated from `catalog.json` and each zip: files, extensions, categories, uncompressed bytes, ratio, largest files, README/.def excerpt and 3D/voice/light/heavy flags
 - `site/inventory.html` - static Raio-X dos zips page published by `pages.yml`, searchable/filterable/sortable
 - `tools/zip_inventory.py` - generates and `--check`s `zip-inventory.json` from `catalog.json` and the zips
+- `credits.json` - generated from `catalog.json`, `tools/packs.json`, `PERSONAGENS-NAO-HOSPEDADOS.md` and `tools/native/withheld.py`: authors, packs, totals and the withheld characters
+- `site/credits.html` - credits and authors page published by `pages.yml`, searchable/sortable with copyable credit blocks and the withheld list
+- `tools/credits.py` - generates and `--check`s `credits.json` from `catalog.json`, `tools/packs.json`, `PERSONAGENS-NAO-HOSPEDADOS.md` and `tools/native/withheld.py`
 - `install/` - generated verified download plans: one `<NN>-<slug>.sh` per pack plus `all.sh`
 - `tools/install_plan.py` - generates and `--check`s `install/*.sh` from `catalog.json` and `tools/packs.json`
 - `site/` - static gallery and pack atlas (`site/packs.html`) deployed to GitHub Pages by `pages.yml` from `catalog.json`, `pack-atlas.json`, `previews/` and `install/`
@@ -78,6 +82,7 @@ python -m http.server 8000 -d _site
 - `bond-map.json` is generated from `tools/native/bonds/*.toml`, `catalog.json` and `cards.json` by `tools/bond_map.py` and checked in `previews.yml`: never edit it by hand. It never publishes withheld links/dialogue.
 - `pack-atlas.json` is generated from `catalog.json` and `tools/packs.json` by `tools/pack_atlas.py` and checked in `previews.yml`: never edit it by hand. It carries no SHA-256 or download URLs; `install/` and SHA-256 belong to `tools/install_plan.py`.
 - `zip-inventory.json` is generated from `catalog.json` and the zips by `tools/zip_inventory.py` and checked in `previews.yml`: never edit it by hand.
+- `credits.json` is generated from `catalog.json`, `tools/packs.json`, `PERSONAGENS-NAO-HOSPEDADOS.md` and `tools/native/withheld.py` by `tools/credits.py` and checked in `previews.yml`: never edit it by hand; never publish a zip link for a withheld character.
 - `install/*.sh` is generated from `catalog.json` and `tools/packs.json` by `tools/install_plan.py` and checked in `previews.yml`: never edit those scripts by hand.
 - Zip only: upload each character as one whole `.zip`. Do not also commit an extracted folder duplicating the zip's content; the zip keeps the repo organized and grouped. Existing folders are not deleted without an explicit request.
 - `check_previews.py` compares a `umf/<Nome>.zip` with `umf/<Nome>/` only when that folder exists; zip-only UMF packs are valid.
@@ -86,6 +91,7 @@ python -m http.server 8000 -d _site
 
 - Só o zip: suba cada personagem como um único `.zip` completo. Não commite também a pasta extraída duplicando o conteúdo do zip; o zip deixa o repositório mais organizado e agrupado. Pastas já existentes não são apagadas sem pedido explícito.
 - O `check_previews.py` só compara `umf/<Nome>.zip` com `umf/<Nome>/` quando a pasta existe; pacotes UMF só com zip são válidos.
+- O `credits.json` é gerado de `catalog.json` + `tools/packs.json` + `PERSONAGENS-NAO-HOSPEDADOS.md` + `tools/native/withheld.py` por `tools/credits.py` e checado em `previews.yml`: nunca editá-lo à mão; nunca publicar link de zip de personagem não hospedado.
 
 ## Gotchas
 

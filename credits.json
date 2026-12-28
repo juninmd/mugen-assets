@@ -1,0 +1,2854 @@
+{
+ "authors": [
+  {
+   "bytes": 333985199,
+   "items": [
+    {
+     "bytes": 12188138,
+     "id": "umf/Cell_Perfect_Form_UMF",
+     "kind": "umf",
+     "name": "Cell_Perfect_Form_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Cell_Perfect_Form_UMF.png",
+     "title": "Perfect Cell",
+     "zip": "umf/Cell_Perfect_Form_UMF.zip"
+    },
+    {
+     "bytes": 8152289,
+     "id": "umf/Deidara_UMF",
+     "kind": "umf",
+     "name": "Deidara_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Deidara_UMF.png",
+     "title": "Deidara",
+     "zip": "umf/Deidara_UMF.zip"
+    },
+    {
+     "bytes": 14147796,
+     "id": "umf/Freezer_4_Form_UMF",
+     "kind": "umf",
+     "name": "Freezer_4_Form_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Freezer_4_Form_UMF.png",
+     "title": "Frieza",
+     "zip": "umf/Freezer_4_Form_UMF.zip"
+    },
+    {
+     "bytes": 10120322,
+     "id": "umf/Gohan_Teen_SS2_UMF",
+     "kind": "umf",
+     "name": "Gohan_Teen_SS2_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Gohan_Teen_SS2_UMF.png",
+     "title": "Teen Gohan SSJ2",
+     "zip": "umf/Gohan_Teen_SS2_UMF.zip"
+    },
+    {
+     "bytes": 11886932,
+     "id": "umf/Gohan_Ultimate_UMF",
+     "kind": "umf",
+     "name": "Gohan_Ultimate_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Gohan_Ultimate_UMF.png",
+     "title": "Ultimate Gohan",
+     "zip": "umf/Gohan_Ultimate_UMF.zip"
+    },
+    {
+     "bytes": 9856263,
+     "id": "umf/Goku_Base_UMF",
+     "kind": "umf",
+     "name": "Goku_Base_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Goku_Base_UMF.png",
+     "title": "Goku",
+     "zip": "umf/Goku_Base_UMF.zip"
+    },
+    {
+     "bytes": 9771976,
+     "id": "umf/Goku_Blue_UMF",
+     "kind": "umf",
+     "name": "Goku_Blue_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Goku_Blue_UMF.png",
+     "title": "Goku Super Saiyan Blue",
+     "zip": "umf/Goku_Blue_UMF.zip"
+    },
+    {
+     "bytes": 9174537,
+     "id": "umf/Goku_God_UMF",
+     "kind": "umf",
+     "name": "Goku_God_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Goku_God_UMF.png",
+     "title": "Goku Super Saiyan God",
+     "zip": "umf/Goku_God_UMF.zip"
+    },
+    {
+     "bytes": 10133641,
+     "id": "umf/Goku_SS2_UMF",
+     "kind": "umf",
+     "name": "Goku_SS2_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Goku_SS2_UMF.png",
+     "title": "Goku Super Saiyan 2",
+     "zip": "umf/Goku_SS2_UMF.zip"
+    },
+    {
+     "bytes": 10519250,
+     "id": "umf/Goku_SS3_UMF",
+     "kind": "umf",
+     "name": "Goku_SS3_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Goku_SS3_UMF.png",
+     "title": "Goku Super Saiyan 3",
+     "zip": "umf/Goku_SS3_UMF.zip"
+    },
+    {
+     "bytes": 10498439,
+     "id": "umf/Goku_SS_UMF",
+     "kind": "umf",
+     "name": "Goku_SS_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Goku_SS_UMF.png",
+     "title": "Goku Super Saiyan",
+     "zip": "umf/Goku_SS_UMF.zip"
+    },
+    {
+     "bytes": 12424741,
+     "id": "umf/Goku_SSJ4_UMF",
+     "kind": "umf",
+     "name": "Goku_SSJ4_UMF",
+     "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
+     "preview": "previews/umf/Goku_SSJ4_UMF.png",
+     "title": "Goku SSJ4",
+     "zip": "umf/Goku_SSJ4_UMF.zip"
+    },
+    {
+     "bytes": 9166310,
+     "id": "umf/Goku_UI_UMF",
+     "kind": "umf",
+     "name": "Goku_UI_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Goku_UI_UMF.png",
+     "title": "Goku Ultra Instinct",
+     "zip": "umf/Goku_UI_UMF.zip"
+    },
+    {
+     "bytes": 6555081,
+     "id": "umf/Hashirama_UMF",
+     "kind": "umf",
+     "name": "Hashirama_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Hashirama_UMF.png",
+     "title": "Hashirama Senju",
+     "zip": "umf/Hashirama_UMF.zip"
+    },
+    {
+     "bytes": 8067496,
+     "id": "umf/Hiruzen_UMF",
+     "kind": "umf",
+     "name": "Hiruzen_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Hiruzen_UMF.png",
+     "title": "Hiruzen Sarutobi",
+     "zip": "umf/Hiruzen_UMF.zip"
+    },
+    {
+     "bytes": 13871887,
+     "id": "umf/Itachi_UMF",
+     "kind": "umf",
+     "name": "Itachi_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Itachi_UMF.png",
+     "title": "Itachi Uchiha",
+     "zip": "umf/Itachi_UMF.zip"
+    },
+    {
+     "bytes": 13205041,
+     "id": "umf/Jiraiya_UMF",
+     "kind": "umf",
+     "name": "Jiraiya_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Jiraiya_UMF.png",
+     "title": "Jiraiya",
+     "zip": "umf/Jiraiya_UMF.zip"
+    },
+    {
+     "bytes": 11383467,
+     "id": "umf/Kid_Buu_UMF",
+     "kind": "umf",
+     "name": "Kid_Buu_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Kid_Buu_UMF.png",
+     "title": "Kid Buu",
+     "zip": "umf/Kid_Buu_UMF.zip"
+    },
+    {
+     "bytes": 10801452,
+     "id": "umf/Krilin_UMF",
+     "kind": "umf",
+     "name": "Krilin_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Krilin_UMF.png",
+     "title": "Krillin",
+     "zip": "umf/Krilin_UMF.zip"
+    },
+    {
+     "bytes": 15901701,
+     "id": "umf/Madara_Revived_UMF",
+     "kind": "umf",
+     "name": "Madara_Revived_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Madara_Revived_UMF.png",
+     "title": "Madara Uchiha",
+     "zip": "umf/Madara_Revived_UMF.zip"
+    },
+    {
+     "bytes": 7852977,
+     "id": "umf/Minato_UMF",
+     "kind": "umf",
+     "name": "Minato_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Minato_UMF.png",
+     "title": "Minato Namikaze",
+     "zip": "umf/Minato_UMF.zip"
+    },
+    {
+     "bytes": 8284280,
+     "id": "umf/Naruto_Sennin_UMF",
+     "kind": "umf",
+     "name": "Naruto_Sennin_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Naruto_Sennin_UMF.png",
+     "title": "Naruto Sage Mode",
+     "zip": "umf/Naruto_Sennin_UMF.zip"
+    },
+    {
+     "bytes": 13377194,
+     "id": "umf/Naruto_Start_UMF",
+     "kind": "umf",
+     "name": "Naruto_Start_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Naruto_Start_UMF.png",
+     "title": "Naruto Uzumaki",
+     "zip": "umf/Naruto_Start_UMF.zip"
+    },
+    {
+     "bytes": 7941541,
+     "id": "umf/Obito_UMF",
+     "kind": "umf",
+     "name": "Obito_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Obito_UMF.png",
+     "title": "Obito Uchiha",
+     "zip": "umf/Obito_UMF.zip"
+    },
+    {
+     "bytes": 6132019,
+     "id": "umf/Orochimaru_UMF",
+     "kind": "umf",
+     "name": "Orochimaru_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Orochimaru_UMF.png",
+     "title": "Orochimaru",
+     "zip": "umf/Orochimaru_UMF.zip"
+    },
+    {
+     "bytes": 10069467,
+     "id": "umf/Pain_UMF",
+     "kind": "umf",
+     "name": "Pain_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Pain_UMF.png",
+     "title": "Pain",
+     "zip": "umf/Pain_UMF.zip"
+    },
+    {
+     "bytes": 9377165,
+     "id": "umf/Piccolo_UMF",
+     "kind": "umf",
+     "name": "Piccolo_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Piccolo_UMF.png",
+     "title": "Piccolo",
+     "zip": "umf/Piccolo_UMF.zip"
+    },
+    {
+     "bytes": 11398417,
+     "id": "umf/Sasuke_Akatsuki_UMF",
+     "kind": "umf",
+     "name": "Sasuke_Akatsuki_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Sasuke_Akatsuki_UMF.png",
+     "title": "Sasuke Uchiha",
+     "zip": "umf/Sasuke_Akatsuki_UMF.zip"
+    },
+    {
+     "bytes": 10630876,
+     "id": "umf/Tobirama_UMF",
+     "kind": "umf",
+     "name": "Tobirama_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Tobirama_UMF.png",
+     "title": "Tobirama Senju",
+     "zip": "umf/Tobirama_UMF.zip"
+    },
+    {
+     "bytes": 12457179,
+     "id": "umf/Trunks_Future_SS_UMF",
+     "kind": "umf",
+     "name": "Trunks_Future_SS_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Trunks_Future_SS_UMF.png",
+     "title": "Super Trunks",
+     "zip": "umf/Trunks_Future_SS_UMF.zip"
+    },
+    {
+     "bytes": 7374632,
+     "id": "umf/Tsunade_UMF",
+     "kind": "umf",
+     "name": "Tsunade_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Tsunade_UMF.png",
+     "title": "Tsunade",
+     "zip": "umf/Tsunade_UMF.zip"
+    },
+    {
+     "bytes": 11262693,
+     "id": "umf/Vegeta_Majin_UMF",
+     "kind": "umf",
+     "name": "Vegeta_Majin_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Vegeta_Majin_UMF.png",
+     "title": "Majin Vegeta",
+     "zip": "umf/Vegeta_Majin_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 32
+   },
+   "name": "Mikel8888",
+   "packs": [
+    "Dragon Ball x Naruto Storm Budokai Mugen",
+    "Conversões umf/2 com mugen2umf (ultimate-mugen)"
+   ],
+   "previews": [
+    "previews/umf/Cell_Perfect_Form_UMF.png",
+    "previews/umf/Deidara_UMF.png",
+    "previews/umf/Freezer_4_Form_UMF.png",
+    "previews/umf/Gohan_Teen_SS2_UMF.png"
+   ],
+   "raw_names": [
+    "Mikel8888",
+    "Mikel8888 (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 32
+  },
+  {
+   "bytes": 168105456,
+   "items": [
+    {
+     "bytes": 8297589,
+     "id": "umf/Akio_UMF",
+     "kind": "umf",
+     "name": "Akio_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Akio_UMF.png",
+     "title": "Akio Hoshi",
+     "zip": "umf/Akio_UMF.zip"
+    },
+    {
+     "bytes": 646423,
+     "id": "umf/Alvor_UMF",
+     "kind": "umf",
+     "name": "Alvor_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Alvor_UMF.png",
+     "title": "Alvor",
+     "zip": "umf/Alvor_UMF.zip"
+    },
+    {
+     "bytes": 12310475,
+     "id": "umf/Bruno_UMF",
+     "kind": "umf",
+     "name": "Bruno_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Bruno_UMF.png",
+     "title": "Bruno \"Bulldozer\" Volk",
+     "zip": "umf/Bruno_UMF.zip"
+    },
+    {
+     "bytes": 6173825,
+     "id": "umf/Byakuren_UMF",
+     "kind": "umf",
+     "name": "Byakuren_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Byakuren_UMF.png",
+     "title": "Kuchiki Byakuya",
+     "zip": "umf/Byakuren_UMF.zip"
+    },
+    {
+     "bytes": 930640,
+     "id": "umf/Cabure_UMF",
+     "kind": "umf",
+     "name": "Cabure_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Cabure_UMF.png",
+     "title": "Caburé",
+     "zip": "umf/Cabure_UMF.zip"
+    },
+    {
+     "bytes": 9808218,
+     "id": "umf/Daichi_UMF",
+     "kind": "umf",
+     "name": "Daichi_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Daichi_UMF.png",
+     "title": "Daichi Ginrou",
+     "zip": "umf/Daichi_UMF.zip"
+    },
+    {
+     "bytes": 10281872,
+     "id": "umf/Garan_UMF",
+     "kind": "umf",
+     "name": "Garan_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Garan_UMF.png",
+     "title": "Garan the Ashen Oni",
+     "zip": "umf/Garan_UMF.zip"
+    },
+    {
+     "bytes": 7154769,
+     "id": "umf/Haruki_UMF",
+     "kind": "umf",
+     "name": "Haruki_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Haruki_UMF.png",
+     "title": "Haruki Sumi",
+     "zip": "umf/Haruki_UMF.zip"
+    },
+    {
+     "bytes": 1006141,
+     "id": "umf/Ichigo3D_UMF",
+     "kind": "umf",
+     "name": "Ichigo3D_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Ichigo3D_UMF.png",
+     "title": "Ichigo Kurosaki",
+     "zip": "umf/Ichigo3D_UMF.zip"
+    },
+    {
+     "bytes": 6608899,
+     "id": "umf/Jin_UMF",
+     "kind": "umf",
+     "name": "Jin_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Jin_UMF.png",
+     "title": "Jin Kazaguruma",
+     "zip": "umf/Jin_UMF.zip"
+    },
+    {
+     "bytes": 9957910,
+     "id": "umf/Kaito_UMF",
+     "kind": "umf",
+     "name": "Kaito_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Kaito_UMF.png",
+     "title": "Kaito Arashi",
+     "zip": "umf/Kaito_UMF.zip"
+    },
+    {
+     "bytes": 8812638,
+     "id": "umf/Kaname_UMF",
+     "kind": "umf",
+     "name": "Kaname_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Kaname_UMF.png",
+     "title": "Kaname Fuyutsuki",
+     "zip": "umf/Kaname_UMF.zip"
+    },
+    {
+     "bytes": 6166026,
+     "id": "umf/Lian_UMF",
+     "kind": "umf",
+     "name": "Lian_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Lian_UMF.png",
+     "title": "Lian Feng",
+     "zip": "umf/Lian_UMF.zip"
+    },
+    {
+     "bytes": 7412037,
+     "id": "umf/Marlow_UMF",
+     "kind": "umf",
+     "name": "Marlow_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Marlow_UMF.png",
+     "title": "Captain Marlow Reyes",
+     "zip": "umf/Marlow_UMF.zip"
+    },
+    {
+     "bytes": 2709301,
+     "id": "umf/NPC_Brute_UMF",
+     "kind": "umf",
+     "name": "NPC_Brute_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/NPC_Brute_UMF.png",
+     "title": "Brute",
+     "zip": "umf/NPC_Brute_UMF.zip"
+    },
+    {
+     "bytes": 3174013,
+     "id": "umf/NPC_Colossus_UMF",
+     "kind": "umf",
+     "name": "NPC_Colossus_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/NPC_Colossus_UMF.png",
+     "title": "Colossus",
+     "zip": "umf/NPC_Colossus_UMF.zip"
+    },
+    {
+     "bytes": 2358286,
+     "id": "umf/NPC_Phantom_UMF",
+     "kind": "umf",
+     "name": "NPC_Phantom_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/NPC_Phantom_UMF.png",
+     "title": "Phantom",
+     "zip": "umf/NPC_Phantom_UMF.zip"
+    },
+    {
+     "bytes": 2380379,
+     "id": "umf/NPC_Razor_UMF",
+     "kind": "umf",
+     "name": "NPC_Razor_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/NPC_Razor_UMF.png",
+     "title": "Razor",
+     "zip": "umf/NPC_Razor_UMF.zip"
+    },
+    {
+     "bytes": 2624172,
+     "id": "umf/NPC_Spitfire_UMF",
+     "kind": "umf",
+     "name": "NPC_Spitfire_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/NPC_Spitfire_UMF.png",
+     "title": "Spitfire",
+     "zip": "umf/NPC_Spitfire_UMF.zip"
+    },
+    {
+     "bytes": 7699831,
+     "id": "umf/Oboro_UMF",
+     "kind": "umf",
+     "name": "Oboro_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Oboro_UMF.png",
+     "title": "Mikazuki Oboro",
+     "zip": "umf/Oboro_UMF.zip"
+    },
+    {
+     "bytes": 11193890,
+     "id": "umf/Shion_UMF",
+     "kind": "umf",
+     "name": "Shion_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Shion_UMF.png",
+     "title": "Shion Kurogane",
+     "zip": "umf/Shion_UMF.zip"
+    },
+    {
+     "bytes": 11193060,
+     "id": "umf/Suzume_UMF",
+     "kind": "umf",
+     "name": "Suzume_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Suzume_UMF.png",
+     "title": "Suzume Kagerou",
+     "zip": "umf/Suzume_UMF.zip"
+    },
+    {
+     "bytes": 11849588,
+     "id": "umf/Sylene_UMF",
+     "kind": "umf",
+     "name": "Sylene_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Sylene_UMF.png",
+     "title": "Sylene Vashti",
+     "zip": "umf/Sylene_UMF.zip"
+    },
+    {
+     "bytes": 9934525,
+     "id": "umf/Valdric_UMF",
+     "kind": "umf",
+     "name": "Valdric_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Valdric_UMF.png",
+     "title": "Valdric Morn",
+     "zip": "umf/Valdric_UMF.zip"
+    },
+    {
+     "bytes": 642915,
+     "id": "umf/Vespera_UMF",
+     "kind": "umf",
+     "name": "Vespera_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Vespera_UMF.png",
+     "title": "Véspera",
+     "zip": "umf/Vespera_UMF.zip"
+    },
+    {
+     "bytes": 6778034,
+     "id": "umf/Volta_UMF",
+     "kind": "umf",
+     "name": "Volta_UMF",
+     "pack": "Lutadores originais do Ultimate MUGEN",
+     "preview": "previews/umf/Volta_UMF.png",
+     "title": "VX-9 Volta",
+     "zip": "umf/Volta_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 26
+   },
+   "name": "Ultimate MUGEN",
+   "packs": [
+    "Lutadores originais do Ultimate MUGEN"
+   ],
+   "previews": [
+    "previews/umf/Akio_UMF.png",
+    "previews/umf/Alvor_UMF.png",
+    "previews/umf/Bruno_UMF.png",
+    "previews/umf/Byakuren_UMF.png"
+   ],
+   "raw_names": [
+    "Ultimate MUGEN"
+   ],
+   "zips": 26
+  },
+  {
+   "bytes": 31866459,
+   "items": [
+    {
+     "bytes": 1822965,
+     "id": "stages/Academia_Ninja",
+     "kind": "stages",
+     "name": "Academia_Ninja",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/stages/Academia_Ninja.png",
+     "title": "Naruto - Academia Ninja",
+     "zip": "stages/Academia_Ninja.zip"
+    },
+    {
+     "bytes": 1668142,
+     "id": "stages/Barney_Music_Town",
+     "kind": "stages",
+     "name": "Barney_Music_Town",
+     "pack": "Stages avulsos no archive.org",
+     "preview": "previews/stages/Barney_Music_Town.png",
+     "title": "Music Town",
+     "zip": "stages/Barney_Music_Town.zip"
+    },
+    {
+     "bytes": 7055657,
+     "id": "stages/Campo3",
+     "kind": "stages",
+     "name": "Campo3",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/stages/Campo3.png",
+     "title": "Naruto - Campo3",
+     "zip": "stages/Campo3.zip"
+    },
+    {
+     "bytes": 44415,
+     "id": "stages/Choujin_Armageddon",
+     "kind": "stages",
+     "name": "Choujin_Armageddon",
+     "pack": "Choujin's Mugen Stuff",
+     "preview": "previews/stages/Choujin_Armageddon.png",
+     "title": "Armageddon",
+     "zip": "stages/Choujin_Armageddon.zip"
+    },
+    {
+     "bytes": 132159,
+     "id": "stages/Choujin_Bamboo",
+     "kind": "stages",
+     "name": "Choujin_Bamboo",
+     "pack": "Choujin's Mugen Stuff",
+     "preview": "previews/stages/Choujin_Bamboo.png",
+     "title": "Kushiyama Forest",
+     "zip": "stages/Choujin_Bamboo.zip"
+    },
+    {
+     "bytes": 93214,
+     "id": "stages/Choujin_Dino_Desert",
+     "kind": "stages",
+     "name": "Choujin_Dino_Desert",
+     "pack": "Choujin's Mugen Stuff",
+     "preview": "previews/stages/Choujin_Dino_Desert.png",
+     "title": "Dino Desert",
+     "zip": "stages/Choujin_Dino_Desert.zip"
+    },
+    {
+     "bytes": 71520,
+     "id": "stages/Choujin_Frieza_Spaceship",
+     "kind": "stages",
+     "name": "Choujin_Frieza_Spaceship",
+     "pack": "Choujin's Mugen Stuff",
+     "preview": "previews/stages/Choujin_Frieza_Spaceship.png",
+     "title": "Frieza's Spaceship",
+     "zip": "stages/Choujin_Frieza_Spaceship.zip"
+    },
+    {
+     "bytes": 88491,
+     "id": "stages/Choujin_Hope",
+     "kind": "stages",
+     "name": "Choujin_Hope",
+     "pack": "Choujin's Mugen Stuff",
+     "preview": "previews/stages/Choujin_Hope.png",
+     "title": "HOPE",
+     "zip": "stages/Choujin_Hope.zip"
+    },
+    {
+     "bytes": 101474,
+     "id": "stages/Choujin_Inside_Spaceship",
+     "kind": "stages",
+     "name": "Choujin_Inside_Spaceship",
+     "pack": "Choujin's Mugen Stuff",
+     "preview": "previews/stages/Choujin_Inside_Spaceship.png",
+     "title": "Inside Spaceship",
+     "zip": "stages/Choujin_Inside_Spaceship.zip"
+    },
+    {
+     "bytes": 117978,
+     "id": "stages/Choujin_Jurassic_Jungle",
+     "kind": "stages",
+     "name": "Choujin_Jurassic_Jungle",
+     "pack": "Choujin's Mugen Stuff",
+     "preview": "previews/stages/Choujin_Jurassic_Jungle.png",
+     "title": "Jurassic Jungle",
+     "zip": "stages/Choujin_Jurassic_Jungle.zip"
+    },
+    {
+     "bytes": 71291,
+     "id": "stages/Choujin_Northern_Capital",
+     "kind": "stages",
+     "name": "Choujin_Northern_Capital",
+     "pack": "Choujin's Mugen Stuff",
+     "preview": "previews/stages/Choujin_Northern_Capital.png",
+     "title": "Northern Capital",
+     "zip": "stages/Choujin_Northern_Capital.zip"
+    },
+    {
+     "bytes": 21625,
+     "id": "stages/Choujin_Room_of_Spirit_and_Time",
+     "kind": "stages",
+     "name": "Choujin_Room_of_Spirit_and_Time",
+     "pack": "Choujin's Mugen Stuff",
+     "preview": "previews/stages/Choujin_Room_of_Spirit_and_Time.png",
+     "title": "Room of Spirit and Time",
+     "zip": "stages/Choujin_Room_of_Spirit_and_Time.zip"
+    },
+    {
+     "bytes": 47846,
+     "id": "stages/Choujin_Shinden",
+     "kind": "stages",
+     "name": "Choujin_Shinden",
+     "pack": "Choujin's Mugen Stuff",
+     "preview": "previews/stages/Choujin_Shinden.png",
+     "title": "Heavenly Palace",
+     "zip": "stages/Choujin_Shinden.zip"
+    },
+    {
+     "bytes": 158712,
+     "id": "stages/Choujin_Suikoenbu_Shijin",
+     "kind": "stages",
+     "name": "Choujin_Suikoenbu_Shijin",
+     "pack": "Choujin's Mugen Stuff",
+     "preview": "previews/stages/Choujin_Suikoenbu_Shijin.png",
+     "title": "Suiko Enbu - Shijin",
+     "zip": "stages/Choujin_Suikoenbu_Shijin.zip"
+    },
+    {
+     "bytes": 79501,
+     "id": "stages/Choujin_Tsuki",
+     "kind": "stages",
+     "name": "Choujin_Tsuki",
+     "pack": "Choujin's Mugen Stuff",
+     "preview": "previews/stages/Choujin_Tsuki.png",
+     "title": "Tsukiyo no Akihotaru",
+     "zip": "stages/Choujin_Tsuki.zip"
+    },
+    {
+     "bytes": 5578447,
+     "id": "stages/dbz_kame_house",
+     "kind": "stages",
+     "name": "dbz_kame_house",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/stages/dbz_kame_house.png",
+     "title": "Dragon Ball - Kame House",
+     "zip": "stages/dbz_kame_house.zip"
+    },
+    {
+     "bytes": 2746911,
+     "id": "stages/Examendechunnin",
+     "kind": "stages",
+     "name": "Examendechunnin",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/stages/Examendechunnin.png",
+     "title": "Naruto - Examende Chunnin",
+     "zip": "stages/Examendechunnin.zip"
+    },
+    {
+     "bytes": 4323102,
+     "id": "stages/Gotham-City",
+     "kind": "stages",
+     "name": "Gotham-City",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/stages/Gotham-City.png",
+     "title": "Gotham-City",
+     "zip": "stages/Gotham-City.zip"
+    },
+    {
+     "bytes": 3790254,
+     "id": "stages/Grand_Fisher_Stage",
+     "kind": "stages",
+     "name": "Grand_Fisher_Stage",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/stages/Grand_Fisher_Stage.png",
+     "title": "Naruto - Forest",
+     "zip": "stages/Grand_Fisher_Stage.zip"
+    },
+    {
+     "bytes": 2630717,
+     "id": "stages/LTDsLexcorpDemolished",
+     "kind": "stages",
+     "name": "LTDsLexcorpDemolished",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/stages/LTDsLexcorpDemolished.png",
+     "title": "LTD's Lexcorp Demolished",
+     "zip": "stages/LTDsLexcorpDemolished.zip"
+    },
+    {
+     "bytes": 1062695,
+     "id": "stages/tenkaichiHR",
+     "kind": "stages",
+     "name": "tenkaichiHR",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/stages/tenkaichiHR.png",
+     "title": "Dragon Ball - Tenkaichi Budokai",
+     "zip": "stages/tenkaichiHR.zip"
+    },
+    {
+     "bytes": 159343,
+     "id": "stages/xmagneto",
+     "kind": "stages",
+     "name": "xmagneto",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/stages/xmagneto.png",
+     "title": "unknown space astroid m",
+     "zip": "stages/xmagneto.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 22,
+    "umf": 0
+   },
+   "name": "(sem crédito no .def)",
+   "packs": [
+    "Dragon Ball x Naruto Storm Budokai Mugen",
+    "DC Comics Mugenation Project",
+    "Marvel Mugenation Project 2021",
+    "Choujin's Mugen Stuff",
+    "Stages avulsos no archive.org"
+   ],
+   "previews": [
+    "previews/stages/Academia_Ninja.png",
+    "previews/stages/Barney_Music_Town.png",
+    "previews/stages/Campo3.png",
+    "previews/stages/Choujin_Armageddon.png"
+   ],
+   "raw_names": [
+    ""
+   ],
+   "zips": 22
+  },
+  {
+   "bytes": 97635921,
+   "items": [
+    {
+     "bytes": 11513189,
+     "id": "umf/Buckus_Asura_UMF",
+     "kind": "umf",
+     "name": "Buckus_Asura_UMF",
+     "pack": "Buckus's Mugen Characters",
+     "preview": "previews/umf/Buckus_Asura_UMF.png",
+     "title": "Asura",
+     "zip": "umf/Buckus_Asura_UMF.zip"
+    },
+    {
+     "bytes": 6910590,
+     "id": "umf/Buckus_Axel_UMF",
+     "kind": "umf",
+     "name": "Buckus_Axel_UMF",
+     "pack": "Buckus's Mugen Characters",
+     "preview": "previews/umf/Buckus_Axel_UMF.png",
+     "title": "Axel Stone",
+     "zip": "umf/Buckus_Axel_UMF.zip"
+    },
+    {
+     "bytes": 6282317,
+     "id": "umf/Buckus_Cyclops_UMF",
+     "kind": "umf",
+     "name": "Buckus_Cyclops_UMF",
+     "pack": "Buckus's Mugen Characters",
+     "preview": "previews/umf/Buckus_Cyclops_UMF.png",
+     "title": "Cyclops (SF3)",
+     "zip": "umf/Buckus_Cyclops_UMF.zip"
+    },
+    {
+     "bytes": 5766036,
+     "id": "umf/Buckus_Dudley_UMF",
+     "kind": "umf",
+     "name": "Buckus_Dudley_UMF",
+     "pack": "Buckus's Mugen Characters",
+     "preview": "previews/umf/Buckus_Dudley_UMF.png",
+     "title": "Dudley",
+     "zip": "umf/Buckus_Dudley_UMF.zip"
+    },
+    {
+     "bytes": 5512371,
+     "id": "umf/Buckus_Eins_UMF",
+     "kind": "umf",
+     "name": "Buckus_Eins_UMF",
+     "pack": "Buckus's Mugen Characters",
+     "preview": "previews/umf/Buckus_Eins_UMF.png",
+     "title": "Eins",
+     "zip": "umf/Buckus_Eins_UMF.zip"
+    },
+    {
+     "bytes": 6280698,
+     "id": "umf/Buckus_Gambit_UMF",
+     "kind": "umf",
+     "name": "Buckus_Gambit_UMF",
+     "pack": "Buckus's Mugen Characters",
+     "preview": "previews/umf/Buckus_Gambit_UMF.png",
+     "title": "Gambit",
+     "zip": "umf/Buckus_Gambit_UMF.zip"
+    },
+    {
+     "bytes": 5480239,
+     "id": "umf/Buckus_Ghostkick_UMF",
+     "kind": "umf",
+     "name": "Buckus_Ghostkick_UMF",
+     "pack": "Buckus's Mugen Characters",
+     "preview": "previews/umf/Buckus_Ghostkick_UMF.png",
+     "title": "Ghostkick",
+     "zip": "umf/Buckus_Ghostkick_UMF.zip"
+    },
+    {
+     "bytes": 6694435,
+     "id": "umf/Buckus_Haggar_UMF",
+     "kind": "umf",
+     "name": "Buckus_Haggar_UMF",
+     "pack": "Buckus's Mugen Characters",
+     "preview": "previews/umf/Buckus_Haggar_UMF.png",
+     "title": "Mike Haggar",
+     "zip": "umf/Buckus_Haggar_UMF.zip"
+    },
+    {
+     "bytes": 5574585,
+     "id": "umf/Buckus_Marrow_UMF",
+     "kind": "umf",
+     "name": "Buckus_Marrow_UMF",
+     "pack": "Buckus's Mugen Characters",
+     "preview": "previews/umf/Buckus_Marrow_UMF.png",
+     "title": "Marrow",
+     "zip": "umf/Buckus_Marrow_UMF.zip"
+    },
+    {
+     "bytes": 5320034,
+     "id": "umf/Buckus_Ortega_UMF",
+     "kind": "umf",
+     "name": "Buckus_Ortega_UMF",
+     "pack": "Buckus's Mugen Characters",
+     "preview": "previews/umf/Buckus_Ortega_UMF.png",
+     "title": "El Ortega",
+     "zip": "umf/Buckus_Ortega_UMF.zip"
+    },
+    {
+     "bytes": 5012559,
+     "id": "umf/Buckus_Scorp_UMF",
+     "kind": "umf",
+     "name": "Buckus_Scorp_UMF",
+     "pack": "Buckus's Mugen Characters",
+     "preview": "previews/umf/Buckus_Scorp_UMF.png",
+     "title": "Scorp",
+     "zip": "umf/Buckus_Scorp_UMF.zip"
+    },
+    {
+     "bytes": 7363363,
+     "id": "umf/Buckus_Sean_UMF",
+     "kind": "umf",
+     "name": "Buckus_Sean_UMF",
+     "pack": "Buckus's Mugen Characters",
+     "preview": "previews/umf/Buckus_Sean_UMF.png",
+     "title": "Sean Matsuda",
+     "zip": "umf/Buckus_Sean_UMF.zip"
+    },
+    {
+     "bytes": 5757399,
+     "id": "umf/Buckus_Tiger_UMF",
+     "kind": "umf",
+     "name": "Buckus_Tiger_UMF",
+     "pack": "Buckus's Mugen Characters",
+     "preview": "previews/umf/Buckus_Tiger_UMF.png",
+     "title": "Sagat",
+     "zip": "umf/Buckus_Tiger_UMF.zip"
+    },
+    {
+     "bytes": 6622382,
+     "id": "umf/Buckus_Yang_UMF",
+     "kind": "umf",
+     "name": "Buckus_Yang_UMF",
+     "pack": "Buckus's Mugen Characters",
+     "preview": "previews/umf/Buckus_Yang_UMF.png",
+     "title": "Yang Lee",
+     "zip": "umf/Buckus_Yang_UMF.zip"
+    },
+    {
+     "bytes": 7545724,
+     "id": "umf/Buckus_Yun_UMF",
+     "kind": "umf",
+     "name": "Buckus_Yun_UMF",
+     "pack": "Buckus's Mugen Characters",
+     "preview": "previews/umf/Buckus_Yun_UMF.png",
+     "title": "Yun Lee",
+     "zip": "umf/Buckus_Yun_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 15
+   },
+   "name": "Dick Buckus",
+   "packs": [
+    "Buckus's Mugen Characters"
+   ],
+   "previews": [
+    "previews/umf/Buckus_Asura_UMF.png",
+    "previews/umf/Buckus_Axel_UMF.png",
+    "previews/umf/Buckus_Cyclops_UMF.png",
+    "previews/umf/Buckus_Dudley_UMF.png"
+   ],
+   "raw_names": [
+    "Dick Buckus (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 15
+  },
+  {
+   "bytes": 11887138,
+   "items": [
+    {
+     "bytes": 1837244,
+     "id": "umf/Choujin_Android16_UMF",
+     "kind": "umf",
+     "name": "Choujin_Android16_UMF",
+     "pack": "Choujin's Mugen Stuff",
+     "preview": "previews/umf/Choujin_Android16_UMF.png",
+     "title": "Android 16",
+     "zip": "umf/Choujin_Android16_UMF.zip"
+    },
+    {
+     "bytes": 1323172,
+     "id": "umf/Choujin_Biohazard_UMF",
+     "kind": "umf",
+     "name": "Choujin_Biohazard_UMF",
+     "pack": "Choujin's Mugen Stuff",
+     "preview": "previews/umf/Choujin_Biohazard_UMF.png",
+     "title": "Biohazard Horde",
+     "zip": "umf/Choujin_Biohazard_UMF.zip"
+    },
+    {
+     "bytes": 2861335,
+     "id": "umf/Choujin_Bristol_UMF",
+     "kind": "umf",
+     "name": "Choujin_Bristol_UMF",
+     "pack": "Choujin's Mugen Stuff",
+     "preview": "previews/umf/Choujin_Bristol_UMF.png",
+     "title": "Bristol",
+     "zip": "umf/Choujin_Bristol_UMF.zip"
+    },
+    {
+     "bytes": 2180457,
+     "id": "umf/Choujin_Daimaoh_UMF",
+     "kind": "umf",
+     "name": "Choujin_Daimaoh_UMF",
+     "pack": "Choujin's Mugen Stuff",
+     "preview": "previews/umf/Choujin_Daimaoh_UMF.png",
+     "title": "Piccolo Daimaoh",
+     "zip": "umf/Choujin_Daimaoh_UMF.zip"
+    },
+    {
+     "bytes": 1822612,
+     "id": "umf/Choujin_DrGero_UMF",
+     "kind": "umf",
+     "name": "Choujin_DrGero_UMF",
+     "pack": "Choujin's Mugen Stuff",
+     "preview": "previews/umf/Choujin_DrGero_UMF.png",
+     "title": "Dr. Gero",
+     "zip": "umf/Choujin_DrGero_UMF.zip"
+    },
+    {
+     "bytes": 1862318,
+     "id": "umf/Choujin_MrSatan_UMF",
+     "kind": "umf",
+     "name": "Choujin_MrSatan_UMF",
+     "pack": "Choujin's Mugen Stuff",
+     "preview": "previews/umf/Choujin_MrSatan_UMF.png",
+     "title": "Mr. Satan",
+     "zip": "umf/Choujin_MrSatan_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 6
+   },
+   "name": "CHOUJIN",
+   "packs": [
+    "Choujin's Mugen Stuff"
+   ],
+   "previews": [
+    "previews/umf/Choujin_Android16_UMF.png",
+    "previews/umf/Choujin_Biohazard_UMF.png",
+    "previews/umf/Choujin_Bristol_UMF.png",
+    "previews/umf/Choujin_Daimaoh_UMF.png"
+   ],
+   "raw_names": [
+    "CHOUJIN (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 6
+  },
+  {
+   "bytes": 39682184,
+   "items": [
+    {
+     "bytes": 14835490,
+     "id": "umf/Cyclops_UMF",
+     "kind": "umf",
+     "name": "Cyclops_UMF",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/umf/Cyclops_UMF.png",
+     "title": "Cyclops",
+     "zip": "umf/Cyclops_UMF.zip"
+    },
+    {
+     "bytes": 4875119,
+     "id": "umf/Ironman_UMF",
+     "kind": "umf",
+     "name": "Ironman_UMF",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/umf/Ironman_UMF.png",
+     "title": "Iron Man",
+     "zip": "umf/Ironman_UMF.zip"
+    },
+    {
+     "bytes": 7663368,
+     "id": "umf/Magneto_UMF",
+     "kind": "umf",
+     "name": "Magneto_UMF",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/umf/Magneto_UMF.png",
+     "title": "Magneto",
+     "zip": "umf/Magneto_UMF.zip"
+    },
+    {
+     "bytes": 7561309,
+     "id": "umf/Spiderman_UMF",
+     "kind": "umf",
+     "name": "Spiderman_UMF",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/umf/Spiderman_UMF.png",
+     "title": "Spider-Man",
+     "zip": "umf/Spiderman_UMF.zip"
+    },
+    {
+     "bytes": 4746898,
+     "id": "umf/Wolverine_UMF",
+     "kind": "umf",
+     "name": "Wolverine_UMF",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/umf/Wolverine_UMF.png",
+     "title": "Wolverine",
+     "zip": "umf/Wolverine_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 5
+   },
+   "name": "ZVitor",
+   "packs": [
+    "Marvel Mugenation Project 2021"
+   ],
+   "previews": [
+    "previews/umf/Cyclops_UMF.png",
+    "previews/umf/Ironman_UMF.png",
+    "previews/umf/Magneto_UMF.png",
+    "previews/umf/Spiderman_UMF.png"
+   ],
+   "raw_names": [
+    "ZVitor (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 5
+  },
+  {
+   "bytes": 22461087,
+   "items": [
+    {
+     "bytes": 4122470,
+     "id": "stages/DarkCerebro-X3TOG(GBA)_1.1Zoom",
+     "kind": "stages",
+     "name": "DarkCerebro-X3TOG(GBA)_1.1Zoom",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/stages/DarkCerebro-X3TOG(GBA)_1.1Zoom.png",
+     "title": "Dark Cerebro",
+     "zip": "stages/DarkCerebro-X3TOG(GBA)_1.1Zoom.zip"
+    },
+    {
+     "bytes": 5870758,
+     "id": "stages/HydraAircraftBase_1.1Zoom",
+     "kind": "stages",
+     "name": "HydraAircraftBase_1.1Zoom",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/stages/HydraAircraftBase_1.1Zoom.png",
+     "title": "Hydra Aircraft Base",
+     "zip": "stages/HydraAircraftBase_1.1Zoom.zip"
+    },
+    {
+     "bytes": 9200029,
+     "id": "stages/OscorpLab_1.1Zoom",
+     "kind": "stages",
+     "name": "OscorpLab_1.1Zoom",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/stages/OscorpLab_1.1Zoom.png",
+     "title": "Oscorp Lab",
+     "zip": "stages/OscorpLab_1.1Zoom.zip"
+    },
+    {
+     "bytes": 3267830,
+     "id": "stages/WayneManorRuins_1.1Zoom",
+     "kind": "stages",
+     "name": "WayneManorRuins_1.1Zoom",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/stages/WayneManorRuins_1.1Zoom.png",
+     "title": "Wayne Manor Ruins",
+     "zip": "stages/WayneManorRuins_1.1Zoom.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 4,
+    "umf": 0
+   },
+   "name": "MatreroG",
+   "packs": [
+    "DC Comics Mugenation Project",
+    "Marvel Mugenation Project 2021"
+   ],
+   "previews": [
+    "previews/stages/DarkCerebro-X3TOG(GBA)_1.1Zoom.png",
+    "previews/stages/HydraAircraftBase_1.1Zoom.png",
+    "previews/stages/OscorpLab_1.1Zoom.png",
+    "previews/stages/WayneManorRuins_1.1Zoom.png"
+   ],
+   "raw_names": [
+    "MatreroG"
+   ],
+   "zips": 4
+  },
+  {
+   "bytes": 36713899,
+   "items": [
+    {
+     "bytes": 13284187,
+     "id": "umf/GreenArrow_G_UMF",
+     "kind": "umf",
+     "name": "GreenArrow_G_UMF",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/umf/GreenArrow_G_UMF.png",
+     "title": "Green Arrow",
+     "zip": "umf/GreenArrow_G_UMF.zip"
+    },
+    {
+     "bytes": 23429712,
+     "id": "umf/Shazam_G_UMF",
+     "kind": "umf",
+     "name": "Shazam_G_UMF",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/umf/Shazam_G_UMF.png",
+     "title": "Shazam",
+     "zip": "umf/Shazam_G_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 2
+   },
+   "name": "Mr.Giang",
+   "packs": [
+    "DC Comics Mugenation Project"
+   ],
+   "previews": [
+    "previews/umf/GreenArrow_G_UMF.png",
+    "previews/umf/Shazam_G_UMF.png"
+   ],
+   "raw_names": [
+    "Mr.Giang (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 2
+  },
+  {
+   "bytes": 11694752,
+   "items": [
+    {
+     "bytes": 3399378,
+     "id": "umf/MvC_DeathstrokeEO_UMF",
+     "kind": "umf",
+     "name": "MvC_DeathstrokeEO_UMF",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/umf/MvC_DeathstrokeEO_UMF.png",
+     "title": "Deathstroke",
+     "zip": "umf/MvC_DeathstrokeEO_UMF.zip"
+    },
+    {
+     "bytes": 8295374,
+     "id": "umf/MvC_Harley_Quinn_UMF",
+     "kind": "umf",
+     "name": "MvC_Harley_Quinn_UMF",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/umf/MvC_Harley_Quinn_UMF.png",
+     "title": "Harley Quinn",
+     "zip": "umf/MvC_Harley_Quinn_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 2
+   },
+   "name": "chuchoryu",
+   "packs": [
+    "DC Comics Mugenation Project"
+   ],
+   "previews": [
+    "previews/umf/MvC_DeathstrokeEO_UMF.png",
+    "previews/umf/MvC_Harley_Quinn_UMF.png"
+   ],
+   "raw_names": [
+    "chuchoryu (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 2
+  },
+  {
+   "bytes": 10806253,
+   "items": [
+    {
+     "bytes": 5326345,
+     "id": "umf/CaptainAmerica_UMF",
+     "kind": "umf",
+     "name": "CaptainAmerica_UMF",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/umf/CaptainAmerica_UMF.png",
+     "title": "Captain America",
+     "zip": "umf/CaptainAmerica_UMF.zip"
+    },
+    {
+     "bytes": 5479908,
+     "id": "umf/IncredibleHulk_UMF",
+     "kind": "umf",
+     "name": "IncredibleHulk_UMF",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/umf/IncredibleHulk_UMF.png",
+     "title": "Hulk",
+     "zip": "umf/IncredibleHulk_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 2
+   },
+   "name": "Acey",
+   "packs": [
+    "Marvel Mugenation Project 2021"
+   ],
+   "previews": [
+    "previews/umf/CaptainAmerica_UMF.png",
+    "previews/umf/IncredibleHulk_UMF.png"
+   ],
+   "raw_names": [
+    "Acey (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 2
+  },
+  {
+   "bytes": 8624590,
+   "items": [
+    {
+     "bytes": 3369318,
+     "id": "umf/The_Joker_UMF",
+     "kind": "umf",
+     "name": "The_Joker_UMF",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/umf/The_Joker_UMF.png",
+     "title": "The Joker",
+     "zip": "umf/The_Joker_UMF.zip"
+    },
+    {
+     "bytes": 5255272,
+     "id": "umf/TheFlashnew52_UMF",
+     "kind": "umf",
+     "name": "TheFlashnew52_UMF",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/umf/TheFlashnew52_UMF.png",
+     "title": "The Flash",
+     "zip": "umf/TheFlashnew52_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 2
+   },
+   "name": "Sic-1",
+   "packs": [
+    "DC Comics Mugenation Project"
+   ],
+   "previews": [
+    "previews/umf/TheFlashnew52_UMF.png",
+    "previews/umf/The_Joker_UMF.png"
+   ],
+   "raw_names": [
+    "Sic-1 (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 2
+  },
+  {
+   "bytes": 5919080,
+   "items": [
+    {
+     "bytes": 2380188,
+     "id": "stages/dbcity",
+     "kind": "stages",
+     "name": "dbcity",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/stages/dbcity.png",
+     "title": "Dragon Ball - City",
+     "zip": "stages/dbcity.zip"
+    },
+    {
+     "bytes": 3538892,
+     "id": "stages/dbnamek",
+     "kind": "stages",
+     "name": "dbnamek",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/stages/dbnamek.png",
+     "title": "Dragon Ball - Namek",
+     "zip": "stages/dbnamek.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 2,
+    "umf": 0
+   },
+   "name": "Daeron",
+   "packs": [
+    "Dragon Ball x Naruto Storm Budokai Mugen"
+   ],
+   "previews": [
+    "previews/stages/dbcity.png",
+    "previews/stages/dbnamek.png"
+   ],
+   "raw_names": [
+    "Daeron"
+   ],
+   "zips": 2
+  },
+  {
+   "bytes": 2143209,
+   "items": [
+    {
+     "bytes": 1327269,
+     "id": "umf/Vegeta_HD3_UMF",
+     "kind": "umf",
+     "name": "Vegeta_HD3_UMF",
+     "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+     "preview": "previews/umf/Vegeta_HD3_UMF.png",
+     "title": "Vegeta HD 3.0",
+     "zip": "umf/Vegeta_HD3_UMF.zip"
+    },
+    {
+     "bytes": 815940,
+     "id": "umf/Vegeta_HD_UMF",
+     "kind": "umf",
+     "name": "Vegeta_HD_UMF",
+     "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+     "preview": "previews/umf/Vegeta_HD_UMF.png",
+     "title": "Vegeta HD",
+     "zip": "umf/Vegeta_HD_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 2
+   },
+   "name": "OverMind",
+   "packs": [
+    "Vegeta HD por OverMind (enviado pelo dono do repositório)"
+   ],
+   "previews": [
+    "previews/umf/Vegeta_HD3_UMF.png",
+    "previews/umf/Vegeta_HD_UMF.png"
+   ],
+   "raw_names": [
+    "OverMind (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 2
+  },
+  {
+   "bytes": 29390569,
+   "items": [
+    {
+     "bytes": 29390569,
+     "id": "umf/Venom_UMF",
+     "kind": "umf",
+     "name": "Venom_UMF",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/umf/Venom_UMF.png",
+     "title": "Venom",
+     "zip": "umf/Venom_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "Big Eli King & DarkWolf13-MvC2",
+   "packs": [
+    "Marvel Mugenation Project 2021"
+   ],
+   "previews": [
+    "previews/umf/Venom_UMF.png"
+   ],
+   "raw_names": [
+    "Big Eli King & DarkWolf13-MvC2 (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 24915928,
+   "items": [
+    {
+     "bytes": 24915928,
+     "id": "umf/MvC2_Iori_UMF",
+     "kind": "umf",
+     "name": "MvC2_Iori_UMF",
+     "pack": "Ferchogt X's Mugen Characters",
+     "preview": "previews/umf/MvC2_Iori_UMF.png",
+     "title": "Iori Yagami",
+     "zip": "umf/MvC2_Iori_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "Hero",
+   "packs": [
+    "Ferchogt X's Mugen Characters"
+   ],
+   "previews": [
+    "previews/umf/MvC2_Iori_UMF.png"
+   ],
+   "raw_names": [
+    "Hero (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 23054359,
+   "items": [
+    {
+     "bytes": 23054359,
+     "id": "umf/DoctorStrange_UMF",
+     "kind": "umf",
+     "name": "DoctorStrange_UMF",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/umf/DoctorStrange_UMF.png",
+     "title": "Doctor Strange",
+     "zip": "umf/DoctorStrange_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "Arkady, Angleus & Volzilla",
+   "packs": [
+    "Marvel Mugenation Project 2021"
+   ],
+   "previews": [
+    "previews/umf/DoctorStrange_UMF.png"
+   ],
+   "raw_names": [
+    "Arkady, Angleus & Volzilla (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 17753470,
+   "items": [
+    {
+     "bytes": 17753470,
+     "id": "umf/Thanos_UMF",
+     "kind": "umf",
+     "name": "Thanos_UMF",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/umf/Thanos_UMF.png",
+     "title": "Thanos",
+     "zip": "umf/Thanos_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "The_None",
+   "packs": [
+    "Marvel Mugenation Project 2021"
+   ],
+   "previews": [
+    "previews/umf/Thanos_UMF.png"
+   ],
+   "raw_names": [
+    "The_None (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 15350835,
+   "items": [
+    {
+     "bytes": 15350835,
+     "id": "umf/MvC2_Sonson_UMF",
+     "kind": "umf",
+     "name": "MvC2_Sonson_UMF",
+     "pack": "Ferchogt X's Mugen Characters",
+     "preview": "previews/umf/MvC2_Sonson_UMF.png",
+     "title": "SonSon",
+     "zip": "umf/MvC2_Sonson_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "Ryou Win & Kong",
+   "packs": [
+    "Ferchogt X's Mugen Characters"
+   ],
+   "previews": [
+    "previews/umf/MvC2_Sonson_UMF.png"
+   ],
+   "raw_names": [
+    "Ryou Win & Kong (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 12986927,
+   "items": [
+    {
+     "bytes": 12986927,
+     "id": "umf/MvC2_Cyborg_UMF",
+     "kind": "umf",
+     "name": "MvC2_Cyborg_UMF",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/umf/MvC2_Cyborg_UMF.png",
+     "title": "Cyborg",
+     "zip": "umf/MvC2_Cyborg_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "087-B",
+   "packs": [
+    "DC Comics Mugenation Project"
+   ],
+   "previews": [
+    "previews/umf/MvC2_Cyborg_UMF.png"
+   ],
+   "raw_names": [
+    "087-B (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 11579788,
+   "items": [
+    {
+     "bytes": 11579788,
+     "id": "umf/bane_UMF",
+     "kind": "umf",
+     "name": "bane_UMF",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/umf/bane_UMF.png",
+     "title": "Bane",
+     "zip": "umf/bane_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "Jmaxximus/ALEXZIQ",
+   "packs": [
+    "DC Comics Mugenation Project"
+   ],
+   "previews": [
+    "previews/umf/bane_UMF.png"
+   ],
+   "raw_names": [
+    "Jmaxximus/ALEXZIQ (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 9459370,
+   "items": [
+    {
+     "bytes": 9459370,
+     "id": "umf/blackadam_UMF",
+     "kind": "umf",
+     "name": "blackadam_UMF",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/umf/blackadam_UMF.png",
+     "title": "Black Adam",
+     "zip": "umf/blackadam_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "Dr.Doom and Trexrell",
+   "packs": [
+    "DC Comics Mugenation Project"
+   ],
+   "previews": [
+    "previews/umf/blackadam_UMF.png"
+   ],
+   "raw_names": [
+    "Dr.Doom and Trexrell (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 9373923,
+   "items": [
+    {
+     "bytes": 9373923,
+     "id": "umf/Storm_UMF",
+     "kind": "umf",
+     "name": "Storm_UMF",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/umf/Storm_UMF.png",
+     "title": "Storm",
+     "zip": "umf/Storm_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "Alucard & WhiteMagic2002",
+   "packs": [
+    "Marvel Mugenation Project 2021"
+   ],
+   "previews": [
+    "previews/umf/Storm_UMF.png"
+   ],
+   "raw_names": [
+    "Alucard & WhiteMagic2002 (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 8738168,
+   "items": [
+    {
+     "bytes": 8738168,
+     "id": "umf/Silver_surfer_UMF",
+     "kind": "umf",
+     "name": "Silver_surfer_UMF",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/umf/Silver_surfer_UMF.png",
+     "title": "Silver Surfer",
+     "zip": "umf/Silver_surfer_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "T.O.P.S and AX",
+   "packs": [
+    "Marvel Mugenation Project 2021"
+   ],
+   "previews": [
+    "previews/umf/Silver_surfer_UMF.png"
+   ],
+   "raw_names": [
+    "T.O.P.S and AX (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 8622118,
+   "items": [
+    {
+     "bytes": 8622118,
+     "id": "umf/Buckus_CapAmerica_UMF",
+     "kind": "umf",
+     "name": "Buckus_CapAmerica_UMF",
+     "pack": "Buckus's Mugen Characters",
+     "preview": "previews/umf/Buckus_CapAmerica_UMF.png",
+     "title": "Captain America (SF3)",
+     "zip": "umf/Buckus_CapAmerica_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "SeanAltly & Buckus",
+   "packs": [
+    "Buckus's Mugen Characters"
+   ],
+   "previews": [
+    "previews/umf/Buckus_CapAmerica_UMF.png"
+   ],
+   "raw_names": [
+    "SeanAltly & Buckus (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 7117893,
+   "items": [
+    {
+     "bytes": 7117893,
+     "id": "stages/KryptonDestroyed",
+     "kind": "stages",
+     "name": "KryptonDestroyed",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/stages/KryptonDestroyed.png",
+     "title": "Krypton Destroyed",
+     "zip": "stages/KryptonDestroyed.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 1,
+    "umf": 0
+   },
+   "name": "Mugenation",
+   "packs": [
+    "DC Comics Mugenation Project"
+   ],
+   "previews": [
+    "previews/stages/KryptonDestroyed.png"
+   ],
+   "raw_names": [
+    "Mugenation"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 6728651,
+   "items": [
+    {
+     "bytes": 6728651,
+     "id": "umf/Deadpool_UMF",
+     "kind": "umf",
+     "name": "Deadpool_UMF",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/umf/Deadpool_UMF.png",
+     "title": "Deadpool",
+     "zip": "umf/Deadpool_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "Unlimited Team - sprites, Wucash - code",
+   "packs": [
+    "Marvel Mugenation Project 2021"
+   ],
+   "previews": [
+    "previews/umf/Deadpool_UMF.png"
+   ],
+   "raw_names": [
+    "Unlimited Team - sprites, Wucash - code (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 5929542,
+   "items": [
+    {
+     "bytes": 5929542,
+     "id": "umf/doomsday_UMF",
+     "kind": "umf",
+     "name": "doomsday_UMF",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/umf/doomsday_UMF.png",
+     "title": "Doomsday",
+     "zip": "umf/doomsday_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "DC",
+   "packs": [
+    "DC Comics Mugenation Project"
+   ],
+   "previews": [
+    "previews/umf/doomsday_UMF.png"
+   ],
+   "raw_names": [
+    "DC (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 5871322,
+   "items": [
+    {
+     "bytes": 5871322,
+     "id": "stages/Hall_of_Justice",
+     "kind": "stages",
+     "name": "Hall_of_Justice",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/stages/Hall_of_Justice.png",
+     "title": "Hall of Justice",
+     "zip": "stages/Hall_of_Justice.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 1,
+    "umf": 0
+   },
+   "name": "Fernando Martins",
+   "packs": [
+    "DC Comics Mugenation Project"
+   ],
+   "previews": [
+    "previews/stages/Hall_of_Justice.png"
+   ],
+   "raw_names": [
+    "Fernando Martins"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 5246689,
+   "items": [
+    {
+     "bytes": 5246689,
+     "id": "umf/Hawkeye_UMF",
+     "kind": "umf",
+     "name": "Hawkeye_UMF",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/umf/Hawkeye_UMF.png",
+     "title": "Hawkeye",
+     "zip": "umf/Hawkeye_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "Nicotinefist & Arkady",
+   "packs": [
+    "Marvel Mugenation Project 2021"
+   ],
+   "previews": [
+    "previews/umf/Hawkeye_UMF.png"
+   ],
+   "raw_names": [
+    "Nicotinefist & Arkady (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 4948513,
+   "items": [
+    {
+     "bytes": 4948513,
+     "id": "stages/Amys_Room",
+     "kind": "stages",
+     "name": "Amys_Room",
+     "pack": "Stages avulsos no archive.org",
+     "preview": "previews/stages/Amys_Room.png",
+     "title": "Amy's Room",
+     "zip": "stages/Amys_Room.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 1,
+    "umf": 0
+   },
+   "name": "Dark Chaos",
+   "packs": [
+    "Stages avulsos no archive.org"
+   ],
+   "previews": [
+    "previews/stages/Amys_Room.png"
+   ],
+   "raw_names": [
+    "Dark Chaos"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 4608814,
+   "items": [
+    {
+     "bytes": 4608814,
+     "id": "umf/Ghost_Rider_UMF",
+     "kind": "umf",
+     "name": "Ghost_Rider_UMF",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/umf/Ghost_Rider_UMF.png",
+     "title": "Ghost Rider",
+     "zip": "umf/Ghost_Rider_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "Dark Rider",
+   "packs": [
+    "Marvel Mugenation Project 2021"
+   ],
+   "previews": [
+    "previews/umf/Ghost_Rider_UMF.png"
+   ],
+   "raw_names": [
+    "Dark Rider (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 4346225,
+   "items": [
+    {
+     "bytes": 4346225,
+     "id": "umf/Future_Trunks_UMF",
+     "kind": "umf",
+     "name": "Future_Trunks_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Future_Trunks_UMF.png",
+     "title": "Future Trunks",
+     "zip": "umf/Future_Trunks_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "SuperNaruto 64",
+   "packs": [
+    "Dragon Ball x Naruto Storm Budokai Mugen"
+   ],
+   "previews": [
+    "previews/umf/Future_Trunks_UMF.png"
+   ],
+   "raw_names": [
+    "SuperNaruto 64 (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 4318482,
+   "items": [
+    {
+     "bytes": 4318482,
+     "id": "umf/JohnStewartwil_UMF",
+     "kind": "umf",
+     "name": "JohnStewartwil_UMF",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/umf/JohnStewartwil_UMF.png",
+     "title": "Green Lantern John Stewart",
+     "zip": "umf/JohnStewartwil_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "Wil.li.an and ZVitor/ modified by lp",
+   "packs": [
+    "DC Comics Mugenation Project"
+   ],
+   "previews": [
+    "previews/umf/JohnStewartwil_UMF.png"
+   ],
+   "raw_names": [
+    "Wil.li.an and ZVitor/ modified by lp (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 4197750,
+   "items": [
+    {
+     "bytes": 4197750,
+     "id": "umf/Batman_Rebirth_UMF",
+     "kind": "umf",
+     "name": "Batman_Rebirth_UMF",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/umf/Batman_Rebirth_UMF.png",
+     "title": "Batman",
+     "zip": "umf/Batman_Rebirth_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "red hood, odin123",
+   "packs": [
+    "DC Comics Mugenation Project"
+   ],
+   "previews": [
+    "previews/umf/Batman_Rebirth_UMF.png"
+   ],
+   "raw_names": [
+    "red hood, odin123 (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 3927750,
+   "items": [
+    {
+     "bytes": 3927750,
+     "id": "umf/Carnage_UMF",
+     "kind": "umf",
+     "name": "Carnage_UMF",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/umf/Carnage_UMF.png",
+     "title": "Carnage",
+     "zip": "umf/Carnage_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "JC",
+   "packs": [
+    "Marvel Mugenation Project 2021"
+   ],
+   "previews": [
+    "previews/umf/Carnage_UMF.png"
+   ],
+   "raw_names": [
+    "JC (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 3552205,
+   "items": [
+    {
+     "bytes": 3552205,
+     "id": "umf/BlackPanther_UMF",
+     "kind": "umf",
+     "name": "BlackPanther_UMF",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/umf/BlackPanther_UMF.png",
+     "title": "Black Panther",
+     "zip": "umf/BlackPanther_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "Arkady",
+   "packs": [
+    "Marvel Mugenation Project 2021"
+   ],
+   "previews": [
+    "previews/umf/BlackPanther_UMF.png"
+   ],
+   "raw_names": [
+    "Arkady (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 3516829,
+   "items": [
+    {
+     "bytes": 3516829,
+     "id": "umf/Doctor_Doom_UMF",
+     "kind": "umf",
+     "name": "Doctor_Doom_UMF",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/umf/Doctor_Doom_UMF.png",
+     "title": "Doctor Doom",
+     "zip": "umf/Doctor_Doom_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "Juan Carlos",
+   "packs": [
+    "Marvel Mugenation Project 2021"
+   ],
+   "previews": [
+    "previews/umf/Doctor_Doom_UMF.png"
+   ],
+   "raw_names": [
+    "Juan Carlos (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 3446929,
+   "items": [
+    {
+     "bytes": 3446929,
+     "id": "umf/BlackWidow_UMF",
+     "kind": "umf",
+     "name": "BlackWidow_UMF",
+     "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
+     "preview": "previews/umf/BlackWidow_UMF.png",
+     "title": "Black Widow",
+     "zip": "umf/BlackWidow_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "Arkady, NIco & Hyper",
+   "packs": [
+    "Conversões umf/2 com mugen2umf (ultimate-mugen)"
+   ],
+   "previews": [
+    "previews/umf/BlackWidow_UMF.png"
+   ],
+   "raw_names": [
+    "Arkady, NIco & Hyper (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 3174835,
+   "items": [
+    {
+     "bytes": 3174835,
+     "id": "umf/Aquaman_UMF",
+     "kind": "umf",
+     "name": "Aquaman_UMF",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/umf/Aquaman_UMF.png",
+     "title": "Aquaman",
+     "zip": "umf/Aquaman_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "DarkLuigi",
+   "packs": [
+    "DC Comics Mugenation Project"
+   ],
+   "previews": [
+    "previews/umf/Aquaman_UMF.png"
+   ],
+   "raw_names": [
+    "DarkLuigi (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 2849484,
+   "items": [
+    {
+     "bytes": 2849484,
+     "id": "umf/Supergirl_UMF",
+     "kind": "umf",
+     "name": "Supergirl_UMF",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/umf/Supergirl_UMF.png",
+     "title": "Supergirl",
+     "zip": "umf/Supergirl_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "Toni",
+   "packs": [
+    "DC Comics Mugenation Project"
+   ],
+   "previews": [
+    "previews/umf/Supergirl_UMF.png"
+   ],
+   "raw_names": [
+    "Toni (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 2114589,
+   "items": [
+    {
+     "bytes": 2114589,
+     "id": "umf/Darkseid_UMF",
+     "kind": "umf",
+     "name": "Darkseid_UMF",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/umf/Darkseid_UMF.png",
+     "title": "Darkseid",
+     "zip": "umf/Darkseid_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "Buyog2099",
+   "packs": [
+    "DC Comics Mugenation Project"
+   ],
+   "previews": [
+    "previews/umf/Darkseid_UMF.png"
+   ],
+   "raw_names": [
+    "Buyog2099 (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 1624443,
+   "items": [
+    {
+     "bytes": 1624443,
+     "id": "umf/Nightwing_MvC_UMF",
+     "kind": "umf",
+     "name": "Nightwing_MvC_UMF",
+     "pack": "DC Comics Mugenation Project",
+     "preview": "previews/umf/Nightwing_MvC_UMF.png",
+     "title": "Nightwing",
+     "zip": "umf/Nightwing_MvC_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "Mû & McCready",
+   "packs": [
+    "DC Comics Mugenation Project"
+   ],
+   "previews": [
+    "previews/umf/Nightwing_MvC_UMF.png"
+   ],
+   "raw_names": [
+    "Mû & McCready (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 1434318,
+   "items": [
+    {
+     "bytes": 1434318,
+     "id": "stages/Liu_Kang_Tomb_MKD",
+     "kind": "stages",
+     "name": "Liu_Kang_Tomb_MKD",
+     "pack": "Stages avulsos no archive.org",
+     "preview": "previews/stages/Liu_Kang_Tomb_MKD.png",
+     "title": "Liu Kang's Tomb",
+     "zip": "stages/Liu_Kang_Tomb_MKD.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 1,
+    "umf": 0
+   },
+   "name": "murciamiguel",
+   "packs": [
+    "Stages avulsos no archive.org"
+   ],
+   "previews": [
+    "previews/stages/Liu_Kang_Tomb_MKD.png"
+   ],
+   "raw_names": [
+    "murciamiguel"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 1350584,
+   "items": [
+    {
+     "bytes": 1350584,
+     "id": "stages/AvengersDay_1.1Zoom",
+     "kind": "stages",
+     "name": "AvengersDay_1.1Zoom",
+     "pack": "Marvel Mugenation Project 2021",
+     "preview": "previews/stages/AvengersDay_1.1Zoom.png",
+     "title": "Avengers Day",
+     "zip": "stages/AvengersDay_1.1Zoom.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 1,
+    "umf": 0
+   },
+   "name": "Goody & MatreroG",
+   "packs": [
+    "Marvel Mugenation Project 2021"
+   ],
+   "previews": [
+    "previews/stages/AvengersDay_1.1Zoom.png"
+   ],
+   "raw_names": [
+    "Goody & MatreroG"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 596885,
+   "items": [
+    {
+     "bytes": 596885,
+     "id": "stages/Abandoned_Bus_Station",
+     "kind": "stages",
+     "name": "Abandoned_Bus_Station",
+     "pack": "Stages avulsos no archive.org",
+     "preview": "previews/stages/Abandoned_Bus_Station.png",
+     "title": "Bus Station",
+     "zip": "stages/Abandoned_Bus_Station.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 1,
+    "umf": 0
+   },
+   "name": "Spam & Dilitrium",
+   "packs": [
+    "Stages avulsos no archive.org"
+   ],
+   "previews": [
+    "previews/stages/Abandoned_Bus_Station.png"
+   ],
+   "raw_names": [
+    "Spam & Dilitrium"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 570585,
+   "items": [
+    {
+     "bytes": 570585,
+     "id": "umf/Goku_SSJ4_Vision_UMF",
+     "kind": "umf",
+     "name": "Goku_SSJ4_Vision_UMF",
+     "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
+     "preview": "previews/umf/Goku_SSJ4_Vision_UMF.png",
+     "title": "Goku SSJ4 Vision",
+     "zip": "umf/Goku_SSJ4_Vision_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "_Vision",
+   "packs": [
+    "Conversões umf/2 com mugen2umf (ultimate-mugen)"
+   ],
+   "previews": [
+    "previews/umf/Goku_SSJ4_Vision_UMF.png"
+   ],
+   "raw_names": [
+    "_Vision (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 531721,
+   "items": [
+    {
+     "bytes": 531721,
+     "id": "stages/Android_Market",
+     "kind": "stages",
+     "name": "Android_Market",
+     "pack": "Stages avulsos no archive.org",
+     "preview": "previews/stages/Android_Market.png",
+     "title": "Android Market",
+     "zip": "stages/Android_Market.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 1,
+    "umf": 0
+   },
+   "name": "Bl4ck",
+   "packs": [
+    "Stages avulsos no archive.org"
+   ],
+   "previews": [
+    "previews/stages/Android_Market.png"
+   ],
+   "raw_names": [
+    "Bl4ck"
+   ],
+   "zips": 1
+  },
+  {
+   "bytes": 299551,
+   "items": [
+    {
+     "bytes": 299551,
+     "id": "stages/Christ_the_Redeemer",
+     "kind": "stages",
+     "name": "Christ_the_Redeemer",
+     "pack": "Stages avulsos no archive.org",
+     "preview": "previews/stages/Christ_the_Redeemer.png",
+     "title": "Christ the Redeemer",
+     "zip": "stages/Christ_the_Redeemer.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 1,
+    "umf": 0
+   },
+   "name": "WlanmaniaX",
+   "packs": [
+    "Stages avulsos no archive.org"
+   ],
+   "previews": [
+    "previews/stages/Christ_the_Redeemer.png"
+   ],
+   "raw_names": [
+    "WlanmaniaX"
+   ],
+   "zips": 1
+  }
+ ],
+ "disclaimer": "Personagens e stages pertencem aos seus autores originais (veja o readme dentro de cada zip). Franquias são marcas de seus donos; uso pessoal, não comercial.",
+ "generated_by": "tools/credits.py",
+ "packs": [
+  {
+   "authors": [
+    "Daeron",
+    "Mikel8888",
+    "SuperNaruto 64"
+   ],
+   "bytes": 353882692,
+   "covers": [
+    "previews/stages/Academia_Ninja.png",
+    "previews/umf/Cell_Perfect_Form_UMF.png",
+    "previews/stages/Campo3.png"
+   ],
+   "name": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "short": "Dragon Ball x Naruto",
+   "url": "https://archive.org/details/dragon-ball-x-naruto-storm-budokai-mugen",
+   "zips": 40
+  },
+  {
+   "authors": [
+    "087-B",
+    "Buyog2099",
+    "chuchoryu",
+    "DarkLuigi",
+    "DC",
+    "Dr.Doom and Trexrell",
+    "Fernando Martins",
+    "Jmaxximus/ALEXZIQ",
+    "MatreroG",
+    "Mr.Giang",
+    "Mugenation",
+    "Mû & McCready",
+    "red hood, odin123",
+    "Sic-1",
+    "Toni",
+    "Wil.li.an and ZVitor/ modified by lp"
+   ],
+   "bytes": 138479315,
+   "covers": [
+    "previews/stages/Gotham-City.png",
+    "previews/umf/Aquaman_UMF.png",
+    "previews/stages/Hall_of_Justice.png"
+   ],
+   "name": "DC Comics Mugenation Project",
+   "short": "DC",
+   "url": "https://archive.org/details/dc-comics-mugenation-project-for-android-pc-unotag.-7z",
+   "zips": 21
+  },
+  {
+   "authors": [
+    "Acey",
+    "Alucard & WhiteMagic2002",
+    "Arkady",
+    "Arkady, Angleus & Volzilla",
+    "Big Eli King & DarkWolf13-MvC2",
+    "Dark Rider",
+    "Goody & MatreroG",
+    "JC",
+    "Juan Carlos",
+    "MatreroG",
+    "Nicotinefist & Arkady",
+    "T.O.P.S and AX",
+    "The_None",
+    "Unlimited Team - sprites, Wucash - code",
+    "ZVitor"
+   ],
+   "bytes": 187083048,
+   "covers": [
+    "previews/stages/AvengersDay_1.1Zoom.png",
+    "previews/umf/BlackPanther_UMF.png",
+    "previews/stages/DarkCerebro-X3TOG(GBA)_1.1Zoom.png"
+   ],
+   "name": "Marvel Mugenation Project 2021",
+   "short": "Marvel",
+   "url": "https://archive.org/details/marvel-mugenation-project-2021-for-android-pc.-7z",
+   "zips": 23
+  },
+  {
+   "authors": [
+    "Hero",
+    "Ryou Win & Kong"
+   ],
+   "bytes": 40266763,
+   "covers": [
+    "previews/umf/MvC2_Iori_UMF.png",
+    "previews/umf/MvC2_Sonson_UMF.png"
+   ],
+   "name": "Ferchogt X's Mugen Characters",
+   "short": "Ferchogt X",
+   "url": "https://archive.org/details/ferchogt-x-mugen-characters",
+   "zips": 2
+  },
+  {
+   "authors": [
+    "Dick Buckus",
+    "SeanAltly & Buckus"
+   ],
+   "bytes": 106258039,
+   "covers": [
+    "previews/umf/Buckus_Asura_UMF.png",
+    "previews/umf/Buckus_Axel_UMF.png",
+    "previews/umf/Buckus_CapAmerica_UMF.png"
+   ],
+   "name": "Buckus's Mugen Characters",
+   "short": "Buckus",
+   "url": "https://archive.org/details/Buckus-mugen-characters",
+   "zips": 16
+  },
+  {
+   "authors": [
+    "CHOUJIN"
+   ],
+   "bytes": 12915364,
+   "covers": [
+    "previews/stages/Choujin_Armageddon.png",
+    "previews/umf/Choujin_Android16_UMF.png",
+    "previews/stages/Choujin_Bamboo.png"
+   ],
+   "name": "Choujin's Mugen Stuff",
+   "short": "Choujin",
+   "url": "https://archive.org/details/choujin-mugen-stuff",
+   "zips": 18
+  },
+  {
+   "authors": [
+    "Bl4ck",
+    "Dark Chaos",
+    "murciamiguel",
+    "Spam & Dilitrium",
+    "WlanmaniaX"
+   ],
+   "bytes": 9479130,
+   "covers": [
+    "previews/stages/Abandoned_Bus_Station.png",
+    "previews/stages/Amys_Room.png",
+    "previews/stages/Android_Market.png"
+   ],
+   "name": "Stages avulsos no archive.org",
+   "short": "Avulsos",
+   "url": "",
+   "zips": 6
+  },
+  {
+   "authors": [
+    "OverMind"
+   ],
+   "bytes": 2143209,
+   "covers": [
+    "previews/umf/Vegeta_HD3_UMF.png",
+    "previews/umf/Vegeta_HD_UMF.png"
+   ],
+   "name": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+   "short": "Vegeta HD",
+   "url": "",
+   "zips": 2
+  },
+  {
+   "authors": [
+    "Ultimate MUGEN"
+   ],
+   "bytes": 168105456,
+   "covers": [
+    "previews/umf/Akio_UMF.png",
+    "previews/umf/Alvor_UMF.png",
+    "previews/umf/Bruno_UMF.png"
+   ],
+   "name": "Lutadores originais do Ultimate MUGEN",
+   "short": "Ultimate MUGEN",
+   "url": "https://github.com/juninmd/ultimate-mugen",
+   "zips": 26
+  },
+  {
+   "authors": [
+    "_Vision",
+    "Arkady, NIco & Hyper",
+    "Mikel8888"
+   ],
+   "bytes": 16442255,
+   "covers": [
+    "previews/umf/BlackWidow_UMF.png",
+    "previews/umf/Goku_SSJ4_UMF.png",
+    "previews/umf/Goku_SSJ4_Vision_UMF.png"
+   ],
+   "name": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
+   "short": "UMF",
+   "url": "https://github.com/juninmd/ultimate-mugen",
+   "zips": 3
+  }
+ ],
+ "totals": {
+  "bytes": 1035055271,
+  "creators": 47,
+  "omitted_bond_fighters": 9,
+  "omitted_bonds": 23,
+  "origin_urls": 8,
+  "packs": 10,
+  "raw_author_strings": 49,
+  "uncredited_zips": 22,
+  "withheld": 10,
+  "zips": 157
+ },
+ "version": 1,
+ "withheld": [
+  {
+   "author": "Loganir e Black Dragon",
+   "character": "Thor",
+   "name": "Thor_Odinson",
+   "request": "Do not host the character without previous authorization",
+   "url": "https://loganir.blogspot.com/p/thor_6270.html",
+   "url_label": "página do autor"
+  },
+  {
+   "author": "Loganir",
+   "character": "Mulher-Maravilha",
+   "name": "Wonder_Woman_New52",
+   "request": "Don't host the character without previous authorization",
+   "url": "https://loganir.blogspot.com/p/wonder-woman.html",
+   "url_label": "página do autor"
+  },
+  {
+   "author": "Logansam",
+   "character": "Superman",
+   "name": "superman",
+   "request": "Don't take sprites from the ssf file [...] don't use my edits",
+   "url": "http://logansamcave.blogspot.com/",
+   "url_label": "página do autor"
+  },
+  {
+   "author": "Buyog 2099",
+   "character": "Lobo",
+   "name": "Lobo",
+   "request": "Don't host it on your site unless you ASK me first",
+   "url": "https://mugencharacters.ucoz.com/load/comics_characters/14-1-0-113",
+   "url_label": "MUGEN Characters"
+  },
+  {
+   "author": "efrencortes",
+   "character": "Caçador de Marte",
+   "name": "MartianManhunter",
+   "request": "If some mugen community or forum want to host this char, just ask me",
+   "url": "https://mugenfreeforall.com/topic/31041-martian-manhunter-v095-by-efrencortes-jan-5-2017/",
+   "url_label": "Mugen Free For All"
+  },
+  {
+   "author": "Kain the Supreme, Jarrot, Skhsato123 e Arkady",
+   "character": "Loki",
+   "name": "Loki",
+   "request": "o código marca um desenho da Encantor como \"Sprite non authorized\"",
+   "url": "https://mugenfreeforall.com/topic/30903-loki-the-god-of-mischief-by-arkady-skhsato123-12272016/",
+   "url_label": "Mugen Free For All"
+  },
+  {
+   "author": "Rikard",
+   "character": "Megumi",
+   "name": "Rikard_Megumi",
+   "request": "No one is authorized [...] to host *any* of my characters without my explicit and written authorization",
+   "url": "https://mugenfreeforall.com/topic/892-creators-collection-rikard/",
+   "url_label": "coleção no Mugen Free For All"
+  },
+  {
+   "author": "Rikard",
+   "character": "Mika",
+   "name": "Rikard_Mika",
+   "request": "o aviso da Megumi vale para todos os personagens dele",
+   "url": "https://mugenfreeforall.com/topic/892-creators-collection-rikard/",
+   "url_label": "coleção no Mugen Free For All"
+  },
+  {
+   "author": "Rikard e Dark Cloud",
+   "character": "Sachiel",
+   "name": "Rikard_Sachiel",
+   "request": "o aviso da Megumi vale para todos os personagens dele",
+   "url": "https://mugenfreeforall.com/topic/892-creators-collection-rikard/",
+   "url_label": "coleção no Mugen Free For All"
+  },
+  {
+   "author": "k41n7s, Zanna e Rikard",
+   "character": "Kyashan (Casshan)",
+   "name": "Rikard_Kyashan",
+   "request": "o aviso da Megumi vale para todos os personagens dele",
+   "url": "https://mugencharacters.ucoz.com/load/anime_manga_characters/3-1-0-626",
+   "url_label": "MUGEN Characters"
+  }
+ ]
+}

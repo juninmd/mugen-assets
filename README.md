@@ -2,7 +2,7 @@
 
 Personagens, stages e lutadores UMF empacotados em `.zip` para o [ultimate-mugen](https://github.com/juninmd/ultimate-mugen). Conteúdo apenas: ferramentas Python geram prévias, catálogo e a galeria estática. O [Atlas de packs](https://juninmd.github.io/mugen-assets/packs.html) reúne origem, prévias e créditos de cada pacote.
 
-**[Abrir a galeria](https://juninmd.github.io/mugen-assets/)**: busca, filtros por tipo e por pack, créditos, download de cada zip e, nos lutadores UMF, a ficha com atributos, formas e lista de golpes. Quer procurar um golpe entre todos os lutadores? Use o [**Índice de golpes**](https://juninmd.github.io/mugen-assets/moves.html): busca global por comando numpad ou original, filtro por tipo e link direto para a ficha do lutador. Para comparar atributos antes de baixar, use o [**Ranking do roster**](https://juninmd.github.io/mugen-assets/roster.html): ordene os 121 lutadores UMF, filtre por série/elemento e compare dois lado a lado. Antes de montar o roster, explore o [**Mapa de vínculos**](https://juninmd.github.io/mugen-assets/bonds.html): 159 vínculos entre os 95 lutadores UMF com história, rede em SVG e diálogos trilíngues (23 vínculos de 9 personagens não hospedados omitidos). Antes de baixar, abra também o [**Raio-X dos zips**](https://juninmd.github.io/mugen-assets/inventory.html): conteúdo, compressão e requisitos 3D/áudio de cada zip.
+**[Abrir a galeria](https://juninmd.github.io/mugen-assets/)**: busca, filtros por tipo e por pack, créditos, download de cada zip e, nos lutadores UMF, a ficha com atributos, formas e lista de golpes. Quer procurar um golpe entre todos os lutadores? Use o [**Índice de golpes**](https://juninmd.github.io/mugen-assets/moves.html): busca global por comando numpad ou original, filtro por tipo e link direto para a ficha do lutador. Para comparar atributos antes de baixar, use o [**Ranking do roster**](https://juninmd.github.io/mugen-assets/roster.html): ordene os 121 lutadores UMF, filtre por série/elemento e compare dois lado a lado. Antes de montar o roster, explore o [**Mapa de vínculos**](https://juninmd.github.io/mugen-assets/bonds.html): 159 vínculos entre os 95 lutadores UMF com história, rede em SVG e diálogos trilíngues (23 vínculos de 9 personagens não hospedados omitidos). Antes de baixar, abra também o [**Raio-X dos zips**](https://juninmd.github.io/mugen-assets/inventory.html): conteúdo, compressão e requisitos 3D/áudio de cada zip. Quem criou o quê? O [**Créditos e autores**](https://juninmd.github.io/mugen-assets/credits.html) reúne 47 criadores, 157 zips e 987,1 MB, além dos 10 personagens não hospedados e o link oficial de cada autor.
 
 [![Galeria filtrada pelos lutadores do Ultimate MUGEN](docs/screenshots/gallery.png)](https://juninmd.github.io/mugen-assets/)
 
@@ -60,6 +60,9 @@ Nesse clone leve, `catalog.py --check`, `check_previews.py` e o teste das fichas
 - `site/index.html` — galeria estática publicada no GitHub Pages por `.github/workflows/pages.yml`.
 - `site/packs.html` — atlas estático de packs com busca por pack/autor, mosaico de prévias, créditos e link de origem.
 - `site/inventory.html` — Raio-X dos zips: busca, filtros por 3D/voz/áudio/leve/pesado, ordenação e detalhes do conteúdo de cada zip.
+- `tools/credits.py` — gera `credits.json` e o `--check` usado no CI a partir de `catalog.json`, `tools/packs.json`, `PERSONAGENS-NAO-HOSPEDADOS.md` e `tools/native/withheld.py`.
+- `credits.json` — gerado: criadores, packs, totais e os 10 personagens não hospedados com o pedido de cada autor. Nunca editar à mão.
+- `site/credits.html` — diretório de créditos e autores: busca, ordenação por zips/MB, blocos de crédito copiáveis e a lista dos personagens não hospedados.
 
 ## Requisitos
 
@@ -85,6 +88,7 @@ python tools/pack_atlas.py                                       # regenera pack
 python tools/pack_atlas.py --check                               # CI: falha se pack-atlas.json estiver desatualizado
 python tools/zip_inventory.py                                    # regenera zip-inventory.json (raio-x dos zips)
 python tools/zip_inventory.py --check                            # CI: falha se zip-inventory.json estiver desatualizado
+python tools/credits.py [--check]                                # regenera/confere credits.json (créditos, autores e não hospedados)
 python -m unittest discover -s tools -p "test_*.py"               # testes das ferramentas
 ```
 
@@ -157,7 +161,7 @@ Na ficha, `stand`, `crouch` e `air` dizem qual desenho cada botão usa (`"240@3"
 
 ## Adicionar conteúdo
 
-Leia antes o texto que vem com o personagem ou cenário. Se o autor pede autorização para hospedar, ele não entra aqui: vai para [PERSONAGENS-NAO-HOSPEDADOS.md](PERSONAGENS-NAO-HOSPEDADOS.md) e para `tools/native/withheld.py`. Conteúdo de Pokémon e Nintendo também não entra.
+Leia antes o texto que vem com o personagem ou cenário. Se o autor pede autorização para hospedar, ele não entra aqui: vai para [PERSONAGENS-NAO-HOSPEDADOS.md](PERSONAGENS-NAO-HOSPEDADOS.md) e para `tools/native/withheld.py`, e aparece na página [Créditos e autores](https://juninmd.github.io/mugen-assets/credits.html) com o link oficial do autor. Conteúdo de Pokémon e Nintendo também não entra.
 
 Todo zip em `chars/`, `stages/` ou `umf/` precisa de uma print em `previews/<chars|stages|umf>/<mesmo nome>.png` e de uma entrada em `tools/packs.json` com o pack de origem (nome exato ou padrão como `Buckus_*`). O CI bloqueia o PR se:
 
