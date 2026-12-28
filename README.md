@@ -1,8 +1,8 @@
 # mugen-assets
 
-Personagens, stages e lutadores UMF empacotados em `.zip` para o [ultimate-mugen](https://github.com/juninmd/ultimate-mugen). Conteúdo apenas: ferramentas Python geram prévias, catálogo e a galeria estática. O [Atlas de packs](https://juninmd.github.io/mugen-assets/packs.html) reúne origem, prévias e créditos de cada pacote.
+Personagens, stages e lutadores UMF empacotados em `.zip` para o [ultimate-mugen](https://github.com/juninmd/ultimate-mugen). Conteúdo apenas: ferramentas Python geram prévias, catálogo e a galeria estática. O [Atlas de packs](https://juninmd.github.io/mugen-assets/packs.html) reúne origem, prévias e créditos de cada pacote. O [**Guia dos estágios**](https://juninmd.github.io/mugen-assets/stages.html) mostra a trilha declarada, o formato e o estado de cada stage.
 
-**[Abrir a galeria](https://juninmd.github.io/mugen-assets/)**: busca, filtros por tipo e por pack, créditos, download de cada zip e, nos lutadores UMF, a ficha com atributos, formas e lista de golpes. Quer procurar um golpe entre todos os lutadores? Use o [**Índice de golpes**](https://juninmd.github.io/mugen-assets/moves.html): busca global por comando numpad ou original, filtro por tipo e link direto para a ficha do lutador. Para comparar atributos antes de baixar, use o [**Ranking do roster**](https://juninmd.github.io/mugen-assets/roster.html): ordene os 121 lutadores UMF, filtre por série/elemento e compare dois lado a lado. Antes de montar o roster, explore o [**Mapa de vínculos**](https://juninmd.github.io/mugen-assets/bonds.html): 159 vínculos entre os 95 lutadores UMF com história, rede em SVG e diálogos trilíngues (23 vínculos de 9 personagens não hospedados omitidos). Antes de baixar, abra também o [**Raio-X dos zips**](https://juninmd.github.io/mugen-assets/inventory.html): conteúdo, compressão e requisitos 3D/áudio de cada zip. Para entender o que significa cada número e comando, use o [**Manual de mecânicas**](https://juninmd.github.io/mugen-assets/manual.html): notação numpad, tipos de golpe, passivas, arquétipos, força por universo e glossário PT/EN/ES.
+**[Abrir a galeria](https://juninmd.github.io/mugen-assets/)**: busca, filtros por tipo e por pack, créditos, download de cada zip e, nos lutadores UMF, a ficha com atributos, formas e lista de golpes. Quer procurar um golpe entre todos os lutadores? Use o [**Índice de golpes**](https://juninmd.github.io/mugen-assets/moves.html): busca global por comando numpad ou original, filtro por tipo e link direto para a ficha do lutador. Para comparar atributos antes de baixar, use o [**Ranking do roster**](https://juninmd.github.io/mugen-assets/roster.html): ordene os 121 lutadores UMF, filtre por série/elemento e compare dois lado a lado. Já o [**Falas dos lutadores**](https://juninmd.github.io/mugen-assets/lines.html) reúne falas de abertura, provocação, vitória e derrota e os motivos dos 93 lutadores UMF hospedados em português, inglês e espanhol, com busca em qualquer idioma. Antes de montar o roster, explore o [**Mapa de vínculos**](https://juninmd.github.io/mugen-assets/bonds.html): 159 vínculos entre os 95 lutadores UMF com história, rede em SVG e diálogos trilíngues (23 vínculos de 9 personagens não hospedados omitidos). Antes de baixar, abra também o [**Raio-X dos zips**](https://juninmd.github.io/mugen-assets/inventory.html): conteúdo, compressão e requisitos 3D/áudio de cada zip. Quem criou o quê? O [**Créditos e autores**](https://juninmd.github.io/mugen-assets/credits.html) reúne 47 criadores, 157 zips e 987,1 MB, além dos 10 personagens não hospedados e o link oficial de cada autor. Para entender o que significa cada número e comando, use o [**Manual de mecânicas**](https://juninmd.github.io/mugen-assets/manual.html): notação numpad, tipos de golpe, passivas, arquétipos, força por universo e glossário PT/EN/ES. Cada forma de transformação exige o zip do lutador seguinte instalado; veja a [**Árvore de transformações**](https://juninmd.github.io/mugen-assets/evolution.html) com cadeias, custos e zips necessários.
 
 [![Galeria filtrada pelos lutadores do Ultimate MUGEN](docs/screenshots/gallery.png)](https://juninmd.github.io/mugen-assets/)
 
@@ -55,11 +55,17 @@ Nesse clone leve, `catalog.py --check`, `check_previews.py` e o teste das fichas
 - `site/roster.html` — ranking do roster com busca, filtros, ordenação e comparação de dois lutadores lado a lado.
 - `tools/bond_map.py`, `bond-map.json` e `site/bonds.html` — gerador/verificador, dados e página do mapa de vínculos (rivalidades, alianças e diálogos entre os lutadores UMF com história).
 - `pack-atlas.json` — gerado de `catalog.json` + `tools/packs.json`: por pack, zips, MB por tipo, música, autores e prévias do mosaico.
+- `tools/stage_guide.py` — gera e confere (`--check`) `stage-guide.json` a partir de `catalog.json`, `tools/packs.json` e `stages/*.zip`.
+- `stage-guide.json` — gerado: por stage, trilha declarada, estado (`ok`/`silent`/`missing`), formato e bytes da música.
 - `zip-inventory.json` — gerado de `catalog.json` + cada zip: arquivos, extensões, categorias, tamanho descompactado, compressão, maiores arquivos, trecho do README/DEF e flags 3D/voz/leve/pesado. Nunca editar `zip-inventory.json` à mão.
 - `tools/zip_inventory.py` — gera `zip-inventory.json` e o `--check` usado no CI a partir de `catalog.json` e dos zips.
 - `site/index.html` — galeria estática publicada no GitHub Pages por `.github/workflows/pages.yml`.
 - `site/packs.html` — atlas estático de packs com busca por pack/autor, mosaico de prévias, créditos e link de origem.
+- `site/stages.html` — guia estático de trilhas dos estágios.
 - `site/inventory.html` — Raio-X dos zips: busca, filtros por 3D/voz/áudio/leve/pesado, ordenação e detalhes do conteúdo de cada zip.
+- `tools/credits.py` — gera `credits.json` e o `--check` usado no CI a partir de `catalog.json`, `tools/packs.json`, `PERSONAGENS-NAO-HOSPEDADOS.md` e `tools/native/withheld.py`.
+- `credits.json` — gerado: criadores, packs, totais e os 10 personagens não hospedados com o pedido de cada autor. Nunca editar à mão.
+- `site/credits.html` — diretório de créditos e autores: busca, ordenação por zips/MB, blocos de crédito copiáveis e a lista dos personagens não hospedados.
 - `tools/manual.py` — gera e confere `manual.json` a partir de `cards.json`, `catalog.json`, `move-index.json`, `roster-ranking.json`, `tools/native/lexicon.toml`, `tools/levels.toml`, `tools/balance_rules.py` e `tools/native/specs/*.toml`.
 - `manual.json` — gerado: notação numpad, tipos de golpe, elementos, passivas, arquétipos, força por universo e glossário PT/EN/ES. Nunca editar `manual.json` à mão.
 - `site/manual.html` — manual de mecânicas e glossário trilíngue com busca, abas e estado na URL.
@@ -87,15 +93,18 @@ python tools/bond_map.py [--check]                              # regenera/confe
 python tools/manual.py [--check]                                # regenera/confere manual.json (manual de mecânicas e glossário)
 python tools/pack_atlas.py                                       # regenera pack-atlas.json (atlas de packs)
 python tools/pack_atlas.py --check                               # CI: falha se pack-atlas.json estiver desatualizado
+python tools/stage_guide.py                                      # regenera stage-guide.json (guia de trilhas dos estágios)
+python tools/stage_guide.py --check                              # CI: falha se stage-guide.json estiver desatualizado
 python tools/zip_inventory.py                                    # regenera zip-inventory.json (raio-x dos zips)
 python tools/zip_inventory.py --check                            # CI: falha se zip-inventory.json estiver desatualizado
+python tools/credits.py [--check]                                # regenera/confere credits.json (créditos, autores e não hospedados)
 python -m unittest discover -s tools -p "test_*.py"               # testes das ferramentas
 ```
 
 Para ver a galeria no computador, monte a pasta como o `pages.yml` faz e abra http://localhost:8000:
 
 ```bash
-mkdir -p _site && cp site/index.html site/packs.html site/roster.html site/bonds.html site/inventory.html site/manual.html catalog.json cards.json roster-ranking.json bond-map.json manual.json tools/packs.json pack-atlas.json _site/ && cp -r previews _site/
+mkdir -p _site && cp site/index.html site/packs.html site/stages.html site/moves.html site/roster.html site/lines.html site/bonds.html site/inventory.html site/manual.html site/scale-ruler.html site/meter-combo-lab.html catalog.json cards.json move-index.json roster-ranking.json voice-lines.json bond-map.json manual.json tools/packs.json pack-atlas.json stage-guide.json zip-inventory.json scale-ruler.json meter-combo-lab.json _site/ && cp -r previews _site/
 python -m http.server 8000 -d _site
 ```
 
@@ -161,7 +170,7 @@ Na ficha, `stand`, `crouch` e `air` dizem qual desenho cada botão usa (`"240@3"
 
 ## Adicionar conteúdo
 
-Leia antes o texto que vem com o personagem ou cenário. Se o autor pede autorização para hospedar, ele não entra aqui: vai para [PERSONAGENS-NAO-HOSPEDADOS.md](PERSONAGENS-NAO-HOSPEDADOS.md) e para `tools/native/withheld.py`. Conteúdo de Pokémon e Nintendo também não entra.
+Leia antes o texto que vem com o personagem ou cenário. Se o autor pede autorização para hospedar, ele não entra aqui: vai para [PERSONAGENS-NAO-HOSPEDADOS.md](PERSONAGENS-NAO-HOSPEDADOS.md) e para `tools/native/withheld.py`, e aparece na página [Créditos e autores](https://juninmd.github.io/mugen-assets/credits.html) com o link oficial do autor. Conteúdo de Pokémon e Nintendo também não entra.
 
 Todo zip em `chars/`, `stages/` ou `umf/` precisa de uma print em `previews/<chars|stages|umf>/<mesmo nome>.png` e de uma entrada em `tools/packs.json` com o pack de origem (nome exato ou padrão como `Buckus_*`). O CI bloqueia o PR se:
 
@@ -172,10 +181,10 @@ Todo zip em `chars/`, `stages/` ou `umf/` precisa de uma print em `previews/<cha
 
 ## CI e publicação
 
-- `.github/workflows/previews.yml` roda em PRs e pushes na `main`: `check_previews.py`, `catalog.py --check` e a suíte de testes.
+- `.github/workflows/previews.yml` roda em PRs e pushes na `main`: `check_previews.py`, `catalog.py --check`, `stage_guide.py --check` e a suíte de testes.
 - `.github/workflows/validate.yml` chama o `reusable-validate.yml` do `juninmd/base-actions` em PRs, rodando validação e auditoria do repositório.
 - `.github/workflows/security.yml`, `sast.yml` e `comments-scan.yml` chamam os guardrails de segurança do `juninmd/base-actions` (histórico git, filesystem e comentários/issues).
-- `.github/workflows/pages.yml` monta e publica a galeria em https://juninmd.github.io/mugen-assets/ a partir de `site/`, `catalog.json`, `tools/packs.json` e `previews/`.
+- `.github/workflows/pages.yml` monta e publica a galeria e o guia dos estágios em https://juninmd.github.io/mugen-assets/ a partir de `site/`, `catalog.json`, `tools/packs.json`, `stage-guide.json` e `previews/`.
 
 <!-- catalog:start -->
 <!-- Gerado por tools/catalog.py a partir dos zips e de tools/packs.json. Não edite à mão. -->

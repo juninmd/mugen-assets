@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mugen-assets · paletas e colorways</title>
+<meta name="description" content="Colorways oficiais dos lutadores UMF do mugen-assets: paletas nomeadas, hex copiável e comparação P1 x P2.">
+<style>
+:root{color-scheme:dark;--bg:#120b1c;--panel:#22173a;--ink:#f3eefc;--mut:#b9add6;--line:rgb(255 255 255/.14);--acc:#c6ff3d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header,main{max-width:1240px;margin:auto;padding:16px max(4vw,16px)}
+main{padding-bottom:96px}
+h1{font-size:clamp(26px,4vw,40px);margin:8px 0 4px}
+h2{font-size:20px;margin:0}
+.mut{color:var(--mut)}
+.small{font-size:13px}
+input[type=search]{width:100%;min-height:44px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chips button,.cmpbtn,.swatch,.linkbtn{font:inherit;color:inherit;cursor:pointer}
+.chips button,.cmpbtn{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:none;font-size:14px}
+.chips button[aria-pressed=true],.cmpbtn[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.cmpbtn{font-weight:600}
+.cmpbtn.small{min-height:34px;padding:4px 12px;font-size:13px}
+.linkbtn{min-height:36px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:none;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px;padding:0;list-style:none}
+.card{display:grid;gap:10px;padding:12px;border-radius:14px;border:1px solid var(--line);background:var(--panel)}
+.card>img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#0c0714;border-radius:10px}
+.cardhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.cardhead h2{font-size:18px;overflow-wrap:anywhere}
+.pills{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:1px 8px;color:var(--mut);overflow-wrap:anywhere}
+.pill i,.dot{display:inline-block;width:12px;height:12px;border-radius:3px;border:1px solid rgb(255 255 255/.3)}
+.pal{display:grid;gap:4px}
+.plabel{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+.swatches{display:flex;flex-wrap:wrap;gap:6px}
+.swatch{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:#0c0714;font-size:12px;text-align:left}
+.swatch:hover,.linkbtn:hover{border-color:var(--acc)}
+.swatch i{width:18px;height:18px;border-radius:4px;border:1px solid rgb(255 255 255/.25);display:block;flex:none}
+.swatch code{font:11px/1.2 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--mut)}
+.swatch .slot{font-weight:600}
+.accrow{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mut)}
+.cmp-grid{display:grid;gap:4px}
+.cmp-head,.cmp-row{display:grid;grid-template-columns:88px minmax(0,1fr) minmax(0,1fr) 18px;gap:6px;align-items:center;padding:4px 6px;border-radius:8px;border:1px solid transparent}
+.cmp-head{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
+.cmp-row{font-size:12px;border-color:var(--line)}
+.cmp-row.diff{background:rgb(198 255 61/.1);border-color:var(--acc)}
+.cmp-row .slot{color:var(--mut);font-weight:600;overflow-wrap:anywhere}
+.cmp-row .neq{color:var(--acc);font-weight:700;text-align:center}
+.swatch.mini{width:100%;justify-content:flex-start;padding:3px 5px;min-height:32px}
+.swatch.mini code{overflow-wrap:anywhere}
+.miss{color:var(--mut)}
+#compare{margin-top:16px}
+.cmp-panel{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:18px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+.cmp-panel figure{margin:0;display:grid;gap:10px;align-content:start}
+.cmp-panel figure img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#0c0714;border-radius:12px}
+.cmp-panel figcaption{display:grid;gap:8px}
+.cmp-cols{display:grid;gap:4px;align-content:start}
+#status{min-height:24px;font-size:13px;color:var(--acc)}
+body.focused .hidecmp{display:none}
+@media(max-width:760px){.cmp-panel{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+<p class="mut"><a href="index.html">← Galeria</a></p>
+<h1>Paletas e colorways</h1>
+<p class="mut" id="totals" aria-live="polite">Carregando…</p>
+<p class="mut">As colorways oficiais dos lutadores UMF: swatches nomeados com hex copiável com um clique e comparação Paleta 1 × Paleta 2 lado a lado. Dados de <a href="palette-studio.json">palette-studio.json</a>.</p>
+<label class="mut hidecmp" for="q">Buscar lutador, série ou cor</label>
+<input type="search" id="q" class="hidecmp" autocomplete="off" placeholder="Ex.: Akio, dojo, #f0d040">
+<div class="chips hidecmp" role="group" aria-label="Série" id="series"></div>
+<div class="chips" role="group" aria-label="Modo de comparação">
+<button type="button" class="cmpbtn" id="cmp" aria-pressed="false">Comparar P1 × P2</button>
+</div>
+<p class="mut" id="count" aria-live="polite">Carregando…</p>
+<p id="status" aria-live="polite"></p>
+</header>
+<main>
+<section id="compare" hidden aria-labelledby="compare-title"></section>
+<ul class="grid" id="grid"><li class="mut">Carregando…</li></ul>
+</main>
+<script>
+{
+const SLOTS = ["hair", "top", "top2", "pants", "glove", "boot", "belt", "cloth", "trim", "aura", "energy", "accent", "eye", "skin", "undershirt", "wrap", "hilt", "metal", "legs", "mask", "visor", "hat", "horn", "weapon"];
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const plain = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[_-]+/g, " ");
+const $ = (id) => document.getElementById(id);
+let totals = {}, fighters = [], seriesList = [], query = "", serie = "", selectedF = "", cmp = false;
+
+const announce = (msg) => { $("status").textContent = msg; };
+const copyHex = async (hex, slot) => {
+  const label = slot ? `${hex} (${slot})` : hex;
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(hex);
+    } else if (!fallbackCopy(hex)) {
+      throw new Error("sem clipboard");
+    }
+    announce(`Copiado ${label}`);
+  } catch {
+    announce(fallbackCopy(hex) ? `Copiado ${label}` : `Não foi possível copiar ${label}`);
+  }
+};
+const fallbackCopy = (text) => {
+  try {
+    const area = document.createElement("textarea");
+    area.value = text;
+    area.setAttribute("readonly", "");
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    document.body.append(area);
+    area.select();
+    const ok = document.execCommand("copy");
+    area.remove();
+    return ok;
+  } catch {
+    return false;
+  }
+};
+const slotUnion = (p1, p2) => {
+  const keys = new Set([...Object.keys(p1 || {}), ...Object.keys(p2 || {})]);
+  return [...SLOTS.filter((s) => keys.has(s)), ...[...keys].filter((s) => !SLOTS.includes(s)).sort()];
+};
+const orderedSlots = (palette) => slotUnion(palette, {});
+const swatch = (hex, slot, mini) => {
+  if (!hex) return '<span class="miss" aria-label="Cor ausente">—</span>';
+  const label = `Copiar ${hex} (${slot})`;
+  const cls = mini ? "swatch mini" : "swatch";
+  const name = mini ? "" : `<span class="slot">${esc(slot)}</span>`;
+  return `<button type="button" class="${cls}" data-hex="${esc(hex)}" data-slot="${esc(slot)}" aria-label="${esc(label)}">` +
+    `<i style="background:${esc(hex)}" aria-hidden="true"></i>${name}<code>${esc(hex)}</code></button>`;
+};
+const basePills = (f) => {
+  const pills = [];
+  if (f.s) pills.push(`<span class="pill">${esc(f.s)}</span>`);
+  if (f.color) pills.push(`<span class="pill"><i style="background:${esc(f.color)}" aria-hidden="true"></i>${esc(f.color)}</span>`);
+  return `<div class="pills">${pills.join("")}</div>`;
+};
+const awakeningRow = (f) => f.awakening_accent
+  ? `<div class="accrow"><span>Acento de despertar</span>${swatch(f.awakening_accent, "despertar", false)}</div>` : "";
+const paletteRows = (f) => (f.palettes || []).slice(0, 2).map((pal, i) =>
+  `<div class="pal"><span class="plabel">Paleta ${i + 1}</span><div class="swatches">` +
+  orderedSlots(pal).map((slot) => swatch(pal[slot], slot, false)).join("") + `</div></div>`).join("");
+const compareRows = (f) => {
+  const [p1, p2] = [f.palettes?.[0] || {}, f.palettes?.[1] || {}];
+  const rows = slotUnion(p1, p2).map((slot) => {
+    const a = p1[slot], b = p2[slot], diff = a !== b;
+    return `<div class="cmp-row${diff ? " diff" : ""}"><span class="slot">${esc(slot)}</span>` +
+      `<span>${swatch(a, slot, true)}</span><span>${swatch(b, slot, true)}</span>` +
+      `<span class="neq" aria-label="${diff ? "cores diferentes" : "cores iguais"}">${diff ? "≠" : ""}</span></div>`;
+  }).join("");
+  return `<div class="cmp-grid"><div class="cmp-head"><span>Slot</span><span>Paleta 1</span><span>Paleta 2</span><span></span></div>${rows}</div>`;
+};
+const card = (f) => `<li class="card">` +
+  `<img src="${esc(f.preview)}" alt="" loading="lazy" decoding="async" width="480" height="270">` +
+  `<div class="cardhead"><h2>${esc(f.n)}</h2>${basePills(f)}</div>` +
+  `<p class="mut small" style="margin:0">${esc(f.f)}</p>` +
+  awakeningRow(f) + (cmp ? compareRows(f) : paletteRows(f)) +
+  `<div><button type="button" class="cmpbtn small" data-compare="${esc(f.f)}">Comparar lado a lado</button></div></li>`;
+const matches = (f) => {
+  if (serie && f.s !== serie) return false;
+  if (selectedF && f.f !== selectedF) return false;
+  const words = plain(query).trim().split(/\s+/).filter(Boolean);
+  return words.every((w) => (f._text || "").includes(w));
+};
+const comparePanel = (f) => {
+  const [p1, p2] = [f.palettes?.[0] || {}, f.palettes?.[1] || {}];
+  const slots = slotUnion(p1, p2);
+  const diffs = slots.filter((s) => p1[s] !== p2[s]).length;
+  return `<button type="button" class="linkbtn" id="cmp-back">← Ver todos os lutadores</button>` +
+    `<div class="cmp-panel"><figure>` +
+    `<img src="${esc(f.preview)}" alt="" width="480" height="270" decoding="async">` +
+    `<figcaption><h2 id="compare-title">${esc(f.n)}</h2>${basePills(f)}${awakeningRow(f)}` +
+    `<p class="mut small">${esc(slots.length)} slots · ${esc(diffs)} cores diferentes entre Paleta 1 e Paleta 2</p></figcaption></figure>` +
+    `<div class="cmp-cols">${compareRows(f)}` +
+    `<p class="mut small">Clique em um swatch para copiar o hex.</p></div></div>`;
+};
+const syncChips = () => {
+  for (const b of $("series").children) b.setAttribute("aria-pressed", String(b.dataset.s === serie));
+  $("cmp").setAttribute("aria-pressed", String(cmp));
+};
+const render = () => {
+  const chosen = selectedF ? fighters.find((f) => f.f === selectedF) : null;
+  const showCompare = !!(cmp && chosen);
+  document.body.classList.toggle("focused", showCompare);
+  $("compare").hidden = !showCompare;
+  $("compare").innerHTML = showCompare ? comparePanel(chosen) : "";
+  $("grid").hidden = showCompare;
+  const shown = fighters.filter(matches);
+  $("count").textContent = `${shown.length} de ${fighters.length} lutadores` +
+    (serie ? ` · série ${serie}` : "") + (selectedF ? ` · ${selectedF}` : "");
+  $("grid").innerHTML = shown.map(card).join("") || '<li class="mut">Nenhum lutador encontrado.</li>';
+};
+const saveUrl = () => {
+  const params = new URLSearchParams();
+  if (query.trim()) params.set("q", query.trim());
+  if (serie) params.set("serie", serie);
+  if (selectedF) params.set("f", selectedF);
+  if (cmp) params.set("cmp", "1");
+  const qs = params.toString();
+  history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
+};
+const readUrl = () => {
+  const params = new URLSearchParams(location.search);
+  query = params.get("q") || "";
+  const rawSerie = params.get("serie") || "";
+  serie = seriesList.includes(rawSerie) ? rawSerie : "";
+  const rawF = params.get("f") || "";
+  selectedF = fighters.some((f) => f.f === rawF) ? rawF : "";
+  cmp = params.get("cmp") === "1";
+  $("q").value = query;
+  syncChips();
+  render();
+};
+const buildChips = () => {
+  seriesList = [...new Set(fighters.map((f) => f.s).filter(Boolean))].sort((a, b) => a.localeCompare(b, "pt-BR"));
+  $("series").innerHTML = [""].concat(seriesList).map((s) =>
+    `<button type="button" data-s="${esc(s)}" aria-pressed="false">${esc(s || "Todas")}</button>`).join("");
+};
+const onSwatch = (e) => {
+  const b = e.target.closest(".swatch[data-hex]");
+  if (!b) return false;
+  copyHex(b.dataset.hex, b.dataset.slot || "");
+  return true;
+};
+$("q").addEventListener("input", (e) => { query = e.target.value; saveUrl(); render(); });
+$("series").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-s]");
+  if (!b) return;
+  serie = serie === b.dataset.s ? "" : b.dataset.s;
+  syncChips();
+  saveUrl();
+  render();
+});
+$("cmp").addEventListener("click", () => {
+  cmp = !cmp;
+  syncChips();
+  saveUrl();
+  render();
+});
+$("grid").addEventListener("click", (e) => {
+  if (onSwatch(e)) return;
+  const b = e.target.closest("[data-compare]");
+  if (!b) return;
+  selectedF = b.dataset.compare;
+  cmp = true;
+  syncChips();
+  saveUrl();
+  render();
+});
+$("compare").addEventListener("click", (e) => {
+  if (onSwatch(e)) return;
+  if (e.target.closest("#cmp-back")) {
+    selectedF = "";
+    saveUrl();
+    render();
+  }
+});
+addEventListener("popstate", readUrl);
+fetch("palette-studio.json")
+  .then((r) => {
+    if (!r.ok) throw new Error(String(r.status));
+    return r.json();
+  })
+  .then((data) => {
+    totals = data.totals || {};
+    fighters = Array.isArray(data.fighters) ? data.fighters : [];
+    for (const f of fighters) {
+      const vals = [f.n, f.f, f.s, f.color, f.awakening_accent || ""];
+      for (const pal of f.palettes || []) {
+        for (const [slot, hex] of Object.entries(pal || {})) vals.push(slot, hex);
+      }
+      f._text = plain(vals.join(" "));
+    }
+    $("totals").textContent = `${totals.fighters ?? fighters.length} lutadores · ` +
+      `${totals.palettes ?? 0} colorways · ${totals.slots ?? 0} slots`;
+    buildChips();
+    readUrl();
+  })
+  .catch(() => {
+    $("totals").textContent = "Não foi possível carregar palette-studio.json.";
+    $("count").textContent = "";
+    $("grid").innerHTML = '<li class="mut">Não foi possível carregar palette-studio.json.</li>';
+  });
+document.currentScript.textContent = "";
+}
+</script>
+</body>
+</html>

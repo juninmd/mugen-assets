@@ -1,0 +1,770 @@
+{
+ "fighters": [
+  {
+   "awakening_accent": "#ffd84a",
+   "color": "#e0303a",
+   "f": "Akio_UMF",
+   "n": "Akio",
+   "palettes": [
+    {
+     "aura": "#ffe14f",
+     "energy": "#ffe14f",
+     "glove": "#2a5ad0",
+     "hair": "#f0d040",
+     "pants": "#2a5ad0",
+     "top": "#f4f2ea",
+     "top2": "#2a5ad0"
+    },
+    {
+     "aura": "#c070ff",
+     "energy": "#c070ff",
+     "glove": "#f0f0f0",
+     "hair": "#3a3a48",
+     "pants": "#24242e",
+     "top": "#5a2a8a",
+     "top2": "#f0f0f0"
+    }
+   ],
+   "preview": "previews/umf/Akio_UMF.png",
+   "s": "Dojo da Queda Estelar"
+  },
+  {
+   "awakening_accent": "#ffd36b",
+   "color": "#d4882a",
+   "f": "Bruno_UMF",
+   "n": "Bruno",
+   "palettes": [
+    {
+     "accent": "#d8d8e0",
+     "boot": "#e8e8f0",
+     "hair": "#e0c070",
+     "pants": "#2a5ad0",
+     "skin": "#f0c8a8",
+     "top": "#2a5ad0",
+     "top2": "#2a5ad0"
+    },
+    {
+     "accent": "#40c040",
+     "boot": "#40c040",
+     "hair": "#1a1a22",
+     "pants": "#1a1a22",
+     "skin": "#9a6040",
+     "top": "#1a1a22",
+     "top2": "#40c040"
+    }
+   ],
+   "preview": "previews/umf/Bruno_UMF.png",
+   "s": "Federação do Ringue de Ferro"
+  },
+  {
+   "awakening_accent": "#ffd6eb",
+   "color": "#ff7ab8",
+   "f": "Byakuren_UMF",
+   "n": "Byakuren",
+   "palettes": [
+    {
+     "accent": "#ff9eb6",
+     "aura": "#ff4d79",
+     "belt": "#ff3864",
+     "boot": "#241822",
+     "cloth": "#241822",
+     "energy": "#ff4d79",
+     "eye": "#ff3864",
+     "hair": "#f4eaf2",
+     "hilt": "#ff3864",
+     "pants": "#1c0810",
+     "top": "#2b0d18",
+     "top2": "#241822",
+     "trim": "#ff3864",
+     "undershirt": "#12040a"
+    },
+    {
+     "accent": "#fff4cc",
+     "aura": "#ffe48a",
+     "belt": "#ffd25a",
+     "boot": "#f4f6fc",
+     "cloth": "#e8eefc",
+     "energy": "#ffe48a",
+     "eye": "#ffd25a",
+     "hair": "#1a2238",
+     "hilt": "#ffd25a",
+     "pants": "#0b1222",
+     "top": "#101a2e",
+     "top2": "#f4f6fc",
+     "trim": "#ffd25a",
+     "undershirt": "#080d18"
+    }
+   ],
+   "preview": "previews/umf/Byakuren_UMF.png",
+   "s": "Santuário das Mil Pétalas"
+  },
+  {
+   "awakening_accent": "#e6ffd8",
+   "color": "#2a9a4a",
+   "f": "Daichi_UMF",
+   "n": "Daichi",
+   "palettes": [
+    {
+     "aura": "#7ad8ff",
+     "belt": "#f0f0f0",
+     "energy": "#7ad8ff",
+     "eye": "#2a4ab8",
+     "hair": "#1e1e26",
+     "pants": "#1a1a24",
+     "top": "#2a4ab8",
+     "top2": "#f0f0f0",
+     "trim": "#1a1a24",
+     "wrap": "#1a1a24"
+    },
+    {
+     "aura": "#ff7a3a",
+     "belt": "#8a1e1e",
+     "energy": "#ff7a3a",
+     "eye": "#c02a2a",
+     "hair": "#f0f0f0",
+     "pants": "#8a1e1e",
+     "top": "#e8e4d8",
+     "top2": "#8a1e1e",
+     "trim": "#8a1e1e",
+     "wrap": "#e8e4d8"
+    }
+   ],
+   "preview": "previews/umf/Daichi_UMF.png",
+   "s": "Lendas do Punho do Pico Celeste"
+  },
+  {
+   "awakening_accent": "#ffb03a",
+   "color": "#8a2ad8",
+   "f": "Garan_UMF",
+   "n": "Garan",
+   "palettes": [
+    {
+     "accent": "#c02a2a",
+     "aura": "#ff6a2a",
+     "energy": "#ff6a2a",
+     "eye": "#ff4a2a",
+     "hair": "#1a1a24",
+     "metal": "#6a6a78",
+     "pants": "#e8e0d0",
+     "skin": "#4a6ab8"
+    },
+    {
+     "accent": "#e0e0e0",
+     "aura": "#5aff8a",
+     "energy": "#5aff8a",
+     "eye": "#ff2a8a",
+     "hair": "#f0d050",
+     "metal": "#3a4a3a",
+     "pants": "#1a2a1a",
+     "skin": "#5a8a4a"
+    }
+   ],
+   "preview": "previews/umf/Garan_UMF.png",
+   "s": "Lendas do Portão de Cinzas"
+  },
+  {
+   "awakening_accent": "#e9dcff",
+   "color": "#6a3aa8",
+   "f": "Haruki_UMF",
+   "n": "Haruki",
+   "palettes": [
+    {
+     "accent": "#c0c8d0",
+     "aura": "#8ad0ff",
+     "cloth": "#c0c8d0",
+     "energy": "#8ad0ff",
+     "eye": "#3a7ab8",
+     "glove": "#e8eef4",
+     "hair": "#1a1a20",
+     "top": "#1e3a5a",
+     "top2": "#e8eef4",
+     "trim": "#c0c8d0"
+    },
+    {
+     "accent": "#2a6a4a",
+     "aura": "#9affb0",
+     "cloth": "#2a6a4a",
+     "energy": "#9affb0",
+     "eye": "#2a8a5a",
+     "glove": "#f0e4c8",
+     "hair": "#d8b070",
+     "top": "#7a3a1e",
+     "top2": "#f0e4c8",
+     "trim": "#2a6a4a"
+    }
+   ],
+   "preview": "previews/umf/Haruki_UMF.png",
+   "s": "Arquivos da Biblioteca do Crepúsculo"
+  },
+  {
+   "awakening_accent": "#ff5a4a",
+   "color": "#1aa8a0",
+   "f": "Jin_UMF",
+   "n": "Jin",
+   "palettes": [
+    {
+     "aura": "#ffb05a",
+     "boot": "#1a2440",
+     "cloth": "#f0f0f0",
+     "energy": "#ffb05a",
+     "eye": "#e86a1a",
+     "hair": "#3a2414",
+     "legs": "#1a2440",
+     "pants": "#1a2440",
+     "top": "#e86a1a",
+     "top2": "#1a2440",
+     "trim": "#1a2440"
+    },
+    {
+     "aura": "#c08aff",
+     "boot": "#3a3a48",
+     "cloth": "#7a3ad8",
+     "energy": "#c08aff",
+     "eye": "#7a3ad8",
+     "hair": "#d8dce8",
+     "legs": "#e8e4f0",
+     "pants": "#e8e4f0",
+     "top": "#3a3a48",
+     "top2": "#e8e4f0",
+     "trim": "#e8e4f0"
+    }
+   ],
+   "preview": "previews/umf/Jin_UMF.png",
+   "s": "Ventos da Vila Escondida no Vale"
+  },
+  {
+   "awakening_accent": "#dff8ff",
+   "color": "#2f8f9d",
+   "f": "Kaito_UMF",
+   "n": "Kaito",
+   "palettes": [
+    {
+     "hair": "#1a1a22",
+     "pants": "#3a2a2a",
+     "top": "#b8433a",
+     "top2": "#f4f0e6",
+     "trim": "#6a1e1a"
+    },
+    {
+     "hair": "#c0c6d0",
+     "pants": "#e8e2d2",
+     "skin": "#f0c8a0",
+     "top": "#e8e2d2",
+     "top2": "#3a68d8",
+     "trim": "#a8a090"
+    }
+   ],
+   "preview": "previews/umf/Kaito_UMF.png",
+   "s": "Crônicas da Estrada da Tempestade"
+  },
+  {
+   "awakening_accent": "#d8f0ff",
+   "color": "#3a7ad8",
+   "f": "Kaname_UMF",
+   "n": "Kaname",
+   "palettes": [
+    {
+     "accent": "#e04a4a",
+     "aura": "#ff6a6a",
+     "belt": "#e04a4a",
+     "boot": "#1a1a22",
+     "cloth": "#1a1a22",
+     "energy": "#ff6a6a",
+     "eye": "#e04a4a",
+     "hair": "#e8e4ee",
+     "hilt": "#e04a4a",
+     "pants": "#1a0a10",
+     "top": "#2a0e16",
+     "top2": "#e8e0e0",
+     "trim": "#e04a4a",
+     "undershirt": "#120608"
+    },
+    {
+     "accent": "#8ae070",
+     "aura": "#a8ff8a",
+     "belt": "#8ae070",
+     "cloth": "#f2ead8",
+     "energy": "#a8ff8a",
+     "eye": "#4aa83a",
+     "hair": "#4a2a18",
+     "hilt": "#2a4a2a",
+     "pants": "#1a2a1a",
+     "top": "#2a4a2a",
+     "top2": "#f2ead8",
+     "trim": "#8ae070",
+     "undershirt": "#102010"
+    }
+   ],
+   "preview": "previews/umf/Kaname_UMF.png",
+   "s": "Crônicas da Lâmina do Inverno Eterno"
+  },
+  {
+   "awakening_accent": "#ffe08a",
+   "color": "#2aa86a",
+   "f": "Lian_UMF",
+   "n": "Lian",
+   "palettes": [
+    {
+     "accent": "#f4ece0",
+     "aura": "#ff8aa8",
+     "energy": "#ff8aa8",
+     "eye": "#c8203a",
+     "pants": "#1e1a22",
+     "top": "#c8203a",
+     "trim": "#f4ece0",
+     "wrap": "#f4ece0"
+    },
+    {
+     "accent": "#e0e0f0",
+     "aura": "#8ab0ff",
+     "energy": "#8ab0ff",
+     "eye": "#2a3ab8",
+     "hair": "#5a3020",
+     "pants": "#e0e0f0",
+     "top": "#2a3ab8",
+     "trim": "#e0e0f0",
+     "wrap": "#e0e0f0"
+    }
+   ],
+   "preview": "previews/umf/Lian_UMF.png",
+   "s": "Contos da Lanterna de Jade"
+  },
+  {
+   "awakening_accent": "#bff2ff",
+   "color": "#1e5aa8",
+   "f": "Marlow_UMF",
+   "n": "Marlow",
+   "palettes": [
+    {
+     "accent": "#e0e0e8",
+     "aura": "#ff7a4a",
+     "cloth": "#1a1a22",
+     "energy": "#ff7a4a",
+     "hair": "#d8c090",
+     "hat": "#2a1a1a",
+     "pants": "#2a2a32",
+     "top": "#7a1a24",
+     "trim": "#e0e0e8"
+    },
+    {
+     "accent": "#d8a830",
+     "aura": "#6affd0",
+     "cloth": "#2a8a6a",
+     "energy": "#6affd0",
+     "hair": "#1a1a22",
+     "hat": "#f0ece0",
+     "pants": "#2a3a4a",
+     "top": "#f0ece0",
+     "trim": "#2a8a6a"
+    }
+   ],
+   "preview": "previews/umf/Marlow_UMF.png",
+   "s": "Corsários do Vento Salgado"
+  },
+  {
+   "awakening_accent": null,
+   "color": "#ca902c",
+   "f": "NPC_Brute_UMF",
+   "n": "NPC Brute",
+   "palettes": [
+    {
+     "accent": "#affc32",
+     "aura": "#fff12a",
+     "boot": "#322832",
+     "energy": "#e9ff60",
+     "hair": "#3d3d15",
+     "pants": "#ca902c",
+     "top": "#ca902c",
+     "top2": "#ca902c",
+     "wrap": "#f6fceb"
+    },
+    {
+     "accent": "#32affc",
+     "aura": "#2afff1",
+     "boot": "#323228",
+     "energy": "#60e9ff",
+     "hair": "#153d3d",
+     "pants": "#2cca90",
+     "top": "#2cca90",
+     "top2": "#2cca90",
+     "wrap": "#ebf6fc"
+    }
+   ],
+   "preview": "previews/umf/NPC_Brute_UMF.png",
+   "s": "Story Mode · Street Thugs"
+  },
+  {
+   "awakening_accent": null,
+   "color": "#718b30",
+   "f": "NPC_Colossus_UMF",
+   "n": "NPC Colossus",
+   "palettes": [
+    {
+     "aura": "#e6466a",
+     "belt": "#1d201a",
+     "boot": "#262626",
+     "energy": "#e6466a",
+     "hair": "#c2cfcb",
+     "pants": "#dad0d2",
+     "top": "#718b30",
+     "top2": "#1d201a",
+     "trim": "#dad0d2",
+     "wrap": "#dad0d2"
+    },
+    {
+     "aura": "#6ae646",
+     "belt": "#1a1d20",
+     "boot": "#262626",
+     "energy": "#6ae646",
+     "hair": "#cbc2cf",
+     "pants": "#d2dad0",
+     "top": "#30718b",
+     "top2": "#1a1d20",
+     "trim": "#d2dad0",
+     "wrap": "#d2dad0"
+    }
+   ],
+   "preview": "previews/umf/NPC_Colossus_UMF.png",
+   "s": "Story Mode · Street Thugs"
+  },
+  {
+   "awakening_accent": null,
+   "color": "#7a4e2a",
+   "f": "NPC_Phantom_UMF",
+   "n": "NPC Phantom",
+   "palettes": [
+    {
+     "accent": "#cccbc7",
+     "aura": "#cc8569",
+     "boot": "#1c1d17",
+     "cloth": "#3f84b1",
+     "energy": "#cc8569",
+     "hair": "#171918",
+     "legs": "#1c1d17",
+     "pants": "#1c1d17",
+     "top": "#7a4e2a",
+     "top2": "#1c1d17",
+     "trim": "#1c1d17",
+     "wrap": "#2d2e26"
+    },
+    {
+     "accent": "#c7cccb",
+     "aura": "#69cc85",
+     "boot": "#171c1d",
+     "cloth": "#b13f84",
+     "energy": "#69cc85",
+     "hair": "#181719",
+     "legs": "#171c1d",
+     "pants": "#171c1d",
+     "top": "#2a7a4e",
+     "top2": "#171c1d",
+     "trim": "#171c1d",
+     "wrap": "#262d2e"
+    }
+   ],
+   "preview": "previews/umf/NPC_Phantom_UMF.png",
+   "s": "Story Mode · Street Thugs"
+  },
+  {
+   "awakening_accent": null,
+   "color": "#968435",
+   "f": "NPC_Razor_UMF",
+   "n": "NPC Razor",
+   "palettes": [
+    {
+     "accent": "#3be06a",
+     "aura": "#eaff5c",
+     "boot": "#483f20",
+     "cloth": "#3be06a",
+     "energy": "#eaff5c",
+     "glove": "#483f20",
+     "hair": "#56531f",
+     "hilt": "#3be06a",
+     "legs": "#5e5129",
+     "mask": "#483f20",
+     "pants": "#5e5129",
+     "top": "#968435",
+     "top2": "#3be06a",
+     "trim": "#3be06a"
+    },
+    {
+     "accent": "#6a3be0",
+     "aura": "#5ceaff",
+     "boot": "#20483f",
+     "cloth": "#6a3be0",
+     "energy": "#5ceaff",
+     "glove": "#20483f",
+     "hair": "#1f5653",
+     "hilt": "#6a3be0",
+     "legs": "#295e51",
+     "mask": "#20483f",
+     "pants": "#295e51",
+     "top": "#359684",
+     "top2": "#6a3be0",
+     "trim": "#6a3be0"
+    }
+   ],
+   "preview": "previews/umf/NPC_Razor_UMF.png",
+   "s": "Story Mode · Street Thugs"
+  },
+  {
+   "awakening_accent": null,
+   "color": "#261b20",
+   "f": "NPC_Spitfire_UMF",
+   "n": "NPC Spitfire",
+   "palettes": [
+    {
+     "aura": "#cd3dff",
+     "boot": "#36292e",
+     "energy": "#cd3dff",
+     "glove": "#7ae01e",
+     "hair": "#7ae01e",
+     "pants": "#6e5866",
+     "top": "#261b20",
+     "top2": "#7ae01e",
+     "trim": "#7ae01e"
+    },
+    {
+     "aura": "#ffcd3d",
+     "boot": "#2e3629",
+     "energy": "#ffcd3d",
+     "glove": "#1e7ae0",
+     "hair": "#1e7ae0",
+     "pants": "#666e58",
+     "top": "#20261b",
+     "top2": "#1e7ae0",
+     "trim": "#1e7ae0"
+    }
+   ],
+   "preview": "previews/umf/NPC_Spitfire_UMF.png",
+   "s": "Story Mode · Street Thugs"
+  },
+  {
+   "awakening_accent": "#ff9ab0",
+   "color": "#c8102e",
+   "f": "Oboro_UMF",
+   "n": "Oboro",
+   "palettes": [
+    {
+     "accent": "#5a1ec0",
+     "aura": "#a06aff",
+     "belt": "#5a1ec0",
+     "cloth": "#4a4456",
+     "energy": "#a06aff",
+     "eye": "#8a4aff",
+     "hair": "#e8e4ee",
+     "hilt": "#5a1ec0",
+     "top": "#cfc6d8",
+     "top2": "#5a1ec0",
+     "trim": "#5a1ec0",
+     "undershirt": "#120608"
+    },
+    {
+     "accent": "#d8a024",
+     "aura": "#a8ff8a",
+     "belt": "#d8a024",
+     "cloth": "#f2ead8",
+     "energy": "#a8ff8a",
+     "eye": "#4aa83a",
+     "hair": "#8a4a22",
+     "hilt": "#d8a024",
+     "top": "#1e4a34",
+     "top2": "#d8a024",
+     "trim": "#d8a024",
+     "undershirt": "#102010"
+    }
+   ],
+   "preview": "previews/umf/Oboro_UMF.png",
+   "s": "Eclipse Escarlate — Chefe Final"
+  },
+  {
+   "awakening_accent": "#ffe4e0",
+   "color": "#c8203c",
+   "f": "Shion_UMF",
+   "n": "Shion",
+   "palettes": [
+    {
+     "aura": "#5aa0ff",
+     "cloth": "#3048b0",
+     "energy": "#5aa0ff",
+     "eye": "#3048b0",
+     "hair": "#1a1820",
+     "hilt": "#3048b0",
+     "pants": "#c8c4cc",
+     "top": "#e8e4ec",
+     "trim": "#3048b0",
+     "undershirt": "#c8c4cc",
+     "weapon": "#c8ccd8"
+    },
+    {
+     "aura": "#ffcc33",
+     "cloth": "#e0b030",
+     "energy": "#ffcc33",
+     "eye": "#e0b030",
+     "hair": "#f0e0c0",
+     "hilt": "#e0b030",
+     "pants": "#1a1024",
+     "top": "#2a1838",
+     "trim": "#e0b030",
+     "undershirt": "#3a2448"
+    }
+   ],
+   "preview": "previews/umf/Shion_UMF.png",
+   "s": "Réquiem da Lua Pálida"
+  },
+  {
+   "awakening_accent": "#ffb0e8",
+   "color": "#8a3ac8",
+   "f": "Suzume_UMF",
+   "n": "Suzume",
+   "palettes": [
+    {
+     "aura": "#4fc8ff",
+     "boot": "#2a2a36",
+     "cloth": "#2a8ad8",
+     "energy": "#4fc8ff",
+     "glove": "#2a2a36",
+     "hair": "#d8c8f0",
+     "mask": "#2a2a36",
+     "pants": "#2a2a36",
+     "top": "#e8e4ec",
+     "top2": "#2a8ad8",
+     "trim": "#2a8ad8"
+    },
+    {
+     "aura": "#ffb030",
+     "boot": "#1a241a",
+     "cloth": "#e0a020",
+     "energy": "#ffb030",
+     "glove": "#1a241a",
+     "hair": "#c83020",
+     "mask": "#1a241a",
+     "pants": "#1a241a",
+     "top": "#2a4a2a",
+     "top2": "#e0a020",
+     "trim": "#e0a020"
+    }
+   ],
+   "preview": "previews/umf/Suzume_UMF.png",
+   "s": "Shinobi do Lótus Carmesim"
+  },
+  {
+   "awakening_accent": "#e8fbff",
+   "color": "#5ab8e8",
+   "f": "Sylene_UMF",
+   "n": "Sylene",
+   "palettes": [
+    {
+     "aura": "#ff8ad8",
+     "boot": "#2a2a3a",
+     "energy": "#ff8ad8",
+     "eye": "#c03a8a",
+     "glove": "#1a1a24",
+     "hair": "#f0f0f8",
+     "horn": "#ff9ad8",
+     "pants": "#1a1a24",
+     "top": "#2a2a3a",
+     "top2": "#c03a8a",
+     "trim": "#c03a8a"
+    },
+    {
+     "aura": "#9affc8",
+     "boot": "#f4ecd8",
+     "energy": "#9affc8",
+     "eye": "#2a9a6a",
+     "glove": "#3a2a1a",
+     "hair": "#e0c080",
+     "horn": "#b0ffb0",
+     "pants": "#3a2a1a",
+     "top": "#f4ecd8",
+     "top2": "#2a9a6a",
+     "trim": "#2a9a6a"
+    }
+   ],
+   "preview": "previews/umf/Sylene_UMF.png",
+   "s": "Saga da Coroa Glacial"
+  },
+  {
+   "awakening_accent": "#ffd860",
+   "color": "#b81c34",
+   "f": "Valdric_UMF",
+   "n": "Valdric",
+   "palettes": [
+    {
+     "aura": "#ffe060",
+     "boot": "#e8e4ec",
+     "cloth": "#2a2a3a",
+     "energy": "#ffe060",
+     "eye": "#e0b040",
+     "glove": "#e8e4ec",
+     "hair": "#e0d0a0",
+     "metal": "#2a2a3a",
+     "pants": "#e8e4ec",
+     "top": "#e8e4ec",
+     "top2": "#e0b040",
+     "trim": "#e0b040",
+     "visor": "#ffe060"
+    },
+    {
+     "aura": "#5aff8a",
+     "boot": "#141c18",
+     "cloth": "#0e2a1a",
+     "energy": "#5aff8a",
+     "eye": "#4ae07a",
+     "glove": "#141c18",
+     "hair": "#1a1a1e",
+     "metal": "#2a7a4a",
+     "pants": "#141c18",
+     "top": "#141c18",
+     "top2": "#2a7a4a",
+     "trim": "#2a7a4a",
+     "visor": "#5aff8a"
+    }
+   ],
+   "preview": "previews/umf/Valdric_UMF.png",
+   "s": "Crônicas do Império da Estrela Rubra"
+  },
+  {
+   "awakening_accent": "#eaffff",
+   "color": "#2ac8e8",
+   "f": "Volta_UMF",
+   "n": "Volta",
+   "palettes": [
+    {
+     "accent": "#ff3a4a",
+     "aura": "#ff3a4a",
+     "boot": "#2a2a32",
+     "energy": "#ff6a4a",
+     "glove": "#2a2a32",
+     "hair": "#2a2a32",
+     "metal": "#4a4a58",
+     "pants": "#e8e8f0",
+     "top": "#e8e8f0",
+     "visor": "#ff3a4a"
+    },
+    {
+     "accent": "#7aff6a",
+     "aura": "#7aff6a",
+     "boot": "#f0c030",
+     "energy": "#9aff6a",
+     "glove": "#f0c030",
+     "hair": "#f0c030",
+     "metal": "#d8b860",
+     "pants": "#3a2a4a",
+     "top": "#3a2a4a",
+     "visor": "#7aff6a"
+    }
+   ],
+   "preview": "previews/umf/Volta_UMF.png",
+   "s": "Protocolo Grade Neon"
+  }
+ ],
+ "generated_by": "tools/palette_studio.py",
+ "totals": {
+  "fighters": 22,
+  "palettes": 44,
+  "series": 18,
+  "slots": 24
+ },
+ "version": 1
+}

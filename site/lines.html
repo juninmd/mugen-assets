@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mugen-assets · falas dos lutadores</title>
+<meta name="description" content="Falas e motivações dos lutadores UMF em português, inglês e espanhol: busque nas três línguas e filtre por momento e visão.">
+<style>
+:root{color-scheme:dark;--bg:#120b1c;--panel:#22173a;--ink:#f3eefc;--mut:#b9add6;--line:rgb(255 255 255/.14);--acc:#c6ff3d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header,main{max-width:1240px;margin:auto;padding:16px max(4vw,16px)}
+main{padding-bottom:96px}
+h1{font-size:clamp(26px,4vw,40px);margin:8px 0 4px}
+h2{font-size:18px;margin:0;overflow-wrap:anywhere}
+.mut{color:var(--mut)}
+input[type=search]{width:100%;min-height:44px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chips button{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;align-items:start}
+.card{display:grid;gap:10px;padding:14px;border-radius:14px;border:1px solid var(--line);background:var(--panel)}
+.head{display:grid;grid-template-columns:48px minmax(0,1fr);gap:10px;align-items:center}
+.head img{width:48px;height:27px;object-fit:contain;background:#0c0714;border-radius:4px}
+.meta{font-size:12px;color:var(--mut);margin:2px 0 0;overflow-wrap:anywhere}
+blockquote{margin:0;padding:8px 12px;border-left:3px solid var(--acc);background:rgb(255 255 255/.04);border-radius:0 8px 8px 0;font-size:14px;overflow-wrap:anywhere}
+.lines{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.line{display:grid;gap:6px;padding:8px 10px;border:1px solid var(--line);border-radius:10px}
+.line .row{display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
+.badge{display:inline-block;background:var(--acc);color:var(--bg);font-size:11px;font-weight:700;border-radius:6px;padding:1px 6px;white-space:nowrap}
+.line p{margin:0;font-size:14px;overflow-wrap:anywhere}
+.copy{min-height:32px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;font:inherit;font-size:12px;cursor:pointer;white-space:nowrap}
+.copy:hover{border-color:var(--acc)}
+.links{display:flex;flex-wrap:wrap;gap:10px;font-size:13px;padding-top:8px;border-top:1px solid var(--line)}
+#results>.mut{grid-column:1/-1}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+<p class="mut"><a href="index.html">← Galeria</a></p>
+<h1>Falas dos lutadores</h1>
+<p class="mut" id="totals">Carregando…</p>
+<p class="mut">As falas dos lutadores UMF em português, inglês e espanhol. Os <span id="omitted">9</span> personagens não hospedados ficam de fora; veja <a href="https://github.com/juninmd/mugen-assets/blob/main/PERSONAGENS-NAO-HOSPEDADOS.md" target="_blank" rel="noopener noreferrer">PERSONAGENS-NAO-HOSPEDADOS.md</a>.</p>
+<label class="mut" for="q">Buscar nas falas, motivos, nome, pack ou série (PT / EN / ES)</label>
+<input type="search" id="q" autocomplete="off" placeholder="Ex.: comida, tofu, lua, moon, Goku">
+<div class="chips" role="group" aria-label="Idioma" id="lang">
+<button type="button" data-l="pt" aria-pressed="true">Português</button>
+<button type="button" data-l="en" aria-pressed="false">English</button>
+<button type="button" data-l="es" aria-pressed="false">Español</button>
+</div>
+<div class="chips" role="group" aria-label="Momento" id="moment">
+<button type="button" data-m="" aria-pressed="true">Todas</button>
+<button type="button" data-m="intro" aria-pressed="false">Abertura</button>
+<button type="button" data-m="taunt" aria-pressed="false">Provocação</button>
+<button type="button" data-m="win" aria-pressed="false">Vitória</button>
+<button type="button" data-m="low" aria-pressed="false">Derrota</button>
+</div>
+<div class="chips" role="group" aria-label="Visão" id="view">
+<button type="button" data-v="lines" aria-pressed="true">Falas</button>
+<button type="button" data-v="motive" aria-pressed="false">Motivações</button>
+</div>
+<div class="chips" role="group" aria-label="Buscas rápidas">
+<button type="button" data-q="comida">comida</button>
+<button type="button" data-q="tofu">tofu</button>
+<button type="button" data-q="lua">lua</button>
+<button type="button" data-q="moon">moon</button>
+</div>
+<p class="mut" id="count" aria-live="polite">Carregando…</p>
+</header>
+<main><div class="grid" id="results"><p class="mut">Carregando…</p></div></main>
+<script>
+{
+const REPO = "https://github.com/juninmd/mugen-assets";
+const LANGS = [["pt", "Português"], ["en", "English"], ["es", "Español"]];
+const MOMENTS = [["", "Todas"], ["intro", "Abertura"], ["taunt", "Provocação"], ["win", "Vitória"], ["low", "Derrota"]];
+const VIEWS = [["lines", "Falas"], ["motive", "Motivações"]];
+const LANG_IDS = LANGS.map(([v]) => v);
+const MOMENT_IDS = MOMENTS.map(([v]) => v);
+const VIEW_IDS = VIEWS.map(([v]) => v);
+const MOMENT_LABEL = Object.fromEntries(MOMENTS.map(([v, l]) => [v, l]));
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const plain = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[_-]+/g, " ");
+const $ = (id) => document.getElementById(id);
+const fmt = (n) => {
+  const v = Number(n);
+  return (Number.isFinite(v) ? v : 0).toLocaleString("pt-BR");
+};
+const quoteZip = (p) => String(p ?? "").split("/").map((seg) =>
+  encodeURIComponent(seg).replace(/[!'()*]/g, (c) => "%" + c.charCodeAt(0).toString(16).toUpperCase())).join("/");
+let fighters = [], query = "", lang = "pt", moment = "", view = "lines";
+const pick = (obj, key) => (obj && typeof obj === "object" && typeof obj[key] === "string" && obj[key]) || "";
+const motiveFor = (f) => {
+  const m = f && f.motive;
+  if (!m || typeof m !== "object") return "";
+  return pick(m, lang) || pick(m, "pt") || pick(m, "en") || pick(m, "es");
+};
+const lineText = (l) => pick(l, lang) || pick(l, "pt") || pick(l, "en") || pick(l, "es");
+const linesFor = (f) => {
+  const all = Array.isArray(f && f.lines) ? f.lines.filter((l) => l && typeof l === "object") : [];
+  return moment ? all.filter((l) => l.moment === moment) : all;
+};
+const haystack = (name, f) => {
+  const parts = [f.title, name, f.id, f.pack, f.series, f.element];
+  if (f.motive && typeof f.motive === "object") {
+    for (const l of LANG_IDS) parts.push(f.motive[l]);
+  }
+  if (Array.isArray(f.lines)) {
+    for (const line of f.lines) {
+      if (!line || typeof line !== "object") continue;
+      for (const l of LANG_IDS) parts.push(line[l]);
+    }
+  }
+  return plain(parts.filter((v) => typeof v === "string" || typeof v === "number").join(" ")).replace(/\s+/g, " ").trim();
+};
+const fichaHref = (f, name) => `index.html?item=${quoteZip(typeof f.id === "string" && f.id ? f.id : `umf/${name}`)}`;
+const zipHref = (zip) => (typeof zip === "string" && zip ? `${REPO}/raw/main/${quoteZip(zip)}` : "");
+const card = (it, lines) => {
+  const f = it.f;
+  const name = typeof f.title === "string" && f.title ? f.title : it.name;
+  const meta = [f.pack, f.series, f.element].filter((v) => typeof v === "string" && v).join(" · ");
+  const motive = motiveFor(f), motiveHtml = motive ? `<blockquote lang="${esc(lang)}">${esc(motive)}</blockquote>` : "";
+  const linesHtml = view === "lines" && lines.length
+    ? `<ul class="lines">` + lines.map((l) => {
+        const text = lineText(l);
+        return `<li class="line"><div class="row"><span class="badge">${esc(MOMENT_LABEL[l.moment] || l.moment || "")}</span>` +
+          `<button type="button" class="copy" data-copy="${esc(text)}">Copiar</button></div>` +
+          `<p lang="${esc(lang)}">${esc(text)}</p></li>`;
+      }).join("") + `</ul>` : "";
+  const zip = zipHref(f.zip), zipLink = zip ? `<a href="${esc(zip)}" rel="noopener noreferrer">Baixar zip</a>` : "";
+  return `<article class="card">` +
+    `<div class="head"><img src="${esc(typeof f.preview === "string" ? f.preview : "")}" alt="" width="48" height="27" loading="lazy" decoding="async">` +
+    `<div><h2>${esc(name)}</h2><p class="meta">${esc(meta || "—")}</p></div></div>` +
+    motiveHtml + linesHtml +
+    `<div class="links"><a href="${esc(fichaHref(f, it.name))}">Ver ficha</a>${zipLink}</div>` +
+    `</article>`;
+};
+const render = () => {
+  const words = plain(query).split(/\s+/).filter(Boolean);
+  const shown = [];
+  let lineCount = 0;
+  for (const it of fighters) {
+    if (words.length && !words.every((w) => it.hay.includes(w))) continue;
+    const lines = linesFor(it.f);
+    if (view === "lines") {
+      if (!lines.length) continue;
+      lineCount += lines.length;
+    }
+    shown.push({ it, lines });
+  }
+  const motiveCount = shown.filter(({ it }) => motiveFor(it.f)).length;
+  $("count").textContent = view === "lines"
+    ? `${fmt(shown.length)} de ${fmt(fighters.length)} lutadores · ${fmt(lineCount)} falas`
+    : `${fmt(shown.length)} de ${fmt(fighters.length)} lutadores · ${fmt(motiveCount)} motivações`;
+  $("results").innerHTML = shown.map(({ it, lines }) => card(it, lines)).join("") ||
+    '<p class="mut">Nenhum lutador encontrado.</p>';
+};
+const syncChips = () => {
+  for (const b of $("lang").children) b.setAttribute("aria-pressed", String(b.dataset.l === lang));
+  for (const b of $("moment").children) b.setAttribute("aria-pressed", String(b.dataset.m === moment));
+  for (const b of $("view").children) b.setAttribute("aria-pressed", String(b.dataset.v === view));
+};
+const saveUrl = () => {
+  const params = new URLSearchParams();
+  const q = query.trim();
+  if (q) params.set("q", q);
+  params.set("l", lang);
+  if (moment) params.set("m", moment);
+  if (view !== "lines") params.set("v", view);
+  history.replaceState(null, "", `?${params.toString()}`);
+};
+const readUrl = () => {
+  const params = new URLSearchParams(location.search);
+  query = params.get("q") || "";
+  const rawL = params.get("l") || "";
+  const rawM = params.get("m") || "";
+  const rawV = params.get("v") || "";
+  lang = LANG_IDS.includes(rawL) ? rawL : "pt";
+  moment = MOMENT_IDS.includes(rawM) ? rawM : "";
+  view = VIEW_IDS.includes(rawV) ? rawV : "lines";
+  $("q").value = query;
+  syncChips();
+  render();
+};
+const copyText = async (text) => {
+  try {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+      await navigator.clipboard.writeText(text);
+      return true;
+    }
+  } catch (e) {}
+  try {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.cssText = "position:fixed;opacity:0";
+    document.body.appendChild(ta);
+    ta.select();
+    const ok = document.execCommand("copy");
+    ta.remove();
+    return !!ok;
+  } catch (e) { return false; }
+};
+const flashCopied = (btn) => {
+  if (!btn.dataset.label) btn.dataset.label = btn.textContent;
+  clearTimeout(btn._copyTimer);
+  btn.textContent = "Copiado!";
+  btn._copyTimer = setTimeout(() => { btn.textContent = btn.dataset.label; }, 1400);
+};
+$("results").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-copy]");
+  if (b) copyText(b.dataset.copy || "").then((ok) => { if (ok) flashCopied(b); });
+});
+$("q").addEventListener("input", (e) => { query = e.target.value; saveUrl(); render(); });
+const bindChips = (id, key, set) => {
+  $(id).addEventListener("click", (e) => {
+    const b = e.target.closest(`button[data-${key}]`);
+    if (!b) return;
+    set(b.dataset[key]); syncChips(); saveUrl(); render();
+  });
+};
+bindChips("lang", "l", (v) => { lang = LANG_IDS.includes(v) ? v : "pt"; });
+bindChips("moment", "m", (v) => { moment = MOMENT_IDS.includes(v) ? v : ""; });
+bindChips("view", "v", (v) => { view = VIEW_IDS.includes(v) ? v : "lines"; });
+for (const b of document.querySelectorAll("button[data-q]")) {
+  b.addEventListener("click", () => {
+    query = b.dataset.q; $("q").value = query; saveUrl(); render();
+  });
+}
+addEventListener("popstate", readUrl);
+const fail = (msg) => {
+  $("totals").textContent = "";
+  $("count").textContent = msg;
+  $("results").innerHTML = `<p class="mut">${esc(msg)}</p>`;
+};
+fetch("voice-lines.json")
+  .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+  .then((d) => {
+    const data = d && typeof d === "object" ? d : {};
+    const raw = data.fighters && typeof data.fighters === "object" && !Array.isArray(data.fighters) ? data.fighters : {};
+    fighters = Object.entries(raw)
+      .filter(([, f]) => f && typeof f === "object" && !Array.isArray(f))
+      .map(([name, f]) => ({ name, f, hay: haystack(name, f) }));
+    const tot = data.totals && typeof data.totals === "object" ? data.totals : {};
+    const numOr = (v, fb) => (v != null && Number.isFinite(Number(v)) ? Number(v) : fb);
+    const totalLines = fighters.reduce((n, it) => n + (Array.isArray(it.f.lines) ? it.f.lines.length : 0), 0);
+    const totalMotives = fighters.reduce((n, it) => n + LANG_IDS.filter((l) => pick(it.f.motive, l)).length, 0);
+    $("totals").textContent = `${fmt(numOr(tot.fighters, fighters.length))} lutadores · ${fmt(numOr(tot.lines, totalLines))} falas · ${fmt(numOr(tot.motives, totalMotives))} motivações · PT / EN / ES`;
+    const omitted = tot.omitted && typeof tot.omitted === "object" ? tot.omitted : {};
+    $("omitted").textContent = fmt(numOr(omitted.fighters, 0));
+    readUrl();
+  })
+  .catch(() => fail("Não foi possível carregar o voice-lines.json."));
+document.currentScript.textContent = "";
+}
+</script>
+</body>
+</html>
