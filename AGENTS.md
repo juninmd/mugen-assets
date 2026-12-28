@@ -18,6 +18,7 @@ python tools/check_previews.py                            # CI gate: preview per
 python tools/catalog.py                                   # regenerate catalog.json and README galleries (--check in CI)
 python tools/cards.py [--check]                           # regenerate/check cards.json (UMF fighter cards for the gallery)
 python tools/pack_atlas.py [--check]                      # regenerate/check pack-atlas.json (pack atlas for the gallery)
+python tools/stage_guide.py [--check]                     # regenerate/check stage-guide.json (guia de trilhas dos estágios)
 python tools/install_plan.py [--check]                    # regenerate/check install/*.sh (verified download plans)
 python -m unittest discover -s tools -p "test_*.py"       # CI: tests for the checker and preview
 
@@ -46,9 +47,11 @@ python -m http.server 8000 -d _site
 - `cards.json` - generated from `umf/*.zip`: stats, passives, forms and command sheet of every UMF fighter for the gallery card
 - `tools/pack_atlas.py` - generates and `--check`s `pack-atlas.json` from `catalog.json` and `tools/packs.json`
 - `pack-atlas.json` - generated from `catalog.json` and `tools/packs.json`: per-pack zips, bytes by kind, music, authors and cover previews
+- `tools/stage_guide.py` - generates and `--check`s `stage-guide.json` from `catalog.json`, `tools/packs.json` and `stages/*.zip`
+- `stage-guide.json` - generated from `catalog.json`, `tools/packs.json` and `stages/*.zip`: per-stage declared track, status (ok/silent/missing), format and bytes
 - `install/` - generated verified download plans: one `<NN>-<slug>.sh` per pack plus `all.sh`
 - `tools/install_plan.py` - generates and `--check`s `install/*.sh` from `catalog.json` and `tools/packs.json`
-- `site/` - static gallery and pack atlas (`site/packs.html`) deployed to GitHub Pages by `pages.yml` from `catalog.json`, `pack-atlas.json`, `previews/` and `install/`
+- `site/` - static gallery, pack atlas (`site/packs.html`) and stage music guide (`site/stages.html`) deployed to GitHub Pages by `pages.yml` from `catalog.json`, `pack-atlas.json`, `stage-guide.json`, `previews/` and `install/`
 - `.github/workflows/` - previews (PR and push), pages (gallery), SAST (semgrep), gitleaks
 
 ## Conventions
@@ -60,6 +63,7 @@ python -m http.server 8000 -d _site
 - The README from `<!-- catalog:start -->` down is generated: edit `tools/catalog.py` or `tools/packs.json`, never the tables.
 - `cards.json` is generated from `umf/*.zip` by `tools/cards.py` and checked in `previews.yml`: edit the fighter zips or the generator, never `cards.json` by hand.
 - `pack-atlas.json` is generated from `catalog.json` and `tools/packs.json` by `tools/pack_atlas.py` and checked in `previews.yml`: never edit it by hand. It carries no SHA-256 or download URLs; `install/` and SHA-256 belong to `tools/install_plan.py`.
+- `stage-guide.json` is generated from `catalog.json`, `tools/packs.json` and `stages/*.zip` by `tools/stage_guide.py` and checked in `previews.yml`: never edit it by hand.
 - `install/*.sh` is generated from `catalog.json` and `tools/packs.json` by `tools/install_plan.py` and checked in `previews.yml`: never edit those scripts by hand.
 - Zip only: upload each character as one whole `.zip`. Do not also commit an extracted folder duplicating the zip's content; the zip keeps the repo organized and grouped. Existing folders are not deleted without an explicit request.
 - `check_previews.py` compares a `umf/<Nome>.zip` with `umf/<Nome>/` only when that folder exists; zip-only UMF packs are valid.

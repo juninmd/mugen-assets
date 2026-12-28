@@ -31,6 +31,8 @@ jobs:
         run: python tools/cards.py --check
       - name: Pack atlas matches catalog.json and tools/packs.json
         run: python tools/pack_atlas.py --check
+      - name: Stage guide matches stage zips and catalog.json
+        run: python tools/stage_guide.py --check
       - name: Install preview dependencies
         run: pip install -r tools/requirements.txt
       - name: Unit tests for the checker

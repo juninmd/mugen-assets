@@ -1,6 +1,6 @@
 # mugen-assets
 
-Personagens, stages e lutadores UMF empacotados em `.zip` para o [ultimate-mugen](https://github.com/juninmd/ultimate-mugen). Conteúdo apenas: ferramentas Python geram prévias, catálogo e a galeria estática. O [Atlas de packs](https://juninmd.github.io/mugen-assets/packs.html) reúne origem, prévias e créditos de cada pacote.
+Personagens, stages e lutadores UMF empacotados em `.zip` para o [ultimate-mugen](https://github.com/juninmd/ultimate-mugen). Conteúdo apenas: ferramentas Python geram prévias, catálogo e a galeria estática. O [Atlas de packs](https://juninmd.github.io/mugen-assets/packs.html) reúne origem, prévias e créditos de cada pacote. O [**Guia dos estágios**](https://juninmd.github.io/mugen-assets/stages.html) mostra a trilha declarada, o formato e o estado de cada stage.
 
 **[Abrir a galeria](https://juninmd.github.io/mugen-assets/)**: busca, filtros por tipo e por pack, créditos, download de cada zip e, nos lutadores UMF, a ficha com atributos, formas e lista de golpes.
 
@@ -48,8 +48,11 @@ Nesse clone leve, `catalog.py --check`, `check_previews.py` e o teste das fichas
 - `catalog.json` — gerado: autor, pack, tamanho, sha256, música e paridade UMF de cada zip.
 - `cards.json` — gerado dos `umf/*.zip`: atributos, passiva, formas e lista de golpes de cada lutador UMF para a ficha da galeria.
 - `pack-atlas.json` — gerado de `catalog.json` + `tools/packs.json`: por pack, zips, MB por tipo, música, autores e prévias do mosaico.
+- `tools/stage_guide.py` — gera e confere (`--check`) `stage-guide.json` a partir de `catalog.json`, `tools/packs.json` e `stages/*.zip`.
+- `stage-guide.json` — gerado: por stage, trilha declarada, estado (`ok`/`silent`/`missing`), formato e bytes da música.
 - `site/index.html` — galeria estática publicada no GitHub Pages por `.github/workflows/pages.yml`.
 - `site/packs.html` — atlas estático de packs com busca por pack/autor, mosaico de prévias, créditos e link de origem.
+- `site/stages.html` — guia estático de trilhas dos estágios.
 
 ## Requisitos
 
@@ -70,6 +73,8 @@ python tools/cards.py                                            # regenera card
 python tools/cards.py --check                                    # CI: falha se cards.json estiver desatualizado
 python tools/pack_atlas.py                                       # regenera pack-atlas.json (atlas de packs)
 python tools/pack_atlas.py --check                               # CI: falha se pack-atlas.json estiver desatualizado
+python tools/stage_guide.py                                      # regenera stage-guide.json (guia de trilhas dos estágios)
+python tools/stage_guide.py --check                              # CI: falha se stage-guide.json estiver desatualizado
 python -m unittest discover -s tools -p "test_*.py"               # testes das ferramentas
 ```
 
@@ -153,10 +158,10 @@ Todo zip em `chars/`, `stages/` ou `umf/` precisa de uma print em `previews/<cha
 
 ## CI e publicação
 
-- `.github/workflows/previews.yml` roda em PRs e pushes na `main`: `check_previews.py`, `catalog.py --check` e a suíte de testes.
+- `.github/workflows/previews.yml` roda em PRs e pushes na `main`: `check_previews.py`, `catalog.py --check`, `stage_guide.py --check` e a suíte de testes.
 - `.github/workflows/validate.yml` chama o `reusable-validate.yml` do `juninmd/base-actions` em PRs, rodando validação e auditoria do repositório.
 - `.github/workflows/security.yml`, `sast.yml` e `comments-scan.yml` chamam os guardrails de segurança do `juninmd/base-actions` (histórico git, filesystem e comentários/issues).
-- `.github/workflows/pages.yml` monta e publica a galeria em https://juninmd.github.io/mugen-assets/ a partir de `site/`, `catalog.json`, `tools/packs.json` e `previews/`.
+- `.github/workflows/pages.yml` monta e publica a galeria e o guia dos estágios em https://juninmd.github.io/mugen-assets/ a partir de `site/`, `catalog.json`, `tools/packs.json`, `stage-guide.json` e `previews/`.
 
 <!-- catalog:start -->
 <!-- Gerado por tools/catalog.py a partir dos zips e de tools/packs.json. Não edite à mão. -->
