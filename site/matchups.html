@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mugen-assets · matriz de elementos</title>
+<meta name="description" content="Matriz de elementos e consultor de counters dos 94 lutadores nativos UMF: quem explora a fraqueza de quem.">
+<style>
+:root{color-scheme:dark;--bg:#120b1c;--panel:#22173a;--ink:#f3eefc;--mut:#b9add6;--line:rgb(255 255 255/.14);--acc:#c6ff3d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header,main{max-width:1240px;margin:auto;padding:12px max(4vw,16px)}
+main{padding-top:0;padding-bottom:96px}
+header p{margin:4px 0}
+h1{font-size:clamp(26px,4vw,38px);margin:2px 0;line-height:1.15}
+h2{font-size:18px;margin:0 0 8px}
+h3{font-size:15px;margin:0 0 6px}
+.mut{color:var(--mut)}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:8px}
+.field{display:grid;gap:4px;font-size:13px;color:var(--mut)}
+select,input[type=search]{min-height:40px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:inherit;font-size:15px}
+select{min-width:min(320px,90vw)}
+input[type=search]{width:100%}
+.btn{min-height:36px;padding:6px 12px;border-radius:10px;border:1px solid var(--line);background:none;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+.btn:hover{border-color:var(--acc)}
+.layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:14px;align-items:start}
+.panel{padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.matwrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#0c0714}
+table.mat{border-collapse:separate;border-spacing:2px;width:100%;font-size:13px}
+table.mat th{color:var(--mut);font-weight:600;padding:3px 4px;white-space:nowrap}
+table.mat th:first-child,table.mat td:first-child{position:sticky;left:0;background:var(--panel);z-index:1}
+table.mat td:first-child{padding:4px 6px;font-weight:600;white-space:nowrap}
+table.mat td{padding:0}
+.cell{width:100%;min-height:42px;border:1px solid var(--line);border-radius:6px;background:#170f29;color:var(--ink);font:700 14px/1 system-ui,sans-serif;cursor:pointer}
+.cell[data-n="0"]{color:var(--mut);font-weight:400}
+.cell:hover{border-color:var(--acc)}
+.cell[aria-pressed=true]{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.legend{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:7px;font-size:12px;color:var(--mut)}
+.grad{display:inline-block;width:110px;height:9px;border-radius:999px;background:linear-gradient(90deg,#170f29,#ff6b4a)}
+.rowline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+.advisor{display:grid;gap:10px}
+.who{display:grid;grid-template-columns:140px minmax(0,1fr);gap:12px;align-items:start}
+.who img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#0c0714;border-radius:10px;border:1px solid var(--line)}
+.who h3{margin:0;font-size:18px}
+.who small{color:var(--mut)}
+.badge{display:inline-block;border:1px solid var(--acc);color:var(--acc);border-radius:999px;padding:2px 9px;font-size:12px;font-weight:700;margin:2px 4px 2px 0}
+.badge.warn{border-color:#ff8a65;color:#ffb199}
+.meta{margin:0;font-size:13px;color:var(--mut);line-height:1.65}
+.meta strong{color:var(--ink);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tag{font-size:11px;border:1px solid var(--line);border-radius:999px;padding:1px 7px;color:var(--mut)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.listbox{padding:9px;border:1px solid var(--line);border-radius:12px;background:#170f29}
+.listbox h3{display:flex;justify-content:space-between;gap:6px}
+.listbox h3 span{color:var(--mut);font-weight:400}
+.items{display:grid;gap:5px;max-height:190px;overflow:auto;padding:0;margin:0;list-style:none}
+.item{width:100%;display:flex;align-items:center;gap:7px;padding:4px 6px;border-radius:8px;border:1px solid transparent;background:none;color:inherit;font:inherit;font-size:13px;text-align:left;cursor:pointer}
+.item:hover,.item:focus-visible{border-color:var(--acc);background:#22173a}
+.item img{width:42px;height:24px;object-fit:contain;background:#0c0714;border-radius:4px;flex:none}
+.item b{overflow-wrap:anywhere}
+.item small{display:block;color:var(--mut);font-size:11px}
+.empty{margin:0;font-size:13px;color:var(--mut)}
+.tablewrap{overflow:auto;max-height:330px;border:1px solid var(--line);border-radius:12px;background:#1a122d;margin-top:8px}
+table.list{width:100%;border-collapse:collapse;font-size:13px}
+table.list th,table.list td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:middle;overflow-wrap:anywhere}
+table.list th{color:var(--mut);font-weight:600;white-space:nowrap;position:sticky;top:0;background:#1a122d;z-index:1}
+table.list tbody tr:last-child td{border-bottom:0}
+.fighter{display:flex;align-items:center;gap:7px;min-width:0}
+.fighter img{width:48px;height:27px;object-fit:contain;background:#0c0714;border-radius:4px;flex:none}
+.fighter span{min-width:0}
+.fighter small{display:block;color:var(--mut);font-size:11px;line-height:1.25}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:0 7px;font-size:12px;white-space:nowrap}
+.pill.warn{border-color:#ff8a65;color:#ffb199}
+.open{min-height:30px;padding:3px 9px;border-radius:8px;border:1px solid var(--line);background:none;color:inherit;font:inherit;font-size:12px;cursor:pointer}
+.open:hover{border-color:var(--acc)}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.cols{grid-template-columns:1fr}.who{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+<p class="mut"><a href="index.html">← Galeria</a></p>
+<h1>Matriz de elementos</h1>
+<p class="mut" id="summary" aria-live="polite">Carregando…</p>
+<div class="controls">
+<label class="field" for="fighter">Lutador
+<select id="fighter" autocomplete="off"></select>
+</label>
+<label class="field" for="q">Filtrar tabela
+<input type="search" id="q" autocomplete="off" placeholder="Nome, elemento, passive, estilo…">
+</label>
+<button type="button" class="btn" id="clear" hidden>Limpar célula</button>
+</div>
+</header>
+<main>
+<div class="layout">
+<section class="panel" aria-labelledby="matrix-title">
+<h2 id="matrix-title">Matriz 8×8 · atacante × defensor</h2>
+<p class="mut" id="cell-info" aria-live="polite">Clique numa célula para ver quem ela ameaça.</p>
+<div class="matwrap"><table class="mat" id="matrix"></table></div>
+<div class="legend"><span>linha = elemento que ataca (fraqueza do defensor) · coluna = elemento do defensor</span><span class="grad" aria-hidden="true"></span><span>mais lutadores ameaçados</span></div>
+</section>
+<section class="panel advisor" id="advisor" aria-labelledby="advisor-title">
+<h2 id="advisor-title">Consultor de counters</h2>
+<div id="advisor-body"><p class="mut">Carregando…</p></div>
+</section>
+</div>
+<section class="panel" style="margin-top:14px" aria-labelledby="all-title">
+<h2 id="all-title">Todos os lutadores</h2>
+<p class="mut" id="table-count" aria-live="polite">Carregando…</p>
+<div class="tablewrap">
+<table class="list">
+<thead><tr><th scope="col">Lutador</th><th scope="col">Elemento</th><th scope="col">Fraqueza</th><th scope="col">Passive</th><th scope="col">Arquétipo</th><th scope="col">Estilo</th><th scope="col">Ameaças</th><th scope="col">Countera</th><th scope="col"></th></tr></thead>
+<tbody id="rows"><tr><td colspan="9" class="mut">Carregando…</td></tr></tbody>
+</table>
+</div>
+</section>
+</main>
+<script>
+{
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const plain = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const $ = (id) => document.getElementById(id);
+const safeColor = (color, fallback = "#c6ff3d") => /^#[0-9a-fA-F]{3,8}$/.test(String(color || "")) ? color : fallback;
+const safePreview = (path) => /^previews\/umf\/[A-Za-z0-9_.-]+\.png$/.test(String(path || "")) && !String(path).includes("..") ? path : "";
+const fmt = (n) => (Number(n) || 0).toLocaleString("pt-BR");
+
+let data = { elements: [], matrix: {}, fighters: [], totals: {} };
+let fighterBy = new Map(), active = "", cellAtk = "", cellDef = "", query = "";
+let maxCell = 1;
+
+const current = () => fighterBy.get(active);
+const labelOf = (el) => {
+  const names = { fire: "fogo", lightning: "raio", light: "luz", dark: "trevas", earth: "terra", wind: "vento", water: "água", ice: "gelo" };
+  return names[el] || el || "—";
+};
+const previewImg = (f, alt) => {
+  const src = safePreview(f.preview);
+  return src ? `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async">` : "";
+};
+const urlState = () => {
+  const url = new URL(location.href);
+  if (active) url.searchParams.set("f", active); else url.searchParams.delete("f");
+  history.replaceState(null, "", url.pathname + (url.searchParams.toString() ? "?" + url.searchParams.toString() : "") + url.hash);
+};
+const selectFighter = (name, updateUrl = true) => {
+  if (!fighterBy.has(name)) name = data.fighters[0]?.f || "";
+  active = name;
+  $("fighter").value = active;
+  if (updateUrl) urlState();
+  renderAdvisor();
+  renderRows();
+};
+const setCell = (atk, def) => {
+  if (cellAtk === atk && cellDef === def) { cellAtk = cellDef = ""; }
+  else { cellAtk = atk; cellDef = def; }
+  $("clear").hidden = !cellAtk;
+  renderMatrix();
+  renderRows();
+  renderCellInfo();
+};
+const renderSummary = () => {
+  const t = data.totals || {};
+  $("summary").textContent = `${fmt(t.fighters || data.fighters.length)} lutadores nativos UMF · ${fmt(data.elements.length)} elementos · matriz ${fmt(t.cells || 64)} células e consultor de counters`;
+};
+const renderMatrix = () => {
+  const col = (el) => `<th scope="col" title="${esc(labelOf(el))}">${esc(labelOf(el))}</th>`;
+  $("matrix").setAttribute("aria-label", "Matriz de elementos atacante por defensor");
+  $("matrix").innerHTML =
+    `<thead><tr><th scope="col">ataca ↓ / defende →</th>${data.elements.map(col).join("")}</tr></thead>` +
+    `<tbody>${data.elements.map((atk) => `<tr><th scope="row">${esc(labelOf(atk))}</th>` +
+      data.elements.map((def) => {
+        const n = Number(data.matrix?.[atk]?.[def]) || 0;
+        const alpha = n ? 0.14 + 0.78 * (n / Math.max(1, maxCell)) : 0;
+        const bg = n ? ` style="background:rgba(255,107,74,${alpha.toFixed(2)})"` : "";
+        const pressed = atk === cellAtk && def === cellDef;
+        const aria = `${labelOf(atk)} ataca ${labelOf(def)}: ${n} lutador${n === 1 ? "" : "es"} de ${labelOf(def)} fraco${n === 1 ? "" : "s"} a ${labelOf(atk)}`;
+        return `<td><button type="button" class="cell" data-atk="${esc(atk)}" data-def="${esc(def)}" data-n="${n}" aria-pressed="${String(pressed)}" aria-label="${esc(aria)}"${bg}>${n}</button></td>`;
+      }).join("") + "</tr>").join("")}</tbody>`;
+};
+const renderCellInfo = () => {
+  if (!cellAtk) {
+    $("cell-info").textContent = "Clique numa célula para ver quem ela ameaça.";
+    return;
+  }
+  const n = Number(data.matrix?.[cellAtk]?.[cellDef]) || 0;
+  const names = data.fighters.filter((f) => f.element === cellDef && f.weak === cellAtk).map((f) => f.n);
+  $("cell-info").textContent = `${labelOf(cellAtk)} contra ${labelOf(cellDef)}: ${fmt(n)} lutador${n === 1 ? "" : "es"}` +
+    (n ? ` (${names.slice(0, 4).join(", ")}${n > 4 ? "…" : ""})` : " — nenhum ponto fraco nessa combinação.") +
+    " · tabela filtrada";
+};
+const sideList = (title, names, hint, emptyText) => {
+  const items = names.map((name) => fighterBy.get(name)).filter(Boolean).map((f) => {
+    const sub = title === "ameacas" ? `elemento ${labelOf(f.element)}` : `fraco a ${labelOf(f.weak)}`;
+    return `<li><button type="button" class="item" data-pick="${esc(f.f)}" aria-label="Ver ${esc(f.n)}">` +
+      previewImg(f, "") + `<span><b>${esc(f.n)}</b><small>${esc(sub)}</small></span></button></li>`;
+  }).join("");
+  return `<section class="listbox" aria-label="${esc(title)}"><h3>${esc(hint)} <span>${esc(fmt(names.length))}</span></h3>` +
+    (items ? `<ul class="items">${items}</ul>` : `<p class="empty">${esc(emptyText)}</p>`) + "</section>";
+};
+const renderAdvisor = () => {
+  const f = current();
+  if (!f) { $("advisor-body").innerHTML = '<p class="empty">Dados indisponíveis.</p>'; return; }
+  const threats = f.counteredBy || [], targets = f.counters || [];
+  const tags = (f.tags || []).map((tag) => `<span class="tag">${esc(tag)}</span>`).join("");
+  $("advisor-title").textContent = `Consultor de counters · ${f.n}`;
+  $("advisor-body").innerHTML =
+    `<div class="who"><div>${previewImg(f, `Retrato de ${f.n}`)}</div><div>` +
+    `<h3>${esc(f.n)}</h3><p class="mut" style="margin:0 0 4px">${esc(f.title_pt || f.n)}</p>` +
+    `<span class="badge">${esc(f.element)} → fraco a ${esc(f.weak)}</span>` +
+    `<p class="meta"><strong>Passive:</strong> ${esc(f.passive || "—")} · <strong>Arquétipo:</strong> ${esc(f.archetype || "—")}<br>` +
+    `<strong>Estilo:</strong> ${esc(f.style || "—")} · <strong>Alinhamento:</strong> ${esc(f.align || "—")}</p>` +
+    `<div class="tags">${tags || '<span class="tag">sem tags</span>'}</div></div></div>` +
+    `<div class="cols">` +
+    sideList("ameacas", threats, "Quem o ameaça", `Nenhum lutador de elemento ${labelOf(f.weak)} disponível.`) +
+    sideList("alvos", targets, "Quem ele countera", `Nenhum lutador fraco a ${labelOf(f.element)} disponível.`) +
+    `</div>`;
+};
+const filtered = () => {
+  const words = plain(query).split(/\s+/).filter(Boolean);
+  return data.fighters.filter((f) => {
+    if (cellAtk && (f.element !== cellDef || f.weak !== cellAtk)) return false;
+    if (!words.length) return true;
+    const text = plain([f.f, f.n, f.title_pt, f.element, f.weak, labelOf(f.element), labelOf(f.weak), f.passive, f.archetype, f.style, f.align, ...(f.tags || [])].join(" "));
+    return words.every((w) => text.includes(w));
+  });
+};
+const renderRows = () => {
+  const list = filtered();
+  const total = data.fighters.length;
+  const parts = [];
+  if (cellAtk) parts.push(`célula ${labelOf(cellAtk)} × ${labelOf(cellDef)}`);
+  if (query.trim()) parts.push(`busca “${query.trim()}”`);
+  $("table-count").textContent = `${fmt(list.length)} de ${fmt(total)} lutadores` + (parts.length ? ` · ${parts.join(" · ")}` : "");
+  if (!list.length) {
+    $("rows").innerHTML = '<tr><td colspan="9" class="mut">Nenhum lutador encontrado.</td></tr>';
+    return;
+  }
+  $("rows").innerHTML = list.map((f) => {
+    const on = f.f === active;
+    return `<tr><td><span class="fighter">${previewImg(f, "")}<span><b>${esc(f.n)}</b><small>${esc(f.title_pt || f.f)}</small></span></span></td>` +
+      `<td><span class="pill" style="border-color:${esc(safeColor(f.color))}">${esc(f.element)}</span></td>` +
+      `<td><span class="pill warn">${esc(f.weak)}</span></td>` +
+      `<td>${esc(f.passive || "—")}</td><td>${esc(f.archetype || "—")}</td><td>${esc(f.style || "—")}</td>` +
+      `<td>${fmt(f.threatCount)}</td><td>${fmt(f.targetCount)}</td>` +
+      `<td><button type="button" class="open" data-pick="${esc(f.f)}" aria-pressed="${String(on)}" aria-label="Abrir consultor de ${esc(f.n)}">ver</button></td></tr>`;
+  }).join("");
+};
+const init = async () => {
+  try {
+    const response = await fetch("matchup-matrix.json", { cache: "no-store" });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    data = await response.json();
+  } catch (error) {
+    $("summary").textContent = "Não foi possível carregar matchup-matrix.json.";
+    $("advisor-body").innerHTML = '<p class="empty">Dados indisponíveis.</p>';
+    return;
+  }
+  data.fighters = Array.isArray(data.fighters) ? data.fighters : [];
+  data.elements = Array.isArray(data.elements) ? data.elements : [];
+  fighterBy = new Map(data.fighters.map((f) => [f.f, f]));
+  for (const atk of data.elements) for (const def of data.elements) {
+    maxCell = Math.max(maxCell, Number(data.matrix?.[atk]?.[def]) || 0);
+  }
+  $("fighter").innerHTML = [...data.fighters]
+    .sort((a, b) => String(a.n).localeCompare(String(b.n), "pt-BR", { sensitivity: "base" }) || a.f.localeCompare(b.f))
+    .map((f) => `<option value="${esc(f.f)}">${esc(f.n)} · ${esc(f.element)} / fraco a ${esc(f.weak)}</option>`).join("");
+  const requested = new URLSearchParams(location.search).get("f") || "";
+  renderSummary();
+  renderMatrix();
+  renderCellInfo();
+  selectFighter(fighterBy.has(requested) ? requested : (data.fighters[0]?.f || ""), false);
+  $("fighter").addEventListener("change", (event) => selectFighter(event.target.value));
+  $("q").addEventListener("input", (event) => { query = event.target.value; renderRows(); });
+  $("clear").addEventListener("click", () => setCell("", ""));
+  document.addEventListener("click", (event) => {
+    const cell = event.target.closest(".cell");
+    if (cell) { setCell(cell.dataset.atk, cell.dataset.def); return; }
+    const pick = event.target.closest("[data-pick]");
+    if (pick) selectFighter(pick.dataset.pick);
+  });
+  document.addEventListener("error", (event) => {
+    if (event.target instanceof HTMLImageElement) event.target.hidden = true;
+  }, true);
+};
+init();
+}
+</script>
+</body>
+</html>

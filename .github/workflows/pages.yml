@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [catalog.json, cards.json, move-index.json, roster-ranking.json, bond-map.json, manual.json, tools/packs.json, pack-atlas.json, zip-inventory.json, previews/**, site/**, site/moves.html, site/roster.html, site/bonds.html, site/inventory.html, site/manual.html, install/**, .github/workflows/pages.yml]
+    paths: [catalog.json, cards.json, move-index.json, roster-ranking.json, bond-map.json, manual.json, tools/packs.json, pack-atlas.json, zip-inventory.json, matchup-matrix.json, previews/**, site/**, site/moves.html, site/roster.html, site/bonds.html, site/inventory.html, site/manual.html, site/matchups.html, install/**, .github/workflows/pages.yml]
 
 permissions:
   contents: read
@@ -27,6 +27,7 @@ jobs:
             site/roster.html
             site/bonds.html
             site/inventory.html
+            site/matchups.html
             site/manual.html
             previews
             install
@@ -39,11 +40,12 @@ jobs:
             tools/packs.json
             pack-atlas.json
             zip-inventory.json
+            matchup-matrix.json
           sparse-checkout-cone-mode: false
       - name: Assemble the site
         run: |
           mkdir _site
-          cp site/index.html site/moves.html site/packs.html site/roster.html site/bonds.html site/inventory.html site/manual.html catalog.json cards.json move-index.json roster-ranking.json bond-map.json manual.json tools/packs.json pack-atlas.json zip-inventory.json _site/
+          cp site/index.html site/moves.html site/packs.html site/roster.html site/bonds.html site/inventory.html site/manual.html site/matchups.html catalog.json cards.json move-index.json roster-ranking.json bond-map.json manual.json tools/packs.json pack-atlas.json zip-inventory.json matchup-matrix.json _site/
           cp -r previews _site/previews
           cp -r install _site/install
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
