@@ -2,7 +2,7 @@
 
 Personagens, stages e lutadores UMF empacotados em `.zip` para o [ultimate-mugen](https://github.com/juninmd/ultimate-mugen). Conteúdo apenas: ferramentas Python geram prévias, catálogo e a galeria estática.
 
-**[Abrir a galeria](https://juninmd.github.io/mugen-assets/)**: busca, filtros por tipo e por pack, créditos e download de cada zip.
+**[Abrir a galeria](https://juninmd.github.io/mugen-assets/)**: busca, filtros por tipo e por pack, créditos, download de cada zip e, nos lutadores UMF, a ficha com atributos, formas e lista de golpes.
 
 [![Galeria filtrada pelos lutadores do Ultimate MUGEN](docs/screenshots/gallery.png)](https://juninmd.github.io/mugen-assets/)
 
@@ -36,12 +36,13 @@ Nesse clone leve, `catalog.py --check`, `check_previews.py` e o teste das fichas
 - `tools/` — gerador de prévias, empacotador UMF, leitor de `.sff`/`.def`, verificador, gerador do catálogo e testes.
 - `tools/packs.json` — pack de origem de cada zip (nomes exatos ou padrões `fnmatch`), com créditos.
 - `catalog.json` — gerado: autor, pack, tamanho, sha256, música e paridade UMF de cada zip.
+- `cards.json` — gerado dos `umf/*.zip`: atributos, passiva, formas e lista de golpes de cada lutador UMF para a ficha da galeria.
 - `site/index.html` — galeria estática publicada no GitHub Pages por `.github/workflows/pages.yml`.
 
 ## Requisitos
 
 - Python 3.12+
-- Dependências de prévia: `pip install -r tools/requirements.txt` (Pillow e NumPy fixados). `check_previews.py` e `catalog.py` usam só a biblioteca padrão.
+- Dependências de prévia: `pip install -r tools/requirements.txt` (Pillow e NumPy fixados). `check_previews.py`, `catalog.py` e `cards.py` usam só a biblioteca padrão.
 
 ## Comandos
 
@@ -53,13 +54,15 @@ MUGEN2UMF=<caminho> python tools/native/build.py <Nome>            # refaz umf/<
 python tools/check_previews.py                                    # confere zips, prévias, layout e .def
 python tools/catalog.py                                           # regenera catalog.json e as galerias abaixo
 python tools/catalog.py --check                                   # CI: falha se algo estiver desatualizado
+python tools/cards.py                                            # regenera cards.json (fichas dos lutadores UMF)
+python tools/cards.py --check                                    # CI: falha se cards.json estiver desatualizado
 python -m unittest discover -s tools -p "test_*.py"               # testes das ferramentas
 ```
 
 Para ver a galeria no computador, monte a pasta como o `pages.yml` faz e abra http://localhost:8000:
 
 ```bash
-mkdir -p _site && cp site/index.html catalog.json tools/packs.json _site/ && cp -r previews _site/
+mkdir -p _site && cp site/index.html catalog.json cards.json tools/packs.json _site/ && cp -r previews _site/
 python -m http.server 8000 -d _site
 ```
 
