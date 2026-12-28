@@ -2,7 +2,7 @@
 
 Personagens, stages e lutadores UMF empacotados em `.zip` para o [ultimate-mugen](https://github.com/juninmd/ultimate-mugen). Conteúdo apenas: ferramentas Python geram prévias, catálogo e a galeria estática. O [Atlas de packs](https://juninmd.github.io/mugen-assets/packs.html) reúne origem, prévias e créditos de cada pacote.
 
-**[Abrir a galeria](https://juninmd.github.io/mugen-assets/)**: busca, filtros por tipo e por pack, créditos, download de cada zip e, nos lutadores UMF, a ficha com atributos, formas e lista de golpes. Quer procurar um golpe entre todos os lutadores? Use o [**Índice de golpes**](https://juninmd.github.io/mugen-assets/moves.html): busca global por comando numpad ou original, filtro por tipo e link direto para a ficha do lutador.
+**[Abrir a galeria](https://juninmd.github.io/mugen-assets/)**: busca, filtros por tipo e por pack, créditos, download de cada zip e, nos lutadores UMF, a ficha com atributos, formas e lista de golpes. Quer procurar um golpe entre todos os lutadores? Use o [**Índice de golpes**](https://juninmd.github.io/mugen-assets/moves.html): busca global por comando numpad ou original, filtro por tipo e link direto para a ficha do lutador. Para comparar atributos antes de baixar, use o [**Ranking do roster**](https://juninmd.github.io/mugen-assets/roster.html): ordene os 121 lutadores UMF, filtre por série/elemento e compare dois lado a lado.
 
 [![Galeria filtrada pelos lutadores do Ultimate MUGEN](docs/screenshots/gallery.png)](https://juninmd.github.io/mugen-assets/)
 
@@ -50,6 +50,9 @@ Nesse clone leve, `catalog.py --check`, `check_previews.py` e o teste das fichas
 - `tools/move_index.py` — gera `move-index.json` a partir de `cards.json` e `catalog.json`.
 - `move-index.json` — gerado: todos os golpes dos lutadores UMF com comando original, comando numpad, tipo, dano, custo e lutador.
 - `site/moves.html` — índice global de golpes publicado no GitHub Pages por `.github/workflows/pages.yml`.
+- `tools/roster_ranking.py` — gera e confere `roster-ranking.json` a partir de `cards.json` e `catalog.json`.
+- `roster-ranking.json` — gerado: atributos, formas, golpes e totais por lutador UMF para ranking e comparação.
+- `site/roster.html` — ranking do roster com busca, filtros, ordenação e comparação de dois lutadores lado a lado.
 - `pack-atlas.json` — gerado de `catalog.json` + `tools/packs.json`: por pack, zips, MB por tipo, música, autores e prévias do mosaico.
 - `site/index.html` — galeria estática publicada no GitHub Pages por `.github/workflows/pages.yml`.
 - `site/packs.html` — atlas estático de packs com busca por pack/autor, mosaico de prévias, créditos e link de origem.
@@ -72,6 +75,7 @@ python tools/catalog.py --check                                   # CI: falha se
 python tools/cards.py                                            # regenera cards.json (fichas dos lutadores UMF)
 python tools/cards.py --check                                    # CI: falha se cards.json estiver desatualizado
 python tools/move_index.py [--check]                             # regenera/confere move-index.json (índice global de golpes)
+python tools/roster_ranking.py [--check]                         # regenera/confere roster-ranking.json (ranking do roster UMF)
 python tools/pack_atlas.py                                       # regenera pack-atlas.json (atlas de packs)
 python tools/pack_atlas.py --check                               # CI: falha se pack-atlas.json estiver desatualizado
 python -m unittest discover -s tools -p "test_*.py"               # testes das ferramentas
@@ -80,7 +84,7 @@ python -m unittest discover -s tools -p "test_*.py"               # testes das f
 Para ver a galeria no computador, monte a pasta como o `pages.yml` faz e abra http://localhost:8000:
 
 ```bash
-mkdir -p _site && cp site/index.html site/packs.html catalog.json cards.json tools/packs.json pack-atlas.json _site/ && cp -r previews _site/
+mkdir -p _site && cp site/index.html site/packs.html site/roster.html catalog.json cards.json roster-ranking.json tools/packs.json pack-atlas.json _site/ && cp -r previews _site/
 python -m http.server 8000 -d _site
 ```
 
