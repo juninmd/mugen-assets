@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [catalog.json, cards.json, move-index.json, roster-ranking.json, tools/packs.json, pack-atlas.json, zip-inventory.json, previews/**, site/**, site/moves.html, site/roster.html, install/**, .github/workflows/pages.yml]
+    paths: [catalog.json, cards.json, move-index.json, roster-ranking.json, tools/packs.json, pack-atlas.json, zip-inventory.json, evolution-tree.json, previews/**, site/**, site/moves.html, site/roster.html, site/evolution.html, install/**, .github/workflows/pages.yml]
 
 permissions:
   contents: read
@@ -25,6 +25,7 @@ jobs:
             site
             site/moves.html
             site/roster.html
+            site/evolution.html
             site/inventory.html
             previews
             install
@@ -35,11 +36,12 @@ jobs:
             tools/packs.json
             pack-atlas.json
             zip-inventory.json
+            evolution-tree.json
           sparse-checkout-cone-mode: false
       - name: Assemble the site
         run: |
           mkdir _site
-          cp site/index.html site/moves.html site/packs.html site/roster.html site/inventory.html catalog.json cards.json move-index.json roster-ranking.json tools/packs.json pack-atlas.json zip-inventory.json _site/
+          cp site/index.html site/moves.html site/packs.html site/roster.html site/evolution.html site/inventory.html catalog.json cards.json move-index.json roster-ranking.json tools/packs.json pack-atlas.json zip-inventory.json evolution-tree.json _site/
           cp -r previews _site/previews
           cp -r install _site/install
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0

@@ -21,6 +21,7 @@ python tools/move_index.py [--check]                      # regenerate/check mov
 python tools/roster_ranking.py [--check]                  # regenerate/check roster-ranking.json (UMF roster ranking)
 python tools/pack_atlas.py [--check]                      # regenerate/check pack-atlas.json (pack atlas for the gallery)
 python tools/zip_inventory.py [--check]                   # regenerate/check zip-inventory.json (zip inventory for the gallery)
+python tools/evolution_tree.py [--check]                  # regenerate/check evolution-tree.json (transformation tree for the gallery)
 python tools/install_plan.py [--check]                    # regenerate/check install/*.sh (verified download plans)
 python -m unittest discover -s tools -p "test_*.py"       # CI: tests for the checker and preview
 
@@ -29,7 +30,7 @@ git clone --depth 1 --filter=blob:none --no-checkout https://github.com/juninmd/
 git sparse-checkout set --no-cone '/*' '!/chars/' '!/stages/' '!/umf/' && git checkout
 
 # Gallery at http://localhost:8000, assembled like pages.yml
-mkdir -p _site && cp site/index.html site/packs.html site/roster.html catalog.json cards.json roster-ranking.json tools/packs.json pack-atlas.json _site/ && cp -r previews install _site/
+mkdir -p _site && cp site/index.html site/packs.html site/roster.html site/evolution.html catalog.json cards.json roster-ranking.json tools/packs.json pack-atlas.json evolution-tree.json _site/ && cp -r previews install _site/
 python -m http.server 8000 -d _site
 ```
 
@@ -58,6 +59,9 @@ python -m http.server 8000 -d _site
 - `zip-inventory.json` - generated from `catalog.json` and each zip: files, extensions, categories, uncompressed bytes, ratio, largest files, README/.def excerpt and 3D/voice/light/heavy flags
 - `site/inventory.html` - static Raio-X dos zips page published by `pages.yml`, searchable/filterable/sortable
 - `tools/zip_inventory.py` - generates and `--check`s `zip-inventory.json` from `catalog.json` and the zips
+- `evolution-tree.json` - generated from `tools/native/ladders/*.toml`, `cards.json` and `catalog.json`: transformation chains, step costs, cumulative meter, trilingual lines, required zips and all forms
+- `site/evolution.html` - static transformation tree and all-forms page published by `pages.yml`, with URL state and chain selection links
+- `tools/evolution_tree.py` - generates and `--check`s `evolution-tree.json` from the ladders, `cards.json` and `catalog.json`
 - `install/` - generated verified download plans: one `<NN>-<slug>.sh` per pack plus `all.sh`
 - `tools/install_plan.py` - generates and `--check`s `install/*.sh` from `catalog.json` and `tools/packs.json`
 - `site/` - static gallery and pack atlas (`site/packs.html`) deployed to GitHub Pages by `pages.yml` from `catalog.json`, `pack-atlas.json`, `previews/` and `install/`
@@ -75,6 +79,7 @@ python -m http.server 8000 -d _site
 - `roster-ranking.json` is generated from `cards.json` and `catalog.json` by `tools/roster_ranking.py` and checked in `previews.yml`: never edit it by hand.
 - `pack-atlas.json` is generated from `catalog.json` and `tools/packs.json` by `tools/pack_atlas.py` and checked in `previews.yml`: never edit it by hand. It carries no SHA-256 or download URLs; `install/` and SHA-256 belong to `tools/install_plan.py`.
 - `zip-inventory.json` is generated from `catalog.json` and the zips by `tools/zip_inventory.py` and checked in `previews.yml`: never edit it by hand.
+- `evolution-tree.json` is generated from `tools/native/ladders/*.toml`, `cards.json` and `catalog.json` by `tools/evolution_tree.py` and checked in `previews.yml`: never edit it by hand.
 - `install/*.sh` is generated from `catalog.json` and `tools/packs.json` by `tools/install_plan.py` and checked in `previews.yml`: never edit those scripts by hand.
 - Zip only: upload each character as one whole `.zip`. Do not also commit an extracted folder duplicating the zip's content; the zip keeps the repo organized and grouped. Existing folders are not deleted without an explicit request.
 - `check_previews.py` compares a `umf/<Nome>.zip` with `umf/<Nome>/` only when that folder exists; zip-only UMF packs are valid.
