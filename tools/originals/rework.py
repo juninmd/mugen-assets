@@ -169,6 +169,45 @@ def wire_move_extras(doc, sheet):
                 f["pose"] = mapping[p]
 
 
+def wire_fluid_cycles(doc, sheet):
+    """Expand short/static core cycles using sliced 2x2 sheet frames and motion.bend() in-betweens."""
+    import motion
+    from kit import loose
+    anims = doc["anims"]
+
+    def make(new, src, **kw):
+        if src in sheet.art and new not in sheet.art:
+            sheet.add(new, motion.bend(sheet.art[src], sheet.floor(src), unit=sheet.unit(src), **kw), src)
+
+    if "jumpDown0" in sheet.art and "jumpDown1" in sheet.art:
+        anims["jumpDown"] = {"frames": [loose(f) for f in ("jumpDown0*4", "jumpDown1*4", "jumpDown*-1")]}
+    if "taunt_in" in sheet.art and "taunt_out" in sheet.art and "taunt0" in sheet.art:
+        anims["taunt"] = {"frames": [loose(f) for f in ("taunt_in*6", "taunt0*18", "taunt_out*8", "idle0*4")]}
+    if "win0" in sheet.art and "win1" in sheet.art and "win" in anims:
+        make("win0_b", "win0", breathe=2.2, lean=0.008)
+        make("win1_b", "win1", breathe=2.6, lean=0.006)
+        anims["win"] = {"frames": [loose(f) for f in ("win0*10", "win0_b*10", "win1*12", "win1_b*12")]}
+    if "lose" in sheet.art and "lose" in anims:
+        make("lose_a", "lose", lean=-0.035, squash=0.98)
+        make("lose_b", "lose", lean=0.025, squash=0.96)
+        make("lose_c", "lose", lean=0.015, squash=0.94)
+        anims["lose"] = {"frames": [loose(f) for f in ("lose_a*8", "lose_b*8", "lose*10", "lose_c*10", "lose*-1")]}
+    if "intro0" in sheet.art and "intro1" in sheet.art and "intro" in anims:
+        make("intro0_b", "intro0", breathe=2.5, lean=0.005)
+        make("intro1_a", "intro1", lean=-0.025, squash=0.97)
+        anims["intro"] = {"frames": [loose(f) for f in ("intro0*10", "intro0_b*10", "intro0*10", "intro1_a*6", "intro1*8", "idle1*5", "idle0*6")]}
+    if "12_fall1" in sheet.art and "13_fall2" in sheet.art and "trip" in anims:
+        make("trip_a", "12_fall1", lean=-0.06, squash=0.96)
+        anims["trip"] = {"frames": [loose(f) for f in ("trip_a*3", "12_fall1*4", "13_fall2*-1")]}
+    if "14_lie" in sheet.art and "lieDown" in anims:
+        make("lie_a", "14_lie", squash=0.90, lean=0.015)
+        make("lie_b", "14_lie", squash=0.96, lean=-0.01)
+        anims["lieDown"] = {"frames": [loose(f) for f in ("lie_a*4", "lie_b*4", "14_lie*-1")]}
+    if "13_fall2" in sheet.art and "bounce" in anims:
+        make("bounce_s", "13_fall2", squash=0.88, lean=0.02)
+        anims["bounce"] = {"frames": [loose(f) for f in ("bounce_s*3", "13_fall2*-1")]}
+
+
 def prepare(name, source):
     """Everything up to the final frame list; the drawings are ready and only numbers are missing."""
     scales = json.loads((HERE / "scales" / f"{name}.json").read_text())
@@ -197,6 +236,8 @@ def prepare(name, source):
     kit.low_kicks()
     kit.patch()
     wire_move_extras(doc, sheet)
+    if name == "Oboro":
+        wire_fluid_cycles(doc, sheet)
     return root, data, kit
 
 
