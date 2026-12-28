@@ -2,7 +2,7 @@
 
 Personagens, stages e lutadores UMF empacotados em `.zip` para o [ultimate-mugen](https://github.com/juninmd/ultimate-mugen). Conteúdo apenas: ferramentas Python geram prévias, catálogo e a galeria estática.
 
-**[Abrir a galeria](https://juninmd.github.io/mugen-assets/)**: busca, filtros por tipo e por pack, créditos, download de cada zip e, nos lutadores UMF, a ficha com atributos, formas e lista de golpes.
+**[Abrir a galeria](https://juninmd.github.io/mugen-assets/)**: busca, filtros por tipo e por pack, créditos, download de cada zip e, nos lutadores UMF, a ficha com atributos, formas e lista de golpes. Quer procurar um golpe entre todos os lutadores? Use o [**Índice de golpes**](https://juninmd.github.io/mugen-assets/moves.html): busca global por comando numpad ou original, filtro por tipo e link direto para a ficha do lutador.
 
 [![Galeria filtrada pelos lutadores do Ultimate MUGEN](docs/screenshots/gallery.png)](https://juninmd.github.io/mugen-assets/)
 
@@ -47,6 +47,9 @@ Nesse clone leve, `catalog.py --check`, `check_previews.py` e o teste das fichas
 - `tools/packs.json` — pack de origem de cada zip (nomes exatos ou padrões `fnmatch`), com créditos.
 - `catalog.json` — gerado: autor, pack, tamanho, sha256, música e paridade UMF de cada zip.
 - `cards.json` — gerado dos `umf/*.zip`: atributos, passiva, formas e lista de golpes de cada lutador UMF para a ficha da galeria.
+- `tools/move_index.py` — gera `move-index.json` a partir de `cards.json` e `catalog.json`.
+- `move-index.json` — gerado: todos os golpes dos lutadores UMF com comando original, comando numpad, tipo, dano, custo e lutador.
+- `site/moves.html` — índice global de golpes publicado no GitHub Pages por `.github/workflows/pages.yml`.
 - `site/index.html` — galeria estática publicada no GitHub Pages por `.github/workflows/pages.yml`.
 
 ## Requisitos
@@ -66,6 +69,7 @@ python tools/catalog.py                                           # regenera cat
 python tools/catalog.py --check                                   # CI: falha se algo estiver desatualizado
 python tools/cards.py                                            # regenera cards.json (fichas dos lutadores UMF)
 python tools/cards.py --check                                    # CI: falha se cards.json estiver desatualizado
+python tools/move_index.py [--check]                             # regenera/confere move-index.json (índice global de golpes)
 python -m unittest discover -s tools -p "test_*.py"               # testes das ferramentas
 ```
 

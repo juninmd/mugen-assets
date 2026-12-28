@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mugen-assets · índice de golpes</title>
+<meta name="description" content="Índice global de golpes dos lutadores UMF: busque por comando numpad ou original e filtre por tipo.">
+<style>
+:root{color-scheme:dark;--bg:#120b1c;--panel:#22173a;--ink:#f3eefc;--mut:#b9add6;--line:rgb(255 255 255/.14);--acc:#c6ff3d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header,main{max-width:1240px;margin:auto;padding:16px max(4vw,16px)}
+main{padding-bottom:96px}
+h1{font-size:clamp(26px,4vw,40px);margin:8px 0 4px}
+.mut{color:var(--mut)}
+input[type=search]{width:100%;min-height:44px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chips button{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:middle;overflow-wrap:anywhere}
+th{color:var(--mut);font-weight:600;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+code,.numpad{font:13px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace}
+.numpad{display:inline-block;background:var(--acc);color:var(--bg);border-radius:6px;padding:1px 6px;font-weight:700}
+.fighter{display:flex;align-items:center;gap:8px;min-width:180px}
+.fighter img{width:48px;height:27px;object-fit:contain;background:#0c0714;border-radius:4px;flex:none}
+.fighter a{overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+<p class="mut"><a href="index.html">← Galeria</a></p>
+<h1>Índice de golpes</h1>
+<p class="mut">Todos os golpes dos lutadores UMF em um só lugar. Busque por comando numpad (ex.: <code>236x</code>), comando original (ex.: <code>~D, DF, F, x</code>) ou nome do golpe.</p>
+<label class="mut" for="q">Buscar por comando ou nome do golpe</label>
+<input type="search" id="q" autocomplete="off" placeholder="Ex.: 236x, ~D, DF, F, x, Comet Uppercut">
+<div class="chips" role="group" aria-label="Tipo" id="kinds"></div>
+<div class="chips" role="group" aria-label="Buscas rápidas">
+<button type="button" data-q="236x">236x</button>
+<button type="button" data-q="214236x+y">214236x+y</button>
+<button type="button" data-q="~40$4">~40$4</button>
+</div>
+<p class="mut" id="count" aria-live="polite">Carregando…</p>
+</header>
+<main>
+<div class="tablewrap">
+<table>
+<thead><tr><th scope="col">Comando</th><th scope="col">Numpad</th><th scope="col">Golpe</th><th scope="col">Tipo</th><th scope="col" class="num">Dano</th><th scope="col" class="num">Custo</th><th scope="col">Lutador</th></tr></thead>
+<tbody id="rows"><tr><td colspan="7" class="mut">Carregando…</td></tr></tbody>
+</table>
+</div>
+</main>
+<script>
+{
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const plain = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[_-]+/g, " ");
+const norm = (s) => plain(s).replace(/,/g, " ").replace(/\s+/g, " ").trim();
+const $ = (id) => document.getElementById(id);
+const KINDS = [["", "Todos"], ["normal", "Normais"], ["special", "Especiais"], ["super", "Super"], ["movement", "Movimento"]];
+const KIND_LABEL = { normal: "Normal", special: "Especial", super: "Super", movement: "Movimento" };
+let moves = [], kind = "", query = "";
+const chips = () => {
+  $("kinds").innerHTML = KINDS.map(([v, l]) => `<button type="button" data-k="${esc(v)}" aria-pressed="${String(v === kind)}">${esc(l)}</button>`).join("");
+};
+const syncChips = () => {
+  for (const b of $("kinds").children) b.setAttribute("aria-pressed", String(b.dataset.k === kind));
+};
+const matches = (m) => {
+  if (kind && m.k !== kind) return false;
+  const words = norm(query).split(" ").filter(Boolean);
+  return words.every((word) => m.t.includes(word));
+};
+const fighterHref = (m) => `index.html?item=umf/${m.f}&golpes=${m.k}`;
+const row = (m) => `<tr>` +
+  `<td><code>${esc(m.i || "—")}</code></td>` +
+  `<td><span class="numpad">${esc(m.p || "—")}</span></td>` +
+  `<td>${esc(m.n)}</td>` +
+  `<td>${esc(KIND_LABEL[m.k] || m.k)}</td>` +
+  `<td class="num">${esc(m.d)}</td>` +
+  `<td class="num">${esc(m.c ?? 0)}</td>` +
+  `<td><span class="fighter"><img src="${esc(m.preview)}" alt="" width="48" height="27" loading="lazy" decoding="async">` +
+  `<a href="${esc(fighterHref(m))}">${esc(m.f)}</a></span></td></tr>`;
+const render = () => {
+  const shown = moves.filter(matches);
+  $("count").textContent = `${shown.length} de ${moves.length} golpes`;
+  $("rows").innerHTML = shown.map(row).join("") ||
+    '<tr><td colspan="7" class="mut">Nenhum golpe encontrado.</td></tr>';
+};
+const saveUrl = () => {
+  const params = new URLSearchParams();
+  if (query.trim()) params.set("q", query.trim());
+  if (kind) params.set("k", kind);
+  const qs = params.toString();
+  history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
+};
+const readUrl = () => {
+  const params = new URLSearchParams(location.search);
+  const rawQ = params.get("q") || "";
+  const rawK = params.get("k") || "";
+  query = rawQ;
+  kind = KINDS.some(([v]) => v === rawK) ? rawK : "";
+  $("q").value = rawQ;
+  syncChips();
+  render();
+};
+$("q").addEventListener("input", (e) => { query = e.target.value; saveUrl(); render(); });
+$("kinds").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-k]");
+  if (!b) return;
+  kind = b.dataset.k;
+  syncChips();
+  saveUrl();
+  render();
+});
+for (const b of document.querySelectorAll("button[data-q]")) {
+  b.addEventListener("click", () => {
+    query = b.dataset.q;
+    $("q").value = query;
+    saveUrl();
+    render();
+  });
+}
+addEventListener("popstate", readUrl);
+const fail = (msg) => {
+  $("count").textContent = msg;
+  $("rows").innerHTML = `<tr><td colspan="7" class="mut">${esc(msg)}</td></tr>`;
+};
+chips();
+fetch("move-index.json")
+  .then((r) => {
+    if (!r.ok) throw new Error(String(r.status));
+    return r.json();
+  })
+  .then((data) => {
+    moves = Array.isArray(data.moves) ? data.moves : [];
+    readUrl();
+  })
+  .catch(() => fail("Não foi possível carregar o move-index.json."));
+document.currentScript.textContent = "";
+}
+</script>
+</body>
+</html>
