@@ -8,6 +8,16 @@ Personagens, stages e lutadores UMF empacotados em `.zip` para o [ultimate-mugen
 
 ## Baixar
 
+### Baixar um pack ou uma seleção
+
+Cada pack em `tools/packs.json` tem um script POSIX em `install/` que baixa só os zips do pack, confere SHA-256 e tamanho pelo `catalog.json` e pula o que já está instalado. Para instalar o pack Dragon Ball x Naruto na pasta atual (ou passe a pasta do M.U.G.E.N como argumento):
+
+```bash
+curl -fsSL https://juninmd.github.io/mugen-assets/install/01-dragon-ball-x-naruto-storm-budokai-mugen.sh | sh
+```
+
+Na [galeria](https://juninmd.github.io/mugen-assets/), filtre por um pack para ver o botão **Baixar script do pack** ou marque lutadores, stages e personagens com o `+` em cada cartão: a barra de seleção mostra o total em zips e MB e gera um `.sh` só com a sua seleção (`?sel=...` também fica no endereço para compartilhar). Os scripts são gerados por `python tools/install_plan.py`; para baixar tudo, use `install/all.sh`.
+
 Um pacote só, sem clonar (troque a pasta e o nome; a lista está no [`catalog.json`](catalog.json)):
 
 ```bash

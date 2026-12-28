@@ -12,6 +12,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-app
 a{color:var(--acc)}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 header,main{max-width:1240px;margin:auto;padding:16px max(4vw,16px)}
+main{padding-bottom:96px}
 h1{font-size:clamp(26px,4vw,40px);margin:8px 0 4px}
 .mut{color:var(--mut)}
 input[type=search]{width:100%;min-height:44px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit}
@@ -21,6 +22,10 @@ input[type=search]{width:100%;min-height:44px;padding:10px 14px;border-radius:12
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;padding:0;list-style:none}
 .card{width:100%;display:grid;gap:6px;text-align:left;padding:8px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit;cursor:pointer}
 .card:hover{border-color:var(--acc)}
+.card[aria-selected=true]{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.cell{position:relative}
+.sel{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:700 18px/1 system-ui,sans-serif;cursor:pointer}
+.sel[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
 .card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#0c0714;border-radius:8px}
 .card b{font-size:14px;overflow-wrap:anywhere}
 .card small{color:var(--mut);font-size:13px}
@@ -47,6 +52,10 @@ dt{color:var(--mut)}dd{margin:0;overflow-wrap:anywhere}
 .ficha th{color:var(--mut);font-weight:600}
 .ficha .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .ficha code{font:12px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--acc)}
+#pack-script{margin-top:12px;align-items:center}
+#plan{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px max(4vw,16px);background:var(--panel);border-top:1px solid var(--line);box-shadow:0 -8px 24px rgb(0 0 0/.4)}
+#plan[hidden],#pack-script[hidden]{display:none}
+#plan-info{margin-right:auto;color:var(--mut)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -58,9 +67,16 @@ dt{color:var(--mut)}dd{margin:0;overflow-wrap:anywhere}
 <input type="search" id="q" autocomplete="off" placeholder="Ex.: Goku, Choujin, Naruto">
 <div class="chips" role="group" aria-label="Tipo" id="kinds"></div>
 <div class="chips" role="group" aria-label="Pack de origem" id="packs"></div>
+<div class="row" id="pack-script" hidden></div>
 <p class="mut" id="count" aria-live="polite">Carregando…</p>
 </header>
 <main><ul class="grid" id="grid"></ul></main>
+<div id="plan" hidden>
+<span id="plan-info" aria-live="polite"></span>
+<button type="button" class="btn pri" id="plan-dl">Baixar script (.sh)</button>
+<button type="button" class="btn" id="plan-copy">Copiar comando</button>
+<button type="button" class="btn" id="plan-clear">Limpar</button>
+</div>
 <dialog id="det" aria-labelledby="det-t"><div id="det-body"></div><div class="row"><a class="btn pri" id="det-dl" href="#">Baixar zip</a><button type="button" class="btn" id="det-link">Copiar link</button><button type="button" class="btn" id="det-x">Fechar</button></div></dialog>
 <script>
 {
@@ -69,7 +85,8 @@ const KINDS = [["chars", "Personagens"], ["stages", "Stages"], ["umf", "UMF"], [
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const mb = (b) => (b / 1048576).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + " MB";
 const $ = (id) => document.getElementById(id);
-let items = [], shortName = {}, cards = {}, kind = "", pack = "", q = "", lastGrid = "", moveFilter = "", active = null;
+let items = [], shortName = {}, packList = [], cards = {}, kind = "", pack = "", q = "", lastGrid = "", moveFilter = "", active = null;
+let selected = new Set();
 
 const chips = (el, list) => {
   el.innerHTML = list.map(([v, l]) => `<button type="button" data-v="${esc(v)}" aria-pressed="false">${esc(l)}</button>`).join("");
@@ -87,10 +104,86 @@ const hasWords = (it) => {
 };
 const matches = (it) => (!kind || (kind === "music" ? !!it.music : it.kind === kind)) && (!pack || it.pack === pack) &&
   hasWords(it);
-const card = (it, i) => `<li><button type="button" class="card" data-i="${i}">` +
-  `<img src="${esc(it.preview)}" alt="" loading="lazy" decoding="async" width="480" height="270"><b>${esc(it.name)}</b>` +
-  `<small>${esc(shortName[it.pack] || it.pack)} · ${mb(it.bytes)}</small>` +
-  (it.parity ? `<span><span class="badge">paridade ${esc(it.parity.moves)}</span></span>` : "") + `</button></li>`;
+const slug = (name, index) => {
+  const words = String(name ?? "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().match(/[a-z0-9]+/g) || [];
+  const base = words.join("-").slice(0, 48).replace(/-+$/, "");
+  return `${String(index + 1).padStart(2, "0")}-${base}`;
+};
+const packScript = (name) => `install/${slug(name, packList.findIndex((p) => p.name === name))}.sh`;
+const card = (it, i) => {
+  const on = selected.has(idOf(it));
+  return `<li class="cell"><button type="button" class="card" data-i="${i}" aria-selected="${on}">` +
+    `<img src="${esc(it.preview)}" alt="" loading="lazy" decoding="async" width="480" height="270"><b>${esc(it.name)}</b>` +
+    `<small>${esc(shortName[it.pack] || it.pack)} · ${mb(it.bytes)}</small>` +
+    (it.parity ? `<span><span class="badge">paridade ${esc(it.parity.moves)}</span></span>` : "") + `</button>` +
+    `<button type="button" class="sel" data-sel="${i}" aria-pressed="${on}" aria-label="${on ? "Remover" : "Selecionar"} ${esc(it.name)}">${on ? "✓" : "+"}</button></li>`;
+};
+
+const SCRIPT_HEADER = `#!/bin/sh
+# Gerado por tools/install_plan.py a partir de catalog.json. Não edite à mão.
+set -eu
+base="\${MUGEN_ASSETS_BASE:-https://github.com/juninmd/mugen-assets/raw/main}"
+out="\${1:-.}"
+tmp="$(mktemp -d)"
+trap 'rm -rf "$tmp"' EXIT INT TERM
+fetch() { # zip url sha256 bytes
+  dest="$out/$1"
+  mkdir -p "$(dirname "$dest")"
+  if [ -f "$dest" ] && [ "$(sha256sum "$dest" | cut -d' ' -f1)" = "$3" ]; then
+    echo "ok      $1 (ja presente)"; return 0
+  fi
+  curl -fsSL --retry 2 "$base/$2" -o "$tmp/zip"
+  [ "$(sha256sum "$tmp/zip" | cut -d' ' -f1)" = "$3" ] || { echo "erro: sha256 de $1 nao confere" >&2; rm -f "$tmp/zip"; exit 1; }
+  [ "$(wc -c < "$tmp/zip")" = "$4" ] || { echo "erro: tamanho de $1 nao confere" >&2; rm -f "$tmp/zip"; exit 1; }
+  mv "$tmp/zip" "$dest"
+  echo "ok      $1"
+}
+`;
+const quoteZip = (p) => p.split("/").map((seg) =>
+  encodeURIComponent(seg).replace(/[!'()*]/g, (c) => "%" + c.charCodeAt(0).toString(16).toUpperCase())).join("/");
+const scriptFor = (sel) => {
+  const mine = items.filter((it) => sel.has(idOf(it)));
+  return SCRIPT_HEADER + mine.map((it) =>
+    `fetch "${it.zip}" "${quoteZip(it.zip)}" "${it.sha256}" ${it.bytes}`).join("\n") +
+    `\necho "pronto: ${mine.length} zips verificados em $out"\n`;
+};
+const syncSelection = () => {
+  for (const b of document.querySelectorAll("#grid .card")) {
+    const it = items[+b.dataset.i];
+    const on = selected.has(idOf(it));
+    b.setAttribute("aria-selected", String(on));
+    const s = b.parentElement.querySelector(".sel");
+    if (!s) continue;
+    s.setAttribute("aria-pressed", String(on));
+    s.setAttribute("aria-label", `${on ? "Remover" : "Selecionar"} ${it.name}`);
+    s.textContent = on ? "✓" : "+";
+  }
+};
+const updatePlan = () => {
+  const mine = items.filter((it) => selected.has(idOf(it)));
+  $("plan").hidden = mine.length === 0;
+  $("plan-info").textContent = mine.length
+    ? `${mine.length} zips · ${mb(mine.reduce((n, it) => n + it.bytes, 0))}` : "";
+};
+const commandFor = () => {
+  const mine = items.filter((it) => selected.has(idOf(it)));
+  if (mine.length === items.length) return "curl -fsSL https://juninmd.github.io/mugen-assets/install/all.sh | sh";
+  const match = packList.find((p) => {
+    const ids = items.filter((it) => it.pack === p.name);
+    return ids.length === mine.length && ids.every((it) => selected.has(idOf(it)));
+  });
+  if (match) return `curl -fsSL https://juninmd.github.io/mugen-assets/${packScript(match.name)} | sh`;
+  return `sh <<'MUGEN_PLAN'\n${scriptFor(selected)}MUGEN_PLAN\n`;
+};
+const renderPackScript = () => {
+  const el = $("pack-script");
+  if (!pack) { el.hidden = true; el.innerHTML = ""; return; }
+  const mine = items.filter((it) => it.pack === pack);
+  const total = mine.reduce((n, it) => n + it.bytes, 0);
+  el.innerHTML = `<a class="btn" href="${esc(packScript(pack))}" download>Baixar script do pack</a>` +
+    `<span class="mut">${mine.length} zips · ${mb(total)} · SHA-256 verificado</span>`;
+  el.hidden = false;
+};
 
 function renderGrid() {
   const shown = items.map((it, i) => [it, i]).filter(([it]) => matches(it));
@@ -108,8 +201,9 @@ function render() {
 
 // Busca, filtros e pacote aberto ficam no endereço: dá para compartilhar, e o Voltar fecha os detalhes.
 const idOf = (it) => `${it.kind}/${it.name}`;
+const selParam = () => (selected.size ? items.filter((it) => selected.has(idOf(it))).map(idOf).join(",") : "");
 const urlFor = (item) => {
-  const params = new URLSearchParams(Object.entries({ q, tipo: kind, pack, item, golpes: item ? moveFilter : "" }).filter(([, v]) => v));
+  const params = new URLSearchParams(Object.entries({ q, tipo: kind, pack, sel: selParam(), item, golpes: item ? moveFilter : "" }).filter(([, v]) => v));
   return params.size ? `?${params}` : location.pathname;
 };
 const saveFilters = () => history.replaceState(history.state, "", urlFor(""));
@@ -122,11 +216,15 @@ function readUrl() {
   kind = value("tipo", KINDS.map(([v]) => v));
   pack = value("pack", items.map((it) => it.pack));
   moveFilter = value("golpes", ["normal", "special", "super", "movement"]);
+  const knownIds = new Set(items.map(idOf));
+  selected = new Set(String(params.get("sel") || "").split(",").filter((id) => knownIds.has(id)));
   syncChips();
   const i = items.findIndex((it) => idOf(it) === params.get("item"));
   if (i >= 0) open(i);
   else { active = null; $("det").close(); }
   renderGrid();
+  renderPackScript();
+  updatePlan();
 }
 
 function show(i) {
@@ -189,8 +287,20 @@ function open(i) {
 
 $("q").addEventListener("input", (e) => { q = e.target.value.trim().toLowerCase(); saveFilters(); renderGrid(); });
 $("kinds").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { kind = kind === b.dataset.v ? "" : b.dataset.v; saveFilters(); syncChips(); renderGrid(); } });
-$("packs").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { pack = pack === b.dataset.v ? "" : b.dataset.v; saveFilters(); syncChips(); renderGrid(); } });
-$("grid").addEventListener("click", (e) => { const b = e.target.closest(".card"); if (b) show(+b.dataset.i); });
+$("packs").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { pack = pack === b.dataset.v ? "" : b.dataset.v; saveFilters(); syncChips(); renderPackScript(); renderGrid(); } });
+$("grid").addEventListener("click", (e) => {
+  const s = e.target.closest("[data-sel]");
+  if (s) {
+    e.stopPropagation();
+    const it = items[+s.dataset.sel];
+    const id = idOf(it);
+    if (selected.has(id)) selected.delete(id); else selected.add(id);
+    saveFilters(); syncSelection(); updatePlan();
+    return;
+  }
+  const b = e.target.closest(".card");
+  if (b) show(+b.dataset.i);
+});
 $("det-body").addEventListener("click", (e) => {
   const b = e.target.closest("button[data-g]");
   if (!b || !active) return;
@@ -212,12 +322,27 @@ $("det-link").addEventListener("click", async () => {
 addEventListener("popstate", readUrl);
 $("det-x").addEventListener("click", () => $("det").close());
 $("det").addEventListener("click", (e) => { if (e.target === $("det")) $("det").close(); });
+const flash = (el, text) => { const was = el.textContent; el.textContent = text; setTimeout(() => { el.textContent = was; }, 1600); };
+$("plan-dl").addEventListener("click", () => {
+  const blob = new Blob([scriptFor(selected)], { type: "application/x-sh" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url; a.download = "mugen-assets-selecao.sh";
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+$("plan-copy").addEventListener("click", async () => {
+  await navigator.clipboard.writeText(commandFor());
+  flash($("plan-copy"), "Comando copiado");
+});
+$("plan-clear").addEventListener("click", () => { selected.clear(); saveFilters(); syncSelection(); updatePlan(); });
 
 Promise.all([fetch("catalog.json").then((r) => r.json()), fetch("packs.json").then((r) => r.json()).catch(() => []),
   fetch("cards.json").then((r) => r.json()).catch(() => ({}))])
   .then(([cat, packs, cardMap]) => {
     items = cat;
     cards = cardMap || {};
+    packList = packs;
     shortName = Object.fromEntries(packs.map((p) => [p.name, p.short || p.name]));
     render();
   })
