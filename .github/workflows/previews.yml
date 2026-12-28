@@ -31,6 +31,8 @@ jobs:
         run: python tools/cards.py --check
       - name: Global move index matches cards.json and catalog.json
         run: python tools/move_index.py --check
+      - name: Mechanics manual matches the generated data
+        run: python tools/manual.py --check
       - name: Bond map matches bonds TOML, catalog and cards
         run: python tools/bond_map.py --check
       - name: Roster ranking matches cards.json and catalog.json
