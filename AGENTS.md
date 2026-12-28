@@ -25,6 +25,7 @@ python tools/manual.py [--check]                          # regenerate/check man
 python tools/pack_atlas.py [--check]                      # regenerate/check pack-atlas.json (pack atlas for the gallery)
 python tools/stage_guide.py [--check]                     # regenerate/check stage-guide.json (guia de trilhas dos estágios)
 python tools/zip_inventory.py [--check]                   # regenerate/check zip-inventory.json (zip inventory for the gallery)
+python tools/credits.py [--check]                         # regenerate/check credits.json (authors, packs and withheld characters)
 python tools/evolution_tree.py [--check]                  # regenerate/check evolution-tree.json (transformation tree for the gallery)
 python tools/install_plan.py [--check]                    # regenerate/check install/*.sh (verified download plans)
 python -m unittest discover -s tools -p "test_*.py"       # CI: tests for the checker and preview
@@ -72,6 +73,9 @@ python -m http.server 8000 -d _site
 - `zip-inventory.json` - generated from `catalog.json` and each zip: files, extensions, categories, uncompressed bytes, ratio, largest files, README/.def excerpt and 3D/voice/light/heavy flags
 - `site/inventory.html` - static Raio-X dos zips page published by `pages.yml`, searchable/filterable/sortable
 - `tools/zip_inventory.py` - generates and `--check`s `zip-inventory.json` from `catalog.json` and the zips
+- `credits.json` - generated from `catalog.json`, `tools/packs.json`, `PERSONAGENS-NAO-HOSPEDADOS.md` and `tools/native/withheld.py`: authors, packs, totals and the withheld characters
+- `site/credits.html` - credits and authors page published by `pages.yml`, searchable/sortable with copyable credit blocks and the withheld list
+- `tools/credits.py` - generates and `--check`s `credits.json` from `catalog.json`, `tools/packs.json`, `PERSONAGENS-NAO-HOSPEDADOS.md` and `tools/native/withheld.py`
 - `evolution-tree.json` - generated from `tools/native/ladders/*.toml`, `cards.json` and `catalog.json`: transformation chains, step costs, cumulative meter, trilingual lines, required zips and all forms
 - `site/evolution.html` - static transformation tree and all-forms page published by `pages.yml`, with URL state and chain selection links
 - `tools/evolution_tree.py` - generates and `--check`s `evolution-tree.json` from the ladders, `cards.json` and `catalog.json`
@@ -96,6 +100,7 @@ python -m http.server 8000 -d _site
 - `voice-lines.json` is generated from `tools/native/stories/*.toml`, `tools/native/words/*.toml`, `cards.json` and `catalog.json` by `tools/voice_lines.py` and checked in `previews.yml`: never edit it by hand; withheld characters never appear in it.
 - `stage-guide.json` is generated from `catalog.json`, `tools/packs.json` and `stages/*.zip` by `tools/stage_guide.py` and checked in `previews.yml`: never edit it by hand.
 - `zip-inventory.json` is generated from `catalog.json` and the zips by `tools/zip_inventory.py` and checked in `previews.yml`: never edit it by hand.
+- `credits.json` is generated from `catalog.json`, `tools/packs.json`, `PERSONAGENS-NAO-HOSPEDADOS.md` and `tools/native/withheld.py` by `tools/credits.py` and checked in `previews.yml`: never edit it by hand; never publish a zip link for a withheld character.
 - `evolution-tree.json` is generated from `tools/native/ladders/*.toml`, `cards.json` and `catalog.json` by `tools/evolution_tree.py` and checked in `previews.yml`: never edit it by hand.
 - `install/*.sh` is generated from `catalog.json` and `tools/packs.json` by `tools/install_plan.py` and checked in `previews.yml`: never edit those scripts by hand.
 - Zip only: upload each character as one whole `.zip`. Do not also commit an extracted folder duplicating the zip's content; the zip keeps the repo organized and grouped. Existing folders are not deleted without an explicit request.
@@ -105,6 +110,7 @@ python -m http.server 8000 -d _site
 
 - Só o zip: suba cada personagem como um único `.zip` completo. Não commite também a pasta extraída duplicando o conteúdo do zip; o zip deixa o repositório mais organizado e agrupado. Pastas já existentes não são apagadas sem pedido explícito.
 - O `check_previews.py` só compara `umf/<Nome>.zip` com `umf/<Nome>/` quando a pasta existe; pacotes UMF só com zip são válidos.
+- O `credits.json` é gerado de `catalog.json` + `tools/packs.json` + `PERSONAGENS-NAO-HOSPEDADOS.md` + `tools/native/withheld.py` por `tools/credits.py` e checado em `previews.yml`: nunca editá-lo à mão; nunca publicar link de zip de personagem não hospedado.
 
 ## Gotchas
 

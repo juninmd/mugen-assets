@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mugen-assets · créditos e autores</title>
+<meta name="description" content="Autores, packs, créditos copiáveis e os personagens que não hospedamos no acervo mugen-assets.">
+<style>
+:root{color-scheme:dark;--bg:#120b1c;--panel:#22173a;--ink:#f3eefc;--mut:#b9add6;--line:rgb(255 255 255/.14);--acc:#c6ff3d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header,main{max-width:1240px;margin:auto;padding:12px max(4vw,16px)}
+main{padding-top:0;padding-bottom:96px}
+header p{margin:4px 0}
+h1{font-size:clamp(26px,4vw,38px);margin:2px 0 4px;line-height:1.15}
+h2{font-size:19px;margin:0}
+h3{font-size:16px;margin:0 0 8px}
+.mut{color:var(--mut)}
+.small{font-size:13px}
+input[type=search]{width:100%;min-height:44px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chips button,.sortbtn{min-height:44px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+.chips button[aria-pressed=true],.sortbtn[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:700}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:10px 0}
+.btn{min-height:44px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:none;color:inherit;font:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.btn.pri{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:700}
+.listhead{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 10px}
+.sortbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.card{display:grid;gap:8px;align-content:start;padding:14px;border-radius:14px;border:1px solid var(--line);background:var(--panel)}
+.card p{margin:0}
+.card h2{overflow-wrap:anywhere}
+.ahead{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.stats{font-variant-numeric:tabular-nums}
+.badge{display:inline-block;background:var(--acc);color:var(--bg);font-size:12px;font-weight:700;border-radius:6px;padding:1px 7px}
+.badge.warn{background:none;border:1px solid var(--acc);color:var(--acc)}
+.kchips{display:flex;flex-wrap:wrap;gap:6px}
+.kchip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:1px 9px;font-size:12px;color:var(--mut);white-space:nowrap}
+.pvs{display:flex;gap:6px;flex-wrap:wrap;min-height:27px}
+.pv{width:48px;height:27px;object-fit:contain;background:#0c0714;border-radius:4px;border:1px solid var(--line);flex:none}
+.mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.mosaic img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#0c0714;border-radius:8px}
+.packsline{font-size:13px;overflow-wrap:anywhere}
+details{font-size:14px}
+summary{cursor:pointer;min-height:44px;padding:10px 0;color:var(--acc)}
+.items{margin:4px 0 0;padding-left:20px;color:var(--mut);overflow-wrap:anywhere}
+.items li{margin:3px 0}
+blockquote{margin:0;padding:8px 12px;border-left:3px solid var(--acc);background:#170f29;border-radius:0 10px 10px 0;font-size:15px;overflow-wrap:anywhere}
+.callout{padding:12px 14px;border:1px solid var(--acc);border-radius:12px;background:#170f29;margin:0 0 12px}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--acc);overflow-wrap:anywhere}
+.empty{color:var(--mut);padding:20px 0}
+@media(max-width:600px){.cards{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<p class="mut"><a href="index.html">← Galeria</a></p>
+<h1>Créditos e autores</h1>
+<p class="mut" id="totals" aria-live="polite">Carregando…</p>
+<p class="mut small">Quem criou cada zip do acervo, a origem de cada pack e os personagens que não hospedamos. Dados de <a href="credits.json">credits.json</a>.</p>
+<label class="mut" for="q">Buscar por autor, pack, personagem ou nome do arquivo</label>
+<input type="search" id="q" autocomplete="off" placeholder="Ex.: Mikel8888, Dragon Ball, Thor, Rikard">
+<div class="chips" role="group" aria-label="Seção" id="tabs">
+<button type="button" data-tab="autores" aria-pressed="true">Autores</button>
+<button type="button" data-tab="packs" aria-pressed="false">Packs</button>
+<button type="button" data-tab="nao-hospedados" aria-pressed="false">Não hospedados</button>
+</div>
+<div class="row">
+<button type="button" class="btn pri" id="copy-all">Copiar créditos do acervo</button>
+<span class="mut small" id="copy-status" aria-live="polite"></span>
+</div>
+<p class="mut" id="count" aria-live="polite">Carregando…</p>
+</header>
+<main id="view"></main>
+<script>
+{
+const UNCREDITED = "(sem crédito no .def)";
+const TABS = ["autores", "packs", "nao-hospedados"];
+const SORTS = ["zips", "mb", "nome"];
+const KIND_LABEL = { chars: "personagens", stages: "stages", umf: "umf" };
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const plain = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[_-]+/g, " ");
+const $ = (id) => document.getElementById(id);
+const fmt = (n) => (Number(n) || 0).toLocaleString("pt-BR");
+const mb = (b) => ((Number(b) || 0) / 1048576).toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + " MB";
+const safePreview = (p) => {
+  const s = String(p || "");
+  return /^previews\/[^\s<>"'\\]+\.png$/.test(s) && !s.includes("..") ? s : "";
+};
+const safeHttps = (u) => {
+  const s = String(u || "").trim();
+  if (!/^https:\/\/[^\s<>"']+$/.test(s)) return "";
+  try { return new URL(s).protocol === "https:" ? s : ""; } catch { return ""; }
+};
+const safeHttp = (u) => {
+  const s = String(u || "").trim();
+  if (!/^https?:\/\/[^\s<>"']+$/.test(s)) return "";
+  try {
+    const parsed = new URL(s);
+    return parsed.protocol === "https:" || parsed.protocol === "http:" ? s : "";
+  } catch { return ""; }
+};
+const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return "origem externa"; } };
+const isUncredited = (a) => String(a?.name || "").trim() === UNCREDITED || !String(a?.name || "").trim();
+
+let data = { totals: {}, authors: [], packs: [], withheld: [], disclaimer: "" };
+let authors = [], packs = [], withheld = [];
+let shortByPack = new Map(), packNames = new Set();
+let q = "", tab = "autores", sort = "zips", dir = "desc", expanded = "";
+
+const totals = () => (data && data.totals && typeof data.totals === "object" ? data.totals : {});
+const wordsOf = () => plain(q).split(/\s+/).filter(Boolean);
+const matchesWords = (hay, words) => words.every((w) => hay.includes(w));
+
+const buildDerived = (raw) => {
+  data = raw && typeof raw === "object" ? raw : {};
+  authors = (Array.isArray(data.authors) ? data.authors : [])
+    .filter((a) => a && typeof a.name === "string")
+    .map((a, idx) => {
+      const items = (Array.isArray(a.items) ? a.items : []).filter((it) => it && typeof it.id === "string");
+      const rawNames = (Array.isArray(a.raw_names) ? a.raw_names : []).filter((x) => typeof x === "string");
+      const kinds = a.kinds && typeof a.kinds === "object" ? a.kinds : {};
+      const packsList = (Array.isArray(a.packs) ? a.packs : []).filter((x) => typeof x === "string");
+      const previews = (Array.isArray(a.previews) ? a.previews : []).map(safePreview).filter(Boolean);
+      const uncredited = isUncredited(a);
+      const hayParts = [a.name, ...rawNames, ...packsList, ...Object.keys(kinds)];
+      for (const it of items) hayParts.push(it.id, it.name, it.title, it.pack, it.kind);
+      if (uncredited) hayParts.push("sem autoria identificada no arquivo");
+      return {
+        ...a, _i: idx, items, raw_names: rawNames, kinds, packs: packsList, previews,
+        _uncredited: uncredited, _hay: plain(hayParts.filter(Boolean).join(" "))
+      };
+    });
+  packs = (Array.isArray(data.packs) ? data.packs : [])
+    .filter((p) => p && typeof p.name === "string")
+    .map((p) => {
+      const list = (Array.isArray(p.authors) ? p.authors : []).filter((x) => typeof x === "string");
+      const covers = (Array.isArray(p.covers) ? p.covers : []).map(safePreview).filter(Boolean);
+      return {
+        ...p, authors: list, covers, _url: safeHttps(p.url),
+        _hay: plain([p.name, p.short, p.url, ...list].filter(Boolean).join(" "))
+      };
+    });
+  shortByPack = new Map(packs.map((p) => [p.name, p.short || p.name]));
+  packNames = new Set(packs.map((p) => p.name));
+  withheld = (Array.isArray(data.withheld) ? data.withheld : [])
+    .filter((w) => w && typeof w.name === "string")
+    .map((w) => ({
+      ...w, _url: safeHttp(w.url),
+      _hay: plain([w.character, w.name, w.author, w.request, w.url_label, w.url].filter(Boolean).join(" "))
+    }));
+};
+
+const authorCredit = (a) => {
+  const header = a._uncredited
+    ? "Personagens sem autoria identificada no .def — mugen-assets"
+    : `Personagens de ${a.name} — mugen-assets`;
+  const lines = [...a.items]
+    .sort((x, y) => String(x.zip || x.id).localeCompare(String(y.zip || y.id), "pt-BR", { sensitivity: "base" }))
+    .map((it) => `- ${it.zip || `${it.kind}/${it.name}.zip`}`);
+  return [header, ...lines].join("\n");
+};
+
+const allCredits = () => {
+  const lines = ["# Créditos — mugen-assets", ""];
+  if (data.disclaimer) lines.push(String(data.disclaimer), "");
+  lines.push("## Packs", "");
+  [...packs].sort((a, b) => (Number(b.zips) || 0) - (Number(a.zips) || 0) ||
+    String(a.name).localeCompare(String(b.name), "pt-BR", { sensitivity: "base" })).forEach((p) => {
+    lines.push(`- **${p.short || p.name}** (${p.name}) — ${fmt(p.zips)} zips · ${mb(p.bytes)}` +
+      (p._url ? ` · ${p._url}` : ""));
+    if (p.authors.length) lines.push(`  - Autores: ${p.authors.join(", ")}`);
+  });
+  lines.push("", "## Autores", "");
+  [...authors].sort((a, b) => (Number(b.zips) || 0) - (Number(a.zips) || 0) ||
+    String(a.name).localeCompare(String(b.name), "pt-BR", { sensitivity: "base" })).forEach((a) => {
+    const tag = a._uncredited ? " — sem autoria identificada no .def" : "";
+    const raws = a.raw_names.filter((x) => String(x).trim());
+    const rawNote = raws.length && !(raws.length === 1 && raws[0] === a.name) ? ` (no .def: ${raws.join(" / ")})` : "";
+    lines.push(`### ${a.name}${tag}${rawNote} — ${fmt(a.zips)} zips · ${mb(a.bytes)}`);
+    [...a.items]
+      .sort((x, y) => String(x.zip || x.id).localeCompare(String(y.zip || y.id), "pt-BR", { sensitivity: "base" }))
+      .forEach((it) => lines.push(`- ${it.zip || it.id}`));
+    lines.push("");
+  });
+  if (withheld.length) {
+    lines.push("## Não hospedados", "");
+    withheld.forEach((w) => {
+      lines.push(`- **${w.character}** (\`${w.name}\`) — ${w.author}` +
+        (w._url ? ` — ${w.url_label || "origem"}: ${w._url}` : ""));
+    });
+    lines.push("");
+  }
+  const t = totals();
+  if (t.omitted_bonds != null && t.omitted_bond_fighters != null) {
+    lines.push(`${fmt(t.omitted_bonds)} vínculos de ${fmt(t.omitted_bond_fighters)} personagens não hospedados foram omitidos do mapa de vínculos (bonds.html).`, "");
+  }
+  return lines.join("\n").replace(/\n+$/, "\n");
+};
+
+const copyText = (text, btn, okMsg, failMsg) => {
+  const done = (ok) => {
+    $("copy-status").textContent = ok ? okMsg : failMsg;
+    if (!ok || !btn) return;
+    const orig = btn.dataset.label || btn.textContent;
+    btn.dataset.label = orig;
+    btn.textContent = "Copiado!";
+    if (btn._copyTimer) clearTimeout(btn._copyTimer);
+    btn._copyTimer = setTimeout(() => { btn.textContent = orig; }, 1600);
+  };
+  const fallback = () => {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.setAttribute("aria-hidden", "true");
+    ta.style.position = "fixed";
+    ta.style.top = "-1000px";
+    ta.style.left = "-1000px";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    ta.setSelectionRange(0, text.length);
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch { ok = false; }
+    ta.remove();
+    done(ok);
+  };
+  if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+    navigator.clipboard.writeText(text).then(() => done(true)).catch(fallback);
+  } else {
+    fallback();
+  }
+};
+
+const renderTotals = () => {
+  const t = totals();
+  const parts = [];
+  if (t.zips != null) parts.push(`${fmt(t.zips)} zips`);
+  if (t.bytes != null) parts.push(mb(t.bytes));
+  if (t.creators != null) parts.push(`${fmt(t.creators)} criadores`);
+  if (t.uncredited_zips != null) parts.push(`${fmt(t.uncredited_zips)} zips sem crédito no .def`);
+  if (t.packs != null) parts.push(`${fmt(t.packs)} packs`);
+  if (t.withheld != null) parts.push(`${fmt(t.withheld)} não hospedados`);
+  $("totals").textContent = parts.length ? parts.join(" · ") : "Dados indisponíveis.";
+};
+
+const renderTabs = () => {
+  for (const b of document.querySelectorAll("#tabs button[data-tab]")) {
+    b.setAttribute("aria-pressed", String(b.dataset.tab === tab));
+  }
+};
+
+const sortLabel = (key) => ({ nome: "Nome", zips: "Zips", mb: "MB" }[key] || key);
+const sortButton = (key) => {
+  const arrow = sort === key ? `<span aria-hidden="true"> ${dir === "asc" ? "↑" : "↓"}</span>` : "";
+  return `<button type="button" class="sortbtn" data-sort="${esc(key)}" aria-pressed="${String(sort === key)}">` +
+    `${esc(sortLabel(key))}${arrow}</button>`;
+};
+
+const authorCard = (a) => {
+  const pvs = a.previews.slice(0, 4).map((src) =>
+    `<img class="pv" src="${esc(src)}" alt="" width="48" height="27" loading="lazy" decoding="async">`).join("");
+  const kinds = Object.entries(a.kinds)
+    .filter(([, n]) => Number(n) > 0)
+    .map(([k, n]) => `<span class="kchip">${esc(fmt(n))} ${esc(KIND_LABEL[k] || k)}</span>`).join("");
+  const packLinks = [...new Set(a.packs)].map((name) => {
+    const label = shortByPack.get(name) || name;
+    return packNames.has(name) ? `<a href="packs.html">${esc(label)}</a>` : esc(label);
+  }).join(", ");
+  const raws = a.raw_names.filter((x) => String(x).trim());
+  const showRaw = raws.length && !(raws.length === 1 && raws[0] === a.name);
+  const items = [...a.items].sort((x, y) =>
+    String(x.zip || x.id).localeCompare(String(y.zip || y.id), "pt-BR", { sensitivity: "base" }));
+  const itemList = items.map((it) => {
+    const packHtml = it.pack && packNames.has(it.pack)
+      ? `<a href="packs.html">${esc(shortByPack.get(it.pack) || it.pack)}</a>`
+      : esc(it.pack || "");
+    const title = it.title || String(it.name || it.id).replace(/_/g, " ");
+    const bits = [
+      esc(KIND_LABEL[it.kind] || it.kind || ""),
+      packHtml,
+      esc(mb(it.bytes))
+    ].filter(Boolean);
+    return `<li><a href="index.html?item=${esc(encodeURIComponent(it.id))}">${esc(title)}</a>` +
+      (bits.length ? ` <span class="mut">· ${bits.join(" · ")}</span>` : "") + `</li>`;
+  }).join("");
+  const isOpen = !!expanded && expanded === a.name;
+  return `<article class="card author" data-ai="${a._i}">` +
+    `<div class="ahead"><h2>${esc(a.name)}</h2>` +
+    (a._uncredited ? `<span class="badge warn">sem autoria identificada no .def</span>` : "") + `</div>` +
+    (a._uncredited
+      ? `<p class="mut small">Estes ${esc(fmt(a.zips))} zips não trazem autoria no .def do arquivo. Nenhum autor foi inferido pelo pack.</p>`
+      : (showRaw ? `<p class="mut small">No .def: ${esc(raws.join(" · "))}</p>` : "")) +
+    `<p class="stats"><b>${esc(fmt(a.zips))}</b> zips · <b>${esc(mb(a.bytes))}</b></p>` +
+    (kinds ? `<div class="kchips" aria-label="Tipos">${kinds}</div>` : "") +
+    (pvs ? `<div class="pvs" aria-hidden="true">${pvs}</div>` : "") +
+    (packLinks ? `<p class="packsline mut">Packs: ${packLinks}</p>` : "") +
+    `<div class="row"><button type="button" class="btn" data-copy-author="${a._i}">Copiar crédito</button></div>` +
+    `<details data-ai="${a._i}"${isOpen ? " open" : ""}><summary>Ver ${esc(fmt(a.items.length))} itens</summary>` +
+    `<ul class="items">${itemList || '<li class="mut">Sem itens.</li>'}</ul></details>` +
+    `</article>`;
+};
+
+const renderAuthors = (words) => {
+  const shown = authors.filter((a) => matchesWords(a._hay, words));
+  const sign = dir === "asc" ? 1 : -1;
+  shown.sort((a, b) => {
+    let d = 0;
+    if (sort === "zips") d = (Number(a.zips) || 0) - (Number(b.zips) || 0);
+    else if (sort === "mb") d = (Number(a.bytes) || 0) - (Number(b.bytes) || 0);
+    else d = String(a.name).localeCompare(String(b.name), "pt-BR", { sensitivity: "base" });
+    if (!d) d = String(a.name).localeCompare(String(b.name), "pt-BR", { sensitivity: "base" });
+    return d * sign;
+  });
+  const zips = shown.reduce((n, a) => n + (Number(a.zips) || 0), 0);
+  const bytes = shown.reduce((n, a) => n + (Number(a.bytes) || 0), 0);
+  $("count").textContent = `${fmt(shown.length)} de ${fmt(authors.length)} autores · ${fmt(zips)} zips · ${mb(bytes)}`;
+  const cards = shown.map(authorCard).join("");
+  return `<section aria-labelledby="authors-title">` +
+    `<div class="listhead"><h2 id="authors-title">Autores</h2>` +
+    `<div class="sortbar" role="group" aria-label="Ordenar autores">` +
+    `<span class="mut small">Ordenar por</span>` +
+    SORTS.map(sortButton).join("") +
+    `</div></div>` +
+    `<p class="mut small">O bloco "${esc(UNCREDITED)}" reúne zips cujo .def não declara autoria; não atribuímos autor pelo pack. A normalização remove apenas o sufixo de conversão e preserva o crédito original.</p>` +
+    (cards ? `<div class="cards">${cards}</div>` : `<p class="empty">Nenhum autor encontrado para esta busca.</p>`) +
+    `</section>`;
+};
+
+const renderPacks = (words) => {
+  const shown = packs.filter((p) => matchesWords(p._hay, words));
+  const zips = shown.reduce((n, p) => n + (Number(p.zips) || 0), 0);
+  const bytes = shown.reduce((n, p) => n + (Number(p.bytes) || 0), 0);
+  $("count").textContent = `${fmt(shown.length)} de ${fmt(packs.length)} packs · ${fmt(zips)} zips · ${mb(bytes)}`;
+  const cards = shown.map((p) => {
+    const covers = p.covers.slice(0, 3).map((src) =>
+      `<img src="${esc(src)}" alt="" loading="lazy" decoding="async">`).join("");
+    const url = p._url;
+    return `<article class="card pack">` +
+      `<h2>${esc(p.short || p.name)}</h2>` +
+      `<p class="mut small">${esc(p.name)}</p>` +
+      (covers ? `<div class="mosaic">${covers}</div>` : "") +
+      `<p class="stats"><b>${esc(fmt(p.zips))}</b> zips · <b>${esc(mb(p.bytes))}</b></p>` +
+      (p.authors.length
+        ? `<details><summary>Autores (${esc(fmt(p.authors.length))})</summary>` +
+          `<ul class="items">${p.authors.map((name) => `<li>${esc(name)}</li>`).join("")}</ul></details>`
+        : `<p class="mut small">Sem autores declarados.</p>`) +
+      `<div class="row">` +
+      `<a class="btn" href="packs.html">Atlas de packs</a>` +
+      (url
+        ? `<a class="btn pri" href="${esc(url)}" target="_blank" rel="noopener noreferrer" ` +
+          `aria-label="Origem externa: ${esc(hostOf(url))} (abre em nova aba)">Origem: ${esc(hostOf(url))} ↗</a>`
+        : `<span class="mut small">Sem URL de origem</span>`) +
+      `</div></article>`;
+  }).join("");
+  return `<section aria-labelledby="packs-title">` +
+    `<div class="listhead"><h2 id="packs-title">Packs</h2></div>` +
+    `<p class="mut small">Cada pack linka apenas o atlas de packs e a origem externa validada (https). Esta página não oferece scripts de instalação nem links de zip.</p>` +
+    (cards ? `<div class="cards">${cards}</div>` : `<p class="empty">Nenhum pack encontrado para esta busca.</p>`) +
+    `</section>`;
+};
+
+const renderWithheld = (words) => {
+  const shown = withheld.filter((w) => matchesWords(w._hay, words));
+  const t = totals();
+  const bonds = t.omitted_bonds != null ? t.omitted_bonds : 23;
+  const fighters = t.omitted_bond_fighters != null ? t.omitted_bond_fighters : 9;
+  $("count").textContent = `${fmt(shown.length)} de ${fmt(withheld.length)} personagens não hospedados`;
+  const callout = `<p class="callout"><strong>${esc(fmt(bonds))} vínculos de ${esc(fmt(fighters))} ` +
+    `personagens não hospedados foram omitidos do mapa de vínculos</strong> — ` +
+    `<a href="bonds.html">ver mapa de vínculos</a>.</p>`;
+  const cards = shown.map((w) => {
+    const url = w._url;
+    const link = url
+      ? `<a class="btn pri" href="${esc(url)}" target="_blank" rel="noopener noreferrer">` +
+        `${esc(w.url_label || "página do autor")} ↗</a>`
+      : `<span class="mut small">Link oficial indisponível.</span>`;
+    return `<article class="card withheld">` +
+      `<div class="ahead"><h2>${esc(w.character)}</h2></div>` +
+      `<p class="mut">Nome aqui: <code>${esc(w.name)}</code></p>` +
+      `<p>Autor: <b>${esc(w.author)}</b></p>` +
+      `<blockquote>${esc(w.request)}</blockquote>` +
+      `<p class="mut small">Não há zip deste personagem neste repositório. ` +
+      `${url ? "O link acima é o oficial do autor (ou de um site que ainda mantém o arquivo)" : "O link oficial não está disponível aqui"}; ` +
+      `baixe direto na origem.</p>` +
+      `<div class="row">${link}</div>` +
+      `</article>`;
+  }).join("");
+  return `<section aria-labelledby="withheld-title">` +
+    `<div class="listhead"><h2 id="withheld-title">Não hospedados</h2></div>` +
+    callout +
+    `<p class="mut small">Estes personagens não estão neste repositório nem na galeria porque os autores pedem autorização antes de alguém hospedar o trabalho ou usaram material sem autorização. O link leva à página oficial do autor, não a um arquivo nosso.</p>` +
+    (cards ? `<div class="cards">${cards}</div>` : `<p class="empty">Nenhum personagem não hospedado encontrado para esta busca.</p>`) +
+    `</section>`;
+};
+
+const render = () => {
+  renderTabs();
+  const words = wordsOf();
+  if (tab === "packs") $("view").innerHTML = renderPacks(words);
+  else if (tab === "nao-hospedados") $("view").innerHTML = renderWithheld(words);
+  else $("view").innerHTML = renderAuthors(words);
+};
+
+const saveUrl = () => {
+  const params = new URLSearchParams();
+  if (q.trim()) params.set("q", q.trim());
+  params.set("tab", tab);
+  params.set("sort", sort);
+  params.set("dir", dir);
+  if (tab === "autores" && expanded) params.set("a", expanded);
+  const qs = params.toString();
+  history.replaceState(history.state, "", `${location.pathname}${qs ? `?${qs}` : ""}`);
+};
+
+const readUrl = () => {
+  const params = new URLSearchParams(location.search);
+  q = params.get("q") || "";
+  const rawTab = params.get("tab") || "autores";
+  tab = TABS.includes(rawTab) ? rawTab : "autores";
+  const rawSort = params.get("sort") || "zips";
+  sort = SORTS.includes(rawSort) ? rawSort : "zips";
+  const defDir = sort === "nome" ? "asc" : "desc";
+  const rawDir = params.get("dir") || defDir;
+  dir = rawDir === "asc" || rawDir === "desc" ? rawDir : defDir;
+  const rawA = params.get("a") || "";
+  expanded = authors.some((a) => a.name === rawA) ? rawA : "";
+  $("q").value = q;
+  renderTotals();
+  render();
+  saveUrl();
+};
+
+const fail = (msg) => {
+  $("totals").textContent = msg;
+  $("count").textContent = "";
+  $("view").innerHTML = `<p class="empty">${esc(msg)}</p>`;
+};
+
+$("q").addEventListener("input", (e) => {
+  q = e.target.value;
+  saveUrl();
+  render();
+});
+$("tabs").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-tab]");
+  if (!b) return;
+  tab = TABS.includes(b.dataset.tab) ? b.dataset.tab : "autores";
+  saveUrl();
+  render();
+});
+$("view").addEventListener("click", (e) => {
+  const sortBtn = e.target.closest("button[data-sort]");
+  if (sortBtn) {
+    const key = sortBtn.dataset.sort;
+    if (!SORTS.includes(key)) return;
+    if (sort === key) dir = dir === "asc" ? "desc" : "asc";
+    else { sort = key; dir = key === "nome" ? "asc" : "desc"; }
+    saveUrl();
+    render();
+    const next = $("view").querySelector(`button[data-sort="${key}"]`);
+    if (next) next.focus();
+    return;
+  }
+  const copyBtn = e.target.closest("button[data-copy-author]");
+  if (copyBtn) {
+    const a = authors.find((x) => x._i === Number(copyBtn.dataset.copyAuthor));
+    if (!a) return;
+    copyText(authorCredit(a), copyBtn, "Crédito do autor copiado.", "Não foi possível copiar. Selecione o texto manualmente.");
+  }
+});
+$("view").addEventListener("toggle", (e) => {
+  const d = e.target;
+  if (!(d instanceof HTMLElement) || !d.matches("details[data-ai]")) return;
+  const a = authors.find((x) => x._i === Number(d.dataset.ai));
+  if (!a) return;
+  if (d.open) expanded = a.name;
+  else if (expanded === a.name) expanded = "";
+  saveUrl();
+}, true);
+$("copy-all").addEventListener("click", () => {
+  copyText(allCredits(), $("copy-all"), "Créditos do acervo copiados.", "Não foi possível copiar os créditos. Selecione o texto manualmente.");
+});
+addEventListener("popstate", readUrl);
+
+fetch("credits.json")
+  .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+  .then((raw) => {
+    buildDerived(raw);
+    readUrl();
+  })
+  .catch(() => fail("Não foi possível carregar o credits.json."));
+document.currentScript.textContent = "";
+}
+</script>
+</body>
+</html>
