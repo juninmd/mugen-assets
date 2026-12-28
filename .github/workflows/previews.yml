@@ -33,6 +33,8 @@ jobs:
         run: python tools/move_index.py --check
       - name: Pack atlas matches catalog.json and tools/packs.json
         run: python tools/pack_atlas.py --check
+      - name: Zip inventory matches catalog.json and the zips
+        run: python tools/zip_inventory.py --check
       - name: Install preview dependencies
         run: pip install -r tools/requirements.txt
       - name: Unit tests for the checker
