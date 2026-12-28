@@ -33,7 +33,7 @@ ultimate = { do = "rush", name = "Corkscrew Championship", pose = [200, 210, 220
 [balance]
 archetype = "rushdown"
 life = 1000
-attack = 104
+attack = 97
 defense = 99
 meterRegen = 0.45
 newSpecial = "Dudley Gale Rush"

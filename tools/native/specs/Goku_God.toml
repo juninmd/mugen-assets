@@ -49,7 +49,7 @@ photo = [
 [balance]
 archetype = "allrounder"
 life = 1000
-attack = 100
+attack = 164
 defense = 100
 meterRegen = 0.40
 newSpecial = "Goku Super Saiyan God Ember Step"

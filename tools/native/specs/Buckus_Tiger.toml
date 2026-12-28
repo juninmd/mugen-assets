@@ -33,7 +33,7 @@ ultimate = { do = "rush", name = "Emperor's Return", pose = [200, 210, 1100, 110
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 100
+attack = 106
 defense = 100
 meterRegen = 0.32
 newSpecial = "Sagat Ember Lance"

@@ -34,7 +34,7 @@ ultimate = { do = "rain", name = "Bat Swarm", pose = 3000, n = 12, shape = "cres
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 100
+attack = 106
 defense = 100
 meterRegen = 0.32
 newSpecial = "Batman Umbra Lance"

@@ -34,7 +34,7 @@ ultimate = { do = "nova", name = "Several Thousand Hands", pose = 1400, size = 8
 [balance]
 archetype = "allrounder"
 life = 1000
-attack = 100
+attack = 120
 defense = 100
 meterRegen = 0.40
 newSpecial = "Hashirama Senju Stone Step"

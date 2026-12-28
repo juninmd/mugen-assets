@@ -35,7 +35,7 @@ ultimate = { do = "pillar", name = "Phantom Avalanche", pose = 3000, n = 5 }
 [balance]
 archetype = "rushdown"
 life = 940
-attack = 104
+attack = 97
 defense = 99
 meterRegen = 0.45
 newSpecial = "Ghostkick Frost Rush"

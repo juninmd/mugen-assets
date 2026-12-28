@@ -34,7 +34,7 @@ ultimate = { do = "nova", name = "C0 Ultimate Art", pose = 1100, size = 84 }
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 98
+attack = 107
 defense = 100
 meterRegen = 0.32
 newSpecial = "Deidara Ember Lance"

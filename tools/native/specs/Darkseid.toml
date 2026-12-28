@@ -34,7 +34,7 @@ ultimate = { do = "beam", name = "Omega Sanction", pose = 3000, size = 18 }
 [balance]
 archetype = "boss"
 life = 1400
-attack = 112
+attack = 152
 defense = 108
 meterRegen = 0.24
 newSpecial = "Darkseid Umbra Decree"

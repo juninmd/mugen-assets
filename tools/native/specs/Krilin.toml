@@ -34,7 +34,7 @@ ultimate = { do = "beam", name = "Turtle School Kamehameha", pose = 1400, size =
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 98
+attack = 130
 defense = 100
 meterRegen = 0.32
 newSpecial = "Krillin Radiance Lance"

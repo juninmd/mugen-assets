@@ -35,7 +35,7 @@ ultimate = { do = "rush", name = "Chidori Blade Storm", pose = [200, 210, 300, 3
 [balance]
 archetype = "rushdown"
 life = 1000
-attack = 104
+attack = 115
 defense = 99
 meterRegen = 0.45
 newSpecial = "Sasuke Uchiha Volt Rush"

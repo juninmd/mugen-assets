@@ -34,7 +34,7 @@ ultimate = { do = "pillar", name = "Metro City Earthquake", pose = 3000, n = 5, 
 [balance]
 archetype = "bruiser"
 life = 1120
-attack = 108
+attack = 102
 defense = 104
 meterRegen = 0.28
 newSpecial = "Mike Haggar Stone Breaker"

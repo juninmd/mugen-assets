@@ -22,7 +22,7 @@
                   -2.5
                 ],
                 "at": 3,
-                "damage": 23.8,
+                "damage": 19.8,
                 "element": "lightning",
                 "hitSound": [
                   7210,
@@ -42,7 +42,7 @@
                   -2.5
                 ],
                 "at": 8,
-                "damage": 23.8,
+                "damage": 19.8,
                 "element": "lightning",
                 "hitSound": [
                   7210,
@@ -62,7 +62,7 @@
                   -6.0
                 ],
                 "at": 13,
-                "damage": 33.04,
+                "damage": 27.6,
                 "element": "lightning",
                 "hitSound": [
                   7210,
@@ -209,7 +209,7 @@
                 ],
                 "anim": "nova150_9adcff",
                 "at": 2,
-                "damage": 82.5,
+                "damage": 70.58,
                 "element": "lightning",
                 "hitAnim": "fx_blast_9adcff",
                 "hitSound": [
@@ -895,7 +895,7 @@
       "projectile": {
         "anim": "1012",
         "at": 5,
-        "damage": 66.0,
+        "damage": 56.47,
         "element": "lightning",
         "guardDamage": 5,
         "hitAnim": "901",
@@ -920,7 +920,7 @@
         ],
         "repeat": {
           "count": 5,
-          "damageStep": -5.21,
+          "damageStep": -4.46,
           "every": 3,
           "offsetStep": [
             0,
@@ -1016,7 +1016,7 @@
             -8.0
           ],
           "at": 1,
-          "damage": 122.88,
+          "damage": 102.4,
           "element": "lightning",
           "hitSound": [
             5,
@@ -1103,7 +1103,7 @@
           42,
           0
         ],
-        "damage": 80.64,
+        "damage": 67.2,
         "launch": [
           -4.5,
           -7.5
@@ -1130,7 +1130,7 @@
             -2.5
           ],
           "at": 2,
-          "damage": 26.88,
+          "damage": 22.4,
           "element": "lightning",
           "hitSound": [
             7210,
@@ -1195,7 +1195,7 @@
             -2.5
           ],
           "at": 3,
-          "damage": 30.72,
+          "damage": 25.6,
           "element": "lightning",
           "hitSound": [
             7210,
@@ -1270,7 +1270,7 @@
             -6.0
           ],
           "at": 4,
-          "damage": 46.08,
+          "damage": 38.4,
           "element": "lightning",
           "hitSound": [
             7210,
@@ -1390,7 +1390,7 @@
             -8.0
           ],
           "at": 1,
-          "damage": 80.64,
+          "damage": 67.2,
           "element": "lightning",
           "hitSound": [
             5,
@@ -1510,7 +1510,7 @@
       "projectile": {
         "anim": "1012",
         "at": 5,
-        "damage": 66.0,
+        "damage": 56.47,
         "element": "lightning",
         "guardDamage": 5,
         "hitAnim": "901",
@@ -1535,7 +1535,7 @@
         ],
         "repeat": {
           "count": 5,
-          "damageStep": -5.21,
+          "damageStep": -4.46,
           "every": 3,
           "offsetStep": [
             0,
@@ -23241,6 +23241,11 @@
       "name": "BlackWidow.cns",
       "text": "; {character}'s constants and state file.\r\n\r\n[Data]\r\nlife = 1200\t\t\t;Amount of life to start with\r\nattack = 120\t\t\t;attack power (more is stronger)\r\ndefence = 110\t\t\t;defensive power (more is stronger)\r\nfall.defence_up = 50\t\t;Percentage to increase defense everytime player is knocked down\r\nliedown.time = 50\t\t;Time which player lies down for, before getting up\r\nairjuggle = 45;15\t\t\t;Number of points for juggling\r\nsparkno = 2\t\t\t;Default hit spark number for HitDefs\r\nguard.sparkno = 40\t\t;Default guard spark number\r\nKO.echo = 0\t\t\t;1 to enable echo on KO\r\nvolume = 0\t\t\t;Volume offset (negative for softer)\r\n\r\n;Variables with this index and above will not have their values\r\n;reset to 0 between rounds or matches. There are 60 int variables,\r\n;indexed from 0 to 59, and 40 float variables, indexed from 0 to 39.\r\n;If omitted, then it defaults to 60 and 40 for integer and float\r\n;variables repectively, meaning that none are persistent, i.e. all\r\n;are reset. If you want your variables to persist between matches,\r\n;you need to override state 5900 from common1.cns.\r\nIntPersistIndex = 60\r\nFloatPersistIndex = 40\r\n\r\n\r\n[Size]\r\nxscale = 1            ;Horizontal scaling factor.\r\nyscale = 1            ;Vertical scaling factor.\r\nground.back = 12      ;Player width (back, ground)\r\nground.front = 16     ;Player width (front, ground)\r\nair.back = 12         ;Player width (back, air)\r\nair.front = 16        ;Player width (front, air)\r\nheight = 92           ;Height of player (for opponent to jump over)\r\nattack.dist = 160     ;Default attack distance\r\nproj.attack.dist = 90 ;Default attack distance for projectiles\r\nproj.doscale = 0      ;Set to 1 to scale projectiles too\r\nhead.pos = 10, -95   ;Approximate position of head\r\nmid.pos = 0, -70     ;Approximate position of midsection\r\nshadowoffset = 0      ;Number of pixels to vertically offset the shadow\r\ndraw.offset = 0,0     ;Player drawing offset in pixels (x, y)\r\n\r\n[Velocity]\r\nwalk.fwd  = 3.4           ;Walk forward\r\nwalk.back = -3.2          ;Walk backward\r\nrun.fwd  = 9.5, 0         ;Run forward (x, y)\r\nrun.back = -7.3,-6     ;Hop backward (x, y)\r\njump.neu = 0,-10\r\njump.back =  -4.5,-13\r\njump.fwd = 4.4,-12\r\nrunjump.fwd = 6,-9\r\nrunjump.back = -4.5,-11\r\nairjump.neu = 0,-9.3\t;.\r\nairjump.back = -3.9\t;Air jump speeds (opt)\r\nairjump.fwd = 3.9   ;.\r\n\r\n[Movement]\r\nairjump.num = 1      ;Number of air jumps allowed (opt)\r\nairjump.height = 40\r\nyaccel = .5\r\nstand.friction = .80\r\ncrouch.friction = .83;Friction coefficient when crouching\r\n\r\n[Quotes]\r\nvictory1 = \"You have two choices: stand down peacefully or resist and end up in a body cast.\"\r\nvictory2 = \"I promise this will be over quick.\"\r\nvictory3 = \"The X-Men are about to attack. They will soon regret vexing the Widow.\"\r\nvictory4 = \"You're not nearly as tough as they say you are.\"\r\nvictory5 = \"They say the female spider is more deadly than the male. Guess I prove that to be true.\"\r\nvictory6 = \"You say you're the best there is at what you do? I'm better at it.\"\r\nvictory7 = \"Another Skrull? I thought we took care of them already?\"\r\nvictory8 = \"Looks like you're losing your touch Steve?\"\r\nvictory9 = \"Maybe you should focus less on using your toys and more on actual fighting, Tony.\"\r\nvictory10 = \"Please, you're just a poor man's Hulk.\"\r\nvictory11 = \"I'd say that this fight was less than fantastic, wouldn't you?\"\r\nvictory12 = \"I'm no Asgardian, but I think I can handle myself quite well.\"\r\nvictory13 = \"Just stand down Cage. This is out of your league.\"\r\nvictory14 = \"Please, is that all you've got?\"\r\nvictory15 = \"Please ... for your safety, and the safety of everyone else, come with us.\"\r\nvictory16 = \"Hit on me again and I'll turn you into crushed ice.\"\r\nvictory17 = \"Try to use less powers, more skill.\"\r\nvictory18 = \"Um ... what advantage does dressing like THAT give you?\"\r\nvictory19 = \"If you're leading the X-Men, then they're being lead to their death.\"\r\nvictory20 = \"So much for your mutant powers.\"\r\nvictory21 = \"No! You can not have me as your woman.\"\r\nvictory22 = \"SHIELD Database, send me all the information you have on this 'Crimson Gem of Cyttorak'.\"\r\nvictory23 = \"Give my regards to T'Challa, Ororo.\"\r\nvictory24 = \"You use to be an Avenger Hank, you should know what I'm capable of.\"\r\nvictory25 = \"You can take others' powers, but you can't seem to take their skill as well.\"\r\nvictory26 = \"I know a bullet to the head won't kill you, but I'll take whatever satisfaction I can get.\"\r\nvictory27 = \"Now you can't stand in our way any longer.\"\r\nvictory28 = \"As both a SHIELD agent and an Avenger, it's my responsibility to protect the world.\"\r\nvictory29 = \"Stand down Capt Marvel or I'll take you down myself.\"\r\n"
     },
+    "constants": {
+      "data.attack": 108.0,
+      "data.life": 1040.0,
+      "velocity.walk.fwd.x": 3.4
+    },
     "info": {
       "author": "Arkady, NIco & Hyper",
       "displayname": "Black Widow",
@@ -23891,7 +23896,7 @@
   "stats": {
     "airDashes": 1,
     "airJumps": 1,
-    "attack": 106,
+    "attack": 90,
     "defense": 102,
     "height": 92.0,
     "jump": [

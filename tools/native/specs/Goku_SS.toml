@@ -34,7 +34,7 @@ ultimate = { do = "rush", name = "Super Dragon Fist", pose = [200, 210, 300, 310
 [balance]
 archetype = "allrounder"
 life = 1000
-attack = 100
+attack = 143
 defense = 100
 meterRegen = 0.40
 newSpecial = "Goku Super Saiyan Radiance Step"

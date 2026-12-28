@@ -34,7 +34,7 @@ ultimate = { do = "nova", name = "Avengers Assemble", pose = 3000, size = 68 }
 [balance]
 archetype = "allrounder"
 life = 1000
-attack = 100
+attack = 104
 defense = 100
 meterRegen = 0.40
 newSpecial = "Captain America (SF3) Radiance Step"

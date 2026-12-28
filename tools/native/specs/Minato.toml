@@ -34,7 +34,7 @@ ultimate = { do = "rush", name = "Guiding Thunder", pose = [200, 210, 300, 310, 
 [balance]
 archetype = "rushdown"
 life = 1000
-attack = 104
+attack = 116
 defense = 99
 meterRegen = 0.45
 newSpecial = "Minato Namikaze Gale Rush"

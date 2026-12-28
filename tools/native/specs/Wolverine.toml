@@ -36,7 +36,7 @@ ultimate = { do = "rush", name = "Weapon X Unleashed", pose = [1000, 800, 3204, 
 [balance]
 archetype = "rushdown"
 life = 1000
-attack = 104
+attack = 109
 defense = 99
 meterRegen = 0.45
 newSpecial = "Wolverine Stone Rush"

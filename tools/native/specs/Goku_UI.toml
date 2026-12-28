@@ -64,7 +64,7 @@ look = [
 [balance]
 archetype = "allrounder"
 life = 1000
-attack = 100
+attack = 182
 defense = 100
 meterRegen = 0.40
 newSpecial = "Goku Ultra Instinct Radiance Step"

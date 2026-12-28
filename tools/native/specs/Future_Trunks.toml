@@ -35,7 +35,7 @@ ultimate = { do = "beam", name = "Final Hope Slash", pose = 1400, size = 18 }
 [balance]
 archetype = "allrounder"
 life = 1000
-attack = 100
+attack = 134
 defense = 100
 meterRegen = 0.40
 newSpecial = "Future Trunks Radiance Step"

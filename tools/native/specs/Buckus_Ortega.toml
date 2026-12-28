@@ -34,7 +34,7 @@ ultimate = { do = "rush", name = "Title Defense", pose = [200, 210, 1000, 1150, 
 [balance]
 archetype = "bruiser"
 life = 1120
-attack = 108
+attack = 103
 defense = 104
 meterRegen = 0.28
 newSpecial = "El Ortega Ember Breaker"

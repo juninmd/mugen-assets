@@ -34,7 +34,7 @@ ultimate = { do = "clones", name = "Shadow of the Mantis", pose = 3000, body = 1
 [balance]
 archetype = "rushdown"
 life = 940
-attack = 104
+attack = 98
 defense = 99
 meterRegen = 0.45
 newSpecial = "Yang Lee Gale Rush"

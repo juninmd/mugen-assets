@@ -34,7 +34,7 @@ ultimate = { do = "beam", name = "Unrestrained Gaze", pose = 3400, size = 20, da
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 100
+attack = 112
 defense = 100
 meterRegen = 0.32
 newSpecial = "Cyclops Ember Lance"

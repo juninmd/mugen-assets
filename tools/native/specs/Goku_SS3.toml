@@ -34,7 +34,7 @@ ultimate = { do = "rush", name = "Dragon Fist Explosion", pose = [200, 210, 300,
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 100
+attack = 158
 defense = 100
 meterRegen = 0.32
 newSpecial = "Goku Super Saiyan 3 Radiance Lance"
