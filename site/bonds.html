@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mugen-assets · mapa de vínculos</title>
+<meta name="description" content="Mapa de vínculos e diálogos entre os lutadores UMF: rede em SVG, filtros por tipo de relação e falas em português, inglês e espanhol.">
+<style>
+:root{color-scheme:dark;--bg:#120b1c;--panel:#22173a;--ink:#f3eefc;--mut:#b9add6;--line:rgb(255 255 255/.14);--acc:#c6ff3d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header,main{max-width:1240px;margin:auto;padding:12px max(4vw,16px)}
+main{padding-top:0;padding-bottom:96px}
+header p{margin:4px 0}
+header label{display:block;margin-top:6px}
+h1{font-size:clamp(26px,4vw,38px);margin:2px 0 2px;line-height:1.15}
+h2{font-size:18px;margin:0 0 6px}
+h3{font-size:16px;margin:0 0 8px}
+.mut{color:var(--mut)}
+input[type=search]{width:100%;min-height:40px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:7px 0}
+.chips button,.open{min-height:34px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+.chips button[aria-pressed=true],.open[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:700}
+.dot{display:inline-block;width:10px;height:10px;border-radius:999px;margin-right:6px;vertical-align:middle}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:14px;align-items:start}
+.col{display:grid;gap:14px}
+.panel{padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+#net{display:block;width:100%;height:auto;max-height:370px;background:#0c0714;border-radius:12px;border:1px solid var(--line)}
+#net text{fill:var(--ink);font:600 13px system-ui,-apple-system,"Segoe UI",sans-serif;paint-order:stroke;stroke:#0c0714;stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+#net .halo{fill:#0c0714}
+#net .label-center{font-size:14px}
+#net .empty{font-size:15px;fill:var(--mut);stroke:none}
+#net a{cursor:pointer}
+#net a:hover .halo,#net a:focus-visible .halo{stroke:var(--acc);stroke-width:4px}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:3px 12px;margin-top:7px;color:var(--mut);font-size:13px}
+.tablewrap{overflow:auto;max-height:112px;border:1px solid var(--line);border-radius:12px;background:#1a122d}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:middle;overflow-wrap:anywhere}
+th{color:var(--mut);font-weight:600;white-space:nowrap;position:sticky;top:0;background:#1a122d;z-index:1}
+tbody tr:last-child td{border-bottom:0}
+.pair{display:flex;align-items:center;gap:6px;min-width:0}
+.pair img{width:42px;height:24px;object-fit:contain;background:#0c0714;border-radius:4px;flex:none}
+.pair span{min-width:0}
+.pair small{display:block;color:var(--mut);font-size:11px;line-height:1.25}
+.kbadge{display:inline-block;border:1px solid currentColor;border-radius:999px;padding:1px 8px;font-size:12px;white-space:nowrap}
+.open{min-height:34px;padding:4px 12px;font-size:13px;border-radius:10px}
+.dbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.dbar .chips{margin:0}
+.exchange{padding:6px 9px;border:1px solid var(--line);border-radius:10px;background:#170f29;margin-top:6px}
+.exchange:first-child{margin-top:0}
+.exnum{font-size:11px;margin-bottom:2px}
+.turn{margin:3px 0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px;align-items:start;font-size:15px;line-height:1.4}
+.speaker{font-size:12px;font-weight:700;border-left:3px solid var(--acc);padding-left:6px;white-space:nowrap}
+.line{overflow-wrap:anywhere}
+.dlinks{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:8px;font-size:13px}
+.note{margin:4px 0 0;font-size:14px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+<p class="mut"><a href="index.html">← Galeria</a></p>
+<h1>Mapa de vínculos</h1>
+<p class="mut" id="summary" aria-live="polite">Carregando…</p>
+<p class="note mut" id="omitted-note">Ficaram de fora <strong id="omitted">23 vínculos de 9 personagens não hospedados</strong> — veja <a href="https://github.com/juninmd/mugen-assets/blob/main/PERSONAGENS-NAO-HOSPEDADOS.md">PERSONAGENS-NAO-HOSPEDADOS.md</a>.</p>
+<label class="mut" for="q">Buscar lutador por nome, título ou pack</label>
+<input type="search" id="q" autocomplete="off" placeholder="Ex.: Vegeta, Batman, Doctor Doom, Naruto">
+<div id="matches" class="chips" role="group" aria-label="Lutadores encontrados" hidden></div>
+<div class="chips" role="group" aria-label="Tipo de relação" id="kinds"></div>
+<div class="row">
+<span class="mut">Idioma do diálogo:</span>
+<div class="chips" role="group" aria-label="Idioma do diálogo" id="langs"></div>
+</div>
+</header>
+<main>
+<div class="layout">
+<section class="panel" aria-labelledby="net-title">
+<h2 id="net-title">Rede de vínculos</h2>
+<p class="mut" id="focus-meta">Carregando…</p>
+<svg id="net" viewBox="0 0 680 360" role="img" aria-label="Rede de vínculos"></svg>
+<div class="legend" id="legend" aria-label="Legenda dos tipos de vínculo"></div>
+</section>
+<div class="col">
+<section class="panel" aria-labelledby="list-title">
+<h2 id="list-title">Vínculos de <span id="focus-name">…</span></h2>
+<p class="mut" id="count" aria-live="polite">Carregando…</p>
+<div class="tablewrap">
+<table>
+<thead><tr><th scope="col">Lutadores</th><th scope="col">Tipo</th><th scope="col">Diálogo</th></tr></thead>
+<tbody id="links"><tr><td colspan="3" class="mut">Carregando…</td></tr></tbody>
+</table>
+</div>
+</section>
+<section class="panel" id="dialogue" aria-labelledby="dialogue-title">
+<h2 id="dialogue-title">Diálogo</h2>
+<div id="dialogue-body" aria-live="polite"><p class="mut">Carregando…</p></div>
+</section>
+</div>
+</div>
+</main>
+<script>
+{
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const plain = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[_-]+/g, " ");
+const $ = (id) => document.getElementById(id);
+const fmt = (n) => (Number(n) || 0).toLocaleString("pt-BR");
+const LANGS = [["pt", "PT"], ["en", "EN"], ["es", "ES"]];
+const LANG_TAGS = { pt: "pt-BR", en: "en", es: "es" };
+const safeColor = (color, fallback = "#c6ff3d") => /^#[0-9a-fA-F]{3,8}$/.test(String(color || "")) ? color : fallback;
+const slug = (key) => String(key || "").replace(/[^A-Za-z0-9_.-]/g, "");
+const zipHref = (key) => `https://github.com/juninmd/mugen-assets/raw/main/${slug(key)}_UMF.zip`;
+const fighterHref = (key) => `index.html?item=umf/${slug(key)}_UMF`;
+
+let data = { bonds: 0, lines: 0, omitted: {}, kinds: [], fighters: {}, links: [] };
+let fighters = {}, allLinks = [], linksByPair = new Map(), hay = new Map(), kindMeta = new Map(), kindOrder = [];
+let query = "", kind = "", lang = "pt", focus = "", pair = "";
+
+const titleOf = (key) => fighters[key]?.title || String(key || "").replace(/_/g, " ");
+const pairKey = (link) => `${link.a}|${link.b}`;
+const colorOfKind = (k) => safeColor(kindMeta.get(k)?.color, "#b9add6");
+const labelOfKind = (k) => kindMeta.get(k)?.label || k;
+const otherOf = (link, key) => (link.a === key ? link.b : link.a);
+const kindOrderOf = (k) => { const i = kindOrder.indexOf(k); return i < 0 ? kindOrder.length : i; };
+const sortLinks = (links) => [...links].sort((x, y) =>
+  kindOrderOf(x.kind) - kindOrderOf(y.kind) ||
+  titleOf(otherOf(x, focus)).localeCompare(titleOf(otherOf(y, focus)), "pt-BR", { sensitivity: "base" }) ||
+  pairKey(x).localeCompare(pairKey(y)));
+const currentLinks = () => sortLinks(allLinks.filter((l) =>
+  (l.a === focus || l.b === focus) && (!kind || l.kind === kind)));
+const findLink = (key) => linksByPair.get(key);
+
+const syncKinds = () => {
+  for (const b of $("kinds").children) b.setAttribute("aria-pressed", String(b.dataset.k === kind));
+};
+const syncLangs = () => {
+  for (const b of document.querySelectorAll("button[data-lang]")) {
+    b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
+  }
+};
+const chip = (value, label, color, count) =>
+  `<button type="button" data-k="${esc(value)}" aria-pressed="${String(value === kind)}">` +
+  (color ? `<span class="dot" style="background:${esc(color)}" aria-hidden="true"></span>` : "") +
+  `${esc(label)} (${esc(fmt(count))})</button>`;
+const renderControls = () => {
+  $("kinds").innerHTML = chip("", "Todos", "", data.bonds) +
+    data.kinds.map((k) => chip(k.kind, k.label, safeColor(k.color), k.count)).join("");
+  $("legend").innerHTML = data.kinds.map((k) =>
+    `<span><span class="dot" style="background:${esc(safeColor(k.color))}" aria-hidden="true"></span>` +
+    `${esc(k.label)} · ${esc(fmt(k.count))}</span>`).join("");
+  $("langs").innerHTML = LANGS.map(([code, label]) =>
+    `<button type="button" data-lang="${code}" aria-pressed="${String(code === lang)}">${label}</button>`).join("");
+};
+const renderSummary = () => {
+  const count = Object.keys(fighters).length;
+  $("summary").textContent = `${fmt(data.bonds)} vínculos · ${fmt(count)} lutadores · ${fmt(data.lines)} falas em PT/EN/ES`;
+  const o = data.omitted || {};
+  $("omitted").textContent = `${fmt(o.bonds)} vínculos de ${fmt(o.fighters)} personagens não hospedados`;
+};
+const renderMatches = () => {
+  const box = $("matches");
+  const words = plain(query).split(/\s+/).filter(Boolean);
+  if (!words.length) { box.hidden = true; box.innerHTML = ""; return; }
+  const found = Object.keys(fighters).filter((key) => words.every((w) => (hay.get(key) || "").includes(w)));
+  found.sort((a, b) => (Number(fighters[b].degree) || 0) - (Number(fighters[a].degree) || 0) ||
+    titleOf(a).localeCompare(titleOf(b), "pt-BR", { sensitivity: "base" }));
+  box.hidden = false;
+  box.innerHTML = found.length ? found.slice(0, 18).map((key) =>
+    `<button type="button" data-f="${esc(key)}" aria-pressed="${String(key === focus)}">${esc(titleOf(key))}</button>`).join("") +
+    (found.length > 18 ? `<span class="mut">+${found.length - 18}</span>` : "") :
+    '<span class="mut">Nenhum lutador encontrado.</span>';
+};
+const nodeRadius = (key) => 10 + Math.min(10, Number(fighters[key]?.degree) || 0) * 1.5;
+const nodeSvg = (key, cx, cy, r, clipId, color, tablet) => {
+  const title = titleOf(key);
+  const preview = fighters[key]?.preview || "";
+  const focusAria = `${key === focus ? "Foco atual" : "Focar em"} ${title}, ${fighters[key]?.degree || 0} vínculos`;
+  return `<clipPath id="${esc(clipId)}"><circle cx="${cx}" cy="${cy}" r="${r}"/></clipPath>` +
+    `<a href="?f=${encodeURIComponent(key)}" data-f="${esc(key)}" aria-label="${esc(focusAria)}"${tablet ? "" : ' tabindex="-1"'}>` +
+    `<title>${esc(title)} · ${esc(fighters[key]?.pack || "")}</title>` +
+    `<circle class="halo" cx="${cx}" cy="${cy}" r="${r + 3}" stroke="${esc(color)}" stroke-width="2"/>` +
+    (preview ? `<image href="${esc(preview)}" x="${cx - r}" y="${cy - r}" width="${r * 2}" height="${r * 2}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${esc(clipId)})"/>` : "") +
+    `</a>` +
+    `<text x="${cx}" y="${cy + r + 14}" text-anchor="middle"${key === focus ? ' class="label-center"' : ""}>${esc(title)}</text>`;
+};
+const renderNet = () => {
+  const net = $("net");
+  const links = currentLinks();
+  const fTitle = titleOf(focus);
+  net.setAttribute("aria-label", `Rede de vínculos de ${fTitle}: ${links.length} vínculo(s) em um salto`);
+  if (!focus) { net.innerHTML = '<text class="empty" x="340" y="180" text-anchor="middle">Dados indisponíveis.</text>'; return; }
+  if (!links.length) {
+    net.innerHTML = `<text class="empty" x="340" y="180" text-anchor="middle">Nenhum vínculo deste tipo para ${esc(fTitle)}.</text>`;
+    return;
+  }
+  const cx = 340, cy = 175, orbit = 118;
+  const defs = [], edges = [], nodes = [];
+  const centerR = nodeRadius(focus);
+  defs.push(`<clipPath id="clip-center"><circle cx="${cx}" cy="${cy}" r="${centerR}"/></clipPath>`);
+  links.forEach((link, i) => {
+    const other = otherOf(link, focus);
+    const angle = -Math.PI / 2 + (i * 2 * Math.PI) / links.length;
+    const x = cx + orbit * Math.cos(angle);
+    const y = cy + orbit * Math.sin(angle);
+    const color = colorOfKind(link.kind);
+    edges.push(`<line x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="${esc(color)}" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>`);
+    const r = nodeRadius(other);
+    defs.push(`<clipPath id="clip-${i}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}"/></clipPath>`);
+    nodes.push(nodeSvg(other, Number(x.toFixed(1)), Number(y.toFixed(1)), r, `clip-${i}`, color, true));
+  });
+  nodes.push(nodeSvg(focus, cx, cy, centerR, "clip-center", safeColor(fighters[focus]?.color), true));
+  net.innerHTML = `<defs>${defs.join("")}</defs>${edges.join("")}${nodes.join("")}`;
+  net.setAttribute("viewBox", "0 0 680 360");
+};
+const renderFocusMeta = () => {
+  const f = fighters[focus] || {};
+  $("focus-name").textContent = titleOf(focus);
+  const bits = [`${f.degree || 0} vínculos`, f.series, f.element].filter(Boolean);
+  $("focus-meta").textContent = `${titleOf(focus)} · ${bits.join(" · ")}`;
+  $("focus-meta").title = f.pack || "";
+};
+const renderList = () => {
+  const total = allLinks.filter((l) => l.a === focus || l.b === focus).length;
+  const shown = currentLinks();
+  if (pair && !shown.some((l) => pairKey(l) === pair)) pair = "";
+  $("count").textContent = `${shown.length} de ${total} vínculos de ${titleOf(focus)}`;
+  $("links").innerHTML = shown.map((link) => {
+    const pk = pairKey(link);
+    const ta = titleOf(link.a), tb = titleOf(link.b);
+    const pa = fighters[link.a]?.preview || "", pb = fighters[link.b]?.preview || "";
+    const active = pk === pair;
+    return `<tr><td><span class="pair">` +
+      (pa ? `<img src="${esc(pa)}" alt="" width="42" height="24" loading="lazy" decoding="async">` : "") +
+      (pb ? `<img src="${esc(pb)}" alt="" width="42" height="24" loading="lazy" decoding="async">` : "") +
+      `<span><b>${esc(ta)}</b> × <b>${esc(tb)}</b><small>${esc(link.source || "")}</small></span></span></td>` +
+      `<td><span class="kbadge" style="color:${esc(colorOfKind(link.kind))}">${esc(labelOfKind(link.kind))}</span></td>` +
+      `<td><button type="button" class="open" data-pair="${esc(pk)}" aria-pressed="${String(active)}" ` +
+      `aria-label="Abrir diálogo entre ${esc(ta)} e ${esc(tb)}">${active ? "Aberto" : "Diálogo"}</button></td></tr>`;
+  }).join("") || '<tr><td colspan="3" class="mut">Nenhum vínculo para este filtro.</td></tr>';
+};
+const exchangeHtml = (link, code) => link.exchanges.map((exchange, i) => {
+  const speakers = i === 0 ? [link.a, link.b] : [link.b, link.a];
+  return `<div class="exchange"><div class="exnum mut">Troca ${i + 1}</div>` +
+    (exchange[code] || []).map((line, j) => {
+      const who = speakers[j];
+      return `<p class="turn"><span class="speaker" style="border-color:${esc(safeColor(fighters[who]?.color))}">${esc(titleOf(who))}</span>` +
+        `<span class="line">${esc(line)}</span></p>`;
+    }).join("") + `</div>`;
+}).join("");
+const renderDialogue = () => {
+  const link = findLink(pair);
+  if (!link) {
+    $("dialogue-body").innerHTML = '<p class="mut">Escolha um vínculo na rede ou na lista para ler os quatro turnos de diálogo em PT, EN e ES.</p>';
+    return;
+  }
+  const ta = titleOf(link.a), tb = titleOf(link.b);
+  const idA = fighters[link.a]?.id || `umf/${link.a}_UMF`;
+  const idB = fighters[link.b]?.id || `umf/${link.b}_UMF`;
+  const dlangs = LANGS.map(([code, label]) =>
+    `<button type="button" data-lang="${code}" aria-pressed="${String(code === lang)}">${label}</button>`).join("");
+  const blocks = LANGS.map(([code]) =>
+    `<div class="dialogue-block" data-lang-block="${code}" lang="${LANG_TAGS[code]}"${code === lang ? "" : " hidden"}>` +
+    exchangeHtml(link, code) + `</div>`).join("");
+  $("dialogue-title").textContent = `Diálogo: ${ta} × ${tb}`;
+  $("dialogue-body").innerHTML =
+    `<div class="dbar"><div class="chips" role="group" aria-label="Idioma do diálogo">${dlangs}</div>` +
+    `<span class="kbadge" style="color:${esc(colorOfKind(link.kind))}">${esc(labelOfKind(link.kind))}</span>` +
+    `<span class="mut">${esc(link.source || "")}</span></div>` +
+    blocks +
+    `<div class="dlinks">` +
+    `<a href="${esc(fighterHref(link.a))}">Ficha de ${esc(ta)}</a>` +
+    `<a href="${esc(fighterHref(link.b))}">Ficha de ${esc(tb)}</a>` +
+    `<a href="index.html?sel=${esc(idA)},${esc(idB)}">Selecionar os dois para download</a>` +
+    `<a href="${esc(zipHref(link.a))}" download>Baixar zip de ${esc(ta)}</a>` +
+    `<a href="${esc(zipHref(link.b))}" download>Baixar zip de ${esc(tb)}</a>` +
+    `</div>`;
+};
+const renderAll = () => {
+  if (pair && !findLink(pair)) pair = "";
+  renderControls();
+  renderSummary();
+  renderMatches();
+  renderFocusMeta();
+  renderNet();
+  renderList();
+  renderDialogue();
+  syncKinds();
+  syncLangs();
+};
+const saveUrl = () => {
+  const params = new URLSearchParams();
+  if (query.trim()) params.set("q", query.trim());
+  if (focus) params.set("f", focus);
+  if (kind) params.set("kind", kind);
+  if (pair) params.set("pair", pair);
+  params.set("lang", lang);
+  history.replaceState(null, "", `?${params.toString()}`);
+};
+const setFocus = (key) => {
+  if (!fighters[key]) return;
+  focus = key;
+  pair = "";
+  saveUrl();
+  renderAll();
+};
+const setLang = (code) => {
+  if (!LANGS.some(([v]) => v === code)) return;
+  lang = code;
+  saveUrl();
+  renderDialogue();
+  syncLangs();
+};
+const readUrl = () => {
+  const params = new URLSearchParams(location.search);
+  query = params.get("q") || "";
+  const rawKind = params.get("kind") || "";
+  kind = kindMeta.has(rawKind) ? rawKind : "";
+  const rawLang = params.get("lang") || "pt";
+  lang = LANGS.some(([v]) => v === rawLang) ? rawLang : "pt";
+  const rawPair = params.get("pair") || "";
+  pair = linksByPair.has(rawPair) ? rawPair : "";
+  const link = pair ? findLink(pair) : null;
+  const rawFocus = params.get("f") || "";
+  if (fighters[rawFocus]) focus = rawFocus;
+  else if (link && fighters[link.a]) focus = link.a;
+  else if (fighters.Vegeta_Majin) focus = "Vegeta_Majin";
+  else focus = Object.keys(fighters).sort()[0] || "";
+  $("q").value = query;
+  if (pair && !currentLinks().some((l) => pairKey(l) === pair)) pair = "";
+  saveUrl();
+  renderAll();
+};
+const fail = (msg) => {
+  $("summary").textContent = msg;
+  $("focus-meta").textContent = "";
+  $("count").textContent = "";
+  $("net").innerHTML = `<text class="empty" x="340" y="180" text-anchor="middle">${esc(msg)}</text>`;
+  $("links").innerHTML = `<tr><td colspan="3" class="mut">${esc(msg)}</td></tr>`;
+  $("dialogue-body").innerHTML = `<p class="mut">${esc(msg)}</p>`;
+};
+
+$("q").addEventListener("input", (e) => { query = e.target.value; saveUrl(); renderMatches(); });
+$("kinds").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-k]");
+  if (!b) return;
+  kind = kindMeta.has(b.dataset.k) ? b.dataset.k : "";
+  saveUrl();
+  renderAll();
+});
+$("langs").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-lang]");
+  if (b) setLang(b.dataset.lang);
+});
+$("dialogue-body").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-lang]");
+  if (b) setLang(b.dataset.lang);
+});
+$("matches").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-f]");
+  if (b) setFocus(b.dataset.f);
+});
+$("net").addEventListener("click", (e) => {
+  const a = e.target.closest("a[data-f]");
+  if (!a) return;
+  e.preventDefault();
+  setFocus(a.dataset.f);
+});
+$("links").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-pair]");
+  if (!b) return;
+  pair = pair === b.dataset.pair ? "" : b.dataset.pair;
+  saveUrl();
+  renderList();
+  renderDialogue();
+  syncLangs();
+});
+addEventListener("popstate", readUrl);
+
+fetch("bond-map.json")
+  .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+  .then((raw) => {
+    data = raw && typeof raw === "object" ? raw : data;
+    fighters = data.fighters && typeof data.fighters === "object" ? data.fighters : {};
+    allLinks = Array.isArray(data.links) ? data.links.filter((l) => l && typeof l.a === "string" && typeof l.b === "string") : [];
+    linksByPair = new Map(allLinks.map((l) => [pairKey(l), l]));
+    data.kinds = Array.isArray(data.kinds) ? data.kinds : [];
+    kindMeta = new Map(data.kinds.map((k) => [k.kind, k]));
+    kindOrder = data.kinds.map((k) => k.kind);
+    hay = new Map(Object.keys(fighters).map((key) => {
+      const f = fighters[key] || {};
+      return [key, plain([key, f.title, f.pack, f.series, f.element].filter(Boolean).join(" "))];
+    }));
+    readUrl();
+  })
+  .catch(() => fail("Não foi possível carregar o bond-map.json."));
+document.currentScript.textContent = "";
+}
+</script>
+</body>
+</html>
