@@ -33,6 +33,8 @@ jobs:
         run: python tools/move_index.py --check
       - name: Roster ranking matches cards.json and catalog.json
         run: python tools/roster_ranking.py --check
+      - name: Fighter voice lines match the story packs
+        run: python tools/voice_lines.py --check
       - name: Pack atlas matches catalog.json and tools/packs.json
         run: python tools/pack_atlas.py --check
       - name: Install preview dependencies
