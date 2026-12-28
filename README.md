@@ -1,6 +1,6 @@
 # mugen-assets
 
-Personagens, stages e lutadores UMF empacotados em `.zip` para o [ultimate-mugen](https://github.com/juninmd/ultimate-mugen). Conteúdo apenas: ferramentas Python geram prévias, catálogo e a galeria estática.
+Personagens, stages e lutadores UMF empacotados em `.zip` para o [ultimate-mugen](https://github.com/juninmd/ultimate-mugen). Conteúdo apenas: ferramentas Python geram prévias, catálogo e a galeria estática. O [Atlas de packs](https://juninmd.github.io/mugen-assets/packs.html) reúne origem, prévias e créditos de cada pacote.
 
 **[Abrir a galeria](https://juninmd.github.io/mugen-assets/)**: busca, filtros por tipo e por pack, créditos, download de cada zip e, nos lutadores UMF, a ficha com atributos, formas e lista de golpes.
 
@@ -47,7 +47,9 @@ Nesse clone leve, `catalog.py --check`, `check_previews.py` e o teste das fichas
 - `tools/packs.json` — pack de origem de cada zip (nomes exatos ou padrões `fnmatch`), com créditos.
 - `catalog.json` — gerado: autor, pack, tamanho, sha256, música e paridade UMF de cada zip.
 - `cards.json` — gerado dos `umf/*.zip`: atributos, passiva, formas e lista de golpes de cada lutador UMF para a ficha da galeria.
+- `pack-atlas.json` — gerado de `catalog.json` + `tools/packs.json`: por pack, zips, MB por tipo, música, autores e prévias do mosaico.
 - `site/index.html` — galeria estática publicada no GitHub Pages por `.github/workflows/pages.yml`.
+- `site/packs.html` — atlas estático de packs com busca por pack/autor, mosaico de prévias, créditos e link de origem.
 
 ## Requisitos
 
@@ -66,13 +68,15 @@ python tools/catalog.py                                           # regenera cat
 python tools/catalog.py --check                                   # CI: falha se algo estiver desatualizado
 python tools/cards.py                                            # regenera cards.json (fichas dos lutadores UMF)
 python tools/cards.py --check                                    # CI: falha se cards.json estiver desatualizado
+python tools/pack_atlas.py                                       # regenera pack-atlas.json (atlas de packs)
+python tools/pack_atlas.py --check                               # CI: falha se pack-atlas.json estiver desatualizado
 python -m unittest discover -s tools -p "test_*.py"               # testes das ferramentas
 ```
 
 Para ver a galeria no computador, monte a pasta como o `pages.yml` faz e abra http://localhost:8000:
 
 ```bash
-mkdir -p _site && cp site/index.html catalog.json cards.json tools/packs.json _site/ && cp -r previews _site/
+mkdir -p _site && cp site/index.html site/packs.html catalog.json cards.json tools/packs.json pack-atlas.json _site/ && cp -r previews _site/
 python -m http.server 8000 -d _site
 ```
 
