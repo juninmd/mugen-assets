@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mugen-assets · ranking do roster</title>
+<meta name="description" content="Ranking dos lutadores UMF do mugen-assets: ordene por vida, ataque, defesa, velocidade, dano, golpes ou formas e compare dois lutadores.">
+<style>
+:root{color-scheme:dark;--bg:#120b1c;--panel:#22173a;--ink:#f3eefc;--mut:#b9add6;--line:rgb(255 255 255/.14);--acc:#c6ff3d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header,main{max-width:1240px;margin:auto;padding:16px max(4vw,16px)}
+main{padding-bottom:96px}
+h1{font-size:clamp(26px,4vw,40px);margin:8px 0 4px}
+h2{font-size:20px;margin:0 0 12px}
+.mut{color:var(--mut)}
+input[type=search],select{min-height:44px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit}
+input[type=search]{width:100%}
+select{padding:8px 12px;border-radius:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chips button,.cmpbtn,.controls button{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:none;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+.controls button{border-radius:10px}
+.chips button[aria-pressed=true],.cmpbtn[aria-pressed=true],.controls button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.cmpbtn[aria-pressed=true]{font-weight:700}
+.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:12px 0}
+.controls .field{display:grid;gap:4px;font-size:14px}
+.controls .field>span,.controls label{color:var(--mut)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:middle;overflow-wrap:anywhere}
+th{color:var(--mut);font-weight:600;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fighter{display:flex;align-items:center;gap:8px;min-width:180px}
+.fighter img{width:48px;height:27px;object-fit:contain;background:#0c0714;border-radius:4px;flex:none}
+.fighter a{overflow-wrap:anywhere}
+#compare{margin-top:16px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+#compare[hidden]{display:none}
+.vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:8px}
+.side{display:grid;grid-template-columns:110px minmax(0,1fr);gap:3px 10px;align-content:start;align-items:start}
+.side h3{grid-column:2;margin:0;font-size:16px;overflow-wrap:anywhere}
+.side img{grid-column:1;grid-row:1 / span 4;width:110px;max-width:110px;height:auto;aspect-ratio:16/9;object-fit:contain;background:#0c0714;border-radius:8px}
+.side p{margin:0}
+.side .links{grid-column:2}
+.badge{display:inline-block;background:var(--acc);color:var(--bg);font-size:12px;font-weight:700;border-radius:6px;padding:1px 6px;vertical-align:middle}
+.meta{font-size:12px;color:var(--mut);line-height:1.5}
+.meta strong{color:var(--ink);font-weight:600}
+.links{font-size:13px}
+#compare .tablewrap{border-radius:10px}
+#compare table{font-size:13px}
+#compare th,#compare td{padding:4px 8px}
+.cmp-table th[scope=row]{color:var(--mut);font-weight:600;white-space:nowrap}
+.stat{display:grid;grid-template-columns:minmax(60px,1fr) auto;align-items:center;gap:8px;min-width:120px}
+.stat .bar{height:8px;border-radius:999px;background:rgb(255 255 255/.1);overflow:hidden}
+.stat .bar i{display:block;height:100%;background:var(--acc);border-radius:inherit}
+.stat b{font-size:13px;text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:640px){.vs{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+<p class="mut"><a href="index.html">← Galeria</a></p>
+<h1>Ranking do roster</h1>
+<p class="mut" id="totals">Carregando…</p>
+<p class="mut">Ordene os lutadores UMF por atributo, filtre por série ou elemento e compare dois lutadores. Dados de <a href="roster-ranking.json">roster-ranking.json</a>.</p>
+<label class="mut" for="q">Buscar por nome, série, elemento, assinatura ou pack</label>
+<input type="search" id="q" autocomplete="off" placeholder="Ex.: Goku, Dragon Ball, fire, Kamehameha">
+<div class="chips" role="group" aria-label="Elemento" id="elements"></div>
+<div class="controls">
+<div class="field"><label class="mut" for="series">Série</label><select id="series" aria-label="Série"><option value="">Todas as séries</option></select></div>
+<div class="field"><label class="mut" for="sort">Ordenar por</label><select id="sort" aria-label="Ordenar por">
+<option value="life">Vida</option>
+<option value="atk">Ataque</option>
+<option value="def">Defesa</option>
+<option value="walk">Velocidade</option>
+<option value="damage">Dano total</option>
+<option value="moves">Golpes</option>
+<option value="forms">Formas</option>
+<option value="name">Nome</option>
+</select></div>
+<div class="field"><span class="mut">Direção</span><button type="button" id="dir" aria-label="Ordem decrescente; alternar para crescente" aria-pressed="true">↓ Decrescente</button></div>
+</div>
+<p class="mut" id="count" aria-live="polite">Carregando…</p>
+</header>
+<main>
+<section id="compare" hidden aria-labelledby="compare-title"></section>
+<div class="tablewrap">
+<table>
+<thead><tr><th scope="col">#</th><th scope="col">Lutador</th><th scope="col" class="num">Vida</th><th scope="col" class="num">Atk</th><th scope="col" class="num">Def</th><th scope="col" class="num">Vel.</th><th scope="col" class="num">Dano</th><th scope="col" class="num">Golpes</th><th scope="col" class="num">Formas</th><th scope="col">Comparar</th></tr></thead>
+<tbody id="rows"><tr><td colspan="10" class="mut">Carregando…</td></tr></tbody>
+</table>
+</div>
+</main>
+<script>
+{
+const REPO = "https://github.com/juninmd/mugen-assets";
+const SORTS = [["life", "Vida"], ["atk", "Ataque"], ["def", "Defesa"], ["walk", "Velocidade"], ["damage", "Dano total"], ["moves", "Golpes"], ["forms", "Formas"], ["name", "Nome"]];
+const SORT_KEYS = SORTS.map(([v]) => v);
+const METRICS = [["life", "Vida", 0], ["atk", "Ataque", 0], ["def", "Defesa", 0], ["walk", "Velocidade", 1], ["damage", "Dano total", 1], ["moves", "Golpes", 0]];
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const plain = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[_-]+/g, " ");
+const $ = (id) => document.getElementById(id);
+const fmt = (v, dec = 0) => {
+  const n = Number(v);
+  if (!Number.isFinite(n)) return "—";
+  return n.toLocaleString("pt-BR", { maximumFractionDigits: dec });
+};
+const fmtDelta = (v, dec = 0) => {
+  if (!Number.isFinite(v) || v === 0) return "0";
+  return (v > 0 ? "+" : "-") + fmt(Math.abs(v), dec);
+};
+const defaultDir = (s) => (s === "name" ? "asc" : "desc");
+const quoteZip = (p) => String(p ?? "").split("/").map((seg) =>
+  encodeURIComponent(seg).replace(/[!'()*]/g, (c) => "%" + c.charCodeAt(0).toString(16).toUpperCase())).join("/");
+const fichaHref = (fname) => `index.html?item=umf/${encodeURIComponent(fname)}`;
+const zipHref = (zip) => (zip ? `${REPO}/raw/main/${quoteZip(zip)}` : "");
+const uniq = (arr) => [...new Set(arr.filter((v) => typeof v === "string" && v !== ""))];
+
+let fighters = [], byF = new Map(), hayByF = new Map(), maxs = {}, seriesList = [], elements = [];
+let query = "", element = "", series = "", sort = "life", dir = "desc", selected = [];
+
+const slotOf = (fname) => {
+  const i = selected.indexOf(fname);
+  return i === 0 ? "A" : i === 1 ? "B" : "";
+};
+const pct = (v, key) => {
+  const max = Number(maxs[key]) || 0;
+  if (max <= 0) return "0.0";
+  return Math.max(0, Math.min(100, (Number(v) || 0) / max * 100)).toFixed(1);
+};
+const topSuperText = (f) => {
+  const t = f.topSuper;
+  if (!t || typeof t !== "object") return "—";
+  const name = t.n || t.i || "—";
+  return t.d == null ? esc(name) : `${esc(name)} (${esc(fmt(t.d, 0))})`;
+};
+const row = (f, i) => {
+  const name = f.n || f.f;
+  const slot = slotOf(f.f);
+  const pressed = slot !== "";
+  const aria = pressed ? `Remover ${slot} — ${name}` : `Comparar ${name}`;
+  return `<tr>` +
+    `<td class="num">${i + 1}</td>` +
+    `<td><span class="fighter"><img src="${esc(f.preview || "")}" alt="" width="48" height="27" loading="lazy" decoding="async">` +
+    `<a href="${esc(fichaHref(f.f))}">${esc(name)}</a></span></td>` +
+    `<td class="num">${esc(fmt(f.life, 0))}</td>` +
+    `<td class="num">${esc(fmt(f.atk, 0))}</td>` +
+    `<td class="num">${esc(fmt(f.def, 0))}</td>` +
+    `<td class="num">${esc(fmt(f.walk, 1))}</td>` +
+    `<td class="num">${esc(fmt(f.damage, 1))}</td>` +
+    `<td class="num">${esc(fmt(f.moves, 0))}</td>` +
+    `<td class="num">${esc(fmt(f.forms, 0))}</td>` +
+    `<td><button type="button" class="cmpbtn" data-cmp="${esc(f.f)}" aria-pressed="${pressed}" aria-label="${esc(aria)}">${esc(pressed ? slot : "Comparar")}</button></td>` +
+    `</tr>`;
+};
+const compareFighters = (a, b) => {
+  let d;
+  if (sort === "name") {
+    d = String(a.n || a.f).localeCompare(String(b.n || b.f), "pt-BR", { sensitivity: "base" });
+  } else {
+    d = (Number(a[sort]) || 0) - (Number(b[sort]) || 0);
+  }
+  if (d !== 0) return dir === "asc" ? d : -d;
+  return String(a.f).localeCompare(String(b.f), "pt-BR", { sensitivity: "base" });
+};
+const filteredSorted = () => {
+  const words = plain(query).split(/\s+/).filter(Boolean);
+  const shown = fighters.filter((f) => {
+    if (element && f.e !== element) return false;
+    if (series && f.s !== series) return false;
+    if (!words.length) return true;
+    const hay = hayByF.get(f.f) || "";
+    return words.every((w) => hay.includes(w));
+  });
+  shown.sort(compareFighters);
+  return shown;
+};
+const renderTable = () => {
+  const focusBtn = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.cmp : null;
+  const shown = filteredSorted();
+  $("count").textContent = `${shown.length} de ${fighters.length} lutadores`;
+  $("rows").innerHTML = shown.map(row).join("") ||
+    '<tr><td colspan="10" class="mut">Nenhum lutador encontrado.</td></tr>';
+  if (focusBtn) {
+    for (const b of $("rows").querySelectorAll("button[data-cmp]")) {
+      if (b.dataset.cmp === focusBtn) { b.focus(); break; }
+    }
+  }
+};
+const side = (f, slot) => {
+  const name = f.n || f.f;
+  const zip = zipHref(f.zip);
+  const zipLink = zip ? `<a href="${esc(zip)}" download>Baixar zip</a>` : '<span class="mut">Baixar zip</span>';
+  return `<article class="side" aria-label="Lutador ${esc(slot)}">` +
+    `<h3><span class="badge">${esc(slot)}</span> ${esc(name)}</h3>` +
+    `<img src="${esc(f.preview || "")}" alt="Prévia de ${esc(name)}" width="260" height="146" loading="lazy" decoding="async">` +
+    `<p class="meta">Série: ${esc(f.s || "—")} · Elemento: ${esc(f.e || "—")}</p>` +
+    `<p class="meta"><strong>Super principal:</strong> ${topSuperText(f)}</p>` +
+    `<p class="links">${zipLink} · <a href="${esc(fichaHref(f.f))}">Ver ficha</a></p>` +
+    `</article>`;
+};
+const renderCompare = () => {
+  const box = $("compare");
+  const a = byF.get(selected[0]);
+  const b = byF.get(selected[1]);
+  if (!a || !b) {
+    box.hidden = true;
+    box.innerHTML = "";
+    return;
+  }
+  const rows = METRICS.map(([key, label, dec]) => {
+    const va = Number(a[key]) || 0;
+    const vb = Number(b[key]) || 0;
+    const delta = va - vb;
+    return `<tr><th scope="row">${esc(label)}</th>` +
+      `<td><div class="stat"><span class="bar" aria-hidden="true"><i style="width:${esc(pct(va, key))}%"></i></span><b>${esc(fmt(va, dec))}</b></div></td>` +
+      `<td><div class="stat"><span class="bar" aria-hidden="true"><i style="width:${esc(pct(vb, key))}%"></i></span><b>${esc(fmt(vb, dec))}</b></div></td>` +
+      `<td class="num">A − B: ${esc(fmtDelta(delta, dec))}</td></tr>`;
+  }).join("");
+  box.innerHTML = `<h2 id="compare-title">Comparação</h2>` +
+    `<div class="vs">${side(a, "A")}${side(b, "B")}</div>` +
+    `<div class="tablewrap"><table class="cmp-table">` +
+    `<thead><tr><th scope="col">Métrica</th><th scope="col">A</th><th scope="col">B</th><th scope="col">A − B</th></tr></thead>` +
+    `<tbody>${rows}</tbody></table></div>`;
+  box.hidden = false;
+};
+const render = () => { renderTable(); renderCompare(); };
+const syncChips = () => {
+  for (const b of $("elements").children) b.setAttribute("aria-pressed", String(b.dataset.e === element));
+};
+const syncDir = () => {
+  const b = $("dir");
+  const desc = dir === "desc";
+  b.setAttribute("aria-pressed", String(desc));
+  b.textContent = desc ? "↓ Decrescente" : "↑ Crescente";
+  b.setAttribute("aria-label", desc ? "Ordem decrescente; alternar para crescente" : "Ordem crescente; alternar para decrescente");
+};
+const buildControls = () => {
+  $("elements").innerHTML = [["", "Todos"]].concat(elements.map((el) => [el, el]))
+    .map(([v, l]) => `<button type="button" data-e="${esc(v)}" aria-pressed="${String(v === element)}">${esc(l)}</button>`).join("");
+  $("series").innerHTML = '<option value="">Todas as séries</option>' +
+    seriesList.map((s) => `<option value="${esc(s)}">${esc(s)}</option>`).join("");
+};
+const saveUrl = () => {
+  const params = new URLSearchParams();
+  const q = query.trim();
+  if (q) params.set("q", q);
+  if (element) params.set("e", element);
+  if (series) params.set("s", series);
+  if (sort !== "life") params.set("sort", sort);
+  if (dir !== defaultDir(sort)) params.set("dir", dir);
+  if (selected[0]) params.set("a", selected[0]);
+  if (selected[1]) params.set("b", selected[1]);
+  const qs = params.toString();
+  history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
+};
+const readUrl = () => {
+  const params = new URLSearchParams(location.search);
+  query = params.get("q") || "";
+  const rawE = params.get("e") || "";
+  const rawS = params.get("s") || "";
+  const rawSort = params.get("sort") || "";
+  const rawDir = params.get("dir") || "";
+  element = elements.includes(rawE) ? rawE : "";
+  series = seriesList.includes(rawS) ? rawS : "";
+  sort = SORT_KEYS.includes(rawSort) ? rawSort : "life";
+  dir = rawDir === "asc" || rawDir === "desc" ? rawDir : defaultDir(sort);
+  const a = params.get("a") || "";
+  const b = params.get("b") || "";
+  selected = [];
+  if (byF.has(a)) selected.push(a);
+  if (byF.has(b) && !selected.includes(b)) selected.push(b);
+  $("q").value = query;
+  $("series").value = series;
+  $("sort").value = sort;
+  syncChips();
+  syncDir();
+  render();
+};
+const toggleCompare = (fname) => {
+  if (!byF.has(fname)) return;
+  const i = selected.indexOf(fname);
+  if (i >= 0) selected.splice(i, 1);
+  else if (selected.length >= 2) { selected.shift(); selected.push(fname); }
+  else selected.push(fname);
+};
+const fail = (msg) => {
+  $("totals").textContent = "";
+  $("count").textContent = msg;
+  $("rows").innerHTML = `<tr><td colspan="10" class="mut">${esc(msg)}</td></tr>`;
+  const box = $("compare");
+  box.hidden = true;
+  box.innerHTML = "";
+};
+
+$("q").addEventListener("input", (e) => { query = e.target.value; saveUrl(); render(); });
+$("series").addEventListener("change", (e) => {
+  const v = e.target.value;
+  series = seriesList.includes(v) ? v : "";
+  e.target.value = series;
+  saveUrl();
+  render();
+});
+$("sort").addEventListener("change", (e) => {
+  const v = e.target.value;
+  sort = SORT_KEYS.includes(v) ? v : "life";
+  e.target.value = sort;
+  dir = defaultDir(sort);
+  syncDir();
+  saveUrl();
+  render();
+});
+$("dir").addEventListener("click", () => {
+  dir = dir === "desc" ? "asc" : "desc";
+  syncDir();
+  saveUrl();
+  render();
+});
+$("elements").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-e]");
+  if (!b) return;
+  element = b.dataset.e;
+  syncChips();
+  saveUrl();
+  render();
+});
+$("rows").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-cmp]");
+  if (!b) return;
+  toggleCompare(b.dataset.cmp);
+  saveUrl();
+  renderTable();
+  renderCompare();
+});
+addEventListener("popstate", readUrl);
+
+fetch("roster-ranking.json")
+  .then((r) => {
+    if (!r.ok) throw new Error(String(r.status));
+    return r.json();
+  })
+  .then((d) => {
+    const data = d && typeof d === "object" ? d : {};
+    fighters = Array.isArray(data.fighters) ? data.fighters.filter((f) => f && typeof f.f === "string" && f.f) : [];
+    byF = new Map(fighters.map((f) => [f.f, f]));
+    hayByF = new Map(fighters.map((f) => {
+      const base = typeof f.t === "string" && f.t ? f.t : [f.n, f.f, f.s, f.e, f.sig, f.pack].filter(Boolean).join(" ");
+      return [f.f, plain(base).replace(/\s+/g, " ").trim()];
+    }));
+    seriesList = uniq(Array.isArray(data.series) ? data.series : fighters.map((f) => f.s));
+    elements = uniq(Array.isArray(data.elements) ? data.elements : fighters.map((f) => f.e));
+    const tot = data.totals && typeof data.totals === "object" ? data.totals : {};
+    const numOr = (v, fb) => (v != null && Number.isFinite(Number(v)) ? Number(v) : fb);
+    const nf = numOr(tot.fighters, fighters.length);
+    const nm = numOr(tot.moves, fighters.reduce((n, f) => n + (Number(f.moves) || 0), 0));
+    const ns = numOr(tot.series, seriesList.length);
+    maxs = tot.max && typeof tot.max === "object" ? tot.max : {};
+    $("totals").textContent = `${nf} lutadores · ${nm} golpes · ${ns} séries`;
+    buildControls();
+    readUrl();
+  })
+  .catch(() => fail("Não foi possível carregar o roster-ranking.json."));
+}
+</script>
+</body>
+</html>
