@@ -159,13 +159,15 @@ class CheckUmf(unittest.TestCase):
                 probs = self.build(root, {"Hero/" + k: v for k, v in files.items()}, files)
                 self.assertTrue(any(f"takes {key}=other" in p for p in probs), probs)
 
-    def test_umf_form_never_turns_into_another_fighter(self):
-        for target, flagged in (("other", True), ("hero", False)):
+    def test_umf_form_only_turns_into_a_fighter_that_is_hosted_here(self):
+        for target, flagged in (("other", True), ("hero", False), ("friend_umf", False)):
             fighter = {"format": "umf/2", "id": "hero", "abilities": {"forms": [{"id": "last", "character": target}]}}
             files = {"hero.json": json.dumps(fighter).encode(), "sprites/meta.json": b"{}"}
             with tempfile.TemporaryDirectory() as root:
+                make_with(root, "umf", "Friend", {"Friend/friend_umf.json": '{"format":"umf/2","id":"friend_umf"}', "Friend/sprites/meta.json": "{}"})
                 probs = self.build(root, {"Hero/" + k: v for k, v in files.items()}, files)
                 self.assertEqual(any("turns into other with form last" in p for p in probs), flagged, probs)
+                self.assertEqual(len(probs), int(flagged), probs)
 
     def test_umf_fighter_may_name_its_own_sprites(self):
         files = {"hero.json": b'{"format":"umf/2","id":"hero","spriteSet":"hero"}', "sprites/meta.json": b"{}"}

@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "pillar", name = "Klyntar Hive", pose = 3000, n = 5, size = 28 }
 ultimate = { do = "rush", name = "Death Bite Frenzy", pose = [200, 210, 230, 1000, 1005, 1011, 3010], speed = 6.5 }
+
+[balance]
+archetype = "bruiser"
+life = 1280
+attack = 118
+defense = 112
+meterRegen = 0.28
+newSpecial = "Venom Umbra Breaker"
+newSuper = "Venom Umbra Quake"

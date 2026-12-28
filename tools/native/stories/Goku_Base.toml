@@ -1,36 +1,26 @@
 motive = ["Someone told him the strongest of every universe would be in one place, with free food. He was out the door before the word food.", "Disseram que os mais fortes de todos os universos estariam num lugar só, com comida grátis. Ele saiu antes de ouvir a palavra comida.", "Le dijeron que los más fuertes de cada universo estarían en un solo lugar, con comida gratis. Salió antes de oír la palabra comida."]
 
-[[forms]]
-name = "Kaio-ken"
-element = "fire"
-emblem = "ki_blaze"
-color = "#ff4a3a"
-accent = "#ffd0a0"
-line = ["King Kai said don't overdo it. He's not here, though!", "O Senhor Kaioh disse para não exagerar. Mas ele não está aqui!", "Kaio dijo que no exagerara. ¡Pero no está aquí!"]
-move = { do = "throw", name = "Hundred-G Toss", pose = 200, toss = 310, element = "fire", color = "#ff4a3a" }
-
-[[forms]]
-name = "Kaio-ken x10"
-element = "fire"
-emblem = "dragon"
-color = "#ff2010"
-accent = "#ffea8a"
-line = ["Ten times! I won't be able to lift a rice bowl tomorrow!", "Dez vezes! Amanhã não levanto nem a tigela de arroz!", "¡Diez veces! ¡Mañana no podré levantar ni el tazón de arroz!"]
-move = { do = "nova", name = "Red Heartbeat", pose = 1000, element = "fire", color = "#ff3020" }
-
-[[forms]]
-name = "Ultra Instinct"
-element = "light"
-emblem = "moon"
-color = "#e0ecff"
-accent = "#8ab8ff"
-line = ["My head went quiet. Even my stomach did.", "Minha cabeça ficou quieta. Até minha barriga ficou.", "Mi cabeza quedó en silencio. Hasta mi estómago."]
-move = { do = "counter", name = "Body Moves First", stance = 0, pose = 310, color = "#d0e4ff" }
+forms = []
 
 [extra]
 do = "blink"
 name = "Turtle Hermit Step"
 pose = 210
+
+[[more]]
+do = "throw"
+name = "Hundred-G Toss"
+pose = 200
+toss = 310
+element = "fire"
+color = "#ff4a3a"
+
+[[more]]
+do = "nova"
+name = "Red Heartbeat"
+pose = 1000
+element = "fire"
+color = "#ff3020"
 
 [lines]
 intro = [["Did you eat already? You can't fight well on empty!", "Já comeu? Não dá para lutar bem de barriga vazia!", "¿Ya comiste? ¡No se pelea bien con la barriga vacía!"], ["Whoa, your ki tickles! Let me see it up close!", "Uau, seu ki faz cócegas! Deixa eu ver de perto!", "¡Vaya, tu ki da cosquillas! ¡Déjame verlo de cerca!"]]

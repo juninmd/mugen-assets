@@ -29,3 +29,12 @@ specials = [
 ]
 super = { do = "rush", name = "Knightfall", pose = [200, 210, 1050, 1100, 1204], speed = 5.5 }
 ultimate = { do = "pillar", name = "Gotham's Reckoning", pose = 1117, n = 5, size = 34 }
+
+[balance]
+archetype = "bruiser"
+life = 1120
+attack = 108
+defense = 104
+meterRegen = 0.28
+newSpecial = "Bane Stone Breaker"
+newSuper = "Bane Stone Quake"

@@ -20,7 +20,8 @@ def readme(name, spec, folder):
     for m in reversed(fighter["moves"]):
         bar = "3 bars" if m["id"].startswith("ult_") else "1 bar" if m["kind"] == "super" else "1 bar" if m.get("cost") else "special"
         added.append(f"- {m['name']} ({m['input'].replace('~', '')}): {bar}")
-    lines = [f"{spec['name']} UMF", "", f"Original M.U.G.E.N character by {spec['credit']} ({name}).",
+    lines = [f"{spec['name']} UMF", "", f"Original M.U.G.E.N character by {spec['credit']} ({spec.get('from', name)}).",
+             *(["The colors of hair, eyes, auras and portraits were changed for this transformation (tools/native/repaint.py); the drawings are the author's."] if "paint" in spec else []),
              "Art, animations, sounds and original moves belong to their authors; personal, non-commercial use.", "",
              f"umf/2 fighter for ultimate-mugen, converted with tools/mugen2umf (exact mode): data sections identical {data}, original moves identical {moves}",
              "before the size change (parity.md). The sounds were re-encoded from WAV to Ogg Vorbis after that check.",

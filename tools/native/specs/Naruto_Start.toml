@@ -30,3 +30,12 @@ specials = [
 ]
 super = { do = "clones", name = "Multi Shadow Clone Jutsu", pose = 1000, body = 100, n = 6, speed = 7 }
 ultimate = { do = "nova", name = "Nine-Tails Rasengan", pose = 1102, size = 80, color = "#ff5a3a", element = "fire" }
+
+[balance]
+archetype = "rushdown"
+life = 1000
+attack = 104
+defense = 99
+meterRegen = 0.45
+newSpecial = "Naruto Uzumaki Gale Rush"
+newSuper = "Naruto Uzumaki Gale Tempest"
