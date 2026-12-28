@@ -17,6 +17,7 @@ MUGEN2UMF=<path> python tools/native/build.py [Nome ...]  # rebuild umf/<Nome>_U
 python tools/check_previews.py                            # CI gate: preview per zip, layout, .def refs, 50 MB
 python tools/catalog.py                                   # regenerate catalog.json and README galleries (--check in CI)
 python tools/cards.py [--check]                           # regenerate/check cards.json (UMF fighter cards for the gallery)
+python tools/move_index.py [--check]                      # regenerate/check move-index.json (global UMF move index)
 python tools/pack_atlas.py [--check]                      # regenerate/check pack-atlas.json (pack atlas for the gallery)
 python tools/install_plan.py [--check]                    # regenerate/check install/*.sh (verified download plans)
 python -m unittest discover -s tools -p "test_*.py"       # CI: tests for the checker and preview
@@ -44,6 +45,9 @@ python -m http.server 8000 -d _site
 - `tools/packs.json` - pack of origin for every zip (names or fnmatch patterns); credits come from here
 - `catalog.json` - generated: one record per zip (author, pack, size, sha256, music, UMF parity)
 - `cards.json` - generated from `umf/*.zip`: stats, passives, forms and command sheet of every UMF fighter for the gallery card
+- `move-index.json` - generated from `cards.json` + `catalog.json`: every UMF move with original command, numpad command, kind, damage, cost and fighter
+- `site/moves.html` - global UMF move index page published by `pages.yml`, searchable by numpad/original command and filterable by kind
+- `tools/move_index.py` - generates and `--check`s `move-index.json` from `cards.json` and `catalog.json`
 - `tools/pack_atlas.py` - generates and `--check`s `pack-atlas.json` from `catalog.json` and `tools/packs.json`
 - `pack-atlas.json` - generated from `catalog.json` and `tools/packs.json`: per-pack zips, bytes by kind, music, authors and cover previews
 - `install/` - generated verified download plans: one `<NN>-<slug>.sh` per pack plus `all.sh`
@@ -59,6 +63,7 @@ python -m http.server 8000 -d _site
 - Credit: every zip needs its pack in `tools/packs.json`; `catalog.py --check` fails otherwise.
 - The README from `<!-- catalog:start -->` down is generated: edit `tools/catalog.py` or `tools/packs.json`, never the tables.
 - `cards.json` is generated from `umf/*.zip` by `tools/cards.py` and checked in `previews.yml`: edit the fighter zips or the generator, never `cards.json` by hand.
+- `move-index.json` is generated from `cards.json` and `catalog.json` by `tools/move_index.py` and checked in `previews.yml`: never edit it by hand.
 - `pack-atlas.json` is generated from `catalog.json` and `tools/packs.json` by `tools/pack_atlas.py` and checked in `previews.yml`: never edit it by hand. It carries no SHA-256 or download URLs; `install/` and SHA-256 belong to `tools/install_plan.py`.
 - `install/*.sh` is generated from `catalog.json` and `tools/packs.json` by `tools/install_plan.py` and checked in `previews.yml`: never edit those scripts by hand.
 - Zip only: upload each character as one whole `.zip`. Do not also commit an extracted folder duplicating the zip's content; the zip keeps the repo organized and grouped. Existing folders are not deleted without an explicit request.

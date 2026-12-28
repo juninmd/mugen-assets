@@ -29,6 +29,8 @@ jobs:
         run: python tools/install_plan.py --check
       - name: Fighter cards match the UMF zips
         run: python tools/cards.py --check
+      - name: Global move index matches cards.json and catalog.json
+        run: python tools/move_index.py --check
       - name: Pack atlas matches catalog.json and tools/packs.json
         run: python tools/pack_atlas.py --check
       - name: Install preview dependencies
