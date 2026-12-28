@@ -1,0 +1,301 @@
+{
+ "generated_by": "tools/pack_atlas.py",
+ "zips": 157,
+ "bytes": 1035055271,
+ "packs": [
+  {
+   "name": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "short": "Dragon Ball x Naruto",
+   "url": "https://archive.org/details/dragon-ball-x-naruto-storm-budokai-mugen",
+   "zips": 40,
+   "bytes": 353882692,
+   "kinds": {
+    "stages": {
+     "zips": 8,
+     "bytes": 27976009
+    },
+    "umf": {
+     "zips": 32,
+     "bytes": 325906683
+    }
+   },
+   "music": 8,
+   "authors": [
+    "Daeron",
+    "Mikel8888 (M.U.G.E.N); UMF conversion",
+    "SuperNaruto 64 (M.U.G.E.N); UMF conversion"
+   ],
+   "covers": [
+    "stages/Academia_Ninja.png",
+    "umf/Cell_Perfect_Form_UMF.png",
+    "stages/Campo3.png",
+    "umf/Deidara_UMF.png",
+    "stages/dbcity.png",
+    "umf/Freezer_4_Form_UMF.png"
+   ]
+  },
+  {
+   "name": "DC Comics Mugenation Project",
+   "short": "DC",
+   "url": "https://archive.org/details/dc-comics-mugenation-project-for-android-pc-unotag.-7z",
+   "zips": 21,
+   "bytes": 138479315,
+   "kinds": {
+    "stages": {
+     "zips": 5,
+     "bytes": 23210864
+    },
+    "umf": {
+     "zips": 16,
+     "bytes": 115268451
+    }
+   },
+   "music": 5,
+   "authors": [
+    "087-B (M.U.G.E.N); UMF conversion",
+    "Buyog2099 (M.U.G.E.N); UMF conversion",
+    "DC (M.U.G.E.N); UMF conversion",
+    "DarkLuigi (M.U.G.E.N); UMF conversion",
+    "Dr.Doom and Trexrell (M.U.G.E.N); UMF conversion",
+    "Fernando Martins",
+    "Jmaxximus/ALEXZIQ (M.U.G.E.N); UMF conversion",
+    "MatreroG",
+    "Mr.Giang (M.U.G.E.N); UMF conversion",
+    "Mugenation",
+    "Mû & McCready (M.U.G.E.N); UMF conversion",
+    "Sic-1 (M.U.G.E.N); UMF conversion",
+    "Toni (M.U.G.E.N); UMF conversion",
+    "Wil.li.an and ZVitor/ modified by lp (M.U.G.E.N); UMF conversion",
+    "chuchoryu (M.U.G.E.N); UMF conversion",
+    "red hood, odin123 (M.U.G.E.N); UMF conversion"
+   ],
+   "covers": [
+    "stages/Gotham-City.png",
+    "umf/Aquaman_UMF.png",
+    "stages/Hall_of_Justice.png",
+    "umf/bane_UMF.png",
+    "stages/KryptonDestroyed.png",
+    "umf/Batman_Rebirth_UMF.png"
+   ]
+  },
+  {
+   "name": "Marvel Mugenation Project 2021",
+   "short": "Marvel",
+   "url": "https://archive.org/details/marvel-mugenation-project-2021-for-android-pc.-7z",
+   "zips": 23,
+   "bytes": 187083048,
+   "kinds": {
+    "stages": {
+     "zips": 5,
+     "bytes": 20703184
+    },
+    "umf": {
+     "zips": 18,
+     "bytes": 166379864
+    }
+   },
+   "music": 4,
+   "authors": [
+    "Acey (M.U.G.E.N); UMF conversion",
+    "Alucard & WhiteMagic2002 (M.U.G.E.N); UMF conversion",
+    "Arkady (M.U.G.E.N); UMF conversion",
+    "Arkady, Angleus & Volzilla (M.U.G.E.N); UMF conversion",
+    "Big Eli King & DarkWolf13-MvC2 (M.U.G.E.N); UMF conversion",
+    "Dark Rider (M.U.G.E.N); UMF conversion",
+    "Goody & MatreroG",
+    "JC (M.U.G.E.N); UMF conversion",
+    "Juan Carlos (M.U.G.E.N); UMF conversion",
+    "MatreroG",
+    "Nicotinefist & Arkady (M.U.G.E.N); UMF conversion",
+    "T.O.P.S and AX (M.U.G.E.N); UMF conversion",
+    "The_None (M.U.G.E.N); UMF conversion",
+    "Unlimited Team - sprites, Wucash - code (M.U.G.E.N); UMF conversion",
+    "ZVitor (M.U.G.E.N); UMF conversion"
+   ],
+   "covers": [
+    "stages/AvengersDay_1.1Zoom.png",
+    "umf/BlackPanther_UMF.png",
+    "stages/DarkCerebro-X3TOG(GBA)_1.1Zoom.png",
+    "umf/CaptainAmerica_UMF.png",
+    "stages/HydraAircraftBase_1.1Zoom.png",
+    "umf/Carnage_UMF.png"
+   ]
+  },
+  {
+   "name": "Ferchogt X's Mugen Characters",
+   "short": "Ferchogt X",
+   "url": "https://archive.org/details/ferchogt-x-mugen-characters",
+   "zips": 2,
+   "bytes": 40266763,
+   "kinds": {
+    "umf": {
+     "zips": 2,
+     "bytes": 40266763
+    }
+   },
+   "music": 0,
+   "authors": [
+    "Hero (M.U.G.E.N); UMF conversion",
+    "Ryou Win & Kong (M.U.G.E.N); UMF conversion"
+   ],
+   "covers": [
+    "umf/MvC2_Iori_UMF.png",
+    "umf/MvC2_Sonson_UMF.png"
+   ]
+  },
+  {
+   "name": "Buckus's Mugen Characters",
+   "short": "Buckus",
+   "url": "https://archive.org/details/Buckus-mugen-characters",
+   "zips": 16,
+   "bytes": 106258039,
+   "kinds": {
+    "umf": {
+     "zips": 16,
+     "bytes": 106258039
+    }
+   },
+   "music": 0,
+   "authors": [
+    "Dick Buckus (M.U.G.E.N); UMF conversion",
+    "SeanAltly & Buckus (M.U.G.E.N); UMF conversion"
+   ],
+   "covers": [
+    "umf/Buckus_Asura_UMF.png",
+    "umf/Buckus_Axel_UMF.png",
+    "umf/Buckus_CapAmerica_UMF.png",
+    "umf/Buckus_Cyclops_UMF.png",
+    "umf/Buckus_Dudley_UMF.png",
+    "umf/Buckus_Eins_UMF.png"
+   ]
+  },
+  {
+   "name": "Choujin's Mugen Stuff",
+   "short": "Choujin",
+   "url": "https://archive.org/details/choujin-mugen-stuff",
+   "zips": 18,
+   "bytes": 12915364,
+   "kinds": {
+    "stages": {
+     "zips": 12,
+     "bytes": 1028226
+    },
+    "umf": {
+     "zips": 6,
+     "bytes": 11887138
+    }
+   },
+   "music": 0,
+   "authors": [
+    "CHOUJIN (M.U.G.E.N); UMF conversion"
+   ],
+   "covers": [
+    "stages/Choujin_Armageddon.png",
+    "umf/Choujin_Android16_UMF.png",
+    "stages/Choujin_Bamboo.png",
+    "umf/Choujin_Biohazard_UMF.png",
+    "stages/Choujin_Dino_Desert.png",
+    "umf/Choujin_Bristol_UMF.png"
+   ]
+  },
+  {
+   "name": "Stages avulsos no archive.org",
+   "short": "Avulsos",
+   "url": "",
+   "zips": 6,
+   "bytes": 9479130,
+   "kinds": {
+    "stages": {
+     "zips": 6,
+     "bytes": 9479130
+    }
+   },
+   "music": 3,
+   "authors": [
+    "Bl4ck",
+    "Dark Chaos",
+    "Spam & Dilitrium",
+    "WlanmaniaX",
+    "murciamiguel"
+   ],
+   "covers": [
+    "stages/Abandoned_Bus_Station.png",
+    "stages/Amys_Room.png",
+    "stages/Android_Market.png",
+    "stages/Barney_Music_Town.png",
+    "stages/Christ_the_Redeemer.png",
+    "stages/Liu_Kang_Tomb_MKD.png"
+   ]
+  },
+  {
+   "name": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+   "short": "Vegeta HD",
+   "url": "",
+   "zips": 2,
+   "bytes": 2143209,
+   "kinds": {
+    "umf": {
+     "zips": 2,
+     "bytes": 2143209
+    }
+   },
+   "music": 0,
+   "authors": [
+    "OverMind (M.U.G.E.N); UMF conversion"
+   ],
+   "covers": [
+    "umf/Vegeta_HD3_UMF.png",
+    "umf/Vegeta_HD_UMF.png"
+   ]
+  },
+  {
+   "name": "Lutadores originais do Ultimate MUGEN",
+   "short": "Ultimate MUGEN",
+   "url": "https://github.com/juninmd/ultimate-mugen",
+   "zips": 26,
+   "bytes": 168105456,
+   "kinds": {
+    "umf": {
+     "zips": 26,
+     "bytes": 168105456
+    }
+   },
+   "music": 0,
+   "authors": [
+    "Ultimate MUGEN"
+   ],
+   "covers": [
+    "umf/Akio_UMF.png",
+    "umf/Alvor_UMF.png",
+    "umf/Bruno_UMF.png",
+    "umf/Byakuren_UMF.png",
+    "umf/Cabure_UMF.png",
+    "umf/Daichi_UMF.png"
+   ]
+  },
+  {
+   "name": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
+   "short": "UMF",
+   "url": "https://github.com/juninmd/ultimate-mugen",
+   "zips": 3,
+   "bytes": 16442255,
+   "kinds": {
+    "umf": {
+     "zips": 3,
+     "bytes": 16442255
+    }
+   },
+   "music": 0,
+   "authors": [
+    "Arkady, NIco & Hyper (M.U.G.E.N); UMF conversion",
+    "Mikel8888",
+    "_Vision (M.U.G.E.N); UMF conversion"
+   ],
+   "covers": [
+    "umf/BlackWidow_UMF.png",
+    "umf/Goku_SSJ4_UMF.png",
+    "umf/Goku_SSJ4_Vision_UMF.png"
+   ]
+  }
+ ]
+}
