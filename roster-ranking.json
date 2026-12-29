@@ -1846,9 +1846,9 @@
    "airDashes": 1,
    "airJumps": 1,
    "atk": 138,
-   "bytes": 9856263,
+   "bytes": 7958976,
    "color": "#4ab8ff",
-   "damage": 175.54,
+   "damage": 35.78,
    "def": 100,
    "e": "",
    "f": "Goku_Base_UMF",
@@ -1857,13 +1857,13 @@
    "kinds": {
     "movement": 0,
     "normal": 0,
-    "special": 10,
-    "super": 3
+    "special": 2,
+    "super": 1
    },
    "life": 1000,
-   "maxHit": 33.21,
+   "maxHit": 35.78,
    "meterRegen": 0.4,
-   "moves": 13,
+   "moves": 3,
    "n": "Goku Base",
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "power": 3000,
@@ -1875,8 +1875,8 @@
    "t": "goku base umf goku base dragon ball z dragon ball x naruto storm budokai mugen",
    "topSuper": {
     "d": 0,
-    "i": "~D, DB, B, D, DF, F, x+y",
-    "n": "Spirit Bomb"
+    "i": "a+c",
+    "n": "Kaio-ken Afterimages"
    },
    "walk": 3.8,
    "zip": "umf/Goku_Base_UMF.zip"
@@ -1884,10 +1884,10 @@
   {
    "airDashes": 2,
    "airJumps": 1,
-   "atk": 172,
-   "bytes": 9771976,
+   "atk": 173,
+   "bytes": 8625250,
    "color": "#3ac8ff",
-   "damage": 455.82,
+   "damage": 33.48,
    "def": 99,
    "e": "water",
    "f": "Goku_Blue_UMF",
@@ -1896,13 +1896,13 @@
    "kinds": {
     "movement": 0,
     "normal": 0,
-    "special": 9,
-    "super": 3
+    "special": 2,
+    "super": 1
    },
    "life": 1000,
-   "maxHit": 295.58,
+   "maxHit": 33.48,
    "meterRegen": 0.45,
-   "moves": 12,
+   "moves": 3,
    "n": "Goku Blue",
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "power": 3000,
@@ -1913,9 +1913,9 @@
    "speed": null,
    "t": "goku blue umf goku blue dragon ball super water dragon ball x naruto storm budokai mugen",
    "topSuper": {
-    "d": 295.58,
-    "i": "~D, DB, B, D, DF, F, x+y",
-    "n": "Blue Dragon Fist"
+    "d": 0,
+    "i": "a+c",
+    "n": "Reflections on Still Water"
    },
    "walk": 4.0,
    "zip": "umf/Goku_Blue_UMF.zip"
@@ -1923,25 +1923,25 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 164,
-   "bytes": 9174537,
+   "atk": 167,
+   "bytes": 7994633,
    "color": "#ff4a5a",
-   "damage": 142.29,
+   "damage": 35.42,
    "def": 100,
    "e": "fire",
    "f": "Goku_God_UMF",
-   "forms": 2,
+   "forms": 3,
    "jump": -9.0,
    "kinds": {
     "movement": 0,
     "normal": 0,
-    "special": 9,
-    "super": 3
+    "special": 2,
+    "super": 1
    },
    "life": 1000,
-   "maxHit": 33.2,
+   "maxHit": 35.42,
    "meterRegen": 0.4,
-   "moves": 12,
+   "moves": 3,
    "n": "Goku God",
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "power": 3000,
@@ -1953,8 +1953,8 @@
    "t": "goku god umf goku god dragon ball super fire dragon ball x naruto storm budokai mugen",
    "topSuper": {
     "d": 0,
-    "i": "~D, DB, B, D, DF, F, x+y",
-    "n": "Three Blows That Shook Everything"
+    "i": "a+c",
+    "n": "Ritual of Six Lights"
    },
    "walk": 3.8,
    "zip": "umf/Goku_God_UMF.zip"
@@ -1962,10 +1962,10 @@
   {
    "airDashes": 2,
    "airJumps": 1,
-   "atk": 154,
-   "bytes": 10133641,
+   "atk": 151,
+   "bytes": 8306946,
    "color": "#ffe04a",
-   "damage": 529.33,
+   "damage": 66.98,
    "def": 99,
    "e": "lightning",
    "f": "Goku_SS2_UMF",
@@ -1974,13 +1974,13 @@
    "kinds": {
     "movement": 0,
     "normal": 0,
-    "special": 9,
-    "super": 3
+    "special": 2,
+    "super": 1
    },
    "life": 1000,
-   "maxHit": 320.65,
+   "maxHit": 33.49,
    "meterRegen": 0.45,
-   "moves": 12,
+   "moves": 3,
    "n": "Goku SS2",
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "power": 3000,
@@ -1991,9 +1991,9 @@
    "speed": null,
    "t": "goku ss2 umf goku ss2 dragon ball z lightning dragon ball x naruto storm budokai mugen",
    "topSuper": {
-    "d": 320.65,
-    "i": "~D, DB, B, D, DF, F, x+y",
-    "n": "Meteor Smash"
+    "d": 0,
+    "i": "a+c",
+    "n": "Sparking Fury"
    },
    "walk": 4.0,
    "zip": "umf/Goku_SS2_UMF.zip"
@@ -2001,10 +2001,10 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 158,
-   "bytes": 10519250,
+   "atk": 159,
+   "bytes": 8434779,
    "color": "#ffc82a",
-   "damage": 404.26,
+   "damage": 34.1,
    "def": 100,
    "e": "",
    "f": "Goku_SS3_UMF",
@@ -2013,13 +2013,13 @@
    "kinds": {
     "movement": 0,
     "normal": 0,
-    "special": 10,
-    "super": 3
+    "special": 2,
+    "super": 1
    },
    "life": 1000,
-   "maxHit": 267.76,
+   "maxHit": 34.1,
    "meterRegen": 0.32,
-   "moves": 13,
+   "moves": 3,
    "n": "Goku SS3",
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "power": 3000,
@@ -2030,9 +2030,9 @@
    "speed": null,
    "t": "goku ss3 umf goku ss3 dragon ball z dragon ball x naruto storm budokai mugen",
    "topSuper": {
-    "d": 267.76,
-    "i": "~D, DB, B, D, DF, F, x+y",
-    "n": "Dragon Fist Explosion"
+    "d": 0,
+    "i": "a+c",
+    "n": "Shattered Moonlight"
    },
    "walk": 3.5,
    "zip": "umf/Goku_SS3_UMF.zip"
@@ -2041,13 +2041,13 @@
    "airDashes": 1,
    "airJumps": 1,
    "atk": 170,
-   "bytes": 12424931,
+   "bytes": 12424782,
    "color": "#c8321e",
    "damage": 158.53,
    "def": 100,
    "e": "",
    "f": "Goku_SSJ4_UMF",
-   "forms": 5,
+   "forms": 4,
    "jump": -9.0,
    "kinds": {
     "movement": 0,
@@ -2118,10 +2118,10 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 143,
-   "bytes": 10498439,
+   "atk": 144,
+   "bytes": 8593947,
    "color": "#ffd83a",
-   "damage": 539.47,
+   "damage": 35.58,
    "def": 100,
    "e": "",
    "f": "Goku_SS_UMF",
@@ -2130,13 +2130,13 @@
    "kinds": {
     "movement": 0,
     "normal": 0,
-    "special": 9,
-    "super": 3
+    "special": 2,
+    "super": 1
    },
    "life": 1000,
-   "maxHit": 329.09,
+   "maxHit": 35.58,
    "meterRegen": 0.4,
-   "moves": 12,
+   "moves": 3,
    "n": "Goku SS",
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "power": 3000,
@@ -2147,9 +2147,9 @@
    "speed": null,
    "t": "goku ss umf goku ss dragon ball z dragon ball x naruto storm budokai mugen",
    "topSuper": {
-    "d": 329.09,
-    "i": "~D, DB, B, D, DF, F, x+y",
-    "n": "Super Dragon Fist"
+    "d": 0,
+    "i": "a+c",
+    "n": "Golden Meteor Shower"
    },
    "walk": 3.8,
    "zip": "umf/Goku_SS_UMF.zip"
@@ -2157,10 +2157,10 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 182,
-   "bytes": 9166310,
+   "atk": 240,
+   "bytes": 7986147,
    "color": "#dce6ff",
-   "damage": 434.54,
+   "damage": 183.01,
    "def": 100,
    "e": "",
    "f": "Goku_UI_UMF",
@@ -2169,13 +2169,13 @@
    "kinds": {
     "movement": 0,
     "normal": 0,
-    "special": 9,
-    "super": 3
+    "special": 2,
+    "super": 1
    },
    "life": 1000,
-   "maxHit": 258.89,
+   "maxHit": 112.03,
    "meterRegen": 0.4,
-   "moves": 12,
+   "moves": 3,
    "n": "Goku UI",
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "power": 3000,
@@ -2186,8 +2186,8 @@
    "speed": null,
    "t": "goku ui umf goku ui dragon ball super dragon ball x naruto storm budokai mugen",
    "topSuper": {
-    "d": 258.89,
-    "i": "~D, DB, B, D, DF, F, x+y",
+    "d": 112.03,
+    "i": "a+c",
     "n": "A Thousand Quiet Blows"
    },
    "walk": 3.8,
@@ -4808,7 +4808,7 @@
   "elements": 7,
   "fighters": 122,
   "max": {
-   "atk": 182,
+   "atk": 240,
    "damage": 3700.2,
    "def": 114,
    "forms": 7,
@@ -4817,7 +4817,7 @@
    "run": 10.6,
    "walk": 5.4
   },
-  "moves": 2124,
+  "moves": 2059,
   "series": 34
  },
  "version": 1

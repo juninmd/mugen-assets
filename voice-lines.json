@@ -2681,7 +2681,7 @@
    "zip": "umf/Gohan_Ultimate_UMF.zip"
   },
   "Goku_Base": {
-   "bytes": 9856263,
+   "bytes": 7958976,
    "color": "#4ab8ff",
    "element": "",
    "id": "umf/Goku_Base_UMF",
@@ -2748,7 +2748,7 @@
    "zip": "umf/Goku_Base_UMF.zip"
   },
   "Goku_Blue": {
-   "bytes": 9771976,
+   "bytes": 8625250,
    "color": "#3ac8ff",
    "element": "water",
    "id": "umf/Goku_Blue_UMF",
@@ -2815,7 +2815,7 @@
    "zip": "umf/Goku_Blue_UMF.zip"
   },
   "Goku_God": {
-   "bytes": 9174537,
+   "bytes": 7994633,
    "color": "#ff4a5a",
    "element": "fire",
    "id": "umf/Goku_God_UMF",
@@ -2882,7 +2882,7 @@
    "zip": "umf/Goku_God_UMF.zip"
   },
   "Goku_SS": {
-   "bytes": 10498439,
+   "bytes": 8593947,
    "color": "#ffd83a",
    "element": "",
    "id": "umf/Goku_SS_UMF",
@@ -2949,7 +2949,7 @@
    "zip": "umf/Goku_SS_UMF.zip"
   },
   "Goku_SS2": {
-   "bytes": 10133641,
+   "bytes": 8306946,
    "color": "#ffe04a",
    "element": "lightning",
    "id": "umf/Goku_SS2_UMF",
@@ -3016,7 +3016,7 @@
    "zip": "umf/Goku_SS2_UMF.zip"
   },
   "Goku_SS3": {
-   "bytes": 10519250,
+   "bytes": 8434779,
    "color": "#ffc82a",
    "element": "",
    "id": "umf/Goku_SS3_UMF",
@@ -3083,7 +3083,7 @@
    "zip": "umf/Goku_SS3_UMF.zip"
   },
   "Goku_SSJ4": {
-   "bytes": 12424931,
+   "bytes": 12424782,
    "color": "#c8321e",
    "element": "",
    "id": "umf/Goku_SSJ4_UMF",
@@ -3217,7 +3217,7 @@
    "zip": "umf/Goku_SSJ4_Vision_UMF.zip"
   },
   "Goku_UI": {
-   "bytes": 9166310,
+   "bytes": 7986147,
    "color": "#dce6ff",
    "element": "",
    "id": "umf/Goku_UI_UMF",

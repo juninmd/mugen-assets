@@ -23,6 +23,7 @@ form = "Super Saiyan Blue Kaio-ken"
 passive = "energy"
 height = 91
 scale = 1.85
+kit = "goku"
 attack = 2
 script = """
 [State -2, Blue Colors]
@@ -38,17 +39,15 @@ source = 1,1
 dest = 1,7
 """
 specials = [
-  { do = "nova", name = "Azure Stillness", pose = 1000 },
-  { do = "throw", name = "Whirlpool Toss", pose = 200, toss = 310 },
-  { do = "shot", name = "Volley Without Waste", pose = 1000, n = 4, size = 11, fan = 1.2 },
+  { do = "rise", name = "Sky Without Ripples", pose = 210, speed = 9.5, input = "~D, DB, B, b" },
+  { do = "pillar", name = "Azure Stillness", pose = 1000, input = "~D, DF, F, c" },
 ]
-super = { do = "beam", name = "Kamehameha of the Gods", pose = 1400, size = 18 }
-ultimate = { do = "rush", name = "Blue Dragon Fist", pose = [200, 210, 300, 310, 1500, 1200], speed = 8 }
+super = { do = "clones", name = "Reflections on Still Water", pose = 1000, body = "100:2-3", n = 4, input = "a+c" }
 
 [paint]
 dye = { 224 = "#e8ffff", 232 = "#7fe6ff", 235 = "#26b4f4", 239 = "#1478d8", 242 = "#0c3a86", 246 = "#1aa0e8" }
 tint = [
-  { groups = [2550, 2560, 25150, 320], ramp = ["#000000", "#04204a", "#0a5cb8", "#24b0ff", "#9ceaff", "#ffffff"] },
+  { groups = [2550, 2560, 25150, 320, 3350], ramp = ["#000000", "#04204a", "#0a5cb8", "#24b0ff", "#9ceaff", "#ffffff"] },
 ]
 photo = [
   { sprite = [9000, 1], kind = "gold", ramp = ["#04102e", "#0a3a8c", "#1284da", "#3cc0fa", "#c4f6ff"], box = [0, 0, 120, 96] },
@@ -63,8 +62,8 @@ look = [
 [balance]
 archetype = "rushdown"
 life = 1000
-attack = 172
+attack = 173
 defense = 99
 meterRegen = 0.45
-newSpecial = "Goku Super Saiyan Blue Tide Rush"
-newSuper = "Goku Super Saiyan Blue Tide Tempest"
+newSpecial = "Azure Stillness"
+newSuper = "Reflections on Still Water"

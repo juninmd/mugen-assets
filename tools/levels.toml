@@ -7,30 +7,31 @@
 # script: strength his own scripts add on every blow, when they set it themselves; the added moves are divided by it.
 # super: what the strongest super counts for in the menus, for a fighter whose own one lives in a script (a charge or an
 #        instant kill has no single number). Without it the menus add up the hits of the supers in `moves`.
+# signature: the special and the super of its own that a fighter of a shared kit already brings, so that no copies of them are added.
 # budget: class whose life and supers it gets, when it is not the one that names its moves (tools/balance_rules.py).
 #
 # The original fighters of the game are not here: they keep the budget of their class (tools/balance_rules.py).
 
 # Dragon Ball
-Goku_UI = { level = 182, gain = 2.53 }
+Goku_UI = { level = 240, gain = 0.59, script = 4.0, super = 1500, signature = ["Already Elsewhere", "A Thousand Quiet Blows"] }
 Goku_SSJ4 = { level = 170, gain = 0.59, script = 4.0, super = 1060 }
 Goku_SSJ4_Vision = { level = 170, gain = 1.0, super = 1060 }
-Goku_Blue = { level = 172, gain = 2.11 }
+Goku_Blue = { level = 173, gain = 0.59, script = 4.0, super = 1080, signature = ["Azure Stillness", "Reflections on Still Water"] }
 Vegeta_SSJ4 = { level = 168, gain = 1.1, script = 1.5, super = 1055 }
-Goku_God = { level = 164, gain = 2.53 }
+Goku_God = { level = 167, gain = 0.59, script = 4.0, super = 1040, signature = ["Crimson Tide", "Ritual of Six Lights"] }
 Gohan_Ultimate = { level = 160, gain = 2.53 }
-Goku_SS3 = { level = 158, gain = 2.53 }
+Goku_SS3 = { level = 159, gain = 0.59, script = 4.0, super = 990, signature = ["Tide of Gold", "Shattered Moonlight"] }
 Kid_Buu = { level = 156, gain = 2.0 }
-Goku_SS2 = { level = 154, gain = 2.0 }
+Goku_SS2 = { level = 151, gain = 0.59, script = 4.0, super = 940, signature = ["Flash Step", "Sparking Fury"] }
 Vegeta_Majin = { level = 151, gain = 2.0 }
 Gohan_Teen_SS2 = { level = 150, gain = 2.53 }
 Cell_Perfect_Form = { level = 148, gain = 2.0 }
-Goku_SS = { level = 143, gain = 2.11 }
+Goku_SS = { level = 144, gain = 0.59, script = 4.0, super = 900, signature = ["Dying Planet Column", "Golden Meteor Shower"] }
 Trunks_Future_SS = { level = 144, gain = 2.0 }
 Vegeta_HD = { level = 144, gain = 1.1, super = 990 }
 Vegeta_HD3 = { level = 144, gain = 1.1, super = 990 }
 Freezer_4_Form = { level = 142, gain = 2.0 }
-Goku_Base = { level = 138, gain = 2.53 }
+Goku_Base = { level = 138, gain = 0.59, script = 4.0, super = 860, signature = ["Turtle Hermit Wave", "Kaio-ken Afterimages"] }
 Choujin_Android16 = { level = 138, gain = 0.8 }
 Piccolo = { level = 135, gain = 2.0 }
 Future_Trunks = { level = 134, gain = 2.0 }

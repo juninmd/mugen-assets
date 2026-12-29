@@ -21,6 +21,7 @@ from moves import Moves  # noqa: E402
 from poses import Poses  # noqa: E402
 from remake import CORE, EX_COST, NOTE, Pictures, fighter  # noqa: E402
 import exact  # noqa: E402
+import goku_kit  # noqa: E402
 import words  # noqa: E402
 from story import bond_problems, bonds, load, own_moves, pack_id, problems, rivals  # noqa: E402
 from withheld import WITHHELD  # noqa: E402
@@ -135,7 +136,8 @@ class SpecsTest(unittest.TestCase):
     def test_each_fighter_brings_three_specials_a_super_and_an_ultimate_of_its_own(self):
         for name, spec in EVERY.items():
             moves = own_moves(spec)
-            self.assertGreaterEqual(len(spec["specials"]), 3, name)
+            self.assertGreaterEqual(len(spec["specials"]) + (len(goku_kit.commands(goku_kit.read(spec["kit"]))) if "kit" in spec else 0), 3, name)
+            self.assertNotEqual("ultimate" in spec, "kit" in spec, f"{name}: the ultimate comes from the spec or from the kit")
             self.assertEqual(len({slug(m["name"]) for m in moves}), len(moves), f"{name} repeats a move name")
             for m in moves:
                 self.assertTrue(hasattr(Moves, "do_" + m["do"]), f"{name}: no template {m['do']}")
@@ -231,6 +233,18 @@ class RemakeTest(unittest.TestCase):
                 for shot in m.get("projectile", []):
                     frame = made["anims"][shot["anim"]]["frames"][0]
                     self.assertTrue("effect" in frame or "box" in frame["hit"] or "hit" in frame, f"{name} {m['id']}")
+
+
+class ZoomTest(unittest.TestCase):
+    def test_a_point_of_the_drawing_grows_with_the_body_and_its_hit_box_does_not(self):
+        with tempfile.TemporaryDirectory() as folder:
+            Image.new("RGBA", (50, 60), (200, 60, 60, 255)).save(os.path.join(folder, "body.png"))
+            sprites = [{"g": 200, "i": 0, "axis": [20, 60], "file": "body.png"}]
+            anims = {"200": {"frames": [{"g": 200, "i": 0, "t": 5}]}}
+            small, big = Poses(folder, anims, sprites, 60), Poses(folder, anims, sprites, 120, zoom=2)
+            frame = small.frames("200")[0]
+            self.assertEqual([v * 2 for v in small.tip(frame)], big.tip(frame))
+            self.assertEqual(small.strike_box(frame), big.strike_box(frame))
 
 
 class CommandsTest(unittest.TestCase):

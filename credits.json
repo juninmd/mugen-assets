@@ -1,7 +1,7 @@
 {
  "authors": [
   {
-   "bytes": 333985516,
+   "bytes": 322765629,
    "items": [
     {
      "bytes": 12188138,
@@ -54,7 +54,7 @@
      "zip": "umf/Gohan_Ultimate_UMF.zip"
     },
     {
-     "bytes": 9856263,
+     "bytes": 7958976,
      "id": "umf/Goku_Base_UMF",
      "kind": "umf",
      "name": "Goku_Base_UMF",
@@ -64,7 +64,7 @@
      "zip": "umf/Goku_Base_UMF.zip"
     },
     {
-     "bytes": 9771976,
+     "bytes": 8625250,
      "id": "umf/Goku_Blue_UMF",
      "kind": "umf",
      "name": "Goku_Blue_UMF",
@@ -74,7 +74,7 @@
      "zip": "umf/Goku_Blue_UMF.zip"
     },
     {
-     "bytes": 9174537,
+     "bytes": 7994633,
      "id": "umf/Goku_God_UMF",
      "kind": "umf",
      "name": "Goku_God_UMF",
@@ -84,7 +84,7 @@
      "zip": "umf/Goku_God_UMF.zip"
     },
     {
-     "bytes": 10133641,
+     "bytes": 8306946,
      "id": "umf/Goku_SS2_UMF",
      "kind": "umf",
      "name": "Goku_SS2_UMF",
@@ -94,7 +94,7 @@
      "zip": "umf/Goku_SS2_UMF.zip"
     },
     {
-     "bytes": 10519250,
+     "bytes": 8434779,
      "id": "umf/Goku_SS3_UMF",
      "kind": "umf",
      "name": "Goku_SS3_UMF",
@@ -104,7 +104,7 @@
      "zip": "umf/Goku_SS3_UMF.zip"
     },
     {
-     "bytes": 10498439,
+     "bytes": 8593947,
      "id": "umf/Goku_SS_UMF",
      "kind": "umf",
      "name": "Goku_SS_UMF",
@@ -114,7 +114,7 @@
      "zip": "umf/Goku_SS_UMF.zip"
     },
     {
-     "bytes": 12424931,
+     "bytes": 12424782,
      "id": "umf/Goku_SSJ4_UMF",
      "kind": "umf",
      "name": "Goku_SSJ4_UMF",
@@ -124,7 +124,7 @@
      "zip": "umf/Goku_SSJ4_UMF.zip"
     },
     {
-     "bytes": 9166310,
+     "bytes": 7986147,
      "id": "umf/Goku_UI_UMF",
      "kind": "umf",
      "name": "Goku_UI_UMF",
@@ -2585,7 +2585,7 @@
     "Mikel8888",
     "SuperNaruto 64"
    ],
-   "bytes": 353882819,
+   "bytes": 342663081,
    "covers": [
     "previews/stages/Academia_Ninja.png",
     "previews/umf/Cell_Perfect_Form_UMF.png",
@@ -2756,7 +2756,7 @@
     "Arkady, NIco & Hyper",
     "Mikel8888"
    ],
-   "bytes": 16442445,
+   "bytes": 16442296,
    "covers": [
     "previews/umf/BlackWidow_UMF.png",
     "previews/umf/Goku_SSJ4_UMF.png",
@@ -2769,7 +2769,7 @@
   }
  ],
  "totals": {
-  "bytes": 1036402914,
+  "bytes": 1025183027,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,

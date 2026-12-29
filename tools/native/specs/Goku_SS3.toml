@@ -22,20 +22,19 @@ form = "Super Saiyan 4"
 passive = "fury"
 height = 85
 scale = 1.85
+kit = "goku"
 attack = 2
 specials = [
-  { do = "rush", name = "Dragon Hammer", pose = [210, 310, 200], speed = 7 },
-  { do = "nova", name = "Planet-Shaking Scream", pose = 1000, size = 46 },
-  { do = "rise", name = "True Dragon Upper", pose = 210 },
+  { do = "rise", name = "True Dragon Upper", pose = 210, input = "~D, DB, B, b" },
+  { do = "wave", name = "Tide of Gold", pose = 1000, size = 50, input = "~D, DF, F, c" },
 ]
-super = { do = "beam", name = "Kamehameha x10", pose = 1400, size = 20, color = "#8ad8ff" }
-ultimate = { do = "rush", name = "Dragon Fist Explosion", pose = [200, 210, 300, 310, 1500, 1200], speed = 8 }
+super = { do = "rain", name = "Shattered Moonlight", pose = 1000, n = 10, element = "fire", color = "#ff5a3a", input = "a+c" }
 
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 158
+attack = 159
 defense = 100
 meterRegen = 0.32
-newSpecial = "Goku Super Saiyan 3 Radiance Lance"
-newSuper = "Goku Super Saiyan 3 Radiance Judgement"
+newSpecial = "Tide of Gold"
+newSuper = "Shattered Moonlight"
