@@ -22,20 +22,19 @@ form = "Super Saiyan 2"
 passive = "limitless"
 height = 91
 scale = 1.85
+kit = "goku"
 attack = 2
 specials = [
-  { do = "rush", name = "Golden Meteor", pose = [200, 210, 310], speed = 7 },
-  { do = "blink", name = "Instant Transmission", pose = 210 },
-  { do = "shot", name = "Angry Ki Wave", pose = 1000, size = 17, speed = 7 },
+  { do = "rise", name = "Golden Spiral", pose = 210, speed = 9.5, input = "~D, DB, B, b" },
+  { do = "pillar", name = "Dying Planet Column", pose = 1000, input = "~D, DF, F, c" },
 ]
-super = { do = "beam", name = "Angry Kamehameha", pose = 1400, size = 17, color = "#6ad0ff" }
-ultimate = { do = "rush", name = "Super Dragon Fist", pose = [200, 210, 300, 310, 1500, 1200], speed = 7.5 }
+super = { do = "rain", name = "Golden Meteor Shower", pose = 1000, n = 10, input = "a+c" }
 
 [balance]
 archetype = "allrounder"
 life = 1000
-attack = 143
+attack = 144
 defense = 100
 meterRegen = 0.40
-newSpecial = "Goku Super Saiyan Radiance Step"
-newSuper = "Goku Super Saiyan Radiance Art"
+newSpecial = "Dying Planet Column"
+newSuper = "Golden Meteor Shower"

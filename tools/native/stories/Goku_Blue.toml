@@ -7,18 +7,8 @@ emblem = "ki_blaze"
 color = "#ff4a9a"
 accent = "#9ae8ff"
 line = ["King Kai, Whis, forgive me. I'm stacking your homework!", "Senhor Kaioh, Whis, perdão. Vou juntar as duas lições!", "Kaio, Whis, perdón. ¡Voy a juntar las dos lecciones!"]
-move = { do = "rush", name = "Blue Blitz Times Ten", pose = [200, 210, 310], times = 2, speed = 7.5, element = "fire", color = "#ff4a9a" }
-
-[extra]
-do = "rise"
-name = "Sky Without Ripples"
-pose = 210
-speed = 9.5
-
-[[more]]
-do = "blink"
-name = "Two Fingers to the Forehead"
-pose = 310
+attack = 1.15
+move = { do = "rush", name = "Blue Blitz Times Ten", input = "~D, DB, B, c", pose = [200, 210, 310], times = 2, seen = true, speed = 7.5, element = "fire", color = "#ff4a9a" }
 
 [lines]
 intro = [["Whis says I relax too much in fights. Let's test that!", "O Whis diz que eu relaxo demais na luta. Vamos testar!", "Whis dice que me relajo demasiado al pelear. ¡A probarlo!"], ["The blue one burns quieter. Look close, don't blink.", "O azul queima mais quieto. Olhe bem e não pisque.", "El azul arde más callado. Mira bien y no parpadees."]]

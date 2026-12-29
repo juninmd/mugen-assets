@@ -2,26 +2,6 @@ motive = ["Someone told him the strongest of every universe would be in one plac
 
 forms = []
 
-[extra]
-do = "blink"
-name = "Turtle Hermit Step"
-pose = 210
-
-[[more]]
-do = "throw"
-name = "Hundred-G Toss"
-pose = 200
-toss = 310
-element = "fire"
-color = "#ff4a3a"
-
-[[more]]
-do = "nova"
-name = "Red Heartbeat"
-pose = 1000
-element = "fire"
-color = "#ff3020"
-
 [lines]
 intro = [["Did you eat already? You can't fight well on empty!", "Já comeu? Não dá para lutar bem de barriga vazia!", "¿Ya comiste? ¡No se pelea bien con la barriga vacía!"], ["Whoa, your ki tickles! Let me see it up close!", "Uau, seu ki faz cócegas! Deixa eu ver de perto!", "¡Vaya, tu ki da cosquillas! ¡Déjame verlo de cerca!"]]
 taunt = [["That one was neat! Do it again, I almost got it!", "Esse foi demais! Faz de novo, eu quase peguei o jeito!", "¡Ese estuvo genial! ¡Hazlo otra vez, casi lo entiendo!"], ["You're holding back. Is your shirt weighted too?", "Você está se segurando. Sua roupa também tem peso?", "Te estás conteniendo. ¿Tu ropa también lleva pesas?"]]

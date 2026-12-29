@@ -1,0 +1,109 @@
+[Statedef 4300]
+type = S
+movetype = I
+physics = S
+velset = 0,0
+ctrl = 0
+anim = 4300
+sprpriority = 2
+
+[State 4300, Another Way To Lean]
+type = ChangeAnim
+trigger1 = Time = 0 && var(41) % 2 = 1
+value = 4301
+
+[State 4300, One More Blow Read]
+type = VarAdd
+trigger1 = Time = 0
+var(41) = 1
+
+[State 4300, The Body Also Needs To Breathe]
+type = VarSet
+trigger1 = Time = 0 && var(41) >= ifelse(Form = 1, 9, 6)
+var(42) = 120
+
+[State 4300, Fresh Count After The Breath]
+type = VarSet
+trigger1 = Time = 0 && var(42) = 120
+var(41) = 0
+
+[State 4300, Out Of Reach]
+type = NotHitBy
+trigger1 = 1
+value = SCA,NA,SA,HA,NP,SP,HP
+time = 2
+
+[State 4300, Slip]
+type = VelSet
+trigger1 = Time = 0 && BackEdgeBodyDist > 20
+x = -1.6*Helper(999999),Fvar(16)
+
+[State 4300, Only The Silver Trace Was Hit]
+type = Explod
+trigger1 = Time = 0
+anim = 3500
+id = 4300
+postype = p1
+pos = 0,0
+sprpriority = 1
+removetime = 14
+ownpal = 1
+scale = Helper(999999),Fvar(16),Helper(999999),Fvar(16)
+trans = addalpha
+alpha = 110,140
+
+[State 4300, Trail]
+type = AfterImage
+trigger1 = Time = 0
+time = 16
+length = 8
+framegap = 2
+trans = add
+palbright = 20,24,40
+palcontrast = 170,190,230
+
+[State 4300, Air Cut]
+type = PlaySnd
+trigger1 = Time = 0
+value = S5,22
+volume = 40
+
+[State 4300, True Instinct Answers]
+type = ChangeState
+triggerall = Form = 1 && NearestFoe,Alive
+trigger1 = Time = 6 && P2BodyDist X < 90
+value = 3501
+
+[State 4300, Free To Act]
+type = CtrlSet
+trigger1 = Time = 8
+value = 1
+
+[State 4300, Still Again]
+type = ChangeState
+trigger1 = Time >= 14
+value = 0
+ctrl = 1
+
+[Statedef -2]
+
+[State -2, Breath]
+type = VarAdd
+trigger1 = !IsHelper && var(42) > 0
+var(42) = -1
+
+[State -2, Calm Restores The Instinct]
+type = VarAdd
+trigger1 = !IsHelper && var(41) > 0 && StateNo != 4300 && GameTime % 40 = 0
+var(41) = -1
+
+[State -2, Still Body Reads Every Blow]
+type = HitOverride
+triggerall = !IsHelper && RoundState = 2 && var(42) = 0
+triggerall = command != "holdfwd" && command != "holdback" && command != "holdup" && command != "holddown"
+trigger1 = StateNo = 0 && Ctrl
+trigger2 = StateNo = 4300 && Time >= 8
+attr = SCA,NA,SA,HA,NP,SP,HP
+slot = 1
+stateno = 4300
+time = 1

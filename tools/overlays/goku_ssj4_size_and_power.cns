@@ -17,5 +17,5 @@ fvar(16) = Root,Const(size.yscale)
 [State -2, Strength]
 type = AttackMulSet
 trigger1 = !IsHelper
-value = 4 * (1 + fvar(3)) * (1.3 ** Form)
+value = 4 * (1 + fvar(3)) * (1.15 ** Form)
 ignorehitpause = 1

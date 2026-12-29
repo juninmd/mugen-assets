@@ -13,6 +13,10 @@ class Moves(Kit):
         """`from = "back"`: born at the edge of the screen instead of at the fighter."""
         return {"postype": spec["from"]} if "from" in spec else {}
 
+    def drawn(self):
+        """A thrown drawing follows the size of the fighter only when the whole fighter is scaled."""
+        return {"scale": self.poses.zoom} if self.poses.zoom != 1 else {}
+
     def volley(self, at, count, anim, offset, speed, damage, step=(0, 0), fan=0, up=True, **more):
         """One shot per frame of the casting pose; only the last one sends the foe flying, so the others can land."""
         for n in range(count):
@@ -85,7 +89,7 @@ class Moves(Kit):
         run = [dict(self.poses.strike_box(f), t=min(4, f["t"])) for f in self.poses.frames(spec["body"])]
         body = self.poses.keep(run, loop=0)
         at, _ = self.release(spec, repeat=count, every=9)
-        self.volley(at, count, body, [round(0.3 * self.poses.height), 0], [spec.get("speed", 6), 0], self.total / count, time=spec.get("time", 60), **self.source(spec))
+        self.volley(at, count, body, [round(0.3 * self.poses.height), 0], [spec.get("speed", 6), 0], self.total / count, time=spec.get("time", 60), **self.source(spec), **self.drawn())
 
     def do_rush(self, spec):
         poses = spec["pose"] if isinstance(spec["pose"], list) else [spec["pose"]]

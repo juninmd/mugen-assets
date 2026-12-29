@@ -23,6 +23,9 @@ form = "True Ultra Instinct"
 passive = "focus"
 height = 85
 scale = 1.85
+kit = "goku"
+power = { name = "Full Power", glow = [70, 80, 130] }
+overlays = ["goku_ui_instinct.cns"]
 attack = 2
 script = """
 [State -2, Silver Colors]
@@ -38,17 +41,15 @@ source = 1,1
 dest = 1,7
 """
 specials = [
-  { do = "counter", name = "Body Moves First", stance = 0, pose = 310 },
-  { do = "blink", name = "Already Elsewhere", pose = 210 },
-  { do = "rise", name = "Silver Updraft", pose = 300, speed = 9.5 },
+  { do = "rise", name = "Silver Updraft", pose = 300, speed = 9.5, input = "~D, DB, B, b" },
+  { do = "blink", name = "Already Elsewhere", pose = 210, input = "~D, DF, F, c" },
 ]
-super = { do = "beam", name = "Silent Kamehameha", pose = 1400, size = 18 }
-ultimate = { do = "rush", name = "A Thousand Quiet Blows", pose = [200, 300, 210, 310, 200, 300, 210, 310], speed = 7 }
+super = { do = "rush", name = "A Thousand Quiet Blows", pose = [200, 300, 210, 310, 200, 300, 210, 310], speed = 7, behind = true, input = "a+c" }
 
 [paint]
 hair = ["#2e3654", "#8792ba", "#c4cee6", "#ffffff"]
 tint = [
-  { groups = [550, 560, 570, 575, 1260, 1681, 3030, 3040, 3050, 7052, 9007, 9008], ramp = ["#000000", "#141a3c", "#4a58a8", "#a8b4f0", "#e4ecff", "#ffffff"] },
+  { groups = [550, 560, 570, 575, 1260, 1681, 3030, 3040, 3070, 3071, 3072, 3350, 7052, 9007, 9008], ramp = ["#000000", "#141a3c", "#4a58a8", "#a8b4f0", "#e4ecff", "#ffffff"] },
 ]
 photo = [
   { sprite = [9000, 1], kind = "ink", ramp = ["#20263c", "#c0cae4", "#e6ecfa", "#ffffff"], box = [0, 0, 120, 75] },
@@ -64,8 +65,8 @@ look = [
 [balance]
 archetype = "allrounder"
 life = 1000
-attack = 182
+attack = 240
 defense = 100
 meterRegen = 0.40
-newSpecial = "Goku Ultra Instinct Radiance Step"
-newSuper = "Goku Ultra Instinct Radiance Art"
+newSpecial = "Already Elsewhere"
+newSuper = "A Thousand Quiet Blows"

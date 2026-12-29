@@ -7,21 +7,8 @@ emblem = "moon"
 color = "#8a9cff"
 accent = "#ffffff"
 line = ["I don't have to empty my heart. It can come along.", "Não preciso esvaziar o coração. Ele pode vir junto.", "No tengo que vaciar el corazón. Puede venir conmigo."]
-move = { do = "nova", name = "Heartbeat Made Whole", pose = 1000, seen = true, element = "dark", color = "#8a9cff" }
-
-[extra]
-do = "shot"
-name = "Ki Left in the Footprint"
-pose = 1000
-n = 3
-size = 12
-seen = true
-
-[[more]]
-do = "pillar"
-name = "Moonlit Column"
-pose = 1400
-n = 2
+attack = 1.15
+move = { do = "pillar", name = "Moonlit Column", pose = 1000, n = 3, seen = true, input = "~D, DB, B, c", element = "dark", color = "#8a9cff" }
 
 [lines]
 intro = [["You already threw the first punch. I'm standing behind it.", "Você já deu o primeiro soco. Eu estou atrás dele.", "Ya lanzaste el primer golpe. Estoy detrás de él."], ["Please, don't speak. The next second is very loud.", "Por favor, não fale. O próximo segundo é bem barulhento.", "Por favor, no hables. El próximo segundo hace mucho ruido."]]
