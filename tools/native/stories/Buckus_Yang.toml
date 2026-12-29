@@ -6,7 +6,7 @@ element = "water"
 emblem = "lotus"
 color = "#6ac8e0"
 accent = "#ffffff"
-line = ["Quiet now. Let me hear where you are weak.", "Silêncio. Deixe-me ouvir onde você é fraco.", "Silencio. Déjame oír dónde eres débil."]
+line = ["Silence. Now I can see everything.", "Silêncio. Agora eu enxergo tudo.", "Silencio. Ahora lo veo todo."]
 move = { do = "rise", name = "Reed Cutter", pose = 1007, speed = 9 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "wind"
 emblem = "crescents"
 color = "#8af0a0"
 accent = "#ffffff"
-line = ["Grandfather needed forty years for this. I read ahead.", "O vovô levou quarenta anos nisto. Eu adiantei a leitura.", "El abuelo tardó cuarenta años en esto. Yo me adelanté."]
+line = ["This is the mantis style my grandfather taught me.", "Este é o estilo do louva-a-deus que meu avô me ensinou.", "Este es el estilo de la mantis que me enseñó mi abuelo."]
 move = { do = "wave", name = "Thousand Reeds", pose = 1300, n = 3 }
 
 [extra]
@@ -26,17 +26,17 @@ stance = 0
 
 [lines]
 intro = [
-  ["My brother is parking his skateboard. We have two minutes.", "Meu irmão está guardando o skate. Temos dois minutos.", "Mi hermano está guardando el monopatín. Tenemos dos minutos."],
-  ["I already saw how this ends. You trip on the third step.", "Já vi como isto acaba. Você tropeça no terceiro passo.", "Ya vi cómo acaba esto. Tropiezas en el tercer paso."],
+  ["My brother is the loud one. I prefer to be precise.", "Meu irmão é o barulhento. Eu prefiro ser preciso.", "Mi hermano es el ruidoso. Yo prefiero ser preciso."],
+  ["Stay focused. This will be over quickly.", "Mantenha o foco. Isto vai acabar rápido.", "Mantén la concentración. Esto terminará rápido."],
 ]
 taunt = [
-  ["You swing like a man chasing a fly with a door.", "Você bate como quem caça mosca com uma porta.", "Golpeas como quien caza moscas con una puerta."],
-  ["Do you always announce your punches, or am I special?", "Você sempre avisa antes de socar ou eu sou especial?", "¿Siempre avisas antes de golpear o soy especial?"],
+  ["Too much strength, too little precision.", "Força demais, precisão de menos.", "Demasiada fuerza, poca precisión."],
+  ["I can see your attacks before they start.", "Vejo os seus ataques antes de começarem.", "Veo tus ataques antes de que empiecen."],
 ]
 win = [
-  ["Eleven cuts. You noticed three. That is above average.", "Onze cortes. Você notou três. Está acima da média.", "Once cortes. Notaste tres. Está por encima de la media."],
-  ["Don't tell Yun it was close. He would talk for a week.", "Não conte ao Yun que foi apertado. Ele falaria uma semana.", "No le digas a Yun que fue reñido. Hablaría una semana entera."],
+  ["Calm and precision. That is how you win.", "Calma e precisão. É assim que se vence.", "Calma y precisión. Así se gana."],
+  ["Good fight. Just don't tell Yun it was close.", "Boa luta. Só não conte ao Yun que foi apertado.", "Buena pelea. Pero no le digas a Yun que fue reñida."],
 ]
 low = [
-  ["A bent reed is not a broken one.", "Junco dobrado não é junco quebrado.", "Un junco doblado no es un junco roto."],
+  ["The reed bends in the wind, but it does not break.", "O junco se curva com o vento, mas não quebra.", "El junco se dobla con el viento, pero no se rompe."],
 ]

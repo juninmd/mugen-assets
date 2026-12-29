@@ -6,7 +6,7 @@ element = "light"
 emblem = "crown"
 color = "#ff5a6a"
 accent = "#e8d8ff"
-line = ["I had an island and sixteen million sons. Now I carry them.", "Tive uma ilha e dezesseis milhões de filhos. Hoje os carrego.", "Tuve una isla y dieciséis millones de hijos. Hoy los llevo conmigo."]
+line = ["I fight for every mutant who fell in Genosha!", "Eu luto por cada mutante que caiu em Genosha!", "¡Lucho por cada mutante que cayó en Genosha!"]
 move = { do = "throw", name = "Iron Grip", pose = 1240, toss = 1270 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "lightning"
 emblem = "helm"
 color = "#c86aff"
 accent = "#ff4a4a"
-line = ["The core of this planet is iron. It has been listening to me.", "O núcleo deste planeta é ferro. Ele está me ouvindo.", "El núcleo de este planeta es hierro. Me ha estado escuchando."]
+line = ["I control the magnetic field of the whole planet!", "Eu controlo o campo magnético do planeta inteiro!", "¡Controlo el campo magnético de todo el planeta!"]
 move = { do = "wave", name = "Uprooted Skyline", pose = 3500, n = 3, size = 46, color = "#c8c8d8" }
 
 [extra]
@@ -26,17 +26,17 @@ pose = 1200
 
 [lines]
 intro = [
-  ["You wear a zipper, a buckle and two fillings. Think about it.", "Você usa zíper, fivela e duas obturações. Pense nisso.", "Llevas cremallera, hebilla y dos empastes. Piénsalo."],
-  ["I do not hate you. I simply remember better than you do.", "Não odeio você. Apenas tenho memória melhor que a sua.", "No te odio. Simplemente recuerdo mejor que tú."],
+  ["I am the master of magnetism. All metal obeys me.", "Eu sou o mestre do magnetismo. Todo metal me obedece.", "Soy el amo del magnetismo. Todo metal me obedece."],
+  ["I fight for mutants. Do not stand in my way.", "Eu luto pelos mutantes. Não fique no meu caminho.", "Lucho por los mutantes. No te interpongas."],
 ]
 taunt = [
-  ["Steel? You brought steel? How very generous.", "Aço? Você trouxe aço? Quanta generosidade.", "¿Acero? ¿Trajiste acero? Qué generosidad."],
-  ["Men with uniforms and better aim have tried before you.", "Homens de farda e pontaria melhor já tentaram antes de você.", "Hombres con uniforme y mejor puntería lo intentaron antes que tú."],
+  ["Metal does not hurt me. It serves me.", "O metal não me fere. Ele me serve.", "El metal no me hiere. Me sirve."],
+  ["You chose the wrong side of this war.", "Você escolheu o lado errado desta guerra.", "Elegiste el bando equivocado de esta guerra."],
 ]
 win = [
-  ["Charles would ask me to help you up. Charles is not here.", "Charles me pediria para ajudar você. Charles não está aqui.", "Charles me pediría que te ayudara. Charles no está aquí."],
-  ["Take a message to your leaders: we will not be counted again.", "Leve um recado aos seus líderes: não seremos contados de novo.", "Lleva un mensaje a tus líderes: no volverán a contarnos."],
+  ["Mercy is Charles's way, not mine.", "A piedade é o caminho de Charles, não o meu.", "La piedad es el camino de Charles, no el mío."],
+  ["The future belongs to the mutants.", "O futuro pertence aos mutantes.", "El futuro pertenece a los mutantes."],
 ]
 low = [
-  ["I was a boy behind a wire once. You are no wire.", "Já fui um menino atrás do arame. Você não chega a ser arame.", "Fui un niño tras una alambrada. Tú no llegas a alambrada."],
+  ["I survived worse than this as a child. Never again!", "Sobrevivi a coisa pior quando criança. Nunca mais!", "Sobreviví a cosas peores de niño. ¡Nunca más!"],
 ]

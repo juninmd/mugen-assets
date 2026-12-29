@@ -292,8 +292,8 @@ b = "Venom"
 kind = "enemy"
 a_opens = ["Two minds in there. Only one of them deserves the fire.", "Há duas mentes aí dentro. Só uma merece o fogo.", "Hay dos mentes ahí dentro. Solo una merece el fuego."]
 b_answers = ["Fire. We hate fire. Eddie, tell the skull we hate fire.", "Fogo. Odiamos fogo. Eddie, avise a caveira que odiamos fogo.", "Fuego. Odiamos el fuego. Eddie, dile a la calavera."]
-b_opens = ["No brain in that skull. We feel cheated.", "Não tem cérebro nessa caveira. Estamos nos sentindo enganados.", "No hay cerebro en esa calavera. Nos sentimos estafados."]
-a_answers = ["There is only smoke in here. Come and choke on it.", "Aqui dentro só tem fumaça. Venha se engasgar com ela.", "Aquí dentro solo hay humo. Ven a atragantarte."]
+b_opens = ["Your fire scares Eddie. It does not scare us.", "O seu fogo assusta o Eddie. Nós, não.", "Tu fuego asusta a Eddie. A nosotros, no."]
+a_answers = ["It will scare both of you.", "Pois ele vai assustar vocês dois.", "Pues los va a asustar a los dos."]
 
 [[bond]]
 a = "CaptainAmerica"

@@ -6,7 +6,7 @@ element = "light"
 emblem = "star"
 color = "#ff5ac8"
 accent = "#ffffff"
-line = ["See that life bar up there? I am going to lean on it.", "Está vendo a barra de vida ali em cima? Vou me apoiar nela.", "¿Ves esa barra de vida de arriba? Me voy a apoyar en ella."]
+line = ["I can see the player from here. Hi! Nice clothes!", "Dá para ver quem está jogando daqui. Oi! Bela roupa!", "Desde aquí veo a quien está jugando. ¡Hola! ¡Bonita ropa!"]
 move = { do = "rise", name = "Jump Button Abuse", pose = 1320, speed = 9 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "fire"
 emblem = "crescents"
 color = "#ff2a2a"
 accent = "#ffd23a"
-line = ["Cue the slow motion, the wind machine and an expensive song!", "Solta a câmera lenta, o ventilador e uma música bem cara!", "¡Pongan cámara lenta, ventilador y una canción carísima!"]
+line = ["Maximum effort! Turn up the music!", "Esforço máximo! Aumenta o som aí!", "¡Máximo esfuerzo! ¡Sube la música!"]
 move = { do = "rain", name = "Budget Explosion", pose = 3000, n = 9, element = "fire", color = "#ff9a3a" }
 
 [extra]
@@ -26,16 +26,16 @@ pose = 223
 
 [lines]
 intro = [
-  ["Finally, a loading screen that ends with me in it.", "Finalmente uma tela de carregamento que termina comigo.", "Por fin una pantalla de carga que termina conmigo."],
+  ["Finally, my turn to fight! Player, choose well!", "Até que enfim, minha vez de lutar! Jogador, capricha!", "¡Por fin me toca pelear! ¡Jugador, lúcete!"],
   ["I brought two swords, twelve guns and zero impulse control.", "Trouxe duas espadas, doze armas e zero autocontrole.", "Traje dos espadas, doce armas y cero autocontrol."],
 ]
 taunt = [
-  ["Is that your whole combo? I have seen better from a cat on a keyboard.", "Isso é um combo? Já vi gato no teclado fazer melhor.", "¿Eso es un combo? Vi a un gato en un teclado hacerlo mejor."],
-  ["Ow! Bad news: that arm grows back. Worse news: it grows back angry.", "Ai! Má notícia: esse braço cresce de novo. E cresce bravo.", "¡Ay! Mala noticia: ese brazo vuelve a crecer. Y crece enojado."],
+  ["Is that your combo? Press more buttons!", "Esse é o seu combo? Aperta mais botão!", "¿Ese es tu combo? ¡Aprieta más botones!"],
+  ["Hit me all you want! Everything grows back!", "Pode bater à vontade! Aqui tudo cresce de novo!", "¡Pega lo que quieras! ¡Aquí todo vuelve a crecer!"],
 ]
 win = [
-  ["Quick, take the screenshot while my good side still has skin!", "Tira o print logo, enquanto meu lado bonito ainda tem pele!", "¡Rápido, la captura, mientras mi lado bueno aún tiene piel!"],
-  ["You were great! I will put you in the outtakes.", "Você foi ótimo! Vou te pôr nos erros de gravação.", "¡Estuviste genial! Te pondré en las tomas falsas."],
+  ["I won! Quick, take the screenshot!", "Ganhei! Rápido, tira o print!", "¡Gané! ¡Rápido, haz la captura!"],
+  ["You were great! See you in the sequel!", "Você foi ótimo! Te vejo na continuação!", "¡Estuviste genial! ¡Nos vemos en la secuela!"],
 ]
 low = [
   ["My life bar is flashing red. It matches the suit!", "Minha barra de vida está piscando vermelho. Combina com o traje!", "Mi barra de vida parpadea en rojo. ¡Combina con el traje!"],

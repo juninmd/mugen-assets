@@ -6,7 +6,7 @@ element = "wind"
 emblem = "cyclone"
 color = "#8ad8ff"
 accent = "#ffffff"
-line = ["Up, cloud, up! And no sneezing this time!", "Sobe, nuvem, sobe! E nada de espirrar desta vez!", "¡Arriba, nube, arriba! ¡Y esta vez sin estornudar!"]
+line = ["Come, my cloud! Let's fly!", "Vem, minha nuvem! Vamos voar!", "¡Ven, mi nube! ¡A volar!"]
 move = { do = "rain", name = "Peach Shower", pose = 3200, color = "#ffa0a0" }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "fire"
 emblem = "ape"
 color = "#ff9a2a"
 accent = "#ffe08a"
-line = ["Okay, everybody step back! I get REALLY big now!", "Todo mundo para trás! Agora eu fico MUITO grande!", "¡Todos atrás! ¡Ahora me pongo MUY grande!"]
+line = ["Now I turn into a giant monkey!", "Agora eu viro um macaco gigante!", "¡Ahora me convierto en un mono gigante!"]
 move = { do = "nova", name = "Mountain Belly Flop", pose = 3100 }
 
 [extra]
@@ -25,17 +25,17 @@ pose = 1100
 
 [lines]
 intro = [
-  ["I packed a staff, a cloud and nine bananas. Eight now.", "Trouxe um bastão, uma nuvem e nove bananas. Oito, agora.", "Traje un bastón, una nube y nueve bananas. Ocho, ahora."],
-  ["Excuse me, do you know any medicine? No? Then we fight!", "Com licença, você entende de remédio? Não? Então é luta!", "Disculpa, ¿sabes de medicinas? ¿No? ¡Pues a pelear!"],
+  ["Hi! I'm SonSon! Let's fight!", "Oi! Eu sou a SonSon! Vamos lutar!", "¡Hola! ¡Soy SonSon! ¡A pelear!"],
+  ["My village needs medicine. I can't lose!", "Minha vila precisa de remédio. Não posso perder!", "Mi aldea necesita medicina. ¡No puedo perder!"],
 ]
 taunt = [
-  ["You're big, but my staff gets bigger if I ask nicely!", "Você é grande, mas meu bastão cresce se eu pedir com jeito!", "Eres grande, ¡pero mi bastón crece si se lo pido bonito!"],
-  ["That frown is going to stick! Grandpa warned me!", "Essa cara feia vai travar assim! O vovô me avisou!", "¡Se te va a quedar esa cara! ¡El abuelo me lo advirtió!"],
+  ["My staff can grow as much as I want!", "Meu bastão cresce o quanto eu quiser!", "¡Mi bastón crece todo lo que yo quiera!"],
+  ["Try to catch me! I'm very fast!", "Tenta me pegar! Eu sou muito rápida!", "¡Intenta atraparme! ¡Soy muy rápida!"],
 ]
 win = [
-  ["I won! Can I look in your bag for herbs now?", "Ganhei! Posso procurar ervas na sua mochila agora?", "¡Gané! ¿Puedo buscar hierbas en tu mochila ahora?"],
-  ["One step closer to home. Wait for me, everyone!", "Um passo mais perto de casa. Me esperem, pessoal!", "Un paso más cerca de casa. ¡Espérenme todos!"],
+  ["Yay! I won! Grandpa will be proud!", "Oba! Ganhei! O vovô vai ficar orgulhoso!", "¡Bien! ¡Gané! ¡El abuelo estará orgulloso!"],
+  ["One step closer to the cure for my village!", "Um passo mais perto da cura para a minha vila!", "¡Un paso más cerca de la cura para mi aldea!"],
 ]
 low = [
-  ["Ow, ow... no crying. The village is counting on me!", "Ai, ai... nada de chorar. A vila conta comigo!", "Ay, ay... nada de llorar. ¡La aldea cuenta conmigo!"],
+  ["It hurts, but I can't give up! My village needs me!", "Está doendo, mas não posso desistir! A vila precisa de mim!", "Duele, ¡pero no puedo rendirme! ¡La aldea me necesita!"],
 ]

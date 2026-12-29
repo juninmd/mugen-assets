@@ -110,10 +110,10 @@ a_answers = ["Tuition, kid! World-class teachers aren't free.", "Mensalidade, ga
 a = "Jiraiya"
 b = "Pain"
 kind = "mentor"
-a_opens = ["Nagato, is that you in there? You used to cry over fish.", "Nagato, é você aí dentro? Você chorava por causa de peixe.", "Nagato, ¿eres tú ahí dentro? Antes llorabas por un pez."]
-b_answers = ["The boy you fed is dead, sensei. I am what the rain left.", "O menino que o senhor alimentou morreu. Sobrou a chuva.", "El niño que usted alimentó murió, sensei. Quedó la lluvia."]
+a_opens = ["Nagato, is it you in there? I taught you to seek peace.", "Nagato, é você aí dentro? Eu ensinei você a buscar a paz.", "Nagato, ¿eres tú? Yo te enseñé a buscar la paz."]
+b_answers = ["You taught me well, sensei. This is my way to peace.", "O senhor ensinou bem, sensei. Este é o meu caminho para a paz.", "Me enseñó bien, sensei. Este es mi camino hacia la paz."]
 b_opens = ["You taught us to survive, sensei, and then you walked away.", "O senhor nos ensinou a sobreviver, sensei, e foi embora.", "Nos enseñó a sobrevivir, sensei, y después se marchó."]
-a_answers = ["I did. I have regretted that road at every inn since.", "Fui. E me arrependi dessa estrada em cada pousada.", "Así fue. Y en cada posada he lamentado ese camino."]
+a_answers = ["I left too early. That is my greatest regret.", "Fui embora cedo demais. É o meu maior arrependimento.", "Me fui demasiado pronto. Es mi mayor arrepentimiento."]
 
 [[bond]]
 a = "Minato"
@@ -236,7 +236,7 @@ a_answers = ["Too late, I marked the counter at breakfast. Yours is the miso.", 
 a = "Tsunade"
 b = "IncredibleHulk"
 kind = "rival"
-a_opens = ["Big, green and angry. I have a slug who gives better hugs.", "Grande, verde e bravo. Minha lesma abraça melhor.", "Grande, verde y enojado. Mi babosa abraza mejor."]
-b_answers = ["Hulk not want hug! ...How big is slug?", "Hulk não quer abraço! ...Lesma é grande quanto?", "¡Hulk no quiere abrazo! ...¿Cómo de grande es babosa?"]
+a_opens = ["You look strong. Let's see who hits harder!", "Você parece forte. Vamos ver quem bate mais forte!", "Pareces fuerte. ¡Veamos quién pega más fuerte!"]
+b_answers = ["Hulk hits harder! Hulk always hits harder!", "Hulk bate mais forte! Hulk sempre bate mais forte!", "¡Hulk pega más fuerte! ¡Hulk siempre pega más fuerte!"]
 b_opens = ["Tiny lady make big hole. Hulk make BIGGER hole!", "Moça pequena faz buraco grande. Hulk faz buraco MAIOR!", "Mujer pequeña hace agujero grande. ¡Hulk hace uno MÁS GRANDE!"]
 a_answers = ["Tiny? Loser pays for the arena. I never pay, big guy.", "Pequena? Quem perder paga a arena. E eu nunca pago, grandão.", "¿Pequeña? Quien pierda paga la arena. Y yo nunca pago, grandote."]

@@ -103,7 +103,7 @@ element = "fire"
 emblem = "ape"
 color = "#ff4a3a"
 accent = "#ffd24a"
-line = ["You asked for the beast. Mind the tail.", "Você pediu a fera. Cuidado com o rabo.", "Pediste a la bestia. Cuidado con la cola."]
+line = ["The beast's strength with the mind of a prince!", "A força da fera com a mente de um príncipe!", "¡La fuerza de la bestia con la mente de un príncipe!"]
 move = { do = "rush", name = "Feral Staircase", pose = [10210, 10230, 10430], speed = 6 }
 
 [[forms]]
@@ -113,14 +113,14 @@ element = "dark"
 emblem = "eclipse"
 color = "#8a5cff"
 accent = "#ff3a5a"
-line = ["The sun can wait outside.", "O sol que espere lá fora.", "Que el sol espere afuera."]
+line = ["I went beyond every limit of the Saiyans!", "Superei todos os limites dos Saiyajins!", "¡Superé todos los límites de los Saiyajin!"]
 move = { do = "nova", name = "Night Without a Moon", pose = 15500, size = 84, element = "dark", color = "#8a5cff" }
 
 [lines]
-intro = [["Stand straight. I dislike hitting people who slouch.", "Fique reto. Não gosto de bater em gente torta.", "Ponte derecho. No me gusta pegarle a gente encorvada."], ["One minute. I have training after this.", "Um minuto. Tenho treino depois disto.", "Un minuto. Tengo entrenamiento después."]]
-taunt = [["Was that the attack, or the warm-up for it?", "Isso foi o ataque ou o aquecimento?", "¿Eso fue el ataque o el calentamiento?"], ["I have had sparring dummies with better footwork.", "Já treinei com bonecos que pisavam melhor.", "He entrenado con muñecos que pisaban mejor."]]
-win = [["Write the result down. Use large letters.", "Anote o resultado. Com letras grandes.", "Anota el resultado. Con letras grandes."], ["Adequate. That is the nicest word I own.", "Adequado. É a palavra mais gentil que tenho.", "Aceptable. Es la palabra más amable que tengo."]]
-low = [["Good. Now it is worth my full attention.", "Ótimo. Agora vale a minha atenção inteira.", "Bien. Ahora merece toda mi atención."]]
+intro = [["I am the Prince of Saiyans! Show me respect!", "Eu sou o Príncipe dos Saiyajins! Tenha respeito!", "¡Soy el Príncipe de los Saiyajin! ¡Ten respeto!"], ["I will finish this fast. I still have to surpass Kakarot.", "Vou acabar logo com isto. Ainda preciso superar o Kakaroto.", "Acabaré rápido. Aún debo superar a Kakaroto."]]
+taunt = [["Attack me with everything! I want to laugh!", "Me ataque com tudo! Eu quero rir!", "¡Atácame con todo! ¡Quiero reírme!"], ["You dare raise your hand against a prince?", "Você ousa levantar a mão contra um príncipe?", "¿Te atreves a levantar la mano contra un príncipe?"]]
+win = [["Never challenge the pride of a Saiyan again!", "Nunca mais desafie o orgulho de um Saiyajin!", "¡No vuelvas a desafiar el orgullo de un Saiyajin!"], ["Hmph! It wasn't even good training.", "Hunf! Não serviu nem de treino.", "¡Hum! No sirvió ni de entrenamiento."]]
+low = [["My pride will not let me lose to you!", "Meu orgulho não me deixa perder para você!", "¡Mi orgullo no me permite perder contra ti!"]]
 
 [[moves]]
 do = "rush"

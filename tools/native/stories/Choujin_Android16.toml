@@ -6,7 +6,7 @@ element = "earth"
 emblem = "reactor"
 color = "#6ad04a"
 accent = "#ff5a3a"
-line = ["Safety lock off. Little ones, please fly away for a while.", "Trava desligada. Pequeninos, voem para longe um pouquinho.", "Seguro desactivado. Pequeños, vuelen lejos un ratito."]
+line = ["Releasing the limiter. Please, stay away from here.", "Liberando o limitador. Por favor, afastem-se daqui.", "Liberando el limitador. Por favor, aléjense de aquí."]
 move = { do = "rise", name = "Startled Flock", pose = 700, speed = 9, element = "wind" }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "fire"
 emblem = "reactor"
 color = "#ff5a3a"
 accent = "#ffe08a"
-line = ["I was built for one war. I choose what I fight it for.", "Fui feito para uma guerra. Eu escolho pelo que lutar nela.", "Me hicieron para una guerra. Yo elijo por qué pelearla."]
+line = ["Hell's Flash at full power. Forgive me.", "Clarão Infernal em potência máxima. Me perdoe.", "Destello Infernal a máxima potencia. Perdóname."]
 move = { do = "nova", name = "Heart Without a Bomb", pose = 3200, element = "light", color = "#ffe08a" }
 
 [extra]
@@ -25,7 +25,7 @@ stance = 0
 pose = 700
 
 [lines]
-intro = [["There is a nest behind you. Let us fight over here.", "Tem um ninho atrás de você. Vamos lutar mais para cá.", "Hay un nido detrás de ti. Peleemos más hacia acá."], ["My mission was deleted. This one is my own.", "Minha missão foi apagada. Esta aqui é só minha.", "Mi misión fue borrada. Esta es mía."]]
-taunt = [["Your heartbeat is fast. You could simply sit down.", "Seu coração está acelerado. Você podia só se sentar.", "Tu corazón va muy rápido. Podrías simplemente sentarte."], ["I calculated 40 ways to win. 39 would break the trees.", "Calculei 40 jeitos de vencer. 39 quebrariam as árvores.", "Calculé 40 formas de ganar. 39 romperían los árboles."]]
-win = [["You will wake in two hours. I left you in the shade.", "Você acorda em duas horas. Deixei você na sombra.", "Despertarás en dos horas. Te dejé a la sombra."], ["Listen. A thrush came back to the branch.", "Escute. Um sabiá voltou para o galho.", "Escucha. Un zorzal volvió a la rama."]]
-low = [["Damage is acceptable. The meadow is still intact.", "O dano é aceitável. O campo ainda está inteiro.", "El daño es aceptable. El prado sigue intacto."]]
+intro = [["I do not wish to fight here. We could scare the birds.", "Não quero lutar aqui. Podemos assustar os pássaros.", "No quiero pelear aquí. Podríamos asustar a los pájaros."], ["I was built for one mission. Today I choose my own.", "Fui feito para uma missão. Hoje eu escolho a minha.", "Fui creado para una misión. Hoy elijo la mía."]]
+taunt = [["Your heart is beating fast. You can still stop.", "Seu coração está acelerado. Você ainda pode parar.", "Tu corazón está acelerado. Aún puedes detenerte."], ["I do not hate you. But I will not step back.", "Eu não odeio você. Mas não vou recuar.", "No te odio. Pero no voy a retroceder."]]
+win = [["The fight is over. Rest in the shade of the trees.", "A luta acabou. Descanse na sombra das árvores.", "La pelea terminó. Descansa a la sombra de los árboles."], ["Listen. The birds are singing again.", "Escute. Os pássaros voltaram a cantar.", "Escucha. Los pájaros vuelven a cantar."]]
+low = [["Heavy damage. I must still protect this place.", "Danos graves. Ainda preciso proteger este lugar.", "Daños graves. Aún debo proteger este lugar."]]

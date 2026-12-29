@@ -3,7 +3,7 @@ motive = ["The gods asked him to stall the rift for ten minutes while the young 
 forms = []
 
 [lines]
-intro = [["Quick, before the hair gets caught in something!", "Rápido, antes que o cabelo enrosque em alguma coisa!", "¡Rápido, antes de que el pelo se enganche en algo!"], ["This burns a day of life per minute. Let's not chat.", "Isto queima um dia de vida por minuto. Nada de papo.", "Esto quema un día de vida por minuto. Nada de charla."]]
-taunt = [["I lost my eyebrows for this. Show some respect!", "Perdi as sobrancelhas por isto. Mais respeito!", "Perdí las cejas por esto. ¡Un poco de respeto!"], ["You feel that shaking? It's not the ground, it's you.", "Sentiu o tremor? Não é o chão, é você.", "¿Sientes el temblor? No es el suelo, eres tú."]]
-win = [["Phew! Now I need a nap and nine bowls of ramen.", "Ufa! Agora preciso de um cochilo e nove tigelas de lámen.", "¡Uf! Ahora necesito una siesta y nueve tazones de ramen."], ["You lasted longer than the form did. Impressive!", "Você durou mais do que a forma. Impressionante!", "Duraste más que la transformación. ¡Impresionante!"]]
-low = [["The aura's flickering... Come on, one minute more!", "A aura está falhando... Vamos, só mais um minuto!", "El aura parpadea... ¡Vamos, un minuto más!"]]
+intro = [["And this... is to go even further beyond!", "E isto... é para ir ainda mais além!", "¡Y esto... es para ir aún más allá!"], ["This form uses too much energy. Let's finish this quickly!", "Esta forma gasta muita energia. Vamos terminar logo!", "Esta forma gasta mucha energía. ¡Terminemos rápido!"]]
+taunt = [["You had never seen a Super Saiyan 3, right?", "Você nunca tinha visto um Super Saiyajin 3, né?", "Nunca habías visto a un Super Saiyajin 3, ¿verdad?"], ["The whole planet shakes with this power!", "O planeta inteiro treme com este poder!", "¡Todo el planeta tiembla con este poder!"]]
+win = [["Phew! That took a lot of energy. I need to eat!", "Ufa! Isso gastou muita energia. Preciso comer!", "¡Uf! Eso gastó mucha energía. ¡Necesito comer!"], ["You made me use Super Saiyan 3. That's impressive!", "Você me fez usar o Super Saiyajin 3. Impressionante!", "Me hiciste usar el Super Saiyajin 3. ¡Impresionante!"]]
+low = [["I'm running out of energy... One last effort!", "Minha energia está acabando... Um último esforço!", "Se me acaba la energía... ¡Un último esfuerzo!"]]

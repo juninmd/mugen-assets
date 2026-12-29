@@ -3,7 +3,7 @@ motive = ["Someone told him the strongest of every universe would be in one plac
 forms = []
 
 [lines]
-intro = [["Did you eat already? You can't fight well on empty!", "Já comeu? Não dá para lutar bem de barriga vazia!", "¿Ya comiste? ¡No se pelea bien con la barriga vacía!"], ["Whoa, your ki tickles! Let me see it up close!", "Uau, seu ki faz cócegas! Deixa eu ver de perto!", "¡Vaya, tu ki da cosquillas! ¡Déjame verlo de cerca!"]]
-taunt = [["That one was neat! Do it again, I almost got it!", "Esse foi demais! Faz de novo, eu quase peguei o jeito!", "¡Ese estuvo genial! ¡Hazlo otra vez, casi lo entiendo!"], ["You're holding back. Is your shirt weighted too?", "Você está se segurando. Sua roupa também tem peso?", "Te estás conteniendo. ¿Tu ropa también lleva pesas?"]]
-win = [["You were great! Wanna meet here next year?", "Você foi incrível! Vamos marcar aqui no ano que vem?", "¡Estuviste genial! ¿Nos vemos aquí el año que viene?"], ["Oh no, I forgot Chi-Chi asked me to buy tofu!", "Xi, esqueci que a Chi-Chi pediu para comprar tofu!", "¡Ay, olvidé que Milk me pidió comprar tofu!"]]
-low = [["Ow, ow... My heart's racing! This is the best part!", "Ai, ai... Meu coração disparou! Esta é a melhor parte!", "Ay, ay... ¡Se me acelera el corazón! ¡Es la mejor parte!"]]
+intro = [["Hi, I'm Goku! Let's have a great fight!", "Oi, eu sou o Goku! Vamos fazer uma ótima luta!", "¡Hola, soy Goku! ¡Hagamos una gran pelea!"], ["Wow, you look strong! I'm getting excited!", "Uau, você parece forte! Estou ficando animado!", "¡Vaya, pareces fuerte! ¡Me estoy emocionando!"]]
+taunt = [["Come on, show me all your power!", "Vamos, me mostra todo o seu poder!", "¡Vamos, muéstrame todo tu poder!"], ["You're holding back. Fight me for real!", "Você está se segurando. Luta para valer!", "Te estás conteniendo. ¡Pelea en serio!"]]
+win = [["You were great! Let's fight again someday!", "Você foi incrível! Vamos lutar de novo um dia!", "¡Estuviste increíble! ¡Peleemos otra vez algún día!"], ["That was fun! Now I'm really hungry!", "Foi divertido! Agora fiquei com muita fome!", "¡Fue divertido! ¡Ahora tengo mucha hambre!"]]
+low = [["You're really strong! But I'm not done yet!", "Você é muito forte! Mas eu ainda não acabei!", "¡Eres muy fuerte! ¡Pero aún no he terminado!"]]

@@ -6,7 +6,7 @@ element = "earth"
 emblem = "wolf"
 color = "#8ab04a"
 accent = "#e0c890"
-line = ["On the island I had one arrow and no menu. Watch this.", "Na ilha eu tinha uma flecha e nenhum cardápio. Olha só.", "En la isla tenía una flecha y ningún menú. Mira esto."]
+line = ["I survived that island. I will survive you too.", "Sobrevivi àquela ilha. Vou sobreviver a você também.", "Sobreviví a aquella isla. También sobreviviré a ti."]
 move = { do = "blink", name = "Zipline Arrow", pose = 1000, to = "behind" }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "fire"
 emblem = "crescents"
 color = "#4ae05a"
 accent = "#ffd23a"
-line = ["Trick arrows are over. This one is just honest.", "Acabaram as flechas de truque. Esta aqui é só sincera.", "Se acabaron las flechas con truco. Esta es solo sincera."]
+line = ["No more tricks. Now I shoot to win.", "Chega de truques. Agora eu atiro para vencer.", "Se acabaron los trucos. Ahora disparo para ganar."]
 move = { do = "nova", name = "Canary Cry Arrow", pose = 3000, element = "wind", color = "#ffe88a" }
 
 [extra]
@@ -26,15 +26,15 @@ pose = 1000
 
 [lines]
 intro = [
-  ["I skipped a charity gala for this. Best decision of the week.", "Faltei a um baile beneficente por isto. Melhor decisão da semana.", "Falté a una gala benéfica por esto. La mejor decisión de la semana."],
-  ["The beard is non-negotiable. Everything else, we can discuss.", "A barba é inegociável. O resto a gente conversa.", "La barba no se negocia. Lo demás lo hablamos."],
+  ["I protect Star City. You picked the wrong place.", "Eu protejo Star City. Você escolheu o lugar errado.", "Protejo Star City. Elegiste el lugar equivocado."],
+  ["My arrows never miss. Do you want to test that?", "Minhas flechas nunca erram. Quer fazer o teste?", "Mis flechas nunca fallan. ¿Quieres comprobarlo?"],
 ]
 taunt = [
-  ["You move like a man who never missed rent.", "Você se move como quem nunca atrasou o aluguel.", "Te mueves como quien nunca se atrasó con el alquiler."],
-  ["I made chili hotter than you. People finished it.", "Já fiz chili mais ardido que você. E rasparam a panela.", "He hecho un chili más picante que tú. Y rebañaron la olla."],
+  ["You're an easy target. Move a little!", "Você é um alvo fácil. Se mexe um pouco!", "Eres un blanco fácil. ¡Muévete un poco!"],
+  ["I have an arrow for every kind of problem.", "Tenho uma flecha para cada tipo de problema.", "Tengo una flecha para cada tipo de problema."],
 ]
 win = [
-  ["I'll send you the bill for the arrows. Kidding. Keep them.", "Mando a conta das flechas. Brincadeira. Pode ficar com elas.", "Te mando la cuenta de las flechas. Es broma. Quédatelas."],
-  ["Lost a fortune, kept my aim. I got the better deal.", "Perdi a fortuna, fiquei com a pontaria. Saí no lucro.", "Perdí la fortuna, conservé la puntería. Salí ganando."],
+  ["Right on target. As always.", "Bem no alvo. Como sempre.", "Justo en el blanco. Como siempre."],
+  ["Another night of work done for Star City.", "Mais uma noite de trabalho cumprido em Star City.", "Otra noche de trabajo cumplida en Star City."],
 ]
-low = [["Three arrows left. I've thrown parties with worse odds.", "Sobraram três flechas. Já dei festa com chance pior.", "Me quedan tres flechas. He dado fiestas con peores probabilidades."]]
+low = [["I still have arrows, and I still have aim!", "Ainda tenho flechas, e ainda tenho pontaria!", "¡Aún tengo flechas, y aún tengo puntería!"]]

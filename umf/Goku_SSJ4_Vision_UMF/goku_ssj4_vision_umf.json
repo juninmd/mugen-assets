@@ -58,7 +58,7 @@
   "form": "Lua Dourada",
   "format": "umf/2",
   "id": "goku_ssj4_vision_umf",
-  "intro": "Keep your eyes on me. Well, on the last one of me.",
+  "intro": "I hope you're fast, because I won't slow down!",
   "moves": [
     {
       "anim": "2050",
@@ -28900,62 +28900,62 @@
   },
   "rivals": {
     "goku_base_umf": {
-      "intro": "Look at you, no gold, no fur. You'll love what's next.",
+      "intro": "Hey, that's me before all the transformations!",
       "kind": "mentor",
-      "taunt": "Sure. Step one: be hungry in five places at once.",
+      "taunt": "Sure! The first lesson starts now!",
       "translations": {
         "es": {
-          "intro": "Mírate, sin dorado y sin pelo. Te va a encantar lo que viene.",
-          "taunt": "Claro. Paso uno: ten hambre en cinco sitios a la vez."
+          "intro": "¡Oye, ese soy yo antes de todas las transformaciones!",
+          "taunt": "¡Claro! ¡La primera lección empieza ahora!"
         },
         "pt": {
-          "intro": "Olha só, sem dourado e sem pelo. Você vai adorar o resto.",
-          "taunt": "Claro. Passo um: sinta fome em cinco lugares ao mesmo tempo."
+          "intro": "Ei, esse sou eu antes de todas as transformações!",
+          "taunt": "Claro! A primeira aula começa agora!"
         }
       }
     },
     "goku_ssj4_umf": {
-      "intro": "You put your ape to sleep. Mine says that's rude.",
+      "intro": "Let's see which Goku is the fastest!",
       "kind": "rival",
-      "taunt": "Me. I'm eating for two, and one is a giant ape.",
+      "taunt": "I'm you, from another timeline. Try to keep up!",
       "translations": {
         "es": {
-          "intro": "Tú dormiste a tu simio. El mío dice que es de mala educación.",
-          "taunt": "Yo. Como por dos, y uno es un simio gigante."
+          "intro": "¡Veamos qué Goku es el más rápido!",
+          "taunt": "Soy tú, de otra línea temporal. ¡Intenta seguirme!"
         },
         "pt": {
-          "intro": "Você botou o seu macaco para dormir. O meu achou feio.",
-          "taunt": "Eu. Como por dois, e um deles é um macaco gigante."
+          "intro": "Vamos ver qual Goku é o mais rápido!",
+          "taunt": "Eu sou você, de outra linha do tempo. Tenta me acompanhar!"
         }
       }
     },
     "krilin_umf": {
-      "intro": "Krillin! Which one of me did you see first?",
+      "intro": "Krillin! Want to train a little?",
       "kind": "friend",
-      "taunt": "You did it first. I just never stopped doing it.",
+      "taunt": "Feel my ki! Just like Master Roshi taught us!",
       "translations": {
         "es": {
-          "intro": "¡Krilin! ¿Cuál de mí viste primero?",
-          "taunt": "Tú lo hiciste primero. Yo solo no paré nunca."
+          "intro": "¡Krilin! ¿Quieres entrenar un poco?",
+          "taunt": "¡Siente mi ki! ¡Como nos enseñó el Maestro Roshi!"
         },
         "pt": {
-          "intro": "Kuririn! Qual de mim você viu primeiro?",
-          "taunt": "Você fez primeiro. Eu só nunca mais parei de fazer."
+          "intro": "Kuririn! Quer treinar um pouco?",
+          "taunt": "Sinta o meu ki! Como o Mestre Kame nos ensinou!"
         }
       }
     },
     "piccolo_umf": {
-      "intro": "You blew up a moon once. My other half remembers.",
+      "intro": "Piccolo! Help me test this speed!",
       "kind": "teammate",
-      "taunt": "Does yours also argue about dinner?",
+      "taunt": "Come and find out, Piccolo!",
       "translations": {
         "es": {
-          "intro": "Una vez volaste una luna. Mi otra mitad se acuerda.",
-          "taunt": "¿El tuyo también discute por la cena?"
+          "intro": "¡Piccolo! ¡Ayúdame a probar esta velocidad!",
+          "taunt": "¡Ven a averiguarlo, Piccolo!"
         },
         "pt": {
-          "intro": "Você já explodiu uma lua. A minha outra metade lembra.",
-          "taunt": "O seu também briga por causa do jantar?"
+          "intro": "Piccolo! Me ajuda a testar esta velocidade!",
+          "taunt": "Vem descobrir, Piccolo!"
         }
       }
     }
@@ -29141,62 +29141,62 @@
   "speech": {
     "intro": [
       {
-        "en": "Keep your eyes on me. Well, on the last one of me.",
-        "es": "No me pierdas de vista. Bueno, al último de mí.",
-        "pt": "Fique de olho em mim. Quer dizer, no último de mim."
+        "en": "I hope you're fast, because I won't slow down!",
+        "es": "Espero que seas veloz, ¡porque no voy a bajar el ritmo!",
+        "pt": "Espero que você seja veloz, porque eu não vou diminuir o ritmo!"
       },
       {
-        "en": "We both want to fight you. We drew straws, I won.",
-        "es": "Los dos queremos pelear contigo. Lo echamos a suertes, gané.",
-        "pt": "Nós dois queremos lutar com você. Tiramos na sorte, deu eu."
+        "en": "This is the power of Super Saiyan 4! Here I go!",
+        "es": "¡Este es el poder del Super Saiyajin 4! ¡Allá voy!",
+        "pt": "Este é o poder do Super Saiyajin 4! Lá vou eu!"
       }
     ],
     "lowLife": [
       {
-        "en": "Easy, big guy. We don't break the moon over this.",
-        "es": "Calma, grandote. No vamos a romper la luna por esto.",
-        "pt": "Calma, grandão. Não vamos quebrar a lua por causa disso."
+        "en": "You're really strong! Now I'll use everything I have!",
+        "es": "¡Eres muy fuerte! ¡Ahora usaré todo lo que tengo!",
+        "pt": "Você é muito forte! Agora vou usar tudo o que tenho!"
       }
     ],
     "taunt": [
       {
-        "en": "Nice hit. That one of me left a second ago.",
-        "es": "Buen golpe. Ese de mí se fue hace un segundo.",
-        "pt": "Belo golpe. Esse de mim já foi embora faz um segundo."
+        "en": "You're only hitting my afterimage!",
+        "es": "¡Solo estás golpeando mi imagen residual!",
+        "pt": "Você só está acertando a minha imagem residual!"
       },
       {
-        "en": "The ape says you look tasty. I told him you're a guest.",
-        "es": "El simio dice que te ves rico. Le dije que eres invitado.",
-        "pt": "O macaco diz que você parece gostoso. Falei que é visita."
+        "en": "Come on, attack! I know you can do better!",
+        "es": "¡Vamos, ataca! ¡Sé que puedes hacerlo mejor!",
+        "pt": "Vamos, ataque! Eu sei que você consegue mais!"
       }
     ],
     "transform": [
       {
-        "en": "The big guy wants a turn. Mind the furniture.",
-        "es": "El grandote quiere su turno. Cuidado con los muebles.",
-        "pt": "O grandão quer a vez dele. Cuidado com os móveis."
+        "en": "The strength of the Golden Ape is mine!",
+        "es": "¡La fuerza del simio dorado es mía!",
+        "pt": "A força do macaco dourado é minha!"
       },
       {
-        "en": "Count how many of me you see. Now guess again.",
-        "es": "Cuenta cuántos de mí ves. Ahora adivina otra vez.",
-        "pt": "Conte quantos de mim você vê. Agora chute de novo."
+        "en": "Now not even your eyes can follow me!",
+        "es": "¡Ahora ni tus ojos pueden seguirme!",
+        "pt": "Agora nem os seus olhos conseguem me acompanhar!"
       },
       {
-        "en": "Moonlight turned silver. Now every one of me hits for real.",
-        "es": "La luz de la luna se volvió plata. Ahora cada uno de mí golpea de verdad.",
-        "pt": "A luz da lua virou prata. Agora cada um de mim bate de verdade."
+        "en": "This is Super Saiyan 5! My strongest form!",
+        "es": "¡Este es el Super Saiyajin 5! ¡Mi forma más fuerte!",
+        "pt": "Este é o Super Saiyajin 5! A minha forma mais forte!"
       }
     ],
     "win": [
       {
-        "en": "Don't chase the light. Wait where it's going to stop.",
-        "es": "No persigas la luz. Espera donde se va a detener.",
-        "pt": "Não corra atrás da luz. Espere onde ela vai parar."
+        "en": "You need to be faster than that to catch me!",
+        "es": "¡Necesitas más velocidad para atraparme!",
+        "pt": "Você precisa de mais velocidade para me pegar!"
       },
       {
-        "en": "Two minds, one stomach. Guess who's paying for lunch.",
-        "es": "Dos cabezas, un estómago. Adivina quién paga el almuerzo.",
-        "pt": "Duas cabeças, um estômago. Adivinha quem paga o almoço."
+        "en": "Great fight! Let's do it again someday!",
+        "es": "¡Gran pelea! ¡Repitámosla algún día!",
+        "pt": "Que luta boa! Vamos repetir um dia desses!"
       }
     ]
   },
@@ -29228,6 +29228,6 @@
       15.0
     ]
   },
-  "taunt": "Nice hit. That one of me left a second ago.",
-  "winQuote": "Don't chase the light. Wait where it's going to stop."
+  "taunt": "You're only hitting my afterimage!",
+  "winQuote": "You need to be faster than that to catch me!"
 }

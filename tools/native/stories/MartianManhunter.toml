@@ -10,7 +10,7 @@ element = "wind"
 emblem = "moon"
 color = "#8affe0"
 accent = "#4aff8a"
-line = ["You are punching where I used to be solid.", "Você está socando onde eu costumava ser sólido.", "Golpeas donde yo solía ser sólido."]
+line = ["My body can pass through anything.", "Meu corpo atravessa qualquer coisa.", "Mi cuerpo atraviesa cualquier cosa."]
 move = { do = "rise", name = "Up Through the Floor", pose = 210, speed = 9 }
 
 [[forms]]
@@ -19,7 +19,7 @@ element = "light"
 emblem = "dragon"
 color = "#3aff6a"
 accent = "#ff3a2a"
-line = ["This face was a courtesy. Here is mine.", "Aquele rosto era uma gentileza. Este é o meu.", "Aquel rostro era una cortesía. Este es el mío."]
+line = ["This is my true Martian form.", "Esta é a minha verdadeira forma marciana.", "Esta es mi verdadera forma marciana."]
 move = { do = "beam", name = "Gaze of the Red Desert", pose = 3100, color = "#ff4a3a", element = "fire", seen = true }
 
 [extra]
@@ -29,15 +29,15 @@ pose = 3300
 
 [lines]
 intro = [
-  ["Good evening. No, you did not leave the stove on.", "Boa noite. Não, você não deixou o fogão ligado.", "Buenas noches. No, no dejaste la estufa encendida."],
-  ["I have worn a thousand faces. Tonight, only this one.", "Já usei mil rostos. Hoje, só este.", "He usado mil rostros. Esta noche, solo este."],
+  ["I am J'onn J'onzz, the last son of Mars.", "Eu sou J'onn J'onzz, o último filho de Marte.", "Soy J'onn J'onzz, el último hijo de Marte."],
+  ["I can read your mind. You do not want this fight.", "Posso ler a sua mente. Você não quer esta luta.", "Puedo leer tu mente. No quieres esta pelea."],
 ]
 taunt = [
-  ["Left hook, then the knee. You think it in capitals.", "Gancho de esquerda, depois joelho. Você pensa gritando.", "Gancho de izquierda y rodilla. Lo piensas a gritos."],
-  ["Detective John Jones would call that a confession.", "O detetive John Jones chamaria isso de confissão.", "El detective John Jones llamaría a eso una confesión."],
+  ["I know your next move before you make it.", "Sei o seu próximo golpe antes de você.", "Sé tu próximo golpe antes que tú."],
+  ["Your thoughts show me your fear.", "Seus pensamentos me mostram o seu medo.", "Tus pensamientos me muestran tu miedo."],
 ]
 win = [
-  ["You are not alone in there. Few people know that.", "Você não está sozinho aí dentro. Pouca gente sabe disso.", "Tienes compañía ahí dentro. Pocos lo saben."],
-  ["The case is closed. Would you like a cookie?", "Caso encerrado. Aceita um biscoito?", "Caso cerrado. ¿Quieres una galleta?"],
+  ["It is over. I wish you peace.", "Acabou. Eu lhe desejo paz.", "Se acabó. Te deseo paz."],
+  ["I lost my world. I will protect this one.", "Perdi o meu mundo. Este eu vou proteger.", "Perdí mi mundo. Este lo protegeré."],
 ]
-low = [["No fire. Please. Anything but fire.", "Fogo não. Por favor. Tudo menos fogo.", "Fuego no. Por favor. Todo menos fuego."]]
+low = [["I will not lose another world!", "Não vou perder outro mundo!", "¡No voy a perder otro mundo!"]]

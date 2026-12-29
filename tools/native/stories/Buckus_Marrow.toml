@@ -6,7 +6,7 @@ element = "earth"
 emblem = "thousand_blades"
 color = "#f0e0c0"
 accent = "#c8a878"
-line = ["It hurts every time it grows. So does everything worth having.", "Dói toda vez que cresce. Tudo que vale a pena também dói.", "Duele cada vez que crece. Como todo lo que vale la pena."]
+line = ["It hurts every time they grow. I got used to it.", "Dói toda vez que eles crescem. Eu me acostumei.", "Duele cada vez que crecen. Me acostumbré."]
 move = { do = "counter", name = "Ossified Hide", stance = 0, pose = 240 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "earth"
 emblem = "oni"
 color = "#ff6ab0"
 accent = "#f0e0c0"
-line = ["This one is for every name they never bothered to write down.", "Esta é por cada nome que ninguém se deu ao trabalho de anotar.", "Esta va por cada nombre que nadie se molestó en anotar."]
+line = ["This is for every Morlock you people forgot!", "Isto é por cada Morlock que vocês esqueceram!", "¡Esto es por cada Morlock que ustedes olvidaron!"]
 move = { do = "nova", name = "Skeleton Bloom", pose = 3002, size = 62, color = "#f0e0c0" }
 
 [extra]
@@ -26,17 +26,17 @@ speed = 9
 
 [lines]
 intro = [
-  ["Stop staring at the spikes and start worrying about them.", "Pare de encarar os espinhos e comece a se preocupar com eles.", "Deja de mirar las púas y empieza a preocuparte por ellas."],
-  ["Too much light up here. Let me fix that for you.", "Tem luz demais aqui em cima. Deixa que eu apago a sua.", "Hay demasiada luz aquí arriba. Deja que te apague la tuya."],
+  ["These bones are my weapons. Come and see how sharp they are.", "Estes ossos são as minhas armas. Venha ver como cortam.", "Estos huesos son mis armas. Ven a ver cómo cortan."],
+  ["I came up from the tunnels. Nothing up here scares me.", "Eu vim dos túneis. Nada aqui em cima me assusta.", "Vengo de los túneles. Nada aquí arriba me asusta."],
 ]
 taunt = [
-  ["Break one of my bones. I have been looking for a new knife.", "Quebre um osso meu. Eu estava mesmo precisando de uma faca.", "Rómpeme un hueso. Me hacía falta un cuchillo nuevo."],
-  ["You smell like soap and easy mornings.", "Você cheira a sabonete e a vida fácil.", "Hueles a jabón y a vida fácil."],
+  ["Break one of my bones. Another one grows, and sharper.", "Quebre um osso meu. Nasce outro, e mais afiado.", "Rómpeme un hueso. Crece otro, y más afilado."],
+  ["Your life was easy. Mine taught me how to fight.", "Sua vida foi fácil. A minha me ensinou a lutar.", "Tu vida fue fácil. La mía me enseñó a pelear."],
 ]
 win = [
-  ["Clean shoes, dirty face. Now you look like one of us.", "Sapato limpo, cara suja. Agora você parece um de nós.", "Zapatos limpios, cara sucia. Ahora pareces de los nuestros."],
-  ["I left a rib in the floor. Keep it as a souvenir.", "Deixei uma costela no chão. Fica de lembrança.", "Dejé una costilla en el suelo. Quédatela de recuerdo."],
+  ["Never underestimate a Morlock.", "Nunca subestime uma Morlock.", "Nunca subestimes a una Morlock."],
+  ["In the tunnels, this was just another day.", "Nos túneis, isto era só mais um dia.", "En los túneles, esto era un día cualquiera."],
 ]
 low = [
-  ["I grew up starving in the dark. This is nothing.", "Cresci passando fome no escuro. Isto não é nada.", "Crecí con hambre y a oscuras. Esto no es nada."],
+  ["I grew up fighting to stay alive. I won't stop now.", "Cresci lutando para viver. Não vou parar agora.", "Crecí luchando por vivir. No voy a parar ahora."],
 ]

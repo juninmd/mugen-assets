@@ -128,10 +128,10 @@ a_answers = ["It is not warning you. It is greeting its master.", "Ela não avis
 a = "Batman_Rebirth"
 b = "Darkseid"
 kind = "enemy"
-a_opens = ["I broke my one rule for you once. I kept the notes.", "Já quebrei minha única regra por você. Guardei as anotações.", "Ya rompí mi única regla por ti. Guardé las notas."]
-b_answers = ["One man, one bullet. I remember being almost entertained.", "Um homem, uma bala. Quase me diverti, eu lembro.", "Un hombre, una bala. Recuerdo que casi me divertí."]
-b_opens = ["I threw you to the dawn of time. You walked back.", "Lancei você ao início dos tempos. Você voltou andando.", "Te arrojé al inicio de los tiempos. Volviste caminando."]
-a_answers = ["Gotham needed me. The Stone Age was a detour.", "Gotham precisava de mim. A Idade da Pedra foi um desvio.", "Gotham me necesitaba. La Edad de Piedra fue un desvío."]
+a_opens = ["I fought you once and survived. I will do it again.", "Já enfrentei você e sobrevivi. Vou fazer isso de novo.", "Ya te enfrenté y sobreviví. Lo haré otra vez."]
+b_answers = ["You are only a man. Darkseid is a god.", "Você é só um homem. Darkseid é um deus.", "Eres solo un hombre. Darkseid es un dios."]
+b_opens = ["I threw you into the past. How did you come back?", "Lancei você no passado. Como conseguiu voltar?", "Te lancé al pasado. ¿Cómo lograste volver?"]
+a_answers = ["Gotham needed me. Nothing else matters.", "Gotham precisava de mim. Nada mais importa.", "Gotham me necesitaba. Nada más importa."]
 
 [[bond]]
 a = "Darkseid"
@@ -155,28 +155,28 @@ a_answers = ["Balance is a farmer's dream. Leave the void to me.", "Equilíbrio 
 a = "Darkseid"
 b = "doomsday"
 kind = "enemy"
-a_opens = ["Beast. You are the one creature with no will to take.", "Fera. Você é a única criatura sem vontade para eu tomar.", "Bestia. Eres la única criatura sin voluntad que arrebatar."]
-b_answers = ["(Steps toward the Omega glow, curious.) Rrrh?", "(Dá um passo na direção do brilho Ômega, curioso.) Rrrh?", "(Da un paso hacia el brillo Omega, curioso.) ¿Rrrh?"]
-b_opens = ["(Smells a god. Has never eaten one.) GRRAAH!", "(Sente cheiro de deus. Nunca provou um.) GRRAAH!", "(Huele a un dios. Nunca ha probado uno.) ¡GRRAAH!"]
-a_answers = ["Kneel or do not. The pits of Apokolips need fuel either way.", "Ajoelhe-se ou não. As fornalhas de Apokolips aceitam os dois.", "Arrodíllate o no. Los hornos de Apokolips aceptan ambas cosas."]
+a_opens = ["Beast, you will be my perfect weapon.", "Fera, você será a minha arma perfeita.", "Bestia, serás mi arma perfecta."]
+b_answers = ["Grrr... No... master!", "Grrr... Sem... mestre!", "Grrr... ¡Sin... amo!"]
+b_opens = ["God... Kill... god!", "Deus... Matar... deus!", "Dios... ¡Matar... dios!"]
+a_answers = ["You will kneel, like all the others.", "Você vai se ajoelhar, como todos os outros.", "Te arrodillarás, como todos los demás."]
 
 [[bond]]
 a = "Supergirl"
 b = "doomsday"
 kind = "enemy"
-a_opens = ["You're the last piece of home I ever wanted to find.", "De tudo que restou de casa, tinha que ser justo você.", "De todo lo que quedó de casa, tenías que ser tú."]
-b_answers = ["(Sees the crest. Every spike rises at once.) HRRAAAGH!", "(Vê o brasão. Todos os espinhos se erguem.) HRRAAAGH!", "(Ve el emblema. Se alzan todas sus púas.) ¡HRRAAAGH!"]
-b_opens = ["(Points at the S. The ground cracks.) Grrrrh...", "(Aponta para o S. O chão racha.) Grrrrh...", "(Señala la S. El suelo se agrieta.) Grrrrh..."]
-a_answers = ["Our people made you. So stopping you is my job, not his.", "Nosso povo criou você. Então parar você cabe a mim, não a ele.", "Nuestro pueblo te creó. Detenerte me toca a mí, no a él."]
+a_opens = ["You came from Krypton, just like me. I will stop you!", "Você veio de Krypton, como eu. Eu vou deter você!", "Viniste de Krypton, como yo. ¡Voy a detenerte!"]
+b_answers = ["Krypton... RAAAARGH!", "Krypton... RAAAARGH!", "Krypton... ¡RAAAARGH!"]
+b_opens = ["Kryptonian... Kill!", "Kryptoniana... Matar!", "Kryptoniana... ¡Matar!"]
+a_answers = ["You already took my cousin once. Never again!", "Você já tirou o meu primo de mim. Nunca mais!", "Ya me quitaste a mi primo una vez. ¡Nunca más!"]
 
 [[bond]]
 a = "IncredibleHulk"
 b = "doomsday"
 kind = "rival"
-a_opens = ["Bone man copy Hulk! Hulk not like copy!", "Homem de osso copia Hulk! Hulk não gosta de cópia!", "¡Hombre de hueso copia a Hulk! ¡A Hulk no le gustan las copias!"]
-b_answers = ["(Tilts its head. Finally, someone who hits back.) Hrrr.", "(Inclina a cabeça. Enfim, alguém que revida.) Hrrr.", "(Ladea la cabeza. Por fin, alguien que devuelve golpes.) Hrrr."]
-b_opens = ["(Pounds the ground. An invitation.) GRAAH!", "(Soca o chão. É um convite.) GRAAH!", "(Golpea el suelo. Es una invitación.) ¡GRAAH!"]
-a_answers = ["Spiky man want loud? Hulk is the loudest!", "Homem espinhento quer barulho? Hulk faz mais barulho!", "¿Hombre de púas quiere ruido? ¡Hulk hace más ruido!"]
+a_opens = ["Bone man is strong? Hulk is stronger!", "Homem de osso é forte? Hulk é mais forte!", "¿Hombre de hueso es fuerte? ¡Hulk es más fuerte!"]
+b_answers = ["Smash... Green!", "Destruir... Verde!", "Destruir... ¡Verde!"]
+b_opens = ["Fight... RAAAARGH!", "Lutar... RAAAARGH!", "Pelear... ¡RAAAARGH!"]
+a_answers = ["Hulk wants to fight too! Hulk smash!", "Hulk também quer lutar! Hulk esmaga!", "¡Hulk también quiere pelear! ¡Hulk aplasta!"]
 
 [[bond]]
 a = "Nightwing_MvC"

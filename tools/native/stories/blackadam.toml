@@ -6,7 +6,7 @@ element = "light"
 emblem = "crown"
 color = "#ffd84a"
 accent = "#c87a2a"
-line = ["I carried stone for tyrants. Now stone moves when I look at it.", "Carreguei pedra para tiranos. Hoje a pedra se move se eu olho.", "Cargué piedra para tiranos. Hoy la piedra se mueve si la miro."]
+line = ["The gods of Egypt give me their strength!", "Os deuses do Egito me dão a sua força!", "¡Los dioses de Egipto me dan su fuerza!"]
 move = { do = "rise", name = "Obelisk Ascent", pose = 1010, speed = 9 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "lightning"
 emblem = "eclipse"
 color = "#fff0a0"
 accent = "#3a2a5a"
-line = ["You spoke my wife's name in anger. The sky heard you.", "Falou da minha esposa com desprezo. O céu ouviu.", "Hablaste con desprecio de mi esposa. El cielo te oyó."]
+line = ["Shazam! Feel the wrath of Kahndaq!", "Shazam! Sinta a ira de Kahndaq!", "¡Shazam! ¡Siente la ira de Kahndaq!"]
 move = { do = "beam", name = "Edict of the Black Sun", pose = 1117 }
 
 [extra]
@@ -26,15 +26,15 @@ toss = 1010
 
 [lines]
 intro = [
-  ["Do not bow. I want you standing when you understand.", "Não se curve. Quero você de pé quando entender.", "No te inclines. Te quiero de pie cuando lo entiendas."],
-  ["My throne has no guards. Consider why.", "Meu trono não tem guardas. Pense no motivo.", "Mi trono no tiene guardias. Piensa por qué."],
+  ["I am Black Adam, protector of Kahndaq. Kneel!", "Eu sou Adão Negro, protetor de Kahndaq. Ajoelhe-se!", "Soy Black Adam, protector de Kahndaq. ¡Arrodíllate!"],
+  ["You entered my land. You will answer for it.", "Você entrou nas minhas terras. Vai responder por isso.", "Entraste en mis tierras. Vas a responder por ello."],
 ]
 taunt = [
-  ["Your heroes hold trials. I hold borders.", "Seus heróis fazem julgamentos. Eu guardo fronteiras.", "Tus héroes hacen juicios. Yo guardo fronteras."],
-  ["I have buried empires with better posture than yours.", "Já enterrei impérios com postura melhor que a sua.", "He enterrado imperios con mejor postura que la tuya."],
+  ["Your heroes have mercy. I do not.", "Os seus heróis têm piedade. Eu não.", "Tus héroes tienen piedad. Yo no."],
+  ["I have the power of the gods! What do you have?", "Eu tenho o poder dos deuses! E você?", "¡Tengo el poder de los dioses! ¿Y tú?"],
 ]
 win = [
-  ["Carve this into your walls, so your children need not learn it.", "Grave isto nos muros, para seus filhos não terem que aprender.", "Tállalo en tus muros, para que tus hijos no deban aprenderlo."],
-  ["You live. Tell them a cruel man allowed it.", "Você vive. Conte que um homem cruel permitiu.", "Vives. Cuéntales que un hombre cruel lo permitió."],
+  ["This is the fate of all who threaten Kahndaq.", "Este é o destino de quem ameaça Kahndaq.", "Este es el destino de quien amenaza a Kahndaq."],
+  ["I let you live. Do not come back.", "Eu deixei você viver. Não volte.", "Te dejé vivir. No vuelvas."],
 ]
-low = [["I was whipped before your nations had names. Again.", "Fui açoitado antes de seu país ter nome. Bata de novo.", "Me azotaron antes de que tu país tuviera nombre. Otra vez."]]
+low = [["I have lived five thousand years. You will not stop me!", "Vivi cinco mil anos. Não é você que vai me parar!", "He vivido cinco mil años. ¡No serás tú quien me detenga!"]]

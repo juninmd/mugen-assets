@@ -6,7 +6,7 @@ element = "fire"
 emblem = "ki_blaze"
 color = "#ffb02a"
 accent = "#ff5a1a"
-line = ["Fist bump, Kurama! They're about to meet both of us!", "Bate aqui, Kurama! Eles vão conhecer nós dois!", "¡Choca el puño, Kurama! ¡Van a conocernos a los dos!"]
+line = ["Let's go, Kurama! Now we fight together!", "Vamos, Kurama! Agora nós lutamos juntos!", "¡Vamos, Kurama! ¡Ahora luchamos juntos!"]
 move = { do = "rise", name = "Golden Tail Launch", pose = 11300, speed = 9, element = "fire", color = "#ffb02a" }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "light"
 emblem = "eclipse"
 color = "#ffe88a"
 accent = "#3a3a4a"
-line = ["Nine voices in my head, and today they all agree!", "Nove vozes na minha cabeça, e hoje todas concordam!", "¡Nueve voces en mi cabeza, y hoy todas están de acuerdo!"]
+line = ["The power of the Six Paths is with me!", "O poder dos Seis Caminhos está comigo!", "¡El poder de los Seis Caminos está conmigo!"]
 move = { do = "beam", name = "Nine Beast Chorus", pose = 3500, element = "light", color = "#ffd86a" }
 
 [extra]
@@ -25,7 +25,7 @@ stance = 0
 pose = 11200
 
 [lines]
-intro = [["Sorry, I sat still for an hour to get these eyes. Let's move!", "Foi uma hora parado para ganhar estes olhos. Bora mexer!", "Estuve una hora quieto por estos ojos. ¡A moverse!"], ["You're carrying something heavy. I can feel it from here.", "Você carrega um peso enorme. Dá para sentir daqui.", "Llevas una carga muy pesada. La siento desde aquí."]]
-taunt = [["I ate bugs in toad land. You don't scare me!", "Eu comi inseto na terra dos sapos. Você não me assusta!", "Comí bichos en la tierra de los sapos. ¡No me asustas!"], ["Yell at me all you want. I'm still going to listen.", "Pode gritar comigo o quanto quiser. Vou ouvir mesmo assim.", "Grítame todo lo que quieras. Igual te voy a escuchar."]]
-win = [["Now that you can't run, tell me who hurt you.", "Agora que não dá para fugir, me conta quem te machucou.", "Ahora que no puedes huir, dime quién te lastimó."], ["Pervy Sage, put this one in the book, okay?", "Sábio Tarado, bota essa no livro, tá?", "Sabio Pervertido, esta va para el libro, ¿sí?"]]
-low = [["Somebody believed in me first. I can't fall before thanking them.", "Alguém acreditou em mim primeiro. Não caio sem agradecer.", "Alguien creyó en mí primero. No caigo sin darle las gracias."]]
+intro = [["I trained at Mount Myoboku for this! Believe it!", "Treinei no Monte Myoboku para isto! Pode acreditar!", "¡Entrené en el monte Myoboku para esto! ¡De veras!"], ["I don't want to hate you. But I won't lose!", "Não quero odiar você. Mas não vou perder!", "No quiero odiarte. ¡Pero no voy a perder!"]]
+taunt = [["I feel the energy of nature. I see all your moves!", "Sinto a energia da natureza. Vejo todos os seus golpes!", "Siento la energía de la naturaleza. ¡Veo todos tus golpes!"], ["I never go back on my word. That's my ninja way!", "Eu nunca volto atrás na minha palavra. É o meu jeito ninja!", "Nunca falto a mi palabra. ¡Ese es mi camino ninja!"]]
+win = [["It's over. Now let's talk, you and me.", "Acabou. Agora vamos conversar, você e eu.", "Se acabó. Ahora hablemos, tú y yo."], ["Did you see that, Pervy Sage? I won!", "Viu só, Sábio Tarado? Eu venci!", "¿Lo viste, Sabio Pervertido? ¡Gané!"]]
+low = [["I won't give up! I'm going to be Hokage!", "Eu não vou desistir! Eu vou ser Hokage!", "¡No me voy a rendir! ¡Voy a ser Hokage!"]]

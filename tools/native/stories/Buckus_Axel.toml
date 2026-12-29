@@ -6,7 +6,7 @@ element = "wind"
 emblem = "cyclone"
 color = "#4a9aff"
 accent = "#ffffff"
-line = ["There's always a roast chicken in some trash can. I'm back!", "Sempre tem um frango assado em alguma lixeira. Voltei!", "Siempre hay un pollo asado en algún cubo de basura. ¡He vuelto!"]
+line = ["Got my breath back. Round two starts now!", "Recuperei o fôlego. Agora começa de verdade!", "Recuperé el aliento. ¡Ahora empieza de verdad!"]
 move = { do = "counter", name = "Resisting Arrest", pose = 210, stance = 0 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "fire"
 emblem = "star"
 color = "#ff7a1e"
 accent = "#ffe08a"
-line = ["One punch, one block of the city cleaned. Let's go!", "Um soco, um quarteirão limpo. Bora!", "Un puñetazo, una manzana limpia. ¡Vamos!"]
+line = ["One punch is all I need. Grand Upper!", "Um soco é tudo de que eu preciso. Grand Upper!", "Un golpe es todo lo que necesito. ¡Grand Upper!"]
 move = { do = "nova", name = "Blockwide Blast", pose = 3000 }
 
 [extra]
@@ -26,16 +26,16 @@ toss = 1112
 
 [lines]
 intro = [
-  ["I handed in the badge. I kept the job.", "Devolvi o distintivo. O serviço, eu guardei.", "Devolví la placa. El trabajo me lo quedé."],
-  ["Night shift again. At least the soundtrack is good.", "Turno da noite de novo. Pelo menos a trilha é boa.", "Otra vez turno de noche. Al menos la música es buena."],
+  ["I left the police, but I never left the streets.", "Saí da polícia, mas nunca saí das ruas.", "Dejé la policía, pero nunca dejé las calles."],
+  ["This neighborhood is mine to protect. Let's settle this.", "Este bairro eu protejo. Vamos resolver isso agora.", "Este barrio lo protejo yo. Arreglemos esto ahora."],
 ]
 taunt = [
-  ["You walk like a thug who still owes his boss money.", "Você anda como capanga que ainda deve ao chefe.", "Caminas como un matón que aún le debe dinero al jefe."],
-  ["I've met tougher guys waiting for the bus.", "Já vi gente mais dura esperando o ônibus.", "He visto tipos más duros esperando el autobús."],
+  ["You fight like one of Mr. X's thugs.", "Você luta igual aos capangas do Mr. X.", "Peleas como los matones de Mr. X."],
+  ["Come on! I still have a whole street to clean up!", "Vem logo! Ainda tenho uma rua inteira para limpar!", "¡Vamos! ¡Todavía tengo una calle entera que limpiar!"],
 ]
 win = [
-  ["Street's open again. Somebody tell the baker.", "A rua está liberada. Avisem o padeiro.", "La calle está libre. Que alguien avise al panadero."],
-  ["No sirens, no paperwork. I love this job now.", "Sem sirene, sem papelada. Agora eu amo este trabalho.", "Sin sirenas ni papeleo. Ahora sí amo este trabajo."],
+  ["The street is safe again. For tonight, at least.", "A rua está segura de novo. Pelo menos por hoje.", "La calle vuelve a ser segura. Al menos por hoy."],
+  ["That's how we clean up the streets of rage.", "É assim que se limpam as ruas da fúria.", "Así se limpian las calles de la furia."],
 ]
 low = [
   ["I've bled on every corner of this town. One more won't kill me.", "Já sangrei em cada esquina da cidade. Mais uma não mata.", "He sangrado en cada esquina de la ciudad. Otra no me mata."],

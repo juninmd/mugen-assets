@@ -6,7 +6,7 @@ element = "fire"
 emblem = "pinwheel"
 color = "#b06aff"
 accent = "#6aff5a"
-line = ["Everybody has a bad day. I framed mine and hung it crooked.", "Todo mundo tem um dia ruim. O meu eu pendurei torto na parede.", "Todos tienen un mal día. El mío lo colgué torcido en la pared."]
+line = ["All it takes is one bad day. Today is yours!", "Basta um dia ruim. Hoje é o seu!", "Basta un mal día. ¡Hoy es el tuyo!"]
 move = { do = "throw", name = "Firm Business Handshake", pose = 210, toss = 410 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "dark"
 emblem = "crown"
 color = "#6aff5a"
 accent = "#ff3aa0"
-line = ["I'm holding the laws of physics! Ooh, they're ticklish!", "Estou com as leis da física na mão! Olha, elas têm cócegas!", "¡Tengo las leyes de la física en la mano! ¡Uy, tienen cosquillas!"]
+line = ["Now reality itself is my joke! Ha ha ha!", "Agora a própria realidade é a minha piada! Ha ha ha!", "¡Ahora la realidad misma es mi broma! ¡Ja, ja, ja!"]
 move = { do = "nova", name = "Whoopee Cushion Cosmos", pose = 4049 }
 
 [extra]
@@ -26,15 +26,15 @@ pose = 410
 
 [lines]
 intro = [
-  ["A full house! And I only wired half the seats.", "Casa cheia! E eu só armei surpresa em metade das cadeiras.", "¡Casa llena! Y solo puse sorpresas en la mitad de las sillas."],
-  ["I wrote a joke about you. It gets better when you scream.", "Fiz uma piada sobre você. Fica melhor com a sua cara de susto.", "Escribí un chiste sobre ti. Mejora con tu cara de susto."],
+  ["Ha ha ha! The show is about to start!", "Ha ha ha! O show já vai começar!", "¡Ja, ja, ja! ¡El show está por empezar!"],
+  ["Why so serious? Let's put a smile on that face!", "Por que tão sério? Vamos pôr um sorriso nesse rosto!", "¿Por qué tanta seriedad? ¡Pongamos una sonrisa en ese rostro!"],
 ]
 taunt = [
-  ["Ooh, a serious face! I collect those. Hold still.", "Ui, uma cara séria! Eu coleciono. Não se mexa.", "¡Uy, una cara seria! Las colecciono. No te muevas."],
-  ["I've told six stories about my past. You'd be great in a seventh.", "Já contei seis versões do meu passado. Você cabe na sétima.", "Ya conté seis versiones de mi pasado. Tú cabes en la séptima."],
+  ["Come on, laugh! It's all just a big joke!", "Vamos, ria! Isso tudo é só uma grande piada!", "¡Vamos, ríe! ¡Todo esto es solo una gran broma!"],
+  ["I have a surprise for you! It goes boom!", "Tenho uma surpresa para você! Ela faz bum!", "¡Tengo una sorpresa para ti! ¡Hace bum!"],
 ]
 win = [
-  ["Tough crowd! It isn't moving, but it paid for the ticket.", "Plateia difícil! Nem se mexe, mas pagou o ingresso.", "¡Público difícil! Ni se mueve, pero pagó la entrada."],
-  ["Dull. You didn't even dangle me off a roof first.", "Que sem graça. Nem me pendurou num telhado antes.", "Qué soso. Ni siquiera me colgaste de una azotea antes."],
+  ["Ha ha ha! That's the best joke of the night!", "Ha ha ha! Essa foi a melhor piada da noite!", "¡Ja, ja, ja! ¡Esa fue la mejor broma de la noche!"],
+  ["You're no fun. I want my Batman back!", "Você não tem graça. Quero o meu Batman de volta!", "No tienes gracia. ¡Quiero a mi Batman de vuelta!"],
 ]
-low = [["Heh, that tickled a rib. No, wait. That WAS the rib!", "Hehe, fez cócega na costela. Não, espera. ERA a costela!", "Je, cosquillas en la costilla. No, espera. ¡ERA la costilla!"]]
+low = [["Ha ha! It hurts so much that it's funny!", "Ha ha! Dói tanto que chega a ser engraçado!", "¡Ja, ja! ¡Duele tanto que da risa!"]]

@@ -6,7 +6,7 @@ element = "dark"
 emblem = "eclipse"
 color = "#ff6a2a"
 accent = "#6a4ac8"
-line = ["You broke the mask. Now you have to look at what it hid.", "Você quebrou a máscara. Agora encare o que ela escondia.", "Rompiste la máscara. Ahora mira lo que escondía."]
+line = ["The mask is gone. Now you know who I am.", "A máscara se foi. Agora você sabe quem eu sou.", "La máscara se fue. Ahora sabes quién soy."]
 move = { do = "rise", name = "Boulder Survivor", pose = 200, speed = 9, element = "earth", color = "#d8d0c0" }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "light"
 emblem = "moon"
 color = "#e8e8f0"
 accent = "#2a2a3a"
-line = ["A monster screams inside me. It is quieter than the silence was.", "Um monstro grita em mim. É menos barulho que o silêncio de antes.", "Un monstruo grita en mí. Hace menos ruido que aquel silencio."]
+line = ["The power of the Ten-Tails is inside me!", "O poder da Dez-Caudas está dentro de mim!", "¡El poder del Diez Colas está dentro de mí!"]
 move = { do = "nova", name = "Orbs of Nothing", pose = 310, size = 62, element = "dark", color = "#3a2a4a" }
 
 [extra]
@@ -25,7 +25,7 @@ pose = 200
 toss = 300
 
 [lines]
-intro = [["I would be on time, but an old lady needed directions.", "Eu chegaria na hora, mas uma senhora precisou de ajuda.", "Habría llegado a tiempo, pero una anciana necesitaba ayuda."], ["Say any name you like. None of them is behind this mask.", "Diga o nome que quiser. Nenhum deles está atrás da máscara.", "Di el nombre que quieras. Ninguno está detrás de la máscara."]]
-taunt = [["Swing harder. You'll still only bruise the air.", "Bata mais forte. Continua machucando só o ar.", "Golpea más fuerte. Solo le harás moretones al aire."], ["I had goggles, a dream and two friends. The goggles lasted.", "Eu tinha óculos, um sonho e dois amigos. Sobraram os óculos.", "Tenía gafas, un sueño y dos amigos. Quedaron las gafas."]]
-win = [["Don't mourn. In the next world this never happened to you.", "Não chore. No próximo mundo isso nunca aconteceu com você.", "No llores. En el próximo mundo esto nunca te pasó."], ["Another door opened, and she was not behind it.", "Mais uma porta aberta, e ela não estava atrás.", "Otra puerta abierta, y ella no estaba detrás."]]
-low = [["Half of me was crushed once. This half is the stubborn one.", "Metade de mim já foi esmagada. Esta é a metade teimosa.", "La mitad de mí ya fue aplastada. Esta es la mitad terca."]]
+intro = [["I am no one. I only want to end this false world.", "Eu não sou ninguém. Só quero acabar com este mundo falso.", "No soy nadie. Solo quiero acabar con este mundo falso."], ["There is no hope in this reality. I will create another.", "Não há esperança nesta realidade. Vou criar outra.", "No hay esperanza en esta realidad. Crearé otra."]]
+taunt = [["Your attacks go right through me.", "Seus ataques passam direto por mim.", "Tus ataques me atraviesan sin tocarme."], ["You still believe in this world? How naive.", "Você ainda acredita neste mundo? Quanta ingenuidade.", "¿Todavía crees en este mundo? Qué ingenuidad."]]
+win = [["Sleep. In my dream no one suffers.", "Durma. No meu sonho ninguém sofre.", "Duerme. En mi sueño nadie sufre."], ["Rin, soon we will be together again.", "Rin, logo estaremos juntos de novo.", "Rin, pronto estaremos juntos otra vez."]]
+low = [["I have been through hell. This is nothing.", "Eu já passei pelo inferno. Isto não é nada.", "Ya pasé por el infierno. Esto no es nada."]]

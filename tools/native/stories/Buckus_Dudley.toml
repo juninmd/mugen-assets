@@ -6,7 +6,7 @@ element = "fire"
 emblem = "star"
 color = "#ff6a5a"
 accent = "#ffe0c0"
-line = ["Do hold my waistcoat. This may become vulgar.", "Segure meu colete, por favor. Isto pode ficar vulgar.", "Sujéteme el chaleco. Esto podría volverse vulgar."]
+line = ["Time to roll up my sleeves and get serious.", "Hora de arregaçar as mangas e lutar a sério.", "Hora de arremangarme y pelear en serio."]
 move = { do = "power", name = "Interval Tea", pose = 1000 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "wind"
 emblem = "crown"
 color = "#ff8ad0"
 accent = "#ffe08a"
-line = ["Father, this round is in your name.", "Pai, este assalto leva o seu nome.", "Padre, este asalto lleva su nombre."]
+line = ["Father, I dedicate this round to you.", "Pai, este assalto é dedicado ao senhor.", "Padre, este asalto te lo dedico."]
 move = { do = "rain", name = "Garden in Bloom", pose = 1000, color = "#ff8ad0" }
 
 [extra]
@@ -27,16 +27,16 @@ speed = 9
 [lines]
 intro = [
   ["Good evening. I brought roses for whoever falls first.", "Boa noite. Trouxe rosas para quem cair primeiro.", "Buenas noches. Traje rosas para quien caiga primero."],
-  ["The gloves are laced and the kettle is on. Three minutes.", "Luvas amarradas, chaleira no fogo. Temos três minutos.", "Guantes atados y tetera al fuego. Tenemos tres minutos."],
+  ["A clean fight between gentlemen. Shall we begin?", "Uma luta limpa, como deve ser. Podemos começar?", "Una pelea limpia, como debe ser. ¿Empezamos?"],
 ]
 taunt = [
-  ["Your footwork is dreadful, but your tailor is the real crime.", "Seu jogo de pernas é péssimo, mas o crime é o seu alfaiate.", "Su juego de pies es pésimo, pero el crimen es su sastre."],
-  ["One does not shout in the ring. One is not a goose.", "Não se grita no ringue. Ninguém aqui é ganso.", "En el ring no se grita. Uno no es un ganso."],
+  ["Your footwork needs a great deal of practice.", "Seu jogo de pernas precisa de muito treino.", "Tu juego de piernas necesita mucha práctica."],
+  ["Boxing is an art. Allow me to demonstrate.", "O boxe é uma arte. Permita-me demonstrar.", "El boxeo es un arte. Permíteme demostrarlo."],
 ]
 win = [
-  ["Splendid effort. My gardener will send you a bouquet.", "Belo esforço. Meu jardineiro lhe mandará um buquê.", "Magnífico esfuerzo. Mi jardinero le enviará un ramo."],
-  ["Not a drop spilled. Of tea, naturally.", "Nem uma gota derramada. Do chá, evidentemente.", "Ni una gota derramada. De té, evidentemente."],
+  ["A splendid fight. You have my sincere respect.", "Uma luta esplêndida. Você tem o meu sincero respeito.", "Una pelea espléndida. Tienes mi sincero respeto."],
+  ["And right on time for tea. Splendid!", "E bem na hora do chá. Esplêndido!", "Y justo a la hora del té. ¡Espléndido!"],
 ]
 low = [
-  ["My bow tie is crooked. Now I am truly cross.", "Minha gravata entortou. Agora sim estou zangado.", "Mi pajarita está torcida. Ahora sí estoy molesto."],
+  ["A gentleman never leaves the ring before the bell.", "Um cavalheiro nunca deixa o ringue antes do gongo.", "Un caballero nunca deja el ring antes de la campana."],
 ]

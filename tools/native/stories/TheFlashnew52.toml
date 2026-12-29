@@ -6,7 +6,7 @@ element = "wind"
 emblem = "cyclone"
 color = "#ff5a3a"
 accent = "#ffe04a"
-line = ["Every atom, a different rhythm. Try to hold on to that.", "Cada átomo num ritmo diferente. Tenta segurar isso.", "Cada átomo con un ritmo distinto. Intenta agarrar eso."]
+line = ["My atoms are vibrating! You can't touch me!", "Meus átomos estão vibrando! Você não consegue me tocar!", "¡Mis átomos están vibrando! ¡No puedes tocarme!"]
 move = { do = "counter", name = "Intangible Answer", stance = 0, pose = 2001 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "lightning"
 emblem = "hourglass"
 color = "#ffe04a"
 accent = "#ffffff"
-line = ["The world just went quiet. This is where I do my thinking.", "O mundo ficou em silêncio. É aqui que eu penso melhor.", "El mundo quedó en silencio. Aquí es donde pienso mejor."]
+line = ["The Speed Force is with me!", "A Força de Aceleração está comigo!", "¡La Fuerza de la Velocidad está conmigo!"]
 move = { do = "nova", name = "Between Two Seconds", pose = 220 }
 
 [extra]
@@ -27,15 +27,15 @@ color = "#e8e8ff"
 
 [lines]
 intro = [
-  ["I read the rules, twice, during your walk to the ring.", "Li o regulamento duas vezes enquanto você entrava no ringue.", "Leí el reglamento dos veces mientras entrabas al ring."],
-  ["Sorry I'm late. I stopped for a bridge collapse. And tacos.", "Foi mal o atraso. Parei numa ponte caindo. E num pastel.", "Perdón por llegar tarde. Paré por un puente caído. Y unos tacos."],
+  ["I'm Barry Allen, the fastest man alive!", "Eu sou Barry Allen, o homem mais rápido do mundo!", "¡Soy Barry Allen, el hombre más rápido del mundo!"],
+  ["Sorry I'm late! I stopped to save a few people.", "Desculpe o atraso! Parei para salvar algumas pessoas.", "¡Perdón por la tardanza! Me detuve a salvar a unas personas."],
 ]
 taunt = [
-  ["You left skin cells on nine surfaces. I dusted them already.", "Você deixou pistas em nove lugares. Já coletei todas.", "Dejaste pistas en nueve sitios. Ya las recogí todas."],
-  ["I'd slow down for you, but this IS slowed down.", "Eu iria mais devagar por você, mas isto JÁ É devagar.", "Iría más lento por ti, pero esto YA ES lento."],
+  ["For me, you are standing still.", "Para mim, é como se você estivesse sem se mexer.", "Para mí, es como si no te movieras."],
+  ["Too slow! Do you want me to give you a head start?", "Devagar demais! Quer que eu dê uma vantagem?", "¡Demasiado lento! ¿Quieres que te dé ventaja?"],
 ]
 win = [
-  ["Case closed. Evidence bagged. I even fixed the ropes.", "Caso encerrado. Provas ensacadas. Até consertei as cordas.", "Caso cerrado. Pruebas embolsadas. Hasta arreglé las cuerdas."],
-  ["Home in two seconds. I'll walk the last block. I like it.", "Em dois segundos chego em casa. A última quadra faço andando.", "En dos segundos llego a casa. La última calle la camino."],
+  ["Case closed. And in record time!", "Caso encerrado. E em tempo recorde!", "Caso cerrado. ¡Y en tiempo récord!"],
+  ["Central City is safe. I'm already on my way home!", "Central City está segura. Já estou indo para casa!", "Central City está a salvo. ¡Ya voy para casa!"],
 ]
-low = [["I can't outrun this one. So I'll run through it.", "Desta não dá para fugir. Então vou correr por dentro dela.", "De esta no puedo huir. Así que correré a través de ella."]]
+low = [["I can still run faster than this!", "Eu ainda consigo correr mais rápido que isto!", "¡Todavía puedo correr más rápido que esto!"]]
