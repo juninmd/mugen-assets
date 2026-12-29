@@ -45,7 +45,7 @@
      3.8
     ]
    },
-   "fighters": 20,
+   "fighters": 21,
    "id": "allrounder",
    "pt": "Equilibrado",
    "sample": [
@@ -396,7 +396,7 @@
   },
   {
    "color": "#ff6b4a",
-   "fighters": 25,
+   "fighters": 26,
    "id": "fire",
    "motif": "Ember",
    "pt": "Fogo",
@@ -1553,7 +1553,7 @@
    "id": "special",
    "maxDamage": 143.36,
    "minDamage": 0,
-   "moves": 1057,
+   "moves": 1058,
    "pt": "Golpe especial",
    "withCost": 106
   },
@@ -1567,9 +1567,9 @@
    "id": "super",
    "maxDamage": 1048.53,
    "minDamage": 0,
-   "moves": 370,
+   "moves": 371,
    "pt": "Super",
-   "withCost": 370
+   "withCost": 371
   },
   {
    "desc": "Corridas, esquivas e transições sem dano.",
@@ -1638,6 +1638,19 @@
    "series": "Dragon Ball",
    "super": 1060,
    "t": "goku ssj4 vision umf goku ssj4 vision dragon ball 170 1.0 170"
+  },
+  {
+   "budget": null,
+   "dataAttack": 185,
+   "gain": 1.1,
+   "id": "Vegeta_SSJ4_UMF",
+   "level": 168,
+   "name": "Vegeta SSJ4",
+   "preview": "previews/umf/Vegeta_SSJ4_UMF.png",
+   "script": 1.5,
+   "series": "Dragon Ball",
+   "super": 1055,
+   "t": "vegeta ssj4 umf vegeta ssj4 dragon ball 168 1.1 185"
   },
   {
    "budget": null,
@@ -2903,7 +2916,7 @@
     "t": "b b comet kick akio umf normal"
    },
    {
-    "c": 51,
+    "c": 52,
     "example": {
      "f": "Akio_UMF",
      "i": "~D, DF, F, y+z",
@@ -2949,17 +2962,6 @@
    {
     "c": 37,
     "example": {
-     "f": "Cell_Perfect_Form_UMF",
-     "i": "~F, D, DF, y",
-     "k": "special",
-     "n": "Namekian Cells"
-    },
-    "p": "~623y",
-    "t": "~623y ~f, d, df, y namekian cells cell perfect form umf special"
-   },
-   {
-    "c": 36,
-    "example": {
      "f": "Aquaman_UMF",
      "i": "~B, D, DB, z",
      "k": "special",
@@ -2967,6 +2969,17 @@
     },
     "p": "~421z",
     "t": "~421z ~b, d, db, z atlantean charge aquaman umf special"
+   },
+   {
+    "c": 37,
+    "example": {
+     "f": "Cell_Perfect_Form_UMF",
+     "i": "~F, D, DF, y",
+     "k": "special",
+     "n": "Namekian Cells"
+    },
+    "p": "~623y",
+    "t": "~623y ~f, d, df, y namekian cells cell perfect form umf special"
    },
    {
     "c": 35,
@@ -4279,8 +4292,8 @@
   "elements": 7,
   "glossaryTerms": 86,
   "kinds": 4,
-  "levels": 95,
-  "moves": 2057,
+  "levels": 96,
+  "moves": 2059,
   "nations": 27,
   "passives": 10,
   "styles": 40,

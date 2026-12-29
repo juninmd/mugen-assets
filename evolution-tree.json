@@ -1,7 +1,7 @@
 {
  "chains": [
   {
-   "bytes": 70325272,
+   "bytes": 70325460,
    "id": "Goku_Base",
    "name": "Cadeia do Goku",
    "power": 3000,
@@ -164,7 +164,7 @@
     {
      "accent": "#ffc82a",
      "attack": 1.0,
-     "bytes": 12424594,
+     "bytes": 12424782,
      "color": "#ff3a4a",
      "cost": 500,
      "cost_to_end": 1000,
@@ -190,7 +190,7 @@
      "remaining": 1000,
      "required": true,
      "series": "",
-     "sha256": "5903e4af33ff64275ac514eb07f8c61692346a5b9def6e635f29da805295af97",
+     "sha256": "df940250a26c8fd731aae22769936ea61819d164a7390cfcb2927d89b363b5fe",
      "title": "Goku SSJ4",
      "zip": "umf/Goku_SSJ4_UMF.zip"
     },
@@ -274,7 +274,7 @@
    ]
   },
   {
-   "bytes": 13405902,
+   "bytes": 13406029,
    "id": "Vegeta_HD",
    "name": "Cadeia do Vegeta",
    "power": 3000,
@@ -305,7 +305,7 @@
     {
      "accent": "#ffd24a",
      "attack": 1.0,
-     "bytes": 11262693,
+     "bytes": 11262820,
      "color": "#c83aff",
      "cost": 400,
      "cost_to_end": 1000,
@@ -337,7 +337,7 @@
      "remaining": 1000,
      "required": true,
      "series": "",
-     "sha256": "49d0749f472eb4e344b0619ff722ba0a284f07d14c8ff4970ea123d00e51ef7d",
+     "sha256": "5a5d354d9984609cae122d326d5fd82dd98abba711fc92b4c9e430941f5eb9c8",
      "title": "Majin Vegeta",
      "zip": "umf/Vegeta_Majin_UMF.zip"
     },
@@ -3532,6 +3532,32 @@
   {
    "chain": null,
    "cost": 1000,
+   "element": "fire",
+   "fighter": "Vegeta SSJ4",
+   "id": "umf/Vegeta_SSJ4_UMF",
+   "moves": 0,
+   "name": "Limit Breaker",
+   "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+   "preview": "previews/umf/Vegeta_SSJ4_UMF.png",
+   "series": "Dragon Ball",
+   "title": "Vegeta SSJ4"
+  },
+  {
+   "chain": null,
+   "cost": 1000,
+   "element": "fire",
+   "fighter": "Vegeta SSJ4",
+   "id": "umf/Vegeta_SSJ4_UMF",
+   "moves": 0,
+   "name": "Super Saiyajin 5",
+   "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+   "preview": "previews/umf/Vegeta_SSJ4_UMF.png",
+   "series": "Dragon Ball",
+   "title": "Vegeta SSJ4"
+  },
+  {
+   "chain": null,
+   "cost": 1000,
    "element": null,
    "fighter": "Venom",
    "id": "umf/Venom_UMF",
@@ -3715,13 +3741,13 @@
   }
  ],
  "totals": {
-  "chain_bytes": 83731174,
+  "chain_bytes": 83731489,
   "chain_zips": 11,
   "chains": 2,
   "cost_overrides": 1,
   "dependent_zips": 9,
-  "fighters": 121,
-  "forms": 251,
+  "fighters": 122,
+  "forms": 253,
   "lines": 27,
   "steps": 9
  }

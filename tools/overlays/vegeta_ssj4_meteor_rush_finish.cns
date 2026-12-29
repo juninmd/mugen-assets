@@ -1,0 +1,105 @@
+[Statedef 42503]
+type = A
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 42999
+sprpriority = 3
+
+[State 42503, Out Of Reach]
+type = NotHitBy
+trigger1 = Time < 24
+value = SCA
+time = 1
+
+[State 42503, Vanish Sound]
+type = PlaySnd
+trigger1 = Time = 0
+value = S4000,0
+volume = 50
+
+[State 42503, Above The Foe]
+type = PosAdd
+trigger1 = Time = 4 && P2Life > 0
+x = P2Dist X - 14
+y = P2Dist Y - 26
+
+[State 42503, Never Under The Floor]
+type = PosSet
+trigger1 = Time = 4 && Pos Y > -30
+y = -30
+
+[State 42503, Appear]
+type = ChangeAnim
+trigger1 = Time = 5
+value = 42503
+
+[State 42503, Flash]
+type = Explod
+trigger1 = Time = 5
+anim = 6666
+id = 42103
+pos = 0,-36
+sprpriority = 4
+removetime = 22
+bindtime = 1
+ownpal = 1
+scale = .5,.5
+
+[State 42503, Meteor Smash]
+type = HitDef
+triggerall = !MoveContact
+trigger1 = Time >= 5
+attr = A, SA
+animtype = heavy
+damage = 101, 22
+hitflag = MAFDE
+guardflag = MA
+pausetime = 10,16
+sparkno = -1
+guard.sparkno = -1
+hitsound = S5,4
+guardsound = S6,0
+ground.type = High
+ground.slidetime = 12
+ground.hittime = 30
+air.hittime = 36
+ground.velocity = -2.5, 8.8
+air.velocity = -2.5, 8.8
+fall = 1
+fall.recover = 0
+air.juggle = 0
+getpower = 0,0
+sprpriority = 2
+fall.envshake.time = 20
+fall.envshake.ampl = -12
+
+[State 42503, Spark]
+type = Explod
+trigger1 = MoveHit = 1 && NumExplod(42001) = 0
+anim = 6666
+id = 42001
+postype = p2
+pos = 0,-30
+facing = -1
+sprpriority = 5
+removetime = -2
+bindtime = 1
+ownpal = 1
+scale = 1,1
+ontop = 1
+ignorehitpause = 1
+
+[State 42503, Quake]
+type = EnvShake
+trigger1 = MoveHit = 1
+time = 16
+ampl = -8
+
+[State 42503, Done]
+type = ChangeState
+trigger1 = Time >= 30
+value = 50
+ctrl = 1

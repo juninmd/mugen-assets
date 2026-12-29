@@ -1,5 +1,5 @@
 {
- "bonds": 159,
+ "bonds": 162,
  "fighters": {
   "Aquaman": {
    "color": "#2fb4e8",
@@ -659,13 +659,13 @@
   },
   "Goku_SSJ4": {
    "color": "#c8321e",
-   "degree": 5,
+   "degree": 6,
    "element": null,
    "id": "umf/Goku_SSJ4_UMF",
    "kinds": {
     "enemy": 1,
     "family": 1,
-    "rival": 3
+    "rival": 4
    },
    "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
    "preview": "previews/umf/Goku_SSJ4_UMF.png",
@@ -1271,11 +1271,11 @@
   },
   "Vegeta_HD3": {
    "color": "#8ad8ff",
-   "degree": 2,
+   "degree": 3,
    "element": "lightning",
    "id": "umf/Vegeta_HD3_UMF",
    "kinds": {
-    "rival": 2
+    "rival": 3
    },
    "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
    "preview": "previews/umf/Vegeta_HD3_UMF.png",
@@ -1284,18 +1284,31 @@
   },
   "Vegeta_Majin": {
    "color": "#ffe04a",
-   "degree": 7,
+   "degree": 8,
    "element": "lightning",
    "id": "umf/Vegeta_Majin_UMF",
    "kinds": {
     "enemy": 1,
     "family": 1,
-    "rival": 5
+    "rival": 6
    },
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Vegeta_Majin_UMF.png",
    "series": "Dragon Ball Z",
    "title": "Majin Vegeta"
+  },
+  "Vegeta_SSJ4": {
+   "color": "#c8321e",
+   "degree": 3,
+   "element": "fire",
+   "id": "umf/Vegeta_SSJ4_UMF",
+   "kinds": {
+    "rival": 3
+   },
+   "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+   "preview": "previews/umf/Vegeta_SSJ4_UMF.png",
+   "series": "Dragon Ball",
+   "title": "Vegeta SSJ4"
   },
   "Venom": {
    "color": "#8a8ac8",
@@ -1373,7 +1386,7 @@
  "kinds": [
   {
    "color": "#ff6b6b",
-   "count": 41,
+   "count": 44,
    "kind": "rival",
    "label": "Rival"
   },
@@ -1414,7 +1427,7 @@
    "label": "Amor"
   }
  ],
- "lines": 1908,
+ "lines": 1944,
  "links": [
   {
    "a": "Aquaman",
@@ -4621,6 +4634,42 @@
    "source": "super_saiyan_4.toml"
   },
   {
+   "a": "Goku_SSJ4",
+   "b": "Vegeta_SSJ4",
+   "exchanges": [
+    {
+     "en": [
+      "Your tail's back too! Want to race for dinner?",
+      "I race for first place. Dinner is what losers talk about."
+     ],
+     "es": [
+      "¡A ti también te volvió la cola! ¿Una carrera hasta la cena?",
+      "Yo corro por el primer puesto. La cena es tema de perdedores."
+     ],
+     "pt": [
+      "O seu rabo também voltou! Vamos apostar corrida até o jantar?",
+      "Eu corro pelo primeiro lugar. Jantar é conversa de perdedor."
+     ]
+    },
+    {
+     "en": [
+      "You had this fur for one day before me. Savour it.",
+      "Aw, you counted! That's kind of sweet, Vegeta!"
+     ],
+     "es": [
+      "Tuviste este pelaje un día antes que yo. Guarda el recuerdo.",
+      "¡Ay, llevaste la cuenta! ¡Qué tierno, Vegeta!"
+     ],
+     "pt": [
+      "Você teve esse pelo um dia antes de mim. Aproveite a lembrança.",
+      "Ah, você contou! Que fofo, Vegeta!"
+     ]
+    }
+   ],
+   "kind": "rival",
+   "source": "super_saiyan_4.toml"
+  },
+  {
    "a": "Goku_SSJ4_Vision",
    "b": "Goku_Base",
    "exchanges": [
@@ -6997,6 +7046,42 @@
    "source": "dragon_ball.toml"
   },
   {
+   "a": "Vegeta_HD3",
+   "b": "Vegeta_SSJ4",
+   "exchanges": [
+    {
+     "en": [
+      "I keep that fur for emergencies. You wear it to breakfast.",
+      "Every fight is an emergency. For the other man."
+     ],
+     "es": [
+      "Yo guardo ese pelaje para emergencias. Tú desayunas con él.",
+      "Toda pelea es una emergencia. Para el otro."
+     ],
+     "pt": [
+      "Eu guardo esse pelo para emergências. Você toma café com ele.",
+      "Toda luta é uma emergência. Para o outro."
+     ]
+    },
+    {
+     "en": [
+      "You still knock before letting the beast out. How quaint.",
+      "Manners. Look them up."
+     ],
+     "es": [
+      "Aún tocas la puerta antes de soltar a la bestia. Qué tierno.",
+      "Modales. Búscalo en el diccionario."
+     ],
+     "pt": [
+      "Você ainda bate na porta antes de soltar a fera. Que meigo.",
+      "Educação. Procure no dicionário."
+     ]
+    }
+   ],
+   "kind": "rival",
+   "source": "super_saiyan_4.toml"
+  },
+  {
    "a": "Vegeta_Majin",
    "b": "Doctor_Doom",
    "exchanges": [
@@ -7031,6 +7116,42 @@
    ],
    "kind": "rival",
    "source": "crossover.toml"
+  },
+  {
+   "a": "Vegeta_Majin",
+   "b": "Vegeta_SSJ4",
+   "exchanges": [
+    {
+     "en": [
+      "I sold my soul for power. What did you pay?",
+      "Nothing. I inherited it. You should have waited."
+     ],
+     "es": [
+      "Vendí el alma por poder. ¿Tú cuánto pagaste?",
+      "Nada. Lo heredé. Debiste esperar."
+     ],
+     "pt": [
+      "Vendi a alma por poder. Você pagou quanto?",
+      "Nada. Eu herdei. Você devia ter esperado."
+     ]
+    },
+    {
+     "en": [
+      "That letter on your forehead. Does it stand for mistake?",
+      "It stands for move. So move."
+     ],
+     "es": [
+      "Esa letra en tu frente. ¿Es de metedura de pata?",
+      "Es de muévete. Así que muévete."
+     ],
+     "pt": [
+      "Essa letra na sua testa. É de mancada?",
+      "É de mexa-se. Então mexa-se."
+     ]
+    }
+   ],
+   "kind": "rival",
+   "source": "super_saiyan_4.toml"
   },
   {
    "a": "Venom",

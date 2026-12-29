@@ -1,35 +1,35 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1025356360,
+  "bytes": 1026704001,
   "cats": {
-   "audio": 9215,
-   "data": 1185,
+   "audio": 9250,
+   "data": 1202,
    "defs": 72,
    "model3d": 6,
    "other": 0,
-   "sprites": 89727
+   "sprites": 90239
   },
   "ext": {
-   "act": 616,
+   "act": 628,
    "def": 36,
    "glb": 6,
-   "json": 250,
-   "md": 101,
+   "json": 252,
+   "md": 102,
    "mp3": 17,
-   "ogg": 8976,
-   "png": 89727,
+   "ogg": 9009,
+   "png": 90239,
    "sff": 36,
-   "txt": 218,
-   "wav": 222
+   "txt": 220,
+   "wav": 224
   },
-  "files": 100205,
+  "files": 100769,
   "heavy": 32,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1117877596,
+  "rawBytes": 1119638808,
   "threeD": 4,
-  "zips": 157
+  "zips": 158
  },
  "zips": [
   {
@@ -5092,7 +5092,7 @@
    "zip": "umf/Goku_SS_UMF.zip"
   },
   {
-   "bytes": 12424594,
+   "bytes": 12424782,
    "cats": {
     "audio": 104,
     "data": 13,
@@ -5121,7 +5121,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 581849,
+     "bytes": 582419,
      "ext": "json",
      "path": "Goku_SSJ4_UMF/goku_ssj4_umf.json"
     },
@@ -5150,7 +5150,7 @@
    "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
    "preview": "previews/umf/Goku_SSJ4_UMF.png",
    "ratio": 1.05,
-   "rawBytes": 13024317,
+   "rawBytes": 13024887,
    "zip": "umf/Goku_SSJ4_UMF.zip"
   },
   {
@@ -8750,7 +8750,7 @@
    "zip": "umf/Vegeta_HD_UMF.zip"
   },
   {
-   "bytes": 11262693,
+   "bytes": 11262820,
    "cats": {
     "audio": 111,
     "data": 11,
@@ -8779,7 +8779,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 527093,
+     "bytes": 527587,
      "ext": "json",
      "path": "Vegeta_Majin_UMF/vegeta_majin_umf.json"
     },
@@ -8808,8 +8808,70 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Vegeta_Majin_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 11660790,
+   "rawBytes": 11661284,
    "zip": "umf/Vegeta_Majin_UMF.zip"
+  },
+  {
+   "bytes": 1347326,
+   "cats": {
+    "audio": 35,
+    "data": 17,
+    "defs": 0,
+    "model3d": 0,
+    "other": 0,
+    "sprites": 512
+   },
+   "excerpt": "Vegeta SSJ4 UMF\nOriginal M.U.G.E.N character by OverMind (Vegeta_HD3).\nArt, animations, sounds and moves belong to their authors; personal, non-commercial use.\numf/2 fighter for ultimate-mugen, converted with tools/mugen2umf (exact mode): d",
+   "ext": {
+    "act": 12,
+    "json": 2,
+    "md": 1,
+    "ogg": 33,
+    "png": 512,
+    "txt": 2,
+    "wav": 2
+   },
+   "files": 564,
+   "flags": {
+    "3d": false,
+    "heavy": false,
+    "light": false,
+    "voice": false
+   },
+   "kind": "umf",
+   "largest": [
+    {
+     "bytes": 500356,
+     "ext": "json",
+     "path": "Vegeta_SSJ4_UMF/vegeta_ssj4_umf.json"
+    },
+    {
+     "bytes": 51476,
+     "ext": "json",
+     "path": "Vegeta_SSJ4_UMF/sprites/meta.json"
+    },
+    {
+     "bytes": 22024,
+     "ext": "png",
+     "path": "Vegeta_SSJ4_UMF/sprites/s9025_0.png"
+    },
+    {
+     "bytes": 18541,
+     "ext": "ogg",
+     "path": "Vegeta_SSJ4_UMF/sprites/snd_7210_13.ogg"
+    },
+    {
+     "bytes": 17163,
+     "ext": "ogg",
+     "path": "Vegeta_SSJ4_UMF/sprites/snd_2500_0.ogg"
+    }
+   ],
+   "name": "Vegeta_SSJ4_UMF",
+   "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+   "preview": "previews/umf/Vegeta_SSJ4_UMF.png",
+   "ratio": 1.31,
+   "rawBytes": 1760148,
+   "zip": "umf/Vegeta_SSJ4_UMF.zip"
   },
   {
    "bytes": 29390569,

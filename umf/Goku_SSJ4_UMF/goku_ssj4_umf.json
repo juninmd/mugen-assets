@@ -15432,6 +15432,21 @@
           "taunt": "Pedi com educação. Você devia tentar uma vez!"
         }
       }
+    },
+    "vegeta_ssj4_umf": {
+      "intro": "Your tail's back too! Want to race for dinner?",
+      "kind": "rival",
+      "taunt": "Aw, you counted! That's kind of sweet, Vegeta!",
+      "translations": {
+        "es": {
+          "intro": "¡A ti también te volvió la cola! ¿Una carrera hasta la cena?",
+          "taunt": "¡Ay, llevaste la cuenta! ¡Qué tierno, Vegeta!"
+        },
+        "pt": {
+          "intro": "O seu rabo também voltou! Vamos apostar corrida até o jantar?",
+          "taunt": "Ah, você contou! Que fofo, Vegeta!"
+        }
+      }
     }
   },
   "scripts": {

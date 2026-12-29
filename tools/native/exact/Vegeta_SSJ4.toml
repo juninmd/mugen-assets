@@ -1,0 +1,202 @@
+name = "Vegeta SSJ4"
+source = "Vegeta_HD3"
+credit = "OverMind"
+series = "Dragon Ball"
+nation = "saiyan"
+team = "none"
+style = "ki"
+align = "anti-hero"
+tags = ["power", "ki", "speed"]
+weak = "ice"
+element = "fire"
+emblem = "ape"
+color = "#c8321e"
+accent = "#ffd24a"
+form = "Super Saiyan 4"
+passive = "fury"
+scale = 1.6
+height = 104
+bank = "Vegeta_Majin_UMF"
+title = ["The Prince in Red Fur", "O Príncipe de Pelo Vermelho", "El Príncipe de Pelaje Rojo"]
+bio = ["He refused help until the day he needed it, then asked once, in a very low voice. The golden ape answered. He never needed to ask again.", "Recusou ajuda até o dia em que precisou, e então pediu uma vez, bem baixinho. O macaco dourado atendeu. Nunca mais precisou pedir.", "Rechazó ayuda hasta el día en que la necesitó, y la pidió una vez, en voz muy baja. El simio dorado respondió. Nunca más tuvo que pedirla."]
+motive = ["The clown reached this fur first. Vegeta came to show who wears it better.", "O palhaço chegou a este pelo primeiro. Vegeta veio mostrar em quem ele cai melhor.", "El payaso llegó primero a este pelaje. Vegeta vino a mostrar a quién le queda mejor."]
+
+[portrait]
+sprite = [9025, 1]
+bust = [85, 4, 287, 240]
+face = [146, 94, 276, 224]
+
+[[moves]]
+do = "rise"
+name = "Vegeta SSJ4 Ember Step"
+pose = 10430
+
+[[moves]]
+do = "rain"
+name = "Vegeta SSJ4 Ember Art"
+pose = 11200
+shape = "orb"
+super = true
+
+[[forms]]
+id = "limit_breaker"
+name = "Limit Breaker"
+element = "fire"
+emblem = "crown"
+color = "#ff1238"
+accent = "#ff9db0"
+line = ["Limits are for people who stop to read them.", "Limite é para quem para e lê a placa.", "Los límites son para quien se detiene a leerlos."]
+
+[[forms]]
+id = "ssj5"
+name = "Super Saiyajin 5"
+element = "light"
+emblem = "ape"
+color = "#cfd8ff"
+accent = "#ffffff"
+line = ["Silver suits royalty. Kneel or squint, your choice.", "Prata combina com a realeza. Ajoelhe ou aperte os olhos.", "La plata le va a la realeza. Arrodíllate o entorna los ojos."]
+
+[lines]
+intro = [["Arms crossed until you earn my hands.", "Braços cruzados até você merecer minhas mãos.", "Brazos cruzados hasta que te ganes mis manos."], ["The tail is not a handle. Try it and see.", "O rabo não é alça. Experimente para ver.", "La cola no es un asa. Prueba y verás."]]
+taunt = [["I blinked. Did you attack?", "Eu pisquei. Você atacou?", "Parpadeé. ¿Atacaste?"], ["Bring a friend. Bring two. I have all evening.", "Traga um amigo. Traga dois. Tenho a noite toda.", "Trae a un amigo. Trae dos. Tengo toda la noche."]]
+win = [["Now go tell the clown who did this.", "Agora vá contar ao palhaço quem fez isso.", "Ahora ve y cuéntale al payaso quién hizo esto."], ["You lasted longer than the floor did.", "Você durou mais do que o chão.", "Duraste más que el suelo."]]
+low = [["Fine. The ape may have a turn.", "Certo. O macaco pode ter a vez dele.", "Bien. Que el simio tenga su turno."]]
+
+[remix]
+scripts = ["vegeta_ssj4_look_and_power.cns", "vegeta_ssj4_ki_teleport.cns", "vegeta_ssj4_final_flash.cns", "vegeta_ssj4_final_flash_beam.cns", "vegeta_ssj4_final_flash_head.cns", "vegeta_ssj4_big_bang.cns", "vegeta_ssj4_royal_sentence.cns", "vegeta_ssj4_royal_sentence_pillar.cns", "vegeta_ssj4_meteor_rush.cns", "vegeta_ssj4_meteor_rush_finish.cns", "vegeta_ssj4_aimed_kick.cns", "vegeta_ssj4_homing_ki.cns", "vegeta_ssj4_ki_barrage.cns", "vegeta_ssj4_author_shots.cns", "vegeta_ssj4_author_air_shots.cns", "vegeta_ssj4_bakuhatsu_ha.cns", "vegeta_ssj4_zanzoken_counter.cns", "vegeta_ssj4_final_explosion.cns", "vegeta_ssj4_old_ways.cns", "vegeta_ssj4_routes.cns"]
+retired = ["ssj4", "zanzoken", "fflash", "bigbang"]
+first = [[0, 190, 10000], [200, 640, 10000], [900, 950, 10000], [3001, 3115, 10000], [5000, 5300, 10000]]
+commands = [
+    { name = "ki_teleport", input = "/x+y", time = 1, buffer = 1, display = "Zanzoken (hold and aim)", state = 42100 },
+    { name = "big_bang", input = "/y+z", time = 1, buffer = 1, display = "Big Bang Attack (hold)", state = 42700, cost = 1000 },
+    { name = "royal_sentence", input = "/x+z", time = 1, buffer = 1, display = "Sentença Real", state = 42800, cost = 1000 },
+    { name = "final_flash", input = "/b+c", time = 1, buffer = 1, display = "Final Flash / Final Shine (hold)", state = 42200, cost = 1000 },
+    { name = "final_explosion", input = "/a+c", time = 1, buffer = 1, display = "Explosão Final (SSJ5)", state = 42900, cost = 1500 },
+    { name = "aimed_kick", input = "c", time = 1, buffer = 4, display = "Voadora Teleguiada (no ar)", state = 42600 },
+    { name = "zanzoken_counter", input = "/$D,c", time = 1, buffer = 1, display = "Contra-ataque Zanzoken", state = 42400 },
+    { name = "meteor_rush", input = "c", time = 1, buffer = 4, display = "Arrancada Real", state = 42500, cost = 500 },
+    { name = "ki_barrage", input = "z", time = 1, buffer = 4, display = "Rajada de Ki (hold)", state = 42300, cost = 200 },
+    { name = "hold_x", input = "/x", time = 1, buffer = 1 },
+    { name = "hold_y", input = "/y", time = 1, buffer = 1 },
+    { name = "hold_z", input = "/z", time = 1, buffer = 1 },
+]
+crops = [
+    { from = 2050, frames = [14, 15], to = 42250, x = [0, 100], axis = 0, anim = 42250, ticks = 2, blend = "A" },
+    { from = 2050, frames = [14, 15], to = 42251, x = [100, 444], axis = 100, anim = 42251, ticks = 2, blend = "A", clsn1 = [[0, -60, 344, 60]] },
+    { from = 2050, frames = [12, 13], to = 42252, x = [208, 308], axis = 208, anim = 42252, ticks = 2, blend = "A" },
+]
+
+[remix.glow]
+7075 = 120
+11450 = 120
+42711 = 110
+
+[remix.names]
+50renzoku = "Chuva de Ki Teleguiada"
+gunfr = "Galick Gun"
+suicide = "Sacrifício"
+knee = "Joelhada"
+"dash.bomb" = "Bomba no Avanço"
+"jump.bomb" = "Bomba no Pulo"
+5renzoku = "Cinco Tiros Teleguiados"
+"dash.elbow" = "Cotovelada em Avanço"
+"back.elbow" = "Cotovelada em Finta"
+"sway.elbow" = "Cotovelada em Recuo"
+elbow = "Sequência de Cotoveladas"
+QCF_a = "Tiro de Direita Teleguiado"
+QCF_b = "Tiro de Esquerda Teleguiado"
+QCF_x = "Rasteira Voadora"
+QCF_y = "Rasteira Longa"
+QCB_a = "Tiros do Alto (no ar)"
+QCB_b = "Onda de Ki"
+QCB_x = "Pequeno Big Bang Teleguiado"
+QCB_y = "Bakuhatsu Ha"
+fly = "Voo Livre"
+
+[remix.anims]
+42100 = { frames = "10190,0:-1" }
+42101 = { frames = "10000,0:-1" }
+42102 = { frames = "10182,0:-1" }
+42110 = { frames = "3500,9:3+ 3500,8:3+ 3500,7:3+ 3500,6:3+ 3500,5:3+ 3500,4:3+ 3500,3:3+ 3500,2:3+ 3500,1:3+" }
+42200 = { frames = "15500,0:-1" }
+42201 = { frames = "15500,1:-1" }
+42300 = { frames = "11000,1:4 11000,0:2 11100,1:4 11100,0:2" }
+42400 = { frames = "10182,1:-1" }
+42402 = { frames = "10230,1:3 10230,2:8* 10230,3:7", hit = [0, -60, 60, 0] }
+42500 = { frames = "10011,0:4 10100,0:-1" }
+42501 = { frames = "10210,2:3* 10200,1:3* 10220,1:3* 10240,1:3* 10230,2:3* 10210,1:3*", hit = [-4, -60, 60, 0] }
+42502 = { frames = "10430,1:3 10430,2:24* 10430,3:3", hit = [-4, -80, 55, 0] }
+42503 = { frames = "10610,0:4 10610,1:10* 10041,0:-1", hit = [-14, -70, 55, 20] }
+42600 = { frames = "10620,2:-1*", hit = [-14, -50, 40, 4] }
+42601 = { frames = "10042,1:4 10042,2:4 10042,3:4 10041,0:-1" }
+42700 = { frames = "13000,0:4 13000,1:-1" }
+42701 = { frames = "15500,1:-1" }
+42710 = { frames = "13010,0:3+ 13010,1:3+" }
+42711 = { frames = "7075,1:3+* 7075,3:3+* 7075,5:3+* 7075,4:3+* 7075,5:3+* 7075,4:3+* 7075,5:3+* 7075,4:3+* 7075,5:4+", hit = [-90, -150, 90, 10] }
+42800 = { frames = "10190,3:6 10190,4:-1" }
+42801 = { frames = "10100,0:-1" }
+42802 = { frames = "11500,1:-1*", hit = [-20, -80, 70, 20] }
+42803 = { frames = "11400,0:4 11400,1:-1" }
+42810 = { frames = "11450,12:3+* 11450,14:3+* 11450,16:3+* 11450,18:3+* 11450,20:3+*", hit = [-50, -270, 50, 20] }
+42900 = { frames = "10800,0:20 16000,1:6 16000,2:6", loop = 1 }
+42999 = { frames = "42999,0:-1" }
+42910 = { frames = "3500,1:4+* 3500,0:4+*", hit = [-62, -90, 62, 40] }
+
+# Two palettes only for the ki, two for the transformations; 1 to 8 stay as the author made them.
+[remix.palettes.9]
+16 = "#402004"
+62 = "#805010"
+67 = "#d87808"
+73 = "#c06a08"
+74 = "#d08410"
+77 = "#e09c1c"
+161 = "#ffe060"
+202 = "#c89030"
+204 = "#f8c850"
+210 = "#e4ac30"
+212 = "#ffe890"
+241 = "#e0b040"
+250 = "#d8ac48"
+251 = "#fff8d8"
+
+[remix.palettes.10]
+16 = "#003010"
+62 = "#206030"
+67 = "#108028"
+73 = "#0c9030"
+74 = "#18a83c"
+77 = "#30bc54"
+161 = "#a0ff90"
+202 = "#50a860"
+204 = "#70e080"
+210 = "#48c86c"
+212 = "#b0ffb8"
+241 = "#54c874"
+250 = "#58c078"
+251 = "#e8ffe8"
+
+[remix.palettes.11]
+12 = "#3a1218"
+38 = "#4a161c"
+46 = "#5c1c20"
+48 = "#7a2a28"
+58 = "#9a3a30"
+65 = "#b85040"
+34 = "#a00c0c"
+36 = "#8c2020"
+79 = "#c01818"
+82 = "#e02a20"
+
+[remix.palettes.12]
+12 = "#6a7390"
+38 = "#8089a6"
+46 = "#939cb8"
+48 = "#a9b1ca"
+58 = "#c8cfe2"
+65 = "#e4e8f4"
+30 = "#5c6480"
+35 = "#747c98"
+34 = "#9098b0"
+36 = "#7c849e"
+79 = "#b4bbd0"
+82 = "#d4daea"

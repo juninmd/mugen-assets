@@ -1,0 +1,59 @@
+[Statedef 42300]
+type = S
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 42300
+sprpriority = 2
+
+[State 42300, Stay Afloat]
+type = StateTypeSet
+trigger1 = Pos Y < 0
+statetype = A
+physics = N
+
+[State 42300, Face The Foe]
+type = Turn
+trigger1 = Time % 10 = 0 && P2Life > 0 && P2Dist X < 0
+
+[State 42300, Shot Sound]
+type = PlaySnd
+trigger1 = Time >= 6 && Time % 8 = 2 && Power >= 40
+value = S3000,0
+volume = 60
+
+[State 42300, Ki Bullet]
+type = Helper
+trigger1 = Time >= 6 && Time % 4 = 2 && Power >= 40
+helpertype = normal
+name = "Ki Bullet"
+id = 42310
+stateno = 42310
+pos = 34, -48 + 5 * (floor(Time / 4) % 3)
+postype = p1
+facing = 1
+keyctrl = 0
+ownpal = 1
+
+[State 42300, Each Bullet Spends Ki]
+type = PowerAdd
+trigger1 = Time >= 6 && Time % 4 = 2 && Power >= 40
+value = -40
+
+[State 42300, Recoil]
+type = EnvShake
+trigger1 = Time % 8 = 2
+time = 4
+ampl = -2
+
+[State 42300, Release]
+type = ChangeState
+triggerall = Time >= 14
+trigger1 = AILevel = 0 && command != "hold_z"
+trigger2 = Power < 40
+trigger3 = Time >= 360
+trigger4 = AILevel > 0 && Time > 70
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1

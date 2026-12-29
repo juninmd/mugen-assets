@@ -1,0 +1,234 @@
+[Statedef 42100]
+type = U
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 42100
+sprpriority = 2
+
+[State 42100, Nothing Aimed Yet]
+type = VarSet
+trigger1 = Time = 0
+fvar(30) = 0
+
+[State 42100, A Step Ahead]
+type = VarSet
+trigger1 = Time = 0
+fvar(33) = 38
+
+[State 42100, At His Own Height]
+type = VarSet
+trigger1 = Time = 0
+fvar(34) = 0
+
+[State 42100, Every New Push Starts Slow]
+type = VarSet
+trigger1 = Time = 0
+trigger2 = fvar(31) != (command = "holdfwd") - (command = "holdback")
+trigger3 = fvar(32) != (command = "holddown") - (command = "holdup")
+fvar(35) = 0
+
+[State 42100, Forward Or Back]
+type = VarSet
+trigger1 = 1
+fvar(31) = (command = "holdfwd") - (command = "holdback")
+
+[State 42100, Up Or Down]
+type = VarSet
+trigger1 = 1
+fvar(32) = (command = "holddown") - (command = "holdup")
+
+[State 42100, The First Push Picks The Side]
+type = VarSet
+trigger1 = fvar(30) = 0 && (fvar(31) != 0 || fvar(32) != 0)
+fvar(33) = 38 * fvar(31)
+
+[State 42100, The First Push Picks The Height]
+type = VarSet
+trigger1 = fvar(30) = 0 && (fvar(31) != 0 || fvar(32) != 0)
+fvar(34) = 38 * fvar(32)
+
+[State 42100, Pushing Gathers Speed]
+type = VarAdd
+trigger1 = fvar(31) != 0 || fvar(32) != 0
+fvar(35) = 1
+
+[State 42100, Speed Of The Shadow]
+type = VarSet
+trigger1 = fvar(31) != 0 || fvar(32) != 0
+fvar(30) = Min(3.75 + fvar(35) * .32, 25) * ifelse(fvar(31) != 0 && fvar(32) != 0, .7071, 1)
+
+[State 42100, The Shadow Goes Sideways]
+type = VarAdd
+trigger1 = fvar(31) != 0
+fvar(33) = fvar(31) * fvar(30)
+
+[State 42100, The Shadow Goes Up And Down]
+type = VarAdd
+trigger1 = fvar(32) != 0
+fvar(34) = fvar(32) * fvar(30)
+
+[State 42100, Stay On The Stage]
+type = VarSet
+trigger1 = StageVar(Camera.BoundRight) > 1000
+fvar(33) = Max(Min(fvar(33), Max(StageFrontEdgeDist - ScreenWidth / 2 - 38, 0)), -Max(StageBackEdgeDist - ScreenWidth / 2 - 38, 0))
+
+[State 42100, Stay On The Screen]
+type = VarSet
+trigger1 = StageVar(Camera.BoundRight) <= 1000
+fvar(33) = Max(Min(fvar(33), Max(FrontEdgeDist - 10, 0)), -Max(BackEdgeDist - 10, 0))
+
+[State 42100, Stay Between The Sky And The Floor]
+type = VarSet
+trigger1 = 1
+fvar(34) = Max(Min(fvar(34), 238), -ifelse(StageVar(Camera.BoundRight) > 1000, 238, 75))
+
+[State 42100, The Camera Follows The Shadow]
+type = Zoom
+trigger1 = StageVar(Camera.BoundRight) > 1000
+scale = Min(1, 426.0 / (1.6 * Abs(fvar(33)) + 180 + 16 * fvar(30)))
+pos = Facing * ifelse(Abs(fvar(33)) < 688, fvar(33) / 2, fvar(33) - 344 * fvar(33) / Abs(fvar(33))), Min(fvar(34), 0)
+time = 2
+
+[State 42100, Focus Sound]
+type = PlaySnd
+trigger1 = Time % 60 = 0
+value = S760,0
+volume = 50
+channel = 6
+
+[State 42100, Aura]
+type = Explod
+trigger1 = Time = 1
+anim = 760
+id = 42102
+pos = 0,4
+sprpriority = 1
+removetime = -1
+bindtime = -1
+ownpal = 1
+scale = .3,.3
+trans = addalpha
+alpha = 140,256
+removeongethit = 1
+
+[State 42100, Aura Grows With The Ki]
+type = ModifyExplod
+trigger1 = Time > 1
+id = 42102
+scale = .3 + Min(Time, 60) * .006, .3 + Min(Time, 60) * .006
+
+[State 42100, Ki Gathers Around Him]
+type = Explod
+trigger1 = Time % 18 = 1
+anim = 42110
+id = 42100
+pos = 0,-40
+sprpriority = 3
+removetime = -2
+bindtime = -1
+ownpal = 1
+scale = .14 + Min(Time, 120) * .003, .14 + Min(Time, 120) * .003
+removeongethit = 1
+
+[State 42100, Landing Shadow]
+type = Explod
+trigger1 = Time = 1
+anim = 42101
+id = 42101
+postype = p1
+pos = fvar(33), fvar(34)
+sprpriority = 1
+removetime = -1
+bindtime = -1
+scale = 1, 1
+trans = addalpha
+alpha = 110,150
+removeongethit = 1
+
+[State 42100, Landing Shadow Follows The Aim]
+type = ModifyExplod
+trigger1 = Time > 1
+id = 42101
+pos = fvar(33), fvar(34)
+
+[State 42100, Release]
+type = ChangeState
+trigger1 = Time >= 1
+trigger1 = command != "hold_x" || command != "hold_y"
+value = 42101
+
+[Statedef 42101]
+type = U
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 42999
+sprpriority = 2
+
+[State 42101, Out Of Phase]
+type = NotHitBy
+trigger1 = Time <= 6
+value = SCA
+time = 1
+
+[State 42101, Clear]
+type = RemoveExplod
+trigger1 = Time = 0
+id = 42100
+
+[State 42101, Clear The Aura]
+type = RemoveExplod
+trigger1 = Time = 0
+id = 42102
+
+[State 42101, Clear The Shadow]
+type = RemoveExplod
+trigger1 = Time = 0
+id = 42101
+
+[State 42101, Vanish Sound]
+type = PlaySnd
+trigger1 = Time = 0
+value = S4000,0
+volume = 50
+
+[State 42101, Flash]
+type = Explod
+trigger1 = Time = 0 || Time = 3
+anim = 6666
+id = 42103
+pos = 0,-36
+sprpriority = 4
+removetime = 22
+bindtime = 1
+ownpal = 1
+scale = .5,.5
+
+[State 42101, Travel]
+type = PosAdd
+trigger1 = Time = 1
+x = fvar(33)
+y = fvar(34)
+
+[State 42101, Never Below The Floor]
+type = PosSet
+trigger1 = Time = 2 && Pos Y > 0
+y = 0
+
+[State 42101, Face The Foe]
+type = Turn
+trigger1 = Time = 3 && P2Dist X < 0
+
+[State 42101, Appear]
+type = ChangeAnim
+trigger1 = Time = 3
+value = 42102
+
+[State 42101, End]
+type = ChangeState
+trigger1 = Time = 6
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1

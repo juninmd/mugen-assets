@@ -1,0 +1,150 @@
+; One shot for every blast of ki: it looks for the nearest foe. The helper id picks the size:
+; 42310 bullet, 42311 right hand, 42312 left hand, 42313 small Big Bang, 42314 shot of the five, 42315 shot from above, 42316 shot of the shower.
+[Statedef 42310]
+type = S
+movetype = A
+physics = N
+juggle = 0
+ctrl = 0
+anim = 42999
+sprpriority = 3
+
+[State 42310, Damage]
+type = VarSet
+trigger1 = Time = 0
+var(1) = ifelse(IsHelper(42311),60, ifelse(IsHelper(42312),80, ifelse(IsHelper(42313),65, ifelse(IsHelper(42314),25, ifelse(IsHelper(42315),30, 10)))))
+
+[State 42310, Heavy Shot]
+type = VarSet
+trigger1 = Time = 0
+var(2) = IsHelper(42311) || IsHelper(42312) || IsHelper(42313)
+
+[State 42310, Look]
+type = ChangeAnim
+trigger1 = Time = 0
+value = ifelse(IsHelper(42313), 11225, ifelse(var(2), 11025, 7250))
+
+[State 42310, Turn To The Foe]
+type = Turn
+trigger1 = Time >= 3 && P2Life > 0 && P2Dist X < -5
+
+[State 42310, Aim X]
+type = VarSet
+trigger1 = P2Life > 0
+fvar(0) = P2Dist X
+
+[State 42310, Aim Y]
+type = VarSet
+trigger1 = P2Life > 0
+fvar(1) = P2Dist Y - 36
+
+[State 42310, Top Speed]
+type = VarSet
+trigger1 = Time = 0
+fvar(2) = ifelse(StageFrontEdgeDist > 1680, StageFrontEdgeDist / 60.0, 28)
+
+[State 42310, Distance]
+type = VarSet
+trigger1 = 1
+fvar(3) = sqrt(fvar(0) * fvar(0) + fvar(1) * fvar(1)) + .01
+
+[State 42310, Speed]
+type = VarSet
+trigger1 = 1
+fvar(4) = Min(Min(9 + Time * 1.2, fvar(2)), fvar(3))
+
+[State 42310, Launch]
+type = VelSet
+trigger1 = Time = 0
+x = 9
+y = ifelse(IsHelper(42315), 5, ifelse(var(2), 0, 2 * (floor(Root,Time / 4) % 3 - 1)))
+
+[State 42310, Chase The Nearest Foe]
+type = VelSet
+trigger1 = Time >= 3 && P2Life > 0
+x = fvar(4) * fvar(0) / fvar(3)
+y = fvar(4) * fvar(1) / fvar(3)
+
+[State 42310, Point Where It Flies]
+type = AngleDraw
+trigger1 = 1
+value = -Atan(Vel Y / (Abs(Vel X) + .01)) * 180 / pi
+
+[State 42310, Cover The Whole Step]
+type = ResizeClsn
+trigger1 = Time > 0
+clsn = 1
+index = -1
+value = Vel X * -1, 0, 0, 0
+time = 1
+
+[State 42310, Glow]
+type = Trans
+trigger1 = 1
+trans = add
+
+[State 42310, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 42310, Ki]
+type = HitDef
+triggerall = !MoveContact
+trigger1 = 1
+attr = A, SP
+animtype = heavy
+damage = var(1), Max(1, floor(var(1) / 4))
+hitflag = MAFDE
+guardflag = MA
+pausetime = 0, ifelse(var(2), 10, 4)
+sparkno = -1
+guard.sparkno = -1
+hitsound = S5, ifelse(var(2), 4, 5)
+guardsound = S6,0
+ground.type = Low
+ground.slidetime = ifelse(var(2), 20, 12)
+ground.hittime = ifelse(var(2), 22, 14)
+air.hittime = 20
+ground.velocity = ifelse(var(2), -5, -1.4), 0
+air.velocity = ifelse(var(2), -3, -1.3), ifelse(var(2), -3, -2)
+fall = 0
+air.juggle = 0
+getpower = 0,0
+sprpriority = 2
+
+[State 42310, Burst]
+type = ChangeState
+trigger1 = MoveContact
+trigger2 = Pos Y >= -3 && P2Life <= 0
+trigger3 = StageFrontEdgeDist < -25 && P2Life <= 0
+trigger4 = Time = 300
+value = 42319
+
+[Statedef 42319]
+type = S
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+sprpriority = 4
+
+[State 42319, Look]
+type = ChangeAnim
+trigger1 = Time = 0
+value = ifelse(IsHelper(42313), 11250, ifelse(var(2), 11050, 7275))
+
+[State 42319, Glow]
+type = Trans
+trigger1 = 1
+trans = add
+
+[State 42319, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 42319, End]
+type = DestroySelf
+trigger1 = Time > 1 && AnimTime = 0
+trigger2 = Time > 30

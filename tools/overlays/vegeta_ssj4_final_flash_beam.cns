@@ -1,0 +1,287 @@
+; The beam in three pieces of the author's drawing: the round start at the hands (42250), the straight part stretched to the edge
+; of the stage (42251), which is the one that hits, and the round front that runs ahead of it (42252).
+; fvar(20) where the straight part starts, fvar(21) height, fvar(22) thickness, var(20) full charge, var(21) time.
+[Statedef 42250]
+type = S
+movetype = I
+physics = N
+ctrl = 0
+anim = 42999
+sprpriority = 3
+
+[State 42250, Full Charge]
+type = VarSet
+trigger1 = Time = 0
+var(20) = Root,fvar(28) >= 1
+
+[State 42250, Hit Window]
+type = VarSet
+trigger1 = Time = 0
+var(21) = 70 + floor(44 * Root,fvar(28))
+
+[State 42250, Damage]
+type = VarSet
+trigger1 = Time = 0
+var(22) = 6 + floor(8 * Root,fvar(28) * Root,fvar(28))
+
+[State 42250, Thickness]
+type = VarSet
+trigger1 = Time = 0
+fvar(22) = .28 + .44 * Root,fvar(28)
+
+[State 42250, Start Of The Straight Part]
+type = VarSet
+trigger1 = Time = 0
+fvar(20) = 16 + 100 * fvar(22)
+
+[State 42250, Height]
+type = VarSet
+trigger1 = Time = 0
+fvar(21) = -44
+
+[State 42250, Look]
+type = ChangeAnim
+trigger1 = Time = 0
+value = 42250
+
+[State 42250, Bind]
+type = BindToRoot
+trigger1 = 1
+pos = 16, fvar(21)
+
+[State 42250, Straight Part]
+type = Helper
+trigger1 = Time = 0
+name = "Final Flash Stream"
+id = 42251
+stateno = 42251
+pos = 0,0
+postype = p1
+facing = 1
+ownpal = 1
+
+[State 42250, Sparks At The Hands]
+type = Explod
+triggerall = Time < var(21)
+trigger1 = Time % 9 = 1
+anim = 6666
+id = 42253
+pos = 4,0
+postype = p1
+bindtime = 1
+removetime = 20
+scale = .5 + fvar(22), .5 + fvar(22)
+facing = ifelse(Random < 500, 1, -1)
+sprpriority = 5
+ontop = 1
+ownpal = 1
+
+[State 42250, Fade]
+type = VarAdd
+trigger1 = Time > var(21) + 6
+fvar(12) = .05
+
+[State 42250, Colors]
+type = RemapPal
+trigger1 = 1
+source = 1,1
+dest = 1, ifelse(var(20), 10, 9)
+
+[State 42250, Size]
+type = AngleDraw
+trigger1 = 1
+scale = fvar(22), fvar(22) * (1 - fvar(12))
+
+[State 42250, Glow]
+type = Trans
+trigger1 = 1
+trans = addalpha
+alpha = ifelse(Time > var(21) + 4, 224 - (Time - var(21) - 4) * 14, 224), 256
+
+[State 42250, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 42250, Rumble]
+type = EnvShake
+trigger1 = Time < var(21) + 6 && Time % 5 = 0
+time = 5
+ampl = ifelse(var(20), -10, -6)
+
+[State 42250, Dark Sky]
+type = BGPalFX
+trigger1 = var(20)
+time = 2
+add = -150,-150,-150
+
+[State 42250, End]
+type = DestroySelf
+trigger1 = Time >= var(21) + 20
+trigger2 = Root,StateNo != 42201
+
+[Statedef 42251]
+type = S
+movetype = I
+physics = N
+juggle = 2
+ctrl = 0
+anim = 42999
+sprpriority = 3
+
+[State 42251, Full Charge]
+type = VarSet
+trigger1 = Time = 0
+var(20) = Parent,var(20)
+
+[State 42251, Hit Window]
+type = VarSet
+trigger1 = Time = 0
+var(21) = Parent,var(21)
+
+[State 42251, Damage]
+type = VarSet
+trigger1 = Time = 0
+var(22) = Parent,var(22)
+
+[State 42251, Start]
+type = VarSet
+trigger1 = Time = 0
+fvar(20) = Parent,fvar(20)
+
+[State 42251, Height]
+type = VarSet
+trigger1 = Time = 0
+fvar(21) = Parent,fvar(21)
+
+[State 42251, Thickness]
+type = VarSet
+trigger1 = Time = 0
+fvar(22) = Parent,fvar(22)
+
+[State 42251, Reach To The Edge Of The Stage]
+type = VarSet
+trigger1 = Time = 0
+fvar(24) = Max(ifelse(Root,StageFrontEdgeDist > 440, Root,StageFrontEdgeDist + 38, 475), fvar(20) + 75)
+
+[State 42251, Speed]
+type = VarSet
+trigger1 = Time = 0
+fvar(25) = Max(fvar(24) / 16.0, 30)
+
+[State 42251, Look]
+type = ChangeAnim
+trigger1 = Time = 0
+value = 42251
+
+[State 42251, Grow]
+type = VarSet
+trigger1 = 1
+fvar(26) = Min(fvar(20) + fvar(25) * (Time + 1), fvar(24))
+
+[State 42251, Stretch]
+type = VarSet
+trigger1 = 1
+fvar(28) = (fvar(26) - fvar(20)) / 344.0
+
+[State 42251, Bind]
+type = BindToRoot
+trigger1 = 1
+pos = fvar(20), fvar(21)
+
+[State 42251, Fade]
+type = VarAdd
+trigger1 = Time > var(21) + 6
+fvar(12) = .05
+
+[State 42251, Colors]
+type = RemapPal
+trigger1 = 1
+source = 1,1
+dest = 1, ifelse(var(20), 10, 9)
+
+[State 42251, Size]
+type = AngleDraw
+trigger1 = 1
+scale = fvar(28), fvar(22) * (1 - fvar(12))
+
+[State 42251, Hit From The Hands]
+type = ResizeClsn
+trigger1 = 1
+clsn = 1
+index = -1
+value = (8 - fvar(20)) / fvar(28), 0, 0, 0
+time = 1
+
+[State 42251, Glow]
+type = Trans
+trigger1 = 1
+trans = addalpha
+alpha = ifelse(Time > var(21) + 4, 224 - (Time - var(21) - 4) * 14, 224), 256
+
+[State 42251, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 42251, Head]
+type = Helper
+trigger1 = Time = 0
+name = "Final Flash Head"
+id = 42252
+stateno = 42252
+pos = 0,0
+postype = p1
+facing = 1
+ownpal = 1
+
+[State 42251, Active]
+type = StateTypeSet
+trigger1 = Time = 2
+movetype = A
+
+[State 42251, Idle]
+type = StateTypeSet
+trigger1 = Time > var(21)
+movetype = I
+
+[State 42251, Hit]
+type = HitDef
+trigger1 = Time = [2,var(21)]
+attr = A, SA
+animtype = heavy
+damage = var(22), 1
+hitflag = MAFDE
+guardflag = MA
+pausetime = 0,0
+sparkno = -1
+guard.sparkno = -1
+hitsound = S5, ifelse(Time > var(21) - 2, 4, 5)
+guardsound = S6,0
+ground.type = High
+ground.slidetime = 12
+ground.hittime = 15
+ground.velocity = ifelse(Time > var(21) - 2, -4, -1.3), ifelse(Time > var(21) - 2, -5, 0)
+air.velocity = ifelse(Time > var(21) - 2, -4, -1.3), ifelse(Time > var(21) - 2, -5, 0)
+fall = Time > var(21) - 2
+getpower = 0,0
+sprpriority = 3
+
+[State 42251, Burst]
+type = Explod
+triggerall = Time > var(21) - 2 && NumExplod(42254) = 0
+trigger1 = MoveContact
+anim = 7075
+id = 42254
+pos = 0,0
+postype = p2
+bindtime = 1
+removetime = 27
+scale = .5 + fvar(22), .5 + fvar(22)
+sprpriority = 5
+ownpal = 1
+
+[State 42251, End]
+type = DestroySelf
+trigger1 = Time >= var(21) + 20
+trigger2 = Root,NumHelper(42250) = 0

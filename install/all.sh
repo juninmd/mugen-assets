@@ -109,7 +109,7 @@ fetch "umf/Goku_God_UMF.zip" "umf/Goku_God_UMF.zip" "9b77a4df47399bfb7d9dd9738d9
 fetch "umf/Goku_SS2_UMF.zip" "umf/Goku_SS2_UMF.zip" "c652ea3e550cffb9cb07bf441814b81cea8b97e146c3e65dbac9c8456ee75b44" 8306946
 fetch "umf/Goku_SS3_UMF.zip" "umf/Goku_SS3_UMF.zip" "8d9e5025f42808e077dab6e0988326b3ea2b14121bc6fd2c3969ecdce61ad09a" 8434779
 fetch "umf/Goku_SS_UMF.zip" "umf/Goku_SS_UMF.zip" "ce4d178e0bc50e17e2a06c2dc8121dec4722d0d83ce4bcf361ed701c15b1af6b" 8593947
-fetch "umf/Goku_SSJ4_UMF.zip" "umf/Goku_SSJ4_UMF.zip" "5903e4af33ff64275ac514eb07f8c61692346a5b9def6e635f29da805295af97" 12424594
+fetch "umf/Goku_SSJ4_UMF.zip" "umf/Goku_SSJ4_UMF.zip" "df940250a26c8fd731aae22769936ea61819d164a7390cfcb2927d89b363b5fe" 12424782
 fetch "umf/Goku_SSJ4_Vision_UMF.zip" "umf/Goku_SSJ4_Vision_UMF.zip" "eac8751a1e89761b8ac7d233622eb11218febd57fdd76f3063b1cc9b1e3fb3d1" 2091559
 fetch "umf/Goku_UI_UMF.zip" "umf/Goku_UI_UMF.zip" "432ed04dc24869378bbc51caf007572fc28ca4395bc69d93226d3284740c6b9b" 7986147
 fetch "umf/GreenArrow_G_UMF.zip" "umf/GreenArrow_G_UMF.zip" "9e536e745e48ce4730efd6802384d3f4dd850512a91afddb3414e90453792dc5" 13284187
@@ -169,9 +169,10 @@ fetch "umf/Tsunade_UMF.zip" "umf/Tsunade_UMF.zip" "f5f975cb7316642d9fe70cd80b160
 fetch "umf/Valdric_UMF.zip" "umf/Valdric_UMF.zip" "1e6d8cdf33717f735b7e1229837934626fe38fb3633cab77fc80c8dd5c5319fa" 9934525
 fetch "umf/Vegeta_HD3_UMF.zip" "umf/Vegeta_HD3_UMF.zip" "2590c2f9bf5b82c957bb1ab2855e789fdbccce5a1b93782b500718c5d9c42db3" 1327269
 fetch "umf/Vegeta_HD_UMF.zip" "umf/Vegeta_HD_UMF.zip" "923ce3eb6fe21af2242b93a015cff1158b103ab2092b0bce70df8e35eb2387a8" 815940
-fetch "umf/Vegeta_Majin_UMF.zip" "umf/Vegeta_Majin_UMF.zip" "49d0749f472eb4e344b0619ff722ba0a284f07d14c8ff4970ea123d00e51ef7d" 11262693
+fetch "umf/Vegeta_Majin_UMF.zip" "umf/Vegeta_Majin_UMF.zip" "5a5d354d9984609cae122d326d5fd82dd98abba711fc92b4c9e430941f5eb9c8" 11262820
+fetch "umf/Vegeta_SSJ4_UMF.zip" "umf/Vegeta_SSJ4_UMF.zip" "aa07adf13d39aca9e355217123823c2acf8b3393c81c8d7a8ef45a7226a13bd7" 1347326
 fetch "umf/Venom_UMF.zip" "umf/Venom_UMF.zip" "dc22f2101fb281e9a6a0f9ac8bea700829e80852f7aee9c17dd077b0c312cd42" 29390569
 fetch "umf/Vespera_UMF.zip" "umf/Vespera_UMF.zip" "eca375757bc63ffcb742c48945f34f4d48558d047c7f24c56596daa642951bec" 642915
 fetch "umf/Volta_UMF.zip" "umf/Volta_UMF.zip" "fedf0bc711797b1e81a3436bbdfe391c215f00ce27b6c5242b09b68cf12d2740" 6778034
 fetch "umf/Wolverine_UMF.zip" "umf/Wolverine_UMF.zip" "2c99feb09e9c3054d0eda3f7f04e38d2a5b2e823034d23b5e003c7c574e42bf5" 4746898
-echo "pronto: 157 zips verificados em $out"
+echo "pronto: 158 zips verificados em $out"

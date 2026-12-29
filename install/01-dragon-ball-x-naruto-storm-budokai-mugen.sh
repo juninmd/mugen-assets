@@ -56,5 +56,5 @@ fetch "umf/Sasuke_Akatsuki_UMF.zip" "umf/Sasuke_Akatsuki_UMF.zip" "835c30120e409
 fetch "umf/Tobirama_UMF.zip" "umf/Tobirama_UMF.zip" "149c52e388d62697bc1a729f7b5bbe65ac78ad115b6b3dc6e7f7e70d33e9dbb6" 10630876
 fetch "umf/Trunks_Future_SS_UMF.zip" "umf/Trunks_Future_SS_UMF.zip" "3416201b5c7a062d15d6a1e3968314c4c9c9e3f0afc564bda99837739e00bd2e" 12457179
 fetch "umf/Tsunade_UMF.zip" "umf/Tsunade_UMF.zip" "f5f975cb7316642d9fe70cd80b1601ae132082db950a4332fbff5c16e99de725" 7374632
-fetch "umf/Vegeta_Majin_UMF.zip" "umf/Vegeta_Majin_UMF.zip" "49d0749f472eb4e344b0619ff722ba0a284f07d14c8ff4970ea123d00e51ef7d" 11262693
+fetch "umf/Vegeta_Majin_UMF.zip" "umf/Vegeta_Majin_UMF.zip" "5a5d354d9984609cae122d326d5fd82dd98abba711fc92b4c9e430941f5eb9c8" 11262820
 echo "pronto: 40 zips verificados em $out"

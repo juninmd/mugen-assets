@@ -1,0 +1,157 @@
+; Each ability has one input. The ones on two buttons also take over in the first ticks of the blow that the first button started.
+[Statedef -1]
+
+[State -1, Final Explosion]
+type = ChangeState
+value = 42900
+triggerall = !IsHelper && command = "final_explosion"
+triggerall = Form >= 2
+triggerall = Power >= 1500
+trigger1 = Ctrl
+trigger2 = StateNo = 3001
+trigger3 = (StateNo = [10200,10430] || StateNo = [10600,10630]) && MoveContact
+trigger4 = Time < 5 && (StateNo = [10200,10430] || StateNo = [10600,10630] || StateNo = 42300 || StateNo = 42500 || StateNo = 42600)
+
+[State -1, Final Flash]
+type = ChangeState
+value = 42200
+triggerall = !IsHelper && command = "final_flash"
+triggerall = Power >= 1000
+triggerall = NumHelper(42250) = 0
+trigger1 = Ctrl
+trigger2 = StateNo = 3001
+trigger3 = (StateNo = [10200,10430] || StateNo = [10600,10630]) && MoveContact
+trigger4 = Time < 5 && (StateNo = [10200,10430] || StateNo = [10600,10630] || StateNo = 42300 || StateNo = 42500 || StateNo = 42600)
+
+[State -1, Big Bang]
+type = ChangeState
+value = 42700
+triggerall = !IsHelper && command = "big_bang" && command != "m_vegeta_ssj4_ember_art"
+triggerall = Power >= 1000
+triggerall = NumHelper(42710) = 0
+trigger1 = Ctrl
+trigger2 = StateNo = 3001
+trigger3 = (StateNo = [10200,10430] || StateNo = [10600,10630]) && MoveContact
+trigger4 = Time < 5 && (StateNo = [10200,10430] || StateNo = [10600,10630] || StateNo = 42300 || StateNo = 42500 || StateNo = 42600)
+
+[State -1, Royal Sentence]
+type = ChangeState
+value = 42800
+triggerall = !IsHelper && command = "royal_sentence"
+triggerall = Power >= 1000
+trigger1 = Ctrl
+trigger2 = StateNo = 3001
+trigger3 = (StateNo = [10200,10430] || StateNo = [10600,10630]) && MoveContact
+trigger4 = Time < 5 && (StateNo = [10200,10430] || StateNo = [10600,10630] || StateNo = 42300 || StateNo = 42500 || StateNo = 42600)
+
+[State -1, Ki Teleport]
+type = ChangeState
+value = 42100
+triggerall = !IsHelper && command = "ki_teleport"
+trigger1 = Ctrl
+trigger2 = StateNo = 3001
+trigger3 = (StateNo = [10200,10430] || StateNo = [10600,10630]) && MoveContact
+trigger4 = Time < 5 && (StateNo = [10200,10430] || StateNo = [10600,10630] || StateNo = 42300 || StateNo = 42500 || StateNo = 42600)
+
+[State -1, Zanzoken Counter]
+type = ChangeState
+value = 42400
+triggerall = !IsHelper && command = "zanzoken_counter"
+trigger1 = Ctrl
+trigger2 = StateNo = 3001
+trigger3 = (StateNo = [10200,10430] || StateNo = [10600,10630]) && MoveContact
+trigger4 = Time < 5 && (StateNo = [10200,10430] || StateNo = [10600,10630] || StateNo = 42300 || StateNo = 42500 || StateNo = 42600)
+
+[State -1, Meteor Rush]
+type = ChangeState
+value = 42500
+triggerall = !IsHelper && command = "meteor_rush"
+triggerall = StateType != A
+triggerall = Power >= 500
+trigger1 = Ctrl
+trigger2 = StateNo = 3001
+trigger3 = (StateNo = [10200,10430] || StateNo = [10600,10630]) && MoveContact
+
+[State -1, Aimed Kick]
+type = ChangeState
+value = 42600
+triggerall = !IsHelper && command = "aimed_kick"
+triggerall = StateType = A
+trigger1 = Ctrl
+trigger2 = StateNo = 3001
+trigger3 = (StateNo = [10200,10430] || StateNo = [10600,10630]) && MoveContact
+
+[State -1, Ki Barrage]
+type = ChangeState
+value = 42300
+triggerall = !IsHelper && command = "ki_barrage" && command != "m_vegeta_ssj4_ember_step" && command != "m_vegeta_ssj4_ember_art"
+triggerall = Power >= 200
+trigger1 = Ctrl
+trigger2 = StateNo = 3001
+trigger3 = (StateNo = [10200,10430] || StateNo = [10600,10630]) && MoveContact
+
+[Statedef -2]
+
+[State -2, Final Flash From Afar]
+type = ChangeState
+triggerall = !IsHelper && AILevel > 0 && RoundState = 2 && Ctrl && P2Life > 0
+triggerall = Power >= 2200 && NumHelper(42250) = 0
+triggerall = P2BodyDist X > 160 && Abs(P2BodyDist Y) < 60
+trigger1 = Random < (AILevel * 100) / 4
+value = 42200
+
+[State -2, Big Bang From Afar]
+type = ChangeState
+triggerall = !IsHelper && AILevel > 0 && RoundState = 2 && Ctrl && P2Life > 0
+triggerall = Power >= 1500 && NumHelper(42710) = 0
+triggerall = P2BodyDist X > 110
+trigger1 = Random < (AILevel * 100) / 8
+value = 42700
+
+[State -2, Royal Sentence]
+type = ChangeState
+triggerall = !IsHelper && AILevel > 0 && RoundState = 2 && Ctrl && P2Life > 0
+triggerall = Power >= 1500
+triggerall = P2MoveType != A
+trigger1 = Random < (AILevel * 100) / 5
+value = 42800
+
+[State -2, Barrage From Afar]
+type = ChangeState
+triggerall = !IsHelper && AILevel > 0 && RoundState = 2 && Ctrl && P2Life > 0
+triggerall = Power >= 600
+triggerall = P2BodyDist X > 100
+trigger1 = Random < (AILevel * 100) / 40
+value = 42300
+
+[State -2, Meteor Rush On A Foe In Range]
+type = ChangeState
+triggerall = !IsHelper && AILevel > 0 && RoundState = 2 && Ctrl && P2Life > 0
+triggerall = Power >= 500 && StateType != A
+triggerall = P2BodyDist X = [20,250]
+trigger1 = Random < (AILevel * 100) / 36
+value = 42500
+
+[State -2, Kick From The Air]
+type = ChangeState
+triggerall = !IsHelper && AILevel > 0 && RoundState = 2 && Ctrl && P2Life > 0
+triggerall = StateType = A
+triggerall = P2BodyDist X < 200
+trigger1 = Random < (AILevel * 100) / 20
+value = 42600
+
+[State -2, Zanzoken Against An Attack]
+type = ChangeState
+triggerall = !IsHelper && AILevel > 0 && RoundState = 2 && Ctrl && P2Life > 0
+triggerall = P2MoveType = A
+triggerall = P2BodyDist X < 56
+trigger1 = Random < (AILevel * 100) / 24
+value = 42400
+
+[State -2, Final Explosion]
+type = ChangeState
+triggerall = !IsHelper && AILevel > 0 && RoundState = 2 && Ctrl && P2Life > 0
+triggerall = Form >= 2 && Power >= 1500
+triggerall = P2BodyDist X < 90
+trigger1 = Random < (AILevel * 100) / 12
+value = 42900

@@ -1310,8 +1310,8 @@
    "data": "9/9",
    "moves": "20/20"
   },
-  "bytes": 12424594,
-  "sha256": "5903e4af33ff64275ac514eb07f8c61692346a5b9def6e635f29da805295af97",
+  "bytes": 12424782,
+  "sha256": "df940250a26c8fd731aae22769936ea61819d164a7390cfcb2927d89b363b5fe",
   "zip": "umf/Goku_SSJ4_UMF.zip",
   "preview": "previews/umf/Goku_SSJ4_UMF.png"
  },
@@ -2202,10 +2202,26 @@
    "data": "9/9",
    "moves": "17/17"
   },
-  "bytes": 11262693,
-  "sha256": "49d0749f472eb4e344b0619ff722ba0a284f07d14c8ff4970ea123d00e51ef7d",
+  "bytes": 11262820,
+  "sha256": "5a5d354d9984609cae122d326d5fd82dd98abba711fc92b4c9e430941f5eb9c8",
   "zip": "umf/Vegeta_Majin_UMF.zip",
   "preview": "previews/umf/Vegeta_Majin_UMF.png"
+ },
+ {
+  "kind": "umf",
+  "name": "Vegeta_SSJ4_UMF",
+  "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+  "author": "OverMind (M.U.G.E.N); UMF conversion",
+  "title": "Vegeta SSJ4",
+  "parity": {
+   "result": "IDENTICAL",
+   "data": "9/9",
+   "moves": "52/52"
+  },
+  "bytes": 1347326,
+  "sha256": "aa07adf13d39aca9e355217123823c2acf8b3393c81c8d7a8ef45a7226a13bd7",
+  "zip": "umf/Vegeta_SSJ4_UMF.zip",
+  "preview": "previews/umf/Vegeta_SSJ4_UMF.png"
  },
  {
   "kind": "umf",

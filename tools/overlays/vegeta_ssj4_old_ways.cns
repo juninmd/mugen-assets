@@ -1,0 +1,36 @@
+; The scripts of the author's own CPU jump to these states without a command: each one leads to the ability that took its place.
+[Statedef 13000]
+type = S
+anim = 42700
+
+[State 13000, Big Bang]
+type = ChangeState
+trigger1 = 1
+value = 42700
+
+[Statedef 13500]
+type = S
+anim = 42700
+
+[State 13500, Big Bang]
+type = ChangeState
+trigger1 = 1
+value = 42700
+
+[Statedef 14000]
+type = S
+anim = 42400
+
+[State 14000, Zanzoken]
+type = ChangeState
+trigger1 = 1
+value = 42400
+
+[Statedef 15500]
+type = S
+anim = 42200
+
+[State 15500, Final Flash]
+type = ChangeState
+trigger1 = 1
+value = 42200

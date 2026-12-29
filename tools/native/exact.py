@@ -1,6 +1,7 @@
 """Fighters whose own moves stay as the author made them: exact conversion + exact/<Name>.toml (size, words, transformations, extra moves).
 
 An extra move uses the author's own pictures. `twins` swaps them for the pictures of the second look while the fighter wears it.
+`source` builds the fighter from the original of another one, and `remix` (remix.py) turns a look of that original into a fighter of its own.
 
 Usage: python tools/native/exact.py [Name ...]   (needs MUGEN2UMF, ffmpeg and oxipng, like build.py)
 """
@@ -18,10 +19,12 @@ from effects import Effects  # noqa: E402
 from inputs import assign  # noqa: E402
 from kit import BANK  # noqa: E402
 from ladder import links  # noqa: E402
+from look import dress  # noqa: E402
 from moves import Moves  # noqa: E402
 from pictures import squeeze  # noqa: E402
 from poses import Poses  # noqa: E402
 from readme import parity_line  # noqa: E402
+import remix  # noqa: E402
 from sounds import add_bank, compress  # noqa: E402
 from story import AURAS, COUNTS, EMBLEMS, LINE, MOTIVE, bonds, rivals, three_problem  # noqa: E402
 
@@ -100,7 +103,7 @@ def added(spec, folder, mugen):
         return {}, [], []
     kit = kit_for(spec, folder, mugen)
     original = commands(mugen["cmd"]["text"])
-    built = [kit.build(m, "super" if m.get("super") else "special") for m in spec["moves"]]
+    built = [{"cost": 0, **kit.build(m, "super" if m.get("super") else "special")} for m in spec["moves"]]
     supers = [m["id"] for m in built if m["kind"] == "super"]
     typed = assign([m["id"] for m in built if m["id"] not in supers], supers, [], original)
     for move in built:
@@ -125,11 +128,18 @@ def layer(spec, folder, base, rivalries, name=None):
             **({"scripts": {"cns": cns}} if cns else {})}
 
 
+def remixed(made, spec):
+    """The layer of the fighter with the one of its `remix` table, whose scripts come after the ones of the extra moves."""
+    own = remix.overlay(spec)
+    scripts = {**own["scripts"], "cns": [*made.get("scripts", {}).get("cns", []), *own["scripts"]["cns"]]}
+    return {**made, **own, "scripts": scripts, "moves": [*own["moves"], *made.get("moves", [])], "mugenAnims": {**made.get("mugenAnims", {}), **own["mugenAnims"]}}
+
+
 def readme(name, spec, folder):
     data, moves = parity_line(folder)
     extra = [m["name"] for m in [*spec.get("moves", []), *(f["move"] for f in spec.get("forms", []) if "move" in f)]]
     return "\n".join([
-        f"{spec['name']} UMF", "", f"Original M.U.G.E.N character by {spec['credit']} ({name}).",
+        f"{spec['name']} UMF", "", f"Original M.U.G.E.N character by {spec['credit']} ({spec.get('source', name)}).",
         "Art, animations, sounds and moves belong to their authors; personal, non-commercial use.", "",
         f"umf/2 fighter for ultimate-mugen, converted with tools/mugen2umf (exact mode): data sections identical {data}, original moves identical {moves}",
         "before the size change (parity.md). The sounds were re-encoded from WAV to Ogg Vorbis after that check.",
@@ -141,16 +151,20 @@ def readme(name, spec, folder):
 
 def make(name, out):
     spec = spec_of(name)
+    source = spec.get("source", name)
     with tempfile.TemporaryDirectory() as tmp:
         plain = os.path.join(tmp, "plain")
-        build.convert(name, plain, spec["name"])
+        build.convert(name, plain, spec["name"], source=source)
         with open(os.path.join(plain, f"{name.lower()}_umf.json"), encoding="utf-8") as fh:
             base = json.load(fh)
         extra = os.path.join(tmp, "extra.json")
+        made = layer(spec, plain, base, rivals(name, bonds()), name)
         with open(extra, "w", encoding="utf-8") as fh:
-            json.dump(layer(spec, plain, base, rivals(name, bonds()), name), fh, ensure_ascii=False)
-        build.convert(name, out, spec["name"], extra)
+            json.dump(remixed(made, spec) if "remix" in spec else made, fh, ensure_ascii=False)
+        build.convert(name, out, spec["name"], extra, source=source)
     path = os.path.join(out, f"{name.lower()}_umf.json")
+    if "remix" in spec:
+        remix.settle(path, os.path.join(out, "sprites"), spec)
     with open(path, "rb") as fh:
         clean = build.without_addresses(fh.read())
     json.loads(clean)
@@ -162,7 +176,8 @@ def make(name, out):
         add_bank(os.path.join(out, "sprites"), os.path.join(build.ROOT, "umf", spec["bank"] + ".zip"), BANK)
     with open(os.path.join(out, "README.txt"), "w", encoding="utf-8") as fh:
         fh.write(readme(name, spec, out))
-    build.author_notes(name, out)
+    build.author_notes(source, out)
+    dress(os.path.join(out, "sprites"), spec)
     squeeze(os.path.join(out, "sprites"))
     return out
 
