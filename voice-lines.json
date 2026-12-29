@@ -2748,7 +2748,7 @@
    "zip": "umf/Goku_Base_UMF.zip"
   },
   "Goku_Blue": {
-   "bytes": 8625330,
+   "bytes": 8625332,
    "color": "#3ac8ff",
    "element": "water",
    "id": "umf/Goku_Blue_UMF",
@@ -3217,7 +3217,7 @@
    "zip": "umf/Goku_SSJ4_Vision_UMF.zip"
   },
   "Goku_UI": {
-   "bytes": 7986193,
+   "bytes": 7986195,
    "color": "#dce6ff",
    "element": "",
    "id": "umf/Goku_UI_UMF",

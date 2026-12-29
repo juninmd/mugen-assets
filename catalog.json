@@ -1230,8 +1230,8 @@
    "data": "9/9",
    "moves": "17/17"
   },
-  "bytes": 8625330,
-  "sha256": "c1e086f95c910907adec411ebfc9856159544b1175304a2f8ae6296bda57d810",
+  "bytes": 8625332,
+  "sha256": "0a794e11dd90063cff01e957a6a7722c771f76a8cc94102d73bc118c6125840e",
   "zip": "umf/Goku_Blue_UMF.zip",
   "preview": "previews/umf/Goku_Blue_UMF.png"
  },
@@ -1342,8 +1342,8 @@
    "data": "9/9",
    "moves": "17/17"
   },
-  "bytes": 7986193,
-  "sha256": "866088513d3dc41bb0cdbf5807ab45b1e37821c480d0b113f03cf0ea76267475",
+  "bytes": 7986195,
+  "sha256": "b17f77ffb21781277d3f162d7b668ce18f8ece2b827bd327f62cb143e18e6907",
   "zip": "umf/Goku_UI_UMF.zip",
   "preview": "previews/umf/Goku_UI_UMF.png"
  },

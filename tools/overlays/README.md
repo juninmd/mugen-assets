@@ -61,5 +61,5 @@ Every ability has one input of its own and no two inputs share an ability. `tool
 | File | What it does |
 | --- | --- |
 | `goku_kit_full_power.cns` | the power-up of the forms that have no fire aura of their own |
-| `goku_after_ssj5.cns` | Blue and Ultra Instinct do not keep the defense of the Super Saiyan 5 they came from |
+| `goku_after_ssj5.cns` | Blue and Ultra Instinct swap the defense of the Super Saiyan 5 they came from for the one of their own step |
 | `goku_ui_instinct.cns` | Ultra Instinct dodges by itself while he stands with no direction held. After 6 dodges in a row (9 as True Ultra Instinct, who also strikes back) he needs 2 seconds of breath. Throws still catch him |

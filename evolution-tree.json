@@ -1,7 +1,7 @@
 {
  "chains": [
   {
-   "bytes": 70325681,
+   "bytes": 70325685,
    "id": "Goku_Base",
    "name": "Cadeia do Goku",
    "power": 3000,
@@ -197,7 +197,7 @@
     {
      "accent": "#e0f8ff",
      "attack": 1.0,
-     "bytes": 8625330,
+     "bytes": 8625332,
      "color": "#3ac8ff",
      "cost": 500,
      "cost_to_end": 500,
@@ -223,14 +223,14 @@
      "remaining": 500,
      "required": true,
      "series": "",
-     "sha256": "c1e086f95c910907adec411ebfc9856159544b1175304a2f8ae6296bda57d810",
+     "sha256": "0a794e11dd90063cff01e957a6a7722c771f76a8cc94102d73bc118c6125840e",
      "title": "Goku Super Saiyan Blue",
      "zip": "umf/Goku_Blue_UMF.zip"
     },
     {
      "accent": "#8ab8ff",
      "attack": 1.0,
-     "bytes": 7986193,
+     "bytes": 7986195,
      "color": "#e0ecff",
      "cost": 500,
      "cost_to_end": 0,
@@ -256,7 +256,7 @@
      "remaining": 0,
      "required": true,
      "series": "",
-     "sha256": "866088513d3dc41bb0cdbf5807ab45b1e37821c480d0b113f03cf0ea76267475",
+     "sha256": "b17f77ffb21781277d3f162d7b668ce18f8ece2b827bd327f62cb143e18e6907",
      "title": "Goku Ultra Instinct",
      "zip": "umf/Goku_UI_UMF.zip"
     }
@@ -3741,7 +3741,7 @@
   }
  ],
  "totals": {
-  "chain_bytes": 83731710,
+  "chain_bytes": 83731714,
   "chain_zips": 11,
   "chains": 2,
   "cost_overrides": 1,

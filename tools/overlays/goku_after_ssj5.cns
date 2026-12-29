@@ -3,4 +3,4 @@
 [State -2, The Skin Of Super Saiyan 5 Stays Behind]
 type = DefenceMulSet
 trigger1 = !IsHelper && Form = 0 && DefenceMul > 1.5
-value = 1
+value = 1.3
