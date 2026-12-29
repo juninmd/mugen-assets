@@ -1,7 +1,7 @@
 {
  "fighters": {
   "Aquaman": {
-   "bytes": 3174808,
+   "bytes": 3174818,
    "color": "#2fb4e8",
    "element": "water",
    "id": "umf/Aquaman_UMF",
@@ -805,7 +805,7 @@
    "zip": "umf/Buckus_Ghostkick_UMF.zip"
   },
   "Buckus_Haggar": {
-   "bytes": 6694266,
+   "bytes": 6694279,
    "color": "#ffb03a",
    "element": "earth",
    "id": "umf/Buckus_Haggar_UMF",
@@ -939,7 +939,7 @@
    "zip": "umf/Buckus_Marrow_UMF.zip"
   },
   "Buckus_Ortega": {
-   "bytes": 5319874,
+   "bytes": 5319880,
    "color": "#ff7a2a",
    "element": "fire",
    "id": "umf/Buckus_Ortega_UMF",
@@ -1140,7 +1140,7 @@
    "zip": "umf/Buckus_Sean_UMF.zip"
   },
   "Buckus_Tiger": {
-   "bytes": 5757195,
+   "bytes": 5757206,
    "color": "#ffa02a",
    "element": "fire",
    "id": "umf/Buckus_Tiger_UMF",
@@ -1542,7 +1542,7 @@
    "zip": "umf/Cell_Perfect_Form_UMF.zip"
   },
   "Choujin_Android16": {
-   "bytes": 1837105,
+   "bytes": 1837110,
    "color": "#ff5a3a",
    "element": "earth",
    "id": "umf/Choujin_Android16_UMF",
@@ -1743,7 +1743,7 @@
    "zip": "umf/Choujin_Bristol_UMF.zip"
   },
   "Choujin_Daimaoh": {
-   "bytes": 2180268,
+   "bytes": 2180273,
    "color": "#a84aff",
    "element": "",
    "id": "umf/Choujin_Daimaoh_UMF",
@@ -2011,7 +2011,7 @@
    "zip": "umf/Cyclops_UMF.zip"
   },
   "Darkseid": {
-   "bytes": 2114211,
+   "bytes": 2114219,
    "color": "#ff2a2a",
    "element": "",
    "id": "umf/Darkseid_UMF",
@@ -2078,7 +2078,7 @@
    "zip": "umf/Darkseid_UMF.zip"
   },
   "Deadpool": {
-   "bytes": 6728519,
+   "bytes": 6728528,
    "color": "#ff3a3a",
    "element": "fire",
    "id": "umf/Deadpool_UMF",
@@ -2346,7 +2346,7 @@
    "zip": "umf/Doctor_Doom_UMF.zip"
   },
   "Freezer_4_Form": {
-   "bytes": 14147591,
+   "bytes": 14147600,
    "color": "#c86aff",
    "element": "",
    "id": "umf/Freezer_4_Form_UMF",
@@ -3485,7 +3485,7 @@
    "zip": "umf/Hawkeye_UMF.zip"
   },
   "Hiruzen": {
-   "bytes": 8067290,
+   "bytes": 8067300,
    "color": "#ff8a2a",
    "element": "fire",
    "id": "umf/Hiruzen_UMF",
@@ -3552,7 +3552,7 @@
    "zip": "umf/Hiruzen_UMF.zip"
   },
   "IncredibleHulk": {
-   "bytes": 5479549,
+   "bytes": 5479556,
    "color": "#6ae04a",
    "element": "earth",
    "id": "umf/IncredibleHulk_UMF",
@@ -3887,7 +3887,7 @@
    "zip": "umf/JohnStewartwil_UMF.zip"
   },
   "Kid_Buu": {
-   "bytes": 11383263,
+   "bytes": 11383273,
    "color": "#ff6ac8",
    "element": "",
    "id": "umf/Kid_Buu_UMF",
@@ -3954,7 +3954,7 @@
    "zip": "umf/Kid_Buu_UMF.zip"
   },
   "Krilin": {
-   "bytes": 10801216,
+   "bytes": 10801226,
    "color": "#ffe04a",
    "element": "",
    "id": "umf/Krilin_UMF",
@@ -4356,7 +4356,7 @@
    "zip": "umf/MvC2_Iori_UMF.zip"
   },
   "MvC2_Sonson": {
-   "bytes": 15350498,
+   "bytes": 15350507,
    "color": "#ffb03a",
    "element": "fire",
    "id": "umf/MvC2_Sonson_UMF",
@@ -4490,7 +4490,7 @@
    "zip": "umf/MvC_DeathstrokeEO_UMF.zip"
   },
   "MvC_Harley_Quinn": {
-   "bytes": 8295134,
+   "bytes": 8295145,
    "color": "#ff5aa0",
    "element": "fire",
    "id": "umf/MvC_Harley_Quinn_UMF",
@@ -4959,7 +4959,7 @@
    "zip": "umf/Pain_UMF.zip"
   },
   "Piccolo": {
-   "bytes": 9376936,
+   "bytes": 9376947,
    "color": "#ffe04a",
    "element": "",
    "id": "umf/Piccolo_UMF",
@@ -5160,7 +5160,7 @@
    "zip": "umf/Shazam_G_UMF.zip"
   },
   "Silver_surfer": {
-   "bytes": 8737899,
+   "bytes": 8737908,
    "color": "#c8e0ff",
    "element": "",
    "id": "umf/Silver_surfer_UMF",
@@ -5428,7 +5428,7 @@
    "zip": "umf/Supergirl_UMF.zip"
   },
   "Thanos": {
-   "bytes": 17753124,
+   "bytes": 17753129,
    "color": "#a86aff",
    "element": "",
    "id": "umf/Thanos_UMF",
@@ -5897,7 +5897,7 @@
    "zip": "umf/Vegeta_Majin_UMF.zip"
   },
   "Venom": {
-   "bytes": 29390222,
+   "bytes": 29390230,
    "color": "#8a8ac8",
    "element": "",
    "id": "umf/Venom_UMF",
@@ -5964,7 +5964,7 @@
    "zip": "umf/Venom_UMF.zip"
   },
   "Wolverine": {
-   "bytes": 4746537,
+   "bytes": 4746545,
    "color": "#ffd23a",
    "element": "earth",
    "id": "umf/Wolverine_UMF",
@@ -6031,7 +6031,7 @@
    "zip": "umf/Wolverine_UMF.zip"
   },
   "bane": {
-   "bytes": 11579571,
+   "bytes": 11579577,
    "color": "#6aff5a",
    "element": "earth",
    "id": "umf/bane_UMF",
@@ -6165,7 +6165,7 @@
    "zip": "umf/blackadam_UMF.zip"
   },
   "doomsday": {
-   "bytes": 5928623,
+   "bytes": 5928631,
    "color": "#c8b09a",
    "element": "earth",
    "id": "umf/doomsday_UMF",

@@ -1,14 +1,14 @@
 {
  "generated_by": "tools/pack_atlas.py",
  "zips": 158,
- "bytes": 1026682591,
+ "bytes": 1026682779,
  "packs": [
   {
    "name": "Dragon Ball x Naruto Storm Budokai Mugen",
    "short": "Dragon Ball x Naruto",
    "url": "https://archive.org/details/dragon-ball-x-naruto-storm-budokai-mugen",
    "zips": 40,
-   "bytes": 342655981,
+   "bytes": 342656031,
    "kinds": {
     "stages": {
      "zips": 8,
@@ -16,7 +16,7 @@
     },
     "umf": {
      "zips": 32,
-     "bytes": 314679972
+     "bytes": 314680022
     }
    },
    "music": 8,
@@ -39,7 +39,7 @@
    "short": "DC",
    "url": "https://archive.org/details/dc-comics-mugenation-project-for-android-pc-unotag.-7z",
    "zips": 21,
-   "bytes": 138474477,
+   "bytes": 138474520,
    "kinds": {
     "stages": {
      "zips": 5,
@@ -47,7 +47,7 @@
     },
     "umf": {
      "zips": 16,
-     "bytes": 115263613
+     "bytes": 115263656
     }
    },
    "music": 5,
@@ -83,7 +83,7 @@
    "short": "Marvel",
    "url": "https://archive.org/details/marvel-mugenation-project-2021-for-android-pc.-7z",
    "zips": 23,
-   "bytes": 187078449,
+   "bytes": 187078495,
    "kinds": {
     "stages": {
      "zips": 5,
@@ -91,7 +91,7 @@
     },
     "umf": {
      "zips": 18,
-     "bytes": 166375265
+     "bytes": 166375311
     }
    },
    "music": 4,
@@ -126,11 +126,11 @@
    "short": "Ferchogt X",
    "url": "https://archive.org/details/ferchogt-x-mugen-characters",
    "zips": 2,
-   "bytes": 40266235,
+   "bytes": 40266244,
    "kinds": {
     "umf": {
      "zips": 2,
-     "bytes": 40266235
+     "bytes": 40266244
     }
    },
    "music": 0,
@@ -148,11 +148,11 @@
    "short": "Buckus",
    "url": "https://archive.org/details/Buckus-mugen-characters",
    "zips": 16,
-   "bytes": 106255818,
+   "bytes": 106255848,
    "kinds": {
     "umf": {
      "zips": 16,
-     "bytes": 106255818
+     "bytes": 106255848
     }
    },
    "music": 0,
@@ -174,7 +174,7 @@
    "short": "Choujin",
    "url": "https://archive.org/details/choujin-mugen-stuff",
    "zips": 18,
-   "bytes": 12914531,
+   "bytes": 12914541,
    "kinds": {
     "stages": {
      "zips": 12,
@@ -182,7 +182,7 @@
     },
     "umf": {
      "zips": 6,
-     "bytes": 11886305
+     "bytes": 11886315
     }
    },
    "music": 0,

@@ -25,12 +25,12 @@ fetch "umf/Buckus_Dudley_UMF.zip" "umf/Buckus_Dudley_UMF.zip" "1ef3990a061cf5412
 fetch "umf/Buckus_Eins_UMF.zip" "umf/Buckus_Eins_UMF.zip" "3507c513e85aad4b00f0e2c8c1c763e7724ab59fa475aeb2e2cb1e07771cc807" 5512340
 fetch "umf/Buckus_Gambit_UMF.zip" "umf/Buckus_Gambit_UMF.zip" "8d58b9564a32367f370055c51c73f5bb31e71a52661edb7b1094138e8138d2ff" 6280399
 fetch "umf/Buckus_Ghostkick_UMF.zip" "umf/Buckus_Ghostkick_UMF.zip" "e7b5863c30a0eefa93105e24c3d364933f6d04013cb743b116c28e60bb802d04" 5480155
-fetch "umf/Buckus_Haggar_UMF.zip" "umf/Buckus_Haggar_UMF.zip" "05aed903804c5bd508c412a371e2978a011752a1c5831ecce4964d63db9b6041" 6694266
+fetch "umf/Buckus_Haggar_UMF.zip" "umf/Buckus_Haggar_UMF.zip" "15f3f6f64eeac5bc9cc6b173432e5047398ae2d7c2632413a30f62169e88c892" 6694279
 fetch "umf/Buckus_Marrow_UMF.zip" "umf/Buckus_Marrow_UMF.zip" "ceeaec1e025d60d49f2705c78d305e2489b2fbb515fb966c7e59ec1bbf31bdc8" 5574434
-fetch "umf/Buckus_Ortega_UMF.zip" "umf/Buckus_Ortega_UMF.zip" "37cbd22714807170a35603e8f57ba22d31b0bc278e990e545d2a6759f4a233b0" 5319874
+fetch "umf/Buckus_Ortega_UMF.zip" "umf/Buckus_Ortega_UMF.zip" "820af9c6f2cdb2c23767dc7c388663eba7fc47774ad9af102b4bd0aa0e6c3e2c" 5319880
 fetch "umf/Buckus_Scorp_UMF.zip" "umf/Buckus_Scorp_UMF.zip" "9555e0641e14496df6578857a01e4e080385a62e9ce5890597472bd65eab7a9e" 5012461
 fetch "umf/Buckus_Sean_UMF.zip" "umf/Buckus_Sean_UMF.zip" "f5cd44416b6cbf68b6ce0f7736e285202b07df68051d7cd42c1beae5ed410152" 7363205
-fetch "umf/Buckus_Tiger_UMF.zip" "umf/Buckus_Tiger_UMF.zip" "19d80091b462c8c5e48ea0c2ed553f1be097a7860c05d6e5003312597f1981ba" 5757195
+fetch "umf/Buckus_Tiger_UMF.zip" "umf/Buckus_Tiger_UMF.zip" "85a5a992ec9fb7817812add177aa6d66bf3b3951618f4fecc02bae56bce3949b" 5757206
 fetch "umf/Buckus_Yang_UMF.zip" "umf/Buckus_Yang_UMF.zip" "9903eb99dc262385659dbef5d7660009c151d52173247a9315b0699a8273e45c" 6622216
 fetch "umf/Buckus_Yun_UMF.zip" "umf/Buckus_Yun_UMF.zip" "ef1f20fe6a55771d764afb15dfef0b1c94fbfc2d297191941bf1600dceabe278" 7545530
 echo "pronto: 16 zips verificados em $out"
