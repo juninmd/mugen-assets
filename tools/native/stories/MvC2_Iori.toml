@@ -6,7 +6,7 @@ element = "fire"
 emblem = "moon"
 color = "#a83aff"
 accent = "#ff6ab0"
-line = ["This color cost my family its years. Look closely.", "Esta cor custou anos de vida à minha família. Olhe bem.", "Este color le costó años de vida a mi familia. Míralo bien."]
+line = ["This fire is the curse of the Yagami clan!", "Este fogo é a maldição do clã Yagami!", "¡Este fuego es la maldición del clan Yagami!"]
 move = { do = "blink", name = "Offbeat Step", pose = 1200 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "dark"
 emblem = "eclipse"
 color = "#7a1ad0"
 accent = "#ff1a3a"
-line = ["Kyo... no... the blood... it is laughing...", "Kyo... não... o sangue... está rindo...", "Kyo... no... la sangre... se está riendo..."]
+line = ["Kyo... The blood... Graaah!", "Kyo... O sangue... Graaah!", "Kyo... La sangre... ¡Graaah!"]
 move = { do = "rush", name = "Eight Generations' Howl", pose = [1200, 1201, 1310, 1400], speed = 7, drain = 40 }
 
 [extra]
@@ -26,17 +26,17 @@ toss = 1210
 
 [lines]
 intro = [
-  ["You are standing between me and one man. Move, or don't.", "Você está entre mim e um homem. Saia, ou fique.", "Estás entre un hombre y yo. Apártate, o quédate."],
-  ["I tuned the bass an hour ago. My hands want something else.", "Afinei o baixo há uma hora. Minhas mãos querem outra coisa.", "Afiné el bajo hace una hora. Mis manos quieren otra cosa."],
+  ["I only want Kyo. Get out of my way or die.", "Eu só quero o Kyo. Saia do caminho ou morra.", "Solo quiero a Kyo. Apártate o muere."],
+  ["You will burn in my purple flames.", "Você vai queimar nas minhas chamas púrpuras.", "Vas a arder en mis llamas púrpuras."],
 ]
 taunt = [
-  ["You talk like a drummer. Loud, and always late.", "Você fala como baterista. Alto e sempre atrasado.", "Hablas como un baterista. Fuerte y siempre tarde."],
+  ["What's wrong? Are you afraid of me?", "O que foi? Está com medo de mim?", "¿Qué pasa? ¿Me tienes miedo?"],
   ["Don't mistake my boredom for mercy.", "Não confunda meu tédio com piedade.", "No confundas mi aburrimiento con piedad."],
 ]
 win = [
-  ["Nobody claps after my solo. They are not able to.", "Ninguém aplaude depois do meu solo. Não conseguem.", "Nadie aplaude después de mi solo. No pueden."],
-  ["Wrong man. Wrong fire. What a waste of a night.", "Homem errado. Chama errada. Que noite perdida.", "Hombre equivocado. Fuego equivocado. Qué noche perdida."],
+  ["Ha ha ha! Remember the moon every time you see it!", "Ha ha ha! Sempre que olhar a lua, lembre-se de mim!", "¡Ja, ja, ja! ¡Cada vez que mires la luna, acuérdate de mí!"],
+  ["Kyo, wait for me. You are next.", "Kyo, espere por mim. Você é o próximo.", "Kyo, espérame. Tú eres el siguiente."],
 ]
 low = [
-  ["Cough... this blood isn't yours to spill. It's Orochi's.", "Cof... não é você quem derrama este sangue. É Orochi.", "Cof... no eres tú quien derrama esta sangre. Es Orochi."],
+  ["The blood of Orochi... It burns inside me!", "O sangue de Orochi... Ele queima dentro de mim!", "La sangre de Orochi... ¡Arde dentro de mí!"],
 ]

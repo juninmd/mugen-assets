@@ -49,8 +49,8 @@ b = "Buckus_Axel"
 kind = "friend"
 a_opens = ["Stone! The police chief's chair is still empty, you know.", "Stone! A cadeira de chefe de polícia continua vaga, viu?", "¡Stone! La silla de jefe de policía sigue vacía, ¿sabes?"]
 b_answers = ["I'd have to wear a shirt with sleeves, Mayor. No deal.", "Eu teria que usar camisa com manga, prefeito. Nem pensar.", "Tendría que usar camisa con mangas, alcalde. Ni hablar."]
-b_opens = ["My city, your city. Same garbage, different trucks.", "Minha cidade, sua cidade. Mesmo lixo, caminhões diferentes.", "Mi ciudad, tu ciudad. Misma basura, distintos camiones."]
-a_answers = ["Then let's compare arms, son. I mean recycling programs!", "Então vamos comparar braços, filho. Quer dizer, coleta seletiva!", "Pues comparemos brazos, hijo. Digo, ¡planes de reciclaje!"]
+b_opens = ["Your city and mine have the same problem: too many gangs.", "A sua cidade e a minha têm o mesmo problema: gangues demais.", "Tu ciudad y la mía tienen el mismo problema: las pandillas."]
+a_answers = ["Then let's train together and clean up both!", "Então vamos treinar juntos e limpar as duas!", "¡Entonces entrenemos juntos y limpiemos las dos!"]
 
 [[bond]]
 a = "Buckus_Haggar"
@@ -155,10 +155,10 @@ a_answers = ["Mine doesn't have wheels, so nothing can fall off! Ready?", "A min
 a = "MvC2_Sonson"
 b = "Choujin_Biohazard"
 kind = "enemy"
-a_opens = ["It smells like home did, before I left. It was YOU!", "Tem o mesmo cheiro da vila quando eu parti. Foi VOCÊ!", "Huele como la aldea cuando me fui. ¡Fuiste TÚ!"]
-b_answers = ["Match found: village strain. Reaction: familiar.", "Amostra compatível: cepa da vila. Reação: familiar.", "Coincidencia: cepa de la aldea. Reacción: familiar."]
-b_opens = ["Unknown primate detected. Immunity: unacceptable.", "Primata desconhecido. Imunidade: inaceitável.", "Primate desconocido. Inmunidad: inaceptable."]
-a_answers = ["I'm immune? Then the cure has been in my tail all along!", "Sou imune? Então a cura estava no meu rabo o tempo todo!", "¿Soy inmune? ¡Entonces la cura siempre estuvo en mi cola!"]
+a_opens = ["You're the one who made my village sick!", "Foi você que deixou a minha vila doente!", "¡Tú enfermaste a mi aldea!"]
+b_answers = ["Village infection: successful. Next target: you.", "Infecção da vila: concluída. Próximo alvo: você.", "Infección de la aldea: completa. Próximo objetivo: tú."]
+b_opens = ["Unknown species. Immunity detected.", "Espécie desconhecida. Imunidade detectada.", "Especie desconocida. Inmunidad detectada."]
+a_answers = ["I'm immune? Then I can save everyone!", "Eu sou imune? Então posso salvar todo mundo!", "¿Soy inmune? ¡Entonces puedo salvar a todos!"]
 
 [[bond]]
 a = "Buckus_Haggar"
@@ -174,9 +174,9 @@ a = "Rikard_Kyashan"
 b = "Choujin_Biohazard"
 kind = "enemy"
 a_opens = ["There is no blood in me for you to take.", "Não há sangue em mim para você tomar.", "No hay sangre en mí que puedas tomar."]
-b_answers = ["Host rejected. Memory of a host: delicious.", "Hospedeiro rejeitado. Lembrança de hospedeiro: deliciosa.", "Huésped rechazado. Recuerdo de un huésped: delicioso."]
-b_opens = ["Metal canine located. The pack requests an introduction.", "Canino de metal localizado. A matilha quer conhecê-lo.", "Canino de metal localizado. La jauría quiere conocerlo."]
-a_answers = ["Flender breathes fire. Let them come and say hello.", "Flender cospe fogo. Que venham dar um oi.", "Flender escupe fuego. Que vengan a saludar."]
+b_answers = ["Host has no blood. Infection impossible. Eliminate.", "Hospedeiro sem sangue. Infecção impossível. Eliminar.", "Huésped sin sangre. Infección imposible. Eliminar."]
+b_opens = ["Metal organism located. Threat to the virus.", "Organismo de metal localizado. Ameaça ao vírus.", "Organismo de metal localizado. Amenaza para el virus."]
+a_answers = ["I will wipe you out before you hurt anyone else.", "Vou eliminar você antes que machuque mais alguém.", "Te eliminaré antes de que lastimes a alguien más."]
 
 [[bond]]
 a = "Choujin_Bristol"
@@ -185,7 +185,7 @@ kind = "enemy"
 a_opens = ["Two gentlemen and a single exit. How very awkward.", "Dois cavalheiros e uma só saída. Que situação.", "Dos caballeros y una sola salida. Qué incómodo."]
 b_answers = ["One gentleman, sir. The other hides a pistol at tea.", "Um cavalheiro, senhor. O outro traz pistola para o chá.", "Un caballero, señor. El otro trae una pistola al té."]
 b_opens = ["I know that aftershave. You were at my father's auction.", "Conheço essa colônia. Esteve no leilão do meu pai.", "Conozco esa colonia. Estuvo en la subasta de mi padre."]
-a_answers = ["I drove the car away myself. Exquisite clutch.", "Fui eu quem saiu dirigindo o carro. Embreagem deliciosa.", "Yo mismo me llevé el auto. Un embrague exquisito."]
+a_answers = ["It was me who drove his car away. A lovely machine.", "Fui eu quem levou o carro dele. Uma bela máquina.", "Fui yo quien se llevó su coche. Una bella máquina."]
 
 [[bond]]
 a = "Rikard_Sachiel"

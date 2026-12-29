@@ -6,7 +6,7 @@ element = "dark"
 emblem = "crown"
 color = "#c86aff"
 accent = "#ffffff"
-line = ["I dislike sweating. You will be billed for this.", "Detesto suar. Isto será cobrado de você.", "Detesto sudar. Esto se te cobrará."]
+line = ["This is one hundred percent of my power! Die!", "Estes são os cem por cento do meu poder! Morra!", "¡Este es el cien por cien de mi poder! ¡Muere!"]
 move = { do = "throw", name = "Imperial Disdain", pose = 210, toss = 210 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "light"
 emblem = "crown"
 color = "#ffd23a"
 accent = "#c86aff"
-line = ["Four months of training, my first ever. Gold felt fitting.", "Quatro meses de treino, os primeiros da vida. Dourado combinou.", "Cuatro meses de entrenamiento, los primeros. El dorado me va bien."]
+line = ["I trained for the first time in my life. Admire my gold!", "Treinei pela primeira vez na vida. Admire o meu dourado!", "Entrené por primera vez en mi vida. ¡Admira mi dorado!"]
 move = { do = "beam", name = "Gilded Sentence", pose = 1000, color = "#ffd23a" }
 
 [extra]
@@ -25,7 +25,7 @@ stance = 0
 pose = 210
 
 [lines]
-intro = [["What a charming planet. Which buyer should I call?", "Que planeta encantador. Para qual comprador eu ligo?", "Qué planeta tan encantador. ¿A qué comprador llamo?"], ["Do introduce yourself. I like to know what I erase.", "Apresente-se, por favor. Gosto de saber o que eu apago.", "Preséntate, por favor. Me gusta saber qué borro."]]
-taunt = [["My, what spirit. My soldiers had it too, on day one.", "Ora, quanto ânimo. Meus soldados também tinham, no primeiro dia.", "Vaya, qué ánimo. Mis soldados también lo tenían, el primer día."], ["You blinked. That was two chances wasted.", "Você piscou. Foram duas chances jogadas fora.", "Parpadeaste. Fueron dos oportunidades perdidas."]]
-win = [["Sold. Demolition included in the price.", "Vendido. Demolição incluída no preço.", "Vendido. La demolición está incluida en el precio."], ["And my throne did not even get cold.", "E meu trono nem chegou a esfriar.", "Y mi trono ni siquiera se enfrió."]]
-low = [["You dare make me raise my voice? Me?!", "Você ousa me fazer levantar a voz? A mim?!", "¿Te atreves a hacerme alzar la voz? ¡¿A mí?!"]]
+intro = [["I am Frieza, emperor of the universe. You may tremble.", "Eu sou Freeza, o imperador do universo. Pode tremer.", "Soy Freezer, el emperador del universo. Puedes temblar."], ["What a charming planet. A pity I have to destroy it.", "Que planeta encantador. Pena que vou ter que destruí-lo.", "Qué planeta tan encantador. Lástima tener que destruirlo."]]
+taunt = [["I am not using even half of my power.", "Não estou usando nem metade do meu poder.", "No estoy usando ni la mitad de mi poder."], ["What an insolent insect. Shall I crush you now?", "Que inseto insolente. Devo esmagar você agora?", "Qué insecto tan insolente. ¿Te aplasto ahora?"]]
+win = [["How boring. I did not even get tired.", "Que tédio. Eu nem me cansei.", "Qué aburrimiento. Ni siquiera me cansé."], ["Now you know why the whole universe fears me.", "Agora você sabe por que o universo inteiro me teme.", "Ahora sabes por qué todo el universo me teme."]]
+low = [["How dare you hurt the great Frieza?!", "Como ousa ferir o grande Freeza?!", "¡¿Cómo te atreves a herir al gran Freezer?!"]]

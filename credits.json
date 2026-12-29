@@ -1,10 +1,10 @@
 {
  "authors": [
   {
-   "bytes": 322765824,
+   "bytes": 322758387,
    "items": [
     {
-     "bytes": 12188138,
+     "bytes": 12188021,
      "id": "umf/Cell_Perfect_Form_UMF",
      "kind": "umf",
      "name": "Cell_Perfect_Form_UMF",
@@ -14,7 +14,7 @@
      "zip": "umf/Cell_Perfect_Form_UMF.zip"
     },
     {
-     "bytes": 8152289,
+     "bytes": 8152096,
      "id": "umf/Deidara_UMF",
      "kind": "umf",
      "name": "Deidara_UMF",
@@ -24,7 +24,7 @@
      "zip": "umf/Deidara_UMF.zip"
     },
     {
-     "bytes": 14147796,
+     "bytes": 14147591,
      "id": "umf/Freezer_4_Form_UMF",
      "kind": "umf",
      "name": "Freezer_4_Form_UMF",
@@ -34,7 +34,7 @@
      "zip": "umf/Freezer_4_Form_UMF.zip"
     },
     {
-     "bytes": 10120322,
+     "bytes": 10120202,
      "id": "umf/Gohan_Teen_SS2_UMF",
      "kind": "umf",
      "name": "Gohan_Teen_SS2_UMF",
@@ -44,7 +44,7 @@
      "zip": "umf/Gohan_Teen_SS2_UMF.zip"
     },
     {
-     "bytes": 11886932,
+     "bytes": 11886771,
      "id": "umf/Gohan_Ultimate_UMF",
      "kind": "umf",
      "name": "Gohan_Ultimate_UMF",
@@ -54,7 +54,7 @@
      "zip": "umf/Gohan_Ultimate_UMF.zip"
     },
     {
-     "bytes": 7958976,
+     "bytes": 7958556,
      "id": "umf/Goku_Base_UMF",
      "kind": "umf",
      "name": "Goku_Base_UMF",
@@ -64,7 +64,7 @@
      "zip": "umf/Goku_Base_UMF.zip"
     },
     {
-     "bytes": 8625302,
+     "bytes": 8625074,
      "id": "umf/Goku_Blue_UMF",
      "kind": "umf",
      "name": "Goku_Blue_UMF",
@@ -74,7 +74,7 @@
      "zip": "umf/Goku_Blue_UMF.zip"
     },
     {
-     "bytes": 7994633,
+     "bytes": 7994353,
      "id": "umf/Goku_God_UMF",
      "kind": "umf",
      "name": "Goku_God_UMF",
@@ -84,7 +84,7 @@
      "zip": "umf/Goku_God_UMF.zip"
     },
     {
-     "bytes": 8306946,
+     "bytes": 8306672,
      "id": "umf/Goku_SS2_UMF",
      "kind": "umf",
      "name": "Goku_SS2_UMF",
@@ -94,7 +94,7 @@
      "zip": "umf/Goku_SS2_UMF.zip"
     },
     {
-     "bytes": 8434779,
+     "bytes": 8434469,
      "id": "umf/Goku_SS3_UMF",
      "kind": "umf",
      "name": "Goku_SS3_UMF",
@@ -104,7 +104,7 @@
      "zip": "umf/Goku_SS3_UMF.zip"
     },
     {
-     "bytes": 8593947,
+     "bytes": 8593602,
      "id": "umf/Goku_SS_UMF",
      "kind": "umf",
      "name": "Goku_SS_UMF",
@@ -114,7 +114,7 @@
      "zip": "umf/Goku_SS_UMF.zip"
     },
     {
-     "bytes": 12424877,
+     "bytes": 12424405,
      "id": "umf/Goku_SSJ4_UMF",
      "kind": "umf",
      "name": "Goku_SSJ4_UMF",
@@ -124,7 +124,7 @@
      "zip": "umf/Goku_SSJ4_UMF.zip"
     },
     {
-     "bytes": 7986195,
+     "bytes": 7986114,
      "id": "umf/Goku_UI_UMF",
      "kind": "umf",
      "name": "Goku_UI_UMF",
@@ -134,7 +134,7 @@
      "zip": "umf/Goku_UI_UMF.zip"
     },
     {
-     "bytes": 6555081,
+     "bytes": 6554864,
      "id": "umf/Hashirama_UMF",
      "kind": "umf",
      "name": "Hashirama_UMF",
@@ -144,7 +144,7 @@
      "zip": "umf/Hashirama_UMF.zip"
     },
     {
-     "bytes": 8067496,
+     "bytes": 8067290,
      "id": "umf/Hiruzen_UMF",
      "kind": "umf",
      "name": "Hiruzen_UMF",
@@ -154,7 +154,7 @@
      "zip": "umf/Hiruzen_UMF.zip"
     },
     {
-     "bytes": 13871887,
+     "bytes": 13871683,
      "id": "umf/Itachi_UMF",
      "kind": "umf",
      "name": "Itachi_UMF",
@@ -164,7 +164,7 @@
      "zip": "umf/Itachi_UMF.zip"
     },
     {
-     "bytes": 13205041,
+     "bytes": 13204809,
      "id": "umf/Jiraiya_UMF",
      "kind": "umf",
      "name": "Jiraiya_UMF",
@@ -174,7 +174,7 @@
      "zip": "umf/Jiraiya_UMF.zip"
     },
     {
-     "bytes": 11383467,
+     "bytes": 11383263,
      "id": "umf/Kid_Buu_UMF",
      "kind": "umf",
      "name": "Kid_Buu_UMF",
@@ -184,7 +184,7 @@
      "zip": "umf/Kid_Buu_UMF.zip"
     },
     {
-     "bytes": 10801452,
+     "bytes": 10801216,
      "id": "umf/Krilin_UMF",
      "kind": "umf",
      "name": "Krilin_UMF",
@@ -194,7 +194,7 @@
      "zip": "umf/Krilin_UMF.zip"
     },
     {
-     "bytes": 15901701,
+     "bytes": 15901539,
      "id": "umf/Madara_Revived_UMF",
      "kind": "umf",
      "name": "Madara_Revived_UMF",
@@ -204,7 +204,7 @@
      "zip": "umf/Madara_Revived_UMF.zip"
     },
     {
-     "bytes": 7852977,
+     "bytes": 7852750,
      "id": "umf/Minato_UMF",
      "kind": "umf",
      "name": "Minato_UMF",
@@ -214,7 +214,7 @@
      "zip": "umf/Minato_UMF.zip"
     },
     {
-     "bytes": 8284280,
+     "bytes": 8284030,
      "id": "umf/Naruto_Sennin_UMF",
      "kind": "umf",
      "name": "Naruto_Sennin_UMF",
@@ -224,7 +224,7 @@
      "zip": "umf/Naruto_Sennin_UMF.zip"
     },
     {
-     "bytes": 13377194,
+     "bytes": 13376993,
      "id": "umf/Naruto_Start_UMF",
      "kind": "umf",
      "name": "Naruto_Start_UMF",
@@ -234,7 +234,7 @@
      "zip": "umf/Naruto_Start_UMF.zip"
     },
     {
-     "bytes": 7941541,
+     "bytes": 7941346,
      "id": "umf/Obito_UMF",
      "kind": "umf",
      "name": "Obito_UMF",
@@ -244,7 +244,7 @@
      "zip": "umf/Obito_UMF.zip"
     },
     {
-     "bytes": 6132019,
+     "bytes": 6131916,
      "id": "umf/Orochimaru_UMF",
      "kind": "umf",
      "name": "Orochimaru_UMF",
@@ -254,7 +254,7 @@
      "zip": "umf/Orochimaru_UMF.zip"
     },
     {
-     "bytes": 10069467,
+     "bytes": 10069248,
      "id": "umf/Pain_UMF",
      "kind": "umf",
      "name": "Pain_UMF",
@@ -264,7 +264,7 @@
      "zip": "umf/Pain_UMF.zip"
     },
     {
-     "bytes": 9377165,
+     "bytes": 9376936,
      "id": "umf/Piccolo_UMF",
      "kind": "umf",
      "name": "Piccolo_UMF",
@@ -274,7 +274,7 @@
      "zip": "umf/Piccolo_UMF.zip"
     },
     {
-     "bytes": 11398417,
+     "bytes": 11398212,
      "id": "umf/Sasuke_Akatsuki_UMF",
      "kind": "umf",
      "name": "Sasuke_Akatsuki_UMF",
@@ -284,7 +284,7 @@
      "zip": "umf/Sasuke_Akatsuki_UMF.zip"
     },
     {
-     "bytes": 10630876,
+     "bytes": 10630627,
      "id": "umf/Tobirama_UMF",
      "kind": "umf",
      "name": "Tobirama_UMF",
@@ -294,7 +294,7 @@
      "zip": "umf/Tobirama_UMF.zip"
     },
     {
-     "bytes": 12457179,
+     "bytes": 12456884,
      "id": "umf/Trunks_Future_SS_UMF",
      "kind": "umf",
      "name": "Trunks_Future_SS_UMF",
@@ -304,7 +304,7 @@
      "zip": "umf/Trunks_Future_SS_UMF.zip"
     },
     {
-     "bytes": 7374632,
+     "bytes": 7374325,
      "id": "umf/Tsunade_UMF",
      "kind": "umf",
      "name": "Tsunade_UMF",
@@ -314,7 +314,7 @@
      "zip": "umf/Tsunade_UMF.zip"
     },
     {
-     "bytes": 11262820,
+     "bytes": 11262530,
      "id": "umf/Vegeta_Majin_UMF",
      "kind": "umf",
      "name": "Vegeta_Majin_UMF",
@@ -876,10 +876,10 @@
    "zips": 22
   },
   {
-   "bytes": 97635921,
+   "bytes": 97633839,
    "items": [
     {
-     "bytes": 11513189,
+     "bytes": 11513156,
      "id": "umf/Buckus_Asura_UMF",
      "kind": "umf",
      "name": "Buckus_Asura_UMF",
@@ -889,7 +889,7 @@
      "zip": "umf/Buckus_Asura_UMF.zip"
     },
     {
-     "bytes": 6910590,
+     "bytes": 6910512,
      "id": "umf/Buckus_Axel_UMF",
      "kind": "umf",
      "name": "Buckus_Axel_UMF",
@@ -899,7 +899,7 @@
      "zip": "umf/Buckus_Axel_UMF.zip"
     },
     {
-     "bytes": 6282317,
+     "bytes": 6282173,
      "id": "umf/Buckus_Cyclops_UMF",
      "kind": "umf",
      "name": "Buckus_Cyclops_UMF",
@@ -909,7 +909,7 @@
      "zip": "umf/Buckus_Cyclops_UMF.zip"
     },
     {
-     "bytes": 5766036,
+     "bytes": 5765923,
      "id": "umf/Buckus_Dudley_UMF",
      "kind": "umf",
      "name": "Buckus_Dudley_UMF",
@@ -919,7 +919,7 @@
      "zip": "umf/Buckus_Dudley_UMF.zip"
     },
     {
-     "bytes": 5512371,
+     "bytes": 5512340,
      "id": "umf/Buckus_Eins_UMF",
      "kind": "umf",
      "name": "Buckus_Eins_UMF",
@@ -929,7 +929,7 @@
      "zip": "umf/Buckus_Eins_UMF.zip"
     },
     {
-     "bytes": 6280698,
+     "bytes": 6280399,
      "id": "umf/Buckus_Gambit_UMF",
      "kind": "umf",
      "name": "Buckus_Gambit_UMF",
@@ -939,7 +939,7 @@
      "zip": "umf/Buckus_Gambit_UMF.zip"
     },
     {
-     "bytes": 5480239,
+     "bytes": 5480155,
      "id": "umf/Buckus_Ghostkick_UMF",
      "kind": "umf",
      "name": "Buckus_Ghostkick_UMF",
@@ -949,7 +949,7 @@
      "zip": "umf/Buckus_Ghostkick_UMF.zip"
     },
     {
-     "bytes": 6694435,
+     "bytes": 6694266,
      "id": "umf/Buckus_Haggar_UMF",
      "kind": "umf",
      "name": "Buckus_Haggar_UMF",
@@ -959,7 +959,7 @@
      "zip": "umf/Buckus_Haggar_UMF.zip"
     },
     {
-     "bytes": 5574585,
+     "bytes": 5574434,
      "id": "umf/Buckus_Marrow_UMF",
      "kind": "umf",
      "name": "Buckus_Marrow_UMF",
@@ -969,7 +969,7 @@
      "zip": "umf/Buckus_Marrow_UMF.zip"
     },
     {
-     "bytes": 5320034,
+     "bytes": 5319874,
      "id": "umf/Buckus_Ortega_UMF",
      "kind": "umf",
      "name": "Buckus_Ortega_UMF",
@@ -979,7 +979,7 @@
      "zip": "umf/Buckus_Ortega_UMF.zip"
     },
     {
-     "bytes": 5012559,
+     "bytes": 5012461,
      "id": "umf/Buckus_Scorp_UMF",
      "kind": "umf",
      "name": "Buckus_Scorp_UMF",
@@ -989,7 +989,7 @@
      "zip": "umf/Buckus_Scorp_UMF.zip"
     },
     {
-     "bytes": 7363363,
+     "bytes": 7363205,
      "id": "umf/Buckus_Sean_UMF",
      "kind": "umf",
      "name": "Buckus_Sean_UMF",
@@ -999,7 +999,7 @@
      "zip": "umf/Buckus_Sean_UMF.zip"
     },
     {
-     "bytes": 5757399,
+     "bytes": 5757195,
      "id": "umf/Buckus_Tiger_UMF",
      "kind": "umf",
      "name": "Buckus_Tiger_UMF",
@@ -1009,7 +1009,7 @@
      "zip": "umf/Buckus_Tiger_UMF.zip"
     },
     {
-     "bytes": 6622382,
+     "bytes": 6622216,
      "id": "umf/Buckus_Yang_UMF",
      "kind": "umf",
      "name": "Buckus_Yang_UMF",
@@ -1019,7 +1019,7 @@
      "zip": "umf/Buckus_Yang_UMF.zip"
     },
     {
-     "bytes": 7545724,
+     "bytes": 7545530,
      "id": "umf/Buckus_Yun_UMF",
      "kind": "umf",
      "name": "Buckus_Yun_UMF",
@@ -1049,10 +1049,10 @@
    "zips": 15
   },
   {
-   "bytes": 11887138,
+   "bytes": 11886305,
    "items": [
     {
-     "bytes": 1837244,
+     "bytes": 1837105,
      "id": "umf/Choujin_Android16_UMF",
      "kind": "umf",
      "name": "Choujin_Android16_UMF",
@@ -1062,7 +1062,7 @@
      "zip": "umf/Choujin_Android16_UMF.zip"
     },
     {
-     "bytes": 1323172,
+     "bytes": 1323014,
      "id": "umf/Choujin_Biohazard_UMF",
      "kind": "umf",
      "name": "Choujin_Biohazard_UMF",
@@ -1072,7 +1072,7 @@
      "zip": "umf/Choujin_Biohazard_UMF.zip"
     },
     {
-     "bytes": 2861335,
+     "bytes": 2861266,
      "id": "umf/Choujin_Bristol_UMF",
      "kind": "umf",
      "name": "Choujin_Bristol_UMF",
@@ -1082,7 +1082,7 @@
      "zip": "umf/Choujin_Bristol_UMF.zip"
     },
     {
-     "bytes": 2180457,
+     "bytes": 2180268,
      "id": "umf/Choujin_Daimaoh_UMF",
      "kind": "umf",
      "name": "Choujin_Daimaoh_UMF",
@@ -1092,7 +1092,7 @@
      "zip": "umf/Choujin_Daimaoh_UMF.zip"
     },
     {
-     "bytes": 1822612,
+     "bytes": 1822499,
      "id": "umf/Choujin_DrGero_UMF",
      "kind": "umf",
      "name": "Choujin_DrGero_UMF",
@@ -1102,7 +1102,7 @@
      "zip": "umf/Choujin_DrGero_UMF.zip"
     },
     {
-     "bytes": 1862318,
+     "bytes": 1862153,
      "id": "umf/Choujin_MrSatan_UMF",
      "kind": "umf",
      "name": "Choujin_MrSatan_UMF",
@@ -1132,10 +1132,10 @@
    "zips": 6
   },
   {
-   "bytes": 39682184,
+   "bytes": 39680886,
    "items": [
     {
-     "bytes": 14835490,
+     "bytes": 14835353,
      "id": "umf/Cyclops_UMF",
      "kind": "umf",
      "name": "Cyclops_UMF",
@@ -1145,7 +1145,7 @@
      "zip": "umf/Cyclops_UMF.zip"
     },
     {
-     "bytes": 4875119,
+     "bytes": 4874920,
      "id": "umf/Ironman_UMF",
      "kind": "umf",
      "name": "Ironman_UMF",
@@ -1155,7 +1155,7 @@
      "zip": "umf/Ironman_UMF.zip"
     },
     {
-     "bytes": 7663368,
+     "bytes": 7662983,
      "id": "umf/Magneto_UMF",
      "kind": "umf",
      "name": "Magneto_UMF",
@@ -1165,7 +1165,7 @@
      "zip": "umf/Magneto_UMF.zip"
     },
     {
-     "bytes": 7561309,
+     "bytes": 7561093,
      "id": "umf/Spiderman_UMF",
      "kind": "umf",
      "name": "Spiderman_UMF",
@@ -1175,7 +1175,7 @@
      "zip": "umf/Spiderman_UMF.zip"
     },
     {
-     "bytes": 4746898,
+     "bytes": 4746537,
      "id": "umf/Wolverine_UMF",
      "kind": "umf",
      "name": "Wolverine_UMF",
@@ -1269,10 +1269,10 @@
    "zips": 4
   },
   {
-   "bytes": 3490535,
+   "bytes": 3490241,
    "items": [
     {
-     "bytes": 1327269,
+     "bytes": 1327288,
      "id": "umf/Vegeta_HD3_UMF",
      "kind": "umf",
      "name": "Vegeta_HD3_UMF",
@@ -1282,7 +1282,7 @@
      "zip": "umf/Vegeta_HD3_UMF.zip"
     },
     {
-     "bytes": 815940,
+     "bytes": 815811,
      "id": "umf/Vegeta_HD_UMF",
      "kind": "umf",
      "name": "Vegeta_HD_UMF",
@@ -1292,7 +1292,7 @@
      "zip": "umf/Vegeta_HD_UMF.zip"
     },
     {
-     "bytes": 1347326,
+     "bytes": 1347142,
      "id": "umf/Vegeta_SSJ4_UMF",
      "kind": "umf",
      "name": "Vegeta_SSJ4_UMF",
@@ -1321,10 +1321,10 @@
    "zips": 3
   },
   {
-   "bytes": 36713899,
+   "bytes": 36713251,
    "items": [
     {
-     "bytes": 13284187,
+     "bytes": 13283922,
      "id": "umf/GreenArrow_G_UMF",
      "kind": "umf",
      "name": "GreenArrow_G_UMF",
@@ -1334,7 +1334,7 @@
      "zip": "umf/GreenArrow_G_UMF.zip"
     },
     {
-     "bytes": 23429712,
+     "bytes": 23429329,
      "id": "umf/Shazam_G_UMF",
      "kind": "umf",
      "name": "Shazam_G_UMF",
@@ -1362,10 +1362,10 @@
    "zips": 2
   },
   {
-   "bytes": 11694752,
+   "bytes": 11694265,
    "items": [
     {
-     "bytes": 3399378,
+     "bytes": 3399131,
      "id": "umf/MvC_DeathstrokeEO_UMF",
      "kind": "umf",
      "name": "MvC_DeathstrokeEO_UMF",
@@ -1375,7 +1375,7 @@
      "zip": "umf/MvC_DeathstrokeEO_UMF.zip"
     },
     {
-     "bytes": 8295374,
+     "bytes": 8295134,
      "id": "umf/MvC_Harley_Quinn_UMF",
      "kind": "umf",
      "name": "MvC_Harley_Quinn_UMF",
@@ -1403,10 +1403,10 @@
    "zips": 2
   },
   {
-   "bytes": 10806253,
+   "bytes": 10805653,
    "items": [
     {
-     "bytes": 5326345,
+     "bytes": 5326104,
      "id": "umf/CaptainAmerica_UMF",
      "kind": "umf",
      "name": "CaptainAmerica_UMF",
@@ -1416,7 +1416,7 @@
      "zip": "umf/CaptainAmerica_UMF.zip"
     },
     {
-     "bytes": 5479908,
+     "bytes": 5479549,
      "id": "umf/IncredibleHulk_UMF",
      "kind": "umf",
      "name": "IncredibleHulk_UMF",
@@ -1444,10 +1444,10 @@
    "zips": 2
   },
   {
-   "bytes": 8624590,
+   "bytes": 8624020,
    "items": [
     {
-     "bytes": 3369318,
+     "bytes": 3369032,
      "id": "umf/The_Joker_UMF",
      "kind": "umf",
      "name": "The_Joker_UMF",
@@ -1457,7 +1457,7 @@
      "zip": "umf/The_Joker_UMF.zip"
     },
     {
-     "bytes": 5255272,
+     "bytes": 5254988,
      "id": "umf/TheFlashnew52_UMF",
      "kind": "umf",
      "name": "TheFlashnew52_UMF",
@@ -1526,10 +1526,10 @@
    "zips": 2
   },
   {
-   "bytes": 29390569,
+   "bytes": 29390222,
    "items": [
     {
-     "bytes": 29390569,
+     "bytes": 29390222,
      "id": "umf/Venom_UMF",
      "kind": "umf",
      "name": "Venom_UMF",
@@ -1556,10 +1556,10 @@
    "zips": 1
   },
   {
-   "bytes": 24915928,
+   "bytes": 24915737,
    "items": [
     {
-     "bytes": 24915928,
+     "bytes": 24915737,
      "id": "umf/MvC2_Iori_UMF",
      "kind": "umf",
      "name": "MvC2_Iori_UMF",
@@ -1586,10 +1586,10 @@
    "zips": 1
   },
   {
-   "bytes": 23054359,
+   "bytes": 23054153,
    "items": [
     {
-     "bytes": 23054359,
+     "bytes": 23054153,
      "id": "umf/DoctorStrange_UMF",
      "kind": "umf",
      "name": "DoctorStrange_UMF",
@@ -1616,10 +1616,10 @@
    "zips": 1
   },
   {
-   "bytes": 17753470,
+   "bytes": 17753124,
    "items": [
     {
-     "bytes": 17753470,
+     "bytes": 17753124,
      "id": "umf/Thanos_UMF",
      "kind": "umf",
      "name": "Thanos_UMF",
@@ -1646,10 +1646,10 @@
    "zips": 1
   },
   {
-   "bytes": 15350835,
+   "bytes": 15350498,
    "items": [
     {
-     "bytes": 15350835,
+     "bytes": 15350498,
      "id": "umf/MvC2_Sonson_UMF",
      "kind": "umf",
      "name": "MvC2_Sonson_UMF",
@@ -1676,10 +1676,10 @@
    "zips": 1
   },
   {
-   "bytes": 12986927,
+   "bytes": 12986654,
    "items": [
     {
-     "bytes": 12986927,
+     "bytes": 12986654,
      "id": "umf/MvC2_Cyborg_UMF",
      "kind": "umf",
      "name": "MvC2_Cyborg_UMF",
@@ -1706,10 +1706,10 @@
    "zips": 1
   },
   {
-   "bytes": 11579788,
+   "bytes": 11579571,
    "items": [
     {
-     "bytes": 11579788,
+     "bytes": 11579571,
      "id": "umf/bane_UMF",
      "kind": "umf",
      "name": "bane_UMF",
@@ -1736,10 +1736,10 @@
    "zips": 1
   },
   {
-   "bytes": 9459370,
+   "bytes": 9459140,
    "items": [
     {
-     "bytes": 9459370,
+     "bytes": 9459140,
      "id": "umf/blackadam_UMF",
      "kind": "umf",
      "name": "blackadam_UMF",
@@ -1766,10 +1766,10 @@
    "zips": 1
   },
   {
-   "bytes": 9373923,
+   "bytes": 9373622,
    "items": [
     {
-     "bytes": 9373923,
+     "bytes": 9373622,
      "id": "umf/Storm_UMF",
      "kind": "umf",
      "name": "Storm_UMF",
@@ -1796,10 +1796,10 @@
    "zips": 1
   },
   {
-   "bytes": 8738168,
+   "bytes": 8737899,
    "items": [
     {
-     "bytes": 8738168,
+     "bytes": 8737899,
      "id": "umf/Silver_surfer_UMF",
      "kind": "umf",
      "name": "Silver_surfer_UMF",
@@ -1826,10 +1826,10 @@
    "zips": 1
   },
   {
-   "bytes": 8622118,
+   "bytes": 8621979,
    "items": [
     {
-     "bytes": 8622118,
+     "bytes": 8621979,
      "id": "umf/Buckus_CapAmerica_UMF",
      "kind": "umf",
      "name": "Buckus_CapAmerica_UMF",
@@ -1886,10 +1886,10 @@
    "zips": 1
   },
   {
-   "bytes": 6728651,
+   "bytes": 6728519,
    "items": [
     {
-     "bytes": 6728651,
+     "bytes": 6728519,
      "id": "umf/Deadpool_UMF",
      "kind": "umf",
      "name": "Deadpool_UMF",
@@ -1916,10 +1916,10 @@
    "zips": 1
   },
   {
-   "bytes": 5929542,
+   "bytes": 5928623,
    "items": [
     {
-     "bytes": 5929542,
+     "bytes": 5928623,
      "id": "umf/doomsday_UMF",
      "kind": "umf",
      "name": "doomsday_UMF",
@@ -1976,10 +1976,10 @@
    "zips": 1
   },
   {
-   "bytes": 5246689,
+   "bytes": 5246438,
    "items": [
     {
-     "bytes": 5246689,
+     "bytes": 5246438,
      "id": "umf/Hawkeye_UMF",
      "kind": "umf",
      "name": "Hawkeye_UMF",
@@ -2036,10 +2036,10 @@
    "zips": 1
   },
   {
-   "bytes": 4608814,
+   "bytes": 4608621,
    "items": [
     {
-     "bytes": 4608814,
+     "bytes": 4608621,
      "id": "umf/Ghost_Rider_UMF",
      "kind": "umf",
      "name": "Ghost_Rider_UMF",
@@ -2066,10 +2066,10 @@
    "zips": 1
   },
   {
-   "bytes": 4346225,
+   "bytes": 4345990,
    "items": [
     {
-     "bytes": 4346225,
+     "bytes": 4345990,
      "id": "umf/Future_Trunks_UMF",
      "kind": "umf",
      "name": "Future_Trunks_UMF",
@@ -2096,10 +2096,10 @@
    "zips": 1
   },
   {
-   "bytes": 4318482,
+   "bytes": 4318188,
    "items": [
     {
-     "bytes": 4318482,
+     "bytes": 4318188,
      "id": "umf/JohnStewartwil_UMF",
      "kind": "umf",
      "name": "JohnStewartwil_UMF",
@@ -2126,10 +2126,10 @@
    "zips": 1
   },
   {
-   "bytes": 4197750,
+   "bytes": 4197523,
    "items": [
     {
-     "bytes": 4197750,
+     "bytes": 4197523,
      "id": "umf/Batman_Rebirth_UMF",
      "kind": "umf",
      "name": "Batman_Rebirth_UMF",
@@ -2156,10 +2156,10 @@
    "zips": 1
   },
   {
-   "bytes": 3927750,
+   "bytes": 3927502,
    "items": [
     {
-     "bytes": 3927750,
+     "bytes": 3927502,
      "id": "umf/Carnage_UMF",
      "kind": "umf",
      "name": "Carnage_UMF",
@@ -2186,10 +2186,10 @@
    "zips": 1
   },
   {
-   "bytes": 3552205,
+   "bytes": 3552041,
    "items": [
     {
-     "bytes": 3552205,
+     "bytes": 3552041,
      "id": "umf/BlackPanther_UMF",
      "kind": "umf",
      "name": "BlackPanther_UMF",
@@ -2216,10 +2216,10 @@
    "zips": 1
   },
   {
-   "bytes": 3516829,
+   "bytes": 3516585,
    "items": [
     {
-     "bytes": 3516829,
+     "bytes": 3516585,
      "id": "umf/Doctor_Doom_UMF",
      "kind": "umf",
      "name": "Doctor_Doom_UMF",
@@ -2246,10 +2246,10 @@
    "zips": 1
   },
   {
-   "bytes": 3446929,
+   "bytes": 3446884,
    "items": [
     {
-     "bytes": 3446929,
+     "bytes": 3446884,
      "id": "umf/BlackWidow_UMF",
      "kind": "umf",
      "name": "BlackWidow_UMF",
@@ -2276,10 +2276,10 @@
    "zips": 1
   },
   {
-   "bytes": 3174835,
+   "bytes": 3174808,
    "items": [
     {
-     "bytes": 3174835,
+     "bytes": 3174808,
      "id": "umf/Aquaman_UMF",
      "kind": "umf",
      "name": "Aquaman_UMF",
@@ -2306,10 +2306,10 @@
    "zips": 1
   },
   {
-   "bytes": 2849484,
+   "bytes": 2849246,
    "items": [
     {
-     "bytes": 2849484,
+     "bytes": 2849246,
      "id": "umf/Supergirl_UMF",
      "kind": "umf",
      "name": "Supergirl_UMF",
@@ -2336,10 +2336,10 @@
    "zips": 1
   },
   {
-   "bytes": 2114589,
+   "bytes": 2114211,
    "items": [
     {
-     "bytes": 2114589,
+     "bytes": 2114211,
      "id": "umf/Darkseid_UMF",
      "kind": "umf",
      "name": "Darkseid_UMF",
@@ -2366,10 +2366,10 @@
    "zips": 1
   },
   {
-   "bytes": 2091670,
+   "bytes": 2090984,
    "items": [
     {
-     "bytes": 2091670,
+     "bytes": 2090984,
      "id": "umf/Goku_SSJ4_Vision_UMF",
      "kind": "umf",
      "name": "Goku_SSJ4_Vision_UMF",
@@ -2396,10 +2396,10 @@
    "zips": 1
   },
   {
-   "bytes": 1624443,
+   "bytes": 1624113,
    "items": [
     {
-     "bytes": 1624443,
+     "bytes": 1624113,
      "id": "umf/Nightwing_MvC_UMF",
      "kind": "umf",
      "name": "Nightwing_MvC_UMF",
@@ -2585,7 +2585,7 @@
     "Mikel8888",
     "SuperNaruto 64"
    ],
-   "bytes": 342663181,
+   "bytes": 342655981,
    "covers": [
     "previews/stages/Academia_Ninja.png",
     "previews/umf/Cell_Perfect_Form_UMF.png",
@@ -2615,7 +2615,7 @@
     "Toni",
     "Wil.li.an and ZVitor/ modified by lp"
    ],
-   "bytes": 138479315,
+   "bytes": 138474477,
    "covers": [
     "previews/stages/Gotham-City.png",
     "previews/umf/Aquaman_UMF.png",
@@ -2644,7 +2644,7 @@
     "Unlimited Team - sprites, Wucash - code",
     "ZVitor"
    ],
-   "bytes": 187083048,
+   "bytes": 187078449,
    "covers": [
     "previews/stages/AvengersDay_1.1Zoom.png",
     "previews/umf/BlackPanther_UMF.png",
@@ -2660,7 +2660,7 @@
     "Hero",
     "Ryou Win & Kong"
    ],
-   "bytes": 40266763,
+   "bytes": 40266235,
    "covers": [
     "previews/umf/MvC2_Iori_UMF.png",
     "previews/umf/MvC2_Sonson_UMF.png"
@@ -2675,7 +2675,7 @@
     "Dick Buckus",
     "SeanAltly & Buckus"
    ],
-   "bytes": 106258039,
+   "bytes": 106255818,
    "covers": [
     "previews/umf/Buckus_Asura_UMF.png",
     "previews/umf/Buckus_Axel_UMF.png",
@@ -2690,7 +2690,7 @@
    "authors": [
     "CHOUJIN"
    ],
-   "bytes": 12915364,
+   "bytes": 12914531,
    "covers": [
     "previews/stages/Choujin_Armageddon.png",
     "previews/umf/Choujin_Android16_UMF.png",
@@ -2724,7 +2724,7 @@
    "authors": [
     "OverMind"
    ],
-   "bytes": 3490535,
+   "bytes": 3490241,
    "covers": [
     "previews/umf/Vegeta_HD3_UMF.png",
     "previews/umf/Vegeta_HD_UMF.png",
@@ -2756,7 +2756,7 @@
     "Arkady, NIco & Hyper",
     "Mikel8888"
    ],
-   "bytes": 17963476,
+   "bytes": 17962273,
    "covers": [
     "previews/umf/BlackWidow_UMF.png",
     "previews/umf/Goku_SSJ4_UMF.png",
@@ -2769,7 +2769,7 @@
   }
  ],
  "totals": {
-  "bytes": 1026704307,
+  "bytes": 1026682591,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,

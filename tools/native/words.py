@@ -1,7 +1,9 @@
 """Story of a fighter whose moves were made elsewhere (words/<Name>.toml): profile, lines, relations and transformations, with no change to a move.
 
-Usage: python tools/native/words.py [Name ...]   (no game binary needed; also refreshes the relations inside the packs it knows)
+Usage: python tools/native/words.py [Name ...]   (no game binary needed; also refreshes the lines and relations inside the packs it knows)
+       python tools/native/words.py --packs      (after editing stories/, exact/, ladders/ or bonds/: refreshes every hosted zip)
 """
+import glob
 import json
 import os
 import sys
@@ -14,6 +16,7 @@ from balance import apply_document  # noqa: E402
 from bundle import LEXICON, profile, speech  # noqa: E402
 from ladder import links  # noqa: E402
 from pack_umf import build as zip_folder  # noqa: E402
+from painted import quiet  # noqa: E402
 from story import AURAS, COUNTS, EMBLEMS, LINE, MOTIVE, bonds, pack_id, read, rivals, three_problem  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -62,31 +65,68 @@ def write_folder(name, found):
     path = os.path.join(ROOT, "umf", pack, f"{pack_id(name)}.json")
     with open(path, encoding="utf-8") as fh:
         layer = json.load(fh)
-    doc = tell(name, layer, found)
+    doc = quiet(name, tell(name, layer, found))
     apply_document(doc, name)
     with open(path, "w", encoding="utf-8") as fh:
         fh.write(json.dumps(doc, indent=2, ensure_ascii=False, sort_keys=True))
     return zip_folder(pack)
 
 
-def refresh_relations(name, found):
-    """Puts the relations of today in a pack that is only a zip; every other byte of its files stays."""
+def said(name, found):
+    """What a pack says: relations always, its own lines when its story lives in stories/ or exact/."""
+    out = {"rivals": rivals(name, found)}
+    path = next((p for folder in ("stories", "exact") if os.path.exists(p := os.path.join(HERE, folder, f"{name}.toml"))), None)
+    if path:
+        told = {"forms": [], **read(path)}
+        first = {key: told["lines"][at][0][0] for key, at in (("intro", "intro"), ("taunt", "taunt"), ("winQuote", "win"))}
+        out |= {**first, "speech": speech(told, name)}
+    return out if out["rivals"] else {key: value for key, value in out.items() if key != "rivals"}
+
+
+def refreshed(name, layer, found):
+    return quiet(name, {**layer, **said(name, found)})
+
+
+def refresh_folder(name, found):
+    path = os.path.join(ROOT, "umf", f"{name}_UMF", f"{pack_id(name)}.json")
+    with open(path, encoding="utf-8") as fh:
+        text = fh.read()
+    layer = json.loads(text)
+    today = refreshed(name, layer, found)
+    if today == layer:
+        return False
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(json.dumps(today, **style(text)))
+    zip_folder(f"{name}_UMF")
+    return True
+
+
+def refresh_pack(name, found):
+    """Puts the lines and relations of today in a pack; every other byte of its files stays."""
+    if os.path.isdir(os.path.join(ROOT, "umf", f"{name}_UMF")):
+        return refresh_folder(name, found)
     path = os.path.join(ROOT, "umf", f"{name}_UMF.zip")
     entry = f"{name}_UMF/{pack_id(name)}.json"
     with zipfile.ZipFile(path) as old:
         text = old.read(entry).decode()
         layer = json.loads(text)
-        known = rivals(name, found)
-        if layer.get("rivals") == known:
+        today = refreshed(name, layer, found)
+        if today == layer:
             return False
         fd, tmp = tempfile.mkstemp(dir=os.path.dirname(path), suffix=".tmp.zip")
         os.close(fd)
         with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as new:
             for info in old.infolist():
-                data = json.dumps({**layer, "rivals": known}, **style(text)).encode() if info.filename == entry else old.read(info)
+                data = json.dumps(today, **style(text)).encode() if info.filename == entry else old.read(info)
                 new.writestr(info, data)
     os.replace(tmp, path)
     return True
+
+
+def told_packs():
+    """Hosted packs whose words live in stories/ or exact/."""
+    names_told = (os.path.basename(p)[:-5] for folder in ("stories", "exact") for p in glob.glob(os.path.join(HERE, folder, "*.toml")))
+    return sorted(n for n in names_told if os.path.exists(os.path.join(ROOT, "umf", f"{n}_UMF.zip")))
 
 
 def style(text):
@@ -99,10 +139,12 @@ def style(text):
 
 
 if __name__ == "__main__":
-    chosen, found = sys.argv[1:] or names(), bonds()
+    asked, found = sys.argv[1:], bonds()
+    chosen = names() if asked in ([], ["--packs"]) else [n for n in asked if n in names()]
     if wrong := [p for n in chosen for p in problems(n)]:
         sys.exit("\n".join(wrong))
     for fighter in chosen:
         print("ok", write_folder(fighter, found))
-    for other in sorted({n for b in found for n in (b["a"], b["b"]) if {b["a"], b["b"]} & set(chosen)} - set(names())):
-        print("relations", other, "updated" if refresh_relations(other, found) else "same")
+    known = {n for b in found for n in (b["a"], b["b"]) if {b["a"], b["b"]} & set(chosen)} - set(names())
+    for other in told_packs() if asked == ["--packs"] else sorted(known | set(asked) - set(names())):
+        print("lines", other, "updated" if refresh_pack(other, found) else "same")

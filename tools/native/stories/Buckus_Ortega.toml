@@ -6,7 +6,7 @@ element = "dark"
 emblem = "ropes"
 color = "#8a2a3a"
 accent = "#ffb03a"
-line = ["Boo louder! It goes straight to my biceps!", "Vaiem mais alto! Vai direto para o meu bíceps!", "¡Abucheen más fuerte! ¡Me va directo al bíceps!"]
+line = ["Boo louder! It only makes me stronger!", "Vaiem mais alto! Isso só me deixa mais forte!", "¡Abucheen más fuerte! ¡Eso solo me hace más fuerte!"]
 move = { do = "rise", name = "Top Rope Launch", pose = 1150, speed = 8 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "fire"
 emblem = "crown"
 color = "#ff5a1a"
 accent = "#ffd23a"
-line = ["Lock the doors. The main event is a demolition!", "Tranquem as portas. A luta principal é uma demolição!", "¡Cierren las puertas! ¡El combate estelar es una demolición!"]
+line = ["Now you will feel the full strength of a champion!", "Agora você vai sentir toda a força de um campeão!", "¡Ahora sentirás toda la fuerza de un campeón!"]
 move = { do = "throw", name = "Forced Retirement", pose = 800, toss = 1150, drain = 40 }
 
 [extra]
@@ -26,16 +26,16 @@ stance = 0
 
 [lines]
 intro = [
-  ["Weigh-in is over. You weigh as much as my gym bag.", "A pesagem acabou. Você pesa o mesmo que a minha mochila.", "Se acabó el pesaje. Pesas lo mismo que mi mochila."],
-  ["I don't have a corner man. I have a corner for your body.", "Não tenho treinador no canto. O canto é para você.", "No tengo entrenador en la esquina. La esquina es para ti."],
+  ["I am the champion! Nobody lasts one round with me!", "Eu sou o campeão! Ninguém dura um assalto comigo!", "¡Yo soy el campeón! ¡Nadie me dura un asalto!"],
+  ["The crowd came to see you fall. I won't let them down!", "A torcida veio ver você cair. Não vou decepcionar!", "El público vino a verte caer. ¡No lo voy a defraudar!"],
 ]
 taunt = [
-  ["Three seconds is all they'll count. You'll sleep for eight hours.", "Vão contar só até três. Você vai dormir oito horas.", "Contarán solo hasta tres. Tú dormirás ocho horas."],
-  ["Touch the belt again and I'll use your hand to polish it.", "Encosta no cinturão e eu dou brilho nele com a sua mão.", "Toca otra vez el cinturón y lo lustro con tu mano."],
+  ["You want this belt? Come and try to take it!", "Quer este cinturão? Venha tentar pegar!", "¿Quieres este cinturón? ¡Ven e intenta quitármelo!"],
+  ["Is that all the strength you have? Pathetic!", "Essa é toda a força que você tem? Patético!", "¿Esa es toda la fuerza que tienes? ¡Patético!"],
 ]
 win = [
-  ["Somebody mop the ring. And bring me a real contender!", "Passem um pano no ringue. E tragam um desafiante de verdade!", "Limpien el ring. ¡Y traigan un aspirante de verdad!"],
-  ["They'll sell a poster of this. You're the carpet in it.", "Vão vender pôster disto. Você aparece como tapete.", "Venderán un póster de esto. Tú sales de alfombra."],
+  ["Still the champion! Bring me a real challenger!", "Continuo campeão! Tragam um desafiante de verdade!", "¡Sigo siendo el campeón! ¡Traigan un retador de verdad!"],
+  ["One, two, three! The belt stays with me!", "Um, dois, três! O cinturão fica comigo!", "¡Uno, dos, tres! ¡El cinturón se queda conmigo!"],
 ]
 low = [
   ["Finally, a fight that makes me sweat! Don't you dare stop!", "Até que enfim uma luta que me faz suar! Nem pense em parar!", "¡Por fin una pelea que me hace sudar! ¡Ni se te ocurra parar!"],

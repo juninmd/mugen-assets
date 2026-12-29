@@ -6,7 +6,7 @@ element = "dark"
 emblem = "eclipse"
 color = "#5a6cff"
 accent = "#ffd23a"
-line = ["You counted the exits. I closed them an hour ago.", "Você contou as saídas. Eu fechei todas há uma hora.", "Contaste las salidas. Las cerré hace una hora."]
+line = ["I am vengeance. I am the night.", "Eu sou a vingança. Eu sou a noite.", "Soy la venganza. Soy la noche."]
 move = { do = "rise", name = "Grapnel Ascent", pose = 240, speed = 9 }
 
 [[forms]]
@@ -26,15 +26,15 @@ toss = 220
 
 [lines]
 intro = [
-  ["I have a file on you. It has a page on how this ends.", "Tenho um arquivo sobre você. Uma página diz como isto acaba.", "Tengo un expediente sobre ti. Una página dice cómo acaba esto."],
-  ["Alfred expects me by dawn. The soup is optional. I am not.", "Alfred me espera ao amanhecer. E ele não aceita atrasos.", "Alfred me espera al amanecer. Y no acepta retrasos."],
+  ["I studied how you fight. I already know how to stop you.", "Estudei como você luta. Já sei como parar você.", "Estudié cómo peleas. Ya sé cómo detenerte."],
+  ["This city is under my protection. Last warning.", "Esta cidade está sob a minha proteção. Último aviso.", "Esta ciudad está bajo mi protección. Último aviso."],
 ]
 taunt = [
-  ["Your left knee. Your breathing. Your lies. In that order.", "Seu joelho esquerdo. Sua respiração. Suas mentiras. Nessa ordem.", "Tu rodilla izquierda. Tu respiración. Tus mentiras. En ese orden."],
+  ["Fear is slowing you down. I can see it from here.", "O medo está deixando você lento. Dá para ver daqui.", "El miedo te está frenando. Puedo verlo desde aquí."],
   ["Powers make people careless. I never had that luxury.", "Poderes deixam as pessoas descuidadas. Nunca tive esse luxo.", "Los poderes vuelven descuidada a la gente. Nunca tuve ese lujo."],
 ]
 win = [
-  ["You'll wake up tied to something tall. Think about your choices.", "Vai acordar amarrado num lugar alto. Pense nas suas escolhas.", "Despertarás atado en un sitio alto. Piensa en tus decisiones."],
-  ["One more alley where someone gets to go home.", "Mais um beco de onde alguém vai voltar para casa.", "Un callejón más del que alguien volverá a casa."],
+  ["It's over. The police will be here in two minutes.", "Acabou. A polícia chega em dois minutos.", "Se acabó. La policía llega en dos minutos."],
+  ["Gotham can sleep in peace tonight.", "Gotham pode dormir em paz esta noite.", "Gotham puede dormir en paz esta noche."],
 ]
-low = [["Cracked ribs. Good. Now you think you're winning.", "Costelas trincadas. Ótimo. Agora você acha que está ganhando.", "Costillas rotas. Bien. Ahora crees que vas ganando."]]
+low = [["I have fallen before. I always get up.", "Já caí antes. Eu sempre me levanto.", "Ya he caído antes. Siempre me levanto."]]

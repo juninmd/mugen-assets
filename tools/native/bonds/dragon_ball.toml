@@ -83,19 +83,19 @@ a_answers = ["That's my girl! Uh, I mean, a pity, I was so ready!", "Essa é min
 a = "Choujin_MrSatan"
 b = "Rikard_Mika"
 kind = "rival"
-a_opens = ["Finally! Somebody who fights without flying! Bless wrestling!", "Até que enfim! Alguém que luta sem voar! Viva a luta livre!", "¡Por fin! ¡Alguien que pelea sin volar! ¡Viva la lucha libre!"]
-b_answers = ["I fly just fine, champ! From the top rope, right onto you!", "Eu voo sim, campeão! Da terceira corda, bem em cima de você!", "¡Claro que vuelo, campeón! ¡Desde la tercera cuerda, sobre ti!"]
-b_opens = ["The world champion! Lend me your belt, I'll polish it with you!", "O campeão mundial! Empresta o cinturão que eu lustro com você!", "¡El campeón mundial! ¡Présteme el cinturón y lo lustro con usted!"]
-a_answers = ["Ha ha! Great promo, kid! You did mean it as a promo, right?", "Ha ha! Boa promo, garota! Era só uma promo, né?", "¡Ja, ja! ¡Buena promo, chica! Era solo una promo, ¿verdad?"]
+a_opens = ["Is this a fight or a dance contest?", "Isto aqui é uma luta ou um concurso de dança?", "¿Esto es una pelea o un concurso de baile?"]
+b_answers = ["Both, champion! Can you follow the rhythm?", "Os dois, campeão! Você consegue acompanhar o ritmo?", "¡Las dos cosas, campeón! ¿Puedes seguir el ritmo?"]
+b_opens = ["The world champion! Let's give them a real show!", "O campeão mundial! Vamos dar um show de verdade!", "¡El campeón mundial! ¡Demos un show de verdad!"]
+a_answers = ["Ha ha! Nobody gives a better show than me!", "Ha ha! Ninguém dá um show melhor do que eu!", "¡Ja, ja! ¡Nadie da mejor show que yo!"]
 
 [[bond]]
 a = "Choujin_Daimaoh"
 b = "Piccolo"
 kind = "family"
-a_opens = ["My last egg, my revenge! ...Why do you smell of soap?", "Meu último ovo, minha vingança! ...Por que você cheira a sabonete?", "¡Mi último huevo, mi venganza! ...¿Por qué hueles a jabón?"]
-b_answers = ["I babysit. Say one word about it and you go back in the jar.", "Eu cuido de criança. Uma palavra sobre isso e volta para o pote.", "Cuido niños. Una palabra sobre eso y vuelves a la vasija."]
-b_opens = ["You left me your hatred. I found a better use for my time.", "Você me deixou seu ódio. Achei coisa melhor para fazer.", "Me dejaste tu odio. Encontré algo mejor que hacer."]
-a_answers = ["You wear my symbol and carry a lunch box! What a disgrace!", "Você usa meu símbolo e carrega uma lancheira! Que vergonha!", "¡Llevas mi símbolo y cargas una lonchera! ¡Qué vergüenza!"]
+a_opens = ["My son! Why did you abandon the path of evil?", "Meu filho! Por que você abandonou o caminho do mal?", "¡Hijo mío! ¿Por qué abandonaste el camino del mal?"]
+b_answers = ["Because I found people worth protecting.", "Porque encontrei pessoas que valem a pena proteger.", "Porque encontré personas a las que vale la pena proteger."]
+b_opens = ["You left me your hatred. I no longer need it.", "Você me deixou o seu ódio. Não preciso mais dele.", "Me dejaste tu odio. Ya no lo necesito."]
+a_answers = ["Traitor! You were born to avenge me!", "Traidor! Você nasceu para me vingar!", "¡Traidor! ¡Naciste para vengarme!"]
 
 [[bond]]
 a = "Choujin_Daimaoh"
@@ -245,19 +245,19 @@ a_answers = ["Hey, hey! Not the hair! Be reborn nicer and I'll train you!", "Ei,
 a = "Goku_SS3"
 b = "Goku_SSJ4"
 kind = "rival"
-a_opens = ["You got the tail back! Does it still hurt when grabbed?", "Você recuperou o rabo! Ainda dói quando puxam?", "¡Recuperaste la cola! ¿Todavía duele cuando la agarran?"]
-b_answers = ["I trained that out of it. Go on, grab it. See what happens.", "Treinei até passar. Vai, puxa. Vamos ver o que acontece.", "La entrené hasta que no. Anda, agárrala. A ver qué pasa."]
-b_opens = ["You still burn everything at once. I learned to simmer.", "Você ainda queima tudo de uma vez. Eu aprendi o fogo baixo.", "Tú aún lo quemas todo de golpe. Yo aprendí el fuego lento."]
-a_answers = ["Simmer? Great, now I'm hungry! Let's do this quick!", "Fogo baixo? Pronto, fiquei com fome! Vamos logo com isso!", "¿Fuego lento? ¡Genial, ya me dio hambre! ¡Hagámoslo rápido!"]
+a_opens = ["Wow, your tail came back! And that hair is great!", "Uau, o seu rabo voltou! E esse cabelo ficou legal!", "¡Vaya, volvió tu cola! ¡Y ese pelo quedó genial!"]
+b_answers = ["This is Super Saiyan 4! It's far beyond the 3!", "Este é o Super Saiyajin 4! Ele supera muito o 3!", "¡Este es el Super Saiyajin 4! ¡Supera por mucho al 3!"]
+b_opens = ["You still use too much energy in that form.", "Você ainda gasta energia demais nessa forma.", "Todavía gastas demasiada energía en esa forma."]
+a_answers = ["Then I'll have to beat you quickly!", "Então vou ter que vencer você bem rápido!", "¡Entonces tendré que vencerte rápido!"]
 
 [[bond]]
 a = "Vegeta_HD"
 b = "Vegeta_HD3"
 kind = "rival"
-a_opens = ["So you are the newer one. You still stand like me.", "Então você é o mais novo. Ainda tem a minha postura.", "Así que eres el nuevo. Aún tienes mi postura."]
-b_answers = ["I stand like you. I hit like me.", "A postura é sua. O soco é meu.", "La postura es tuya. El golpe es mío."]
-b_opens = ["Step aside, old draft. The page has turned.", "Saia da frente, rascunho. A página virou.", "Apártate, borrador. Ya pasaron la página."]
-a_answers = ["Then read this one twice.", "Então leia esta duas vezes.", "Entonces lee esta dos veces."]
+a_opens = ["You are me, but stronger? Prove it!", "Você sou eu, só que mais forte? Prove!", "¿Eres yo, pero más fuerte? ¡Demuéstralo!"]
+b_answers = ["With pleasure. You will see how far we got.", "Com prazer. Você vai ver até onde nós chegamos.", "Con gusto. Verás hasta dónde llegamos."]
+b_opens = ["I left that power behind a long time ago.", "Eu já superei esse poder há muito tempo.", "Superé ese poder hace mucho tiempo."]
+a_answers = ["Then beating me should be easy. Try it!", "Então me vencer deve ser fácil. Tente!", "Entonces vencerme debe ser fácil. ¡Inténtalo!"]
 
 [[bond]]
 a = "Vegeta_HD"
@@ -272,7 +272,7 @@ a_answers = ["Come closer and compare.", "Chegue mais perto e compare.", "Acérc
 a = "Vegeta_HD3"
 b = "Vegeta_Majin"
 kind = "rival"
-a_opens = ["You stopped halfway. I grew a tail.", "Você parou no meio do caminho. Eu criei um rabo.", "Te quedaste a medias. A mí me salió cola."]
-b_answers = ["I stopped nowhere. Watch closely.", "Eu não parei em lugar nenhum. Preste atenção.", "No me quedé en ninguna parte. Mira bien."]
-b_opens = ["Fur. How low we have sunk.", "Pelo. A que ponto nós chegamos.", "Pelo. Qué bajo hemos caído."]
-a_answers = ["Say that again from the floor.", "Repita isso do chão.", "Repítelo desde el suelo."]
+a_opens = ["You needed a wizard. I got strong on my own.", "Você precisou de um mago. Eu fiquei forte sem ajuda.", "Tú necesitaste un mago. Yo me hice fuerte sin ayuda."]
+b_answers = ["Say that again after you feel this power!", "Repita isso depois de sentir este poder!", "¡Repite eso después de sentir este poder!"]
+b_opens = ["So this is what I become? Show me your strength!", "Então é nisso que eu me transformo? Mostre a sua força!", "¿Así que en esto me convierto? ¡Muéstrame tu fuerza!"]
+a_answers = ["I will show you what a true prince can do!", "Vou mostrar do que um verdadeiro príncipe é capaz!", "¡Te mostraré de lo que es capaz un verdadero príncipe!"]

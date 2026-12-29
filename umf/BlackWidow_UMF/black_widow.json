@@ -827,7 +827,7 @@
   "form": "Lethal Widow",
   "format": "umf/2",
   "id": "black_widow",
-  "intro": "Four exits, two cameras, one of you. I like these numbers.",
+  "intro": "I counted the exits before I came in. You have none left.",
   "moves": [
     {
       "anim": "1030",
@@ -23839,57 +23839,57 @@
   "speech": {
     "intro": [
       {
-        "en": "Four exits, two cameras, one of you. I like these numbers.",
-        "es": "Cuatro salidas, dos cámaras, uno como tú. Me gustan los números.",
-        "pt": "Quatro saídas, duas câmeras, um de você. Gosto desses números."
+        "en": "I counted the exits before I came in. You have none left.",
+        "es": "Conté las salidas antes de entrar. No te queda ninguna.",
+        "pt": "Contei as saídas antes de entrar. Não sobrou nenhuma para você."
       },
       {
-        "en": "Tell me who sent you and we can both skip the bruises.",
-        "es": "Dime quién te envió y nos ahorramos los moretones.",
-        "pt": "Diga quem mandou você e nós dois pulamos os hematomas."
+        "en": "Tell me who sent you and nobody has to get hurt.",
+        "es": "Dime quién te envió y nadie tiene que salir herido.",
+        "pt": "Diga quem mandou você e ninguém precisa se machucar."
       }
     ],
     "lowLife": [
       {
-        "en": "Good. Now you think you've won. That's my favorite part.",
-        "es": "Bien. Ahora crees que ganaste. Es mi parte favorita.",
-        "pt": "Ótimo. Agora você acha que venceu. É a minha parte favorita."
+        "en": "I survived the Red Room. I can survive this.",
+        "es": "Sobreviví a la Habitación Roja. También sobreviviré a esto.",
+        "pt": "Eu sobrevivi à Sala Vermelha. Sobrevivo a isto também."
       }
     ],
     "taunt": [
       {
-        "en": "You blink twice before every punch. Did nobody tell you?",
-        "es": "Parpadeas dos veces antes de cada golpe. ¿Nadie te avisó?",
-        "pt": "Você pisca duas vezes antes de cada soco. Ninguém avisou?"
+        "en": "You always give away your next move. It's an old mistake.",
+        "es": "Siempre delatas tu próximo golpe. Es un viejo error.",
+        "pt": "Você sempre entrega o próximo golpe. É um erro antigo."
       },
       {
-        "en": "Keep talking. You already gave me the password.",
-        "es": "Sigue hablando. Ya me diste la contraseña.",
-        "pt": "Continue falando. Você já me deu a senha."
+        "en": "Keep talking. People tell me everything without noticing.",
+        "es": "Sigue hablando. La gente me lo cuenta todo sin darse cuenta.",
+        "pt": "Continue falando. As pessoas me contam tudo sem perceber."
       }
     ],
     "transform": [
       {
-        "en": "Interview's over. Gauntlets to full charge.",
-        "es": "Se acabó la entrevista. Brazaletes a plena carga.",
-        "pt": "Fim da entrevista. Braceletes em carga máxima."
+        "en": "No more questions. Gauntlets at full charge.",
+        "es": "Se acabaron las preguntas. Brazaletes a máxima carga.",
+        "pt": "Chega de perguntas. Braceletes em carga máxima."
       },
       {
-        "en": "I save this suit for snow, and for people I plan to finish.",
-        "es": "Guardo este traje para la nieve y para quien pienso detener.",
-        "pt": "Guardo este traje para a neve e para quem eu pretendo parar."
+        "en": "I wear white for the missions I can't afford to lose.",
+        "es": "Visto de blanco en las misiones que no puedo perder.",
+        "pt": "Uso o branco nas missões que eu não posso perder."
       }
     ],
     "win": [
       {
-        "en": "One less red line in the book. The book is still long.",
-        "es": "Una línea roja menos en el libro. El libro sigue siendo largo.",
-        "pt": "Uma linha vermelha a menos no livro. O livro ainda é longo."
+        "en": "Mission accomplished. One less debt on my list.",
+        "es": "Misión cumplida. Una deuda menos en mi lista.",
+        "pt": "Missão cumprida. Uma dívida a menos na minha lista."
       },
       {
-        "en": "Smile for the camera. The one you didn't notice.",
-        "es": "Sonríe a la cámara. La que no notaste.",
-        "pt": "Sorria para a câmera. Aquela que você não notou."
+        "en": "You were watching my hands. You should have watched my plan.",
+        "es": "Vigilaste mis manos. Debiste vigilar mi plan.",
+        "pt": "Você vigiou as minhas mãos. Devia ter vigiado o meu plano."
       }
     ]
   },
@@ -23920,6 +23920,6 @@
       12.0
     ]
   },
-  "taunt": "You blink twice before every punch. Did nobody tell you?",
-  "winQuote": "One less red line in the book. The book is still long."
+  "taunt": "You always give away your next move. It's an old mistake.",
+  "winQuote": "Mission accomplished. One less debt on my list."
 }

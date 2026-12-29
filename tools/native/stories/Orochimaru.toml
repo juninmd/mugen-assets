@@ -6,7 +6,7 @@ element = "wind"
 emblem = "crescents"
 color = "#f0e8ff"
 accent = "#a86aff"
-line = ["The face was borrowed. The scales are mine.", "O rosto era emprestado. As escamas são minhas.", "El rostro era prestado. Las escamas son mías."]
+line = ["This is my true form, the white snake!", "Esta é a minha verdadeira forma, a cobra branca!", "¡Esta es mi verdadera forma, la serpiente blanca!"]
 move = { do = "throw", name = "Constrictor's Welcome", pose = 300, toss = 400, drain = 40 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "dark"
 emblem = "dragon"
 color = "#6ae04a"
 accent = "#a86aff"
-line = ["Eight heads, eight opinions, and all of them are hungry.", "Oito cabeças, oito opiniões, e todas com fome.", "Ocho cabezas, ocho opiniones, y todas con hambre."]
+line = ["Eight Branches! Face the eight-headed serpent!", "Oito Ramos! Enfrente a serpente de oito cabeças!", "¡Ocho Ramas! ¡Enfréntate a la serpiente de ocho cabezas!"]
 move = { do = "wave", name = "Eight Hungry Heads", pose = 1100, n = 4, size = 56, element = "earth", color = "#6ae04a" }
 
 [extra]
@@ -26,7 +26,7 @@ speed = 9
 color = "#6ae04a"
 
 [lines]
-intro = [["Hold still. I am only taking notes, for now.", "Fique quieto. Só estou tomando notas, por enquanto.", "Quédate quieto. Solo tomo notas, por ahora."], ["What healthy shoulders. Do you sleep well? Any allergies?", "Que ombros saudáveis. Dorme bem? Tem alguma alergia?", "Qué hombros tan sanos. ¿Duermes bien? ¿Alguna alergia?"]]
-taunt = [["You killed me? How sweet. Which time was this?", "Você me matou? Que graça. Essa foi qual vez?", "¿Me mataste? Qué tierno. ¿Cuál vez fue esta?"], ["Morals are what people cite when they run out of data.", "Moral é o que se cita quando faltam dados.", "La moral es lo que se cita cuando faltan datos."]]
-win = [["A fine specimen. Label this one and keep it cold.", "Belo espécime. Etiquetem e guardem no frio.", "Bello espécimen. Etiquétenlo y guárdenlo en frío."], ["You lost in one lifetime. I will win across twelve.", "Você perdeu em uma vida. Eu vou ganhando em doze.", "Perdiste en una sola vida. Yo iré ganando en doce."]]
-low = [["This skin is getting tight. How fortunate that it peels.", "Esta pele está apertada. Que sorte que ela descasca.", "Esta piel me aprieta. Qué suerte que se desprende."]]
+intro = [["Your body interests me. Show me what it can do.", "Você despertou a minha curiosidade. Mostre o seu poder.", "Despertaste mi curiosidad. Muéstrame tu poder."], ["I will learn every jutsu in the world. Even yours.", "Vou aprender todos os jutsus do mundo. Até os seus.", "Aprenderé todos los jutsus del mundo. Hasta los tuyos."]]
+taunt = [["You can't kill me. I am immortal.", "Você não pode me matar. Eu sou imortal.", "No puedes matarme. Soy inmortal."], ["Do you feel fear? It's what the prey feels before the snake.", "Sente medo? É o que a presa sente diante da cobra.", "¿Sientes miedo? Es lo que siente la presa ante la serpiente."]]
+win = [["How disappointing. You are no use to my experiments.", "Que decepção. Você não serve para os meus experimentos.", "Qué decepción. No sirves para mis experimentos."], ["I have all the time in the world. You do not.", "Eu tenho todo o tempo do mundo. Você não.", "Yo tengo todo el tiempo del mundo. Tú no."]]
+low = [["This body is weak. I will shed it like a snake.", "Este corpo está fraco. Vou trocá-lo como uma cobra.", "Este cuerpo está débil. Lo mudaré como una serpiente."]]

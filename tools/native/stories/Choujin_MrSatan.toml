@@ -6,7 +6,7 @@ element = "fire"
 emblem = "star"
 color = "#ff9a2a"
 accent = "#ffffff"
-line = ["Camera two, get my good side! That's both of them!", "Câmera dois, pega meu lado bom! São os dois!", "¡Cámara dos, toma mi lado bueno! ¡Son los dos!"]
+line = ["Louder, everybody! I want to hear my name!", "Mais alto, pessoal! Quero ouvir o meu nome!", "¡Más fuerte, gente! ¡Quiero oír mi nombre!"]
 move = { do = "throw", name = "Prime Time Suplex", pose = 200, toss = 2100 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "light"
 emblem = "crown"
 color = "#ffd23a"
 accent = "#ff9a2a"
-line = ["My knees shake, but a kid in row three is watching me.", "Meus joelhos tremem, mas tem uma criança na terceira fila me vendo.", "Me tiemblan las rodillas, pero un niño de la tercera fila me mira."]
+line = ["I'm shaking, but the children believe in me!", "Estou tremendo, mas as crianças acreditam em mim!", "Estoy temblando, ¡pero los niños creen en mí!"]
 move = { do = "nova", name = "Roar of the Stadium", pose = 701 }
 
 [extra]
@@ -25,7 +25,7 @@ stance = 0
 pose = 2100
 
 [lines]
-intro = [["Autographs after the fight! If I'm, uh, available!", "Autógrafos depois da luta! Se eu estiver, hã, disponível!", "¡Autógrafos después de la pelea! Si estoy, eh, disponible."], ["No wires, no lasers, no flying! Can we agree on that?", "Sem fios, sem laser, sem voar! Podemos combinar isso?", "¡Sin cables, sin láser, sin volar! ¿Estamos de acuerdo?"]]
-taunt = [["Glowing hair? Pfft! I know the salon that does that!", "Cabelo que brilha? Ha! Conheço o salão que faz isso!", "¿Pelo que brilla? ¡Ja! ¡Conozco la peluquería que lo hace!"], ["I let you hit me! It's called building suspense!", "Eu deixei você me acertar! Chama-se criar suspense!", "¡Dejé que me pegaras! ¡Se llama crear suspenso!"]]
-win = [["I won? I mean... of course I won! Roll the credits!", "Eu ganhei? Quer dizer... claro que ganhei! Sobe os créditos!", "¿Gané? Digo... ¡claro que gané! ¡Pasen los créditos!"], ["Videl, sweetie, tell me somebody recorded that!", "Videl, filhinha, me diz que alguém gravou isso!", "¡Videl, hijita, dime que alguien grabó eso!"]]
-low = [["Cramp! Cramp! Champions get cramps too, folks!", "Cãibra! Cãibra! Campeão também tem cãibra, pessoal!", "¡Calambre! ¡A los campeones también les dan calambres!"]]
+intro = [["The world champion is here! Applause, please!", "O campeão mundial chegou! Aplausos, por favor!", "¡Llegó el campeón mundial! ¡Aplausos, por favor!"], ["No flying and no lights, okay? Those are just tricks!", "Sem voar e sem luzinha, tá? Isso tudo é truque!", "Sin volar y sin lucecitas, ¿vale? ¡Todo eso son trucos!"]]
+taunt = [["Ha! I beat Cell! You think you can scare me?", "Ha! Eu derrotei o Cell! Acha que me assusta?", "¡Ja! ¡Yo derroté a Cell! ¿Crees que me asustas?"], ["I'm only holding back so the show lasts longer!", "Só estou me segurando para o show durar mais!", "¡Solo me contengo para que el show dure más!"]]
+win = [["I won? I mean... of course I won! Roll the credits!", "Eu ganhei? Quer dizer... claro que ganhei! Sobe os créditos!", "¿Gané? Digo... ¡claro que gané! ¡Pasen los créditos!"], ["Did you see that, Videl? Your father is the best!", "Viu só, Videl? Seu pai é o maior!", "¿Viste eso, Videl? ¡Tu padre es el mejor!"]]
+low = [["Ow! Time out! My stomach hurts today!", "Ai! Pede tempo! Estou com dor de barriga hoje!", "¡Ay! ¡Tiempo! ¡Hoy me duele la barriga!"]]

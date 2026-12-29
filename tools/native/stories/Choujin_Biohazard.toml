@@ -6,7 +6,7 @@ element = "wind"
 emblem = "cyclone"
 color = "#b0ff7a"
 accent = "#e0ffd0"
-line = ["Notice: the masks are no longer effective.", "Aviso: as máscaras deixaram de funcionar.", "Aviso: las mascarillas ya no son eficaces."]
+line = ["Warning: the virus is now airborne.", "Alerta: o vírus agora se espalha pelo ar.", "Alerta: el virus ahora se propaga por el aire."]
 move = { do = "wave", name = "Contagion Cloud", pose = "none" }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "dark"
 emblem = "eclipse"
 color = "#6aff3a"
 accent = "#ff2a2a"
-line = ["All gates sealed. From the inside.", "Todos os portões lacrados. Por dentro.", "Todas las puertas selladas. Desde dentro."]
+line = ["Maximum outbreak. Nobody leaves the city.", "Surto máximo. Ninguém sai da cidade.", "Brote máximo. Nadie sale de la ciudad."]
 move = { do = "nova", name = "Quarantine Breach", pose = "none" }
 
 [extra]
@@ -25,17 +25,17 @@ pose = "none"
 
 [lines]
 intro = [
-  ["Automatic message: do not pet the dogs.", "Mensagem automática: não faça carinho nos cães.", "Mensaje automático: no acaricie a los perros."],
-  ["Something is scratching at the door. It is wearing your size.", "Algo arranha a porta. Veste o seu número.", "Algo araña la puerta. Lleva tu talla."],
+  ["Warning: biological threat detected. Evacuate the area.", "Atenção: ameaça biológica detectada. Evacuem a área.", "Atención: amenaza biológica detectada. Evacúen la zona."],
+  ["New host located. Starting infection.", "Novo hospedeiro localizado. Iniciando infecção.", "Nuevo huésped localizado. Iniciando infección."],
 ]
 taunt = [
-  ["Subject shows fever, tremors and poor choices.", "Paciente com febre, tremores e péssimas decisões.", "El sujeto presenta fiebre, temblores y malas decisiones."],
-  ["You counted ten of them. There were eleven.", "Você contou dez deles. Eram onze.", "Contaste diez de ellos. Eran once."],
+  ["Resistance is useless. The virus always wins.", "Resistir é inútil. O vírus sempre vence.", "Resistirse es inútil. El virus siempre gana."],
+  ["Vital signs falling. Infection advancing.", "Sinais vitais em queda. Infecção avançando.", "Signos vitales en descenso. La infección avanza."],
 ]
 win = [
-  ["Population: zero. Attendance: complete.", "População: zero. Presença: completa.", "Población: cero. Asistencia: completa."],
-  ["New host accepted. Thank you for your cooperation.", "Novo hospedeiro aceito. Obrigado pela colaboração.", "Nuevo huésped aceptado. Gracias por su colaboración."],
+  ["Infection complete. No survivors.", "Infecção concluída. Nenhum sobrevivente.", "Infección completa. Ningún superviviente."],
+  ["Host defeated. Searching for the next one.", "Hospedeiro derrotado. Procurando o próximo.", "Huésped derrotado. Buscando al siguiente."],
 ]
 low = [
-  ["Sample damaged. Sample adapting.", "Amostra danificada. Amostra se adaptando.", "Muestra dañada. Muestra adaptándose."],
+  ["Tissue damaged. Starting mutation.", "Tecido danificado. Iniciando mutação.", "Tejido dañado. Iniciando mutación."],
 ]

@@ -6,7 +6,7 @@ element = "earth"
 emblem = "helm"
 color = "#b8864a"
 accent = "#8ad05a"
-line = ["Up you get, old friend. Mind the houses.", "De pé, velho amigo. Cuidado com as casas.", "Arriba, viejo amigo. Cuidado con las casas."]
+line = ["Wood Style! Rise, my golem!", "Estilo Madeira! Erga-se, meu golem!", "¡Estilo de Madera! ¡Levántate, mi gólem!"]
 move = { do = "throw", name = "Golem Bear Hug", pose = 400, toss = 410 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "light"
 emblem = "lotus"
 color = "#c8f07a"
 accent = "#ff6a4a"
-line = ["The whole forest just took a breath with me.", "A floresta inteira acabou de respirar comigo.", "El bosque entero acaba de respirar conmigo."]
+line = ["Sage Mode! Nature fights by my side!", "Modo Sábio! A natureza luta ao meu lado!", "¡Modo Sabio! ¡La naturaleza lucha a mi lado!"]
 move = { do = "rain", name = "Falling Palms", pose = 1400, n = 9, size = 24, color = "#d8a86a" }
 
 [extra]
@@ -25,7 +25,7 @@ stance = 0
 pose = 410
 
 [lines]
-intro = [["Before we start: are you hungry? No? Fine, we fight first.", "Antes de começar: está com fome? Não? Então a luta vem primeiro.", "Antes de empezar: ¿tienes hambre? ¿No? Bien, primero la pelea."], ["What a grip! You must be someone's favorite student.", "Que aperto de mão! Você deve ser o xodó de algum mestre.", "¡Qué apretón de manos! Seguro eres el favorito de algún maestro."]]
-taunt = [["You called my haircut old? That... that really hurt.", "Chamou meu cabelo de antiquado? Isso... isso doeu mesmo.", "¿Dijiste que mi pelo es anticuado? Eso... eso sí dolió."], ["Shout all you like. Trees are excellent listeners.", "Pode gritar à vontade. Árvore é ótima ouvinte.", "Grita cuanto quieras. Los árboles saben escuchar."]]
-win = [["You will wake up in the shade. I grew it just for you.", "Você vai acordar na sombra. Plantei só para você.", "Despertarás a la sombra. La hice crecer solo para ti."], ["Good fight! Now, the sake. The loser picks the song.", "Que luta boa! Agora, o saquê. Quem perdeu escolhe a música.", "¡Gran pelea! Ahora, el sake. Quien perdió elige la canción."]]
-low = [["Cut a branch and the root only holds on tighter.", "Corte um galho e a raiz só se agarra mais forte.", "Corta una rama y la raíz solo se aferra más."]]
+intro = [["I am Hashirama, the First Hokage. Let's have a good fight!", "Sou Hashirama, o Primeiro Hokage. Vamos ter uma boa luta!", "Soy Hashirama, el Primer Hokage. ¡Tengamos una buena pelea!"], ["I would rather have peace, but I accept your challenge.", "Prefiro a paz, mas aceito o seu desafio.", "Prefiero la paz, pero acepto tu desafío."]]
+taunt = [["You have talent! Come on, show me more!", "Você tem talento! Vamos, me mostre mais!", "¡Tienes talento! ¡Vamos, muéstrame más!"], ["My forest grows wherever I fight!", "Minha floresta cresce onde quer que eu lute!", "¡Mi bosque crece dondequiera que lucho!"]]
+win = [["A great fight! I hope we can be friends now.", "Que grande luta! Espero que agora possamos ser amigos.", "¡Gran pelea! Espero que ahora podamos ser amigos."], ["The Will of Fire is still alive in me!", "A Vontade do Fogo continua viva em mim!", "¡La Voluntad de Fuego sigue viva en mí!"]]
+low = [["I will protect the village, whatever the cost!", "Vou proteger a vila, custe o que custar!", "¡Protegeré la aldea, cueste lo que cueste!"]]

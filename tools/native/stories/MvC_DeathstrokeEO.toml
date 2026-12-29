@@ -6,7 +6,7 @@ element = "dark"
 emblem = "helm"
 color = "#3a5aff"
 accent = "#ff8a2a"
-line = ["Every hit you land, the suit keeps. I return them with interest.", "Cada golpe seu fica no traje. Eu devolvo com juros.", "Cada golpe tuyo se queda en el traje. Los devuelvo con intereses."]
+line = ["The Ikon Suit absorbs your blows and gives them back.", "O traje Ikon absorve os seus golpes e devolve.", "El traje Ikon absorbe tus golpes y los devuelve."]
 move = { do = "nova", name = "Gravity Sheath Refund", pose = 3000, element = "dark", color = "#3a5aff" }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "fire"
 emblem = "hourglass"
 color = "#ff8a2a"
 accent = "#ffffff"
-line = ["I've already finished this fight. I'm just waiting for you.", "Já terminei esta luta. Só estou esperando você chegar lá.", "Ya terminé esta pelea. Solo espero a que tú llegues."]
+line = ["Now I use my whole mind. You have already lost.", "Agora uso toda a minha mente. Você já perdeu.", "Ahora uso toda mi mente. Ya perdiste."]
 move = { do = "pillar", name = "Minefield Arithmetic", pose = 3000 }
 
 [extra]
@@ -26,15 +26,15 @@ to = "behind"
 
 [lines]
 intro = [
-  ["My rate doubles after the first minute. Hurry up and lose.", "Minha tarifa dobra depois do primeiro minuto. Perca logo.", "Mi tarifa se duplica tras el primer minuto. Pierde pronto."],
-  ["Orange and black. I want you to see me coming.", "Laranja e preto. Quero que você me veja chegando.", "Naranja y negro. Quiero que me veas venir."],
+  ["I accepted the contract. The target is you.", "Eu aceitei o contrato. O alvo é você.", "Acepté el contrato. El objetivo eres tú."],
+  ["I am Deathstroke. I always finish the job.", "Eu sou o Exterminador. Sempre termino o serviço.", "Soy Deathstroke. Siempre termino el trabajo."],
 ]
 taunt = [
-  ["You telegraph so much I should charge you postage.", "Você avisa tanto cada golpe que parece carta registrada.", "Avisas tanto cada golpe que parece carta certificada."],
-  ["One eye, and I still see more of your future than you do.", "Um olho só, e ainda vejo mais do seu futuro que você.", "Un solo ojo, y aún veo más de tu futuro que tú."],
+  ["I use ninety percent of my brain. You are too predictable.", "Uso noventa por cento do cérebro. Você é previsível demais.", "Uso el noventa por ciento del cerebro. Eres muy predecible."],
+  ["One eye is all I need to beat you.", "Um olho é tudo de que preciso para vencer você.", "Un ojo es todo lo que necesito para vencerte."],
 ]
 win = [
-  ["Invoice sent. No refunds, no hard feelings.", "Fatura enviada. Sem reembolso, sem ressentimento.", "Factura enviada. Sin reembolsos ni rencores."],
-  ["My kids would've lasted longer. Don't tell them I said so.", "Meus filhos durariam mais. Não conte que eu disse isso.", "Mis hijos habrían durado más. No les digas que lo dije."],
+  ["Contract fulfilled. Send the payment.", "Contrato cumprido. Mande o pagamento.", "Contrato cumplido. Envía el pago."],
+  ["You never stood a chance. It was only business.", "Você nunca teve chance. Eram só negócios.", "Nunca tuviste oportunidad. Solo eran negocios."],
 ]
-low = [["This was in the projection. Page four. The unpleasant page.", "Isto estava na projeção. Página quatro. A página ruim.", "Esto estaba en la proyección. Página cuatro. La desagradable."]]
+low = [["I planned for this too. The contract still stands.", "Eu previ isto também. O contrato continua de pé.", "También preví esto. El contrato sigue en pie."]]

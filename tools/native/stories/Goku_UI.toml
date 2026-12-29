@@ -6,12 +6,12 @@ element = "dark"
 emblem = "moon"
 color = "#8a9cff"
 accent = "#ffffff"
-line = ["I don't have to empty my heart. It can come along.", "Não preciso esvaziar o coração. Ele pode vir junto.", "No tengo que vaciar el corazón. Puede venir conmigo."]
+line = ["This is my own Ultra Instinct! I fight with my heart!", "Este é o meu próprio Instinto Superior! Luto com o coração!", "¡Este es mi propio Ultra Instinto! ¡Peleo con el corazón!"]
 attack = 1.15
 move = { do = "pillar", name = "Moonlit Column", pose = 1000, n = 3, seen = true, input = "~D, DB, B, c", element = "dark", color = "#8a9cff" }
 
 [lines]
-intro = [["You already threw the first punch. I'm standing behind it.", "Você já deu o primeiro soco. Eu estou atrás dele.", "Ya lanzaste el primer golpe. Estoy detrás de él."], ["Please, don't speak. The next second is very loud.", "Por favor, não fale. O próximo segundo é bem barulhento.", "Por favor, no hables. El próximo segundo hace mucho ruido."]]
-taunt = [["That was good. My arm liked it.", "Essa foi boa. Meu braço gostou.", "Esa estuvo buena. A mi brazo le gustó."], ["You are aiming at where I was thinking of being.", "Você mira onde eu estava pensando em estar.", "Apuntas a donde yo pensaba estar."]]
-win = [["Oh! It's over? I was just starting to listen.", "Ué! Acabou? Eu estava começando a escutar.", "¡Oh! ¿Ya acabó? Empezaba a escuchar."], ["Everybody I love is still here. That's enough for today.", "Todo mundo que eu amo ainda está aqui. Por hoje, basta.", "Todos los que amo siguen aquí. Por hoy, basta."]]
-low = [["The silence is cracking. My heart wants to shout too!", "O silêncio está rachando. Meu coração também quer gritar!", "El silencio se agrieta. ¡Mi corazón también quiere gritar!"]]
+intro = [["My body moves on its own. You will not touch me.", "Meu corpo se move por conta própria. Você não vai me tocar.", "Mi cuerpo se mueve por sí mismo. No vas a tocarme."], ["My mind is calm. Come whenever you want.", "Minha mente está calma. Venha quando quiser.", "Mi mente está en calma. Ven cuando quieras."]]
+taunt = [["I don't need to think to dodge you.", "Não preciso pensar para desviar de você.", "No necesito pensar para esquivarte."], ["You are fast, but my body is already ahead.", "Você é veloz, mas o meu corpo já está à frente.", "Eres veloz, pero mi cuerpo ya va por delante."]]
+win = [["It's over. I still have a lot to learn about this power.", "Acabou. Ainda tenho muito a aprender sobre este poder.", "Se acabó. Aún tengo mucho que aprender de este poder."], ["I protected everyone. That is what matters.", "Eu protegi todo mundo. É isso que importa.", "Protegí a todos. Eso es lo que importa."]]
+low = [["I can't lose my calm now. Concentrate!", "Não posso perder a calma agora. Concentração!", "No puedo perder la calma ahora. ¡Concentración!"]]

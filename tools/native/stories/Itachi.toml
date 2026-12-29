@@ -6,7 +6,7 @@ element = "dark"
 emblem = "pinwheel"
 color = "#c81a2a"
 accent = "#1a1a1a"
-line = ["This pattern was paid for. Do not make me use it twice.", "Este desenho teve um preço. Não me faça usá-lo duas vezes.", "Este dibujo tuvo un precio. No me hagas usarlo dos veces."]
+line = ["Mangekyo Sharingan. You will not forget these eyes.", "Mangekyo Sharingan. Você não vai esquecer estes olhos.", "Mangekyo Sharingan. No olvidarás estos ojos."]
 move = { do = "counter", name = "You Struck a Crow", stance = 0, pose = 210 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "fire"
 emblem = "helm"
 color = "#ff5a2a"
 accent = "#ffb04a"
-line = ["My sight fades, so my guardian will look for me.", "Minha vista se apaga, então meu guardião olha por mim.", "Mi vista se apaga, así que mi guardián mirará por mí."]
+line = ["Susanoo! This is my last defense.", "Susanoo! Esta é a minha última defesa.", "¡Susanoo! Esta es mi última defensa."]
 move = { do = "beam", name = "Sealing Gourd Blade", pose = 310, drain = 30, color = "#ff8a3a" }
 
 [extra]
@@ -26,7 +26,7 @@ speed = 9
 element = "dark"
 
 [lines]
-intro = [["Count the crows. If there are eleven, you are already asleep.", "Conte os corvos. Se forem onze, você já está dormindo.", "Cuenta los cuervos. Si son once, ya estás dormido."], ["I would rather not. Consider that a warning and a courtesy.", "Eu preferia não lutar. Tome como aviso e como gentileza.", "Preferiría no hacerlo. Tómalo como aviso y como cortesía."]]
-taunt = [["Your eyes went to my hand. That was the mistake.", "Você olhou para a minha mão. Esse foi o erro.", "Miraste mi mano. Ese fue el error."], ["Think what you like of me. I counted on it.", "Pense o que quiser de mim. Eu contava com isso.", "Piensa lo que quieras de mí. Contaba con ello."]]
-win = [["You will wake in a minute. For you it lasted a week.", "Você acorda em um minuto. Para você durou uma semana.", "Despertarás en un minuto. Para ti duró una semana."], ["No one has to know I held back.", "Ninguém precisa saber que eu me contive.", "Nadie tiene que saber que me contuve."]]
-low = [["Not yet. There is one forehead I still have to tap.", "Ainda não. Falta uma testa que preciso tocar.", "Aún no. Me falta una frente que tocar."]]
+intro = [["You are already inside my genjutsu.", "Você já está dentro do meu genjutsu.", "Ya estás dentro de mi genjutsu."], ["I do not want to fight you. Go away.", "Não quero lutar com você. Vá embora.", "No quiero pelear contigo. Vete."]]
+taunt = [["These eyes can see through all your moves.", "Estes olhos enxergam todos os seus movimentos.", "Estos ojos ven todos tus movimientos."], ["You lack hatred. That is why you are weak.", "Falta ódio em você. Por isso é fraco o seu golpe.", "Te falta odio. Por eso tu golpe es débil."]]
+win = [["It was only an illusion. The fight is over.", "Era só uma ilusão. A luta acabou.", "Era solo una ilusión. La pelea terminó."], ["Do not chase power alone. It leads to loneliness.", "Não busque apenas o poder. Ele leva à solidão.", "No busques solo el poder. Lleva a la soledad."]]
+low = [["I cannot fall yet. Sasuke still needs me.", "Ainda não posso cair. O Sasuke precisa de mim.", "Aún no puedo caer. Sasuke me necesita."]]

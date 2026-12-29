@@ -6,7 +6,7 @@ element = "fire"
 emblem = "lotus"
 color = "#ff8a4a"
 accent = "#ffe0a0"
-line = ["New verse, same dress, twice the heat!", "Verso novo, mesmo vestido, o dobro do calor!", "¡Verso nuevo, mismo vestido, el doble de calor!"]
+line = ["Now the show gets twice as hot!", "Agora o show ficou duas vezes mais quente!", "¡Ahora el show está el doble de caliente!"]
 move = { do = "counter", name = "Off-Beat Answer", pose = 1210, stance = 0 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "fire"
 emblem = "ki_blaze"
 color = "#ff2a4a"
 accent = "#ffd23a"
-line = ["Don't look for the exit. Look at me!", "Não procure a saída. Olhe para mim!", "¡No busques la salida! ¡Mírame a mí!"]
+line = ["All eyes on me! This is the grand finale!", "Todos os olhos em mim! Este é o grande final!", "¡Todos los ojos en mí! ¡Este es el gran final!"]
 move = { do = "nova", name = "Curtain on Fire", pose = 3100 }
 
 [extra]
@@ -26,17 +26,17 @@ speed = 9
 
 [lines]
 intro = [
-  ["Five, six, seven, eight... oh, you're my partner tonight?", "Cinco, seis, sete, oito... ah, você é meu par hoje?", "Cinco, seis, siete, ocho... ah, ¿tú eres mi pareja hoy?"],
-  ["Smell that? It's only the curtains. They always go first.", "Sentiu o cheiro? É só a cortina. Ela sempre vai primeiro.", "¿Hueles eso? Solo es el telón. Siempre cae primero."],
+  ["The stage is mine! Let's dance!", "O palco é meu! Vamos dançar!", "¡El escenario es mío! ¡A bailar!"],
+  ["My fire is ready for the show!", "Meu fogo está pronto para o show!", "¡Mi fuego está listo para el show!"],
 ]
 taunt = [
-  ["Two left feet and both of them on my mark. Tsk.", "Dois pés esquerdos, e os dois na minha marca. Tsc.", "Dos pies izquierdos, y los dos en mi marca. Tsk."],
-  ["You're counting. Dancers who count are already lost.", "Você está contando. Quem conta o passo já se perdeu.", "Estás contando. Quien cuenta los pasos ya se perdió."],
+  ["You're out of rhythm! Follow me!", "Você perdeu o ritmo! Me acompanhe!", "¡Perdiste el ritmo! ¡Sígueme!"],
+  ["Feel the heat! It's only the first song!", "Sinta o calor! É só a primeira música!", "¡Siente el calor! ¡Es solo la primera canción!"],
 ]
 win = [
-  ["Take a bow. Oh, you already did.", "Agradeça ao público. Ah, você já está curvado.", "Haz una reverencia. Ah, ya la estás haciendo."],
-  ["Flowers burn in my hands, so throw applause instead.", "Flores queimam na minha mão, então joguem aplausos.", "Las flores se me queman en las manos. Mejor aplausos."],
+  ["Thank you, everyone! What a show!", "Obrigada, pessoal! Que show!", "¡Gracias a todos! ¡Qué show!"],
+  ["That's the end of the dance. I won!", "Fim da dança. Eu venci!", "Fin del baile. ¡Gané!"],
 ]
 low = [
-  ["My hem is burning, my knees are shaking... best show ever.", "A barra queimando, os joelhos tremendo... que show!", "El dobladillo arde, las rodillas tiemblan... ¡qué función!"],
+  ["The show can't stop now!", "O show não pode parar agora!", "¡El show no puede parar ahora!"],
 ]

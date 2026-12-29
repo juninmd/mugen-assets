@@ -16,7 +16,7 @@ element = "dark"
 emblem = "crown"
 color = "#c83aff"
 accent = "#ffd24a"
-line = ["One little mark, and I stop pretending to be polite.", "Uma marquinha, e eu paro de fingir educação.", "Una marquita, y dejo de fingir modales."]
+line = ["I will use this evil power to be the strongest!", "Vou usar este poder maligno para ser o mais forte!", "¡Usaré este poder maligno para ser el más fuerte!"]
 
 # The form of the author inside the 3.0 pack: his scripts read `form` in the Form trigger
 # and multiply every blow by 1.5 there, so 0.8 leaves him level with the other Super Saiyan 4.
@@ -31,7 +31,7 @@ element = "fire"
 emblem = "ape"
 color = "#ff4a3a"
 accent = "#ffd24a"
-line = ["No mark, no master. Only the beast and me.", "Sem marca, sem dono. Só a fera e eu.", "Sin marca, sin dueño. Solo la bestia y yo."]
+line = ["The Golden Ape obeys the prince! Super Saiyan 4!", "O macaco dourado obedece ao príncipe! Super Saiyajin 4!", "¡El simio dorado obedece al príncipe! ¡Super Saiyajin 4!"]
 
 # His two forms of his own cost the rest of the bar.
 [cost.Vegeta_Majin]

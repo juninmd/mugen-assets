@@ -45,7 +45,7 @@ element = "fire"
 emblem = "crown"
 color = "#ff1238"
 accent = "#ff9db0"
-line = ["Limits are for people who stop to read them.", "Limite é para quem para e lê a placa.", "Los límites son para quien se detiene a leerlos."]
+line = ["A prince has no limits!", "Um príncipe não tem limites!", "¡Un príncipe no tiene límites!"]
 
 [[forms]]
 id = "ssj5"
@@ -54,13 +54,13 @@ element = "light"
 emblem = "ape"
 color = "#cfd8ff"
 accent = "#ffffff"
-line = ["Silver suits royalty. Kneel or squint, your choice.", "Prata combina com a realeza. Ajoelhe ou aperte os olhos.", "La plata le va a la realeza. Arrodíllate o entorna los ojos."]
+line = ["Super Saiyan 5! Kakarot, now try to reach me!", "Super Saiyajin 5! Kakaroto, agora tente me alcançar!", "¡Super Saiyajin 5! ¡Kakaroto, ahora intenta alcanzarme!"]
 
 [lines]
-intro = [["Arms crossed until you earn my hands.", "Braços cruzados até você merecer minhas mãos.", "Brazos cruzados hasta que te ganes mis manos."], ["The tail is not a handle. Try it and see.", "O rabo não é alça. Experimente para ver.", "La cola no es un asa. Prueba y verás."]]
-taunt = [["I blinked. Did you attack?", "Eu pisquei. Você atacou?", "Parpadeé. ¿Atacaste?"], ["Bring a friend. Bring two. I have all evening.", "Traga um amigo. Traga dois. Tenho a noite toda.", "Trae a un amigo. Trae dos. Tengo toda la noche."]]
-win = [["Now go tell the clown who did this.", "Agora vá contar ao palhaço quem fez isso.", "Ahora ve y cuéntale al payaso quién hizo esto."], ["You lasted longer than the floor did.", "Você durou mais do que o chão.", "Duraste más que el suelo."]]
-low = [["Fine. The ape may have a turn.", "Certo. O macaco pode ter a vez dele.", "Bien. Que el simio tenga su turno."]]
+intro = [["Super Saiyan 4 was made for a prince like me!", "O Super Saiyajin 4 foi feito para um príncipe como eu!", "¡El Super Saiyajin 4 se hizo para un príncipe como yo!"], ["Prepare yourself! I won't hold back even a little!", "Prepare-se! Não vou me segurar nem um pouco!", "¡Prepárate! ¡No me voy a contener ni un poco!"]]
+taunt = [["Hmph! You're not even worth a drop of my sweat.", "Hunf! Você não vale nem uma gota do meu suor.", "¡Hum! No vales ni una gota de mi sudor."], ["Call for help if you want. It won't change anything!", "Chame ajuda se quiser. Não vai mudar nada!", "Pide ayuda si quieres. ¡No va a cambiar nada!"]]
+win = [["Tell Kakarot that he is next!", "Diga ao Kakaroto que ele é o próximo!", "¡Dile a Kakaroto que él es el siguiente!"], ["You lasted longer than I expected. Be proud.", "Você durou mais do que eu esperava. Tenha orgulho disso.", "Duraste más de lo que esperaba. Siente orgullo."]]
+low = [["I am the Prince of Saiyans! I will never fall!", "Eu sou o Príncipe dos Saiyajins! Nunca vou cair!", "¡Soy el Príncipe de los Saiyajin! ¡Nunca caeré!"]]
 
 [remix]
 scripts = ["vegeta_ssj4_look_and_power.cns", "vegeta_ssj4_ki_teleport.cns", "vegeta_ssj4_final_flash.cns", "vegeta_ssj4_final_flash_beam.cns", "vegeta_ssj4_final_flash_head.cns", "vegeta_ssj4_big_bang.cns", "vegeta_ssj4_royal_sentence.cns", "vegeta_ssj4_royal_sentence_pillar.cns", "vegeta_ssj4_meteor_rush.cns", "vegeta_ssj4_meteor_rush_finish.cns", "vegeta_ssj4_aimed_kick.cns", "vegeta_ssj4_homing_ki.cns", "vegeta_ssj4_ki_barrage.cns", "vegeta_ssj4_author_shots.cns", "vegeta_ssj4_author_air_shots.cns", "vegeta_ssj4_bakuhatsu_ha.cns", "vegeta_ssj4_zanzoken_counter.cns", "vegeta_ssj4_final_explosion.cns", "vegeta_ssj4_old_ways.cns", "vegeta_ssj4_routes.cns"]

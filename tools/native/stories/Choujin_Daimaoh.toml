@@ -6,7 +6,7 @@ element = "dark"
 emblem = "oni"
 color = "#6ae04a"
 accent = "#a84aff"
-line = ["My bones stopped creaking. Now the world may begin to.", "Meus ossos pararam de ranger. Agora é a vez do mundo.", "Mis huesos dejaron de crujir. Ahora le toca al mundo."]
+line = ["My youth is back! Now I am invincible!", "Minha juventude voltou! Agora sou invencível!", "¡Mi juventud ha vuelto! ¡Ahora soy invencible!"]
 move = { do = "bolt", name = "King's Decree", pose = 1250, element = "lightning", color = "#c88aff" }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "dark"
 emblem = "crown"
 color = "#a84aff"
 accent = "#ff4a6a"
-line = ["Close the police stations. From today the crime is me.", "Fechem as delegacias. A partir de hoje o crime sou eu.", "Cierren las comisarías. Desde hoy el crimen soy yo."]
+line = ["From today on, evil will rule this world!", "A partir de hoje, o mal vai governar este mundo!", "¡Desde hoy, el mal gobernará este mundo!"]
 move = { do = "throw", name = "Sealing Jar Payback", pose = 500, toss = 1401 }
 
 [extra]
@@ -25,7 +25,7 @@ pose = 500
 speed = 9
 
 [lines]
-intro = [["Do you own a rice cooker? No? Then you may live a while.", "Você tem uma panela de arroz? Não? Então pode viver mais um pouco.", "¿Tienes una olla arrocera? ¿No? Entonces vivirás un rato."], ["I will pick your village by drawing lots. It is fairer.", "Vou escolher sua vila por sorteio. É mais justo.", "Elegiré tu aldea por sorteo. Es más justo."]]
-taunt = [["My children hatch angrier than that.", "Meus filhos saem do ovo mais bravos que isso.", "Mis hijos salen del huevo más furiosos que eso."], ["Brave. I remember brave ones. Briefly.", "Corajoso. Eu me lembro dos corajosos. Por pouco tempo.", "Valiente. Recuerdo a los valientes. Por poco tiempo."]]
-win = [["Mark this date in the calendar. In black.", "Marquem esta data no calendário. De preto.", "Marquen esta fecha en el calendario. En negro."], ["The silence after a scream: that is my anthem.", "O silêncio depois do grito: esse é o meu hino.", "El silencio después del grito: ese es mi himno."]]
-low = [["No jar will hold me again! Do you hear? None!", "Nenhum pote vai me prender de novo! Ouviu? Nenhum!", "¡Ninguna vasija volverá a encerrarme! ¿Oíste? ¡Ninguna!"]]
+intro = [["I am the Great Demon King! The world belongs to me!", "Eu sou o Grande Rei Demônio! O mundo me pertence!", "¡Soy el Gran Rey Demonio! ¡El mundo me pertenece!"], ["Kneel, and I may let you live one more day.", "Ajoelhe-se, e talvez eu deixe você viver mais um dia.", "Arrodíllate, y quizá te deje vivir un día más."]]
+taunt = [["Even my weakest child is stronger than you!", "Até o meu filho mais fraco é mais forte que você!", "¡Hasta mi hijo más débil es más fuerte que tú!"], ["I like the look of fear on your face.", "Gosto de ver esse medo no seu rosto.", "Me gusta ver ese miedo en tu rostro."]]
+win = [["Remember this day. The age of darkness has begun!", "Lembrem-se deste dia. A era das trevas começou!", "Recuerden este día. ¡La era de la oscuridad ha comenzado!"], ["No hero can stop the Demon King!", "Nenhum herói pode deter o Rei Demônio!", "¡Ningún héroe puede detener al Rey Demonio!"]]
+low = [["Never! Nobody will seal me away again!", "Nunca! Ninguém vai me selar outra vez!", "¡Jamás! ¡Nadie volverá a sellarme!"]]

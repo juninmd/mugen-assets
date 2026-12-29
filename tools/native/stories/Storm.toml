@@ -6,7 +6,7 @@ element = "water"
 emblem = "lotus"
 color = "#6ac8e8"
 accent = "#ffe0a0"
-line = ["They danced for me when I brought rain. I still know the steps.", "Dançavam para mim quando eu trazia chuva. Ainda sei os passos.", "Bailaban para mí cuando traía la lluvia. Aún recuerdo los pasos."]
+line = ["Winds of Africa, come to me!", "Ventos da África, venham até mim!", "¡Vientos de África, vengan a mí!"]
 move = { do = "nova", name = "Monsoon Crown", pose = 1500, size = 50, element = "water", color = "#6ac8e8" }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "lightning"
 emblem = "cyclone"
 color = "#c8f0ff"
 accent = "#ffffff"
-line = ["I spend my life staying calm. You have ended that kindness.", "Passo a vida mantendo a calma. Você acabou com essa gentileza.", "Paso la vida guardando la calma. Tú acabaste con esa gentileza."]
+line = ["No more calm. Feel the full fury of the storm!", "Acabou a calma. Sinta toda a fúria da tempestade!", "Se acabó la calma. ¡Siente toda la furia de la tormenta!"]
 move = { do = "pillar", name = "Cyclone Court", pose = 3100, n = 4, size = 28, element = "wind", color = "#c8f0ff" }
 
 [extra]
@@ -26,17 +26,17 @@ pose = 1000
 
 [lines]
 intro = [
-  ["Breathe in. That was the last still air you will have today.", "Respire fundo. Foi o último ar parado que você terá hoje.", "Respira hondo. Fue el último aire en calma que tendrás hoy."],
-  ["I would rather be tending my plants. Let us not waste the light.", "Eu preferia estar cuidando das plantas. Não percamos a luz.", "Preferiría estar cuidando mis plantas. No desperdiciemos la luz."],
+  ["I am Storm. The skies obey me.", "Eu sou Tempestade. Os céus me obedecem.", "Soy Tormenta. Los cielos me obedecen."],
+  ["Leave now, before I call down the thunder.", "Vá embora agora, antes que eu chame os trovões.", "Vete ahora, antes de que llame a los truenos."],
 ]
 taunt = [
-  ["You shout at the sky. The sky and I find it amusing.", "Você grita com o céu. Eu e o céu achamos graça.", "Le gritas al cielo. Al cielo y a mí nos da risa."],
-  ["I picked your pocket when you lunged. Old habits from Cairo.", "Bati sua carteira quando você atacou. Velho hábito do Cairo.", "Te vacié el bolsillo cuando atacaste. Viejas costumbres de El Cairo."],
+  ["You cannot fight against the storm.", "Você não pode lutar contra a tempestade.", "No puedes luchar contra la tormenta."],
+  ["The wind already tells me where you will go.", "O vento já me conta para onde você vai.", "El viento ya me dice adónde irás."],
 ]
 win = [
-  ["Rest now. I will send a soft rain for your bruises.", "Descanse. Vou mandar uma chuva leve para os seus machucados.", "Descansa. Enviaré una lluvia suave para tus golpes."],
-  ["The clouds part when I ask. You could have asked as well.", "As nuvens se abrem quando eu peço. Você também podia ter pedido.", "Las nubes se abren si lo pido. Tú también podrías haberlo pedido."],
+  ["The storm has passed. Rest now.", "A tempestade passou. Agora descanse.", "La tormenta pasó. Ahora descansa."],
+  ["Nature is stronger than any anger.", "A natureza é mais forte que qualquer raiva.", "La naturaleza es más fuerte que cualquier ira."],
 ]
 low = [
-  ["I was buried alive as a child. This arena has no roof.", "Fui soterrada quando criança. Esta arena não tem teto.", "De niña quedé sepultada. Esta arena no tiene techo."],
+  ["The strongest lightning is still to come!", "O raio mais forte ainda está por vir!", "¡El rayo más fuerte aún está por venir!"],
 ]

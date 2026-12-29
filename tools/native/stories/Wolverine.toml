@@ -6,7 +6,7 @@ element = "earth"
 emblem = "wolf"
 color = "#c88a3a"
 accent = "#ffd23a"
-line = ["Nose first, ears second. The thinking can catch up later.", "Primeiro o faro, depois o ouvido. O juízo que venha atrás.", "Primero el olfato, luego el oído. Pensar puede esperar."]
+line = ["I trust my instincts. And they say you will lose.", "Confio no meu instinto. E ele diz que você vai perder.", "Confío en mi instinto. Y dice que vas a perder."]
 move = { do = "counter", name = "Scent of the Ambush", stance = 0, pose = 3010 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "fire"
 emblem = "oni"
 color = "#ff3a2a"
 accent = "#ffd23a"
-line = ["Friends, get back. I won't know your faces for a minute.", "Amigos, para trás. Por um minuto não vou reconhecer ninguém.", "Amigos, atrás. Por un minuto no reconoceré sus caras."]
+line = ["Get away from me! I can't control this rage!", "Saiam de perto! Não consigo controlar esta fúria!", "¡Aléjense! ¡No puedo controlar esta furia!"]
 move = { do = "wave", name = "Howling Furrow", pose = 3400, n = 2, size = 44, element = "wind", color = "#ffd23a" }
 
 [extra]
@@ -26,17 +26,17 @@ speed = 9
 
 [lines]
 intro = [
-  ["I had a cold beer and a warm stool. You better be worth it.", "Eu tinha cerveja gelada e um banco no bar. Faça valer a pena.", "Tenía cerveza fría y un buen taburete. Más vale que lo valgas."],
-  ["Kid, go home. I only ask nice once a decade.", "Vai pra casa, garoto. Só peço com educação a cada dez anos.", "Vete a casa, chico. Solo lo pido bien una vez cada diez años."],
+  ["I'm the best there is at what I do, bub.", "Eu sou o melhor no que faço, xará.", "Soy el mejor en lo que hago, amigo."],
+  ["Go home. I won't ask twice.", "Vai pra casa. Não vou pedir duas vezes.", "Vete a casa. No lo pediré dos veces."],
 ]
 taunt = [
-  ["That'll close up in ten seconds. Yours won't.", "Esse corte fecha em dez segundos. O seu não.", "Esto se cierra en diez segundos. Lo tuyo no."],
-  ["Fought in more wars than I remember. You ain't one of 'em.", "Lutei em mais guerras do que lembro. Você nem conta como uma.", "Peleé en más guerras de las que recuerdo. Tú no llegas a guerra."],
+  ["My wounds heal in seconds. Yours won't.", "Meus cortes fecham em segundos. Os seus, não.", "Mis heridas cierran en segundos. Las tuyas, no."],
+  ["These claws cut through anything, bub.", "Estas garras cortam qualquer coisa, xará.", "Estas garras cortan cualquier cosa, amigo."],
 ]
 win = [
-  ["Stay put. I'll buy you a drink when your ears stop ringing.", "Fica aí. Te pago uma bebida quando parar de zumbir o ouvido.", "Quédate ahí. Te invito un trago cuando dejen de zumbarte los oídos."],
-  ["Six claws out, six claws clean. You got off easy.", "Seis garras de fora, seis garras limpas. Você saiu no lucro.", "Seis garras fuera, seis garras limpias. Te salió barato."],
+  ["It's over. Now I need a beer.", "Acabou. Agora eu preciso de uma cerveja.", "Se acabó. Ahora necesito una cerveza."],
+  ["I warned you to go home.", "Eu avisei para você ir pra casa.", "Te avisé que te fueras a casa."],
 ]
 low = [
-  ["Been dead a few times. Food's terrible. I'm not going back.", "Já morri algumas vezes. A comida é péssima. Não volto para lá.", "He muerto varias veces. La comida es pésima. No pienso volver."],
+  ["It takes a lot more than that to stop me!", "Precisa de muito mais que isso para me parar!", "¡Hace falta mucho más que eso para detenerme!"],
 ]

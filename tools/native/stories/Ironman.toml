@@ -6,7 +6,7 @@ element = "fire"
 emblem = "reactor"
 color = "#ff9a3a"
 accent = "#ffe08a"
-line = ["No more putting the suit on. Now I just think and it's there.", "Chega de vestir a armadura. Agora é só pensar e ela aparece.", "Se acabó ponerme la armadura. Ahora lo pienso y aparece."]
+line = ["Now the armor is part of me. I just need to think!", "Agora a armadura faz parte de mim. É só pensar!", "Ahora la armadura es parte de mí. ¡Solo tengo que pensar!"]
 move = { do = "counter", name = "Adaptive Plating", stance = 0, pose = 240 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "lightning"
 emblem = "helm"
 color = "#ff4a3a"
 accent = "#6ae0ff"
-line = ["Big suit, big reactor, very big insurance claim.", "Armadura grande, reator grande, prejuízo maior ainda.", "Armadura grande, reactor grande, y el seguro no cubre nada."]
+line = ["Hulkbuster activated! Size matters now!", "Hulkbuster ativada! Agora a força é outra!", "¡Hulkbuster activada! ¡Ahora la fuerza es otra!"]
 move = { do = "nova", name = "Orbital Drop Slam", pose = 1250, size = 66 }
 
 [extra]
@@ -26,17 +26,17 @@ speed = 10
 
 [lines]
 intro = [
-  ["I built this one last night. You get to be the test drive.", "Montei esta ontem à noite. Você vai ser o test drive.", "Armé esta anoche. Tú vas a ser la prueba de manejo."],
-  ["Quick question: is that your fighting stance or a cramp?", "Uma dúvida: isso é pose de luta ou é cãibra?", "Una duda: ¿eso es pose de combate o un calambre?"],
+  ["I am Iron Man. You must have heard of me.", "Eu sou o Homem de Ferro. Você já deve ter ouvido falar.", "Soy Iron Man. Seguro que has oído hablar de mí."],
+  ["JARVIS, prepare everything. This will be quick.", "JARVIS, prepare tudo. Vai ser rápido.", "JARVIS, prepáralo todo. Será rápido."],
 ]
 taunt = [
-  ["You scratched the paint. That red has its own name and invoice.", "Riscou a pintura. Esse vermelho tem nome próprio e nota fiscal.", "Rayaste la pintura. Ese rojo tiene nombre propio y factura."],
-  ["I ran the numbers. Then I ran them again out of pity.", "Fiz as contas. Depois refiz, por pena.", "Hice las cuentas. Luego las repetí, por lástima."],
+  ["My armor has a thousand weapons. I've only used one.", "Minha armadura tem mil armas. Só usei uma.", "Mi armadura tiene mil armas. Solo he usado una."],
+  ["Genius, billionaire, hero. And you?", "Gênio, bilionário, herói. E você?", "Genio, millonario, héroe. ¿Y tú?"],
 ]
 win = [
-  ["Send the bill to Stark Industries. They stopped being surprised.", "Mande a conta para as Indústrias Stark. Lá já nem estranham.", "Manda la cuenta a Industrias Stark. Ya ni se sorprenden."],
-  ["Four patents came to mind during that fight. Thank you.", "Tive ideia para quatro patentes durante a luta. Obrigado.", "Se me ocurrieron cuatro patentes en la pelea. Gracias."],
+  ["I won. No one here is surprised, right?", "Ganhei. Ninguém aqui está surpreso, né?", "Gané. Nadie aquí está sorprendido, ¿no?"],
+  ["Good test. The next armor will be even better.", "Bom teste. A próxima armadura vai ser ainda melhor.", "Buena prueba. La próxima armadura será aún mejor."],
 ]
 low = [
-  ["Power at three percent. I have dated on less.", "Energia em três por cento. Já saí para jantar com menos.", "Energía al tres por ciento. He ido a citas con menos."],
+  ["Low power. Good thing I'm smarter than the suit.", "Energia baixa. Ainda bem que o gênio aqui sou eu.", "Energía baja. Menos mal que el genio soy yo."],
 ]

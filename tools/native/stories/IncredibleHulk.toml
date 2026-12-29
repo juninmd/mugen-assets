@@ -6,7 +6,7 @@ element = "dark"
 emblem = "eclipse"
 color = "#3a8a3a"
 accent = "#c8ff5a"
-line = ["Banner sleeps at night. That is when I open the green door.", "O Banner dorme à noite. É quando eu abro a porta verde.", "Banner duerme de noche. Es cuando yo abro la puerta verde."]
+line = ["Banner is asleep. Now only Hulk is left!", "Banner dormiu. Agora só sobrou o Hulk!", "Banner duerme. ¡Ahora solo queda Hulk!"]
 move = { do = "heal", name = "Below-Place Regrowth", pose = 3040, amount = 140 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "earth"
 emblem = "oni"
 color = "#8aff4a"
 accent = "#ffffff"
-line = ["Hulk tried to hold it in. Hulk held it in for a whole planet.", "Hulk tentou segurar a raiva. Segurou por um planeta inteiro.", "Hulk intentó contener la rabia. La contuvo por todo un planeta."]
+line = ["Hulk will break this whole world!", "Hulk vai quebrar este mundo inteiro!", "¡Hulk va a romper este mundo entero!"]
 move = { do = "shot", name = "Flying Mountain", pose = 1450, n = 1, size = 30, speed = 6, element = "earth", color = "#a88a5a" }
 
 [extra]
@@ -26,17 +26,17 @@ speed = 8
 
 [lines]
 intro = [
-  ["Banner says count to ten. Hulk got to three.", "Banner mandou contar até dez. Hulk chegou no três.", "Banner dice que cuente hasta diez. Hulk llegó a tres."],
-  ["Little arena. Hulk will break it, then break you.", "Arena pequena. Hulk quebra ela, depois quebra você.", "Arena pequeña. Hulk la rompe a ella y luego a ti."],
+  ["Hulk is the strongest there is!", "Hulk é o mais forte que existe!", "¡Hulk es el más fuerte que hay!"],
+  ["Hulk smash!", "Hulk esmaga!", "¡Hulk aplasta!"],
 ]
 taunt = [
-  ["Bug hits Hulk. Hulk thinks it was wind.", "Inseto bateu no Hulk. Hulk achou que era vento.", "Bicho golpea a Hulk. Hulk creyó que era viento."],
-  ["Keep hitting! Every punch makes Hulk bigger!", "Bate mais! Cada soco deixa Hulk maior!", "¡Sigue pegando! ¡Cada golpe hace más grande a Hulk!"],
+  ["Hulk felt nothing! Hit harder!", "Hulk não sentiu nada! Bate mais forte!", "¡Hulk no sintió nada! ¡Pega más fuerte!"],
+  ["The angrier Hulk gets, the stronger Hulk gets!", "Quanto mais raiva, mais forte Hulk fica!", "¡Cuanta más rabia, más fuerte es Hulk!"],
 ]
 win = [
-  ["Hulk won. Hulk wants beans now.", "Hulk ganhou. Agora Hulk quer feijão.", "Hulk ganó. Ahora Hulk quiere frijoles."],
-  ["Now it is quiet. Hulk likes quiet.", "Agora está quieto. Hulk gosta de silêncio.", "Ahora hay silencio. A Hulk le gusta el silencio."],
+  ["Hulk won! Nobody beats Hulk!", "Hulk venceu! Ninguém vence Hulk!", "¡Hulk ganó! ¡Nadie vence a Hulk!"],
+  ["Now leave Hulk alone!", "Agora deixem Hulk em paz!", "¡Ahora dejen a Hulk en paz!"],
 ]
 low = [
-  ["Hurting Hulk is the worst idea anybody ever had!", "Machucar Hulk é a pior ideia que alguém já teve!", "¡Lastimar a Hulk es la peor idea que alguien ha tenido!"],
+  ["You made Hulk angry! Very angry!", "Você deixou Hulk com raiva! Muita raiva!", "¡Hiciste enojar a Hulk! ¡Mucho!"],
 ]

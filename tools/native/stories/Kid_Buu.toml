@@ -6,7 +6,7 @@ element = "fire"
 emblem = "pinwheel"
 color = "#ff6ac8"
 accent = "#ff4a3a"
-line = ["Gyaaah! Steam! Buu steam!", "Gyaaah! Fumaça! Boo solta fumaça!", "¡Gyaaah! ¡Vapor! ¡Buu echa vapor!"]
+line = ["Gyaaah! Buu is furious!", "Gyaaah! Boo está furioso!", "¡Gyaaah! ¡Buu está furioso!"]
 move = { do = "rise", name = "Pogo Pandemonium", pose = 200, speed = 10 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "dark"
 emblem = "eclipse"
 color = "#c83aff"
 accent = "#ffe04a"
-line = ["Hee... no more fat one. No more nice. Only Buu.", "Hihi... sem gordo. Sem bonzinho. Só Boo.", "Jiji... sin gordo. Sin bueno. Solo Buu."]
+line = ["Hee hee! Now only the evil Buu is left!", "Hihi! Agora só sobrou o Boo do mal!", "¡Jiji! ¡Ahora solo queda el Buu malvado!"]
 move = { do = "nova", name = "Candyland Collapse", pose = 1500 }
 
 [extra]
@@ -25,7 +25,7 @@ pose = 300
 toss = 310
 
 [lines]
-intro = [["You toy? You squeak? Buu check.", "Você é brinquedo? Faz barulho? Boo testa.", "¿Tú juguete? ¿Haces ruido? Buu prueba."], ["Zzz... huh? Something to break! Buuu!", "Zzz... hã? Coisa para quebrar! Buuu!", "Zzz... ¿eh? ¡Algo para romper! ¡Buuu!"]]
-taunt = [["Hole in Buu? Hee! Wind goes whoosh!", "Buraco no Boo? Hihi! O vento faz fuuu!", "¿Agujero en Buu? ¡Jiji! ¡El viento hace fuuu!"], ["Again! Again! Hit Buu again!", "De novo! De novo! Bate no Boo de novo!", "¡Otra vez! ¡Otra vez! ¡Pégale a Buu otra vez!"]]
-win = [["Toy stopped. Buu shake toy. Toy still stopped.", "Brinquedo parou. Boo sacode. Continua parado.", "Juguete paró. Buu lo sacude. Sigue parado."], ["Bye-bye, blue ball! Buu find red one!", "Tchau, bolinha azul! Boo acha uma vermelha!", "¡Chau, bolita azul! ¡Buu busca una roja!"]]
-low = [["Buu... all in little pieces... pieces MAD!", "Boo... todo em pedacinhos... pedacinhos com RAIVA!", "Buu... todo en pedacitos... ¡pedacitos con RABIA!"]]
+intro = [["Buuu! Buu wants to fight!", "Buuu! Boo quer lutar!", "¡Buuu! ¡Buu quiere pelear!"], ["Hee hee! Buu will destroy everything!", "Hihi! Boo vai destruir tudo!", "¡Jiji! ¡Buu va a destruir todo!"]]
+taunt = [["Ha ha! It didn't hurt Buu at all!", "Ha ha! Não doeu nada em Boo!", "¡Ja, ja! ¡A Buu no le dolió nada!"], ["Again! Again! Hit Buu again!", "De novo! De novo! Bate no Boo de novo!", "¡Otra vez! ¡Otra vez! ¡Pégale a Buu otra vez!"]]
+win = [["Buu won! Buu is the strongest!", "Boo venceu! Boo é o mais forte!", "¡Buu ganó! ¡Buu es el más fuerte!"], ["Hee hee! Now Buu destroys the planet!", "Hihi! Agora Boo destrói o planeta!", "¡Jiji! ¡Ahora Buu destruye el planeta!"]]
+low = [["Buu is angry! Very angry!", "Boo ficou bravo! Muito bravo!", "¡Buu está enojado! ¡Muy enojado!"]]

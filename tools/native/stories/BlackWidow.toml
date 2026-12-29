@@ -6,7 +6,7 @@ element = "lightning"
 emblem = "hourglass"
 color = "#ff2030"
 accent = "#9adcff"
-line = ["Interview's over. Gauntlets to full charge.", "Fim da entrevista. Braceletes em carga máxima.", "Se acabó la entrevista. Brazaletes a plena carga."]
+line = ["No more questions. Gauntlets at full charge.", "Chega de perguntas. Braceletes em carga máxima.", "Se acabaron las preguntas. Brazaletes a máxima carga."]
 move = { do = "rush", name = "Three Quiet Steps", pose = [230, 240, 220], speed = 6, seen = true }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "light"
 emblem = "moon"
 color = "#e8f4ff"
 accent = "#ff2030"
-line = ["I save this suit for snow, and for people I plan to finish.", "Guardo este traje para a neve e para quem eu pretendo parar.", "Guardo este traje para la nieve y para quien pienso detener."]
+line = ["I wear white for the missions I can't afford to lose.", "Uso o branco nas missões que eu não posso perder.", "Visto de blanco en las misiones que no puedo perder."]
 move = { do = "nova", name = "Hourglass Circuit", pose = 1000, size = 80, color = "#9adcff", seen = true }
 
 [extra]
@@ -27,17 +27,17 @@ seen = true
 
 [lines]
 intro = [
-  ["Four exits, two cameras, one of you. I like these numbers.", "Quatro saídas, duas câmeras, um de você. Gosto desses números.", "Cuatro salidas, dos cámaras, uno como tú. Me gustan los números."],
-  ["Tell me who sent you and we can both skip the bruises.", "Diga quem mandou você e nós dois pulamos os hematomas.", "Dime quién te envió y nos ahorramos los moretones."],
+  ["I counted the exits before I came in. You have none left.", "Contei as saídas antes de entrar. Não sobrou nenhuma para você.", "Conté las salidas antes de entrar. No te queda ninguna."],
+  ["Tell me who sent you and nobody has to get hurt.", "Diga quem mandou você e ninguém precisa se machucar.", "Dime quién te envió y nadie tiene que salir herido."],
 ]
 taunt = [
-  ["You blink twice before every punch. Did nobody tell you?", "Você pisca duas vezes antes de cada soco. Ninguém avisou?", "Parpadeas dos veces antes de cada golpe. ¿Nadie te avisó?"],
-  ["Keep talking. You already gave me the password.", "Continue falando. Você já me deu a senha.", "Sigue hablando. Ya me diste la contraseña."],
+  ["You always give away your next move. It's an old mistake.", "Você sempre entrega o próximo golpe. É um erro antigo.", "Siempre delatas tu próximo golpe. Es un viejo error."],
+  ["Keep talking. People tell me everything without noticing.", "Continue falando. As pessoas me contam tudo sem perceber.", "Sigue hablando. La gente me lo cuenta todo sin darse cuenta."],
 ]
 win = [
-  ["One less red line in the book. The book is still long.", "Uma linha vermelha a menos no livro. O livro ainda é longo.", "Una línea roja menos en el libro. El libro sigue siendo largo."],
-  ["Smile for the camera. The one you didn't notice.", "Sorria para a câmera. Aquela que você não notou.", "Sonríe a la cámara. La que no notaste."],
+  ["Mission accomplished. One less debt on my list.", "Missão cumprida. Uma dívida a menos na minha lista.", "Misión cumplida. Una deuda menos en mi lista."],
+  ["You were watching my hands. You should have watched my plan.", "Você vigiou as minhas mãos. Devia ter vigiado o meu plano.", "Vigilaste mis manos. Debiste vigilar mi plan."],
 ]
 low = [
-  ["Good. Now you think you've won. That's my favorite part.", "Ótimo. Agora você acha que venceu. É a minha parte favorita.", "Bien. Ahora crees que ganaste. Es mi parte favorita."],
+  ["I survived the Red Room. I can survive this.", "Eu sobrevivi à Sala Vermelha. Sobrevivo a isto também.", "Sobreviví a la Habitación Roja. También sobreviviré a esto."],
 ]

@@ -15,7 +15,7 @@ element = "fire"
 emblem = "oni"
 color = "#ff2a1a"
 accent = "#ffb03a"
-line = ["I counted to ten. Then I lost the number!", "Contei até dez. Aí perdi a conta!", "Conté hasta diez. ¡Y perdí la cuenta!"]
+line = ["I can't hold it any longer. Feel my wrath!", "Não consigo mais segurar. Sinta a minha ira!", "Ya no puedo contenerla. ¡Siente mi ira!"]
 move = { do = "pillar", name = "Field of Cinders", pose = 1000 }
 
 [extra]
@@ -26,17 +26,17 @@ stance = 0
 
 [lines]
 intro = [
-  ["The dojo floor still has my footprints burned into it.", "O chão do dojo ainda tem as minhas pegadas queimadas.", "El suelo del dojo aún tiene mis huellas quemadas."],
-  ["Stand still. I am trying to aim this thing.", "Fique parado. Estou tentando mirar esta coisa.", "Quédate quieto. Estoy intentando apuntar esto."],
+  ["My rage has been burning for years. Today you will feel it.", "Minha fúria queima há anos. Hoje você vai sentir.", "Mi furia arde desde hace años. Hoy la sentirás."],
+  ["Walk away now, while I can still control myself.", "Vá embora agora, enquanto eu ainda consigo me controlar.", "Vete ahora, mientras aún puedo controlarme."],
 ]
 taunt = [
-  ["You poke the furnace and complain about the heat?", "Você cutuca a fornalha e reclama do calor?", "¿Hurgas en el horno y te quejas del calor?"],
-  ["I breathe in, I breathe out. You are still here. Pity.", "Inspiro, expiro. Você continua aqui. Que pena.", "Inhalo, exhalo. Sigues aquí. Qué lástima."],
+  ["You are only making me angrier!", "Você só está me deixando com mais raiva!", "¡Solo me estás enfureciendo más!"],
+  ["I'm trying to stay calm. You're not helping!", "Estou tentando ficar calmo. Você não está ajudando!", "Intento mantener la calma. ¡No me ayudas!"],
 ]
 win = [
-  ["I stopped in time. My master would not believe it.", "Parei a tempo. Meu mestre não ia acreditar.", "Paré a tiempo. Mi maestro no lo creería."],
-  ["Look, my hands are only smoking. That is progress.", "Olha, minhas mãos só estão soltando fumaça. É um avanço.", "Mira, mis manos solo echan humo. Eso es un avance."],
+  ["I stopped in time. Today I was stronger than my rage.", "Parei a tempo. Hoje eu fui mais forte que a minha raiva.", "Paré a tiempo. Hoy fui más fuerte que mi rabia."],
+  ["Stay down. I don't want to hurt you any more.", "Fique no chão. Não quero machucar você ainda mais.", "Quédate en el suelo. No quiero hacerte más daño."],
 ]
 low = [
-  ["Pain is just more firewood...", "Dor é só mais lenha...", "El dolor es solo más leña..."],
+  ["Pain only feeds my rage!", "A dor só alimenta a minha fúria!", "¡El dolor solo alimenta mi furia!"],
 ]

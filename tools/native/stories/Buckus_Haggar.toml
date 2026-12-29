@@ -6,7 +6,7 @@ element = "earth"
 emblem = "star"
 color = "#d0a040"
 accent = "#ffffff"
-line = ["Office hours are over. The suspenders stay on.", "O expediente acabou. O suspensório fica.", "Se acabó el horario de oficina. Los tirantes se quedan."]
+line = ["Office hours are over. Now you face the wrestler!", "O expediente acabou. Agora você enfrenta o lutador!", "Terminó la jornada. ¡Ahora te enfrentas al luchador!"]
 move = { do = "counter", name = "Mayoral Veto", pose = 230, stance = 0 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "earth"
 emblem = "ropes"
 color = "#ffb03a"
 accent = "#4ac06a"
-line = ["For Jessica, and for every street with a broken lamp!", "Pela Jessica e por cada rua com poste quebrado!", "¡Por Jessica y por cada calle con la farola rota!"]
+line = ["For Jessica and for all of Metro City!", "Pela Jessica e por toda Metro City!", "¡Por Jessica y por toda Metro City!"]
 move = { do = "throw", name = "Landslide Victory", pose = 700, toss = 1100 }
 
 [extra]
@@ -26,17 +26,17 @@ speed = 8
 
 [lines]
 intro = [
-  ["I have a ribbon to cut at five. Let's be efficient.", "Tenho uma inauguração às cinco. Sejamos eficientes.", "Tengo una inauguración a las cinco. Seamos eficientes."],
-  ["My door is always open. Mostly because I ripped it off.", "Minha porta está sempre aberta. Eu arranquei ela.", "Mi puerta siempre está abierta. Es que la arranqué."],
+  ["I'm the mayor of this city, and I clean it with my own hands!", "Sou o prefeito desta cidade, e limpo ela com as próprias mãos!", "¡Soy el alcalde de esta ciudad y la limpio con mis manos!"],
+  ["Nobody threatens the people of Metro City!", "Ninguém ameaça o povo de Metro City!", "¡Nadie amenaza a la gente de Metro City!"],
 ]
 taunt = [
-  ["File your complaint with my left arm. The right is busy.", "Protocole a queixa no meu braço esquerdo. O direito está ocupado.", "Presente la queja en mi brazo izquierdo. El derecho está ocupado."],
-  ["I debate better with my mustache than you do with your fists.", "Meu bigode debate melhor do que os seus punhos.", "Mi bigote debate mejor que tus puños."],
+  ["Come on! I was wrestling before I was mayor!", "Vem! Antes de ser prefeito, eu era lutador!", "¡Ven! ¡Antes de ser alcalde, yo era luchador!"],
+  ["My lariat has ended bigger fights than this one!", "Meu lariat já acabou com lutas maiores que esta!", "¡Mi lariat ha acabado con peleas más grandes que esta!"],
 ]
 win = [
-  ["Motion approved. The opposition is lying down.", "Proposta aprovada. A oposição está deitada.", "Moción aprobada. La oposición está en el suelo."],
-  ["And not one cent of public money was spent!", "E sem gastar um centavo de dinheiro público!", "¡Y sin gastar un centavo de dinero público!"],
+  ["That's how a mayor solves the city's problems!", "É assim que um prefeito resolve os problemas da cidade!", "¡Así resuelve un alcalde los problemas de la ciudad!"],
+  ["Metro City is safe! And I still have a meeting today.", "Metro City está segura! E ainda tenho reunião hoje.", "¡Metro City está a salvo! Y todavía tengo una reunión hoy."],
 ]
 low = [
-  ["A mayor doesn't resign. Not with a good back like mine!", "Prefeito não renuncia. Ainda mais com estas costas!", "Un alcalde no renuncia. ¡Y menos con esta espalda!"],
+  ["A mayor never abandons his city!", "Um prefeito nunca abandona a sua cidade!", "¡Un alcalde nunca abandona su ciudad!"],
 ]

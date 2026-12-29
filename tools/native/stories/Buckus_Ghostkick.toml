@@ -6,7 +6,7 @@ element = "ice"
 emblem = "snowflake"
 color = "#4a8ad0"
 accent = "#d0f0ff"
-line = ["You looked at my hands. The floor froze meanwhile.", "Você olhou minhas mãos. Enquanto isso, o chão congelou.", "Mirabas mis manos. Mientras tanto, el suelo se congeló."]
+line = ["Watch your step. The floor is mine now.", "Cuidado onde pisa. O chão agora é meu.", "Cuidado donde pisas. El suelo ahora es mío."]
 move = { do = "shot", name = "Icicle Heel", pose = 1000, n = 3, shape = "crescent", fan = 0.8 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "ice"
 emblem = "ice_blades"
 color = "#a8f0ff"
 accent = "#ffffff"
-line = ["Last scene. No stunt double, no second take.", "Última cena. Sem dublê, sem segunda tomada.", "Última escena. Sin doble, sin segunda toma."]
+line = ["Final scene. No stunt double and no second chance.", "Última cena. Sem dublê e sem segunda chance.", "Última escena. Sin doble y sin segunda oportunidad."]
 move = { do = "rain", name = "Hush of Snow", pose = 3000 }
 
 [extra]
@@ -26,17 +26,17 @@ stance = 0
 
 [lines]
 intro = [
-  ["Shh. The snow is telling me where you'll step.", "Shh. A neve está me contando onde você vai pisar.", "Shh. La nieve me cuenta dónde vas a pisar."],
-  ["I fall off buildings for a living. You're my day off.", "Ganho a vida caindo de prédios. Você é minha folga.", "Me gano la vida cayendo de edificios. Tú eres mi descanso."],
+  ["You won't hear me coming. Nobody ever does.", "Você não vai me ouvir chegando. Ninguém nunca ouve.", "No me oirás llegar. Nadie lo hace nunca."],
+  ["On set or in the ring, I do my own stunts.", "No set ou no ringue, eu mesma faço as minhas cenas.", "En el set o en el ring, yo misma hago mis escenas."],
 ]
 taunt = [
-  ["All that noise, and only the cameras noticed you.", "Tanto barulho, e só as câmeras repararam em você.", "Tanto ruido, y solo las cámaras se fijaron en ti."],
-  ["Your shoes squeak. You have been dead for a minute.", "Seu tênis range. Você já perdeu faz um minuto.", "Tus zapatos chirrían. Perdiste hace un minuto."],
+  ["Too noisy. A real ninja moves in silence.", "Barulho demais. Ninja de verdade se move em silêncio.", "Demasiado ruido. Un ninja de verdad se mueve en silencio."],
+  ["Feeling cold? It's only the beginning.", "Está sentindo frio? É só o começo.", "¿Sientes frío? Es solo el comienzo."],
 ]
 win = [
-  ["Cut. Print it. Nobody heard the ending.", "Corta. Essa valeu. Ninguém ouviu o final.", "Corten. Esa vale. Nadie oyó el final."],
-  ["Leave the frost. It will melt before the rumors do.", "Deixa a geada aí. Ela some antes dos boatos.", "Deja la escarcha. Se irá antes que los rumores."],
+  ["Cut! Perfect scene on the first take.", "Corta! Cena perfeita na primeira tomada.", "¡Corten! Escena perfecta a la primera toma."],
+  ["The ice will melt. The lesson will stay with you.", "O gelo vai derreter. A lição vai ficar com você.", "El hielo se derretirá. La lección se quedará contigo."],
 ]
 low = [
-  ["I've finished scenes with worse than this. Keep rolling.", "Já terminei cenas pior do que isso. Continua gravando.", "He terminado escenas peor que esto. Sigan grabando."],
+  ["The scene isn't over while I'm still standing.", "A cena não acaba enquanto eu estiver de pé.", "La escena no termina mientras yo siga en pie."],
 ]

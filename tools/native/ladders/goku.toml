@@ -17,7 +17,7 @@ element = "light"
 emblem = "ki_blaze"
 color = "#ffd83a"
 accent = "#fff6c8"
-line = ["You made me remember Namek. Bad idea.", "Você me fez lembrar de Namekusei. Má ideia.", "Me hiciste recordar Namek. Mala idea."]
+line = ["I am the Super Saiyan, Son Goku!", "Eu sou o Super Saiyajin, Son Goku!", "¡Soy el Super Saiyajin, Son Goku!"]
 
 [[step]]
 fighter = "Goku_SS2"
@@ -29,7 +29,7 @@ element = "lightning"
 emblem = "ki_blaze"
 color = "#ffe04a"
 accent = "#8ad8ff"
-line = ["Hear the crackle? I practiced it where nobody gets tired.", "Ouviu o estalo? Treinei onde ninguém se cansa.", "¿Oyes las chispas? Practiqué donde nadie se cansa."]
+line = ["This is the power beyond a Super Saiyan!", "Este é o poder que supera um Super Saiyajin!", "¡Este es el poder que supera a un Super Saiyajin!"]
 
 [[step]]
 fighter = "Goku_SS3"
@@ -41,7 +41,7 @@ element = "light"
 emblem = "dragon"
 color = "#ffc82a"
 accent = "#fff0a0"
-line = ["Hold on to something. The ocean usually complains.", "Segure-se em alguma coisa. O mar costuma reclamar.", "Agárrate de algo. El mar suele quejarse."]
+line = ["And this... is to go even further beyond!", "E isto... é para ir ainda mais além!", "¡Y esto... es para ir aún más allá!"]
 
 [[step]]
 fighter = "Goku_God"
@@ -53,7 +53,7 @@ element = "fire"
 emblem = "eclipse"
 color = "#ff4a5a"
 accent = "#ffc0a0"
-line = ["Five good hearts lent me theirs. I'll return them in one piece.", "Cinco corações bons me emprestaram os seus. Vou devolver inteiros.", "Cinco corazones buenos me prestaron el suyo. Los devolveré enteros."]
+line = ["My friends' hearts gave me the power of a god!", "O coração dos meus amigos me deu o poder de um deus!", "¡El corazón de mis amigos me dio el poder de un dios!"]
 
 [[step]]
 fighter = "Goku_SSJ4"
@@ -65,7 +65,7 @@ element = "fire"
 emblem = "ape"
 color = "#ff3a4a"
 accent = "#ffc82a"
-line = ["I looked at the moon, and it finally knew my name.", "Olhei para a lua, e ela enfim soube o meu nome.", "Miré la luna, y por fin supo mi nombre."]
+line = ["The Golden Ape's power is mine! Super Saiyan 4!", "O poder do macaco dourado é meu! Super Saiyajin 4!", "¡El poder del simio dorado es mío! ¡Super Saiyajin 4!"]
 
 [[step]]
 fighter = "Goku_Blue"
@@ -77,7 +77,7 @@ element = "fire"
 emblem = "dragon"
 color = "#3ac8ff"
 accent = "#e0f8ff"
-line = ["Anger outside, still water inside. Whis was right.", "Raiva por fora, água parada por dentro. O Whis tinha razão.", "Ira por fuera, agua quieta por dentro. Whis tenía razón."]
+line = ["The power of a god and a Super Saiyan together!", "O poder de um deus e de um Super Saiyajin juntos!", "¡El poder de un dios y de un Super Saiyajin juntos!"]
 
 [[step]]
 fighter = "Goku_UI"
@@ -89,7 +89,7 @@ element = "light"
 emblem = "moon"
 color = "#e0ecff"
 accent = "#8ab8ff"
-line = ["My head went quiet. Even my stomach did.", "Minha cabeça ficou quieta. Até minha barriga ficou.", "Mi cabeza quedó en silencio. Hasta mi estómago."]
+line = ["My mind is calm. My body moves on its own.", "Minha mente está calma. Meu corpo se move por conta própria.", "Mi mente está en calma. Mi cuerpo se mueve por sí mismo."]
 
 # Blue stays above his own Limit Breaker. Ultra Instinct needs nothing: it already hits as hard as his Super Saiyan 5.
 [attack.Goku_SSJ4]

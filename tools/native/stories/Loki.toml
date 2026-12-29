@@ -6,7 +6,7 @@ element = "ice"
 emblem = "ice_blades"
 color = "#8ae0ff"
 accent = "#4a6aff"
-line = ["Father hid this color from me. I find it rather flattering.", "Meu pai escondeu esta cor de mim. Até que ela me cai bem.", "Mi padre me ocultó este color. La verdad, me favorece."]
+line = ["I am the heir of Jotunheim! Feel the cold!", "Eu sou o herdeiro de Jotunheim! Sinta o frio!", "¡Soy el heredero de Jotunheim! ¡Siente el frío!"]
 move = { do = "rise", name = "Glacier Spire", pose = 1200, speed = 8.5, element = "ice" }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "light"
 emblem = "crown"
 color = "#4aff9a"
 accent = "#ffd23a"
-line = ["I grew tired of being the villain. I kept the pen, though.", "Cansei de ser o vilão. Mas fiquei com a caneta.", "Me cansé de ser el villano. Pero me quedé con la pluma."]
+line = ["I write this story now. And you lose at the end.", "Agora quem escreve esta história sou eu. E você perde no fim.", "Ahora esta historia la escribo yo. Y tú pierdes al final."]
 move = { do = "beam", name = "Rewritten Ending", pose = 3200, size = 17, element = "light", color = "#4aff9a" }
 
 [extra]
@@ -29,17 +29,17 @@ color = "#4aff9a"
 
 [lines]
 intro = [
-  ["I would tell you which one of us is real, but where is the fun?", "Eu diria qual de nós é o verdadeiro, mas que graça teria?", "Te diría cuál de nosotros es el real, pero ¿qué gracia tendría?"],
-  ["You trained for months? I simply asked your friends about you.", "Treinou por meses? Eu só perguntei de você aos seus amigos.", "¿Entrenaste meses? Yo solo pregunté por ti a tus amigos."],
+  ["I am Loki, of Asgard. Kneel, and I will be generous.", "Eu sou Loki, de Asgard. Ajoelhe-se, e serei generoso.", "Soy Loki, de Asgard. Arrodíllate y seré generoso."],
+  ["Are you sure the real one is in front of you?", "Tem certeza de que o verdadeiro está na sua frente?", "¿Seguro que el verdadero está frente a ti?"],
 ]
 taunt = [
-  ["A splendid blow. Shame about the empty coat you hit.", "Belo golpe. Pena que acertou um casaco vazio.", "Un golpe espléndido. Lástima que le diste a un abrigo vacío."],
-  ["I lied about three things today. Finding you dull was not one.", "Menti sobre três coisas hoje. Achar você chato não foi uma delas.", "Hoy mentí sobre tres cosas. Que me aburres no es una de ellas."],
+  ["You fight against illusions, and you still lose.", "Você luta contra ilusões, e mesmo assim perde.", "Luchas contra ilusiones, y aun así pierdes."],
+  ["You are exactly where I planned.", "Você está exatamente onde eu planejei.", "Estás exactamente donde lo planeé."],
 ]
 win = [
-  ["Tell everyone I cheated. It does wonders for my name.", "Conte a todos que eu trapaceei. Faz maravilhas pela minha fama.", "Diles a todos que hice trampa. Le sienta de maravilla a mi fama."],
-  ["You were never in this fight. You were in my story.", "Você nunca esteve nesta luta. Esteve na minha história.", "Nunca estuviste en esta pelea. Estuviste en mi historia."],
+  ["Never play with the god of mischief.", "Nunca brinque com o deus da trapaça.", "Nunca juegues con el dios del engaño."],
+  ["I won before the fight even started.", "Eu venci antes mesmo de a luta começar.", "Gané incluso antes de que empezara la pelea."],
 ]
 low = [
-  ["Yes, yes, weep for me. I have died better than this before.", "Isso, chorem por mim. Já morri de jeitos bem melhores.", "Sí, sí, lloren por mí. Ya he muerto mejor que esto."],
+  ["I am a god! I will not be humiliated by you!", "Eu sou um deus! Você não vai me humilhar!", "¡Soy un dios! ¡No vas a humillarme!"],
 ]

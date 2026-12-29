@@ -6,7 +6,7 @@ element = "lightning"
 emblem = "reactor"
 color = "#4ab8ff"
 accent = "#e8ffff"
-line = ["They capped me at sixty percent. I found the screw.", "Me limitaram a sessenta por cento. Achei o parafuso.", "Me limitaron al sesenta por ciento. Encontré el tornillo."]
+line = ["Removing the limiter. Power above one hundred percent.", "Removendo o limitador. Potência acima de cem por cento.", "Quitando el limitador. Potencia por encima del cien por cien."]
 move = { do = "counter", name = "Predicted Response", pose = 1212, stance = 0 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "light"
 emblem = "seal"
 color = "#c8f0ff"
 accent = "#ffffff"
-line = ["No serial number. No ceiling. Only me.", "Sem número de série. Sem teto. Só eu.", "Sin número de serie. Sin techo. Solo yo."]
+line = ["No limits. No orders. Only my will.", "Sem limites. Sem ordens. Só a minha vontade.", "Sin límites. Sin órdenes. Solo mi voluntad."]
 move = { do = "beam", name = "Erased Serial", pose = 3000 }
 
 [extra]
@@ -27,16 +27,16 @@ speed = 9
 [lines]
 intro = [
   ["They built me to win. I came to choose how.", "Me fizeram para vencer. Eu vim escolher como.", "Me hicieron para ganar. Yo vine a elegir cómo."],
-  ["Scanning. Two arms, bad temper, no plan. Understood.", "Analisando. Dois braços, pavio curto, sem plano. Entendido.", "Analizando. Dos brazos, mal genio, sin plan. Entendido."],
+  ["Scanning opponent. Threat level: acceptable.", "Analisando oponente. Nível de ameaça: aceitável.", "Analizando oponente. Nivel de amenaza: aceptable."],
 ]
 taunt = [
-  ["I have files on you. They were short.", "Tenho um arquivo sobre você. Era curto.", "Tengo un archivo sobre ti. Era corto."],
+  ["I have already calculated your next three moves.", "Já calculei os seus próximos três movimentos.", "Ya calculé tus próximos tres movimientos."],
   ["You hesitate for a third of a second. That is a long time.", "Você hesita um terço de segundo. É bastante tempo.", "Dudas un tercio de segundo. Es mucho tiempo."],
 ]
 win = [
-  ["Result not predicted by the lab. I'll frame it.", "Resultado não previsto pelo laboratório. Vou emoldurar.", "Resultado no previsto por el laboratorio. Lo enmarcaré."],
-  ["Nobody ordered this victory. That is why I like it.", "Ninguém mandou eu vencer. Por isso gostei.", "Nadie me ordenó ganar. Por eso me gusta."],
+  ["Combat finished. The laboratory was wrong about me.", "Combate encerrado. O laboratório errou sobre mim.", "Combate terminado. El laboratorio se equivocó conmigo."],
+  ["Nobody ordered me to win. I decided to.", "Ninguém me mandou vencer. Eu decidi vencer.", "Nadie me ordenó ganar. Yo decidí ganar."],
 ]
 low = [
-  ["Warning lights everywhere. I never did obey them.", "Luzes de alerta por todo lado. Nunca obedeci a elas.", "Luces de alerta por todas partes. Nunca les hice caso."],
+  ["Critical damage. I refuse to shut down.", "Dano crítico. Eu me recuso a desligar.", "Daño crítico. Me niego a apagarme."],
 ]

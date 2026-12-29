@@ -6,7 +6,7 @@ element = "dark"
 emblem = "seal"
 color = "#ff8a3a"
 accent = "#8a6ac8"
-line = ["Six bodies, one grief. Every one of them sees you.", "Seis corpos, um luto só. Todos eles veem você.", "Seis cuerpos, un solo duelo. Todos ellos te ven."]
+line = ["The Six Paths of Pain are gathered. You can't win.", "Os Seis Caminhos de Pain estão reunidos. Você não pode vencer.", "Los Seis Caminos de Pain están reunidos. No puedes ganar."]
 move = { do = "counter", name = "Swallowed Jutsu", stance = 0, pose = 200, seen = true, drain = 25 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "earth"
 emblem = "oni"
 color = "#b08a6a"
 accent = "#c84aff"
-line = ["This statue eats years. I have offered it most of mine.", "Esta estátua come anos. Já lhe dei quase todos os meus.", "Esta estatua devora años. Ya le di casi todos los míos."]
+line = ["Gedo Statue! Take my life and give me power!", "Estátua Gedo! Tome a minha vida e me dê poder!", "¡Estatua Gedo! ¡Toma mi vida y dame poder!"]
 move = { do = "beam", name = "Breath of Lost Souls", pose = 1000, element = "dark", color = "#c88aff", drain = 35 }
 
 [extra]
@@ -25,7 +25,7 @@ pose = 300
 speed = 9
 
 [lines]
-intro = [["It is raining where I come from. It has been since I was a boy.", "Está chovendo de onde eu venho. Desde que eu era menino.", "En mi tierra está lloviendo. Desde que yo era niño."], ["Do not hate me yet. You have not understood the lesson.", "Não me odeie ainda. Você não entendeu a lição.", "No me odies todavía. No has entendido la lección."]]
-taunt = [["Gravity asks no permission. Neither will I.", "A gravidade não pede licença. Eu também não.", "La gravedad no pide permiso. Yo tampoco."], ["Tell me the name of one villager your war killed.", "Diga o nome de um só aldeão que a sua guerra matou.", "Dime el nombre de un solo aldeano que tu guerra mató."]]
-win = [["Remember how this floor feels. Millions live on it.", "Lembre a sensação deste chão. Milhões vivem nele.", "Recuerda cómo se siente este suelo. Millones viven en él."], ["A paper flower for you. My friend folds them for the fallen.", "Uma flor de papel para você. Minha amiga as dobra pelos caídos.", "Una flor de papel para ti. Mi amiga las pliega por los caídos."]]
-low = [["This body can break. The hand that moves it is far away.", "Este corpo pode quebrar. A mão que o move está longe.", "Este cuerpo puede romperse. La mano que lo mueve está lejos."]]
+intro = [["I am Pain. The world will know the same pain I felt.", "Eu sou Pain. O mundo vai conhecer a dor que eu senti.", "Soy Pain. El mundo conocerá el dolor que yo sentí."], ["To know true peace, you must first know pain.", "Para conhecer a paz, é preciso conhecer a dor.", "Para conocer la paz, hay que conocer el dolor."]]
+taunt = [["Shinra Tensei! No one can come near a god.", "Shinra Tensei! Ninguém se aproxima de um deus.", "¡Shinra Tensei! Nadie se acerca a un dios."], ["Do you understand my pain now?", "Agora você entende a minha dor?", "¿Ahora entiendes mi dolor?"]]
+win = [["This is the judgment of a god. Accept it.", "Este é o julgamento de um deus. Aceite.", "Este es el juicio de un dios. Acéptalo."], ["Yahiko, the peace we dreamed of is near.", "Yahiko, a paz que nós sonhamos está perto.", "Yahiko, la paz que soñamos está cerca."]]
+low = [["This body can break. My will cannot.", "Este corpo pode quebrar. A minha vontade, não.", "Este cuerpo puede romperse. Mi voluntad, no."]]
