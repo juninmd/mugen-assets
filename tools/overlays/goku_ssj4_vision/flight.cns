@@ -1,0 +1,166 @@
+[Statedef 3001]
+type = A
+movetype = I
+physics = N
+ctrl = 0
+anim = 3001
+sprpriority = 1
+
+[State 3001, Take Off]
+type = PosAdd
+trigger1 = Time = 0 && Pos Y >= -2
+y = -14
+
+[State 3001, Moves Come Back To The Flight]
+type = VarSet
+trigger1 = Time = 0
+var(33) = 1
+
+[State 3001, No Burst Yet]
+type = VarSet
+trigger1 = Time = 0
+fvar(27) = 0
+
+[State 3001, Forward Or Back]
+type = VarSet
+trigger1 = 1
+fvar(24) = (command = "holdfwd") - (command = "holdback")
+
+[State 3001, Up Or Down]
+type = VarSet
+trigger1 = 1
+fvar(25) = (command = "holddown") - (command = "holdup")
+
+[State 3001, A Double Tap Bursts]
+type = VarSet
+trigger1 = command = "FF" || command = "BB" || command = "UU" || command = "DD"
+fvar(27) = 9
+
+[State 3001, The Burst Fades]
+type = VarSet
+trigger1 = 1
+fvar(27) = ifelse(fvar(24) = 0 && fvar(25) = 0, fvar(27) * .7, Max(fvar(27) - .12, 0))
+
+[State 3001, Steer]
+type = VelSet
+trigger1 = 1
+x = Vel X * .7 + fvar(24) * (8 + fvar(27)) * .3 * ifelse(fvar(25) != 0, .75, 1)
+y = Vel Y * .7 + fvar(25) * (7 + fvar(27) * .7) * .3 * ifelse(fvar(24) != 0, .75, 1)
+
+[State 3001, Hover]
+type = VelAdd
+trigger1 = fvar(24) = 0 && fvar(25) = 0
+y = Sin(GameTime * .1) * .06
+
+[State 3001, Not Above The Sky]
+type = VelSet
+trigger1 = Vel Y < 0 && Pos Y < -190 && StageVar(Camera.BoundRight) <= 1000
+y = 0
+
+[State 3001, Face The Foe]
+type = Turn
+trigger1 = NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < -30
+
+[State 3001, Fly Pose]
+type = ChangeAnim
+trigger1 = Anim != 3112 && fvar(24) > 0
+value = 3112
+
+[State 3001, Retreat Pose]
+type = ChangeAnim
+trigger1 = Anim != 3113 && fvar(24) < 0
+value = 3113
+
+[State 3001, Rise Pose]
+type = ChangeAnim
+trigger1 = Anim != 3011 && fvar(24) = 0 && fvar(25) < 0
+value = 3011
+
+[State 3001, Drop Pose]
+type = ChangeAnim
+trigger1 = Anim != 3111 && fvar(24) = 0 && fvar(25) > 0
+value = 3111
+
+[State 3001, Hover Pose]
+type = ChangeAnim
+trigger1 = Anim != 3001 && fvar(24) = 0 && fvar(25) = 0
+value = 3001
+
+[State 3001, Speed Trail]
+type = AfterImage
+trigger1 = Time % 12 = 0 && Abs(Vel X) + Abs(Vel Y) > 9
+time = 14
+length = 8
+timegap = 1
+framegap = 2
+trans = add
+palbright = 10,10,10
+palcontrast = 225,255,255
+paladd = 0,0,0
+palmul = .8,.8,.8
+
+[State 3001, Land For Good]
+type = VarSet
+trigger1 = Time > 8 && Pos Y >= -2 && command = "holddown"
+var(33) = 0
+
+[State 3001, Land]
+type = ChangeState
+trigger1 = Time > 8 && Pos Y >= -2 && command = "holddown"
+value = 50
+ctrl = 1
+
+[State 3001, Never Below The Floor]
+type = PosSet
+trigger1 = Pos Y > -2
+y = -2
+
+[State 3001, The Round Is Over For Good]
+type = VarSet
+trigger1 = RoundState > 2
+var(33) = 0
+
+[State 3001, The Round Is Over]
+type = ChangeState
+trigger1 = RoundState > 2
+value = 50
+ctrl = 1
+
+[Statedef -1]
+
+[State -1, Stop Flying For Good]
+type = VarSet
+triggerall = command = "fly" && var(33) = 1
+trigger1 = StateNo = 3001 && Time > 14
+trigger2 = Time < 5 && (StateNo = 300 || StateNo = 310)
+var(33) = 0
+
+[State -1, Stop Flying]
+type = ChangeState
+value = 50
+triggerall = command = "fly" && var(33) = 0
+trigger1 = StateNo = 3001 && Time > 14
+trigger2 = Time < 5 && (StateNo = 300 || StateNo = 310)
+ctrl = 1
+
+[State -1, Fly]
+type = ChangeState
+value = 3001
+triggerall = command = "fly"
+trigger1 = Ctrl && StateNo != 3001 && (PrevStateNo != 3001 && PrevStateNo != 300 && PrevStateNo != 310 || Time > 8)
+trigger2 = Time < 5 && (StateNo = 200 || StateNo = 210 || StateNo = 600 || StateNo = 610)
+trigger3 = StateNo = [200,299] && MoveContact
+trigger4 = StateNo = [600,699] && MoveContact
+
+[Statedef -2]
+
+[State -2, A Blow Ends The Flight]
+type = VarSet
+trigger1 = !IsHelper && var(33) = 1
+trigger1 = MoveType = H || RoundState != 2 || (StateType != A && Ctrl)
+var(33) = 0
+
+[State -2, Back To The Flight After A Move]
+type = ChangeState
+trigger1 = !IsHelper && var(33) = 1 && StateNo = 50 && Ctrl
+value = 3001

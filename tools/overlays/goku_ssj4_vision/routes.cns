@@ -1,0 +1,190 @@
+[Statedef -1]
+
+[State -1, Instant Transmission]
+type = ChangeState
+value = 1350
+triggerall = command = "ki_teleport"
+trigger1 = Ctrl || StateNo = 3001
+trigger2 = StateNo = [200,499] && MoveContact
+trigger3 = StateNo = [600,699] && MoveContact
+trigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact
+trigger5 = Time < 5 && (StateNo = 210 || StateNo = 310 || StateNo = 400 || StateNo = 610 || StateNo = 230 || StateNo = 330 || StateNo = 410 || StateNo = 611)
+
+[State -1, Dragon Fist]
+type = ChangeState
+value = 3200
+triggerall = command = "dragon_fist"
+triggerall = Power >= 1000
+trigger1 = Ctrl || StateNo = 3001
+trigger2 = StateNo = [200,499] && MoveContact
+trigger3 = StateNo = [600,699] && MoveContact
+trigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact
+trigger5 = Time < 5 && (StateNo = 210 || StateNo = 310 || StateNo = 400 || StateNo = 610 || StateNo = 240 || StateNo = 340 || StateNo = 440 || StateNo = 612)
+
+[State -1, Genki Dama]
+type = ChangeState
+value = 3100
+triggerall = command = "genki_dama"
+triggerall = Power >= 1000
+triggerall = NumHelper(3110) = 0
+trigger1 = Ctrl || StateNo = 3001
+trigger2 = StateNo = [200,499] && MoveContact
+trigger3 = StateNo = [600,699] && MoveContact
+trigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact
+trigger5 = Time < 5 && (StateNo = 230 || StateNo = 330 || StateNo = 410 || StateNo = 611 || StateNo = 240 || StateNo = 340 || StateNo = 440 || StateNo = 612)
+
+[State -1, Legion Of Echoes]
+type = ChangeState
+value = 3900
+triggerall = command = "echo_legion"
+triggerall = Power >= 1500
+triggerall = Form = 3 && NumHelper(3910) = 0
+trigger1 = Ctrl || StateNo = 3001
+trigger2 = StateNo = [200,499] && MoveContact
+trigger3 = StateNo = [600,699] && MoveContact
+trigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact
+trigger5 = Time < 5 && (StateNo = 200 || StateNo = 300 || StateNo = 430 || StateNo = 600 || StateNo = 202 || StateNo = 302 || StateNo = 437 || StateNo = 602)
+
+[State -1, Kamehameha]
+type = ChangeState
+value = 1800
+triggerall = command = "kamehameha_hold"
+triggerall = Power >= 400
+triggerall = NumHelper(1850) = 0
+trigger1 = Ctrl || StateNo = 3001
+trigger2 = StateNo = [200,499] && MoveContact
+trigger3 = StateNo = [600,699] && MoveContact
+trigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact
+trigger5 = Time < 5 && (StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601 || StateNo = 202 || StateNo = 302 || StateNo = 437 || StateNo = 602)
+
+[State -1, Echo Drop]
+type = ChangeState
+value = 3620
+triggerall = command = "echo_drop"
+triggerall = Power >= 300
+trigger1 = Ctrl || StateNo = 3001
+trigger2 = StateNo = [200,499] && MoveContact
+trigger3 = StateNo = [600,699] && MoveContact
+trigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact
+trigger5 = Time < 5 && (StateNo = 200 || StateNo = 300 || StateNo = 430 || StateNo = 600 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)
+
+[State -1, Echo Back Kick]
+type = ChangeState
+value = 3640
+triggerall = command = "echo_back"
+triggerall = Power >= 300
+trigger1 = Ctrl || StateNo = 3001
+trigger2 = StateNo = [200,499] && MoveContact
+trigger3 = StateNo = [600,699] && MoveContact
+trigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact
+trigger5 = Time < 5 && (StateNo = 200 || StateNo = 300 || StateNo = 430 || StateNo = 600 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)
+
+[State -1, Dance Of Echoes]
+type = ChangeState
+value = 3600
+triggerall = command = "echo_dance"
+triggerall = Power >= 700
+trigger1 = Ctrl || StateNo = 3001
+trigger2 = StateNo = [200,499] && MoveContact
+trigger3 = StateNo = [600,699] && MoveContact
+trigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact
+trigger5 = Time < 5 && (StateNo = 200 || StateNo = 300 || StateNo = 430 || StateNo = 600 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)
+
+[State -1, Afterimage Counter]
+type = ChangeState
+value = 3500
+triggerall = command = "afterimage_counter"
+trigger1 = Ctrl || StateNo = 3001
+trigger2 = StateNo = [200,499] && MoveContact
+trigger3 = StateNo = [600,699] && MoveContact
+trigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact
+trigger5 = Time < 5 && (StateNo = 230 || StateNo = 330 || StateNo = 410 || StateNo = 611 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)
+
+[State -1, Ki Barrage]
+type = ChangeState
+value = 3400
+triggerall = command = "ki_barrage"
+triggerall = Power >= 200
+trigger1 = Ctrl || StateNo = 3001
+trigger2 = StateNo = [200,499] && MoveContact
+trigger3 = StateNo = [600,699] && MoveContact
+trigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact
+trigger5 = Time < 5 && (StateNo = 240 || StateNo = 340 || StateNo = 440 || StateNo = 612 || StateNo = 202 || StateNo = 302 || StateNo = 437 || StateNo = 602)
+
+[State -1, Taunt]
+type = ChangeState
+value = 195
+triggerall = command = "echo_taunt" && StateType != A
+trigger1 = Ctrl
+
+[State -1, Homing Dive]
+type = ChangeState
+value = 615
+triggerall = command = "homing_dive" && StateType = A
+trigger1 = Ctrl || StateNo = 3001
+trigger2 = StateNo = [600,612] && MoveContact
+
+[Statedef -2]
+
+[State -2, Kamehameha Across The Screen]
+type = ChangeState
+triggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl
+triggerall = Power >= 1500 && P2BodyDist X > 180 && NumHelper(1850) = 0
+trigger1 = Random < (AILevel * 100) / 24
+value = 1800
+
+[State -2, Dragon Fist Wherever The Foe Is]
+type = ChangeState
+triggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl
+triggerall = Power >= 1000 && P2BodyDist X > 60
+trigger1 = Random < (AILevel * 100) / 30
+value = 3200
+
+[State -2, Genki Dama From Afar]
+type = ChangeState
+triggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl
+triggerall = Power >= 1500 && P2BodyDist X > 220 && NumHelper(3110) = 0
+trigger1 = Random < (AILevel * 100) / 40
+value = 3100
+
+[State -2, Dance On A Foe In Range]
+type = ChangeState
+triggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl
+triggerall = Power >= 700 && P2BodyDist X < 260
+trigger1 = Random < (AILevel * 100) / 40
+value = 3600
+
+[State -2, Drop On A Foe In The Air]
+type = ChangeState
+triggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl
+triggerall = Power >= 300 && P2StateType = A && P2MoveType != H
+trigger1 = Random < (AILevel * 100) / 30
+value = 3620
+
+[State -2, Vanish From A Blow]
+type = ChangeState
+triggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl
+triggerall = P2MoveType = A && P2BodyDist X < 90
+trigger1 = Random < (AILevel * 100) / 24
+value = 3500
+
+[State -2, Barrage]
+type = ChangeState
+triggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl
+triggerall = Power >= 600 && P2BodyDist X > 160
+trigger1 = Random < (AILevel * 100) / 50
+value = 3400
+
+[State -2, Legion]
+type = ChangeState
+triggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl
+triggerall = Form = 3 && Power >= 1500 && NumHelper(3910) = 0
+trigger1 = Random < (AILevel * 100) / 50
+value = 3900
+
+[State -2, Close The Distance]
+type = ChangeState
+triggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl
+triggerall = StateType = S && P2BodyDist X > 140
+trigger1 = Random < (AILevel * 100) / 20
+value = 100

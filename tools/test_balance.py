@@ -210,7 +210,7 @@ class RosterBalanceTest(unittest.TestCase):
                 for form in (doc.get("abilities") or {}).get("forms") or []:
                     if "character" not in form:
                         if isinstance(form.get("attack"), (int, float)):
-                            self.assertTrue(1.15 <= form["attack"] <= 1.35, f"{name}:{form.get('id')}")
+                            self.assertTrue(1.10 <= form["attack"] <= 1.35, f"{name}:{form.get('id')}")
                         if isinstance(form.get("defense"), (int, float)):
                             self.assertTrue(1.10 <= form["defense"] <= 1.30, f"{name}:{form.get('id')}")
 

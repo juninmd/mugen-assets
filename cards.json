@@ -7181,6 +7181,12 @@
     "i": "",
     "m": 0,
     "n": "Eco Carmesim"
+   },
+   {
+    "c": 1000,
+    "i": "",
+    "m": 0,
+    "n": "Super Saiyajin 5"
    }
   ],
   "moves": [
@@ -7193,7 +7199,7 @@
    {
     "c": 1000,
     "d": 317.9,
-    "i": "~D, DF, F, x+y",
+    "i": "~D, DF, F, y+a",
     "k": "super",
     "n": "Goku SSJ4 Vision Spirit Cataclysm"
    }

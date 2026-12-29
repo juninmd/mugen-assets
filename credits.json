@@ -2355,6 +2355,36 @@
    "zips": 1
   },
   {
+   "bytes": 2091559,
+   "items": [
+    {
+     "bytes": 2091559,
+     "id": "umf/Goku_SSJ4_Vision_UMF",
+     "kind": "umf",
+     "name": "Goku_SSJ4_Vision_UMF",
+     "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
+     "preview": "previews/umf/Goku_SSJ4_Vision_UMF.png",
+     "title": "Goku SSJ4 Vision",
+     "zip": "umf/Goku_SSJ4_Vision_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "_Vision",
+   "packs": [
+    "Conversões umf/2 com mugen2umf (ultimate-mugen)"
+   ],
+   "previews": [
+    "previews/umf/Goku_SSJ4_Vision_UMF.png"
+   ],
+   "raw_names": [
+    "_Vision (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
    "bytes": 1624443,
    "items": [
     {
@@ -2471,36 +2501,6 @@
    ],
    "raw_names": [
     "Spam & Dilitrium"
-   ],
-   "zips": 1
-  },
-  {
-   "bytes": 570585,
-   "items": [
-    {
-     "bytes": 570585,
-     "id": "umf/Goku_SSJ4_Vision_UMF",
-     "kind": "umf",
-     "name": "Goku_SSJ4_Vision_UMF",
-     "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
-     "preview": "previews/umf/Goku_SSJ4_Vision_UMF.png",
-     "title": "Goku SSJ4 Vision",
-     "zip": "umf/Goku_SSJ4_Vision_UMF.zip"
-    }
-   ],
-   "kinds": {
-    "stages": 0,
-    "umf": 1
-   },
-   "name": "_Vision",
-   "packs": [
-    "Conversões umf/2 com mugen2umf (ultimate-mugen)"
-   ],
-   "previews": [
-    "previews/umf/Goku_SSJ4_Vision_UMF.png"
-   ],
-   "raw_names": [
-    "_Vision (M.U.G.E.N); UMF conversion"
    ],
    "zips": 1
   },
@@ -2744,7 +2744,7 @@
     "Arkady, NIco & Hyper",
     "Mikel8888"
    ],
-   "bytes": 16442108,
+   "bytes": 17963082,
    "covers": [
     "previews/umf/BlackWidow_UMF.png",
     "previews/umf/Goku_SSJ4_UMF.png",
@@ -2757,7 +2757,7 @@
   }
  ],
  "totals": {
-  "bytes": 1023835386,
+  "bytes": 1025356360,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,

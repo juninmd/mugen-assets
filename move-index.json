@@ -89,7 +89,7 @@
    "p": "~236x"
   },
   {
-   "n": 28,
+   "n": 27,
    "p": "~236x+y"
   },
   {
@@ -407,6 +407,10 @@
   {
    "n": 1,
    "p": "~22x"
+  },
+  {
+   "n": 1,
+   "p": "~236y+a"
   },
   {
    "n": 1,
@@ -10261,13 +10265,13 @@
    "c": 1000,
    "d": 317.9,
    "f": "Goku_SSJ4_Vision_UMF",
-   "i": "~D, DF, F, x+y",
+   "i": "~D, DF, F, y+a",
    "k": "super",
    "n": "Goku SSJ4 Vision Spirit Cataclysm",
-   "p": "~236x+y",
+   "p": "~236y+a",
    "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
    "preview": "previews/umf/Goku_SSJ4_Vision_UMF.png",
-   "t": "goku ssj4 vision umf goku ssj4 vision spirit cataclysm ~d df f x+y ~236x+y conversoes umf/2 com mugen2umf (ultimate mugen)",
+   "t": "goku ssj4 vision umf goku ssj4 vision spirit cataclysm ~d df f y+a ~236y+a conversoes umf/2 com mugen2umf (ultimate mugen)",
    "zip": "umf/Goku_SSJ4_Vision_UMF.zip"
   },
   {
@@ -27193,7 +27197,7 @@
    "super": 370
   },
   "moves": 2057,
-  "numpadCommands": 110
+  "numpadCommands": 111
  },
  "version": 1
 }

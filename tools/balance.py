@@ -220,7 +220,7 @@ def _rebalance_forms(doc, name):
             step = steps.get(form["character"], form)
             form["attack"], form["defense"] = step["attack"], step["defense"]
             continue
-        for key, bounds in (("attack", (1.15, 1.35)), ("defense", (1.10, 1.30))):
+        for key, bounds in (("attack", (1.10, 1.35)), ("defense", (1.10, 1.30))):
             value = form.get(key)
             if isinstance(value, (int, float)):
                 form[key] = _clamp_round(value, bounds, 2)

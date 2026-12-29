@@ -1,0 +1,148 @@
+[Statedef 195]
+type = S
+movetype = I
+physics = S
+velset = 0,0
+ctrl = 0
+anim = 195
+
+[State 195, Come Closer]
+type = ChangeState
+trigger1 = Time = 0 && command = "holdfwd"
+value = 196
+
+[State 195, One Of Me Here And One There]
+type = ChangeState
+trigger1 = Time = 0 && command = "holdback"
+value = 197
+
+[State 195, Fist Up]
+type = ChangeState
+trigger1 = Time = 0 && (command = "holddown" || Random < 400)
+value = 198
+
+[State 195, He Gathers Ki While He Laughs]
+type = PowerAdd
+trigger1 = Time > 10
+value = 6
+
+[State 195, Laugh]
+type = PlaySnd
+trigger1 = Time = 4
+value = 11,0
+volume = 999
+
+[State 195, Free To Go]
+type = CtrlSet
+trigger1 = Time = 14
+value = 1
+
+[State 195, End]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = 0
+ctrl = 1
+
+[Statedef 196]
+type = S
+movetype = I
+physics = S
+velset = 0,0
+ctrl = 0
+anim = 196
+
+[State 196, He Gathers Ki While He Calls]
+type = PowerAdd
+trigger1 = Time > 10
+value = 6
+
+[State 196, Call]
+type = PlaySnd
+trigger1 = Time = 4
+value = 20,0
+volume = 999
+
+[State 196, Free To Go]
+type = CtrlSet
+trigger1 = Time = 14
+value = 1
+
+[State 196, End]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = 0
+ctrl = 1
+
+[Statedef 197]
+type = S
+movetype = I
+physics = S
+velset = 0,0
+ctrl = 0
+anim = 197
+
+[State 197, He Gathers Ki While He Waves]
+type = PowerAdd
+trigger1 = Time > 10
+value = 6
+
+[State 197, Shunkan Ido As A Joke]
+type = PlaySnd
+trigger1 = Time = 12 || Time = 20 || Time = 28
+value = S5,22
+volume = 30
+
+[State 197, One Echo Here]
+type = Explod
+trigger1 = Time = 12 || Time = 20 || Time = 28
+anim = 3911
+id = 197
+pos = ifelse(Time = 20, 46, ifelse(Time = 12, -46, 0)),0
+facing = ifelse(Time = 20, -1, 1)
+sprpriority = 1
+removetime = 18
+bindtime = 1
+ownpal = 0
+trans = addalpha
+alpha = 130,120
+
+[State 197, Free To Go]
+type = CtrlSet
+trigger1 = Time = 14
+value = 1
+
+[State 197, End]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = 0
+ctrl = 1
+
+[Statedef 198]
+type = S
+movetype = I
+physics = S
+velset = 0,0
+ctrl = 0
+anim = 1980
+
+[State 198, He Gathers Ki While He Cheers]
+type = PowerAdd
+trigger1 = Time > 10
+value = 6
+
+[State 198, Cheer]
+type = PlaySnd
+trigger1 = Time = 6
+value = 21,0
+volume = 999
+
+[State 198, Free To Go]
+type = CtrlSet
+trigger1 = Time = 14
+value = 1
+
+[State 198, End]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = 0
+ctrl = 1
