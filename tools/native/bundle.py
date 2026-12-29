@@ -5,6 +5,7 @@ import re
 import tomllib
 
 from effects import Effects
+from goku_kit import body
 from inputs import assign, chord
 from kit import slug
 from ladder import links, steps_after
@@ -54,7 +55,7 @@ def constants(text):
         line = line.split(";")[0].strip()
         if line.startswith("["):
             section = line.strip("[] ").lower()
-        elif "=" in line and section in ("velocity", "movement", "data"):
+        elif "=" in line and section in ("velocity", "movement", "data", "size"):
             key, value = (p.strip().lower() for p in line.split("=", 1))
             numbers = [float(v) if re.fullmatch(r"[-+]?\d*\.?\d+", v.strip()) else 0.0 for v in value.split(",")]
             found[f"{section}.{key}"] = numbers
@@ -139,9 +140,9 @@ def awakened_forms(kit, story, original, typed):
     inputs = assign([m["id"] for _, m in built if m["kind"] != "super"], supers, [], [*original, *typed])
     forms, since = [], {}
     for n, (f, m) in enumerate(built, 1):
-        m["input"] = inputs[m["id"]]
+        m["input"] = f["move"].get("input") or inputs[m["id"]]
         since[m["id"]] = n
-        forms.append({"id": slug(f["name"]), "name": f["name"], "cost": 1500 if n == 3 else 1000, "attack": FORM_ATTACK, "defense": FORM_DEFENSE,
+        forms.append({"id": slug(f["name"]), "name": f["name"], "cost": 1500 if n == 3 else 1000, "attack": f.get("attack", FORM_ATTACK), "defense": FORM_DEFENSE,
                       "awakening": {"element": LEXICON["aura"].get(f["element"], f["element"]), "emblem": f["emblem"], "color": f["color"], "accent": f["accent"]}, "moves": [m]})
     return forms, since, [m for _, m in built]
 
@@ -156,22 +157,28 @@ def native_layer(spec, folder, base, story=None, rivalries=None, name=None):
     mugen = base["mugen"]
     with open(os.path.join(folder, "sprites", "meta.json")) as fh:
         meta = json.load(fh)
-    poses = Poses(os.path.join(folder, "sprites"), mugen["anims"], meta["sff"]["sprites"], spec["height"] / spec["scale"])
+    kitted = "kit" in spec
+    scale = 1 if kitted else spec["scale"]
+    poses = Poses(os.path.join(folder, "sprites"), mugen["anims"], meta["sff"]["sprites"], spec["height"] / scale, spec["scale"] / scale)
     found = constants(mugen["cns"]["text"])
     fall = max(0.6, found.get("movement.yaccel", [0.44])[0] / 0.44)
-    size = max(spec["height"] / spec["scale"] / 113, 1 / spec["scale"])
+    size = max(spec["height"] / scale / 113, 1 / scale)
     fx = Effects(spec.get("fx", spec["element"]), spec["color"], size, spec.get("blade", False))
     power = found.get("data.attack", [100])[0] / 100 * spec.get("attack", 1.0)
-    kit = Moves(poses, fx, spec["scale"], power * spec.get("boost", 1.0), fall)
-    built = [kit.build(m, "ult") for m in [spec["ultimate"]]] + [kit.build(m, "super") for m in [spec["super"]]] + [kit.build(m, "special") for m in spec["specials"]]
+    kit = Moves(poses, fx, scale, power * spec.get("boost", 1.0), fall)
+    supreme = [spec["ultimate"]] if "ultimate" in spec else []
+    top = len(supreme)
+    built = [kit.build(m, "ult") for m in supreme] + [kit.build(m, "super") for m in [spec["super"]]] + [kit.build(m, "special") for m in spec["specials"]]
     ids = [m["id"] for m in built]
-    wanted = dict(zip(ids, (m.get("input") for m in (spec["ultimate"], spec["super"], *spec["specials"]))))
-    typed = assign(ids[2:], ids[1:2], ids[:1], commands(mugen["cmd"]["text"]))
+    wanted = dict(zip(ids, (m.get("input") for m in (*supreme, spec["super"], *spec["specials"]))))
+    typed = assign(ids[top + 1:], ids[top:top + 1], ids[:top], commands(mugen["cmd"]["text"]))
     for n, m in enumerate(built):
         m["input"] = wanted[m["id"]] or typed[m["id"]]
-        if n:
-            m["simple"] = "super" if n == 1 else SPECIAL_KEYS[n - 2]
-    for m in built[5:]:
+        if kitted and m["kind"] == "special":
+            m.setdefault("cost", 0)
+        if n >= top:
+            m["simple"] = "super" if n == top else SPECIAL_KEYS[n - top - 1]
+    for m in built[top + 4:]:
         m.pop("simple")
     original = commands(mugen["cmd"]["text"])
     forms, since, unlocked = [], {}, []
@@ -182,8 +189,8 @@ def native_layer(spec, folder, base, story=None, rivalries=None, name=None):
             built.append(extra)
         forms, since, unlocked = awakened_forms(kit, story, original, [m["input"] for m in built])
         forms += links(name, LEXICON["aura"])
-        built += signature_combo(kit, poses, spec, original)
-    numbers = {k: v for k, v in paced(found, spec["scale"]).items()} if spec["scale"] != 1 else {}
+        built += [] if kitted else signature_combo(kit, poses, spec, original)
+    numbers = body(found, spec["scale"]) if kitted else paced(found, spec["scale"]) if scale != 1 else {}
     if spec.get("attack"):
         numbers["data.attack"] = round(100 * power)
     life = spec.get("life")
@@ -196,6 +203,6 @@ def native_layer(spec, folder, base, story=None, rivalries=None, name=None):
             "author": f"{spec['credit']} (M.U.G.E.N); UMF conversion", "intro": quotes[0], "taunt": quotes[1], "winQuote": quotes[2],
             "profile": {**profile(spec), **({"motive": three(story["motive"])} if story else {})}, **({"element": spec["element"]} if spec["element"] in LEXICON["hud_elements"] else {}),
             "form": spec["form"], "awakening": {"element": LEXICON["aura"].get(spec["element"], spec["element"]), "emblem": spec["emblem"], "color": spec["color"], "accent": spec["accent"]},
-            "passives": LEXICON["passive"][spec["passive"]], **({"mugenScale": spec["scale"]} if spec["scale"] != 1 else {}),
+            "passives": LEXICON["passive"][spec["passive"]], **({"mugenScale": scale} if scale != 1 else {}),
             **({"mugenConstants": numbers} if numbers else {}), "mugenAnims": poses.made, "anims": fx.anims, "moves": built, "scripts": {"cns": cns},
             **({"abilities": {"forms": forms}, "speech": speech(story, name)} if story else {}), **({"rivals": rivalries} if rivalries else {})}

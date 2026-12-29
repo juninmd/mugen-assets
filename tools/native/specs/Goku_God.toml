@@ -23,19 +23,18 @@ form = "Super Saiyan Blue"
 passive = "regen"
 height = 85
 scale = 1.85
+kit = "goku"
 attack = 2
 specials = [
-  { do = "pillar", name = "Ritual of Six Lights", pose = 1000, n = 6 },
-  { do = "blink", name = "Heat Haze Step", pose = 210 },
-  { do = "wave", name = "Crimson Tide", pose = 1400, size = 46 },
+  { do = "blink", name = "Heat Haze Step", pose = 210, input = "~D, DB, B, b" },
+  { do = "wave", name = "Crimson Tide", pose = 1400, size = 46, input = "~D, DF, F, c" },
 ]
-super = { do = "beam", name = "God Kamehameha", pose = 1400, size = 17, color = "#ff5a4a" }
-ultimate = { do = "nova", name = "Three Blows That Shook Everything", pose = 1000, size = 74, hits = 3 }
+super = { do = "pillar", name = "Ritual of Six Lights", pose = 1000, n = 6, input = "a+c" }
 
 [paint]
 hair = ["#3a0612", "#8e1230", "#c81e40", "#f0506a"]
 tint = [
-  { groups = [550, 560, 570, 575, 1260, 1681, 3030, 3040, 3050], ramp = ["#000000", "#4a0410", "#a80f22", "#f0402a", "#ffb060", "#fff2c8"] },
+  { groups = [550, 560, 570, 575, 1260, 1681, 3030, 3040, 3070, 3071, 3072, 3350], ramp = ["#000000", "#4a0410", "#a80f22", "#f0402a", "#ffb060", "#fff2c8"] },
   { groups = [7052, 9007, 9008, 8200], ramp = ["#000000", "#4a0410", "#a80f22", "#f0402a", "#ffb060", "#fff2c8"] },
 ]
 photo = [
@@ -49,8 +48,8 @@ photo = [
 [balance]
 archetype = "allrounder"
 life = 1000
-attack = 164
+attack = 167
 defense = 100
 meterRegen = 0.40
-newSpecial = "Goku Super Saiyan God Ember Step"
-newSuper = "Goku Super Saiyan God Ember Art"
+newSpecial = "Crimson Tide"
+newSuper = "Ritual of Six Lights"

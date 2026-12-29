@@ -2,17 +2,6 @@ motive = ["He felt a cruelty in the rift that reminded him of Namek. This time n
 
 forms = []
 
-[extra]
-do = "rise"
-name = "Golden Spiral"
-pose = 210
-speed = 9.5
-
-[[more]]
-do = "pillar"
-name = "Dying Planet Column"
-pose = 1000
-
 [lines]
 intro = [["I'm calm. That should worry you more than the shouting.", "Estou calmo. Isso devia preocupar você mais que o grito.", "Estoy tranquilo. Eso debería preocuparte más que un grito."], ["The gold isn't for show. It's the color of losing a friend.", "O dourado não é enfeite. É a cor de perder um amigo.", "El dorado no es un adorno. Es el color de perder a un amigo."]]
 taunt = [["You had time to leave. I even counted for you.", "Você teve tempo de ir embora. Eu até contei para você.", "Tuviste tiempo de irte. Hasta conté por ti."], ["Hurt someone weaker again and this stops being a match.", "Machuque alguém mais fraco e isto deixa de ser uma luta.", "Lastima a alguien más débil y esto deja de ser un combate."]]

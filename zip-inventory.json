@@ -1,14 +1,14 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1035055271,
+  "bytes": 1023835386,
   "cats": {
-   "audio": 9198,
+   "audio": 9206,
    "data": 1184,
    "defs": 72,
    "model3d": 6,
    "other": 0,
-   "sprites": 89659
+   "sprites": 89613
   },
   "ext": {
    "act": 615,
@@ -17,17 +17,17 @@
    "json": 250,
    "md": 101,
    "mp3": 17,
-   "ogg": 8959,
-   "png": 89659,
+   "ogg": 8967,
+   "png": 89613,
    "sff": 36,
    "txt": 218,
    "wav": 222
   },
-  "files": 100119,
-  "heavy": 35,
+  "files": 100081,
+  "heavy": 32,
   "light": 21,
   "maxRatio": 6.68,
-  "rawBytes": 1128704885,
+  "rawBytes": 1116239654,
   "threeD": 4,
   "zips": 157
  },
@@ -4720,14 +4720,14 @@
    "zip": "umf/Gohan_Ultimate_UMF.zip"
   },
   {
-   "bytes": 9856263,
+   "bytes": 7958976,
    "cats": {
     "audio": 121,
     "data": 11,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 844
+    "sprites": 840
    },
    "excerpt": "Goku UMF\nOriginal M.U.G.E.N character by Mikel8888 (Goku_Base).\nArt, animations, sounds and original moves belong to their authors; personal, non-commercial use.\numf/2 fighter for ultimate-mugen, converted with tools/mugen2umf (exact mode):",
    "ext": {
@@ -4735,11 +4735,11 @@
     "json": 2,
     "md": 1,
     "ogg": 117,
-    "png": 844,
+    "png": 840,
     "txt": 2,
     "wav": 4
    },
-   "files": 976,
+   "files": 972,
    "flags": {
     "3d": false,
     "heavy": false,
@@ -4749,7 +4749,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 536058,
+     "bytes": 376209,
      "ext": "json",
      "path": "Goku_Base_UMF/goku_base_umf.json"
     },
@@ -4759,49 +4759,49 @@
      "path": "Goku_Base_UMF/sprites/snd_0_1.ogg"
     },
     {
-     "bytes": 91056,
+     "bytes": 76141,
+     "ext": "png",
+     "path": "Goku_Base_UMF/sprites/s1595_0.png"
+    },
+    {
+     "bytes": 76141,
      "ext": "png",
      "path": "Goku_Base_UMF/sprites/s3040_0.png"
     },
     {
-     "bytes": 68467,
-     "ext": "png",
-     "path": "Goku_Base_UMF/sprites/s950_75.png"
-    },
-    {
-     "bytes": 67785,
-     "ext": "png",
-     "path": "Goku_Base_UMF/sprites/s950_77.png"
+     "bytes": 65946,
+     "ext": "ogg",
+     "path": "Goku_Base_UMF/sprites/snd_5_31.ogg"
     }
    ],
    "name": "Goku_Base_UMF",
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Goku_Base_UMF.png",
-   "ratio": 1.04,
-   "rawBytes": 10272947,
+   "ratio": 1.03,
+   "rawBytes": 8205077,
    "zip": "umf/Goku_Base_UMF.zip"
   },
   {
-   "bytes": 9771976,
+   "bytes": 8625250,
    "cats": {
-    "audio": 116,
+    "audio": 118,
     "data": 12,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 866
+    "sprites": 858
    },
    "excerpt": "Goku Super Saiyan Blue UMF\nOriginal M.U.G.E.N character by Mikel8888 (Goku_SS).\nThe colors of hair, eyes, auras and portraits were changed for this transformation (tools/native/repaint.py); the drawings are the author's.\nArt, animations, so",
    "ext": {
     "act": 7,
     "json": 2,
     "md": 1,
-    "ogg": 112,
-    "png": 866,
+    "ogg": 114,
+    "png": 858,
     "txt": 2,
     "wav": 4
    },
-   "files": 994,
+   "files": 988,
    "flags": {
     "3d": false,
     "heavy": false,
@@ -4811,7 +4811,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 568063,
+     "bytes": 386011,
      "ext": "json",
      "path": "Goku_Blue_UMF/goku_blue_umf.json"
     },
@@ -4821,37 +4821,37 @@
      "path": "Goku_Blue_UMF/sprites/snd_0_1.ogg"
     },
     {
+     "bytes": 76141,
+     "ext": "png",
+     "path": "Goku_Blue_UMF/sprites/s1595_0.png"
+    },
+    {
+     "bytes": 69085,
+     "ext": "ogg",
+     "path": "Goku_Blue_UMF/sprites/snd_0_40.ogg"
+    },
+    {
      "bytes": 65280,
      "ext": "png",
      "path": "Goku_Blue_UMF/sprites/s950_75.png"
-    },
-    {
-     "bytes": 64266,
-     "ext": "png",
-     "path": "Goku_Blue_UMF/sprites/s950_77.png"
-    },
-    {
-     "bytes": 62974,
-     "ext": "png",
-     "path": "Goku_Blue_UMF/sprites/s9000_3.png"
     }
    ],
    "name": "Goku_Blue_UMF",
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Goku_Blue_UMF.png",
-   "ratio": 1.05,
-   "rawBytes": 10220286,
+   "ratio": 1.03,
+   "rawBytes": 8881634,
    "zip": "umf/Goku_Blue_UMF.zip"
   },
   {
-   "bytes": 9174537,
+   "bytes": 7994633,
    "cats": {
     "audio": 121,
     "data": 11,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 844
+    "sprites": 840
    },
    "excerpt": "Goku Super Saiyan God UMF\nOriginal M.U.G.E.N character by Mikel8888 (Goku_Base).\nThe colors of hair, eyes, auras and portraits were changed for this transformation (tools/native/repaint.py); the drawings are the author's.\nArt, animations, s",
    "ext": {
@@ -4859,11 +4859,11 @@
     "json": 2,
     "md": 1,
     "ogg": 117,
-    "png": 844,
+    "png": 840,
     "txt": 2,
     "wav": 4
    },
-   "files": 976,
+   "files": 972,
    "flags": {
     "3d": false,
     "heavy": false,
@@ -4873,7 +4873,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 520653,
+     "bytes": 375028,
      "ext": "json",
      "path": "Goku_God_UMF/goku_god_umf.json"
     },
@@ -4885,57 +4885,57 @@
     {
      "bytes": 76141,
      "ext": "png",
+     "path": "Goku_God_UMF/sprites/s1595_0.png"
+    },
+    {
+     "bytes": 76141,
+     "ext": "png",
      "path": "Goku_God_UMF/sprites/s3040_0.png"
     },
     {
      "bytes": 65946,
      "ext": "ogg",
      "path": "Goku_God_UMF/sprites/snd_5_31.ogg"
-    },
-    {
-     "bytes": 65280,
-     "ext": "png",
-     "path": "Goku_God_UMF/sprites/s950_75.png"
     }
    ],
    "name": "Goku_God_UMF",
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Goku_God_UMF.png",
-   "ratio": 1.04,
-   "rawBytes": 9579639,
+   "ratio": 1.03,
+   "rawBytes": 8242740,
    "zip": "umf/Goku_God_UMF.zip"
   },
   {
-   "bytes": 10133641,
+   "bytes": 8306946,
    "cats": {
-    "audio": 116,
+    "audio": 118,
     "data": 11,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 845
+    "sprites": 841
    },
    "excerpt": "Goku Super Saiyan 2 UMF\nOriginal M.U.G.E.N character by Mikel8888 (Goku_SS2).\nArt, animations, sounds and original moves belong to their authors; personal, non-commercial use.\numf/2 fighter for ultimate-mugen, converted with tools/mugen2umf",
    "ext": {
     "act": 6,
     "json": 2,
     "md": 1,
-    "ogg": 112,
-    "png": 845,
+    "ogg": 114,
+    "png": 841,
     "txt": 2,
     "wav": 4
    },
-   "files": 972,
+   "files": 970,
    "flags": {
     "3d": false,
-    "heavy": true,
+    "heavy": false,
     "light": false,
     "voice": false
    },
    "kind": "umf",
    "largest": [
     {
-     "bytes": 537093,
+     "bytes": 365102,
      "ext": "json",
      "path": "Goku_SS2_UMF/goku_ss2_umf.json"
     },
@@ -4945,59 +4945,59 @@
      "path": "Goku_SS2_UMF/sprites/snd_0_1.ogg"
     },
     {
-     "bytes": 68467,
+     "bytes": 76141,
+     "ext": "png",
+     "path": "Goku_SS2_UMF/sprites/s1595_0.png"
+    },
+    {
+     "bytes": 69085,
+     "ext": "ogg",
+     "path": "Goku_SS2_UMF/sprites/snd_0_40.ogg"
+    },
+    {
+     "bytes": 65280,
      "ext": "png",
      "path": "Goku_SS2_UMF/sprites/s950_75.png"
-    },
-    {
-     "bytes": 67785,
-     "ext": "png",
-     "path": "Goku_SS2_UMF/sprites/s950_77.png"
-    },
-    {
-     "bytes": 66299,
-     "ext": "png",
-     "path": "Goku_SS2_UMF/sprites/s950_10.png"
     }
    ],
    "name": "Goku_SS2_UMF",
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Goku_SS2_UMF.png",
-   "ratio": 1.04,
-   "rawBytes": 10556221,
+   "ratio": 1.03,
+   "rawBytes": 8546903,
    "zip": "umf/Goku_SS2_UMF.zip"
   },
   {
-   "bytes": 10519250,
+   "bytes": 8434779,
    "cats": {
-    "audio": 118,
+    "audio": 120,
     "data": 11,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 847
+    "sprites": 833
    },
    "excerpt": "Goku Super Saiyan 3 UMF\nOriginal M.U.G.E.N character by Mikel8888 (Goku_SS3).\nArt, animations, sounds and original moves belong to their authors; personal, non-commercial use.\numf/2 fighter for ultimate-mugen, converted with tools/mugen2umf",
    "ext": {
     "act": 6,
     "json": 2,
     "md": 1,
-    "ogg": 114,
-    "png": 847,
+    "ogg": 116,
+    "png": 833,
     "txt": 2,
     "wav": 4
    },
-   "files": 976,
+   "files": 964,
    "flags": {
     "3d": false,
-    "heavy": true,
+    "heavy": false,
     "light": false,
     "voice": false
    },
    "kind": "umf",
    "largest": [
     {
-     "bytes": 569260,
+     "bytes": 382024,
      "ext": "json",
      "path": "Goku_SS3_UMF/goku_ss3_umf.json"
     },
@@ -5007,7 +5007,7 @@
      "path": "Goku_SS3_UMF/sprites/snd_0_1.ogg"
     },
     {
-     "bytes": 91056,
+     "bytes": 76141,
      "ext": "png",
      "path": "Goku_SS3_UMF/sprites/s1595_0.png"
     },
@@ -5017,49 +5017,49 @@
      "path": "Goku_SS3_UMF/sprites/snd_0_38.ogg"
     },
     {
-     "bytes": 68467,
-     "ext": "png",
-     "path": "Goku_SS3_UMF/sprites/s950_75.png"
+     "bytes": 69085,
+     "ext": "ogg",
+     "path": "Goku_SS3_UMF/sprites/snd_0_40.ogg"
     }
    ],
    "name": "Goku_SS3_UMF",
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Goku_SS3_UMF.png",
-   "ratio": 1.04,
-   "rawBytes": 10970946,
+   "ratio": 1.03,
+   "rawBytes": 8690141,
    "zip": "umf/Goku_SS3_UMF.zip"
   },
   {
-   "bytes": 10498439,
+   "bytes": 8593947,
    "cats": {
-    "audio": 116,
+    "audio": 118,
     "data": 11,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 866
+    "sprites": 858
    },
    "excerpt": "Goku Super Saiyan UMF\nOriginal M.U.G.E.N character by Mikel8888 (Goku_SS).\nArt, animations, sounds and original moves belong to their authors; personal, non-commercial use.\numf/2 fighter for ultimate-mugen, converted with tools/mugen2umf (e",
    "ext": {
     "act": 6,
     "json": 2,
     "md": 1,
-    "ogg": 112,
-    "png": 866,
+    "ogg": 114,
+    "png": 858,
     "txt": 2,
     "wav": 4
    },
-   "files": 993,
+   "files": 987,
    "flags": {
     "3d": false,
-    "heavy": true,
+    "heavy": false,
     "light": false,
     "voice": false
    },
    "kind": "umf",
    "largest": [
     {
-     "bytes": 543901,
+     "bytes": 381016,
      "ext": "json",
      "path": "Goku_SS_UMF/goku_ss_umf.json"
     },
@@ -5069,30 +5069,30 @@
      "path": "Goku_SS_UMF/sprites/snd_0_1.ogg"
     },
     {
-     "bytes": 68467,
+     "bytes": 76141,
+     "ext": "png",
+     "path": "Goku_SS_UMF/sprites/s1595_0.png"
+    },
+    {
+     "bytes": 69085,
+     "ext": "ogg",
+     "path": "Goku_SS_UMF/sprites/snd_0_40.ogg"
+    },
+    {
+     "bytes": 65280,
      "ext": "png",
      "path": "Goku_SS_UMF/sprites/s950_75.png"
-    },
-    {
-     "bytes": 67785,
-     "ext": "png",
-     "path": "Goku_SS_UMF/sprites/s950_77.png"
-    },
-    {
-     "bytes": 66299,
-     "ext": "png",
-     "path": "Goku_SS_UMF/sprites/s950_10.png"
     }
    ],
    "name": "Goku_SS_UMF",
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Goku_SS_UMF.png",
-   "ratio": 1.04,
-   "rawBytes": 10926356,
+   "ratio": 1.03,
+   "rawBytes": 8848580,
    "zip": "umf/Goku_SS_UMF.zip"
   },
   {
-   "bytes": 12424741,
+   "bytes": 12424594,
    "cats": {
     "audio": 104,
     "data": 13,
@@ -5121,7 +5121,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 582456,
+     "bytes": 581849,
      "ext": "json",
      "path": "Goku_SSJ4_UMF/goku_ssj4_umf.json"
     },
@@ -5150,7 +5150,7 @@
    "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
    "preview": "previews/umf/Goku_SSJ4_UMF.png",
    "ratio": 1.05,
-   "rawBytes": 13024924,
+   "rawBytes": 13024317,
    "zip": "umf/Goku_SSJ4_UMF.zip"
   },
   {
@@ -5216,14 +5216,14 @@
    "zip": "umf/Goku_SSJ4_Vision_UMF.zip"
   },
   {
-   "bytes": 9166310,
+   "bytes": 7986147,
    "cats": {
     "audio": 121,
     "data": 12,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 844
+    "sprites": 840
    },
    "excerpt": "Goku Ultra Instinct UMF\nOriginal M.U.G.E.N character by Mikel8888 (Goku_Base).\nThe colors of hair, eyes, auras and portraits were changed for this transformation (tools/native/repaint.py); the drawings are the author's.\nArt, animations, sou",
    "ext": {
@@ -5231,11 +5231,11 @@
     "json": 2,
     "md": 1,
     "ogg": 117,
-    "png": 844,
+    "png": 840,
     "txt": 2,
     "wav": 4
    },
-   "files": 977,
+   "files": 973,
    "flags": {
     "3d": false,
     "heavy": false,
@@ -5245,7 +5245,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 546968,
+     "bytes": 384981,
      "ext": "json",
      "path": "Goku_UI_UMF/goku_ui_umf.json"
     },
@@ -5257,24 +5257,24 @@
     {
      "bytes": 76141,
      "ext": "png",
+     "path": "Goku_UI_UMF/sprites/s1595_0.png"
+    },
+    {
+     "bytes": 76141,
+     "ext": "png",
      "path": "Goku_UI_UMF/sprites/s3040_0.png"
     },
     {
      "bytes": 65946,
      "ext": "ogg",
      "path": "Goku_UI_UMF/sprites/snd_5_31.ogg"
-    },
-    {
-     "bytes": 65280,
-     "ext": "png",
-     "path": "Goku_UI_UMF/sprites/s950_75.png"
     }
    ],
    "name": "Goku_UI_UMF",
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Goku_UI_UMF.png",
-   "ratio": 1.05,
-   "rawBytes": 9599541,
+   "ratio": 1.03,
+   "rawBytes": 8246237,
    "zip": "umf/Goku_UI_UMF.zip"
   },
   {

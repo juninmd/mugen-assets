@@ -1,0 +1,44 @@
+# The kit every Goku of Mikel8888 shares: the moves of Goku_SSJ4, whose layer (tools/overlays/goku_ssj4_extra.json) is the only source.
+# A spec asks for it with `kit = "goku"`; tools/native/goku_kit.py puts it on the converted fighter.
+
+donor = "Goku_SSJ4"
+layer = "goku_ssj4_extra.json"
+
+# What belongs to Super Saiyan 4 alone: his palettes and the guardian of his Super Saiyan 5.
+without = ["goku_ssj4_forms.cns", "goku_ssj4_silver_guardian.cns"]
+without_commands = ["silver_guardian"]
+without_anims = [3900, 3910]
+also = ["goku_kit_full_power.cns"]
+
+# States the author wrote only for Goku_SSJ4, or wrote better there: the blinding flash, the power-up and the blast around him.
+states = [1100, 1160, 1200, 1250, 1251, 1260, 1261, 1600, 1660, 1661]
+# Decisions of the computer, so that it plays the new list of moves.
+decisions = -2
+# Actions of the donor that the kit plays besides the ones of its layer.
+anims = [1050, 1100, 1150, 1200, 1300, 1405, 1431, 1460, 1465, 1600, 1620, 1650, 1480, 1482, 1486, 1490, 1492, 1496]
+# Pictures of the donor drawn with others that weigh less: the red beam becomes the blue one, which each form paints its own color.
+stand_in = { 3355 = 1260, 3060 = 3070, 3061 = 3071, 3062 = 3072 }
+# Pictures nothing plays any more: the beam that only crossed a part of the screen.
+retired_groups = [3050]
+
+# Command of the power-up, which a spec may call by the name it has in that form (`power = { name, glow }`).
+power = "SPECIAL 3"
+
+# Which drawing of group 200 shows the same pose as each one of the donor.
+
+[[poses]]
+fighters = ["Goku_Base", "Goku_God", "Goku_UI"]
+same = { 0 = 14, 1 = 15, 2 = 3, 3 = 4, 4 = 5, 5 = 5, 6 = 19, 7 = 8, 13 = 42, 16 = 31, 17 = 28, 20 = 21, 21 = 22, 22 = 23, 23 = 24, 24 = 37, 25 = 38, 26 = 39, 27 = 40, 28 = 41, 32 = 59, 36 = 63, 39 = 41, 43 = 67, 44 = 68, 48 = 72, 49 = 73, 50 = 69, 51 = 74, 52 = 75, 53 = 76, 54 = 77, 56 = 87, 57 = 88, 58 = 89, 59 = 90, 60 = 91, 61 = 95, 62 = 96, 63 = 98, 64 = 99, 65 = 25, 66 = 26, 67 = 27, 68 = 34, 69 = 35, 70 = 36 }
+arms_up = { 3100 = [[101, 3], [104, -1]], 3101 = [[107, 4], [108, 3], [109, 4], [110, -1]] }
+
+[[poses]]
+fighters = ["Goku_SS", "Goku_Blue"]
+same = { 0 = 6, 1 = 7, 2 = 2, 3 = 3, 4 = 5, 5 = 5, 6 = 20, 7 = 8, 13 = 44, 16 = 24, 17 = 25, 20 = 28, 21 = 29, 22 = 30, 23 = 31, 24 = 32, 25 = 33, 26 = 34, 27 = 35, 28 = 36, 32 = 41, 36 = 58, 39 = 36, 43 = 65, 44 = 66, 48 = 70, 49 = 71, 50 = 67, 51 = 72, 52 = 73, 53 = 74, 54 = 75, 56 = 77, 57 = 78, 58 = 79, 59 = 80, 60 = 81, 61 = 85, 62 = 86, 63 = 88, 64 = 89, 65 = 21, 66 = 22, 67 = 23, 68 = 24, 69 = 25, 70 = 26 }
+
+[[poses]]
+fighters = ["Goku_SS2"]
+same = { 0 = 6, 1 = 7, 2 = 2, 3 = 3, 4 = 5, 5 = 5, 6 = 20, 7 = 8, 13 = 44, 16 = 35, 17 = 30, 20 = 22, 21 = 23, 22 = 24, 23 = 25, 24 = 38, 25 = 39, 26 = 40, 27 = 41, 28 = 42, 32 = 60, 36 = 46, 39 = 42, 43 = 65, 44 = 66, 48 = 70, 49 = 71, 50 = 67, 51 = 72, 52 = 73, 53 = 74, 54 = 75, 56 = 80, 57 = 81, 58 = 82, 59 = 83, 60 = 84, 61 = 88, 62 = 89, 63 = 91, 64 = 92, 65 = 26, 66 = 27, 67 = 28, 68 = 35, 69 = 36, 70 = 37 }
+
+[[poses]]
+fighters = ["Goku_SS3"]
+same = { 0 = 3, 1 = 4, 2 = 0, 3 = 1, 4 = 2, 5 = 2, 6 = 16, 7 = 18, 13 = 30, 16 = 63, 17 = 64, 20 = 21, 21 = 22, 22 = 23, 23 = 24, 24 = 25, 25 = 26, 26 = 27, 27 = 28, 28 = 29, 32 = 39, 36 = 43, 39 = 29, 43 = 53, 44 = 54, 48 = 58, 49 = 59, 50 = 55, 51 = 1, 52 = 2, 53 = 5, 54 = 6, 56 = 66, 57 = 67, 58 = 68, 59 = 69, 60 = 70, 61 = 71, 62 = 72, 63 = 74, 64 = 65, 65 = 60, 66 = 61, 67 = 62, 68 = 63, 69 = 64, 70 = 65 }

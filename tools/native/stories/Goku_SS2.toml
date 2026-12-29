@@ -2,18 +2,6 @@ motive = ["Baba gave him twenty-four hours among the living. He looked at the li
 
 forms = []
 
-[extra]
-do = "throw"
-name = "Afterlife Judo"
-pose = 300
-toss = 310
-
-[[more]]
-do = "rise"
-name = "Halo Breaker"
-pose = 210
-speed = 9.5
-
 [lines]
 intro = [["Don't mind the halo. It comes off at midnight.", "Não repara na auréola. Ela vence à meia-noite.", "No te fijes en la aureola. Vence a medianoche."], ["Seven years sparring with the dead. They never complain!", "Sete anos treinando com os mortos. Eles nunca reclamam!", "Siete años entrenando con muertos. ¡Nunca se quejan!"]]
 taunt = [["You just used an hour of my day. Make the next one better!", "Você gastou uma hora do meu dia. Capricha na próxima!", "Gastaste una hora de mi día. ¡Que la próxima sea mejor!"], ["Nice hit! Up there they hit softer, they have harps.", "Boa! Lá em cima batem mais fraco, eles têm harpa.", "¡Buen golpe! Allá arriba pegan suave, tienen arpas."]]

@@ -1553,7 +1553,7 @@
    "id": "special",
    "maxDamage": 143.36,
    "minDamage": 0,
-   "moves": 1108,
+   "moves": 1057,
    "pt": "Golpe especial",
    "withCost": 106
   },
@@ -1567,9 +1567,9 @@
    "id": "super",
    "maxDamage": 1048.53,
    "minDamage": 0,
-   "moves": 384,
+   "moves": 370,
    "pt": "Super",
-   "withCost": 384
+   "withCost": 370
   },
   {
    "desc": "Corridas, esquivas e transições sem dano.",
@@ -1589,29 +1589,29 @@
  "levels": [
   {
    "budget": null,
-   "dataAttack": 460,
-   "gain": 2.53,
+   "dataAttack": 142,
+   "gain": 0.59,
    "id": "Goku_UI_UMF",
-   "level": 182,
+   "level": 240,
    "name": "Goku UI",
    "preview": "previews/umf/Goku_UI_UMF.png",
-   "script": null,
+   "script": 4.0,
    "series": "Dragon Ball Super",
-   "super": null,
-   "t": "goku ui umf goku ui dragon ball super 182 2.53 460"
+   "super": 1500,
+   "t": "goku ui umf goku ui dragon ball super 240 0.59 142"
   },
   {
    "budget": null,
-   "dataAttack": 363,
-   "gain": 2.11,
+   "dataAttack": 102,
+   "gain": 0.59,
    "id": "Goku_Blue_UMF",
-   "level": 172,
+   "level": 173,
    "name": "Goku Blue",
    "preview": "previews/umf/Goku_Blue_UMF.png",
-   "script": null,
+   "script": 4.0,
    "series": "Dragon Ball Super",
-   "super": null,
-   "t": "goku blue umf goku blue dragon ball super 172 2.11 363"
+   "super": 1080,
+   "t": "goku blue umf goku blue dragon ball super 173 0.59 102"
   },
   {
    "budget": null,
@@ -1641,16 +1641,16 @@
   },
   {
    "budget": null,
-   "dataAttack": 415,
-   "gain": 2.53,
+   "dataAttack": 99,
+   "gain": 0.59,
    "id": "Goku_God_UMF",
-   "level": 164,
+   "level": 167,
    "name": "Goku God",
    "preview": "previews/umf/Goku_God_UMF.png",
-   "script": null,
+   "script": 4.0,
    "series": "Dragon Ball Super",
-   "super": null,
-   "t": "goku god umf goku god dragon ball super 164 2.53 415"
+   "super": 1040,
+   "t": "goku god umf goku god dragon ball super 167 0.59 99"
   },
   {
    "budget": null,
@@ -1667,16 +1667,16 @@
   },
   {
    "budget": null,
-   "dataAttack": 400,
-   "gain": 2.53,
+   "dataAttack": 94,
+   "gain": 0.59,
    "id": "Goku_SS3_UMF",
-   "level": 158,
+   "level": 159,
    "name": "Goku SS3",
    "preview": "previews/umf/Goku_SS3_UMF.png",
-   "script": null,
+   "script": 4.0,
    "series": "Dragon Ball Z",
-   "super": null,
-   "t": "goku ss3 umf goku ss3 dragon ball z 158 2.53 400"
+   "super": 990,
+   "t": "goku ss3 umf goku ss3 dragon ball z 159 0.59 94"
   },
   {
    "budget": null,
@@ -1706,19 +1706,6 @@
   },
   {
    "budget": null,
-   "dataAttack": 308,
-   "gain": 2.0,
-   "id": "Goku_SS2_UMF",
-   "level": 154,
-   "name": "Goku SS2",
-   "preview": "previews/umf/Goku_SS2_UMF.png",
-   "script": null,
-   "series": "Dragon Ball Z",
-   "super": null,
-   "t": "goku ss2 umf goku ss2 dragon ball z 154 2.0 308"
-  },
-  {
-   "budget": null,
    "dataAttack": 122,
    "gain": 0.8,
    "id": "Darkseid_UMF",
@@ -1742,6 +1729,19 @@
    "series": "DC Comics",
    "super": null,
    "t": "blackadam umf blackadam dc comics 152 1.6 243"
+  },
+  {
+   "budget": null,
+   "dataAttack": 89,
+   "gain": 0.59,
+   "id": "Goku_SS2_UMF",
+   "level": 151,
+   "name": "Goku SS2",
+   "preview": "previews/umf/Goku_SS2_UMF.png",
+   "script": 4.0,
+   "series": "Dragon Ball Z",
+   "super": 940,
+   "t": "goku ss2 umf goku ss2 dragon ball z 151 0.59 89"
   },
   {
    "budget": null,
@@ -1849,6 +1849,19 @@
   },
   {
    "budget": null,
+   "dataAttack": 85,
+   "gain": 0.59,
+   "id": "Goku_SS_UMF",
+   "level": 144,
+   "name": "Goku SS",
+   "preview": "previews/umf/Goku_SS_UMF.png",
+   "script": 4.0,
+   "series": "Dragon Ball Z",
+   "super": 900,
+   "t": "goku ss umf goku ss dragon ball z 144 0.59 85"
+  },
+  {
+   "budget": null,
    "dataAttack": 111,
    "gain": 0.77,
    "id": "IncredibleHulk_UMF",
@@ -1898,19 +1911,6 @@
    "series": "Dragon Ball Z",
    "super": 990,
    "t": "vegeta hd umf vegeta hd dragon ball z 144 1.1 158"
-  },
-  {
-   "budget": null,
-   "dataAttack": 302,
-   "gain": 2.11,
-   "id": "Goku_SS_UMF",
-   "level": 143,
-   "name": "Goku SS",
-   "preview": "previews/umf/Goku_SS_UMF.png",
-   "script": null,
-   "series": "Dragon Ball Z",
-   "super": null,
-   "t": "goku ss umf goku ss dragon ball z 143 2.11 302"
   },
   {
    "budget": null,
@@ -1979,16 +1979,16 @@
   },
   {
    "budget": null,
-   "dataAttack": 349,
-   "gain": 2.53,
+   "dataAttack": 81,
+   "gain": 0.59,
    "id": "Goku_Base_UMF",
    "level": 138,
    "name": "Goku Base",
    "preview": "previews/umf/Goku_Base_UMF.png",
-   "script": null,
+   "script": 4.0,
    "series": "Dragon Ball Z",
-   "super": null,
-   "t": "goku base umf goku base dragon ball z 138 2.53 349"
+   "super": 860,
+   "t": "goku base umf goku base dragon ball z 138 0.59 81"
   },
   {
    "budget": null,
@@ -2826,7 +2826,7 @@
  "notation": {
   "commands": [
    {
-    "c": 195,
+    "c": 174,
     "example": {
      "f": "Alvor_UMF",
      "i": "x+a",
@@ -2870,17 +2870,6 @@
     "t": "a a low snap akio umf normal"
    },
    {
-    "c": 87,
-    "example": {
-     "f": "Aquaman_UMF",
-     "i": "~D, DB, B, D, DF, F, x+y",
-     "k": "super",
-     "n": "Wrath of the Seven Seas"
-    },
-    "p": "~214236x+y",
-    "t": "~214236x+y ~d, db, b, d, df, f, x+y wrath of the seven seas aquaman umf super"
-   },
-   {
     "c": 83,
     "example": {
      "f": "Akio_UMF",
@@ -2890,6 +2879,17 @@
     },
     "p": "x+b",
     "t": "x+b x+b falling star chop akio umf normal"
+   },
+   {
+    "c": 80,
+    "example": {
+     "f": "Aquaman_UMF",
+     "i": "~D, DB, B, D, DF, F, x+y",
+     "k": "super",
+     "n": "Wrath of the Seven Seas"
+    },
+    "p": "~214236x+y",
+    "t": "~214236x+y ~d, db, b, d, df, f, x+y wrath of the seven seas aquaman umf super"
    },
    {
     "c": 79,
@@ -2903,7 +2903,7 @@
     "t": "b b comet kick akio umf normal"
    },
    {
-    "c": 58,
+    "c": 51,
     "example": {
      "f": "Akio_UMF",
      "i": "~D, DF, F, y+z",
@@ -2914,7 +2914,7 @@
     "t": "~236y+z ~d, df, f, y+z akio hoshi ember overdrive akio umf super"
    },
    {
-    "c": 49,
+    "c": 42,
     "example": {
      "f": "Aquaman_UMF",
      "i": "~B, D, DB, y",
@@ -2925,7 +2925,7 @@
     "t": "~421y ~b, d, db, y neptune's geyser aquaman umf special"
    },
    {
-    "c": 48,
+    "c": 41,
     "example": {
      "f": "Carnage_UMF",
      "i": "~F, D, DF, z",
@@ -2936,7 +2936,7 @@
     "t": "~623z ~f, d, df, z bone shard volley carnage umf special"
    },
    {
-    "c": 46,
+    "c": 39,
     "example": {
      "f": "Cell_Perfect_Form_UMF",
      "i": "~F, D, DF, x",
@@ -2947,7 +2947,7 @@
     "t": "~623x ~f, d, df, x instant perfection cell perfect form umf special"
    },
    {
-    "c": 44,
+    "c": 37,
     "example": {
      "f": "Cell_Perfect_Form_UMF",
      "i": "~F, D, DF, y",
@@ -2958,29 +2958,7 @@
     "t": "~623y ~f, d, df, y namekian cells cell perfect form umf special"
    },
    {
-    "c": 42,
-    "example": {
-     "f": "Cell_Perfect_Form_UMF",
-     "i": "~D, DB, B, z",
-     "k": "special",
-     "n": "Barrage of Discs"
-    },
-    "p": "~214z",
-    "t": "~214z ~d, db, b, z barrage of discs cell perfect form umf special"
-   },
-   {
-    "c": 41,
-    "example": {
-     "f": "Aquaman_UMF",
-     "i": "~B, D, DB, x",
-     "k": "special",
-     "n": "Tidal Crash"
-    },
-    "p": "~421x",
-    "t": "~421x ~b, d, db, x tidal crash aquaman umf special"
-   },
-   {
-    "c": 38,
+    "c": 36,
     "example": {
      "f": "Aquaman_UMF",
      "i": "~B, D, DB, z",
@@ -2991,7 +2969,7 @@
     "t": "~421z ~b, d, db, z atlantean charge aquaman umf special"
    },
    {
-    "c": 37,
+    "c": 35,
     "example": {
      "f": "Buckus_Cyclops_UMF",
      "i": "~D, DB, B, a+b",
@@ -3000,6 +2978,17 @@
     },
     "p": "~214a+b",
     "t": "~214a+b ~d, db, b, a+b cyclops (sf3) ember judgement buckus cyclops umf super"
+   },
+   {
+    "c": 35,
+    "example": {
+     "f": "Cell_Perfect_Form_UMF",
+     "i": "~D, DB, B, z",
+     "k": "special",
+     "n": "Barrage of Discs"
+    },
+    "p": "~214z",
+    "t": "~214z ~d, db, b, z barrage of discs cell perfect form umf special"
    },
    {
     "c": 34,
@@ -3011,6 +3000,17 @@
     },
     "p": "~236z",
     "t": "~236z ~d, df, f, z akio hoshi ember flurry akio umf special"
+   },
+   {
+    "c": 34,
+    "example": {
+     "f": "Aquaman_UMF",
+     "i": "~B, D, DB, x",
+     "k": "special",
+     "n": "Tidal Crash"
+    },
+    "p": "~421x",
+    "t": "~421x ~b, d, db, x tidal crash aquaman umf special"
    },
    {
     "c": 31,
@@ -3033,6 +3033,17 @@
     },
     "p": "~214a",
     "t": "~214a ~d, db, b, a meteor heel akio umf special"
+   },
+   {
+    "c": 29,
+    "example": {
+     "f": "Akio_UMF",
+     "i": "~D, DB, B, b",
+     "k": "special",
+     "n": "Falling Star"
+    },
+    "p": "~214b",
+    "t": "~214b ~d, db, b, b falling star akio umf special"
    },
    {
     "c": 28,
@@ -3258,34 +3269,12 @@
     "c": 22,
     "example": {
      "f": "Akio_UMF",
-     "i": "~D, DB, B, b",
-     "k": "special",
-     "n": "Falling Star"
-    },
-    "p": "~214b",
-    "t": "~214b ~d, db, b, b falling star akio umf special"
-   },
-   {
-    "c": 22,
-    "example": {
-     "f": "Akio_UMF",
      "i": "~D, DF, F, b",
      "k": "special",
      "n": "Star Burst Barrage"
     },
     "p": "~236b",
     "t": "~236b ~d, df, f, b star burst barrage akio umf special"
-   },
-   {
-    "c": 20,
-    "example": {
-     "f": "Buckus_Dudley_UMF",
-     "i": "~D, DF, F, b+c",
-     "k": "super",
-     "n": "Dudley Gale Tempest"
-    },
-    "p": "~236b+c",
-    "t": "~236b+c ~d, df, f, b+c dudley gale tempest buckus dudley umf super"
    },
    {
     "c": 18,
@@ -3308,6 +3297,17 @@
     },
     "p": "~22z",
     "t": "~22z ~d, d, z trident parry aquaman umf special"
+   },
+   {
+    "c": 15,
+    "example": {
+     "f": "Buckus_Dudley_UMF",
+     "i": "~D, DF, F, b+c",
+     "k": "super",
+     "n": "Dudley Gale Tempest"
+    },
+    "p": "~236b+c",
+    "t": "~236b+c ~d, df, f, b+c dudley gale tempest buckus dudley umf super"
    },
    {
     "c": 14,
@@ -3376,6 +3376,17 @@
     "t": "~63214y ~f, df, d, db, b, y skyhook lariat bruno umf special"
    },
    {
+    "c": 9,
+    "example": {
+     "f": "Buckus_Marrow_UMF",
+     "i": "~D, DF, F, c",
+     "k": "special",
+     "n": "Tunnel Ambush"
+    },
+    "p": "~236c",
+    "t": "~236c ~d, df, f, c tunnel ambush buckus marrow umf special"
+   },
+   {
     "c": 8,
     "example": {
      "f": "Buckus_Asura_UMF",
@@ -3396,6 +3407,17 @@
     },
     "p": "~421a",
     "t": "~421a ~b, d, db, a grand rising buckus axel umf special"
+   },
+   {
+    "c": 7,
+    "example": {
+     "f": "Goku_Base_UMF",
+     "i": "a+c",
+     "k": "super",
+     "n": "Kaio-ken Afterimages"
+    },
+    "p": "a+c",
+    "t": "a+c a+c kaio ken afterimages goku base umf super"
    },
    {
     "c": 7,
@@ -3715,17 +3737,6 @@
     },
     "p": "~236236y",
     "t": "~236236y ~d, df, f, d, df, f, y cinco colunas em flor byakuren umf super"
-   },
-   {
-    "c": 2,
-    "example": {
-     "f": "Buckus_Marrow_UMF",
-     "i": "~D, DF, F, c",
-     "k": "special",
-     "n": "Tunnel Ambush"
-    },
-    "p": "~236c",
-    "t": "~236c ~d, df, f, c tunnel ambush buckus marrow umf special"
    },
    {
     "c": 2,
@@ -4253,12 +4264,12 @@
  },
  "totals": {
   "archetypes": 7,
-  "commands": 109,
+  "commands": 110,
   "elements": 7,
   "glossaryTerms": 86,
   "kinds": 4,
   "levels": 95,
-  "moves": 2122,
+  "moves": 2057,
   "nations": 27,
   "passives": 10,
   "styles": 40,

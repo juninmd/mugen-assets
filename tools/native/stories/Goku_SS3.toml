@@ -2,26 +2,6 @@ motive = ["The gods asked him to stall the rift for ten minutes while the young 
 
 forms = []
 
-[extra]
-do = "counter"
-name = "Long Hair, Short Fuse"
-stance = 0
-pose = 310
-
-[[more]]
-do = "wave"
-name = "Tide of Gold"
-pose = 1000
-size = 50
-
-[[more]]
-do = "rain"
-name = "Shattered Moonlight"
-pose = 1000
-n = 10
-element = "fire"
-color = "#ff5a3a"
-
 [lines]
 intro = [["Quick, before the hair gets caught in something!", "Rápido, antes que o cabelo enrosque em alguma coisa!", "¡Rápido, antes de que el pelo se enganche en algo!"], ["This burns a day of life per minute. Let's not chat.", "Isto queima um dia de vida por minuto. Nada de papo.", "Esto quema un día de vida por minuto. Nada de charla."]]
 taunt = [["I lost my eyebrows for this. Show some respect!", "Perdi as sobrancelhas por isto. Mais respeito!", "Perdí las cejas por esto. ¡Un poco de respeto!"], ["You feel that shaking? It's not the ground, it's you.", "Sentiu o tremor? Não é o chão, é você.", "¿Sientes el temblor? No es el suelo, eres tú."]]
