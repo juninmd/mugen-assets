@@ -22,14 +22,14 @@ form = "Super Saiyan"
 passive = "limitless"
 height = 85
 scale = 1.85
+kit = "goku"
+power = { name = "Kaio-ken" }
 attack = 2
 specials = [
-  { do = "shot", name = "Ki Barrage", pose = 401, n = 3, size = 10, fan = 1.4 },
-  { do = "rush", name = "Kaio-ken Rush", pose = [200, 300, 310], speed = 6.5, element = "fire", color = "#ff4a3a" },
-  { do = "rise", name = "Dragon Uppercut", pose = 210 },
+  { do = "rise", name = "Dragon Uppercut", pose = 210, input = "~D, DB, B, b" },
+  { do = "wave", name = "Turtle Hermit Wave", pose = 401, input = "~D, DF, F, c" },
 ]
-super = { do = "beam", name = "Kaio-ken Kamehameha", pose = 1400, size = 16 }
-ultimate = { do = "rain", name = "Spirit Bomb", pose = 1000, n = 1, size = 76 }
+super = { do = "clones", name = "Kaio-ken Afterimages", pose = 1000, body = "100:2-3", n = 4, input = "a+c", element = "fire", color = "#ff4a3a" }
 
 [balance]
 archetype = "allrounder"
@@ -37,5 +37,5 @@ life = 1000
 attack = 138
 defense = 100
 meterRegen = 0.40
-newSpecial = "Goku Radiance Step"
-newSuper = "Goku Radiance Art"
+newSpecial = "Turtle Hermit Wave"
+newSuper = "Kaio-ken Afterimages"

@@ -46,7 +46,7 @@ def forms(name, told, layer):
     have = {f["id"]: f for f in layer.get("abilities", {}).get("forms", []) if "character" not in f}
     if stray := [i for i in have if i not in [f["id"] for f in told["forms"]]]:
         raise ValueError(f"{name} has no line for the form {stray[0]}")
-    return [{**FORM, "id": f["id"], "name": f["name"], "awakening": {k: f[k] for k in ("accent", "color", "element", "emblem")}} if "name" in f
+    return [{**FORM, "attack": f.get("attack", FORM["attack"]), "id": f["id"], "name": f["name"], "awakening": {k: f[k] for k in ("accent", "color", "element", "emblem")}} if "name" in f
             else have[f["id"]] for f in told["forms"]] + links(name, LEXICON["aura"])
 
 

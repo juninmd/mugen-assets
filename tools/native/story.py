@@ -39,8 +39,8 @@ def three_problem(words, limit):
 
 
 def own_moves(spec):
-    """Specials, supers (a fighter remade from zero has two) and the ultimate."""
-    return [*spec["specials"], *(spec.get("supers") or [spec["super"]]), spec["ultimate"]]
+    """Specials, supers (a fighter remade from zero has two) and the ultimate (a fighter of a kit has the one of the kit)."""
+    return [*spec["specials"], *(spec.get("supers") or [spec["super"]]), *([spec["ultimate"]] if "ultimate" in spec else [])]
 
 
 def known_poses(spec):
@@ -68,12 +68,12 @@ def move_problem(move, spec):
 
 def extras(story):
     """Moves of the story that need no transformation."""
-    return [story["extra"], *story.get("more", [])]
+    return [*([story["extra"]] if "extra" in story else []), *story.get("more", [])]
 
 
 def problems(name, spec, story, climbs=None):
     """`climbs` are the names of the forms that turn the fighter into another one (ladder.py); a fighter on no ladder has none."""
-    out = [three_problem(story["motive"], MOTIVE)]
+    out = [three_problem(story["motive"], MOTIVE), None if ("extra" in story) != ("kit" in spec) else "needs one more move, or none on top of a kit"]
     forms = story["forms"]
     out.append(None if len(forms) <= 3 and (len(forms) >= 2 or climbs is not None and forms + climbs) else "needs two or three forms")
     out.append(None if spec["form"] in [*(f["name"] for f in forms), *(climbs or [])] else f"the form {spec['form']!r} of the spec is missing")

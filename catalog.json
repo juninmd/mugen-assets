@@ -1214,8 +1214,8 @@
    "data": "9/9",
    "moves": "17/17"
   },
-  "bytes": 9856263,
-  "sha256": "82f7b2d12607055374f75c917885cca1ef386850f982afe0b32476f84959ee9d",
+  "bytes": 7958976,
+  "sha256": "ef9a1de2dd5dafad4979b8016cf1a66346b168c8bea841e2a68db91cdb14fc6d",
   "zip": "umf/Goku_Base_UMF.zip",
   "preview": "previews/umf/Goku_Base_UMF.png"
  },
@@ -1230,8 +1230,8 @@
    "data": "9/9",
    "moves": "17/17"
   },
-  "bytes": 9771976,
-  "sha256": "5c3277b4180523dbbdc6026128953ef64ab9ecbc942c0af51b04bd066fc20407",
+  "bytes": 8625250,
+  "sha256": "386eca9af897a4580776058df3bafc46a20dd1439b12d956f8d3666eed35c85e",
   "zip": "umf/Goku_Blue_UMF.zip",
   "preview": "previews/umf/Goku_Blue_UMF.png"
  },
@@ -1246,8 +1246,8 @@
    "data": "9/9",
    "moves": "17/17"
   },
-  "bytes": 9174537,
-  "sha256": "5200d9775ae2b897a63d528181568cd795ad13a01920a46c759d005d55df71fb",
+  "bytes": 7994633,
+  "sha256": "9b77a4df47399bfb7d9dd9738d9efe82d0b7b657fa7c5be06f7b3c0ec3e980c9",
   "zip": "umf/Goku_God_UMF.zip",
   "preview": "previews/umf/Goku_God_UMF.png"
  },
@@ -1262,8 +1262,8 @@
    "data": "9/9",
    "moves": "17/17"
   },
-  "bytes": 10133641,
-  "sha256": "a610745adc77b2b879de5247612ef36beff44e93ebdd00be077d3615dc6fdce9",
+  "bytes": 8306946,
+  "sha256": "c652ea3e550cffb9cb07bf441814b81cea8b97e146c3e65dbac9c8456ee75b44",
   "zip": "umf/Goku_SS2_UMF.zip",
   "preview": "previews/umf/Goku_SS2_UMF.png"
  },
@@ -1278,8 +1278,8 @@
    "data": "9/9",
    "moves": "17/17"
   },
-  "bytes": 10519250,
-  "sha256": "e083c23057a99799f766826e949fce19cdb15f38bb89e2325f5fe46265a84ffb",
+  "bytes": 8434779,
+  "sha256": "8d9e5025f42808e077dab6e0988326b3ea2b14121bc6fd2c3969ecdce61ad09a",
   "zip": "umf/Goku_SS3_UMF.zip",
   "preview": "previews/umf/Goku_SS3_UMF.png"
  },
@@ -1294,8 +1294,8 @@
    "data": "9/9",
    "moves": "17/17"
   },
-  "bytes": 10498439,
-  "sha256": "d685be0f0b3aecd55d997e8aafa83ac0ecddd82b83f03303277f49fa5d087dde",
+  "bytes": 8593947,
+  "sha256": "ce4d178e0bc50e17e2a06c2dc8121dec4722d0d83ce4bcf361ed701c15b1af6b",
   "zip": "umf/Goku_SS_UMF.zip",
   "preview": "previews/umf/Goku_SS_UMF.png"
  },
@@ -1310,8 +1310,8 @@
    "data": "9/9",
    "moves": "20/20"
   },
-  "bytes": 12424741,
-  "sha256": "fdb502a8cb6a11b74385d6e09b50acd9837c4e5010c5e247246edabbab7b4c8b",
+  "bytes": 12424594,
+  "sha256": "5903e4af33ff64275ac514eb07f8c61692346a5b9def6e635f29da805295af97",
   "zip": "umf/Goku_SSJ4_UMF.zip",
   "preview": "previews/umf/Goku_SSJ4_UMF.png"
  },
@@ -1327,7 +1327,7 @@
    "moves": "61/61"
   },
   "bytes": 2091559,
-  "sha256": "edb459405baa8563829ab7ee1da5d1a88cc49ccb63c88572553b90d1b5cb41e2",
+  "sha256": "eac8751a1e89761b8ac7d233622eb11218febd57fdd76f3063b1cc9b1e3fb3d1",
   "zip": "umf/Goku_SSJ4_Vision_UMF.zip",
   "preview": "previews/umf/Goku_SSJ4_Vision_UMF.png"
  },
@@ -1342,8 +1342,8 @@
    "data": "9/9",
    "moves": "17/17"
   },
-  "bytes": 9166310,
-  "sha256": "52dc7a14a6cd60bbd8aabc9e858ff0959efcbab980b8bfce198ce56a08f21d11",
+  "bytes": 7986147,
+  "sha256": "432ed04dc24869378bbc51caf007572fc28ca4395bc69d93226d3284740c6b9b",
   "zip": "umf/Goku_UI_UMF.zip",
   "preview": "previews/umf/Goku_UI_UMF.png"
  },

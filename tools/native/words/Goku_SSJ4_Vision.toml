@@ -12,6 +12,7 @@ motive = ["He met his own afterimage in the rift, and it did not copy him: it th
 [[forms]]
 id = "golden_moon"
 name = "Lua Dourada"
+attack = 1.1
 element = "light"
 emblem = "ape"
 color = "#ffc84a"
@@ -21,6 +22,7 @@ line = ["The big guy wants a turn. Mind the furniture.", "O grandão quer a vez 
 [[forms]]
 id = "crimson_echo"
 name = "Eco Carmesim"
+attack = 1.1
 element = "fire"
 emblem = "ki_blaze"
 color = "#ff2a3c"
@@ -30,6 +32,7 @@ line = ["Count how many of me you see. Now guess again.", "Conte quantos de mim 
 [[forms]]
 id = "ssj5"
 name = "Super Saiyajin 5"
+attack = 1.1
 element = "light"
 emblem = "moon"
 color = "#cfd8ff"

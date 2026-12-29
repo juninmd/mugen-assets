@@ -14,13 +14,13 @@ def ladders():
 
 
 def steps_after(name, found=None):
-    """The steps a fighter can still climb, in order, each with the cost it has for him."""
+    """The steps a fighter can still climb, in order, each with the cost and the strength it has for him."""
     for ladder in ladders() if found is None else found:
         steps = ladder["step"]
         at = next((n for n, step in enumerate(steps) if step["fighter"] == name), None)
         if at is not None:
-            prices = ladder.get("cost", {}).get(name, {})
-            return [{**step, "cost": prices.get(step["fighter"], step["cost"])} for step in steps[at + 1:]]
+            own = {key: ladder.get(key, {}).get(name, {}) for key in ("cost", "attack")}
+            return [{**step, **{key: own[key].get(step["fighter"], step[key]) for key in own}} for step in steps[at + 1:]]
     return []
 
 

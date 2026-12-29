@@ -158,8 +158,7 @@ def new_moves(name, doc):
     arch = classify(name, doc)
     who = doc.get("name") or name.replace("_", " ")
     word = motif(doc)
-    special_name = TEMPLATES[arch][0].format(who, word)
-    super_name = TEMPLATES[arch][1].format(who, word)
+    special_name, super_name = LEVELS.get(name, {}).get("signature") or [text.format(who, word) for text in TEMPLATES[arch]]
     return [
         {"kind": "special", "name": special_name, "id": slug(special_name), "cost": 0},
         {"kind": "super", "name": super_name, "id": slug(super_name), "cost": 1000},

@@ -17,6 +17,7 @@ sys.path[:0] = [HERE, os.path.dirname(HERE)]
 import balance  # noqa: E402
 from bundle import LEXICON, native_layer, read_toml  # noqa: E402
 from look import dress  # noqa: E402
+from goku_kit import graft  # noqa: E402
 from original import bank, original  # noqa: E402
 from pack_umf import STAMP  # noqa: E402
 from pictures import squeeze  # noqa: E402
@@ -77,6 +78,8 @@ def build(name, out, plain=None):
     json.loads(clean)
     with open(fighter, "wb") as fh:
         fh.write(clean)
+    if "kit" in spec:
+        graft(name, spec, out, fighter)
     balance.apply_folder(out, name)
     kind = spec.get("fx", spec["element"]) + ("_blade" if spec.get("blade") else "")
     compress(os.path.join(out, "sprites"))

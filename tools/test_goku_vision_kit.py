@@ -8,7 +8,8 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / "tools" / "overlays"))
+sys.path[:0] = [str(ROOT / "tools" / "overlays"), str(ROOT / "tools")]
+import balance_rules as rules  # noqa: E402
 import layer  # noqa: E402
 
 NAME = "goku_ssj4_vision"
@@ -51,6 +52,14 @@ class GokuVisionKit(unittest.TestCase):
     def test_the_last_form_is_super_saiyan_5_in_its_silver_palette(self):
         self.assertEqual(PACK["abilities"]["forms"][-1]["id"], "ssj5")
         self.assertIn("7", SPEC["palettes"])
+
+    def test_his_forms_climb_and_stay_below_ultra_instinct(self):
+        levels = rules.LEVELS
+        climb = [levels["Goku_SSJ4_Vision"]["level"]]
+        for form in PACK["abilities"]["forms"]:
+            climb.append(climb[-1] * form["attack"])
+        self.assertEqual(climb, sorted(set(climb)))
+        self.assertLess(climb[-1], levels["Goku_UI"]["level"])
 
     def test_the_genki_sphere_escapes_the_rewrite_of_the_engine(self):
         self.assertNotRegex(SCRIPTS, r"(?m)^scale *=.*Sin\(")

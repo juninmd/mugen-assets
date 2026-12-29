@@ -6799,108 +6799,28 @@
    "f": "Goku_Base_UMF",
    "moves": [
     {
-     "c": 3000,
-     "d": 0.0,
-     "i": "~D, DB, B, D, DF, F, x+y",
-     "id": 0,
-     "k": "super",
-     "n": "Spirit Bomb"
-    },
-    {
      "c": 1000,
      "d": 0.0,
-     "i": "~D, DF, F, y+z",
-     "id": 1,
+     "i": "a+c",
+     "id": 0,
      "k": "super",
-     "n": "Kaio-ken Kamehameha"
+     "n": "Kaio-ken Afterimages"
     },
     {
      "c": 0,
-     "d": 0.0,
-     "i": "~D, DB, B, z",
-     "id": 2,
-     "k": "special",
-     "n": "Ki Barrage"
-    },
-    {
-     "c": 0,
-     "d": 33.21,
-     "i": "~F, D, DF, x",
-     "id": 3,
-     "k": "special",
-     "n": "Kaio-ken Rush"
-    },
-    {
-     "c": 0,
-     "d": 33.21,
-     "i": "~F, D, DF, y",
-     "id": 4,
+     "d": 35.78,
+     "i": "~D, DB, B, b",
+     "id": 1,
      "k": "special",
      "n": "Dragon Uppercut"
     },
     {
      "c": 0,
-     "d": 33.21,
-     "i": "~F, D, DF, z",
-     "id": 5,
-     "k": "special",
-     "n": "Turtle Hermit Step"
-    },
-    {
-     "c": 0,
      "d": 0.0,
-     "i": "~B, D, DB, x",
-     "id": 6,
+     "i": "~D, DF, F, c",
+     "id": 2,
      "k": "special",
-     "n": "Hundred-G Toss"
-    },
-    {
-     "c": 0,
-     "d": 0.0,
-     "i": "~B, D, DB, y",
-     "id": 7,
-     "k": "special",
-     "n": "Red Heartbeat"
-    },
-    {
-     "c": 0,
-     "d": 11.07,
-     "i": "x+a",
-     "id": 8,
-     "k": "special",
-     "n": "Goku Combo 1"
-    },
-    {
-     "c": 0,
-     "d": 12.65,
-     "i": "x+a",
-     "id": 9,
-     "k": "special",
-     "n": "Goku Combo 2"
-    },
-    {
-     "c": 0,
-     "d": 18.98,
-     "i": "x+a",
-     "id": 10,
-     "k": "special",
-     "n": "Goku Combo 3"
-    },
-    {
-     "c": 0,
-     "d": 33.21,
-     "i": "~B, D, DB, z",
-     "id": 11,
-     "k": "special",
-     "n": "Goku Radiance Step"
-    },
-    {
-     "c": 1000,
-     "d": 0.0,
-     "i": "~D, DF, F, b+c",
-     "id": 12,
-     "k": "super",
-     "n": "Goku Radiance Art"
+     "n": "Turtle Hermit Wave"
     }
    ],
    "n": "Goku Base",
@@ -6908,114 +6828,33 @@
    "s": "Dragon Ball Z"
   },
   {
-   "best_supers": [
-    {
-     "c": 3000,
-     "d": 295.58,
-     "i": "~D, DB, B, D, DF, F, x+y",
-     "id": 0,
-     "n": "Blue Dragon Fist",
-     "roi": 98.53
-    }
-   ],
+   "best_supers": [],
    "color": "#3ac8ff",
    "f": "Goku_Blue_UMF",
    "moves": [
     {
-     "c": 3000,
-     "d": 295.58,
-     "i": "~D, DB, B, D, DF, F, x+y",
-     "id": 0,
-     "k": "super",
-     "n": "Blue Dragon Fist"
-    },
-    {
      "c": 1000,
      "d": 0.0,
-     "i": "~D, DF, F, y+z",
-     "id": 1,
+     "i": "a+c",
+     "id": 0,
      "k": "super",
-     "n": "Kamehameha of the Gods"
+     "n": "Reflections on Still Water"
     },
     {
      "c": 0,
-     "d": 0.0,
-     "i": "~D, DB, B, z",
-     "id": 2,
-     "k": "special",
-     "n": "Azure Stillness"
-    },
-    {
-     "c": 0,
-     "d": 0.0,
-     "i": "~F, D, DF, x",
-     "id": 3,
-     "k": "special",
-     "n": "Whirlpool Toss"
-    },
-    {
-     "c": 0,
-     "d": 0.0,
-     "i": "~F, D, DF, y",
-     "id": 4,
-     "k": "special",
-     "n": "Volley Without Waste"
-    },
-    {
-     "c": 0,
-     "d": 37.39,
-     "i": "~F, D, DF, z",
-     "id": 5,
+     "d": 33.48,
+     "i": "~D, DB, B, b",
+     "id": 1,
      "k": "special",
      "n": "Sky Without Ripples"
     },
     {
      "c": 0,
-     "d": 37.39,
-     "i": "~B, D, DB, x",
-     "id": 6,
-     "k": "special",
-     "n": "Two Fingers to the Forehead"
-    },
-    {
-     "c": 0,
-     "d": 12.46,
-     "i": "x+a",
-     "id": 7,
-     "k": "special",
-     "n": "Goku Super Saiyan Blue Combo 1"
-    },
-    {
-     "c": 0,
-     "d": 14.24,
-     "i": "x+a",
-     "id": 8,
-     "k": "special",
-     "n": "Goku Super Saiyan Blue Combo 2"
-    },
-    {
-     "c": 0,
-     "d": 21.37,
-     "i": "x+a",
-     "id": 9,
-     "k": "special",
-     "n": "Goku Super Saiyan Blue Combo 3"
-    },
-    {
-     "c": 0,
-     "d": 37.39,
-     "i": "~B, D, DB, y",
-     "id": 10,
-     "k": "special",
-     "n": "Goku Super Saiyan Blue Tide Rush"
-    },
-    {
-     "c": 1000,
      "d": 0.0,
-     "i": "~D, DB, B, a+b",
-     "id": 11,
-     "k": "super",
-     "n": "Goku Super Saiyan Blue Tide Tempest"
+     "i": "~D, DF, F, c",
+     "id": 2,
+     "k": "special",
+     "n": "Azure Stillness"
     }
    ],
    "n": "Goku Blue",
@@ -7028,100 +6867,28 @@
    "f": "Goku_God_UMF",
    "moves": [
     {
-     "c": 3000,
-     "d": 0.0,
-     "i": "~D, DB, B, D, DF, F, x+y",
-     "id": 0,
-     "k": "super",
-     "n": "Three Blows That Shook Everything"
-    },
-    {
      "c": 1000,
      "d": 0.0,
-     "i": "~D, DF, F, y+z",
-     "id": 1,
+     "i": "a+c",
+     "id": 0,
      "k": "super",
-     "n": "God Kamehameha"
-    },
-    {
-     "c": 0,
-     "d": 0.0,
-     "i": "~D, DB, B, z",
-     "id": 2,
-     "k": "special",
      "n": "Ritual of Six Lights"
     },
     {
      "c": 0,
-     "d": 33.2,
-     "i": "~F, D, DF, x",
-     "id": 3,
+     "d": 35.42,
+     "i": "~D, DB, B, b",
+     "id": 1,
      "k": "special",
      "n": "Heat Haze Step"
     },
     {
      "c": 0,
      "d": 0.0,
-     "i": "~F, D, DF, y",
-     "id": 4,
+     "i": "~D, DF, F, c",
+     "id": 2,
      "k": "special",
      "n": "Crimson Tide"
-    },
-    {
-     "c": 0,
-     "d": 33.2,
-     "i": "~F, D, DF, z",
-     "id": 5,
-     "k": "special",
-     "n": "Borrowed Mercy"
-    },
-    {
-     "c": 0,
-     "d": 0.0,
-     "i": "~B, D, DB, x",
-     "id": 6,
-     "k": "special",
-     "n": "Six Hands Toss"
-    },
-    {
-     "c": 0,
-     "d": 11.07,
-     "i": "x+a",
-     "id": 7,
-     "k": "special",
-     "n": "Goku Super Saiyan God Combo 1"
-    },
-    {
-     "c": 0,
-     "d": 12.65,
-     "i": "x+a",
-     "id": 8,
-     "k": "special",
-     "n": "Goku Super Saiyan God Combo 2"
-    },
-    {
-     "c": 0,
-     "d": 18.97,
-     "i": "x+a",
-     "id": 9,
-     "k": "special",
-     "n": "Goku Super Saiyan God Combo 3"
-    },
-    {
-     "c": 0,
-     "d": 33.2,
-     "i": "~B, D, DB, y",
-     "id": 10,
-     "k": "special",
-     "n": "Goku Super Saiyan God Ember Step"
-    },
-    {
-     "c": 1000,
-     "d": 0.0,
-     "i": "~D, DF, F, b+c",
-     "id": 11,
-     "k": "super",
-     "n": "Goku Super Saiyan God Ember Art"
     }
    ],
    "n": "Goku God",
@@ -7129,114 +6896,33 @@
    "s": "Dragon Ball Super"
   },
   {
-   "best_supers": [
-    {
-     "c": 3000,
-     "d": 320.65,
-     "i": "~D, DB, B, D, DF, F, x+y",
-     "id": 0,
-     "n": "Meteor Smash",
-     "roi": 106.88
-    }
-   ],
+   "best_supers": [],
    "color": "#ffe04a",
    "f": "Goku_SS2_UMF",
    "moves": [
     {
-     "c": 3000,
-     "d": 320.65,
-     "i": "~D, DB, B, D, DF, F, x+y",
-     "id": 0,
-     "k": "super",
-     "n": "Meteor Smash"
-    },
-    {
      "c": 1000,
      "d": 0.0,
-     "i": "~D, DF, F, y+z",
-     "id": 1,
+     "i": "a+c",
+     "id": 0,
      "k": "super",
-     "n": "Sparking Kamehameha"
-    },
-    {
-     "c": 0,
-     "d": 0.0,
-     "i": "~D, DB, B, z",
-     "id": 2,
-     "k": "special",
      "n": "Sparking Fury"
     },
     {
      "c": 0,
-     "d": 39.48,
-     "i": "~F, D, DF, x",
-     "id": 3,
-     "k": "special",
-     "n": "Lightning Rush"
-    },
-    {
-     "c": 0,
-     "d": 39.48,
-     "i": "~F, D, DF, y",
-     "id": 4,
-     "k": "special",
-     "n": "Flash Step"
-    },
-    {
-     "c": 0,
-     "d": 0.0,
-     "i": "~F, D, DF, z",
-     "id": 5,
-     "k": "special",
-     "n": "Afterlife Judo"
-    },
-    {
-     "c": 0,
-     "d": 39.48,
-     "i": "~B, D, DB, x",
-     "id": 6,
+     "d": 33.49,
+     "i": "~D, DB, B, b",
+     "id": 1,
      "k": "special",
      "n": "Halo Breaker"
     },
     {
      "c": 0,
-     "d": 13.16,
-     "i": "x+a",
-     "id": 7,
+     "d": 33.49,
+     "i": "~D, DF, F, c",
+     "id": 2,
      "k": "special",
-     "n": "Goku Super Saiyan 2 Combo 1"
-    },
-    {
-     "c": 0,
-     "d": 15.04,
-     "i": "x+a",
-     "id": 8,
-     "k": "special",
-     "n": "Goku Super Saiyan 2 Combo 2"
-    },
-    {
-     "c": 0,
-     "d": 22.56,
-     "i": "x+a",
-     "id": 9,
-     "k": "special",
-     "n": "Goku Super Saiyan 2 Combo 3"
-    },
-    {
-     "c": 0,
-     "d": 39.48,
-     "i": "~B, D, DB, y",
-     "id": 10,
-     "k": "special",
-     "n": "Goku Super Saiyan 2 Volt Rush"
-    },
-    {
-     "c": 1000,
-     "d": 0.0,
-     "i": "~D, DF, F, b+c",
-     "id": 11,
-     "k": "super",
-     "n": "Goku Super Saiyan 2 Volt Tempest"
+     "n": "Flash Step"
     }
    ],
    "n": "Goku SS2",
@@ -7244,122 +6930,33 @@
    "s": "Dragon Ball Z"
   },
   {
-   "best_supers": [
-    {
-     "c": 3000,
-     "d": 267.76,
-     "i": "~D, DB, B, D, DF, F, x+y",
-     "id": 0,
-     "n": "Dragon Fist Explosion",
-     "roi": 89.25
-    }
-   ],
+   "best_supers": [],
    "color": "#ffc82a",
    "f": "Goku_SS3_UMF",
    "moves": [
     {
-     "c": 3000,
-     "d": 267.76,
-     "i": "~D, DB, B, D, DF, F, x+y",
-     "id": 0,
-     "k": "super",
-     "n": "Dragon Fist Explosion"
-    },
-    {
      "c": 1000,
      "d": 0.0,
-     "i": "~D, DF, F, y+z",
-     "id": 1,
+     "i": "a+c",
+     "id": 0,
      "k": "super",
-     "n": "Kamehameha x10"
+     "n": "Shattered Moonlight"
     },
     {
      "c": 0,
-     "d": 31.85,
-     "i": "~D, DB, B, z",
-     "id": 2,
-     "k": "special",
-     "n": "Dragon Hammer"
-    },
-    {
-     "c": 0,
-     "d": 0.0,
-     "i": "~F, D, DF, x",
-     "id": 3,
-     "k": "special",
-     "n": "Planet-Shaking Scream"
-    },
-    {
-     "c": 0,
-     "d": 31.85,
-     "i": "~F, D, DF, y",
-     "id": 4,
+     "d": 34.1,
+     "i": "~D, DB, B, b",
+     "id": 1,
      "k": "special",
      "n": "True Dragon Upper"
     },
     {
      "c": 0,
-     "d": 31.85,
-     "i": "~F, D, DF, z",
-     "id": 5,
-     "k": "special",
-     "n": "Long Hair, Short Fuse"
-    },
-    {
-     "c": 0,
      "d": 0.0,
-     "i": "~B, D, DB, x",
-     "id": 6,
+     "i": "~D, DF, F, c",
+     "id": 2,
      "k": "special",
      "n": "Tide of Gold"
-    },
-    {
-     "c": 0,
-     "d": 0.0,
-     "i": "~B, D, DB, y",
-     "id": 7,
-     "k": "special",
-     "n": "Shattered Moonlight"
-    },
-    {
-     "c": 0,
-     "d": 10.62,
-     "i": "x+a",
-     "id": 8,
-     "k": "special",
-     "n": "Goku Super Saiyan 3 Combo 1"
-    },
-    {
-     "c": 0,
-     "d": 12.13,
-     "i": "x+a",
-     "id": 9,
-     "k": "special",
-     "n": "Goku Super Saiyan 3 Combo 2"
-    },
-    {
-     "c": 0,
-     "d": 18.2,
-     "i": "x+a",
-     "id": 10,
-     "k": "special",
-     "n": "Goku Super Saiyan 3 Combo 3"
-    },
-    {
-     "c": 0,
-     "d": 0.0,
-     "i": "~B, D, DB, z",
-     "id": 11,
-     "k": "special",
-     "n": "Goku Super Saiyan 3 Radiance Lance"
-    },
-    {
-     "c": 1000,
-     "d": 0.0,
-     "i": "~D, DF, F, b+c",
-     "id": 12,
-     "k": "super",
-     "n": "Goku Super Saiyan 3 Radiance Judgement"
     }
    ],
    "n": "Goku SS3",
@@ -7437,114 +7034,33 @@
    "s": "Dragon Ball"
   },
   {
-   "best_supers": [
-    {
-     "c": 3000,
-     "d": 329.09,
-     "i": "~D, DB, B, D, DF, F, x+y",
-     "id": 0,
-     "n": "Super Dragon Fist",
-     "roi": 109.7
-    }
-   ],
+   "best_supers": [],
    "color": "#ffd83a",
    "f": "Goku_SS_UMF",
    "moves": [
     {
-     "c": 3000,
-     "d": 329.09,
-     "i": "~D, DB, B, D, DF, F, x+y",
-     "id": 0,
-     "k": "super",
-     "n": "Super Dragon Fist"
-    },
-    {
      "c": 1000,
      "d": 0.0,
-     "i": "~D, DF, F, y+z",
-     "id": 1,
+     "i": "a+c",
+     "id": 0,
      "k": "super",
-     "n": "Angry Kamehameha"
+     "n": "Golden Meteor Shower"
     },
     {
      "c": 0,
-     "d": 39.8,
-     "i": "~D, DB, B, z",
-     "id": 2,
-     "k": "special",
-     "n": "Golden Meteor"
-    },
-    {
-     "c": 0,
-     "d": 39.8,
-     "i": "~F, D, DF, x",
-     "id": 3,
-     "k": "special",
-     "n": "Instant Transmission"
-    },
-    {
-     "c": 0,
-     "d": 0.0,
-     "i": "~F, D, DF, y",
-     "id": 4,
-     "k": "special",
-     "n": "Angry Ki Wave"
-    },
-    {
-     "c": 0,
-     "d": 39.8,
-     "i": "~F, D, DF, z",
-     "id": 5,
+     "d": 35.58,
+     "i": "~D, DB, B, b",
+     "id": 1,
      "k": "special",
      "n": "Golden Spiral"
     },
     {
      "c": 0,
      "d": 0.0,
-     "i": "~B, D, DB, x",
-     "id": 6,
+     "i": "~D, DF, F, c",
+     "id": 2,
      "k": "special",
      "n": "Dying Planet Column"
-    },
-    {
-     "c": 0,
-     "d": 13.27,
-     "i": "x+a",
-     "id": 7,
-     "k": "special",
-     "n": "Goku Super Saiyan Combo 1"
-    },
-    {
-     "c": 0,
-     "d": 15.16,
-     "i": "x+a",
-     "id": 8,
-     "k": "special",
-     "n": "Goku Super Saiyan Combo 2"
-    },
-    {
-     "c": 0,
-     "d": 22.75,
-     "i": "x+a",
-     "id": 9,
-     "k": "special",
-     "n": "Goku Super Saiyan Combo 3"
-    },
-    {
-     "c": 0,
-     "d": 39.8,
-     "i": "~B, D, DB, y",
-     "id": 10,
-     "k": "special",
-     "n": "Goku Super Saiyan Radiance Step"
-    },
-    {
-     "c": 1000,
-     "d": 0.0,
-     "i": "~D, DF, F, b+c",
-     "id": 11,
-     "k": "super",
-     "n": "Goku Super Saiyan Radiance Art"
     }
    ],
    "n": "Goku SS",
@@ -7554,112 +7070,40 @@
   {
    "best_supers": [
     {
-     "c": 3000,
-     "d": 258.89,
-     "i": "~D, DB, B, D, DF, F, x+y",
+     "c": 1000,
+     "d": 112.03,
+     "i": "a+c",
      "id": 0,
      "n": "A Thousand Quiet Blows",
-     "roi": 86.3
+     "roi": 112.03
     }
    ],
    "color": "#dce6ff",
    "f": "Goku_UI_UMF",
    "moves": [
     {
-     "c": 3000,
-     "d": 258.89,
-     "i": "~D, DB, B, D, DF, F, x+y",
+     "c": 1000,
+     "d": 112.03,
+     "i": "a+c",
      "id": 0,
      "k": "super",
      "n": "A Thousand Quiet Blows"
     },
     {
-     "c": 1000,
-     "d": 0.0,
-     "i": "~D, DF, F, y+z",
+     "c": 0,
+     "d": 35.49,
+     "i": "~D, DB, B, b",
      "id": 1,
-     "k": "super",
-     "n": "Silent Kamehameha"
-    },
-    {
-     "c": 0,
-     "d": 33.23,
-     "i": "~D, DB, B, z",
-     "id": 2,
-     "k": "special",
-     "n": "Body Moves First"
-    },
-    {
-     "c": 0,
-     "d": 33.23,
-     "i": "~F, D, DF, x",
-     "id": 3,
-     "k": "special",
-     "n": "Already Elsewhere"
-    },
-    {
-     "c": 0,
-     "d": 33.23,
-     "i": "~F, D, DF, y",
-     "id": 4,
      "k": "special",
      "n": "Silver Updraft"
     },
     {
      "c": 0,
-     "d": 0.0,
-     "i": "~F, D, DF, z",
-     "id": 5,
+     "d": 35.49,
+     "i": "~D, DF, F, c",
+     "id": 2,
      "k": "special",
-     "n": "Ki Left in the Footprint"
-    },
-    {
-     "c": 0,
-     "d": 0.0,
-     "i": "~B, D, DB, x",
-     "id": 6,
-     "k": "special",
-     "n": "Moonlit Column"
-    },
-    {
-     "c": 0,
-     "d": 11.08,
-     "i": "x+a",
-     "id": 7,
-     "k": "special",
-     "n": "Goku Ultra Instinct Combo 1"
-    },
-    {
-     "c": 0,
-     "d": 12.66,
-     "i": "x+a",
-     "id": 8,
-     "k": "special",
-     "n": "Goku Ultra Instinct Combo 2"
-    },
-    {
-     "c": 0,
-     "d": 18.99,
-     "i": "x+a",
-     "id": 9,
-     "k": "special",
-     "n": "Goku Ultra Instinct Combo 3"
-    },
-    {
-     "c": 0,
-     "d": 33.23,
-     "i": "~B, D, DB, y",
-     "id": 10,
-     "k": "special",
-     "n": "Goku Ultra Instinct Radiance Step"
-    },
-    {
-     "c": 1000,
-     "d": 0.0,
-     "i": "~D, DB, B, a+b",
-     "id": 11,
-     "k": "super",
-     "n": "Goku Ultra Instinct Radiance Art"
+     "n": "Already Elsewhere"
     }
    ],
    "n": "Goku UI",
@@ -19219,7 +18663,7 @@
  ],
  "generated_by": "tools/meter_combo_lab.py",
  "totals": {
-  "costed": 490,
+  "costed": 476,
   "costs": [
    0,
    250,
@@ -19227,11 +18671,11 @@
    1000,
    3000
   ],
-  "damaging": 1453,
+  "damaging": 1412,
   "fighters": 121,
   "meter_max": 3000,
-  "moves": 2118,
-  "supers": 384
+  "moves": 2053,
+  "supers": 370
  },
  "version": 1
 }

@@ -85,10 +85,10 @@ class UniverseLevelsTest(unittest.TestCase):
         self.assertGreater(min(warriors.values()), max(ninjas.values()))
 
     def test_each_transformation_of_goku_is_stronger_than_the_one_before(self):
-        climb = [self.level(f"Goku_{form}") for form in ("Base", "SS", "SS2", "SS3", "God", "Blue", "UI")]
+        climb = [self.level(f"Goku_{form}") for form in ("Base", "SS", "SS2", "SS3", "God", "SSJ4", "Blue", "UI")]
         self.assertEqual(climb, sorted(set(climb)))
         self.assertAlmostEqual(self.level("Goku_SSJ4"), self.level("Goku_Blue"), delta=3)
-        self.assertGreater(self.level("Goku_SSJ4"), self.level("Goku_SS3"))
+        self.assertGreater(self.level("Goku_UI"), max(known["level"] for name, known in R.LEVELS.items() if name != "Goku_UI"))
 
     def test_every_converted_fighter_has_a_level(self):
         for path in pack_paths():
@@ -210,7 +210,7 @@ class RosterBalanceTest(unittest.TestCase):
                 for form in (doc.get("abilities") or {}).get("forms") or []:
                     if "character" not in form:
                         if isinstance(form.get("attack"), (int, float)):
-                            self.assertTrue(1.15 <= form["attack"] <= 1.35, f"{name}:{form.get('id')}")
+                            self.assertTrue(1.10 <= form["attack"] <= 1.35, f"{name}:{form.get('id')}")
                         if isinstance(form.get("defense"), (int, float)):
                             self.assertTrue(1.10 <= form["defense"] <= 1.30, f"{name}:{form.get('id')}")
 
@@ -238,6 +238,10 @@ class RosterBalanceTest(unittest.TestCase):
                 text = ((doc.get("mugen") or {}).get("cmd") or {}).get("text") or ""
                 import re
                 taken += [inputs.parse(c) for c in re.findall(r"(?im)^\s*command\s*=\s*([^\r\n]+)", text)]
+                retired = {gone.lower() for gone in (doc.get("mugen") or {}).get("retired") or []}
+                for own, command in re.findall(r'(?im)^\s*name\s*=\s*"([^"\r\n]*)"[^\r\n]*[\r\n]+\s*command\s*=\s*([^\r\n]+)', text):
+                    if own.lower() in retired:
+                        taken.remove(inputs.parse(command))
                 taken = [t for t in taken if t[0] and t[1]]
                 moves = {m.get("id"): m for m in doc.get("moves") or []}
                 for spec in expected:

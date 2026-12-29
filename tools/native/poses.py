@@ -9,8 +9,11 @@ AIR_FALL = ("44", "43", "42", "41")
 
 
 class Poses:
-    def __init__(self, folder, anims, sprites, height):
-        self.folder, self.height = folder, height
+    zoom = 1
+
+    def __init__(self, folder, anims, sprites, height, zoom=1):
+        """`height` is in the units of the moves; `zoom` is how many of them one pixel of the drawings takes."""
+        self.folder, self.height, self.zoom = folder, height, zoom
         self.anims = anims
         self.sprites = {(s["g"], s["i"]): s for s in sprites}
         self.made, self.extents = {}, {}
@@ -41,7 +44,7 @@ class Poses:
         """(outline, foremost point) of a picture, measured from its axis."""
         key = (frame["g"], frame["i"], frame.get("flip", ""))
         if frame["g"] < 0:
-            return (0, 0, 0, 0), (0, -0.5 * self.height)
+            return (0, 0, 0, 0), (0, -0.5 * self.height / self.zoom)
         if key not in self.extents:
             s = self.sprites[key[:2]]
             img = Image.open(os.path.join(self.folder, s["file"]))
@@ -61,7 +64,7 @@ class Poses:
     def tip(self, frame):
         """Where a hand, foot or weapon points, kept within reach of the body."""
         x, y = self.measure(frame)[1]
-        x, y = x + frame.get("x", 0), y + frame.get("y", 0)
+        x, y = (x + frame.get("x", 0)) * self.zoom, (y + frame.get("y", 0)) * self.zoom
         return [round(min(max(x, 0.2 * self.height), 0.7 * self.height)), round(min(max(y, -0.85 * self.height), -0.3 * self.height))]
 
     def active(self, frames):
@@ -77,10 +80,11 @@ class Poses:
 
     def strike_box(self, frame):
         """Attack boxes of the author (or one at the tip), plus one at chest height so that a raised fist still connects up close."""
-        x, y = self.tip(frame)
-        reach = max(x, 0.45 * self.height)
-        author = frame.get("clsn1") or [[0.0, float(y - 0.16 * self.height), float(round(reach)), float(y + 0.16 * self.height)]]
-        chest = [0.0, float(round(-0.75 * self.height)), float(round(0.42 * self.height)), float(round(-0.3 * self.height))]
+        tall = self.height / self.zoom
+        x, y = (v / self.zoom for v in self.tip(frame))
+        reach = max(x, 0.45 * tall)
+        author = frame.get("clsn1") or [[0.0, float(y - 0.16 * tall), float(round(reach)), float(y + 0.16 * tall)]]
+        chest = [0.0, float(round(-0.75 * tall)), float(round(0.42 * tall)), float(round(-0.3 * tall))]
         return dict(frame, clsn1=[*author, chest])
 
     def thing(self, pose):
