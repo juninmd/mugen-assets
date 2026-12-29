@@ -11,3 +11,20 @@ type = RemapPal
 trigger1 = !IsHelper && Form >= 3
 source = 1,1
 dest = 1,7
+
+[State -2, Strength Of Each Transformation]
+type = AttackMulSet
+trigger1 = !IsHelper
+value = ifelse(Form >= 3, 1.706, 1.15 ** Form)
+ignorehitpause = 1
+
+[State -2, Super Saiyan 5 Skin]
+type = DefenceMulSet
+trigger1 = !IsHelper && Form >= 3
+value = 4.15
+ignorehitpause = 1
+
+[State -2, The Skin Goes With The Form]
+type = DefenceMulSet
+trigger1 = !IsHelper && Form = 0 && DefenceMul > 1.5
+value = 1

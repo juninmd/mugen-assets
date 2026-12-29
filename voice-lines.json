@@ -2748,7 +2748,7 @@
    "zip": "umf/Goku_Base_UMF.zip"
   },
   "Goku_Blue": {
-   "bytes": 8625250,
+   "bytes": 8625330,
    "color": "#3ac8ff",
    "element": "water",
    "id": "umf/Goku_Blue_UMF",
@@ -3083,7 +3083,7 @@
    "zip": "umf/Goku_SS3_UMF.zip"
   },
   "Goku_SSJ4": {
-   "bytes": 12424782,
+   "bytes": 12424876,
    "color": "#c8321e",
    "element": "",
    "id": "umf/Goku_SSJ4_UMF",
@@ -3150,7 +3150,7 @@
    "zip": "umf/Goku_SSJ4_UMF.zip"
   },
   "Goku_SSJ4_Vision": {
-   "bytes": 2091559,
+   "bytes": 2091670,
    "color": "#c8102e",
    "element": "",
    "id": "umf/Goku_SSJ4_Vision_UMF",
@@ -3217,7 +3217,7 @@
    "zip": "umf/Goku_SSJ4_Vision_UMF.zip"
   },
   "Goku_UI": {
-   "bytes": 7986147,
+   "bytes": 7986193,
    "color": "#dce6ff",
    "element": "",
    "id": "umf/Goku_UI_UMF",

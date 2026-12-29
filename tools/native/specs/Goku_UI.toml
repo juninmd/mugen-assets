@@ -25,7 +25,7 @@ height = 85
 scale = 1.85
 kit = "goku"
 power = { name = "Full Power", glow = [70, 80, 130] }
-overlays = ["goku_ui_instinct.cns"]
+overlays = ["goku_ui_instinct.cns", "goku_after_ssj5.cns"]
 attack = 2
 script = """
 [State -2, Silver Colors]
@@ -65,7 +65,7 @@ look = [
 [balance]
 archetype = "allrounder"
 life = 1000
-attack = 240
+attack = 290
 defense = 100
 meterRegen = 0.40
 newSpecial = "Already Elsewhere"

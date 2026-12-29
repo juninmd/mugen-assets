@@ -91,7 +91,6 @@ color = "#e0ecff"
 accent = "#8ab8ff"
 line = ["My head went quiet. Even my stomach did.", "Minha cabeça ficou quieta. Até minha barriga ficou.", "Mi cabeza quedó en silencio. Hasta mi estómago."]
 
-# What he brings from his own Super Saiyan 5 goes on with him, so no step after it is a step down.
+# Blue stays above his own Limit Breaker. Ultra Instinct needs nothing: it already hits as hard as his Super Saiyan 5.
 [attack.Goku_SSJ4]
 Goku_Blue = 1.33
-Goku_UI = 1.15

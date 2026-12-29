@@ -17,3 +17,20 @@ type = RemapPal
 trigger1 = !IsHelper && Form >= 2
 source = 1,1
 dest = 1,7
+
+[State -2, Strength Of Limit Breaker And Super Saiyan 5]
+type = AttackMulSet
+trigger1 = !IsHelper && Form > 0
+value = 4 * (1 + fvar(3)) * ifelse(Form >= 2, 1.703, 1.3)
+ignorehitpause = 1
+
+[State -2, Super Saiyan 5 Skin]
+type = DefenceMulSet
+trigger1 = !IsHelper && Form >= 2
+value = 3.19
+ignorehitpause = 1
+
+[State -2, The Skin Goes With The Form]
+type = DefenceMulSet
+trigger1 = !IsHelper && Form = 0 && DefenceMul > 1.5
+value = 1

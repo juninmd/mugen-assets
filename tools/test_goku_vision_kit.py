@@ -53,13 +53,20 @@ class GokuVisionKit(unittest.TestCase):
         self.assertEqual(PACK["abilities"]["forms"][-1]["id"], "ssj5")
         self.assertIn("7", SPEC["palettes"])
 
-    def test_his_forms_climb_and_stay_below_ultra_instinct(self):
+    def test_his_forms_climb_up_to_the_strength_of_ultra_instinct(self):
         levels = rules.LEVELS
         climb = [levels["Goku_SSJ4_Vision"]["level"]]
         for form in PACK["abilities"]["forms"]:
             climb.append(climb[-1] * form["attack"])
         self.assertEqual(climb, sorted(set(climb)))
-        self.assertLess(climb[-1], levels["Goku_UI"]["level"])
+        self.assertEqual(round(climb[-1]), levels["Goku_UI"]["level"])
+
+    def test_the_fight_gives_each_form_the_strength_of_the_menus(self):
+        ssj5, step = re.search(r"value = ifelse\(Form >= 3, ([\d.]+), ([\d.]+) \*\* Form\)", SCRIPTS).groups()
+        first, second, last = [form["attack"] for form in PACK["abilities"]["forms"]]
+        self.assertEqual([first, second], [float(step)] * 2)
+        self.assertAlmostEqual(float(ssj5), first * second * last, places=3)
+        self.assertRegex(SCRIPTS, r"type = DefenceMulSet\ntrigger1 = !IsHelper && Form >= 3\nvalue = 4\.")
 
     def test_the_genki_sphere_escapes_the_rewrite_of_the_engine(self):
         self.assertNotRegex(SCRIPTS, r"(?m)^scale *=.*Sin\(")

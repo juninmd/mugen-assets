@@ -21,7 +21,7 @@ Every ability has one input of its own and no two inputs share an ability. `tool
 | `goku_ssj4_routes.cns` | input of the teleport and of the Explosive Wave (down, forward, `a`), and AI entries for far foes |
 | `goku_ssj4_retired.cns` | states of the original that repeated another move (Ki Liberation, the old Shunkan Ido strike, Kamehameha x10, Super Energy Blast and Ryu Ken). Only the AI code of the original still jumps to them, and each one leads to the move that took its place. Their commands are listed in `mugenRetired` |
 | `goku_ssj4_afterimage.cns` | `AfterImage` trails on the skills |
-| `goku_ssj4_size_and_power.cns` | effects follow the new body size, and every hit is 4 times stronger, times 1.15 for each transformation |
+| `goku_ssj4_size_and_power.cns` | effects follow the new body size, and every hit is 4 times stronger, times 1.15 for each transformation (Goku SSJ4 has his own numbers in `goku_ssj4_forms.cns`) |
 | `goku_ssj4_genki_dama.cns`, `_genki_dama_sphere.cns`, `_genki_dama_burst.cns` | Genki Dama (`y+z`, 1000 power): the sphere is ready in 1 second. Keep holding and it goes on growing while he spends 12 power per tick, until it is wider than the whole map (2000 more power, about 4 seconds). The camera steps back with it. Let go to throw it: the energy condenses to a sphere 460 px wide, chases `NearestFoe` wherever it goes, grinds and bursts. Damage follows the growth: about 1500 for a quick one and 15000 with the full charge, with 9000 for the others in the burst. He can be hit while he gathers energy |
 | `goku_ssj4_dragon_fist.cns`, `_dragon_fist_finish.cns` | Dragon Fist (`x+z`): a rush with the golden dragon that crosses any map, drills the foe and launches it. Costs 1000 power |
 | `goku_ssj4_aimed_kick.cns` | Aimed Kick (`b` in the air, free): the kick of Goku SSJ4 Vision. He dives foot first at `NearestFoe` in any direction, bounces off on contact and can dive again |
@@ -31,7 +31,7 @@ Every ability has one input of its own and no two inputs share an ability. `tool
 | `goku_ssj4_meteor_rush.cns` | Meteor Rush (`x`, 500 power): a dash through shots, a flurry, an uppercut, a teleport above the foe and a smash to the floor |
 | `goku_ssj4_ki_barrage.cns` | Ki Barrage (hold `z`): shots for as long as the button is held, 40 power each, 200 to start. Every one chases `NearestFoe` at any side and height |
 | `goku_ssj4_zanzoken_counter.cns` | Zanzoken Counter (down and `x`, free): for 28 ticks any blow or shot hits only an afterimage, and he answers from behind. If nothing comes he is open for 12 ticks |
-| `goku_ssj4_forms.cns` | palette of each transformation: Limit Breaker and Super Saiyan 5 |
+| `goku_ssj4_forms.cns` | palette and strength of each transformation: Limit Breaker 221, Super Saiyan 5 290, the level of Ultra Instinct. Super Saiyan 5 also takes 40% less damage than Super Saiyan 4, which is his answer to the dodge |
 
 ## Goku SSJ4 Vision
 
@@ -50,15 +50,16 @@ Every ability has one input of its own and no two inputs share an ability. `tool
 | `echo_combos.cns` | teleport combos: Echo Dance (`a+b`), Echo Drop (down and `a+b`), Blow From Behind (back and `a+b`) and the Zanzoken counter (`y+b`) |
 | `echo_legion.cns` | Echo Legion (`a+c`, only as Super Saiyan 5, 1500 power) |
 | `taunts.cns` | three taunts that give ki: Start with forward, back or down |
-| `forms.cns` | silver palette of Super Saiyan 5 |
+| `forms.cns` | silver palette of Super Saiyan 5 and the strength of each form: 196, 225 and 290, the level of Ultra Instinct. Super Saiyan 5 also takes 40% less damage |
 
 `cns_compat.rs` of ultimate-mugen rewrites an `AngleDraw` scale that holds `Sin(` at load, so the sphere of `genki_dama.cns` uses `Cos(`.
 
 ## The kit every Goku shares
 
-`tools/native/kits/goku.toml` names what `Goku_SSJ4` lends to the other Gokus (`kit = "goku"` in their spec): the overlays above, a few states and pictures, and the list of commands. `tools/native/goku_kit.py` lays them over the author's fighter, mapping each borrowed pose to one of its own, and `levels.toml` gives each form its strength. Two overlays exist only there:
+`tools/native/kits/goku.toml` names what `Goku_SSJ4` lends to the other Gokus (`kit = "goku"` in their spec): the overlays above, a few states and pictures, and the list of commands. `tools/native/goku_kit.py` lays them over the author's fighter, mapping each borrowed pose to one of its own, and `levels.toml` gives each form its strength. Three overlays exist only there:
 
 | File | What it does |
 | --- | --- |
 | `goku_kit_full_power.cns` | the power-up of the forms that have no fire aura of their own |
+| `goku_after_ssj5.cns` | Blue and Ultra Instinct do not keep the defense of the Super Saiyan 5 they came from |
 | `goku_ui_instinct.cns` | Ultra Instinct dodges by itself while he stands with no direction held. After 6 dodges in a row (9 as True Ultra Instinct, who also strikes back) he needs 2 seconds of breath. Throws still catch him |

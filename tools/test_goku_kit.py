@@ -1,4 +1,4 @@
-"""Every Goku of the author plays the same kit, each form hits harder than the one before it and Ultra Instinct dodges standing still."""
+"""Every Goku of the author plays the same kit, each form hits harder than the one before it, and Super Saiyan 5 hits as hard as Ultra Instinct, who dodges standing still."""
 import json
 import re
 import sys
@@ -17,6 +17,9 @@ OVERLAYS = ROOT / "tools" / "overlays"
 EXTRA = json.loads((OVERLAYS / "goku_ssj4_extra.json").read_text(encoding="utf-8"))
 COMMANDS = EXTRA["scripts"]["commands"]
 SCRIPTS = "\n".join((OVERLAYS / name).read_text(encoding="utf-8") for name in EXTRA["scripts"]["cns"])
+OWN_FORMS = (OVERLAYS / "goku_ssj4_forms.cns").read_text(encoding="utf-8")
+AFTER_SSJ5 = (OVERLAYS / "goku_after_ssj5.cns").read_text(encoding="utf-8")
+SUMMIT = 290
 LADDER = next(found for found in ladders() if found["step"][0]["fighter"] == "Goku_Base")
 CLIMB = [step["fighter"] for step in LADDER["step"]]
 KIT = goku_kit.read("goku")
@@ -119,12 +122,24 @@ class Strength(unittest.TestCase):
         self.assertEqual(defense, sorted(set(defense)))
 
     def test_no_two_transformations_have_the_same_strength(self):
-        found = [round(value, 1) for name in CLIMB for value in strengths(name)]
-        self.assertEqual(repeated(found), [])
+        found = [round(value) for name in CLIMB for value in strengths(name)]
+        self.assertEqual(repeated(found), [SUMMIT])
 
-    def test_ultra_instinct_is_above_every_other_form(self):
-        others = [value for name in CLIMB if name != "Goku_UI" for value in strengths(name)]
-        self.assertGreater(min(strengths("Goku_UI")), max(others))
+    def test_super_saiyan_5_and_ultra_instinct_share_the_summit(self):
+        self.assertEqual([round(strengths("Goku_SSJ4")[-1]), round(strengths("Goku_UI")[0])], [SUMMIT, SUMMIT])
+        others = [value for name in CLIMB if name not in ("Goku_SSJ4", "Goku_UI") for value in strengths(name)]
+        self.assertGreater(SUMMIT, max(others + strengths("Goku_SSJ4")[:-1]))
+
+    def test_the_script_and_the_menus_give_super_saiyan_4_the_same_strength(self):
+        limit, last = [form["attack"] for form in own_forms(PACKS["Goku_SSJ4"][0])]
+        ssj5, limit_breaker = re.search(r"ifelse\(Form >= 2, ([\d.]+), ([\d.]+)\)", OWN_FORMS).groups()
+        self.assertAlmostEqual(float(limit_breaker), limit, places=3)
+        self.assertAlmostEqual(float(ssj5), limit * last, places=3)
+
+    def test_the_skin_of_super_saiyan_5_outlasts_the_blows_and_ends_with_the_form(self):
+        self.assertRegex(OWN_FORMS, r"type = DefenceMulSet\ntrigger1 = !IsHelper && Form >= 2\nvalue = 3\.")
+        for name in ("Goku_Blue", "Goku_UI"):
+            self.assertIn(AFTER_SSJ5, PACKS[name][0]["scripts"]["cns"], name)
 
     def test_nobody_steps_down_when_he_turns_into_another_goku(self):
         for name in CLIMB:
@@ -132,7 +147,8 @@ class Strength(unittest.TestCase):
             linked = [rules.LEVELS[next(n for n in CLIMB if f"{n.lower()}_umf" == form["character"])]["level"] * form["attack"]
                       for form in PACKS[name][0]["abilities"]["forms"] if "character" in form]
             if own_forms(PACKS[name][0]):
-                self.assertGreater(min(linked, default=top + 1), top, name)
+                self.assertGreater(max(linked, default=top + 1), top - 1, name)
+                self.assertGreater(min(linked, default=top + 1), strengths(name)[-2], name)
             self.assertEqual(linked, sorted(set(linked)), name)
 
     def test_the_fight_multiplies_every_goku_by_his_level(self):
@@ -142,7 +158,8 @@ class Strength(unittest.TestCase):
             self.assertAlmostEqual(doc["mugen"]["constants"]["data.attack"] / rules.LEVELS[name]["level"], .59, delta=.004, msg=name)
             power = [text for text in doc["scripts"]["cns"] if "AttackMulSet" in text and "[Statedef -2]" in text and "(1.15 ** Form)" in text]
             self.assertEqual(len(power), 1, name)
-            self.assertEqual({form["attack"] for form in own_forms(doc)} - {1.15}, set(), name)
+            if name != "Goku_SSJ4":
+                self.assertEqual({form["attack"] for form in own_forms(doc)} - {1.15}, set(), name)
 
 
 class Instinct(unittest.TestCase):

@@ -1,7 +1,7 @@
 {
  "authors": [
   {
-   "bytes": 322765629,
+   "bytes": 322765849,
    "items": [
     {
      "bytes": 12188138,
@@ -64,7 +64,7 @@
      "zip": "umf/Goku_Base_UMF.zip"
     },
     {
-     "bytes": 8625250,
+     "bytes": 8625330,
      "id": "umf/Goku_Blue_UMF",
      "kind": "umf",
      "name": "Goku_Blue_UMF",
@@ -114,7 +114,7 @@
      "zip": "umf/Goku_SS_UMF.zip"
     },
     {
-     "bytes": 12424782,
+     "bytes": 12424876,
      "id": "umf/Goku_SSJ4_UMF",
      "kind": "umf",
      "name": "Goku_SSJ4_UMF",
@@ -124,7 +124,7 @@
      "zip": "umf/Goku_SSJ4_UMF.zip"
     },
     {
-     "bytes": 7986147,
+     "bytes": 7986193,
      "id": "umf/Goku_UI_UMF",
      "kind": "umf",
      "name": "Goku_UI_UMF",
@@ -2366,10 +2366,10 @@
    "zips": 1
   },
   {
-   "bytes": 2091559,
+   "bytes": 2091670,
    "items": [
     {
-     "bytes": 2091559,
+     "bytes": 2091670,
      "id": "umf/Goku_SSJ4_Vision_UMF",
      "kind": "umf",
      "name": "Goku_SSJ4_Vision_UMF",
@@ -2585,7 +2585,7 @@
     "Mikel8888",
     "SuperNaruto 64"
    ],
-   "bytes": 342663081,
+   "bytes": 342663207,
    "covers": [
     "previews/stages/Academia_Ninja.png",
     "previews/umf/Cell_Perfect_Form_UMF.png",
@@ -2756,7 +2756,7 @@
     "Arkady, NIco & Hyper",
     "Mikel8888"
    ],
-   "bytes": 17963270,
+   "bytes": 17963475,
    "covers": [
     "previews/umf/BlackWidow_UMF.png",
     "previews/umf/Goku_SSJ4_UMF.png",
@@ -2769,7 +2769,7 @@
   }
  ],
  "totals": {
-  "bytes": 1026704001,
+  "bytes": 1026704332,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,

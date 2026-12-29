@@ -32,12 +32,12 @@ fetch "umf/Future_Trunks_UMF.zip" "umf/Future_Trunks_UMF.zip" "7706334870c773b1e
 fetch "umf/Gohan_Teen_SS2_UMF.zip" "umf/Gohan_Teen_SS2_UMF.zip" "a45dba60c8bce855772231a91f9cd0dd5c0270f50ba43f72d891354e47594258" 10120322
 fetch "umf/Gohan_Ultimate_UMF.zip" "umf/Gohan_Ultimate_UMF.zip" "205425a094c86a8d08e77b3772cb3466938e9b44fc009577aed5b9ee3ec3fdae" 11886932
 fetch "umf/Goku_Base_UMF.zip" "umf/Goku_Base_UMF.zip" "ef9a1de2dd5dafad4979b8016cf1a66346b168c8bea841e2a68db91cdb14fc6d" 7958976
-fetch "umf/Goku_Blue_UMF.zip" "umf/Goku_Blue_UMF.zip" "386eca9af897a4580776058df3bafc46a20dd1439b12d956f8d3666eed35c85e" 8625250
+fetch "umf/Goku_Blue_UMF.zip" "umf/Goku_Blue_UMF.zip" "c1e086f95c910907adec411ebfc9856159544b1175304a2f8ae6296bda57d810" 8625330
 fetch "umf/Goku_God_UMF.zip" "umf/Goku_God_UMF.zip" "9b77a4df47399bfb7d9dd9738d9efe82d0b7b657fa7c5be06f7b3c0ec3e980c9" 7994633
 fetch "umf/Goku_SS2_UMF.zip" "umf/Goku_SS2_UMF.zip" "c652ea3e550cffb9cb07bf441814b81cea8b97e146c3e65dbac9c8456ee75b44" 8306946
 fetch "umf/Goku_SS3_UMF.zip" "umf/Goku_SS3_UMF.zip" "8d9e5025f42808e077dab6e0988326b3ea2b14121bc6fd2c3969ecdce61ad09a" 8434779
 fetch "umf/Goku_SS_UMF.zip" "umf/Goku_SS_UMF.zip" "ce4d178e0bc50e17e2a06c2dc8121dec4722d0d83ce4bcf361ed701c15b1af6b" 8593947
-fetch "umf/Goku_UI_UMF.zip" "umf/Goku_UI_UMF.zip" "432ed04dc24869378bbc51caf007572fc28ca4395bc69d93226d3284740c6b9b" 7986147
+fetch "umf/Goku_UI_UMF.zip" "umf/Goku_UI_UMF.zip" "866088513d3dc41bb0cdbf5807ab45b1e37821c480d0b113f03cf0ea76267475" 7986193
 fetch "umf/Hashirama_UMF.zip" "umf/Hashirama_UMF.zip" "351d2df447394b63c25c65f6c8bbee0a8753210d9e95894e4feeed3203af2252" 6555081
 fetch "umf/Hiruzen_UMF.zip" "umf/Hiruzen_UMF.zip" "0eeb057fc55b25edb6350a46161d2b71819e3952a429df5ee947a8f248bf1fe2" 8067496
 fetch "umf/Itachi_UMF.zip" "umf/Itachi_UMF.zip" "5ce355c5aff8186efd2da442b1c794a2d978b1cf2cf4a844c4710108fa1a7cf5" 13871887

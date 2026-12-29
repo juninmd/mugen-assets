@@ -1,7 +1,7 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1026704001,
+  "bytes": 1026704332,
   "cats": {
    "audio": 9250,
    "data": 1202,
@@ -27,7 +27,7 @@
   "heavy": 32,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1119638808,
+  "rawBytes": 1119640306,
   "threeD": 4,
   "zips": 158
  },
@@ -4782,7 +4782,7 @@
    "zip": "umf/Goku_Base_UMF.zip"
   },
   {
-   "bytes": 8625250,
+   "bytes": 8625330,
    "cats": {
     "audio": 118,
     "data": 12,
@@ -4811,7 +4811,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 386011,
+     "bytes": 386501,
      "ext": "json",
      "path": "Goku_Blue_UMF/goku_blue_umf.json"
     },
@@ -4840,7 +4840,7 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Goku_Blue_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 8881634,
+   "rawBytes": 8882124,
    "zip": "umf/Goku_Blue_UMF.zip"
   },
   {
@@ -5092,7 +5092,7 @@
    "zip": "umf/Goku_SS_UMF.zip"
   },
   {
-   "bytes": 12424782,
+   "bytes": 12424876,
    "cats": {
     "audio": 104,
     "data": 13,
@@ -5121,7 +5121,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 582419,
+     "bytes": 582866,
      "ext": "json",
      "path": "Goku_SSJ4_UMF/goku_ssj4_umf.json"
     },
@@ -5150,11 +5150,11 @@
    "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
    "preview": "previews/umf/Goku_SSJ4_UMF.png",
    "ratio": 1.05,
-   "rawBytes": 13024887,
+   "rawBytes": 13025334,
    "zip": "umf/Goku_SSJ4_UMF.zip"
   },
   {
-   "bytes": 2091559,
+   "bytes": 2091670,
    "cats": {
     "audio": 28,
     "data": 11,
@@ -5183,7 +5183,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 819824,
+     "bytes": 820241,
      "ext": "json",
      "path": "Goku_SSJ4_Vision_UMF/goku_ssj4_vision_umf.json"
     },
@@ -5212,11 +5212,11 @@
    "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
    "preview": "previews/umf/Goku_SSJ4_Vision_UMF.png",
    "ratio": 1.38,
-   "rawBytes": 2891081,
+   "rawBytes": 2891498,
    "zip": "umf/Goku_SSJ4_Vision_UMF.zip"
   },
   {
-   "bytes": 7986147,
+   "bytes": 7986193,
    "cats": {
     "audio": 121,
     "data": 12,
@@ -5245,7 +5245,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 384981,
+     "bytes": 385125,
      "ext": "json",
      "path": "Goku_UI_UMF/goku_ui_umf.json"
     },
@@ -5274,7 +5274,7 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Goku_UI_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 8246237,
+   "rawBytes": 8246381,
    "zip": "umf/Goku_UI_UMF.zip"
   },
   {
