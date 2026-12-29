@@ -1,0 +1,411 @@
+[Statedef 1800]
+type = U
+movetype = A
+physics = N
+juggle = 2
+velset = 0,0
+ctrl = 0
+anim = 1805
+sprpriority = 2
+
+[State 1800, Spend The Ki]
+type = PowerAdd
+trigger1 = Time = 0 && PrevStateNo != 1802
+value = -400
+
+[State 1800, Nothing Charged Yet]
+type = VarSet
+trigger1 = Time = 0 && PrevStateNo != 1802
+fvar(28) = 0
+
+[State 1800, Not Announced Yet]
+type = VarSet
+trigger1 = Time = 0 && PrevStateNo != 1802
+var(31) = 0
+
+[State 1800, Face The Foe]
+type = Turn
+trigger1 = Time % 10 = 0 && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < 0
+
+[State 1800, Float To The Height Of The Foe]
+type = VelSet
+trigger1 = 1
+y = ifelse(NearestFoe,Alive, Max(Min((NearestFoe,ScreenPos Y - ScreenPos Y) * .12, 7), -7), 0)
+
+[State 1800, Never Below The Floor]
+type = PosSet
+trigger1 = Pos Y > 0
+y = 0
+
+[State 1800, Charge]
+type = VarAdd
+trigger1 = Time > 10 && Power >= 19 && fvar(28) < 1
+fvar(28) = .0075
+
+[State 1800, Charging Spends Ki]
+type = PowerAdd
+trigger1 = Time > 10 && Power >= 19 && fvar(28) < 1
+value = -19
+
+[State 1800, Kame Hame]
+type = PlaySnd
+trigger1 = Time = 1 && PrevStateNo != 1802
+value = 4,0
+volume = 999
+
+[State 1800, Ki Hum]
+type = PlaySnd
+trigger1 = Time % 60 = 8
+value = S5,17
+volume = 50
+channel = 3
+
+[State 1800, Aura]
+type = Helper
+trigger1 = Time = 1
+name = "Kamehameha Aura"
+id = 1830
+stateno = 1830
+pos = 0,0
+postype = p1
+ownpal = 1
+size.xscale = 1
+size.yscale = 1
+
+[State 1800, Ki In The Hands]
+type = Helper
+trigger1 = Time = 1
+name = "Kamehameha Charge"
+id = 1831
+stateno = 1831
+pos = 0,0
+postype = p1
+ownpal = 1
+size.xscale = 1
+size.yscale = 1
+
+[State 1800, Lightning Of The Charge]
+type = Explod
+trigger1 = Time % 11 = 0 && fvar(28) > .5
+anim = 1620
+id = 1802
+pos = Random % 90 - 45,-20 - Random % 60
+facing = ifelse(Random < 500, 1, -1)
+sprpriority = 4
+removetime = -2
+bindtime = 1
+ownpal = 1
+scale = .12 + .12 * fvar(28),.12 + .12 * fvar(28)
+trans = add
+removeongethit = 1
+
+[State 1800, Fully Charged]
+type = PlaySnd
+trigger1 = fvar(28) >= 1 && var(31) = 0
+value = S5,18
+volume = 80
+
+[State 1800, Kamehameha Times Ten]
+type = PlaySnd
+trigger1 = fvar(28) >= 1 && var(31) = 0
+value = 44,0
+volume = 999
+
+[State 1800, Fully Charged Ring]
+type = Explod
+trigger1 = fvar(28) >= 1 && var(31) = 0
+anim = 3134
+id = 3113
+pos = 0,-40
+sprpriority = 4
+removetime = 9
+bindtime = 1
+ownpal = 1
+scale = 1.1,1.1
+trans = addalpha
+alpha = 90,256
+
+[State 1800, Announce It Once]
+type = VarSet
+trigger1 = fvar(28) >= 1
+var(31) = 1
+
+[State 1800, The Ground Trembles]
+type = EnvShake
+trigger1 = fvar(28) > 0 && Time % 8 = 0
+time = 8
+ampl = -1 - floor(5 * fvar(28))
+
+[State 1800, Darken The World]
+type = BGPalFX
+trigger1 = 1
+time = 2
+add = -40 - floor(50 * fvar(28)),-50 - floor(110 * fvar(28)),-40 - floor(110 * fvar(28))
+
+[State 1800, Vanish With The Charge]
+type = ChangeState
+trigger1 = Time > 6 && command = "ki_teleport" && NearestFoe,Alive
+value = 1802
+
+[State 1800, Let Go]
+type = ChangeState
+triggerall = Time >= 14
+triggerall = AILevel = 0 || Time > 60 + Random % 60
+trigger1 = command != "kamehameha_hold"
+trigger2 = Time >= 480
+value = 1801
+
+[Statedef 1801]
+type = U
+movetype = A
+physics = N
+juggle = 2
+velset = 0,0
+ctrl = 0
+anim = 1806
+sprpriority = 2
+
+[State 1801, Ha]
+type = PlaySnd
+trigger1 = Time = 0
+value = S5,29
+volume = 90
+
+[State 1801, Fire]
+type = Helper
+trigger1 = Time = 0
+name = "Kamehameha"
+id = 1850
+stateno = 1850
+pos = 0,0
+postype = p1
+ownpal = 1
+size.xscale = 1
+size.yscale = 1
+
+[State 1801, The Camera Steps Back]
+type = Zoom
+trigger1 = fvar(28) > .3 && NumHelper(1850) > 0
+scale = 1 / (1 + .5 * fvar(28))
+time = 2
+lag = .8
+bound = 0
+
+[State 1801, The Beam Pushes Him Back]
+type = VelSet
+trigger1 = 1
+x = ifelse(Time < 60, -.6 * fvar(28), 0)
+
+[State 1801, The Beam Follows The Foe]
+type = VelSet
+trigger1 = 1
+y = ifelse(NearestFoe,Alive, Max(Min((NearestFoe,ScreenPos Y - ScreenPos Y) * .08, 3), -3), 0)
+
+[State 1801, Never Below The Floor]
+type = PosSet
+trigger1 = Pos Y > 0
+y = 0
+
+[State 1801, Lower The Hands]
+type = ChangeState
+trigger1 = Time > 8 && NumHelper(1850) = 0
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1
+
+[Statedef 1802]
+type = U
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 9999
+sprpriority = 2
+
+[State 1802, Out Of Phase]
+type = NotHitBy
+trigger1 = 1
+value = SCA
+time = 2
+
+[State 1802, Vanish Sound]
+type = PlaySnd
+trigger1 = Time = 0
+value = S5,22
+volume = 50
+
+[State 1802, Flash]
+type = Explod
+trigger1 = Time = 0 || Time = 4
+anim = 580
+id = 580
+pos = 0,-40
+sprpriority = 4
+removetime = -2
+bindtime = 1
+ownpal = 1
+scale = .5,.5
+
+[State 1802, To The Other Side Of The Foe]
+type = PosAdd
+trigger1 = Time = 2 && NearestFoe,Alive
+x = (NearestFoe,Pos X - Pos X) * Facing + 110
+y = NearestFoe,ScreenPos Y - ScreenPos Y
+
+[State 1802, Never Below The Floor]
+type = PosSet
+trigger1 = Pos Y > 0
+y = 0
+
+[State 1802, Face The Foe]
+type = Turn
+trigger1 = Time = 4 && (NearestFoe,Pos X - Pos X) * Facing < 0
+
+[State 1802, The Charge Goes On]
+type = ChangeState
+trigger1 = Time = 5
+value = 1800
+
+[Statedef 1830]
+type = S
+movetype = I
+physics = N
+ctrl = 0
+anim = 560
+sprpriority = 1
+
+[State 1830, With Him]
+type = BindToRoot
+trigger1 = 1
+pos = 0,-(46 + 14 * Root,fvar(28))
+
+[State 1830, Grows With The Charge]
+type = AngleDraw
+trigger1 = 1
+scale = 1 + .4 * Root,fvar(28),1.2 + .4 * Root,fvar(28)
+
+[State 1830, From Blue To Red]
+type = PalFX
+trigger1 = Root,fvar(28) > .1
+time = 2
+add = floor(110 * Root,fvar(28)),floor(-70 * Root,fvar(28)),floor(-110 * Root,fvar(28))
+mul = 256,floor(256 - 150 * Root,fvar(28)),floor(256 - 190 * Root,fvar(28))
+
+[State 1830, Glow]
+type = Trans
+trigger1 = 1
+trans = addalpha
+alpha = 150,256
+
+[State 1830, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 1830, End]
+type = DestroySelf
+trigger1 = Root,StateNo != 1800
+
+[Statedef 1831]
+type = S
+movetype = I
+physics = N
+ctrl = 0
+anim = 3132
+sprpriority = 3
+
+[State 1831, With Him]
+type = BindToRoot
+trigger1 = 1
+pos = -22,-39
+
+[State 1831, Grows With The Charge]
+type = AngleDraw
+trigger1 = 1
+scale = .12 + .3 * Root,fvar(28) + .02 * Cos(Time * .6),.12 + .3 * Root,fvar(28) + .02 * Cos(Time * .6)
+
+[State 1831, From Blue To Red]
+type = PalFX
+trigger1 = Root,fvar(28) > .1
+time = 2
+add = floor(110 * Root,fvar(28)),floor(-70 * Root,fvar(28)),floor(-110 * Root,fvar(28))
+mul = 256,floor(256 - 150 * Root,fvar(28)),floor(256 - 190 * Root,fvar(28))
+
+[State 1831, Glow]
+type = Trans
+trigger1 = 1
+trans = addalpha
+alpha = 210,256
+
+[State 1831, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 1831, End]
+type = DestroySelf
+trigger1 = Root,StateNo != 1800
+
+[Statedef 1850]
+type = S
+movetype = I
+physics = N
+ctrl = 0
+anim = 9999
+sprpriority = 3
+
+[State 1850, Shade]
+type = VarSet
+trigger1 = Time = 0
+var(20) = Root,fvar(28) < 1
+
+[State 1850, Hit Window]
+type = VarSet
+trigger1 = Time = 0
+var(21) = 50 + floor(60 * Root,fvar(28))
+
+[State 1850, Damage]
+type = VarSet
+trigger1 = Time = 0
+var(22) = 3 + floor(5 * Root,fvar(28) * Root,fvar(28))
+
+[State 1850, How Red It Is]
+type = VarSet
+trigger1 = Time = 0
+fvar(30) = ifelse(var(20) = 0, .85, Root,fvar(28))
+
+[State 1850, Thickness]
+type = VarSet
+trigger1 = Time = 0
+fvar(22) = .42 + 1.25 * Root,fvar(28)
+
+[State 1850, Muzzle End]
+type = VarSet
+trigger1 = Time = 0
+fvar(20) = 18 + 440 * fvar(22)
+
+[State 1850, Height]
+type = VarSet
+trigger1 = Time = 0
+fvar(21) = -53
+
+[State 1850, Anchor]
+type = VarSet
+trigger1 = Time = 0
+fvar(23) = 18 + 590 * fvar(22)
+
+[State 1850, Fire]
+type = Helper
+trigger1 = Time = 0
+name = "Beam Muzzle"
+id = 1480
+stateno = 1480
+pos = 0,0
+postype = p1
+ownpal = 1
+size.xscale = 1
+size.yscale = 1
+
+[State 1850, End]
+type = DestroySelf
+trigger1 = Time >= var(21) + 20
+trigger2 = Root,StateNo != 1801

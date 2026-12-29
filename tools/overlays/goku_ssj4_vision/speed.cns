@@ -1,0 +1,201 @@
+[Statedef 100]
+type = S
+movetype = I
+physics = N
+ctrl = 1
+anim = 100
+sprpriority = 1
+
+[State 100, Burst Off The Double Tap]
+type = VelSet
+trigger1 = 1
+x = Min(8.5 + Time * .4, 13)
+y = 0
+
+[State 100, Take Off Sound]
+type = PlaySnd
+trigger1 = Time = 0
+value = S5,22
+volume = 30
+
+[State 100, Trail]
+type = AfterImage
+trigger1 = Time % 20 = 0
+time = 20
+length = 9
+timegap = 1
+framegap = 2
+trans = add
+palbright = 10,10,10
+palcontrast = 225,255,255
+paladd = 0,0,0
+palmul = .8,.8,.8
+
+[State 100, Run Not Walk]
+type = AssertSpecial
+trigger1 = 1
+flag = nowalk
+
+[State 100, Let Go]
+type = ChangeState
+trigger1 = command != "holdfwd"
+value = 0
+ctrl = 1
+
+[Statedef 105]
+type = S
+movetype = I
+physics = N
+ctrl = 1
+anim = 105
+sprpriority = 1
+
+[State 105, Burst Off The Double Tap]
+type = VelSet
+trigger1 = 1
+x = -Min(8 + Time * .35, 11.5)
+y = 0
+
+[State 105, Take Off Sound]
+type = PlaySnd
+trigger1 = Time = 0
+value = S5,22
+volume = 30
+
+[State 105, Trail]
+type = AfterImage
+trigger1 = Time % 20 = 0
+time = 20
+length = 9
+timegap = 1
+framegap = 2
+trans = add
+palbright = 10,10,10
+palcontrast = 225,255,255
+paladd = 0,0,0
+palmul = .8,.8,.8
+
+[State 105, Run Not Walk]
+type = AssertSpecial
+trigger1 = 1
+flag = nowalk
+
+[State 105, Let Go]
+type = ChangeState
+trigger1 = command != "holdback"
+value = 0
+ctrl = 1
+
+[Statedef 110]
+type = A
+movetype = I
+physics = N
+ctrl = 0
+velset = 13,0
+anim = 3112
+sprpriority = 1
+
+[State 110, One Less Air Dash]
+type = VarAdd
+trigger1 = Time = 0
+var(34) = 1
+
+[State 110, Take Off Sound]
+type = PlaySnd
+trigger1 = Time = 0
+value = S5,22
+volume = 40
+
+[State 110, Trail]
+type = AfterImage
+trigger1 = Time = 0
+time = 18
+length = 9
+timegap = 1
+framegap = 2
+trans = add
+palbright = 10,10,10
+palcontrast = 225,255,255
+paladd = 0,0,0
+palmul = .8,.8,.8
+
+[State 110, Free To Strike]
+type = CtrlSet
+trigger1 = Time = 5
+value = 1
+
+[State 110, Fall]
+type = ChangeState
+trigger1 = Time >= 13
+value = 50
+ctrl = 1
+
+[Statedef 115]
+type = A
+movetype = I
+physics = N
+ctrl = 0
+velset = -12,0
+anim = 3113
+sprpriority = 1
+
+[State 115, One Less Air Dash]
+type = VarAdd
+trigger1 = Time = 0
+var(34) = 1
+
+[State 115, Take Off Sound]
+type = PlaySnd
+trigger1 = Time = 0
+value = S5,22
+volume = 40
+
+[State 115, Trail]
+type = AfterImage
+trigger1 = Time = 0
+time = 18
+length = 9
+timegap = 1
+framegap = 2
+trans = add
+palbright = 10,10,10
+palcontrast = 225,255,255
+paladd = 0,0,0
+palmul = .8,.8,.8
+
+[State 115, Free To Strike]
+type = CtrlSet
+trigger1 = Time = 5
+value = 1
+
+[State 115, Fall]
+type = ChangeState
+trigger1 = Time >= 12
+value = 50
+ctrl = 1
+
+[Statedef -1]
+
+[State -1, Air Dash]
+type = ChangeState
+value = 110
+triggerall = command = "FF" && StateType = A && var(34) < 2
+trigger1 = Ctrl && StateNo != 110 && StateNo != 3001
+
+[State -1, Air Retreat]
+type = ChangeState
+value = 115
+triggerall = command = "BB" && StateType = A && var(34) < 2
+trigger1 = Ctrl && StateNo != 115 && StateNo != 3001
+
+[Statedef -2]
+
+[State -2, The Floor Gives The Air Dashes Back]
+type = VarSet
+trigger1 = !IsHelper && StateType != A && var(34) != 0
+var(34) = 0
+
+[State -2, A Blow Clears The Trail]
+type = AfterImageTime
+trigger1 = MoveType = H
+time = 0

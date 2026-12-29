@@ -1983,6 +1983,19 @@
    "title": "Goku SSJ4 Vision"
   },
   {
+   "chain": null,
+   "cost": 1000,
+   "element": null,
+   "fighter": "Goku SSJ4 Vision",
+   "id": "umf/Goku_SSJ4_Vision_UMF",
+   "moves": 0,
+   "name": "Super Saiyajin 5",
+   "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
+   "preview": "previews/umf/Goku_SSJ4_Vision_UMF.png",
+   "series": "Dragon Ball",
+   "title": "Goku SSJ4 Vision"
+  },
+  {
    "chain": "Goku_Base",
    "cost": 300,
    "element": null,
@@ -3734,7 +3747,7 @@
   "cost_overrides": 1,
   "dependent_zips": 9,
   "fighters": 122,
-  "forms": 252,
+  "forms": 253,
   "lines": 27,
   "steps": 9
  }

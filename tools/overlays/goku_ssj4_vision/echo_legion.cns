@@ -1,0 +1,319 @@
+[Statedef 3900]
+type = U
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 3900
+poweradd = -1500
+sprpriority = 3
+
+[State 3900, Face The Foe]
+type = Turn
+trigger1 = Time = 0 && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < 0
+
+[State 3900, The Silver Awakens]
+type = SuperPause
+trigger1 = Time = 1
+time = 18
+movetime = 18
+anim = -1
+sound = -1
+darken = 0
+unhittable = 1
+
+[State 3900, Roar]
+type = PlaySnd
+trigger1 = Time = 1
+value = S5,29
+volume = 90
+
+[State 3900, Aura]
+type = Explod
+trigger1 = Time = 1
+anim = 560
+id = 3900
+pos = 0,-60
+sprpriority = 1
+removetime = 100
+bindtime = -1
+ownpal = 1
+scale = 1.4,1.7
+supermovetime = 99
+removeongethit = 1
+palfx.time = 100
+palfx.mul = 230,240,256
+palfx.color = 40
+
+[State 3900, Ring]
+type = Explod
+trigger1 = Time = 1 || Time = 9
+anim = 3134
+id = 3113
+pos = 0,-40
+sprpriority = 4
+removetime = 20
+bindtime = 1
+ownpal = 1
+scale = 2.4,2.4
+supermovetime = 99
+trans = add
+
+[State 3900, Darken The World]
+type = BGPalFX
+trigger1 = 1
+time = 2
+add = -90,-80,-40
+
+[State 3900, Out Of Reach]
+type = NotHitBy
+trigger1 = 1
+value = SCA
+time = 1
+
+[State 3900, Eight Echoes]
+type = Helper
+trigger1 = Time >= 20 && Time < 68 && (Time - 20) % 6 = 0
+name = "Silver Echo"
+id = 3910
+stateno = 3910
+pos = 0,0
+postype = p1
+ownpal = 1
+size.xscale = 1
+size.yscale = 1
+
+[State 3900, He Joins Them]
+type = ChangeState
+trigger1 = Time >= 80
+value = 3901
+
+[Statedef 3901]
+type = A
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 9999
+sprpriority = 4
+
+[State 3901, Out Of Reach]
+type = NotHitBy
+trigger1 = Time < 26
+value = SCA
+time = 1
+
+[State 3901, Vanish Sound]
+type = PlaySnd
+trigger1 = Time = 0
+value = S5,22
+volume = 60
+
+[State 3901, Above Them All]
+type = PosAdd
+trigger1 = Time = 2 && NearestFoe,Alive
+x = (NearestFoe,Pos X - Pos X) * Facing - 20
+y = NearestFoe,ScreenPos Y - ScreenPos Y - 100
+
+[State 3901, Hammer]
+type = ChangeAnim
+trigger1 = Time = 4
+value = 3621
+
+[State 3901, Down]
+type = VelSet
+trigger1 = Time >= 6 && !MoveContact
+x = ifelse(NearestFoe,Alive, Max(Min(((NearestFoe,Pos X - Pos X) * Facing - 10) * .3, 16), -16), 0)
+y = 22
+
+[State 3901, Final Blow]
+type = HitDef
+trigger1 = Time = 6
+attr = A, HA
+animtype = heavy
+damage = 260,20
+hitflag = MAFDE
+guardflag = MA
+pausetime = 8,14
+sparkno = -1
+hitsound = S5,26
+guardsound = 6,0
+ground.type = Low
+ground.slidetime = 18
+ground.hittime = 24
+ground.velocity = -5,-10
+air.velocity = -4,14
+fall = 1
+fall.recover = 0
+fall.yvelocity = -9
+air.juggle = 0
+getpower = 0,0
+sprpriority = 2
+envshake.time = 24
+envshake.ampl = -12
+
+[State 3901, Blast]
+type = Explod
+trigger1 = MoveContact = 1 && NumExplod(3902) = 0
+anim = 3412
+id = 3902
+pos = 10,-20
+sprpriority = 5
+removetime = -2
+bindtime = 1
+ownpal = 1
+scale = 2,2
+palfx.time = 20
+palfx.color = 0
+ignorehitpause = 1
+
+[State 3901, Bounce Off]
+type = VelSet
+trigger1 = MoveContact = 1
+x = -3
+y = -6
+
+[State 3901, Fall]
+type = VelAdd
+trigger1 = MoveContact > 1
+y = .45
+
+[State 3901, Land]
+type = ChangeState
+trigger1 = Time > 6 && Pos Y >= 0 && Vel Y > 0
+value = 52
+
+[State 3901, End]
+type = ChangeState
+trigger1 = MoveContact > 16
+value = 50
+ctrl = 1
+
+[Statedef 3910]
+type = A
+movetype = I
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 3910
+sprpriority = 3
+
+[State 3910, Which Echo]
+type = VarSet
+trigger1 = Time = 0
+var(0) = floor((Root,Time - 20) / 6) % 8
+
+[State 3910, Its Side]
+type = VarSet
+trigger1 = Time = 0
+fvar(0) = ifelse(var(0) % 2 = 0, -1, 1) * (120 - 14 * (var(0) / 2))
+
+[State 3910, Its Height]
+type = VarSet
+trigger1 = Time = 0
+fvar(1) = -30 * (var(0) / 2)
+
+[State 3910, Silver]
+type = RemapPal
+trigger1 = Time = 0
+source = 1,1
+dest = 1,7
+
+[State 3910, Around The Foe]
+type = PosAdd
+trigger1 = Time = 0 && NearestFoe,Alive
+x = (NearestFoe,Pos X - Pos X) * Facing + fvar(0)
+y = NearestFoe,ScreenPos Y - ScreenPos Y + fvar(1)
+
+[State 3910, Face The Foe]
+type = Turn
+trigger1 = Time = 1 && (NearestFoe,Pos X - Pos X) * Facing < 0
+
+[State 3910, Appear]
+type = PlaySnd
+trigger1 = Time = 0
+value = S5,22
+volume = 25
+
+[State 3910, Flash]
+type = Explod
+trigger1 = Time = 0
+anim = 580
+id = 580
+pos = 0,-40
+sprpriority = 4
+removetime = -2
+bindtime = 1
+ownpal = 1
+scale = .35,.35
+
+[State 3910, Dash]
+type = VelSet
+trigger1 = Time = 7 && NearestFoe,Alive
+x = 17
+y = (NearestFoe,ScreenPos Y - ScreenPos Y) / Max(Abs(NearestFoe,Pos X - Pos X) / 17, 1)
+
+[State 3910, Dash Pose]
+type = ChangeAnim
+trigger1 = Time = 7
+value = 3911
+
+[State 3910, Active]
+type = StateTypeSet
+trigger1 = Time = 7
+movetype = A
+
+[State 3910, Trail]
+type = AfterImage
+trigger1 = Time = 7
+time = 20
+length = 8
+timegap = 1
+framegap = 2
+trans = add
+palbright = 10,10,10
+palcontrast = 225,255,255
+paladd = 0,0,0
+palmul = .75,.75,.8
+
+[State 3910, Blow]
+type = HitDef
+trigger1 = Time = 7
+attr = A, SA
+animtype = medium
+damage = 40,6
+hitflag = MAFDE
+guardflag = MA
+pausetime = 0,5
+sparkxy = -10,-50
+hitsound = 1,0
+guardsound = 6,0
+ground.type = High
+ground.slidetime = 4
+ground.hittime = 30
+air.hittime = 40
+ground.velocity = 0,-2
+air.velocity = 0,-2
+yaccel = .12
+fall = 0
+air.juggle = 0
+getpower = 0,0
+sprpriority = 2
+
+[State 3910, It Is Only An Echo]
+type = Trans
+trigger1 = 1
+trans = addalpha
+alpha = ifelse(Time < 16, 200, 200 - (Time - 16) * 20),ifelse(Time < 16, 90, 90 + (Time - 16) * 14)
+
+[State 3910, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 3910, End]
+type = DestroySelf
+trigger1 = Time >= 26

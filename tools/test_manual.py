@@ -405,7 +405,7 @@ class Manual(unittest.TestCase):
         data, errors = manual.build(root)
         self.assertEqual(errors, [])
         self.assertEqual(data["totals"], {
-            "commands": 110, "moves": 2059, "kinds": 4, "elements": 7,
+            "commands": 111, "moves": 2059, "kinds": 4, "elements": 7,
             "passives": 10, "archetypes": 7, "levels": 96,
             "styles": 40, "teams": 19, "nations": 27, "glossaryTerms": 86,
         })
