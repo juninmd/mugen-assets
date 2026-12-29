@@ -1,7 +1,7 @@
 {
  "chains": [
   {
-   "bytes": 70325680,
+   "bytes": 70325681,
    "id": "Goku_Base",
    "name": "Cadeia do Goku",
    "power": 3000,
@@ -164,7 +164,7 @@
     {
      "accent": "#ffc82a",
      "attack": 1.0,
-     "bytes": 12424876,
+     "bytes": 12424877,
      "color": "#ff3a4a",
      "cost": 500,
      "cost_to_end": 1000,
@@ -190,7 +190,7 @@
      "remaining": 1000,
      "required": true,
      "series": "",
-     "sha256": "f43f703f5168294ff597dcfcb1f1f9392e8fd9a2b6004952f3644087c0a26b3f",
+     "sha256": "d250c631309e1f59d19592454256ad479142130850b2fea8b8fd98f67fe03167",
      "title": "Goku SSJ4",
      "zip": "umf/Goku_SSJ4_UMF.zip"
     },
@@ -3741,7 +3741,7 @@
   }
  ],
  "totals": {
-  "chain_bytes": 83731709,
+  "chain_bytes": 83731710,
   "chain_zips": 11,
   "chains": 2,
   "cost_overrides": 1,

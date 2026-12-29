@@ -1,7 +1,7 @@
 {
  "authors": [
   {
-   "bytes": 322765849,
+   "bytes": 322765850,
    "items": [
     {
      "bytes": 12188138,
@@ -114,7 +114,7 @@
      "zip": "umf/Goku_SS_UMF.zip"
     },
     {
-     "bytes": 12424876,
+     "bytes": 12424877,
      "id": "umf/Goku_SSJ4_UMF",
      "kind": "umf",
      "name": "Goku_SSJ4_UMF",
@@ -2756,7 +2756,7 @@
     "Arkady, NIco & Hyper",
     "Mikel8888"
    ],
-   "bytes": 17963475,
+   "bytes": 17963476,
    "covers": [
     "previews/umf/BlackWidow_UMF.png",
     "previews/umf/Goku_SSJ4_UMF.png",
@@ -2769,7 +2769,7 @@
   }
  ],
  "totals": {
-  "bytes": 1026704332,
+  "bytes": 1026704333,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,

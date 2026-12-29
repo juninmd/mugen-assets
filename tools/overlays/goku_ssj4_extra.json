@@ -35,7 +35,7 @@
   ],
   "abilities": {"forms": [
     {"id": "limit_breaker", "name": "Limit Breaker", "cost": 1000, "attack": 1.3, "defense": 1.2, "awakening": {"element": "fire", "emblem": "ki_blaze", "color": "#ff1238", "accent": "#ff9db0"}},
-    {"id": "ssj5", "name": "Super Saiyajin 5", "cost": 1000, "attack": 1.31, "defense": 1.3, "awakening": {"element": "ki", "emblem": "ape", "color": "#cfd8ff", "accent": "#ffffff"}}
+    {"id": "ssj5", "name": "Super Saiyajin 5", "cost": 1000, "attack": 1.312, "defense": 1.3, "awakening": {"element": "ki", "emblem": "ape", "color": "#cfd8ff", "accent": "#ffffff"}}
   ]},
   "mugenConstants": {"size.xscale": 1.8, "size.yscale": 1.8, "size.height": 72, "size.ground.back": 16, "size.ground.front": 16, "size.air.back": 14, "size.air.front": 14, "size.head.pos.x": -9, "size.head.pos.y": -90, "size.mid.pos.x": -9, "size.mid.pos.y": -45},
   "mugenPalettes": {

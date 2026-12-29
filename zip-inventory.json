@@ -1,7 +1,7 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1026704332,
+  "bytes": 1026704333,
   "cats": {
    "audio": 9250,
    "data": 1202,
@@ -27,7 +27,7 @@
   "heavy": 32,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1119640306,
+  "rawBytes": 1119640308,
   "threeD": 4,
   "zips": 158
  },
@@ -5092,7 +5092,7 @@
    "zip": "umf/Goku_SS_UMF.zip"
   },
   {
-   "bytes": 12424876,
+   "bytes": 12424877,
    "cats": {
     "audio": 104,
     "data": 13,
@@ -5121,7 +5121,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 582866,
+     "bytes": 582868,
      "ext": "json",
      "path": "Goku_SSJ4_UMF/goku_ssj4_umf.json"
     },
@@ -5150,7 +5150,7 @@
    "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
    "preview": "previews/umf/Goku_SSJ4_UMF.png",
    "ratio": 1.05,
-   "rawBytes": 13025334,
+   "rawBytes": 13025336,
    "zip": "umf/Goku_SSJ4_UMF.zip"
   },
   {

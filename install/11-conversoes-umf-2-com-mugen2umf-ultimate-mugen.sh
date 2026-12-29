@@ -18,6 +18,6 @@ fetch() { # zip url sha256 bytes
   echo "ok      $1"
 }
 fetch "umf/BlackWidow_UMF.zip" "umf/BlackWidow_UMF.zip" "512084a1c70ac188b28c15728d35e181818903daab438d2852f87ff310b41adb" 3446929
-fetch "umf/Goku_SSJ4_UMF.zip" "umf/Goku_SSJ4_UMF.zip" "f43f703f5168294ff597dcfcb1f1f9392e8fd9a2b6004952f3644087c0a26b3f" 12424876
+fetch "umf/Goku_SSJ4_UMF.zip" "umf/Goku_SSJ4_UMF.zip" "d250c631309e1f59d19592454256ad479142130850b2fea8b8fd98f67fe03167" 12424877
 fetch "umf/Goku_SSJ4_Vision_UMF.zip" "umf/Goku_SSJ4_Vision_UMF.zip" "dac343fc099faaefa6afe4dca27945c102c0ee13d3dc4b8fdb5ca233cac13642" 2091670
 echo "pronto: 3 zips verificados em $out"
