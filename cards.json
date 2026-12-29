@@ -7332,19 +7332,19 @@
   "moves": [
    {
     "c": 1000,
-    "d": 112.03,
+    "d": 107,
     "i": "a+c",
     "k": "super",
     "n": "A Thousand Quiet Blows"
    },
    {
-    "d": 35.49,
+    "d": 35.61,
     "i": "~D, DB, B, b",
     "k": "special",
     "n": "Silver Updraft"
    },
    {
-    "d": 35.49,
+    "d": 35.61,
     "i": "~D, DF, F, c",
     "k": "special",
     "n": "Already Elsewhere"
@@ -7355,7 +7355,7 @@
   "stats": {
    "airDashes": 1,
    "airJumps": 1,
-   "attack": 240,
+   "attack": 290,
    "defense": 100,
    "jump": [
     -9.0,

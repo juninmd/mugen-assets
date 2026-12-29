@@ -1589,16 +1589,16 @@
  "levels": [
   {
    "budget": null,
-   "dataAttack": 142,
+   "dataAttack": 171,
    "gain": 0.59,
    "id": "Goku_UI_UMF",
-   "level": 240,
+   "level": 290,
    "name": "Goku UI",
    "preview": "previews/umf/Goku_UI_UMF.png",
    "script": 4.0,
    "series": "Dragon Ball Super",
-   "super": 1500,
-   "t": "goku ui umf goku ui dragon ball super 240 0.59 142"
+   "super": 1812,
+   "t": "goku ui umf goku ui dragon ball super 290 0.59 171"
   },
   {
    "budget": null,

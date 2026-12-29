@@ -25,6 +25,7 @@ height = 91
 scale = 1.85
 kit = "goku"
 attack = 2
+overlays = ["goku_after_ssj5.cns"]
 script = """
 [State -2, Blue Colors]
 type = RemapPal
