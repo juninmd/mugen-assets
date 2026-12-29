@@ -6,7 +6,7 @@ element = "wind"
 emblem = "crescents"
 color = "#9ad8ff"
 accent = "#ffd23a"
-line = ["Drumroll, please. My folks taught me how to fill a tent.", "Rufem os tambores. Meus pais me ensinaram a lotar uma tenda.", "Redoble, por favor. Mis padres me enseñaron a llenar una carpa."]
+line = ["This one is for my parents, the Flying Graysons!", "Este é pelos meus pais, os Graysons Voadores!", "¡Esto es por mis padres, los Grayson Voladores!"]
 move = { do = "counter", name = "Tumbler's Reply", stance = 0, pose = 1400 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "lightning"
 emblem = "ki_blaze"
 color = "#3a9aff"
 accent = "#ffffff"
-line = ["Safety's off the sticks. The jokes were always unsafe.", "Tirei a trava dos bastões. As piadas nunca tiveram trava.", "Les quité el seguro a los bastones. Las bromas nunca tuvieron."]
+line = ["Batons at full charge! This will be a shock!", "Bastões em carga máxima! Isto vai dar choque!", "¡Bastones a máxima carga! ¡Esto va a dar corriente!"]
 move = { do = "nova", name = "Hundred Thousand Volts", pose = 1500 }
 
 [extra]
@@ -27,15 +27,15 @@ shape = "crescent"
 
 [lines]
 intro = [
-  ["Relax, I only do the somersault if there's a crowd. Oh, look!", "Calma, só dou o mortal se tiver plateia. Opa, tem plateia!", "Tranquilo, solo hago el mortal con público. ¡Anda, hay público!"],
-  ["I grew up with a man who never laughs. You can't out-glare me.", "Cresci com um homem que não ri. Cara feia não me assusta.", "Crecí con un hombre que no ríe. Tu cara seria no me asusta."],
+  ["Nightwing here. Ready for the show?", "Asa Noturna na área. Pronto para o espetáculo?", "Aquí Nightwing. ¿Empezamos el espectáculo?"],
+  ["I learned from the best. Let me show you.", "Aprendi com o melhor. Deixe eu mostrar.", "Aprendí del mejor. Déjame mostrarte."],
 ]
 taunt = [
-  ["Nice swing! Have you tried it with your eyes open?", "Belo golpe! Já tentou com os olhos abertos?", "¡Buen golpe! ¿Lo has probado con los ojos abiertos?"],
-  ["I was fighting guys like you in short pants. Green ones.", "Eu enfrentava gente como você de shortinho. E era verde.", "Yo peleaba con tipos como tú en pantalón corto. Y era verde."],
+  ["You're too slow! Try to keep up with me!", "Você está muito devagar! Tente me acompanhar!", "¡Vas muy despacio! ¡Intenta seguirme!"],
+  ["I grew up in the circus. Falling doesn't scare me.", "Cresci no circo. Cair não me assusta.", "Crecí en el circo. Caer no me asusta."],
 ]
 win = [
-  ["Three rolls, one landing, zero capes. Way more aerodynamic.", "Três giros, um pouso, zero capa. Bem mais aerodinâmico.", "Tres giros, un aterrizaje, cero capas. Mucho más aerodinámico."],
-  ["Up you get. Everybody falls. I just had good teachers.", "Levanta. Todo mundo cai. Eu só tive bons professores.", "Arriba. Todos se caen. Yo solo tuve buenos maestros."],
+  ["And that's the end of the show. Thank you, everyone!", "E fim do espetáculo. Obrigado, pessoal!", "Y fin del espectáculo. ¡Gracias a todos!"],
+  ["Blüdhaven is safe for one more night.", "Blüdhaven está segura por mais uma noite.", "Blüdhaven está a salvo una noche más."],
 ]
-low = [["I know what falling looks like. This isn't it.", "Eu sei como é uma queda de verdade. Isto não é uma.", "Sé cómo es una caída de verdad. Esta no lo es."]]
+low = [["A Grayson always gets back up!", "Um Grayson sempre se levanta!", "¡Un Grayson siempre se levanta!"]]

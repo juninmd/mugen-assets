@@ -6,7 +6,7 @@ element = "fire"
 emblem = "eclipse"
 color = "#ff3a2a"
 accent = "#2a1a2a"
-line = ["My brother's eyes deserve a better view than you.", "Os olhos do meu irmão mereciam vista melhor que você.", "Los ojos de mi hermano merecen mejor vista que tú."]
+line = ["My brother's eyes gave me this light!", "Os olhos do meu irmão me deram esta luz!", "¡Los ojos de mi hermano me dieron esta luz!"]
 move = { do = "throw", name = "Chakra Siphon", pose = 400, toss = 600, drain = 40 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "dark"
 emblem = "helm"
 color = "#5a7aff"
 accent = "#c8d8ff"
-line = ["Look up. No, higher. There is my belt.", "Olhe para cima. Não, mais. Aí é o meu cinto.", "Mira arriba. No, más. Ahí está mi cinturón."]
+line = ["Behold the Perfect Susanoo! It cuts mountains!", "Contemple o Susanoo Perfeito! Ele corta montanhas!", "¡Contempla el Susanoo Perfecto! ¡Corta montañas!"]
 move = { do = "pillar", name = "Horizon Splitter", pose = 1500, n = 4, size = 30, element = "wind", color = "#6a8aff" }
 
 [[forms]]
@@ -24,7 +24,7 @@ element = "light"
 emblem = "moon"
 color = "#f0f0ff"
 accent = "#b06aff"
-line = ["Armies, gods, moons. I am running out of things to climb.", "Exércitos, deuses, luas. Está faltando coisa para eu escalar.", "Ejércitos, dioses, lunas. Se me acaban las cosas que escalar."]
+line = ["Now I have the power of the Sage of Six Paths!", "Agora eu tenho o poder do Sábio dos Seis Caminhos!", "¡Ahora tengo el poder del Sabio de los Seis Caminos!"]
 move = { do = "beam", name = "Moonlit Verdict", pose = 1000, element = "light", color = "#e8e0ff" }
 
 [extra]
@@ -34,7 +34,7 @@ pose = 310
 to = "behind"
 
 [lines]
-intro = [["Only one of you? Then bring the others. I can wait.", "Só você? Então chame os outros. Eu espero.", "¿Solo tú? Trae a los demás. Puedo esperar."], ["I read your file on the way here. It was one page.", "Li sua ficha no caminho para cá. Era uma página só.", "Leí tu expediente de camino aquí. Era una sola página."]]
-taunt = [["I kept one arm folded. Did you notice?", "Lutei de braço cruzado. Você reparou?", "Peleé con un brazo cruzado. ¿Lo notaste?"], ["Hope is what children call a plan that failed.", "Esperança é como criança chama um plano que falhou.", "Esperanza es como los niños llaman a un plan fallido."]]
-win = [["Sleep. The dream I built is kinder than this floor.", "Durma. O sonho que construí é mais gentil que este chão.", "Duerme. El sueño que construí es más amable que este suelo."], ["He would have lasted until sunset. You did not reach noon.", "Ele teria aguentado até o pôr do sol. Você não viu o meio-dia.", "Él habría durado hasta el ocaso. Tú no llegaste al mediodía."]]
-low = [["At last, my blood is moving. Do that again!", "Finalmente meu sangue acordou. Faça isso de novo!", "Por fin me hierve la sangre. ¡Hazlo otra vez!"]]
+intro = [["I am Madara Uchiha. Show me you are worth my time.", "Eu sou Madara Uchiha. Mostre que vale o meu tempo.", "Soy Madara Uchiha. Demuestra que vales mi tiempo."], ["Only you against me? You should call an army.", "Só você contra mim? Devia chamar um exército.", "¿Solo tú contra mí? Deberías llamar a un ejército."]]
+taunt = [["Do you really think you can stand against an Uchiha?", "Acha mesmo que pode enfrentar um Uchiha?", "¿De verdad crees que puedes enfrentarte a un Uchiha?"], ["Wake up to reality. Nothing goes as you planned.", "Acorde para a realidade. Nada sai como o planejado.", "Despierta a la realidad. Nada sale como se planea."]]
+win = [["Weak. Only Hashirama could give me a real battle.", "Fraqueza. Só Hashirama me dava uma batalha de verdade.", "Debilidad. Solo Hashirama me daba una batalla de verdad."], ["Sleep. In my dream there is no more war.", "Durma. No meu sonho não existe mais guerra.", "Duerme. En mi sueño ya no existe la guerra."]]
+low = [["At last, a fight that makes my blood boil!", "Enfim, uma luta que faz o meu sangue ferver!", "¡Por fin, una pelea que me hace hervir la sangre!"]]

@@ -10,7 +10,7 @@ element = "lightning"
 emblem = "crown"
 color = "#8ad8ff"
 accent = "#ffcf3a"
-line = ["These bracelets were never there to protect me.", "Estes braceletes nunca serviram para me proteger.", "Estos brazaletes nunca fueron para protegerme a mí."]
+line = ["These bracelets held back my power. Not anymore!", "Estes braceletes continham o meu poder. Agora não mais!", "Estos brazaletes contenían mi poder. ¡Ya no!"]
 move = { do = "blink", name = "Step of Hermes", pose = 245 }
 
 [[forms]]
@@ -19,7 +19,7 @@ element = "fire"
 emblem = "helm"
 color = "#ff5a3a"
 accent = "#ffd84a"
-line = ["I took the throne of war so no one else would sit there.", "Tomei o trono da guerra para ninguém mais sentar nele.", "Tomé el trono de la guerra para que nadie más se siente."]
+line = ["I am the goddess of war, and I fight for peace!", "Eu sou a deusa da guerra, e luto pela paz!", "¡Soy la diosa de la guerra, y lucho por la paz!"]
 move = { do = "pillar", name = "Watchfires of Olympus", pose = "3571:1-4", n = 5, element = "fire", color = "#ff7a3a" }
 
 [extra]
@@ -31,15 +31,15 @@ seen = true
 
 [lines]
 intro = [
-  ["I brought a sword and an open hand. Pick one.", "Trouxe uma espada e a mão aberta. Escolha.", "Traje una espada y la mano abierta. Elige."],
-  ["On my island this would be a warm-up dance.", "Na minha ilha isto seria dança de aquecimento.", "En mi isla esto sería un baile de calentamiento."],
+  ["I am Diana of Themyscira. I came in peace, but I can fight.", "Sou Diana de Themyscira. Vim em paz, mas sei lutar.", "Soy Diana de Themyscira. Vine en paz, pero sé luchar."],
+  ["Show me the strength of your heart, not only of your fists.", "Mostre a força do seu coração, não só dos punhos.", "Muestra la fuerza de tu corazón, no solo de tus puños."],
 ]
 taunt = [
-  ["The lasso is right here, if you want to repeat that.", "O laço está aqui, se quiser repetir o que disse.", "El lazo está aquí mismo, si quieres repetir eso."],
-  ["You fight like someone who was never told no.", "Você luta como quem nunca ouviu um não.", "Luchas como quien nunca ha oído un no."],
+  ["No one lies to my lasso. Nor escapes from it.", "Ninguém mente para o meu laço. Nem escapa dele.", "Nadie le miente a mi lazo. Ni escapa de él."],
+  ["I am an Amazon. I trained my whole life for this.", "Eu sou uma amazona. Treinei a vida toda para isto.", "Soy una amazona. Entrené toda la vida para esto."],
 ]
 win = [
-  ["On your feet. The lesson is over.", "De pé. A lição acabou.", "En pie. La lección terminó."],
-  ["Hippolyta would say my guard was low. It was.", "Hipólita diria que minha guarda estava baixa. Estava.", "Hipólita diría que tenía baja la guardia. Así era."],
+  ["Get up. There is no shame in losing with honor.", "Levante-se. Não há vergonha em perder com honra.", "Levántate. No hay vergüenza en perder con honor."],
+  ["I fight for those who cannot fight for themselves.", "Eu luto por quem não pode lutar por si.", "Lucho por quienes no pueden luchar por sí mismos."],
 ]
-low = [["I was shaped from clay, they said. Clay hardens.", "Diziam que fui feita de barro. Barro endurece.", "Decían que me hicieron de barro. El barro se endurece."]]
+low = [["An Amazon never surrenders!", "Uma amazona nunca se rende!", "¡Una amazona nunca se rinde!"]]

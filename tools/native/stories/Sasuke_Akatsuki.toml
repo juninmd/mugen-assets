@@ -6,7 +6,7 @@ element = "fire"
 emblem = "pinwheel"
 color = "#c81a3a"
 accent = "#2a1a4a"
-line = ["These eyes cry blood because the rest of me won't.", "Estes olhos choram sangue porque o resto de mim não chora.", "Estos ojos lloran sangre porque el resto de mí no llora."]
+line = ["Mangekyo Sharingan! Burn in the black flames of Amaterasu!", "Mangekyo Sharingan! Queime nas chamas negras do Amaterasu!", "¡Mangekyo Sharingan! ¡Arde en las llamas negras!"]
 move = { do = "pillar", name = "Black Flame Thorns", pose = 320, n = 3, size = 24, element = "dark", color = "#5a1a4a" }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "dark"
 emblem = "helm"
 color = "#8a3aff"
 accent = "#c84aff"
-line = ["You wanted an Uchiha monster. Here, take a good look.", "Queriam um monstro Uchiha. Pronto, olhem bem.", "Querían un monstruo Uchiha. Aquí está, miren bien."]
+line = ["Hatred gives me strength! Susanoo!", "O ódio me dá força! Susanoo!", "¡El odio me da fuerza! ¡Susanoo!"]
 move = { do = "beam", name = "Grudge-Strung Arrow", pose = 1400, element = "dark", color = "#a84aff" }
 
 [extra]
@@ -25,7 +25,7 @@ stance = 0
 pose = 420
 
 [lines]
-intro = [["Talk to my sword. It has more patience for people.", "Fale com a minha espada. Ela tem mais paciência com gente.", "Habla con mi espada. Tiene más paciencia con la gente."], ["If Naruto sent you, tell him no. Again.", "Se foi o Naruto que mandou, diga que não. De novo.", "Si te envió Naruto, dile que no. Otra vez."]]
-taunt = [["You fight for a crowd. I fight for an empty street.", "Você luta pela plateia. Eu luto por uma rua vazia.", "Tú peleas por un público. Yo, por una calle vacía."], ["That was your best? I yawned with both eyes open.", "Esse foi seu melhor? Bocejei de olhos abertos.", "¿Eso fue lo mejor? Bostecé con los ojos abiertos."]]
-win = [["One less voice between me and the truth.", "Uma voz a menos entre mim e a verdade.", "Una voz menos entre la verdad y yo."], ["Don't get up. I won't remember your name anyway.", "Não levante. Eu não vou lembrar seu nome mesmo.", "No te levantes. Igual no recordaré tu nombre."]]
-low = [["I walked home to silence at seven. You can't do worse.", "Aos sete anos voltei para uma casa muda. Você não faz pior.", "A los siete volví a una casa en silencio. No puedes hacer más daño."]]
+intro = [["I have only one goal: revenge. Get out of my way.", "Só tenho um objetivo: vingança. Saia da minha frente.", "Solo tengo un objetivo: la venganza. Apártate."], ["You will see the power of the Uchiha clan.", "Você vai ver o poder do clã Uchiha.", "Verás el poder del clan Uchiha."]]
+taunt = [["These eyes see everything you do.", "Estes olhos enxergam tudo o que você faz.", "Estos ojos ven todo lo que haces."], ["You are only one more obstacle in my way.", "Você é só mais um obstáculo no meu caminho.", "Eres solo un obstáculo más en mi camino."]]
+win = [["Weak. You wasted my time.", "Que fraqueza. Você desperdiçou o meu tempo.", "Qué debilidad. Me hiciste perder el tiempo."], ["My revenge is still not complete.", "A minha vingança ainda não está completa.", "Mi venganza aún no está completa."]]
+low = [["I won't die before I avenge my clan!", "Não vou morrer antes de vingar o meu clã!", "¡No moriré antes de vengar a mi clan!"]]

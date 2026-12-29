@@ -6,7 +6,7 @@ element = "earth"
 emblem = "pinwheel"
 color = "#ffb04a"
 accent = "#4ab8ff"
-line = ["I am slow at gathering this, so forgive the short visit.", "Demoro para juntar isto, então desculpe a visita rápida.", "Tardo en reunir esto, así que perdona la visita corta."]
+line = ["Sage Mode! I don't use it often, but it's time.", "Modo Sábio! Não uso muito, mas chegou a hora.", "¡Modo Sabio! No lo uso mucho, pero llegó la hora."]
 move = { do = "rise", name = "Mark in the Sky", pose = 410, speed = 10 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "light"
 emblem = "ki_blaze"
 color = "#ffd83a"
 accent = "#ff8a1a"
-line = ["Come on, old fox. Let's show them two flashes at once.", "Vamos, velha raposa. Dois relâmpagos de uma vez.", "Vamos, viejo zorro. Mostremos dos relámpagos a la vez."]
+line = ["Lend me your chakra, Nine-Tails!", "Empreste o seu chakra, Nove-Caudas!", "¡Préstame tu chakra, Nueve Colas!"]
 move = { do = "bolt", name = "Flash Grid", pose = 1300, n = 5, size = 24, element = "lightning", color = "#ffe04a" }
 
 [extra]
@@ -25,7 +25,7 @@ stance = 0
 pose = 1000
 
 [lines]
-intro = [["I left a kunai behind you. Polite of me to mention it.", "Deixei uma kunai atrás de você. Avisar é educação.", "Dejé un kunai detrás de ti. Avisar es cortesía."], ["My technique has a very long name. We'll finish before I say it.", "Minha técnica tem um nome comprido. A luta acaba antes dele.", "Mi técnica tiene un nombre larguísimo. Acabaremos antes de decirlo."]]
-taunt = [["You swung at where I was. A lovely place, I miss it.", "Você acertou onde eu estava. Lugar ótimo, sinto falta.", "Golpeaste donde yo estaba. Bonito lugar, lo extraño."], ["My wife hits harder, and she was only asking for salt.", "Minha esposa bate mais forte, e só estava pedindo o sal.", "Mi esposa pega más fuerte, y solo me pedía la sal."]]
-win = [["Sorry for the rush. I have twenty years to catch up on.", "Desculpe a pressa. Tenho vinte anos de conversa atrasada.", "Perdona la prisa. Tengo veinte años de charla pendiente."], ["Three steps, one mark, no hard feelings.", "Três passos, uma marca, nenhum rancor.", "Tres pasos, una marca, ningún rencor."]]
-low = [["I once had a minute left and used all of it. Watch me.", "Já tive só um minuto e usei inteiro. Preste atenção.", "Una vez me quedó un minuto y lo usé entero. Mírame."]]
+intro = [["They call me the Yellow Flash of the Leaf.", "Me chamam de Relâmpago Amarelo da Folha.", "Me llaman el Destello Amarillo de la Hoja."], ["I will protect my village and my family.", "Vou proteger a minha vila e a minha família.", "Protegeré mi aldea y a mi familia."]]
+taunt = [["I can be anywhere there is a mark of mine.", "Posso estar em qualquer lugar que tenha a minha marca.", "Puedo estar en cualquier lugar que tenga mi marca."], ["You blink, and I am already behind you.", "É só piscar e eu já estou atrás de você.", "Parpadeas y ya estoy detrás de ti."]]
+win = [["It was over in an instant. Are you all right?", "Acabou num instante. Você está bem?", "Terminó en un instante. ¿Estás bien?"], ["Naruto, believe in yourself. As I believe in you.", "Naruto, acredite em você. Como eu acredito.", "Naruto, cree en ti. Como yo creo."]]
+low = [["I will not fall while I have someone to protect!", "Não vou cair enquanto tiver alguém para proteger!", "¡No caeré mientras tenga a alguien a quien proteger!"]]

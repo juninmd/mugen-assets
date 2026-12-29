@@ -6,7 +6,7 @@ element = "fire"
 emblem = "dragon"
 color = "#ffd86a"
 accent = "#ff5a2a"
-line = ["Two mouthfuls of clay and it already has wings, hm!", "Dois bocados de argila e já nasceu com asas, hm!", "¡Dos bocados de arcilla y ya nació con alas, hm!"]
+line = ["Fly, my C2 dragon! Show them what art is, hm!", "Voe, meu dragão C2! Mostre o que é arte, hm!", "¡Vuela, mi dragón C2! ¡Muestra lo que es el arte, hm!"]
 move = { do = "clones", name = "Clay Flock", pose = 310, body = 225, n = 4, speed = 7 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "light"
 emblem = "lotus"
 color = "#fff2c0"
 accent = "#ff8a3a"
-line = ["This one is too small to see. Breathe in and appreciate it, hm.", "Esta é pequena demais para ver. Respire fundo e aprecie, hm.", "Esta es tan pequeña que no se ve. Respira hondo y apréciala, hm."]
+line = ["C4 Karura! You won't even see what hits you, hm!", "C4 Karura! Você nem vai ver o que te atingiu, hm!", "¡C4 Karura! Ni verás lo que te golpeó, hm!"]
 move = { do = "wave", name = "Invisible Exhibit", pose = 1100, n = 4, size = 50, color = "#fff2c0" }
 
 [extra]
@@ -25,7 +25,7 @@ stance = 0
 pose = 1000
 
 [lines]
-intro = [["Front row seats? Brave. The front row never survives, hm.", "Primeira fila? Corajoso. A primeira fila nunca sobra, hm.", "¿Primera fila? Valiente. La primera fila nunca queda en pie, hm."], ["My left hand is chewing something special for you.", "Minha mão esquerda está mastigando algo especial para você.", "Mi mano izquierda está masticando algo especial para ti."]]
-taunt = [["Statues that last a century? How boring, hm.", "Estátua que dura cem anos? Que tédio, hm.", "¿Estatuas que duran un siglo? Qué aburrido, hm."], ["You have the face of a critic. I blow up critics.", "Você tem cara de crítico. Eu explodo críticos.", "Tienes cara de crítico. Yo hago volar a los críticos."]]
-win = [["One second of glory, and you were in it. You're welcome, hm.", "Um segundo de glória, e você estava nele. De nada, hm.", "Un segundo de gloria, y estabas en él. De nada, hm."], ["The crater is signed. Nobody touch it.", "A cratera está assinada. Ninguém encosta.", "El cráter está firmado. Que nadie lo toque."]]
-low = [["Careful. An artist with no clay left becomes the piece.", "Cuidado. Artista sem argila vira a própria obra.", "Cuidado. Un artista sin arcilla se convierte en la obra."]]
+intro = [["Get ready to see true art, hm!", "Prepare-se para ver a verdadeira arte, hm!", "¡Prepárate para ver el verdadero arte, hm!"], ["My clay is ready. You will be my next work, hm.", "Minha argila está pronta. Você será a minha próxima obra, hm.", "Mi arcilla está lista. Serás mi próxima obra, hm."]]
+taunt = [["True art lasts only an instant, hm!", "A verdadeira arte dura só um instante, hm!", "¡El verdadero arte dura solo un instante, hm!"], ["You don't understand art. Let me explain it with a blast, hm.", "Você não entende de arte. Vou explicar explodindo, hm.", "No entiendes de arte. Te lo explico con una explosión, hm."]]
+win = [["Art is an explosion! Did you like it, hm?", "Arte é explosão! Gostou, hm?", "¡El arte es una explosión! ¿Te gustó, hm?"], ["One more masterpiece finished, hm.", "Mais uma obra-prima concluída, hm.", "Otra obra maestra terminada, hm."]]
+low = [["My greatest work is still missing, hm!", "Ainda falta a minha maior obra, hm!", "¡Todavía falta mi mayor obra, hm!"]]

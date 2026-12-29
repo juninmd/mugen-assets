@@ -6,7 +6,7 @@ element = "wind"
 emblem = "wolf"
 color = "#5a7a9a"
 accent = "#ffd23a"
-line = ["No star on my chest today. I still know which way is right.", "Hoje estou sem estrela no peito. Ainda sei qual é o lado certo.", "Hoy no llevo la estrella. Aun así sé cuál es el lado correcto."]
+line = ["I gave up the star, not what it stands for.", "Abri mão da estrela, não do que ela representa.", "Renuncié a la estrella, no a lo que representa."]
 move = { do = "blink", name = "Off the Record", pose = 1100, to = "behind" }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "lightning"
 emblem = "star"
 color = "#8ad8ff"
 accent = "#ffffff"
-line = ["It moved for me once, just a little. Today I stop pretending.", "Uma vez ele se mexeu só um pouquinho. Hoje paro de disfarçar.", "Una vez se movió un poquito para mí. Hoy dejo de disimular."]
+line = ["If I am worthy of the hammer, then let it come to me!", "Se eu for digno do martelo, que ele venha até mim!", "Si soy digno del martillo, ¡que venga a mí!"]
 move = { do = "pillar", name = "Borrowed Storm", pose = 3000, n = 4, element = "lightning", color = "#8ad8ff" }
 
 [extra]
@@ -26,17 +26,17 @@ speed = 9
 
 [lines]
 intro = [
-  ["We can still talk this over. I will keep the shield up, though.", "Ainda dá para conversar. Mas vou manter o escudo erguido.", "Todavía podemos hablarlo. Pero mantendré el escudo en alto."],
-  ["Seventy years of sleep. Trust me, I am well rested.", "Setenta anos dormindo. Pode acreditar, estou descansado.", "Setenta años durmiendo. Créeme, estoy bien descansado."],
+  ["We can still talk. If not, I'm ready.", "Ainda dá para conversar. Se não der, estou pronto.", "Todavía podemos hablar. Si no, estoy listo."],
+  ["I don't look for fights, but I don't run from them either.", "Não procuro briga, mas também não fujo dela.", "No busco pelea, pero tampoco huyo de ella."],
 ]
 taunt = [
-  ["You planned for the shield. You forgot who throws it.", "Você se preparou para o escudo. Esqueceu de quem o arremessa.", "Te preparaste para el escudo. Olvidaste a quien lo lanza."],
-  ["I have a list of songs to catch up on. Let's keep this short.", "Tenho uma lista de músicas para pôr em dia. Vamos ser rápidos.", "Tengo una lista de canciones pendientes. Hagámoslo corto."],
+  ["I can do this all day.", "Eu posso fazer isso o dia todo.", "Puedo hacer esto todo el día."],
+  ["Give up now. There is no shame in that.", "Desista agora. Não há vergonha nisso.", "Ríndete ahora. No hay vergüenza en eso."],
 ]
 win = [
-  ["Winning is the easy part. Now we rebuild what we broke.", "Vencer é a parte fácil. Agora vamos consertar o que quebramos.", "Ganar es lo fácil. Ahora arreglemos lo que rompimos."],
-  ["You can stand with us next time. The offer is real.", "Da próxima vez, lute do nosso lado. O convite é sério.", "La próxima vez, lucha a nuestro lado. La oferta va en serio."],
+  ["It's over. Let me help you up.", "Acabou. Deixe eu ajudar você a levantar.", "Se acabó. Déjame ayudarte a levantarte."],
+  ["You fight well. Next time, fight on our side.", "Você luta bem. Da próxima vez, lute do nosso lado.", "Peleas bien. La próxima vez, pelea de nuestro lado."],
 ]
 low = [
-  ["Somebody has to be the last one standing. I volunteered.", "Alguém precisa ser o último de pé. Eu me ofereci.", "Alguien tiene que ser el último en pie. Yo me ofrecí."],
+  ["As long as I can stand, I will fight.", "Enquanto eu puder ficar de pé, vou lutar.", "Mientras pueda mantenerme en pie, pelearé."],
 ]

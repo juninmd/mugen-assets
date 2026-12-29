@@ -6,7 +6,7 @@ element = "dark"
 emblem = "seal"
 color = "#6aff8a"
 accent = "#c86aff"
-line = ["Science built this armor. My mother's magic haunts it.", "A ciência fez esta armadura. A magia de minha mãe a habita.", "La ciencia forjó esta armadura. La magia de mi madre la habita."]
+line = ["Science and magic together. Only Doom masters both!", "Ciência e magia juntas. Só Destino domina as duas!", "Ciencia y magia juntas. ¡Solo Doom domina ambas!"]
 move = { do = "shot", name = "Hex Missiles", pose = 1120, n = 3, size = 12, element = "dark", color = "#c86aff" }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "light"
 emblem = "crown"
 color = "#ffffff"
 accent = "#6aff8a"
-line = ["I held a universe together with my will. You are a detail.", "Já mantive um universo inteiro com minha vontade. Você é detalhe.", "Sostuve un universo entero con mi voluntad. Tú eres un detalle."]
+line = ["Bow down! Doom is now a god!", "Curvem-se! Destino agora é um deus!", "¡Inclínense! ¡Doom es ahora un dios!"]
 move = { do = "pillar", name = "Battleworld Decree", pose = 3200, n = 5, color = "#ffffff" }
 
 [extra]
@@ -26,17 +26,17 @@ speed = 8.5
 
 [lines]
 intro = [
-  ["Doom grants you an audience. Use its few seconds wisely.", "Destino concede uma audiência. Aproveite os poucos segundos.", "Doom te concede audiencia. Usa bien sus pocos segundos."],
-  ["In Latveria no child goes hungry. And you call me the villain.", "Na Latvéria nenhuma criança passa fome. E o vilão sou eu?", "En Latveria ningún niño pasa hambre. ¿Y me llamas villano?"],
+  ["You face Doom. Few have had that honor.", "Você enfrenta Destino. Poucos tiveram essa honra.", "Te enfrentas a Doom. Pocos han tenido ese honor."],
+  ["Kneel before the lord of Latveria!", "Ajoelhe-se diante do senhor da Latvéria!", "¡Arrodíllate ante el señor de Latveria!"],
 ]
 taunt = [
-  ["That technique is nearly worthy of my least capable robot.", "Essa técnica está quase à altura do meu pior robô.", "Esa técnica está casi a la altura de mi peor robot."],
-  ["You touched the cape. That will be remembered in your trial.", "Você tocou na capa. Isso vai constar no seu julgamento.", "Tocaste la capa. Constará en tu juicio."],
+  ["Even my robots fight better than you.", "Até os meus robôs lutam melhor que você.", "Hasta mis robots pelean mejor que tú."],
+  ["Nobody defies Doom and goes unpunished!", "Ninguém desafia Destino e fica impune!", "¡Nadie desafía a Doom y queda impune!"],
 ]
 win = [
-  ["Rise when Doom has left the room. Not before.", "Levante-se quando Destino tiver saído. Nem um segundo antes.", "Levántate cuando Doom haya salido. No antes."],
-  ["Latveria will have a holiday for this. A brief one.", "A Latvéria terá um feriado por isto. Um bem curto.", "Latveria tendrá un feriado por esto. Uno breve."],
+  ["The victory of Doom was never in question.", "A vitória de Destino nunca esteve em dúvida.", "La victoria de Doom nunca estuvo en duda."],
+  ["Tell the world: Doom is superior.", "Conte ao mundo: Destino é superior.", "Cuéntale al mundo: Doom es superior."],
 ]
 low = [
-  ["Enjoy the crack in the mask. No one who saw it wrote about it.", "Aprecie a rachadura na máscara. Quem viu nunca pôde contar.", "Disfruta la grieta en la máscara. Quien la vio no pudo contarlo."],
+  ["You cracked the armor of Doom. You will pay for it!", "Você rachou a armadura de Destino. Vai pagar por isso!", "Agrietaste la armadura de Doom. ¡Lo pagarás!"],
 ]

@@ -72,7 +72,7 @@ element = "dark"
 emblem = "crown"
 color = "#b04aff"
 accent = "#ffd24a"
-line = ["I was being polite. That is over.", "Eu estava sendo educado. Acabou.", "Estaba siendo educado. Se acabó."]
+line = ["I am the Super Vegeta! Now you will see my true power!", "Eu sou o Super Vegeta! Agora você vai ver o meu poder!", "¡Soy el Super Vegeta! ¡Ahora verás mi verdadero poder!"]
 move = { do = "rise", name = "Heel of the Regent", pose = 430, speed = 9 }
 
 [[forms]]
@@ -82,14 +82,14 @@ element = "fire"
 emblem = "eclipse"
 color = "#ff4a3a"
 accent = "#ffb04a"
-line = ["Bow, or fall. The floor accepts both.", "Curve-se ou caia. O chão aceita os dois.", "Inclínate o cae. El suelo acepta ambas cosas."]
+line = ["Kneel! This is the power of the Prince of Saiyans!", "Ajoelhe-se! Este é o poder do Príncipe dos Saiyajins!", "¡Arrodíllate! ¡Este es el poder del Príncipe Saiyajin!"]
 move = { do = "nova", name = "Last Light of the Court", pose = 2000, size = 84, color = "#ff4a3a" }
 
 [lines]
-intro = [["Old moves, same bruises. Shall we?", "Golpes antigos, mesmos hematomas. Vamos?", "Golpes viejos, los mismos moretones. ¿Vamos?"], ["I was winning before you learned to block.", "Eu já ganhava antes de você aprender a defender.", "Yo ya ganaba antes de que supieras cubrirte."]]
-taunt = [["Take your time. I enjoy watching you think.", "Sem pressa. Gosto de ver você pensando.", "Tómate tu tiempo. Me gusta verte pensar."], ["My shadow hits harder than that.", "A minha sombra bate mais forte que isso.", "Mi sombra pega más fuerte que eso."]]
-win = [["Age is only a number. So is your defeat.", "Idade é só um número. A sua derrota também.", "La edad es solo un número. Tu derrota también."], ["Next. And bring someone taller.", "Próximo. E tragam alguém mais alto.", "El siguiente. Y traigan a alguien más alto."]]
-low = [["A scratch. I have had worse from doors.", "Um arranhão. Já apanhei mais de portas.", "Un rasguño. Me han dado más duro las puertas."]]
+intro = [["You will have the honor of facing the Prince of Saiyans!", "Você terá a honra de enfrentar o Príncipe dos Saiyajins!", "¡Tendrás el honor de enfrentar al Príncipe de los Saiyajin!"], ["I hope you can entertain me, insect.", "Espero que você consiga me divertir, inseto.", "Espero que puedas entretenerme, insecto."]]
+taunt = [["What's wrong? Is that all your power?", "O que foi? Esse é todo o seu poder?", "¿Qué pasa? ¿Ese es todo tu poder?"], ["I am an elite warrior! You are nothing!", "Eu sou um guerreiro de elite! Você não é nada!", "¡Soy un guerrero de élite! ¡Tú no eres nada!"]]
+win = [["That is the difference between an elite warrior and you.", "Essa é a diferença entre um guerreiro de elite e você.", "Esa es la diferencia entre un guerrero de élite y tú."], ["Pathetic. Kakarot is the only one worth my time.", "Patético. Só o Kakaroto merece o meu tempo.", "Patético. Solo Kakaroto merece mi tiempo."]]
+low = [["Damn you! You will pay for hurting me!", "Maldição! Você vai pagar por me ferir!", "¡Maldición! ¡Pagarás por herirme!"]]
 
 [[moves]]
 do = "rush"

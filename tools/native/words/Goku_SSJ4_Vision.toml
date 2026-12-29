@@ -17,7 +17,7 @@ element = "light"
 emblem = "ape"
 color = "#ffc84a"
 accent = "#fff0a0"
-line = ["The big guy wants a turn. Mind the furniture.", "O grandão quer a vez dele. Cuidado com os móveis.", "El grandote quiere su turno. Cuidado con los muebles."]
+line = ["The strength of the Golden Ape is mine!", "A força do macaco dourado é minha!", "¡La fuerza del simio dorado es mía!"]
 
 [[forms]]
 id = "crimson_echo"
@@ -27,7 +27,7 @@ element = "fire"
 emblem = "ki_blaze"
 color = "#ff2a3c"
 accent = "#ffd24a"
-line = ["Count how many of me you see. Now guess again.", "Conte quantos de mim você vê. Agora chute de novo.", "Cuenta cuántos de mí ves. Ahora adivina otra vez."]
+line = ["Now not even your eyes can follow me!", "Agora nem os seus olhos conseguem me acompanhar!", "¡Ahora ni tus ojos pueden seguirme!"]
 
 [[forms]]
 id = "ssj5"
@@ -38,10 +38,10 @@ element = "light"
 emblem = "moon"
 color = "#cfd8ff"
 accent = "#ffffff"
-line = ["Moonlight turned silver. Now every one of me hits for real.", "A luz da lua virou prata. Agora cada um de mim bate de verdade.", "La luz de la luna se volvió plata. Ahora cada uno de mí golpea de verdad."]
+line = ["This is Super Saiyan 5! My strongest form!", "Este é o Super Saiyajin 5! A minha forma mais forte!", "¡Este es el Super Saiyajin 5! ¡Mi forma más fuerte!"]
 
 [lines]
-intro = [["Keep your eyes on me. Well, on the last one of me.", "Fique de olho em mim. Quer dizer, no último de mim.", "No me pierdas de vista. Bueno, al último de mí."], ["We both want to fight you. We drew straws, I won.", "Nós dois queremos lutar com você. Tiramos na sorte, deu eu.", "Los dos queremos pelear contigo. Lo echamos a suertes, gané."]]
-taunt = [["Nice hit. That one of me left a second ago.", "Belo golpe. Esse de mim já foi embora faz um segundo.", "Buen golpe. Ese de mí se fue hace un segundo."], ["The ape says you look tasty. I told him you're a guest.", "O macaco diz que você parece gostoso. Falei que é visita.", "El simio dice que te ves rico. Le dije que eres invitado."]]
-win = [["Don't chase the light. Wait where it's going to stop.", "Não corra atrás da luz. Espere onde ela vai parar.", "No persigas la luz. Espera donde se va a detener."], ["Two minds, one stomach. Guess who's paying for lunch.", "Duas cabeças, um estômago. Adivinha quem paga o almoço.", "Dos cabezas, un estómago. Adivina quién paga el almuerzo."]]
-low = [["Easy, big guy. We don't break the moon over this.", "Calma, grandão. Não vamos quebrar a lua por causa disso.", "Calma, grandote. No vamos a romper la luna por esto."]]
+intro = [["I hope you're fast, because I won't slow down!", "Espero que você seja veloz, porque eu não vou diminuir o ritmo!", "Espero que seas veloz, ¡porque no voy a bajar el ritmo!"], ["This is the power of Super Saiyan 4! Here I go!", "Este é o poder do Super Saiyajin 4! Lá vou eu!", "¡Este es el poder del Super Saiyajin 4! ¡Allá voy!"]]
+taunt = [["You're only hitting my afterimage!", "Você só está acertando a minha imagem residual!", "¡Solo estás golpeando mi imagen residual!"], ["Come on, attack! I know you can do better!", "Vamos, ataque! Eu sei que você consegue mais!", "¡Vamos, ataca! ¡Sé que puedes hacerlo mejor!"]]
+win = [["You need to be faster than that to catch me!", "Você precisa de mais velocidade para me pegar!", "¡Necesitas más velocidad para atraparme!"], ["Great fight! Let's do it again someday!", "Que luta boa! Vamos repetir um dia desses!", "¡Gran pelea! ¡Repitámosla algún día!"]]
+low = [["You're really strong! Now I'll use everything I have!", "Você é muito forte! Agora vou usar tudo o que tenho!", "¡Eres muy fuerte! ¡Ahora usaré todo lo que tengo!"]]

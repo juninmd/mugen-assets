@@ -6,7 +6,7 @@ element = "fire"
 emblem = "wolf"
 color = "#ff7a1a"
 accent = "#ffd23a"
-line = ["Johnny stepped out. You are speaking with the passenger now.", "O Johnny saiu. Agora você está falando com o carona.", "Johnny salió. Ahora hablas con el pasajero."]
+line = ["Johnny is gone. Now you face the Rider!", "O Johnny se foi. Agora você enfrenta o Motoqueiro!", "Johnny se fue. ¡Ahora te enfrentas al Motorista!"]
 move = { do = "throw", name = "Chain Reel", pose = 221, toss = 240 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "fire"
 emblem = "crown"
 color = "#ff3a00"
 accent = "#ffffff"
-line = ["I took the devil's chair. It was still warm.", "Tomei a cadeira do diabo. Ainda estava quente.", "Le quité la silla al diablo. Todavía estaba tibia."]
+line = ["I am the new king of hell. Burn!", "Eu sou o novo rei do inferno. Queime!", "Soy el nuevo rey del infierno. ¡Arde!"]
 move = { do = "nova", name = "Throne of Cinders", pose = 3050, size = 68, color = "#ff5a1a" }
 
 [extra]
@@ -26,17 +26,17 @@ speed = 9
 
 [lines]
 intro = [
-  ["I passed nine sins on the way here. You have ten.", "Passei por nove pecados no caminho. Você tem dez.", "Pasé nueve pecados en el camino. Tú tienes diez."],
-  ["The bike stays running. This is a short stop.", "A moto fica ligada. É só uma parada rápida.", "La moto queda encendida. Es una parada corta."],
+  ["I smell the sins on your soul. Time to pay.", "Sinto os pecados na sua alma. É hora de pagar.", "Siento los pecados de tu alma. Es hora de pagar."],
+  ["The Spirit of Vengeance has come for you.", "O Espírito da Vingança veio buscar você.", "El Espíritu de la Venganza vino por ti."],
 ]
 taunt = [
-  ["You sweat. I have nothing left that can.", "Você sua. Eu já não tenho com o quê.", "Tú sudas. Yo ya no tengo con qué."],
-  ["The one you hurt remembers. So does the fire.", "Quem você feriu lembra. O fogo também.", "A quien heriste no olvida. El fuego tampoco."],
+  ["Look into my eyes. Feel the pain you caused.", "Olhe nos meus olhos. Sinta a dor que você causou.", "Mira mis ojos. Siente el dolor que causaste."],
+  ["You can't run from the fire of hell.", "Não dá para fugir do fogo do inferno.", "No puedes huir del fuego del infierno."],
 ]
 win = [
-  ["You still have a soul. Take better care of it than I did.", "Você ainda tem alma. Cuide melhor dela do que eu cuidei.", "Aún tienes alma. Cuídala mejor que yo."],
-  ["Debt collected. The road is calling.", "Dívida cobrada. A estrada está chamando.", "Deuda cobrada. La carretera me llama."],
+  ["You still have a soul. Use this second chance.", "Você ainda tem alma. Aproveite esta segunda chance.", "Aún tienes alma. Aprovecha esta segunda oportunidad."],
+  ["Your debt is paid. The road is calling me.", "Sua dívida está paga. A estrada me chama.", "Tu deuda está saldada. La carretera me llama."],
 ]
 low = [
-  ["Go on, put the fire out. The devil has been trying for years.", "Vai, apague o fogo. O diabo tenta isso há anos.", "Anda, apaga el fuego. El diablo lleva años intentándolo."],
+  ["This fire never goes out!", "Este fogo nunca se apaga!", "¡Este fuego nunca se apaga!"],
 ]

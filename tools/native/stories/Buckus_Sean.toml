@@ -6,7 +6,7 @@ element = "fire"
 emblem = "pinwheel"
 color = "#ffd84a"
 accent = "#ff5a2a"
-line = ["Okay, just like Master Ken showed me... minus the hair!", "Beleza, igual o mestre Ken mostrou... menos o cabelo!", "Vale, como me enseñó el maestro Ken... ¡menos el pelo!"]
+line = ["Just like Master Ken taught me!", "Do jeitinho que o mestre Ken me ensinou!", "¡Tal como me enseñó el maestro Ken!"]
 move = { do = "blink", name = "Crossover Dribble", pose = 1200 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "light"
 emblem = "star"
 color = "#fff08a"
 accent = "#4ac06a"
-line = ["Nobody taught me this one. It's mine!", "Esta ninguém me ensinou. É minha!", "Esta no me la enseñó nadie. ¡Es mía!"]
+line = ["Nobody taught me this one. I created it!", "Esta ninguém me ensinou. Fui eu que criei!", "Esta no me la enseñó nadie. ¡La creé yo!"]
 move = { do = "rain", name = "Buzzer Beater", pose = 3000, size = 18 }
 
 [extra]
@@ -26,17 +26,17 @@ stance = 0
 
 [lines]
 intro = [
-  ["I'm on a losing streak, so statistically it's my turn!", "Perdi todas as últimas, então pela estatística é a minha vez!", "Llevo una mala racha, ¡así que por estadística me toca!"],
-  ["My sister's watching on TV, so please fall nicely!", "Minha irmã está vendo na TV, então cai bonito, por favor!", "Mi hermana me ve por la tele, ¡así que cae bonito, por favor!"],
+  ["I trained a lot for this! Today I win!", "Treinei muito para isto! Hoje eu ganho!", "¡Entrené mucho para esto! ¡Hoy gano yo!"],
+  ["My sister is watching. I can't lose in front of her!", "Minha irmã está assistindo. Não posso perder na frente dela!", "Mi hermana está mirando. ¡No puedo perder delante de ella!"],
 ]
 taunt = [
-  ["I've been knocked down by legends. You're a warm-up!", "Já fui derrubado por lendas. Você é o aquecimento!", "Me han derribado leyendas. ¡Tú eres el calentamiento!"],
-  ["Is that your best shot? I roll out of bed harder than that!", "É só isso? Eu caio da cama com mais força!", "¿Eso es todo? ¡Me caigo de la cama con más fuerza!"],
+  ["I've fallen many times, and I always came back better!", "Já caí muitas vezes, e sempre voltei melhor!", "¡He caído muchas veces y siempre volví mejor!"],
+  ["Come on, don't go easy on me just because I'm new!", "Vem, não pega leve só porque eu sou novato!", "¡Vamos, no te contengas solo porque soy novato!"],
 ]
 win = [
-  ["Did somebody film that? Please, somebody filmed that, right?", "Alguém filmou? Por favor, alguém filmou, né?", "¿Alguien lo grabó? Por favor, alguien lo grabó, ¿verdad?"],
-  ["One hundred losses, one win. The best math of my life!", "Cem derrotas, uma vitória. A melhor conta da minha vida!", "Cien derrotas, una victoria. ¡La mejor cuenta de mi vida!"],
+  ["I won! Did you see that, Master Ken?", "Eu ganhei! Viu só, mestre Ken?", "¡Gané! ¿Lo vio, maestro Ken?"],
+  ["All that training paid off! Who's next?", "Todo aquele treino valeu a pena! Quem é o próximo?", "¡Todo ese entrenamiento valió la pena! ¿Quién sigue?"],
 ]
 low = [
-  ["I'm great at this part! I get up every single time!", "Nesta parte eu sou bom! Eu levanto todas as vezes!", "¡En esta parte soy bueno! ¡Me levanto todas las veces!"],
+  ["I won't give up! I get up every single time!", "Não vou desistir! Eu sempre me levanto!", "¡No me voy a rendir! ¡Siempre me levanto!"],
 ]

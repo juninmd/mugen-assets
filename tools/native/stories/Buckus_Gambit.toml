@@ -6,7 +6,7 @@ element = "fire"
 emblem = "ki_blaze"
 color = "#ff4ad0"
 accent = "#ffc0f0"
-line = ["Feel that hum, chère? Every coin in my pocket just woke up.", "Sentiu o zumbido, chère? Cada moeda do meu bolso acordou.", "¿Sientes el zumbido, chère? Se despertó cada moneda de mi bolsillo."]
+line = ["Feel that energy, mon ami? Everything I touch can explode.", "Sentiu a energia, mon ami? Tudo que eu toco pode explodir.", "¿Sientes la energía, mon ami? Todo lo que toco puede explotar."]
 move = { do = "blink", name = "Thief's Exit", pose = 200, to = "behind" }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "dark"
 emblem = "eclipse"
 color = "#8a3aff"
 accent = "#ff4ad0"
-line = ["There is one card I hate to play. It has my face on it.", "Tem uma carta que odeio jogar. Ela tem o meu rosto.", "Hay una carta que odio jugar. Lleva mi cara."]
+line = ["I hate to play this card. You leave me no choice.", "Odeio jogar esta carta. Você não me deu escolha.", "Odio jugar esta carta. No me dejas opción."]
 move = { do = "wave", name = "Black Aces", pose = 1150, n = 3, element = "dark", color = "#8a3aff" }
 
 [extra]
@@ -26,17 +26,17 @@ speed = 8.5
 
 [lines]
 intro = [
-  ["Gambit already took your watch, ami. The fight is just a courtesy.", "Gambit já levou seu relógio, ami. A luta é só cortesia.", "Gambito ya te quitó el reloj, ami. La pelea es pura cortesía."],
-  ["Shuffle, cut, deal. You got pair of twos written all over you.", "Embaralha, corta, distribui. Você tem cara de par de dois.", "Barajo, corto, reparto. Tienes cara de pareja de doses."],
+  ["The name's Gambit. Remember it, mon ami.", "O nome é Gambit. Guarde bem, mon ami.", "Me llamo Gambit. Recuérdalo, mon ami."],
+  ["The cards are on the table. Your move, mon ami.", "As cartas estão na mesa. Sua vez, mon ami.", "Las cartas están sobre la mesa. Te toca, mon ami."],
 ]
 taunt = [
-  ["Careful what you catch, it might be ticking.", "Cuidado com o que você pega no ar, pode estar prestes a explodir.", "Cuidado con lo que atrapas, podría estar por explotar."],
-  ["You fight like you play: everything shows on your face.", "Você luta como joga: dá para ler tudo na sua cara.", "Peleas como juegas: se te nota todo en la cara."],
+  ["Careful with my cards. They tend to explode.", "Cuidado com as minhas cartas. Elas costumam explodir.", "Cuidado con mis cartas. Suelen explotar."],
+  ["You're bluffing. I can read it all over your face.", "Você está blefando. Dá para ler na sua cara.", "Estás fanfarroneando. Se te nota en la cara."],
 ]
 win = [
-  ["Keep the card. Read it from far away, though.", "Pode ficar com a carta. Só leia de bem longe.", "Quédate la carta. Pero léela desde muy lejos."],
-  ["Now, a bowl of gumbo and a lady who can't hold my hand.", "Agora, um prato de gumbo e a dama que não pode segurar minha mão.", "Ahora, un plato de gumbo y la dama que no puede tomar mi mano."],
+  ["Gambit always keeps an ace up his sleeve.", "Gambit sempre tem um ás na manga.", "Gambit siempre guarda un as en la manga."],
+  ["The house wins again. Au revoir, mon ami.", "A casa ganhou de novo. Au revoir, mon ami.", "La casa vuelve a ganar. Au revoir, mon ami."],
 ]
 low = [
-  ["Down to my last chip. That's when Remy gets lucky.", "Só me resta uma ficha. É aí que a sorte do Remy vira.", "Me queda la última ficha. Ahí empieza la suerte de Remy."],
+  ["I'm down to my last card. It's always the best one.", "Só me resta uma carta. É sempre a melhor.", "Solo me queda una carta. Siempre es la mejor."],
 ]

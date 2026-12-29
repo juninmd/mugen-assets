@@ -6,7 +6,7 @@ element = "light"
 emblem = "lotus"
 color = "#a8d8ff"
 accent = "#ffe8c0"
-line = ["Shalla-Bal, I still know the color of our morning sky.", "Shalla-Bal, ainda sei a cor do nosso céu de manhã.", "Shalla-Bal, aún recuerdo el color de nuestro cielo al alba."]
+line = ["I fight for Zenn-La, my lost home!", "Eu luto por Zenn-La, o meu lar perdido!", "¡Lucho por Zenn-La, mi hogar perdido!"]
 move = { do = "beam", name = "Comet Line", pose = 1010, size = 13 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "light"
 emblem = "star"
 color = "#ffffff"
 accent = "#8ac8ff"
-line = ["No master holds this light. Tonight it burns because I ask it to.", "Nenhum mestre detém esta luz. Hoje ela arde porque eu peço.", "Ningún amo retiene esta luz. Hoy arde porque yo se lo pido."]
+line = ["Feel the full strength of the Power Cosmic!", "Sinta toda a força do Poder Cósmico!", "¡Siente toda la fuerza del Poder Cósmico!"]
 move = { do = "pillar", name = "Stellar Nursery", pose = 3200, n = 5, size = 28 }
 
 [extra]
@@ -26,17 +26,17 @@ pose = 250
 
 [lines]
 intro = [
-  ["I crossed four galaxies to stand here. Speak before you strike.", "Cruzei quatro galáxias até aqui. Fale antes de atacar.", "Crucé cuatro galaxias para estar aquí. Habla antes de golpear."],
-  ["Such a small blue world, and so much shouting in it.", "Um mundo azul tão pequeno, e tanta gritaria dentro dele.", "Un mundo azul tan pequeño, y tanto griterío en él."],
+  ["I crossed the whole universe to be here. Why do you attack me?", "Cruzei o universo para estar aqui. Por que me ataca?", "Crucé el universo para estar aquí. ¿Por qué me atacas?"],
+  ["I don't want to hurt you, but I will defend this world.", "Não quero ferir você, mas vou defender este mundo.", "No quiero herirte, pero defenderé este mundo."],
 ]
 taunt = [
-  ["Your anger is the size of a planet. I have watched planets go.", "Sua raiva é do tamanho de um planeta. Já vi planetas sumirem.", "Tu ira es del tamaño de un planeta. He visto planetas irse."],
-  ["You swing at the board. The board is older than your sun.", "Você golpeia a prancha. Ela é mais velha que o seu sol.", "Golpeas la tabla. La tabla es más vieja que tu sol."],
+  ["The Power Cosmic runs through me. Give up.", "O Poder Cósmico corre em mim. Desista.", "El Poder Cósmico corre por mí. Ríndete."],
+  ["I have seen stars be born and die. You don't frighten me.", "Já vi estrelas nascerem e morrerem. Você não me assusta.", "He visto nacer y morir estrellas. No me asustas."],
 ]
 win = [
-  ["Look up tonight. One of those lights will be me, leaving.", "Olhe para o céu hoje. Uma das luzes serei eu, partindo.", "Mira arriba esta noche. Una de esas luces seré yo, al partir."],
-  ["There was no joy in this. Live, and make it worth something.", "Não houve alegria nisto. Viva, e faça valer a pena.", "No hubo alegría en esto. Vive, y haz que valga la pena."],
+  ["The fight is over. The stars are calling me.", "A luta acabou. As estrelas me chamam.", "La pelea terminó. Las estrellas me llaman."],
+  ["There is no joy in this victory. Only peace.", "Não há alegria nesta vitória. Só paz.", "No hay alegría en esta victoria. Solo paz."],
 ]
 low = [
-  ["Silver bends. It has crossed the heart of a star and still flies.", "A prata se curva. Já cruzou o coração de uma estrela e ainda voa.", "La plata se dobla. Cruzó el corazón de una estrella y aún vuela."],
+  ["I served Galactus and I got free. I will not fall now.", "Servi a Galactus e me libertei. Não vou cair agora.", "Serví a Galactus y me liberé. No caeré ahora."],
 ]

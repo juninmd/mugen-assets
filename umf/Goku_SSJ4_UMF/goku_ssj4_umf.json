@@ -73,7 +73,7 @@
   "form": "Poder Total",
   "format": "umf/2",
   "id": "goku_ssj4_umf",
-  "intro": "I waited years for someone tall enough to hit me here.",
+  "intro": "This is Super Saiyan 4! Let's see if you can keep up!",
   "moves": [
     {
       "anim": "3601",
@@ -15359,92 +15359,92 @@
   },
   "rivals": {
     "freezer_4_form_umf": {
-      "intro": "You feared a legend. There was a page after it.",
+      "intro": "You're back, Frieza? I'm not the same as on Namek!",
       "kind": "enemy",
-      "taunt": "And it followed you home. Funny how that works.",
+      "taunt": "You tried that before. It ended badly for you.",
       "translations": {
         "es": {
-          "intro": "Temías una leyenda. Había otra página después.",
-          "taunt": "Y el olor te siguió a casa. Qué gracioso, ¿no?"
+          "intro": "¿Volviste, Freezer? ¡No soy el mismo de Namek!",
+          "taunt": "Ya lo intentaste antes. Terminó mal para ti."
         },
         "pt": {
-          "intro": "Você tinha medo de uma lenda. Faltou ler a outra página.",
-          "taunt": "E o cheiro foi atrás de você. Engraçado, né?"
+          "intro": "Voltou, Freeza? Eu não sou o mesmo de Namekusei!",
+          "taunt": "Você já tentou isso antes. Acabou mal para você."
         }
       }
     },
     "gohan_ultimate_umf": {
-      "intro": "You still study at night? Good. Now punch me.",
+      "intro": "Have you kept training, Gohan? Show me!",
       "kind": "family",
-      "taunt": "Then help me win. Winners get to use the door!",
+      "taunt": "Let's go, son! Show me your hidden power!",
       "translations": {
         "es": {
-          "intro": "¿Aún estudias de noche? Bien. Ahora pégame.",
-          "taunt": "Entonces ayúdame a ganar. ¡El que gana usa la puerta!"
+          "intro": "¿Seguiste entrenando, Gohan? ¡Muéstrame!",
+          "taunt": "¡Vamos, hijo! ¡Muéstrame tu poder oculto!"
         },
         "pt": {
-          "intro": "Ainda estuda de noite? Que bom. Agora me dá um soco.",
-          "taunt": "Então me ajuda a vencer. Quem vence entra pela porta!"
+          "intro": "Continuou treinando, Gohan? Mostra pra mim!",
+          "taunt": "Vamos lá, filho! Mostra o seu poder oculto!"
         }
       }
     },
     "goku_ss3_umf": {
-      "intro": "You still burn everything at once. I learned to simmer.",
+      "intro": "You still use too much energy in that form.",
       "kind": "rival",
-      "taunt": "I trained that out of it. Go on, grab it. See what happens.",
+      "taunt": "This is Super Saiyan 4! It's far beyond the 3!",
       "translations": {
         "es": {
-          "intro": "Tú aún lo quemas todo de golpe. Yo aprendí el fuego lento.",
-          "taunt": "La entrené hasta que no. Anda, agárrala. A ver qué pasa."
+          "intro": "Todavía gastas demasiada energía en esa forma.",
+          "taunt": "¡Este es el Super Saiyajin 4! ¡Supera por mucho al 3!"
         },
         "pt": {
-          "intro": "Você ainda queima tudo de uma vez. Eu aprendi o fogo baixo.",
-          "taunt": "Treinei até passar. Vai, puxa. Vamos ver o que acontece."
+          "intro": "Você ainda gasta energia demais nessa forma.",
+          "taunt": "Este é o Super Saiyajin 4! Ele supera muito o 3!"
         }
       }
     },
     "goku_ssj4_vision_umf": {
-      "intro": "Same fur, same tail. So which of us eats more?",
+      "intro": "Another Super Saiyan 4? This is going to be great!",
       "kind": "rival",
-      "taunt": "He snored through three planets. We're both happier.",
+      "taunt": "You're on! I won't hold back against myself!",
       "translations": {
         "es": {
-          "intro": "Mismo pelo, misma cola. ¿Y cuál de los dos come más?",
-          "taunt": "Roncó durante tres planetas. Los dos estamos mejor."
+          "intro": "¿Otro Super Saiyajin 4? ¡Esto va a ser genial!",
+          "taunt": "¡Hecho! ¡No voy a contenerme ni conmigo!"
         },
         "pt": {
-          "intro": "Mesmo pelo, mesmo rabo. Então qual de nós come mais?",
-          "taunt": "Ele roncou por três planetas. Estamos os dois mais felizes."
+          "intro": "Outro Super Saiyajin 4? Isto vai ser demais!",
+          "taunt": "Fechado! Não vou pegar leve nem comigo!"
         }
       }
     },
     "vegeta_majin_umf": {
-      "intro": "Lose the M, Vegeta. You were scarier without it.",
+      "intro": "You don't need that power, Vegeta! You're strong already!",
       "kind": "rival",
-      "taunt": "I asked nicely. You should try it once!",
+      "taunt": "It's Super Saiyan 4! You can reach it too!",
       "translations": {
         "es": {
-          "intro": "Quítate esa M, Vegeta. Sin ella dabas más miedo.",
-          "taunt": "Se lo pedí con educación. ¡Pruébalo una vez!"
+          "intro": "¡No necesitas ese poder, Vegeta! ¡Ya eres fuerte!",
+          "taunt": "¡Es el Super Saiyajin 4! ¡Tú también puedes alcanzarlo!"
         },
         "pt": {
-          "intro": "Tira esse M, Vegeta. Você dava mais medo sem ele.",
-          "taunt": "Pedi com educação. Você devia tentar uma vez!"
+          "intro": "Você não precisa desse poder, Vegeta! Já é forte sem ele!",
+          "taunt": "É o Super Saiyajin 4! Você também pode alcançá-lo!"
         }
       }
     },
     "vegeta_ssj4_umf": {
-      "intro": "Your tail's back too! Want to race for dinner?",
+      "intro": "You reached Super Saiyan 4 too, Vegeta! Let's fight!",
       "kind": "rival",
-      "taunt": "Aw, you counted! That's kind of sweet, Vegeta!",
+      "taunt": "That's what I wanted to hear, Vegeta!",
       "translations": {
         "es": {
-          "intro": "¡A ti también te volvió la cola! ¿Una carrera hasta la cena?",
-          "taunt": "¡Ay, llevaste la cuenta! ¡Qué tierno, Vegeta!"
+          "intro": "¡Tú también llegaste al Super Saiyajin 4, Vegeta! ¡A pelear!",
+          "taunt": "¡Eso es lo que quería oír, Vegeta!"
         },
         "pt": {
-          "intro": "O seu rabo também voltou! Vamos apostar corrida até o jantar?",
-          "taunt": "Ah, você contou! Que fofo, Vegeta!"
+          "intro": "Você também chegou ao Super Saiyajin 4, Vegeta! Vamos lutar!",
+          "taunt": "Era isso que eu queria ouvir, Vegeta!"
         }
       }
     }
@@ -15603,67 +15603,67 @@
   "speech": {
     "intro": [
       {
-        "en": "I waited years for someone tall enough to hit me here.",
-        "es": "Esperé años a alguien con altura para pegarme aquí.",
-        "pt": "Esperei anos por alguém com altura para me acertar aqui."
+        "en": "This is Super Saiyan 4! Let's see if you can keep up!",
+        "es": "¡Este es el Super Saiyajin 4! ¡Veamos si aguantas!",
+        "pt": "Este é o Super Saiyajin 4! Vamos ver se você aguenta!"
       },
       {
-        "en": "No rush. The moon is up all night.",
-        "es": "Sin prisa. La luna está ahí toda la noche.",
-        "pt": "Sem pressa. A lua fica no céu a noite toda."
+        "en": "I feel the power of the Golden Ape under my control.",
+        "es": "Siento la fuerza del simio dorado bajo mi control.",
+        "pt": "Sinto a força do macaco dourado sob o meu controle."
       }
     ],
     "lowLife": [
       {
-        "en": "Heh. There it is. My heart hasn't jumped like this in years.",
-        "es": "Je. Ahí está. Hacía años que el corazón no me saltaba así.",
-        "pt": "Heh. Agora sim. Fazia anos que o coração não pulava assim."
+        "en": "Now it's serious! I won't lose this fight!",
+        "es": "¡Ahora va en serio! ¡No voy a perder esta pelea!",
+        "pt": "Agora ficou sério! Não vou perder esta luta!"
       }
     ],
     "taunt": [
       {
-        "en": "Even the tail is bored. Look at it.",
-        "es": "Hasta la cola se aburre. Mírala.",
-        "pt": "Até o rabo está entediado. Olha só."
+        "en": "What's wrong? Is that all you can do?",
+        "es": "¿Qué pasa? ¿Eso es todo lo que sabes hacer?",
+        "pt": "O que foi? É só isso que você sabe fazer?"
       },
       {
-        "en": "That was a good one. Now do it like you mean it.",
-        "es": "Esa estuvo bien. Ahora hazlo en serio.",
-        "pt": "Essa foi boa. Agora faz de novo, mas pra valer."
+        "en": "I'm not even fighting seriously yet!",
+        "es": "¡Todavía ni siquiera estoy peleando en serio!",
+        "pt": "Eu ainda nem estou lutando a sério!"
       }
     ],
     "transform": [
       {
-        "en": "Seven friends lent me a hand. I'll give it back later.",
-        "es": "Siete amigos me echaron una mano. Luego se la devuelvo.",
-        "pt": "Sete amigos me deram uma força. Depois eu devolvo."
+        "en": "Everyone's energy is with me! I'll break my limit!",
+        "es": "¡La energía de todos está conmigo! ¡Superaré mi límite!",
+        "pt": "A energia de todos está comigo! Vou superar o meu limite!"
       },
       {
-        "en": "Red was the warning. This is what comes after it.",
-        "es": "El rojo era el aviso. Esto es lo que viene después.",
-        "pt": "O vermelho era o aviso. Isto é o que vem depois."
+        "en": "This is Super Saiyan 5! The fight starts now!",
+        "es": "¡Este es el Super Saiyajin 5! ¡La pelea empieza ahora!",
+        "pt": "Este é o Super Saiyajin 5! A luta começa agora!"
       },
       {
-        "en": "Anger outside, still water inside. Whis was right.",
-        "es": "Ira por fuera, agua quieta por dentro. Whis tenía razón.",
-        "pt": "Raiva por fora, água parada por dentro. O Whis tinha razão."
+        "en": "The power of a god and a Super Saiyan together!",
+        "es": "¡El poder de un dios y de un Super Saiyajin juntos!",
+        "pt": "O poder de um deus e de um Super Saiyajin juntos!"
       },
       {
-        "en": "My head went quiet. Even my stomach did.",
-        "es": "Mi cabeza quedó en silencio. Hasta mi estómago.",
-        "pt": "Minha cabeça ficou quieta. Até minha barriga ficou."
+        "en": "My mind is calm. My body moves on its own.",
+        "es": "Mi mente está en calma. Mi cuerpo se mueve por sí mismo.",
+        "pt": "Minha mente está calma. Meu corpo se move por conta própria."
       }
     ],
     "win": [
       {
-        "en": "You can still get stronger. So can I. Same time tomorrow?",
-        "es": "Aún puedes hacerte más fuerte. Yo también. ¿Mañana igual?",
-        "pt": "Ainda dá pra você ficar mais forte. Eu também. Amanhã de novo?"
+        "en": "You're strong! Train more and we'll fight again!",
+        "es": "¡Tienes fuerza! ¡Entrena más y peleamos otra vez!",
+        "pt": "Você tem força! Treine mais e lutamos de novo!"
       },
       {
-        "en": "Being a grown-up again has its perks. Reach, mostly.",
-        "es": "Ser adulto otra vez tiene ventajas. Sobre todo el alcance.",
-        "pt": "Ser adulto de novo tem vantagens. O alcance, principalmente."
+        "en": "That was a great fight. Thank you!",
+        "es": "Fue una gran pelea. ¡Gracias!",
+        "pt": "Foi uma ótima luta. Obrigado!"
       }
     ]
   },
@@ -15695,6 +15695,6 @@
       10.0
     ]
   },
-  "taunt": "Even the tail is bored. Look at it.",
-  "winQuote": "You can still get stronger. So can I. Same time tomorrow?"
+  "taunt": "What's wrong? Is that all you can do?",
+  "winQuote": "You're strong! Train more and we'll fight again!"
 }

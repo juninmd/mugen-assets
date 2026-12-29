@@ -6,7 +6,7 @@ element = "water"
 emblem = "seal"
 color = "#ff8a4a"
 accent = "#6ae08a"
-line = ["Blood, palm, floor, and a very large landlord!", "Sangue, palma, chão, e um sapo enorme cobrando aluguel!", "¡Sangre, palma, suelo, y un sapo enorme cobrando alquiler!"]
+line = ["Summoning jutsu! Come, Gamabunta!", "Jutsu de invocação! Venha, Gamabunta!", "¡Jutsu de invocación! ¡Ven, Gamabunta!"]
 move = { do = "rise", name = "Hopping Rasengan", pose = 1002, speed = 9, element = "wind", color = "#6ac8ff" }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "wind"
 emblem = "star"
 color = "#ffb04a"
 accent = "#ff3a2a"
-line = ["Two elders on my shoulders and warts on my nose. Beautiful!", "Dois anciões nos ombros e verruga no nariz. Que beleza!", "Dos ancianos en los hombros y verrugas en la nariz. ¡Qué belleza!"]
+line = ["Sage Mode! The two great toads fight with me!", "Modo Sábio! Os dois grandes sapos lutam comigo!", "¡Modo Sabio! ¡Los dos grandes sapos luchan conmigo!"]
 move = { do = "beam", name = "Elder Toad Duet", pose = 1100, element = "wind", color = "#ffe08a" }
 
 [extra]
@@ -25,7 +25,7 @@ stance = 0
 pose = 200
 
 [lines]
-intro = [["Hold that pose! Chapter seven needed a dramatic entrance.", "Segura essa pose! Faltava uma entrada triunfal no capítulo sete.", "¡No te muevas! Al capítulo siete le faltaba una gran entrada."], ["I was only doing research by the hot springs, I swear!", "Eu só estava fazendo pesquisa nas termas, juro!", "¡Solo investigaba junto a las termas, lo juro!"]]
-taunt = [["Bad reviews don't scare me. I have hundreds.", "Crítica ruim não me assusta. Já tenho centenas.", "Las malas reseñas no me asustan. Tengo cientos."], ["Rejected again? Ha! Let me teach you how to take it.", "Fora de novo? Ha! Deixa eu ensinar como se leva um.", "¿Otro rechazo? ¡Ja! Déjame enseñarte a encajarlo."]]
-win = [["You lose the match, but you get a page. Two if you smile.", "Você perdeu a luta, mas ganhou uma página. Duas, se sorrir.", "Perdiste la pelea, pero ganaste una página. Dos si sonríes."], ["A failure who keeps walking eventually wins one. Write that down.", "Fracassado que não para de andar um dia ganha. Anota aí.", "Un fracasado que sigue andando un día gana. Apúntalo."]]
-low = [["A good story hurts right before the last chapter.", "História boa dói bem antes do último capítulo.", "Una buena historia duele justo antes del último capítulo."]]
+intro = [["I am the great Jiraiya, the Toad Sage of Mount Myoboku!", "Eu sou o grande Jiraiya, o Sábio dos Sapos do Monte Myoboku!", "¡Soy el gran Jiraiya, el Sabio Sapo del monte Myoboku!"], ["This fight will make a great scene in my next book!", "Esta luta vai dar uma ótima cena no meu próximo livro!", "¡Esta pelea será una gran escena en mi próximo libro!"]]
+taunt = [["Remember my name! You will read it in many books!", "Guarde o meu nome! Você vai ler ele em muitos livros!", "¡Recuerda mi nombre! ¡Lo leerás en muchos libros!"], ["A true ninja never gives up. That is my way!", "Um ninja de verdade nunca desiste. Esse é o meu jeito!", "Un ninja de verdad nunca se rinde. ¡Ese es mi camino!"]]
+win = [["One more victory for the legendary Sannin!", "Mais uma vitória do lendário Sannin!", "¡Otra victoria del legendario Sannin!"], ["You lost, but don't give up. That's how you grow.", "Você perdeu, mas não desista. É assim que se cresce.", "Perdiste, pero no te rindas. Así se crece."]]
+low = [["My story doesn't end here!", "A minha história não termina aqui!", "¡Mi historia no termina aquí!"]]

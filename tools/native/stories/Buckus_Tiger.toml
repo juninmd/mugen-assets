@@ -6,7 +6,7 @@ element = "fire"
 emblem = "wolf"
 color = "#ff6a2a"
 accent = "#ffd08a"
-line = ["The scar is glowing. It only does that for the worthy.", "A cicatriz está brilhando. Só faz isso para quem merece.", "La cicatriz brilla. Solo lo hace por quien lo merece."]
+line = ["My scar burns! You have awakened the tiger!", "Minha cicatriz queima! Você despertou o tigre!", "¡Mi cicatriz arde! ¡Has despertado al tigre!"]
 move = { do = "counter", name = "Scar's Memory", pose = 1100, stance = 0 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "fire"
 emblem = "crown"
 color = "#ffb02a"
 accent = "#ff3a1a"
-line = ["I left my hate on the cliff. The throne I kept!", "Deixei o ódio no penhasco. O trono ficou comigo!", "Dejé el odio en el acantilado. ¡El trono me lo quedé!"]
+line = ["Behold the true power of the emperor!", "Contemple o verdadeiro poder do imperador!", "¡Contempla el verdadero poder del emperador!"]
 move = { do = "beam", name = "Royal Roar", pose = 3000 }
 
 [extra]
@@ -26,17 +26,17 @@ speed = 9
 
 [lines]
 intro = [
-  ["The children of my village kick harder trees than you.", "As crianças da minha aldeia chutam árvores mais duras.", "Los niños de mi aldea patean árboles más duros que tú."],
-  ["Look up. Higher. Now you may begin.", "Olhe para cima. Mais alto. Agora pode começar.", "Mira hacia arriba. Más alto. Ahora puedes empezar."],
+  ["You stand before the emperor of Muay Thai.", "Você está diante do imperador do Muay Thai.", "Estás ante el emperador del Muay Thai."],
+  ["Show me a warrior's spirit, or leave my ring.", "Mostre o espírito de um guerreiro, ou saia do meu ringue.", "Muéstrame el espíritu de un guerrero, o sal de mi ring."],
 ]
 taunt = [
-  ["I see you well enough with one eye. There is little to see.", "Com um olho só eu vejo você bem. Não há muito para ver.", "Con un solo ojo te veo bien. No hay mucho que ver."],
-  ["You bark. I have hunted things that did not need to.", "Você late. Já cacei coisas que nem precisavam.", "Tú ladras. He cazado cosas que no lo necesitaban."],
+  ["One eye is enough to see every flaw in your guard.", "Um olho basta para ver cada falha da sua guarda.", "Un ojo basta para ver cada fallo de tu guardia."],
+  ["The tiger does not run after its prey. It waits.", "O tigre não corre atrás da presa. Ele espera.", "El tigre no corre tras su presa. Espera."],
 ]
 win = [
-  ["Come back in ten years. I will still be standing here.", "Volte daqui a dez anos. Ainda estarei aqui de pé.", "Vuelve en diez años. Seguiré aquí de pie."],
-  ["You did not run. Tell that to your students one day.", "Você não fugiu. Um dia conte isso aos seus alunos.", "No huiste. Cuéntaselo un día a tus alumnos."],
+  ["Train harder and come back. I will be waiting.", "Treine mais e volte. Eu estarei esperando.", "Entrena más y vuelve. Te estaré esperando."],
+  ["You did not run away. That deserves respect.", "Você não fugiu. Isso merece respeito.", "No huiste. Eso merece respeto."],
 ]
 low = [
-  ["Good. My chest has room for one more scar.", "Ótimo. Meu peito tem lugar para mais uma cicatriz.", "Bien. Mi pecho tiene sitio para otra cicatriz."],
+  ["I carry this scar on my chest. I can carry one more.", "Carrego esta cicatriz no peito. Posso carregar mais uma.", "Llevo esta cicatriz en el pecho. Puedo llevar otra más."],
 ]

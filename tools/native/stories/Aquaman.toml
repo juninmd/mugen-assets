@@ -27,14 +27,14 @@ pose = 240
 [lines]
 intro = [
   ["I left a council of seven kingdoms waiting. Make it worth it.", "Deixei um conselho de sete reinos esperando. Faça valer a pena.", "Dejé esperando a un consejo de siete reinos. Haz que valga la pena."],
-  ["Go on, tell the fish joke. Everyone gets one.", "Vai, conta a piada do peixe. Todo mundo tem direito a uma.", "Anda, cuenta el chiste del pez. Todos tienen derecho a uno."],
+  ["The surface world sends me one more challenger. Come, then.", "A superfície me mandou mais um desafiante. Pois venha.", "La superficie me envía otro retador. Ven, entonces."],
 ]
 taunt = [
-  ["Seventy percent of the planet is mine. You are standing on the rest.", "Setenta por cento do planeta é meu. Você está pisando no resto.", "El setenta por ciento del planeta es mío. Tú pisas el resto."],
-  ["My father kept a lighthouse. I know a wreck when I see one.", "Meu pai cuidava de um farol. Reconheço um naufrágio de longe.", "Mi padre cuidaba un faro. Reconozco un naufragio de lejos."],
+  ["Seventy percent of this planet is my kingdom. Remember that.", "Setenta por cento deste planeta é o meu reino. Lembre-se disso.", "El setenta por ciento de este planeta es mi reino. Recuérdalo."],
+  ["I have faced the pressure of the abyss. You are nothing next to it.", "Eu aguento a pressão do abismo. Você não é nada perto disso.", "Soporto la presión del abismo. Tú no eres nada a su lado."],
 ]
 win = [
-  ["The whales heard all of that. They're composing something.", "As baleias ouviram tudo. Já estão compondo alguma coisa.", "Las ballenas lo oyeron todo. Ya están componiendo algo."],
-  ["Rest on the sand. The tide will wake you gently.", "Descanse na areia. A maré acorda você com calma.", "Descansa en la arena. La marea te despertará con calma."],
+  ["The sea always wins in the end. Today was no different.", "No fim, o mar sempre vence. Hoje não foi diferente.", "Al final, el mar siempre gana. Hoy no fue distinto."],
+  ["You fought well. Atlantis respects its brave opponents.", "Você lutou bem. Atlântida respeita adversários corajosos.", "Luchaste bien. Atlantis respeta a los rivales valientes."],
 ]
-low = [["I've bled in salt water before. It only stings awake.", "Já sangrei em água salgada antes. O ardor só me desperta.", "Ya sangré en agua salada antes. El ardor solo me despierta."]]
+low = [["A king does not fall while his people need him!", "Um rei não cai enquanto o seu povo precisar dele!", "¡Un rey no cae mientras su pueblo lo necesite!"]]

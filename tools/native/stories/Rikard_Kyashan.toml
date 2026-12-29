@@ -6,7 +6,7 @@ element = "light"
 emblem = "reactor"
 color = "#fff0a0"
 accent = "#ff9a4a"
-line = ["Every dawn returns a little of what I gave away.", "Cada amanhecer me devolve um pouco do que entreguei.", "Cada amanecer me devuelve un poco de lo que entregué."]
+line = ["The light of the sun gives me strength!", "A luz do sol me dá força!", "¡La luz del sol me da fuerza!"]
 move = { do = "power", name = "Daybreak Cells", pose = 1000 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "fire"
 emblem = "wolf"
 color = "#ff6a2a"
 accent = "#ffffff"
-line = ["Flender, with me! One heart is enough for both!", "Flender, comigo! Um coração basta para nós dois!", "¡Flender, conmigo! ¡Un corazón basta para los dos!"]
+line = ["Flender, fight with me!", "Flender, lute comigo!", "¡Flender, lucha conmigo!"]
 move = { do = "nova", name = "Overheated Core", pose = 1000 }
 
 [extra]
@@ -25,17 +25,17 @@ pose = 1021
 
 [lines]
 intro = [
-  ["No heartbeat under here. But it still hurts, and I still came.", "Aqui não bate coração. Mas ainda dói, e ainda assim eu vim.", "Aquí no late nada. Pero aún duele, y aun así vine."],
-  ["Mother is watching through a swan's eyes. I won't fail.", "Minha mãe me vê pelos olhos de um cisne. Não vou falhar.", "Mi madre me mira con los ojos de un cisne. No fallaré."],
+  ["I gave up my human body to protect people.", "Abri mão do meu corpo humano para proteger as pessoas.", "Renuncié a mi cuerpo humano para proteger a la gente."],
+  ["If I don't do it, who will?", "Se eu não fizer isto, quem vai fazer?", "Si no lo hago yo, ¿quién lo hará?"],
 ]
 taunt = [
-  ["I have broken a thousand steel soldiers. Which one are you?", "Já quebrei mil soldados de aço. Qual deles é você?", "He roto mil soldados de acero. ¿Cuál de ellos eres tú?"],
-  ["You were given a human life, and this is what you do with it?", "Você tem uma vida humana e faz isto com ela?", "Tienes una vida humana, ¿y esto haces con ella?"],
+  ["I have defeated whole armies of robots!", "Já derrotei exércitos inteiros de robôs!", "¡He derrotado a ejércitos enteros de robots!"],
+  ["My fists were made to protect life!", "Meus punhos existem para proteger a vida!", "¡Mis puños existen para proteger la vida!"],
 ]
 win = [
-  ["Go home and hug someone. I would, if I could feel it.", "Vá para casa e abrace alguém. Eu abraçaria, se sentisse.", "Ve a casa y abraza a alguien. Yo lo haría, si pudiera sentirlo."],
-  ["One more town will see the morning. That is my wage.", "Mais uma cidade verá a manhã. É esse o meu salário.", "Un pueblo más verá la mañana. Ese es mi salario."],
+  ["The world is a little safer today.", "O mundo está um pouco mais seguro hoje.", "El mundo es un poco más seguro hoy."],
+  ["I will fight until there are no more wars.", "Vou lutar até não existir mais guerra.", "Lucharé hasta que no haya más guerras."],
 ]
 low = [
-  ["The sun is setting... just a few more minutes, body.", "O sol está caindo... só mais uns minutos, meu corpo.", "El sol se pone... solo unos minutos más, cuerpo mío."],
+  ["My energy is low, but I can't stop now!", "Minha energia está baixa, mas não posso parar agora!", "Me queda poca energía, ¡pero no puedo parar ahora!"],
 ]

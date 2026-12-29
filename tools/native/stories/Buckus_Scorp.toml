@@ -6,7 +6,7 @@ element = "wind"
 emblem = "pinwheel"
 color = "#f0d070"
 accent = "#ffffff"
-line = ["Can you hear the berimbau? It just sped up.", "Está ouvindo o berimbau? O toque acelerou.", "¿Oyes el berimbau? El toque se aceleró."]
+line = ["Do you hear the berimbau? The rhythm just got faster!", "Está ouvindo o berimbau? O ritmo acelerou!", "¿Oyes el berimbau? ¡El ritmo se aceleró!"]
 move = { do = "blink", name = "Malandra Turn", pose = 1101 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "earth"
 emblem = "cyclone"
 color = "#d89a2a"
 accent = "#7ad04a"
-line = ["The sand is dancing with me now. Watch your ankles!", "Agora a areia dança comigo. Cuidado com as canelas!", "Ahora la arena baila conmigo. ¡Cuidado con los tobillos!"]
+line = ["Now you'll feel the scorpion's sting!", "Agora você vai sentir o ferrão do escorpião!", "¡Ahora sentirás el aguijón del escorpión!"]
 move = { do = "nova", name = "Eye of the Dune", pose = 3000 }
 
 [extra]
@@ -26,17 +26,17 @@ speed = 9
 
 [lines]
 intro = [
-  ["Barefoot, sunny day, someone to kick. Perfect morning.", "Pé no chão, sol e alguém para chutar. Manhã perfeita.", "Descalza, con sol y alguien a quien patear. Mañana perfecta."],
-  ["Come into the circle. Leaving is the hard part.", "Entra na roda. Difícil é sair.", "Entra en la roda. Lo difícil es salir."],
+  ["Good music, open space and a good fight. What a day!", "Música boa, espaço aberto e uma boa luta. Que dia!", "Buena música, espacio abierto y una buena pelea. ¡Qué día!"],
+  ["Come into the circle! Let me show you my capoeira.", "Entra na roda! Vou te mostrar a minha capoeira.", "¡Entra en la rueda! Te voy a mostrar mi capoeira."],
 ]
 taunt = [
-  ["You guard your face so well. Pity about the back of the neck.", "Que guarda boa aí na frente. Pena a nuca.", "Qué buena guardia, por delante. Lástima la nuca."],
-  ["From down here everybody's defense looks silly.", "Daqui de baixo, a defesa de todo mundo é engraçada.", "Desde aquí abajo, la defensa de todos da risa."],
+  ["Follow the rhythm, or you'll be on the floor!", "Acompanhe o ritmo, ou você vai parar no chão!", "¡Sigue el ritmo, o acabarás en el suelo!"],
+  ["You never know where my next kick comes from!", "Você nunca sabe de onde vem o meu próximo chute!", "¡Nunca sabes de dónde viene mi próxima patada!"],
 ]
 win = [
-  ["Relax, it only tingles until Tuesday.", "Relaxa, só formiga até terça.", "Tranquilo, solo hormiguea hasta el martes."],
-  ["Lost to a girl doing a handstand. Tell it with pride.", "Perdeu para uma garota de ponta-cabeça. Conte com orgulho.", "Perdiste contra una chica cabeza abajo. Cuéntalo con orgullo."],
+  ["Good game! Come back to the circle anytime.", "Belo jogo! Volte para a roda quando quiser.", "¡Buen juego! Vuelve a la rueda cuando quieras."],
+  ["Capoeira wins one more. Thanks for the dance!", "A capoeira ganhou mais uma. Valeu pela dança!", "La capoeira gana otra más. ¡Gracias por el baile!"],
 ]
 low = [
-  ["Careful. A cornered scorpion plays no ginga.", "Cuidado. Escorpião encurralado não fica só na ginga.", "Cuidado. Un escorpión acorralado ya no juega."],
+  ["Careful! A cornered scorpion is even more dangerous.", "Cuidado! Escorpião encurralado é ainda mais perigoso.", "¡Cuidado! Un escorpión acorralado es aún más peligroso."],
 ]

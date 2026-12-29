@@ -10,7 +10,7 @@ element = "fire"
 emblem = "wolf"
 color = "#ffb02a"
 accent = "#4a7aff"
-line = ["Bar's open, and you're on the menu, pal.", "O bar abriu, e você tá no cardápio, camarada.", "Abrió el bar, y tú estás en la carta, compadre."]
+line = ["The party is just getting started!", "A festa está só começando!", "¡La fiesta apenas empieza!"]
 move = { do = "rise", name = "Jukebox Uppercut", pose = 455, speed = 8, seen = true }
 
 [[forms]]
@@ -19,7 +19,7 @@ element = "fire"
 emblem = "oni"
 color = "#ff1a2a"
 accent = "#ff8a4a"
-line = ["Jewelry that runs on a bad mood? Gimme two.", "Um anel movido a mau humor? Me vê dois.", "¿Un anillo que funciona con mal humor? Dame dos."]
+line = ["A ring that feeds on rage? It was made for me!", "Um anel movido a raiva? Foi feito para mim!", "¿Un anillo que funciona con rabia? ¡Hecho para mí!"]
 move = { do = "rain", name = "Red Hot Last Round", pose = "2500:1-4", n = 10, color = "#ff1a2a" }
 
 [extra]
@@ -30,15 +30,15 @@ seen = true
 
 [lines]
 intro = [
-  ["Sign here, here, and try not to bleed on the bike.", "Assina aqui, aqui, e não suja a minha moto.", "Firma aquí, aquí, y no me ensucies la moto."],
-  ["I was told there'd be a fight and free peanuts.", "Me prometeram briga e amendoim de graça.", "Me prometieron pelea y cacahuetes gratis."],
+  ["The Main Man is here! Who wants a beating?", "O Maioral chegou! Quem quer apanhar?", "¡Llegó el Main Man! ¿Quién quiere una paliza?"],
+  ["There's a price on your head, and I came to collect!", "Tem um prêmio pela sua cabeça, e eu vim cobrar!", "¡Hay precio por tu cabeza y vine a cobrar!"],
 ]
 taunt = [
-  ["Keep talkin'. I charge by the word.", "Continua falando. Eu cobro por palavra.", "Sigue hablando. Cobro por palabra."],
-  ["My fourth-grade teacher hit harder. Rest her soul.", "Minha professora do primário batia mais. Que Deus a tenha.", "Mi maestra de primaria pegaba más. Que en paz descanse."],
+  ["You call that a fight? I call it a warm-up!", "Você chama isso de luta? Eu chamo de aquecimento!", "¿Llamas pelea a esto? ¡Yo lo llamo calentamiento!"],
+  ["Come on, hit me! I heal from anything!", "Vem, bate! Eu me curo de qualquer coisa!", "¡Vamos, pega! ¡Yo me curo de todo!"],
 ]
 win = [
-  ["Paid in full. Now where's the nearest dolphin?", "Conta paga. Agora, onde fica o golfinho mais perto?", "Cuenta saldada. ¿Y dónde queda el delfín más cercano?"],
-  ["Heaven kicked me out, hell too. You never had a shot.", "O céu me expulsou, o inferno também. Você nem teve chance.", "Me echaron del cielo y del infierno. No tenías opción."],
+  ["Job done. Now, where's the bar?", "Serviço feito. Agora, onde fica o bar?", "Trabajo hecho. Ahora, ¿dónde está el bar?"],
+  ["Nobody beats the Main Man!", "Ninguém vence o Maioral!", "¡Nadie vence al Main Man!"],
 ]
-low = [["Heh. Finally somethin' worth puttin' down the cigar for.", "Heh. Até que enfim algo que vale largar o charuto.", "Je. Por fin algo por lo que vale soltar el puro."]]
+low = [["Now it's getting good! Come on, hit harder!", "Agora ficou bom! Vem, bate mais forte!", "¡Ahora se pone bueno! ¡Vamos, pega más fuerte!"]]

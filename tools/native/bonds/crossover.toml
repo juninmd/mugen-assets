@@ -47,19 +47,19 @@ a_answers = ["Hatred handed down by grandparents. I tried to end mine.", "Ódio 
 a = "Vegeta_Majin"
 b = "Doctor_Doom"
 kind = "rival"
-a_opens = ["A king hiding in a tin can. My tailor wore better armor.", "Um rei dentro de uma lata. Meu alfaiate vestia armadura melhor.", "Un rey en una lata. Mi sastre llevaba mejor armadura."]
-b_answers = ["A prince without a planet critiques Doom's wardrobe. Amusing.", "Um príncipe sem planeta critica o traje de Doom. Divertido.", "Un príncipe sin planeta critica el traje de Doom. Divertido."]
-b_opens = ["You sold your will to a wizard. Doom would have haggled.", "Vendeu a vontade a um mago. Doom teria pechinchado.", "Vendiste tu voluntad a un mago. Doom habría regateado."]
-a_answers = ["I got what I paid for: one real fight. What do you have?", "Recebi o que paguei: uma luta de verdade. E você, tem o quê?", "Obtuve lo que pagué: una pelea de verdad. ¿Y tú qué tienes?"]
+a_opens = ["A king hidden behind a mask? Show your face, coward!", "Um rei escondido atrás de uma máscara? Mostre o rosto, covarde!", "¿Un rey escondido tras una máscara? ¡Muestra el rostro, cobarde!"]
+b_answers = ["A prince with no kingdom does not give orders to Doom.", "Um príncipe sem reino não dá ordens a Destino.", "Un príncipe sin reino no le da órdenes a Doom."]
+b_opens = ["You sold your will to a wizard. Doom bows to no one.", "Você vendeu a vontade a um mago. Destino não se curva a ninguém.", "Vendiste tu voluntad a un mago. Doom no se inclina ante nadie."]
+a_answers = ["Nobody controls me! I will prove it by beating you!", "Ninguém me controla! Vou provar derrotando você!", "¡Nadie me controla! ¡Lo probaré derrotándote!"]
 
 [[bond]]
 a = "Buckus_Scorp"
 b = "Venom"
 kind = "enemy"
-a_opens = ["Eight legs would suit you, slimy. Mine sting with one.", "Oito pernas cairiam bem em você, gosmento. Me basta uma.", "Ocho patas te sentarían bien, baboso. A mí me basta una."]
-b_answers = ["Scorpion... we ate one once. Crunchy. Needed chocolate.", "Escorpião... comemos um uma vez. Crocante. Faltou chocolate.", "Escorpión... comimos uno una vez. Crujiente. Faltó chocolate."]
-b_opens = ["Dance for us, little sting. Eddie says it is rude to stare.", "Dance para nós, ferrãozinho. Eddie diz que é feio encarar.", "Baila para nosotros, aguijoncito. Eddie dice que no miremos."]
-a_answers = ["I dance to the berimbau. Hope your goo hates loud strings!", "Eu danço com berimbau. Tomara que a gosma odeie barulho!", "Bailo con berimbau. ¡Ojalá tu baba odie el ruido!"]
+a_opens = ["You're ugly, but I've danced with worse!", "Você é feio, mas eu já dancei com coisa pior!", "¡Eres feo, pero he bailado con cosas peores!"]
+b_answers = ["A scorpion? We are a much bigger predator.", "Um escorpião? Nós somos um predador muito maior.", "¿Un escorpión? Somos un depredador mucho más grande."]
+b_opens = ["Run, little scorpion. We like the hunt.", "Corra, pequeno escorpião. Nós gostamos da caçada.", "Corre, pequeño escorpión. Nos gusta la caza."]
+a_answers = ["Me, run? Come into the circle and I'll show you!", "Eu, correr? Entra na roda que eu te mostro!", "¿Correr, yo? ¡Entra en la rueda y te enseño!"]
 
 [[bond]]
 a = "Piccolo"
@@ -68,7 +68,7 @@ kind = "friend"
 a_opens = ["Your arm changes shape. Mine grows back. Shall we compare?", "Seu braço muda de forma. O meu cresce de novo. Comparamos?", "Tu brazo cambia de forma. El mío vuelve a crecer. ¿Comparamos?"]
 b_answers = ["Man, you just skipped my entire repair bill. Unfair!", "Cara, você nem sabe o que é conta de oficina. Injusto!", "Hermano, tú ni sabes lo que es pagar el taller. ¡Injusto!"]
 b_opens = ["Weighted cape? Coach would've loved you. He'd bench you, too.", "Capa com peso? O treinador ia te adorar. E te deixar no banco.", "¿Capa con peso? Al entrenador le encantarías. Y al banquillo."]
-a_answers = ["I don't play games. I trained a child by leaving him outdoors.", "Não jogo bola. Treinei uma criança largando-a no mato.", "No juego. Entrené a un niño dejándolo en el monte."]
+a_answers = ["I don't play sports. I train warriors.", "Eu não pratico esportes. Eu treino guerreiros.", "Yo no practico deportes. Entreno guerreros."]
 
 [[bond]]
 a = "Jiraiya"
@@ -83,19 +83,19 @@ a_answers = ["Nature, my boy! And she only charges in snacks and sake!", "A natu
 a = "Kid_Buu"
 b = "The_Joker"
 kind = "friend"
-a_opens = ["Hee! Clown funny! Buu make clown into gum!", "Hi hi! Palhaço engraçado! Buu fazer palhaço virar chiclete!", "¡Ji ji! ¡Payaso gracioso! ¡Buu hacer chicle de payaso!"]
-b_answers = ["Gum? Finally, a critic who wants my jokes to stick!", "Chiclete? Enfim um crítico que quer que a piada grude!", "¿Chicle? ¡Por fin un crítico que quiere que el chiste se pegue!"]
-b_opens = ["Tell me, pinkie: when you blew up Earth, did anyone laugh?", "Me conta, rosinha: quando explodiu a Terra, alguém riu?", "Dime, rosadito: cuando volaste la Tierra, ¿alguien se rio?"]
-a_answers = ["Buu laugh! Buu laugh alone! Buu do again!", "Buu riu! Buu riu sozinho! Buu fazer de novo!", "¡Buu rio! ¡Buu rio solo! ¡Buu hacer otra vez!"]
+a_opens = ["Hee hee! Funny clown! Buu turns clown into candy!", "Hihi! Palhaço engraçado! Boo vai transformar palhaço em doce!", "¡Jiji! ¡Payaso gracioso! ¡Buu convierte payaso en dulce!"]
+b_answers = ["Finally someone who laughs as much as I do!", "Até que enfim alguém que ri tanto quanto eu!", "¡Por fin alguien que se ríe tanto como yo!"]
+b_opens = ["You destroy whole planets for fun? I want to learn!", "Você destrói planetas por diversão? Eu quero aprender!", "¿Destruyes planetas por diversión? ¡Quiero aprender!"]
+a_answers = ["Buu destroys everything! Destroys the clown too!", "Boo destrói tudo! Destrói o palhaço também!", "¡Buu destruye todo! ¡También al payaso!"]
 
 [[bond]]
 a = "Darkseid"
 b = "Freezer_4_Form"
 kind = "rival"
-a_opens = ["You sell planets, little merchant. I own the wish to be free.", "Você vende planetas, mercadorzinho. Eu sou dono da vontade.", "Vendes planetas, mercaderillo. Yo soy dueño de la voluntad."]
-b_answers = ["Oh, how quaint. Real estate is so much cleaner, my dear lord.", "Ah, que antiquado. Imóveis são bem mais limpos, meu caro lorde.", "Oh, qué anticuado. Los inmuebles son más limpios, mi lord."]
-b_opens = ["A burning pit for a capital? Fire your decorator. Literally.", "Um poço em chamas como capital? Queime o decorador. De verdade.", "¿Un pozo en llamas por capital? Despida a su decorador."]
-a_answers = ["The decorator is in the pit. He thanks me every hour.", "O decorador está no poço. Ele me agradece a cada hora.", "El decorador está en el pozo. Me lo agradece cada hora."]
+a_opens = ["You destroy planets, little emperor. I own them.", "Você destrói planetas, pequeno imperador. Eu os domino.", "Tú destruyes planetas, pequeño emperador. Yo los domino."]
+b_answers = ["How insolent. No one speaks to me like that and lives.", "Que insolência. Ninguém fala assim comigo e sobrevive.", "Qué insolencia. Nadie me habla así y sobrevive."]
+b_opens = ["I will add Apokolips to my collection of planets.", "Vou somar Apokolips à minha coleção de planetas.", "Añadiré Apokolips a mi colección de planetas."]
+a_answers = ["Apokolips has only one master. And it is not you.", "Apokolips só tem um senhor. E não é você.", "Apokolips tiene un solo amo. Y no eres tú."]
 
 [[bond]]
 a = "TheFlashnew52"

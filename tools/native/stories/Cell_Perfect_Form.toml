@@ -6,7 +6,7 @@ element = "light"
 emblem = "crown"
 color = "#9aff4a"
 accent = "#ffe86a"
-line = ["The warm-up exam is over. Now the hard questions.", "A prova de aquecimento acabou. Agora vêm as difíceis.", "El examen de práctica terminó. Ahora vienen las difíciles."]
+line = ["The warm-up is over. This is my full power!", "O aquecimento acabou. Este é o meu poder total!", "El calentamiento terminó. ¡Este es todo mi poder!"]
 move = { do = "rise", name = "Ascending Thesis", pose = 210, speed = 9 }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "lightning"
 emblem = "crown"
 color = "#ffe86a"
 accent = "#8ad8ff"
-line = ["One cell survived, and it took notes on everything.", "Uma única célula sobreviveu, e ela anotou tudo.", "Una sola célula sobrevivió, y tomó nota de todo."]
+line = ["I came back from death even stronger. Perfection has no end!", "Voltei da morte ainda mais forte. A perfeição não tem fim!", "Volví de la muerte aún más fuerte. ¡La perfección no tiene fin!"]
 move = { do = "bolt", name = "Borrowed Saiyan Sparks", pose = 1100, n = 5, element = "lightning", color = "#8ad8ff" }
 
 [extra]
@@ -26,7 +26,7 @@ toss = 210
 drain = 40
 
 [lines]
-intro = [["I drew this ring in my head before you were invited.", "Desenhei esta arena na cabeça antes de você ser convidado.", "Dibujé esta arena en mi mente antes de que te invitaran."], ["Do stand up straight. You are in front of a masterpiece.", "Endireite a postura. Você está diante de uma obra-prima.", "Ponte derecho. Estás frente a una obra maestra."]]
-taunt = [["I have your best trick in my blood. It works better in here.", "Tenho seu melhor golpe no sangue. Aqui dentro ele funciona melhor.", "Llevo tu mejor truco en la sangre. Aquí dentro funciona mejor."], ["Take ten days to prepare. I am a generous host.", "Tire dez dias para se preparar. Sou um anfitrião generoso.", "Tómate diez días para prepararte. Soy un anfitrión generoso."]]
-win = [["Six out of ten. The four you lost were for posture.", "Nota seis. Os quatro que faltaram foram pela postura.", "Un seis. Los cuatro que faltan fueron por la postura."], ["Applause is unnecessary, but I will wait for it.", "Aplausos são desnecessários, mas eu espero por eles.", "Los aplausos son innecesarios, pero los espero."]]
-low = [["A scratch? On this face? Unacceptable!", "Um arranhão? Neste rosto? Inaceitável!", "¿Un rasguño? ¿En este rostro? ¡Inaceptable!"]]
+intro = [["Welcome to the Cell Games. Try to entertain me.", "Bem-vindo aos Jogos de Cell. Tente me divertir.", "Bienvenido a los Juegos de Cell. Intenta entretenerme."], ["Look closely. You stand before perfection.", "Olhe bem. Você está diante da perfeição.", "Mira bien. Estás ante la perfección."]]
+taunt = [["I carry the cells of the greatest warriors. What do you have?", "Tenho as células dos maiores guerreiros. E você, tem o quê?", "Tengo las células de los mejores guerreros. ¿Y tú qué tienes?"], ["Is that your full power? How disappointing.", "Esse é o seu poder total? Que decepção.", "¿Ese es todo tu poder? Qué decepción."]]
+win = [["You never stood a chance against a perfect being.", "Você nunca teve chance contra um ser perfeito.", "Nunca tuviste oportunidad contra un ser perfecto."], ["A pity. I expected my games to last longer.", "Que pena. Eu esperava que os meus jogos durassem mais.", "Qué lástima. Esperaba que mis juegos duraran más."]]
+low = [["Impossible! I am the perfect being!", "Impossível! Eu sou o ser perfeito!", "¡Imposible! ¡Soy el ser perfecto!"]]

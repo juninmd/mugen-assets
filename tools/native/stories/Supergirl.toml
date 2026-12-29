@@ -6,7 +6,7 @@ element = "light"
 emblem = "star"
 color = "#ffd84a"
 accent = "#4a8aff"
-line = ["Good morning, sun. Lend me a little extra today.", "Bom dia, sol. Me empresta um pouquinho a mais hoje.", "Buenos días, sol. Préstame un poquito más hoy."]
+line = ["The yellow sun makes me stronger!", "O sol amarelo me deixa mais forte!", "¡El sol amarillo me hace más fuerte!"]
 move = { do = "wave", name = "Argo City Thunderclap", pose = 1000, element = "wind", color = "#d8f0ff" }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "fire"
 emblem = "ki_blaze"
 color = "#ff1a2a"
 accent = "#3a0a0a"
-line = ["I smiled for everyone. Now meet what I was smiling over.", "Sorri para todo mundo. Conheça o que o sorriso escondia.", "Sonreí para todos. Conoce lo que escondía esa sonrisa."]
+line = ["No more smiles. Now you will feel my rage!", "Chega de sorrisos. Agora você vai sentir a minha fúria!", "Se acabaron las sonrisas. ¡Ahora sentirás mi furia!"]
 move = { do = "nova", name = "Grief of a Dead World", pose = 1025, drain = 35 }
 
 [extra]
@@ -26,15 +26,15 @@ pose = 200
 
 [lines]
 intro = [
-  ["I'll pull my punches. You'll know if I stop.", "Vou segurar a mão. Se eu parar, você vai perceber.", "Voy a contenerme. Si dejo de hacerlo, lo notarás."],
-  ["My cat is waiting at home. Streaky hates it when I'm late.", "Minha gata está esperando em casa. A Streaky odeia atraso.", "Mi gata me espera en casa. Streaky odia que llegue tarde."],
+  ["I am Kara Zor-El, from Krypton. Let's go!", "Eu sou Kara Zor-El, de Krypton. Vamos lá!", "Soy Kara Zor-El, de Krypton. ¡Vamos!"],
+  ["I don't want to hurt you. Give up while you can.", "Não quero machucar você. Desista enquanto pode.", "No quiero hacerte daño. Ríndete mientras puedas."],
 ]
 taunt = [
-  ["In Kryptonian there are nine words for 'reckless'. You're all nine.", "Kryptoniano tem nove palavras para 'afobado'. Você é as nove.", "El kryptoniano tiene nueve palabras para 'temerario'. Eres las nueve."],
-  ["Don't call me the cousin. He's the cousin.", "Não me chame de prima dele. Ele é que é meu primo.", "No me llames la prima. El primo es él."],
+  ["I'm still holding back my strength!", "Ainda estou controlando a minha força!", "¡Todavía estoy controlando mi fuerza!"],
+  ["I'm much more than Superman's cousin!", "Sou muito mais do que a prima do Superman!", "¡Soy mucho más que la prima de Superman!"],
 ]
 win = [
-  ["Here, take my hand. I came to help, remember?", "Toma, segura a minha mão. Vim ajudar, lembra?", "Ten, toma mi mano. Vine a ayudar, ¿recuerdas?"],
-  ["My mother would have liked this sky. I'll tell her about it.", "Minha mãe ia gostar deste céu. Vou contar para ela.", "A mi madre le habría gustado este cielo. Se lo contaré."],
+  ["It's over. Take my hand, I'll help you up.", "Acabou. Segure a minha mão, eu ajudo você.", "Se acabó. Toma mi mano, te ayudo."],
+  ["The symbol on my chest means hope.", "O símbolo no meu peito significa esperança.", "El símbolo de mi pecho significa esperanza."],
 ]
-low = [["I lost a planet. I am not losing this street.", "Eu já perdi um planeta. Esta rua eu não perco.", "Ya perdí un planeta. Esta calle no la pierdo."]]
+low = [["I already lost a planet. I won't lose this one!", "Eu já perdi um planeta. Este eu não perco!", "Ya perdí un planeta. ¡Este no lo perderé!"]]

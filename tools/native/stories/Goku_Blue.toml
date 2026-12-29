@@ -6,12 +6,12 @@ element = "fire"
 emblem = "ki_blaze"
 color = "#ff4a9a"
 accent = "#9ae8ff"
-line = ["King Kai, Whis, forgive me. I'm stacking your homework!", "Senhor Kaioh, Whis, perdão. Vou juntar as duas lições!", "Kaio, Whis, perdón. ¡Voy a juntar las dos lecciones!"]
+line = ["Kaio-ken with Super Saiyan Blue! Times twenty!", "Kaio-ken com Super Saiyajin Blue! Vinte vezes!", "¡Kaio-ken con Super Saiyajin Blue! ¡Aumentado veinte veces!"]
 attack = 1.15
 move = { do = "rush", name = "Blue Blitz Times Ten", input = "~D, DB, B, c", pose = [200, 210, 310], times = 2, seen = true, speed = 7.5, element = "fire", color = "#ff4a9a" }
 
 [lines]
-intro = [["Whis says I relax too much in fights. Let's test that!", "O Whis diz que eu relaxo demais na luta. Vamos testar!", "Whis dice que me relajo demasiado al pelear. ¡A probarlo!"], ["The blue one burns quieter. Look close, don't blink.", "O azul queima mais quieto. Olhe bem e não pisque.", "El azul arde más callado. Mira bien y no parpadees."]]
-taunt = [["Your ki is leaking everywhere. Want a bucket?", "Seu ki está vazando por todo lado. Quer um balde?", "Tu ki gotea por todas partes. ¿Quieres un balde?"], ["Vegeta got here the same day I did. Don't ask him about it.", "O Vegeta chegou aqui no mesmo dia que eu. Não pergunte a ele.", "Vegeta llegó aquí el mismo día que yo. No le preguntes."]]
-win = [["I still had half a breath left. Let's go again!", "Ainda me sobrou meio fôlego. Vamos de novo!", "Aún me quedó medio aliento. ¡Vamos otra vez!"], ["Train with an angel for a year. Bring good food, though.", "Treine um ano com um anjo. Mas leve comida boa.", "Entrena un año con un ángel. Pero lleva comida rica."]]
-low = [["Calm heart, calm heart... Ah, forget it, this is too fun!", "Coração calmo, coração calmo... Ah, isto é divertido demais!", "Corazón en calma, en calma... ¡Bah, esto es muy divertido!"]]
+intro = [["I trained with Whis for this. Let's see the result!", "Treinei com o Whis para isto. Vamos ver o resultado!", "Entrené con Whis para esto. ¡Veamos el resultado!"], ["This is Super Saiyan Blue! I'm coming with everything!", "Este é o Super Saiyajin Blue! Vou com tudo!", "¡Este es el Super Saiyajin Blue! ¡Voy con todo!"]]
+taunt = [["You're wasting too much ki. Control it better!", "Você está gastando ki demais. Controle melhor!", "Estás gastando demasiado ki. ¡Contrólalo mejor!"], ["I can still go up! Want to see the Kaio-ken?", "Eu ainda posso subir mais! Quer ver o Kaio-ken?", "¡Aún puedo subir más! ¿Quieres ver el Kaio-ken?"]]
+win = [["That was fun! Let's go one more time!", "Foi muito bom! Vamos mais uma vez!", "¡Qué divertido! ¡Vamos otra vez!"], ["Vegeta would love to fight you too!", "O Vegeta também ia adorar lutar com você!", "¡A Vegeta también le encantaría pelear contigo!"]]
+low = [["Now it's getting good! Kaio-ken, help me!", "Agora está ficando bom! Kaio-ken, me ajuda!", "¡Ahora se pone bueno! ¡Kaio-ken, ayúdame!"]]

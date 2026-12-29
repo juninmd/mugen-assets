@@ -6,7 +6,7 @@ element = "fire"
 emblem = "oni"
 color = "#ff3a1a"
 accent = "#ffd08a"
-line = ["The doctors said to let it out. So I'm letting it out!", "Os médicos me mandaram pôr para fora. Então vou pôr para fora!", "Los médicos me dijeron que lo sacara. ¡Pues lo estoy sacando!"]
+line = ["No more holding back! Let the carnage begin!", "Chega de me segurar! Que comece a carnificina!", "¡Basta de contenerme! ¡Que empiece la matanza!"]
 move = { do = "rise", name = "Straitjacket Snap", pose = 4900, speed = 9, seen = true }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "dark"
 emblem = "eclipse"
 color = "#a00820"
 accent = "#ffffff"
-line = ["The old god in the dark gave me his crown. It fits.", "O velho deus do escuro me deu a coroa dele. Serviu direitinho.", "El viejo dios de la oscuridad me dio su corona. Me queda bien."]
+line = ["The god of darkness gave me his power! Now I am the king!", "O deus das trevas me deu o poder dele! Agora o rei sou eu!", "¡El dios oscuro me dio su poder! ¡Ahora yo soy el rey!"]
 move = { do = "nova", name = "Hymn to the Abyss", pose = 3904, size = 74 }
 
 [extra]
@@ -28,17 +28,17 @@ speed = 6
 
 [lines]
 intro = [
-  ["So many faces! I should have brought more red paint.", "Quanta gente! Eu devia ter trazido mais tinta vermelha.", "¡Cuánta gente! Debí traer más pintura roja."],
-  ["Nobody chained the door? Oh, that is so thoughtful.", "Ninguém trancou a porta? Que gentileza.", "¿Nadie cerró la puerta? Qué amables."],
+  ["Red! I want to see everything red!", "Vermelho! Quero ver tudo vermelho!", "¡Rojo! ¡Quiero verlo todo rojo!"],
+  ["I am Carnage! And chaos starts right now!", "Eu sou o Carnificina! E o caos começa agora!", "¡Soy Carnage! ¡Y el caos empieza ahora!"],
 ]
 taunt = [
-  ["You keep looking for a reason. There isn't one!", "Você fica procurando um motivo. Não tem motivo!", "Sigues buscando una razón. ¡No hay ninguna!"],
-  ["Scream a bit louder, they can't hear you in the back.", "Grita mais alto, o pessoal do fundo não ouviu.", "Grita más fuerte, los del fondo no te oyen."],
+  ["You keep looking for a reason. There isn't one! Ha ha!", "Você fica procurando um motivo. Não tem motivo! Ha ha!", "Sigues buscando un motivo. ¡No lo hay! ¡Ja, ja!"],
+  ["Go on, scream! It's more fun that way!", "Vai, grita! Assim fica mais divertido!", "¡Vamos, grita! ¡Así es más divertido!"],
 ]
 win = [
-  ["Carnage rules! Somebody write that on a wall. Never mind, I will.", "Carnage manda! Alguém escreva na parede. Deixa, eu escrevo.", "¡Carnage manda! Que alguien lo escriba en la pared. Ya lo hago yo."],
-  ["That was fun. Who's next in line for the fun?", "Foi divertido. Quem é o próximo da fila da diversão?", "Fue divertido. ¿Quién sigue en la fila de la diversión?"],
+  ["Carnage rules! Ha ha ha!", "O Carnificina é quem manda! Ha ha ha!", "¡Carnage manda! ¡Ja, ja, ja!"],
+  ["Over already? I was just starting to have fun!", "Já acabou? Eu estava começando a me divertir!", "¿Ya terminó? ¡Apenas empezaba a divertirme!"],
 ]
 low = [
-  ["Is that my blood? Good. I do my best work with it.", "Isso é meu sangue? Ótimo. É com ele que trabalho melhor.", "¿Es mi sangre? Bien. Con ella hago mis mejores obras."],
+  ["Pain? I love pain! Give me more!", "Dor? Eu adoro dor! Quero mais!", "¿Dolor? ¡Me encanta el dolor! ¡Quiero más!"],
 ]

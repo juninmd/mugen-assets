@@ -6,7 +6,7 @@ element = "light"
 emblem = "moon"
 color = "#8ac8ff"
 accent = "#ffffff"
-line = ["My body can wait over there. It complains too much anyway.", "Meu corpo pode esperar ali. Ele reclama demais mesmo.", "Mi cuerpo puede esperar allí. De todos modos se queja mucho."]
+line = ["My spirit fights where my body cannot reach.", "Meu espírito luta onde o corpo não alcança.", "Mi espíritu lucha donde mi cuerpo no alcanza."]
 move = { do = "wave", name = "Winds of Watoomb", pose = 1000, element = "wind", color = "#c8f0ff" }
 
 [[forms]]
@@ -15,7 +15,7 @@ element = "light"
 emblem = "seal"
 color = "#5affa0"
 accent = "#ffa03a"
-line = ["The Eye opens. Try to have an honest thought ready.", "O Olho se abre. Tenha um pensamento honesto preparado.", "El Ojo se abre. Ten preparado un pensamiento honesto."]
+line = ["By the Eye of Agamotto! Now I see everything.", "Pelo Olho de Agamotto! Agora eu vejo tudo.", "¡Por el Ojo de Agamotto! Ahora lo veo todo."]
 move = { do = "nova", name = "Hour Unwound", pose = 3100, size = 66, color = "#5affa0" }
 
 [extra]
@@ -26,17 +26,17 @@ speed = 8
 
 [lines]
 intro = [
-  ["Please don't touch the cloak. It holds grudges longer than I do.", "Não encoste na capa. Ela guarda mais rancor do que eu.", "No toques la capa. Guarda más rencor que yo."],
-  ["I left a cup of tea getting cold in Bleecker Street. Shall we?", "Deixei um chá esfriando na Bleecker Street. Podemos começar?", "Dejé un té enfriándose en Bleecker Street. ¿Empezamos?"],
+  ["I am the Sorcerer Supreme. You should go back home.", "Eu sou o Mago Supremo. É melhor você voltar para casa.", "Soy el Hechicero Supremo. Será mejor que vuelvas a casa."],
+  ["I have seen many futures. In almost all of them, I win.", "Eu vi muitos futuros. Em quase todos, eu venço.", "He visto muchos futuros. En casi todos, gano yo."],
 ]
 taunt = [
-  ["A crude incision. I would have failed you in the first year.", "Que incisão grosseira. Eu te reprovaria no primeiro ano.", "Una incisión torpe. Te habría reprobado en primer año."],
-  ["That spell has a price. You did not read that page, did you?", "Esse feitiço tem um preço. Você pulou essa página, não foi?", "Ese hechizo tiene un precio. Te saltaste esa página, ¿verdad?"],
+  ["Strength alone does not beat magic.", "Só a força não vence a magia.", "La fuerza sola no vence a la magia."],
+  ["All magic has its price. Are you ready to pay?", "Toda magia tem um preço. Está pronto para pagar?", "Toda magia tiene un precio. ¿Vas a pagarlo?"],
 ]
 win = [
-  ["Prognosis: a headache, some humility and a full recovery.", "Prognóstico: dor de cabeça, humildade e recuperação completa.", "Pronóstico: dolor de cabeza, humildad y recuperación total."],
-  ["One rift closed, a few hundred to go. No, no applause.", "Uma fenda fechada, faltam centenas. Não, dispenso aplausos.", "Una grieta cerrada, faltan cientos. No, nada de aplausos."],
+  ["You will be fine. That is a doctor's opinion.", "Você vai ficar bem. É a opinião de um médico.", "Te pondrás bien. Es la opinión de un médico."],
+  ["This dimension is safe once again.", "Esta dimensão está segura mais uma vez.", "Esta dimensión está a salvo una vez más."],
 ]
 low = [
-  ["My hands always shake. Do not mistake that for fear.", "Minhas mãos sempre tremem. Não confunda isso com medo.", "Mis manos siempre tiemblan. No lo confundas con miedo."],
+  ["My hands shake, but my magic does not fail.", "Minhas mãos tremem, mas a minha magia não falha.", "Mis manos tiemblan, pero mi magia no falla."],
 ]

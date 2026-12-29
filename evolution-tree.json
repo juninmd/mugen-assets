@@ -1,14 +1,14 @@
 {
  "chains": [
   {
-   "bytes": 70325655,
+   "bytes": 70323245,
    "id": "Goku_Base",
    "name": "Cadeia do Goku",
    "power": 3000,
    "steps": [
     {
      "accent": "#4ab8ff",
-     "bytes": 7958976,
+     "bytes": 7958556,
      "color": "#4ab8ff",
      "cost_to_end": 3000,
      "cost_to_here": 0,
@@ -25,14 +25,14 @@
      "remaining": 3000,
      "required": false,
      "series": "",
-     "sha256": "ef9a1de2dd5dafad4979b8016cf1a66346b168c8bea841e2a68db91cdb14fc6d",
+     "sha256": "2d96be4c779600ac73b81e4ea8515eba7acfe68ae1d12b9bf296d577ec221063",
      "title": "Goku",
      "zip": "umf/Goku_Base_UMF.zip"
     },
     {
      "accent": "#fff6c8",
      "attack": 1.0,
-     "bytes": 8593947,
+     "bytes": 8593602,
      "color": "#ffd83a",
      "cost": 300,
      "cost_to_end": 2700,
@@ -46,9 +46,9 @@
      "form": null,
      "id": "umf/Goku_SS_UMF",
      "line": {
-      "en": "You made me remember Namek. Bad idea.",
-      "es": "Me hiciste recordar Namek. Mala idea.",
-      "pt": "Você me fez lembrar de Namekusei. Má ideia."
+      "en": "I am the Super Saiyan, Son Goku!",
+      "es": "¡Soy el Super Saiyajin, Son Goku!",
+      "pt": "Eu sou o Super Saiyajin, Son Goku!"
      },
      "override_total": 0,
      "overrides": [],
@@ -58,14 +58,14 @@
      "remaining": 2700,
      "required": true,
      "series": "",
-     "sha256": "ce4d178e0bc50e17e2a06c2dc8121dec4722d0d83ce4bcf361ed701c15b1af6b",
+     "sha256": "0a0703d8b344c54ed2694f3c114e928fde8c634d83f70b89c101ab68c82af182",
      "title": "Goku Super Saiyan",
      "zip": "umf/Goku_SS_UMF.zip"
     },
     {
      "accent": "#8ad8ff",
      "attack": 1.0,
-     "bytes": 8306946,
+     "bytes": 8306672,
      "color": "#ffe04a",
      "cost": 300,
      "cost_to_end": 2400,
@@ -79,9 +79,9 @@
      "form": null,
      "id": "umf/Goku_SS2_UMF",
      "line": {
-      "en": "Hear the crackle? I practiced it where nobody gets tired.",
-      "es": "¿Oyes las chispas? Practiqué donde nadie se cansa.",
-      "pt": "Ouviu o estalo? Treinei onde ninguém se cansa."
+      "en": "This is the power beyond a Super Saiyan!",
+      "es": "¡Este es el poder que supera a un Super Saiyajin!",
+      "pt": "Este é o poder que supera um Super Saiyajin!"
      },
      "override_total": 0,
      "overrides": [],
@@ -91,14 +91,14 @@
      "remaining": 2400,
      "required": true,
      "series": "",
-     "sha256": "c652ea3e550cffb9cb07bf441814b81cea8b97e146c3e65dbac9c8456ee75b44",
+     "sha256": "c6a493336c2953a167d06c5f513e07c6f1be5b07e5c8a67d87683ec715453092",
      "title": "Goku Super Saiyan 2",
      "zip": "umf/Goku_SS2_UMF.zip"
     },
     {
      "accent": "#fff0a0",
      "attack": 1.0,
-     "bytes": 8434779,
+     "bytes": 8434469,
      "color": "#ffc82a",
      "cost": 400,
      "cost_to_end": 2000,
@@ -112,9 +112,9 @@
      "form": null,
      "id": "umf/Goku_SS3_UMF",
      "line": {
-      "en": "Hold on to something. The ocean usually complains.",
-      "es": "Agárrate de algo. El mar suele quejarse.",
-      "pt": "Segure-se em alguma coisa. O mar costuma reclamar."
+      "en": "And this... is to go even further beyond!",
+      "es": "¡Y esto... es para ir aún más allá!",
+      "pt": "E isto... é para ir ainda mais além!"
      },
      "override_total": 0,
      "overrides": [],
@@ -124,14 +124,14 @@
      "remaining": 2000,
      "required": true,
      "series": "",
-     "sha256": "8d9e5025f42808e077dab6e0988326b3ea2b14121bc6fd2c3969ecdce61ad09a",
+     "sha256": "baa3c8891c1d8bcaf0120f564c3794b8abe3c11219ee20495ada56bd1b211c42",
      "title": "Goku Super Saiyan 3",
      "zip": "umf/Goku_SS3_UMF.zip"
     },
     {
      "accent": "#ffc0a0",
      "attack": 1.0,
-     "bytes": 7994633,
+     "bytes": 7994353,
      "color": "#ff4a5a",
      "cost": 500,
      "cost_to_end": 1500,
@@ -145,9 +145,9 @@
      "form": null,
      "id": "umf/Goku_God_UMF",
      "line": {
-      "en": "Five good hearts lent me theirs. I'll return them in one piece.",
-      "es": "Cinco corazones buenos me prestaron el suyo. Los devolveré enteros.",
-      "pt": "Cinco corações bons me emprestaram os seus. Vou devolver inteiros."
+      "en": "My friends' hearts gave me the power of a god!",
+      "es": "¡El corazón de mis amigos me dio el poder de un dios!",
+      "pt": "O coração dos meus amigos me deu o poder de um deus!"
      },
      "override_total": 0,
      "overrides": [],
@@ -157,14 +157,14 @@
      "remaining": 1500,
      "required": true,
      "series": "",
-     "sha256": "9b77a4df47399bfb7d9dd9738d9efe82d0b7b657fa7c5be06f7b3c0ec3e980c9",
+     "sha256": "f9dd5cda9ce6d7115abb571348accf9291762f9f9dcb50cbf32d69ba8fc4fad3",
      "title": "Goku Super Saiyan God",
      "zip": "umf/Goku_God_UMF.zip"
     },
     {
      "accent": "#ffc82a",
      "attack": 1.0,
-     "bytes": 12424877,
+     "bytes": 12424405,
      "color": "#ff3a4a",
      "cost": 500,
      "cost_to_end": 1000,
@@ -178,9 +178,9 @@
      "form": null,
      "id": "umf/Goku_SSJ4_UMF",
      "line": {
-      "en": "I looked at the moon, and it finally knew my name.",
-      "es": "Miré la luna, y por fin supo mi nombre.",
-      "pt": "Olhei para a lua, e ela enfim soube o meu nome."
+      "en": "The Golden Ape's power is mine! Super Saiyan 4!",
+      "es": "¡El poder del simio dorado es mío! ¡Super Saiyajin 4!",
+      "pt": "O poder do macaco dourado é meu! Super Saiyajin 4!"
      },
      "override_total": 0,
      "overrides": [],
@@ -190,14 +190,14 @@
      "remaining": 1000,
      "required": true,
      "series": "",
-     "sha256": "d250c631309e1f59d19592454256ad479142130850b2fea8b8fd98f67fe03167",
+     "sha256": "b07d52b6386032c53058919890cfcd7648fb0ac45af2017e90abfeb869aa77a3",
      "title": "Goku SSJ4",
      "zip": "umf/Goku_SSJ4_UMF.zip"
     },
     {
      "accent": "#e0f8ff",
      "attack": 1.0,
-     "bytes": 8625302,
+     "bytes": 8625074,
      "color": "#3ac8ff",
      "cost": 500,
      "cost_to_end": 500,
@@ -211,9 +211,9 @@
      "form": null,
      "id": "umf/Goku_Blue_UMF",
      "line": {
-      "en": "Anger outside, still water inside. Whis was right.",
-      "es": "Ira por fuera, agua quieta por dentro. Whis tenía razón.",
-      "pt": "Raiva por fora, água parada por dentro. O Whis tinha razão."
+      "en": "The power of a god and a Super Saiyan together!",
+      "es": "¡El poder de un dios y de un Super Saiyajin juntos!",
+      "pt": "O poder de um deus e de um Super Saiyajin juntos!"
      },
      "override_total": 0,
      "overrides": [],
@@ -223,14 +223,14 @@
      "remaining": 500,
      "required": true,
      "series": "",
-     "sha256": "e85070da0d75b402acc5b1d06e316eedda5815c86747ae79c7971e92ac37a6c4",
+     "sha256": "6d9a85a9eeb4ee8f64eef3c17d1c66082f943b5b9b4d6bd882b350d683c62127",
      "title": "Goku Super Saiyan Blue",
      "zip": "umf/Goku_Blue_UMF.zip"
     },
     {
      "accent": "#8ab8ff",
      "attack": 1.0,
-     "bytes": 7986195,
+     "bytes": 7986114,
      "color": "#e0ecff",
      "cost": 500,
      "cost_to_end": 0,
@@ -244,9 +244,9 @@
      "form": null,
      "id": "umf/Goku_UI_UMF",
      "line": {
-      "en": "My head went quiet. Even my stomach did.",
-      "es": "Mi cabeza quedó en silencio. Hasta mi estómago.",
-      "pt": "Minha cabeça ficou quieta. Até minha barriga ficou."
+      "en": "My mind is calm. My body moves on its own.",
+      "es": "Mi mente está en calma. Mi cuerpo se mueve por sí mismo.",
+      "pt": "Minha mente está calma. Meu corpo se move por conta própria."
      },
      "override_total": 0,
      "overrides": [],
@@ -256,7 +256,7 @@
      "remaining": 0,
      "required": true,
      "series": "",
-     "sha256": "b17f77ffb21781277d3f162d7b668ce18f8ece2b827bd327f62cb143e18e6907",
+     "sha256": "0a24b02c0dee7b83467df5ccf8c2e8228fc8448d12110ad70cdec10fb4f8e802",
      "title": "Goku Ultra Instinct",
      "zip": "umf/Goku_UI_UMF.zip"
     }
@@ -274,14 +274,14 @@
    ]
   },
   {
-   "bytes": 13406029,
+   "bytes": 13405629,
    "id": "Vegeta_HD",
    "name": "Cadeia do Vegeta",
    "power": 3000,
    "steps": [
     {
      "accent": "#8ad8ff",
-     "bytes": 815940,
+     "bytes": 815811,
      "color": "#8ad8ff",
      "cost_to_end": 1000,
      "cost_to_here": 0,
@@ -298,14 +298,14 @@
      "remaining": 1000,
      "required": false,
      "series": "",
-     "sha256": "923ce3eb6fe21af2242b93a015cff1158b103ab2092b0bce70df8e35eb2387a8",
+     "sha256": "3ffe3ca66995ee239e5548cc1b5cf2149ef1e3783cbc3fd5d996e489420862fd",
      "title": "Vegeta HD",
      "zip": "umf/Vegeta_HD_UMF.zip"
     },
     {
      "accent": "#ffd24a",
      "attack": 1.0,
-     "bytes": 11262820,
+     "bytes": 11262530,
      "color": "#c83aff",
      "cost": 400,
      "cost_to_end": 1000,
@@ -319,9 +319,9 @@
      "form": null,
      "id": "umf/Vegeta_Majin_UMF",
      "line": {
-      "en": "One little mark, and I stop pretending to be polite.",
-      "es": "Una marquita, y dejo de fingir modales.",
-      "pt": "Uma marquinha, e eu paro de fingir educação."
+      "en": "I will use this evil power to be the strongest!",
+      "es": "¡Usaré este poder maligno para ser el más fuerte!",
+      "pt": "Vou usar este poder maligno para ser o mais forte!"
      },
      "override_total": 1000,
      "overrides": [
@@ -337,14 +337,14 @@
      "remaining": 1000,
      "required": true,
      "series": "",
-     "sha256": "5a5d354d9984609cae122d326d5fd82dd98abba711fc92b4c9e430941f5eb9c8",
+     "sha256": "ebc72a842826d031b36433a0502d75351bd0e69120ea24a363cc52828fdd1e98",
      "title": "Majin Vegeta",
      "zip": "umf/Vegeta_Majin_UMF.zip"
     },
     {
      "accent": "#ffd24a",
      "attack": 0.8,
-     "bytes": 1327269,
+     "bytes": 1327288,
      "color": "#ff4a3a",
      "cost": 600,
      "cost_to_end": 0,
@@ -358,9 +358,9 @@
      "form": 1,
      "id": "umf/Vegeta_HD3_UMF",
      "line": {
-      "en": "No mark, no master. Only the beast and me.",
-      "es": "Sin marca, sin dueño. Solo la bestia y yo.",
-      "pt": "Sem marca, sem dono. Só a fera e eu."
+      "en": "The Golden Ape obeys the prince! Super Saiyan 4!",
+      "es": "¡El simio dorado obedece al príncipe! ¡Super Saiyajin 4!",
+      "pt": "O macaco dourado obedece ao príncipe! Super Saiyajin 4!"
      },
      "override_total": 0,
      "overrides": [],
@@ -370,7 +370,7 @@
      "remaining": 0,
      "required": true,
      "series": "",
-     "sha256": "2590c2f9bf5b82c957bb1ab2855e789fdbccce5a1b93782b500718c5d9c42db3",
+     "sha256": "9d3834e79ea7715738d904d4dd084587084ecbd87fbcb20bb771520fa9babfc8",
      "title": "Vegeta HD 3.0",
      "zip": "umf/Vegeta_HD3_UMF.zip"
     }
@@ -3741,7 +3741,7 @@
   }
  ],
  "totals": {
-  "chain_bytes": 83731684,
+  "chain_bytes": 83728874,
   "chain_zips": 11,
   "chains": 2,
   "cost_overrides": 1,
