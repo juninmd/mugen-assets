@@ -1,7 +1,7 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1036402851,
+  "bytes": 1036402914,
   "cats": {
    "audio": 9233,
    "data": 1201,
@@ -27,7 +27,7 @@
   "heavy": 35,
   "light": 21,
   "maxRatio": 6.68,
-  "rawBytes": 1130465963,
+  "rawBytes": 1130466097,
   "threeD": 4,
   "zips": 158
  },
@@ -8812,7 +8812,7 @@
    "zip": "umf/Vegeta_Majin_UMF.zip"
   },
   {
-   "bytes": 1347263,
+   "bytes": 1347326,
    "cats": {
     "audio": 35,
     "data": 17,
@@ -8841,7 +8841,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 500222,
+     "bytes": 500356,
      "ext": "json",
      "path": "Vegeta_SSJ4_UMF/vegeta_ssj4_umf.json"
     },
@@ -8870,7 +8870,7 @@
    "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
    "preview": "previews/umf/Vegeta_SSJ4_UMF.png",
    "ratio": 1.31,
-   "rawBytes": 1760014,
+   "rawBytes": 1760148,
    "zip": "umf/Vegeta_SSJ4_UMF.zip"
   },
   {

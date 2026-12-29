@@ -22,7 +22,7 @@ var(21) = 70 + floor(44 * Root,fvar(28))
 [State 42250, Damage]
 type = VarSet
 trigger1 = Time = 0
-var(22) = 4 + floor(20 * Root,fvar(28) * Root,fvar(28))
+var(22) = 6 + floor(8 * Root,fvar(28) * Root,fvar(28))
 
 [State 42250, Thickness]
 type = VarSet

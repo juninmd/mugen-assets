@@ -45,6 +45,10 @@ class VegetaKit(unittest.TestCase):
         for name in REMIX["retired"]:
             self.assertNotIn(f'"{name}"', SCRIPTS)
 
+    def test_he_charges_the_beam_with_the_feet_on_the_floor_when_the_foe_is_on_it(self):
+        charge = SCRIPTS.split("[Statedef 42200]")[1].split("[Statedef")[0]
+        self.assertRegex(charge, r"type = PosSet\ntrigger1 = Pos Y > 0\ntrigger2 = Pos Y > -2 && P2Dist Y >= 0\ny = 0")
+
     def test_a_vanished_vegeta_does_not_show_the_face_the_author_keeps_at_9999(self):
         self.assertEqual(re.findall(rf"^(?:anim|value) = {FACE}$", SCRIPTS, re.M), [])
 
