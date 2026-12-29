@@ -110,7 +110,7 @@ fetch "umf/Goku_SS2_UMF.zip" "umf/Goku_SS2_UMF.zip" "c6a493336c2953a167d06c5f513
 fetch "umf/Goku_SS3_UMF.zip" "umf/Goku_SS3_UMF.zip" "baa3c8891c1d8bcaf0120f564c3794b8abe3c11219ee20495ada56bd1b211c42" 8434469
 fetch "umf/Goku_SS_UMF.zip" "umf/Goku_SS_UMF.zip" "0a0703d8b344c54ed2694f3c114e928fde8c634d83f70b89c101ab68c82af182" 8593602
 fetch "umf/Goku_SSJ4_UMF.zip" "umf/Goku_SSJ4_UMF.zip" "b07d52b6386032c53058919890cfcd7648fb0ac45af2017e90abfeb869aa77a3" 12424405
-fetch "umf/Goku_SSJ4_Vision_UMF.zip" "umf/Goku_SSJ4_Vision_UMF.zip" "06c630beebe07abdfd64a95808930659ae98b219160d95b1e5fab21670f7b9c5" 2091278
+fetch "umf/Goku_SSJ4_Vision_UMF.zip" "umf/Goku_SSJ4_Vision_UMF.zip" "610e3e92a4e3c3b7e41a512fd64f2a6a919150debcd0f24980d2fb3187dbca88" 2090984
 fetch "umf/Goku_UI_UMF.zip" "umf/Goku_UI_UMF.zip" "0a24b02c0dee7b83467df5ccf8c2e8228fc8448d12110ad70cdec10fb4f8e802" 7986114
 fetch "umf/GreenArrow_G_UMF.zip" "umf/GreenArrow_G_UMF.zip" "97657a37ec43695643bc7ccc6a87dd1145a6847ecc7627de6eaa973dda0e311d" 13283922
 fetch "umf/Haruki_UMF.zip" "umf/Haruki_UMF.zip" "2330fa5a8878e9572f67afdfbb96cdaef90e98c606fc0dcbba347abec1d4e281" 7154769
@@ -167,10 +167,10 @@ fetch "umf/Tobirama_UMF.zip" "umf/Tobirama_UMF.zip" "4d1b228f67af46b35085f3e4e89
 fetch "umf/Trunks_Future_SS_UMF.zip" "umf/Trunks_Future_SS_UMF.zip" "e28d6c2742b49f6485f57fbf91ac2c4fe58190b10342b46395404a0a852ae73f" 12456884
 fetch "umf/Tsunade_UMF.zip" "umf/Tsunade_UMF.zip" "cf08c726d526fdc69b5a39a89f6944e8e996201eeeb74cd8283b0fb4e42fece0" 7374325
 fetch "umf/Valdric_UMF.zip" "umf/Valdric_UMF.zip" "1e6d8cdf33717f735b7e1229837934626fe38fb3633cab77fc80c8dd5c5319fa" 9934525
-fetch "umf/Vegeta_HD3_UMF.zip" "umf/Vegeta_HD3_UMF.zip" "43263c60032b16fc95cb0117cc3c527528ee291ecc1a3972d5f0a62e1809ef74" 1327452
-fetch "umf/Vegeta_HD_UMF.zip" "umf/Vegeta_HD_UMF.zip" "ad2467ad86b179cbcae70c8c47847e7094da44d7860644af126f3f1f055d1170" 815924
+fetch "umf/Vegeta_HD3_UMF.zip" "umf/Vegeta_HD3_UMF.zip" "9d3834e79ea7715738d904d4dd084587084ecbd87fbcb20bb771520fa9babfc8" 1327288
+fetch "umf/Vegeta_HD_UMF.zip" "umf/Vegeta_HD_UMF.zip" "3ffe3ca66995ee239e5548cc1b5cf2149ef1e3783cbc3fd5d996e489420862fd" 815811
 fetch "umf/Vegeta_Majin_UMF.zip" "umf/Vegeta_Majin_UMF.zip" "ebc72a842826d031b36433a0502d75351bd0e69120ea24a363cc52828fdd1e98" 11262530
-fetch "umf/Vegeta_SSJ4_UMF.zip" "umf/Vegeta_SSJ4_UMF.zip" "04b6d991801d44f9cf081d9af70a266f2215a8596fae55b64b16e0dd90d3a77d" 1347311
+fetch "umf/Vegeta_SSJ4_UMF.zip" "umf/Vegeta_SSJ4_UMF.zip" "cf3956c8d94491e25817a0df8a04fa4d34826d25eca822cd936345bf23a70fef" 1347142
 fetch "umf/Venom_UMF.zip" "umf/Venom_UMF.zip" "e58abd68405a751eb7bcc2d71f9627acc7c811c6cd93ab704ce8eced190f4bf3" 29390222
 fetch "umf/Vespera_UMF.zip" "umf/Vespera_UMF.zip" "eca375757bc63ffcb742c48945f34f4d48558d047c7f24c56596daa642951bec" 642915
 fetch "umf/Volta_UMF.zip" "umf/Volta_UMF.zip" "fedf0bc711797b1e81a3436bbdfe391c215f00ce27b6c5242b09b68cf12d2740" 6778034

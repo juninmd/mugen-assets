@@ -16,6 +16,7 @@ from balance import apply_document  # noqa: E402
 from bundle import LEXICON, profile, speech  # noqa: E402
 from ladder import links  # noqa: E402
 from pack_umf import build as zip_folder  # noqa: E402
+from painted import quiet  # noqa: E402
 from story import AURAS, COUNTS, EMBLEMS, LINE, MOTIVE, bonds, pack_id, read, rivals, three_problem  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -64,7 +65,7 @@ def write_folder(name, found):
     path = os.path.join(ROOT, "umf", pack, f"{pack_id(name)}.json")
     with open(path, encoding="utf-8") as fh:
         layer = json.load(fh)
-    doc = tell(name, layer, found)
+    doc = quiet(name, tell(name, layer, found))
     apply_document(doc, name)
     with open(path, "w", encoding="utf-8") as fh:
         fh.write(json.dumps(doc, indent=2, ensure_ascii=False, sort_keys=True))
@@ -82,15 +83,20 @@ def said(name, found):
     return out if out["rivals"] else {key: value for key, value in out.items() if key != "rivals"}
 
 
+def refreshed(name, layer, found):
+    return quiet(name, {**layer, **said(name, found)})
+
+
 def refresh_folder(name, found):
     path = os.path.join(ROOT, "umf", f"{name}_UMF", f"{pack_id(name)}.json")
     with open(path, encoding="utf-8") as fh:
         text = fh.read()
-    layer, known = json.loads(text), said(name, found)
-    if all(layer.get(key) == value for key, value in known.items()):
+    layer = json.loads(text)
+    today = refreshed(name, layer, found)
+    if today == layer:
         return False
     with open(path, "w", encoding="utf-8") as fh:
-        fh.write(json.dumps({**layer, **known}, **style(text)))
+        fh.write(json.dumps(today, **style(text)))
     zip_folder(f"{name}_UMF")
     return True
 
@@ -104,14 +110,14 @@ def refresh_pack(name, found):
     with zipfile.ZipFile(path) as old:
         text = old.read(entry).decode()
         layer = json.loads(text)
-        known = said(name, found)
-        if all(layer.get(key) == value for key, value in known.items()):
+        today = refreshed(name, layer, found)
+        if today == layer:
             return False
         fd, tmp = tempfile.mkstemp(dir=os.path.dirname(path), suffix=".tmp.zip")
         os.close(fd)
         with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as new:
             for info in old.infolist():
-                data = json.dumps({**layer, **known}, **style(text)).encode() if info.filename == entry else old.read(info)
+                data = json.dumps(today, **style(text)).encode() if info.filename == entry else old.read(info)
                 new.writestr(info, data)
     os.replace(tmp, path)
     return True

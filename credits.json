@@ -1269,10 +1269,10 @@
    "zips": 4
   },
   {
-   "bytes": 3490687,
+   "bytes": 3490241,
    "items": [
     {
-     "bytes": 1327452,
+     "bytes": 1327288,
      "id": "umf/Vegeta_HD3_UMF",
      "kind": "umf",
      "name": "Vegeta_HD3_UMF",
@@ -1282,7 +1282,7 @@
      "zip": "umf/Vegeta_HD3_UMF.zip"
     },
     {
-     "bytes": 815924,
+     "bytes": 815811,
      "id": "umf/Vegeta_HD_UMF",
      "kind": "umf",
      "name": "Vegeta_HD_UMF",
@@ -1292,7 +1292,7 @@
      "zip": "umf/Vegeta_HD_UMF.zip"
     },
     {
-     "bytes": 1347311,
+     "bytes": 1347142,
      "id": "umf/Vegeta_SSJ4_UMF",
      "kind": "umf",
      "name": "Vegeta_SSJ4_UMF",
@@ -2366,10 +2366,10 @@
    "zips": 1
   },
   {
-   "bytes": 2091278,
+   "bytes": 2090984,
    "items": [
     {
-     "bytes": 2091278,
+     "bytes": 2090984,
      "id": "umf/Goku_SSJ4_Vision_UMF",
      "kind": "umf",
      "name": "Goku_SSJ4_Vision_UMF",
@@ -2724,7 +2724,7 @@
    "authors": [
     "OverMind"
    ],
-   "bytes": 3490687,
+   "bytes": 3490241,
    "covers": [
     "previews/umf/Vegeta_HD3_UMF.png",
     "previews/umf/Vegeta_HD_UMF.png",
@@ -2756,7 +2756,7 @@
     "Arkady, NIco & Hyper",
     "Mikel8888"
    ],
-   "bytes": 17962567,
+   "bytes": 17962273,
    "covers": [
     "previews/umf/BlackWidow_UMF.png",
     "previews/umf/Goku_SSJ4_UMF.png",
@@ -2769,7 +2769,7 @@
   }
  ],
  "totals": {
-  "bytes": 1026683331,
+  "bytes": 1026682591,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,

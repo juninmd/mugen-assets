@@ -1,7 +1,7 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1026683331,
+  "bytes": 1026682591,
   "cats": {
    "audio": 9250,
    "data": 1202,
@@ -27,7 +27,7 @@
   "heavy": 32,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1119614737,
+  "rawBytes": 1119607631,
   "threeD": 4,
   "zips": 158
  },
@@ -5154,7 +5154,7 @@
    "zip": "umf/Goku_SSJ4_UMF.zip"
   },
   {
-   "bytes": 2091278,
+   "bytes": 2090984,
    "cats": {
     "audio": 28,
     "data": 11,
@@ -5183,7 +5183,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 819775,
+     "bytes": 816327,
      "ext": "json",
      "path": "Goku_SSJ4_Vision_UMF/goku_ssj4_vision_umf.json"
     },
@@ -5212,7 +5212,7 @@
    "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
    "preview": "previews/umf/Goku_SSJ4_Vision_UMF.png",
    "ratio": 1.38,
-   "rawBytes": 2891032,
+   "rawBytes": 2887584,
    "zip": "umf/Goku_SSJ4_Vision_UMF.zip"
   },
   {
@@ -8626,7 +8626,7 @@
    "zip": "umf/Valdric_UMF.zip"
   },
   {
-   "bytes": 1327452,
+   "bytes": 1327288,
    "cats": {
     "audio": 35,
     "data": 17,
@@ -8655,7 +8655,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 759355,
+     "bytes": 757624,
      "ext": "json",
      "path": "Vegeta_HD3_UMF/vegeta_hd3_umf.json"
     },
@@ -8684,11 +8684,11 @@
    "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
    "preview": "previews/umf/Vegeta_HD3_UMF.png",
    "ratio": 1.51,
-   "rawBytes": 2003924,
+   "rawBytes": 2002193,
    "zip": "umf/Vegeta_HD3_UMF.zip"
   },
   {
-   "bytes": 815924,
+   "bytes": 815811,
    "cats": {
     "audio": 35,
     "data": 20,
@@ -8717,7 +8717,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 379063,
+     "bytes": 377859,
      "ext": "json",
      "path": "Vegeta_HD_UMF/vegeta_hd_umf.json"
     },
@@ -8746,7 +8746,7 @@
    "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
    "preview": "previews/umf/Vegeta_HD_UMF.png",
    "ratio": 1.43,
-   "rawBytes": 1164692,
+   "rawBytes": 1163488,
    "zip": "umf/Vegeta_HD_UMF.zip"
   },
   {
@@ -8812,7 +8812,7 @@
    "zip": "umf/Vegeta_Majin_UMF.zip"
   },
   {
-   "bytes": 1347311,
+   "bytes": 1347142,
    "cats": {
     "audio": 35,
     "data": 17,
@@ -8841,7 +8841,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 500507,
+     "bytes": 499784,
      "ext": "json",
      "path": "Vegeta_SSJ4_UMF/vegeta_ssj4_umf.json"
     },
@@ -8870,7 +8870,7 @@
    "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
    "preview": "previews/umf/Vegeta_SSJ4_UMF.png",
    "ratio": 1.31,
-   "rawBytes": 1760299,
+   "rawBytes": 1759576,
    "zip": "umf/Vegeta_SSJ4_UMF.zip"
   },
   {

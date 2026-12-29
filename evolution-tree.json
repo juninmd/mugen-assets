@@ -274,14 +274,14 @@
    ]
   },
   {
-   "bytes": 13405906,
+   "bytes": 13405629,
    "id": "Vegeta_HD",
    "name": "Cadeia do Vegeta",
    "power": 3000,
    "steps": [
     {
      "accent": "#8ad8ff",
-     "bytes": 815924,
+     "bytes": 815811,
      "color": "#8ad8ff",
      "cost_to_end": 1000,
      "cost_to_here": 0,
@@ -298,7 +298,7 @@
      "remaining": 1000,
      "required": false,
      "series": "",
-     "sha256": "ad2467ad86b179cbcae70c8c47847e7094da44d7860644af126f3f1f055d1170",
+     "sha256": "3ffe3ca66995ee239e5548cc1b5cf2149ef1e3783cbc3fd5d996e489420862fd",
      "title": "Vegeta HD",
      "zip": "umf/Vegeta_HD_UMF.zip"
     },
@@ -344,7 +344,7 @@
     {
      "accent": "#ffd24a",
      "attack": 0.8,
-     "bytes": 1327452,
+     "bytes": 1327288,
      "color": "#ff4a3a",
      "cost": 600,
      "cost_to_end": 0,
@@ -370,7 +370,7 @@
      "remaining": 0,
      "required": true,
      "series": "",
-     "sha256": "43263c60032b16fc95cb0117cc3c527528ee291ecc1a3972d5f0a62e1809ef74",
+     "sha256": "9d3834e79ea7715738d904d4dd084587084ecbd87fbcb20bb771520fa9babfc8",
      "title": "Vegeta HD 3.0",
      "zip": "umf/Vegeta_HD3_UMF.zip"
     }
@@ -3741,7 +3741,7 @@
   }
  ],
  "totals": {
-  "chain_bytes": 83729151,
+  "chain_bytes": 83728874,
   "chain_zips": 11,
   "chains": 2,
   "cost_overrides": 1,
