@@ -1,0 +1,30 @@
+[Statedef 580]
+type = A
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 580
+sprpriority = 4
+
+[State 580, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 580, End]
+type = DestroySelf
+trigger1 = AnimTime = 0
+
+[Statedef 3411]
+type = A
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 3413
+sprpriority = 4
+
+[State 3411, End]
+type = DestroySelf
+trigger1 = AnimTime = 0

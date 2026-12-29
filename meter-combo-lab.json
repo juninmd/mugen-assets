@@ -7406,7 +7406,7 @@
     {
      "c": 1000,
      "d": 317.9,
-     "i": "~D, DF, F, x+y",
+     "i": "~D, DF, F, y+a",
      "id": 1,
      "n": "Goku SSJ4 Vision Spirit Cataclysm",
      "roi": 317.9
@@ -7426,7 +7426,7 @@
     {
      "c": 1000,
      "d": 317.9,
-     "i": "~D, DF, F, x+y",
+     "i": "~D, DF, F, y+a",
      "id": 1,
      "k": "super",
      "n": "Goku SSJ4 Vision Spirit Cataclysm"

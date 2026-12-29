@@ -3057,7 +3057,7 @@
     "t": "~236x ~d, df, f, x star burst akio umf special"
    },
    {
-    "c": 28,
+    "c": 27,
     "example": {
      "f": "Akio_UMF",
      "i": "~D, DF, F, x+y",
@@ -3939,6 +3939,17 @@
    {
     "c": 1,
     "example": {
+     "f": "Goku_SSJ4_Vision_UMF",
+     "i": "~D, DF, F, y+a",
+     "k": "super",
+     "n": "Goku SSJ4 Vision Spirit Cataclysm"
+    },
+    "p": "~236y+a",
+    "t": "~236y+a ~d, df, f, y+a goku ssj4 vision spirit cataclysm goku ssj4 vision umf super"
+   },
+   {
+    "c": 1,
+    "example": {
      "f": "BlackWidow_UMF",
      "i": "~B, DB, D, DF, F, x+y",
      "k": "super",
@@ -4253,7 +4264,7 @@
  },
  "totals": {
   "archetypes": 7,
-  "commands": 109,
+  "commands": 110,
   "elements": 7,
   "glossaryTerms": 86,
   "kinds": 4,

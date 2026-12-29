@@ -1,0 +1,422 @@
+[Statedef 3600]
+type = A
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 9999
+sprpriority = 3
+
+[State 3600, The First Echo Costs Ki]
+type = PowerAdd
+trigger1 = Time = 0 && PrevStateNo != 3601
+value = -700
+
+[State 3600, Count From The First Echo]
+type = VarSet
+trigger1 = Time = 0 && PrevStateNo != 3601
+var(32) = 0
+
+[State 3600, Out Of Phase]
+type = NotHitBy
+trigger1 = 1
+value = SCA
+time = 2
+
+[State 3600, Vanish Sound]
+type = PlaySnd
+trigger1 = Time = 0
+value = S5,22
+volume = 40
+
+[State 3600, He Leaves An Echo]
+type = Explod
+trigger1 = Time = 0
+anim = 3601 + var(32)
+id = 3600
+pos = 0,0
+sprpriority = 1
+removetime = 14
+bindtime = 1
+ownpal = 0
+trans = addalpha
+alpha = 110,140
+
+[State 3600, Flash]
+type = Explod
+trigger1 = Time = 0
+anim = 580
+id = 580
+pos = 0,-40
+sprpriority = 4
+removetime = -2
+bindtime = 1
+ownpal = 1
+scale = .4,.4
+
+[State 3600, A New Side Every Time]
+type = PosAdd
+trigger1 = Time = 2 && NearestFoe,Alive
+x = (NearestFoe,Pos X - Pos X) * Facing + ifelse(var(32) = 0, -34, 34)
+y = NearestFoe,ScreenPos Y - ScreenPos Y - ifelse(var(32) = 2, 34, 0)
+
+[State 3600, Never Below The Floor]
+type = PosSet
+trigger1 = Pos Y > 0
+y = 0
+
+[State 3600, Face The Foe]
+type = Turn
+trigger1 = Time = 3 && (NearestFoe,Pos X - Pos X) * Facing < 0
+
+[State 3600, The Last Echo Strikes From Above]
+type = ChangeState
+trigger1 = Time = 3 && var(32) >= 5
+value = 3621
+
+[State 3600, Strike]
+type = ChangeState
+trigger1 = Time = 3
+value = 3601
+
+[Statedef 3601]
+type = A
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 3601 + var(32)
+sprpriority = 3
+
+[State 3601, Flash]
+type = Explod
+trigger1 = Time = 0
+anim = 580
+id = 580
+pos = 0,-40
+sprpriority = 4
+removetime = -2
+bindtime = 1
+ownpal = 1
+scale = .4,.4
+
+[State 3601, Shout]
+type = PlaySnd
+trigger1 = Time = 0
+value = 0,ifelse(var(32) % 2 = 0, 0, 2)
+volume = 200
+
+[State 3601, Out Of Phase]
+type = NotHitBy
+trigger1 = 1
+value = SCA
+time = 1
+
+[State 3601, Through The Foe]
+type = PlayerPush
+trigger1 = 1
+value = 0
+
+[State 3601, Echo Blow]
+type = HitDef
+trigger1 = Time = 0
+attr = A, SA
+animtype = medium
+damage = 34,6
+hitflag = MAFDE
+guardflag = MA
+pausetime = 3,8
+sparkxy = -10,-50
+hitsound = 1,0
+guardsound = 6,0
+ground.type = High
+ground.slidetime = 6
+ground.hittime = 26
+air.hittime = 34
+ground.velocity = -.5,-2.2
+air.velocity = -.5,-2.2
+yaccel = .16
+fall = 0
+air.juggle = 0
+getpower = 0,0
+sprpriority = 2
+
+[State 3601, Next Echo]
+type = VarAdd
+trigger1 = Time = 7
+var(32) = 1
+
+[State 3601, Nothing There]
+type = ChangeState
+trigger1 = Time >= 7 && (!MoveContact || !(NearestFoe,Alive))
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1
+
+[State 3601, Go On]
+type = ChangeState
+trigger1 = Time >= 7
+value = 3600
+
+[Statedef 3620]
+type = A
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 9999
+poweradd = -300
+sprpriority = 3
+
+[State 3620, Out Of Phase]
+type = NotHitBy
+trigger1 = 1
+value = SCA
+time = 2
+
+[State 3620, Vanish Sound]
+type = PlaySnd
+trigger1 = Time = 0
+value = S5,22
+volume = 50
+
+[State 3620, Flash]
+type = Explod
+trigger1 = Time = 0
+anim = 580
+id = 580
+pos = 0,-40
+sprpriority = 4
+removetime = -2
+bindtime = 1
+ownpal = 1
+scale = .5,.5
+
+[State 3620, Right Above The Foe]
+type = PosAdd
+trigger1 = Time = 4 && NearestFoe,Alive
+x = (NearestFoe,Pos X - Pos X) * Facing - 14
+y = NearestFoe,ScreenPos Y - ScreenPos Y - 96
+
+[State 3620, Strike]
+type = ChangeState
+trigger1 = Time = 5
+value = 3621
+
+[Statedef 3621]
+type = A
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 3621
+sprpriority = 3
+
+[State 3621, From Above After The Dance]
+type = PosAdd
+trigger1 = Time = 0 && PrevStateNo = 3600 && NearestFoe,Alive
+x = (NearestFoe,Pos X - Pos X) * Facing - 14
+y = NearestFoe,ScreenPos Y - ScreenPos Y - 90
+
+[State 3621, Flash]
+type = Explod
+trigger1 = Time = 1
+anim = 580
+id = 580
+pos = 0,-40
+sprpriority = 4
+removetime = -2
+bindtime = 1
+ownpal = 1
+scale = .5,.5
+
+[State 3621, Shout]
+type = PlaySnd
+trigger1 = Time = 2
+value = 33,0
+volume = 999
+
+[State 3621, Out Of Phase]
+type = NotHitBy
+trigger1 = Time < 8
+value = SCA
+time = 1
+
+[State 3621, Dive]
+type = VelSet
+trigger1 = Time >= 3 && !MoveContact
+x = ifelse(NearestFoe,Alive, Max(Min(((NearestFoe,Pos X - Pos X) * Facing - 10) * .3, 14), -14), 0)
+y = 18
+
+[State 3621, Bounce Off]
+type = VelSet
+trigger1 = MoveContact = 1
+x = -2.5
+y = -5
+
+[State 3621, Fall]
+type = VelAdd
+trigger1 = MoveContact > 1
+y = .45
+
+[State 3621, Smash]
+type = HitDef
+trigger1 = Time = 3
+attr = A, SA
+animtype = heavy
+damage = ifelse(PrevStateNo = 3600, 110, 70),10
+hitflag = MAFDE
+guardflag = MA
+pausetime = 6,10
+sparkxy = -10,-50
+hitsound = S5,12
+guardsound = 6,0
+ground.type = Low
+ground.slidetime = 14
+ground.hittime = 22
+ground.velocity = -2,-6
+air.velocity = -1,16
+fall = 1
+fall.recover = 0
+fall.yvelocity = -8
+air.juggle = 0
+getpower = 40,10
+sprpriority = 2
+envshake.time = 14
+envshake.ampl = -7
+fall.envshake.time = 14
+fall.envshake.ampl = -8
+
+[State 3621, Land]
+type = ChangeState
+trigger1 = Time > 3 && Pos Y >= 0 && Vel Y > 0
+value = 52
+
+[State 3621, Free To Go On]
+type = ChangeState
+trigger1 = MoveContact > 14
+value = 50
+ctrl = 1
+
+[Statedef 3640]
+type = U
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 9999
+poweradd = -300
+sprpriority = 3
+
+[State 3640, Out Of Phase]
+type = NotHitBy
+trigger1 = 1
+value = SCA
+time = 2
+
+[State 3640, Vanish Sound]
+type = PlaySnd
+trigger1 = Time = 0
+value = S5,22
+volume = 50
+
+[State 3640, Flash]
+type = Explod
+trigger1 = Time = 0
+anim = 580
+id = 580
+pos = 0,-40
+sprpriority = 4
+removetime = -2
+bindtime = 1
+ownpal = 1
+scale = .5,.5
+
+[State 3640, Behind The Foe]
+type = PosAdd
+trigger1 = Time = 4 && NearestFoe,Alive
+x = (NearestFoe,Pos X - Pos X) * Facing + ifelse((NearestFoe,Pos X - Pos X) * Facing > 0, 36, -36)
+y = NearestFoe,ScreenPos Y - ScreenPos Y
+
+[State 3640, Never Below The Floor]
+type = PosSet
+trigger1 = Pos Y > 0
+y = 0
+
+[State 3640, Face The Foe]
+type = Turn
+trigger1 = Time = 5 && (NearestFoe,Pos X - Pos X) * Facing < 0
+
+[State 3640, Strike]
+type = ChangeState
+trigger1 = Time = 5
+value = 3641
+
+[Statedef 3641]
+type = U
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 3641
+sprpriority = 3
+
+[State 3641, Flash]
+type = Explod
+trigger1 = Time = 0
+anim = 580
+id = 580
+pos = 0,-40
+sprpriority = 4
+removetime = -2
+bindtime = 1
+ownpal = 1
+scale = .5,.5
+
+[State 3641, Shout]
+type = PlaySnd
+trigger1 = Time = 1
+value = 0,3
+volume = 200
+
+[State 3641, Out Of Phase]
+type = NotHitBy
+trigger1 = Time < 6
+value = SCA
+time = 1
+
+[State 3641, Kick In The Back]
+type = HitDef
+trigger1 = Time = 1
+attr = S, SA
+animtype = heavy
+damage = 80,10
+hitflag = MAFDE
+guardflag = MA
+pausetime = 7,12
+sparkxy = -10,-50
+hitsound = S5,12
+guardsound = 6,0
+ground.type = High
+ground.slidetime = 14
+ground.hittime = 24
+air.hittime = 30
+ground.velocity = -9,-5
+air.velocity = -9,-5
+yaccel = .35
+fall = 1
+fall.recover = 0
+air.juggle = 0
+getpower = 40,10
+sprpriority = 2
+envshake.time = 10
+envshake.ampl = -5
+
+[State 3641, Done]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1

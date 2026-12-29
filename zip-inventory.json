@@ -1,33 +1,33 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1035055271,
+  "bytes": 1036576245,
   "cats": {
-   "audio": 9198,
-   "data": 1184,
+   "audio": 9207,
+   "data": 1185,
    "defs": 72,
    "model3d": 6,
    "other": 0,
-   "sprites": 89659
+   "sprites": 89773
   },
   "ext": {
-   "act": 615,
+   "act": 616,
    "def": 36,
    "glb": 6,
    "json": 250,
    "md": 101,
    "mp3": 17,
-   "ogg": 8959,
-   "png": 89659,
+   "ogg": 8968,
+   "png": 89773,
    "sff": 36,
    "txt": 218,
    "wav": 222
   },
-  "files": 100119,
+  "files": 100243,
   "heavy": 35,
-  "light": 21,
+  "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1128704885,
+  "rawBytes": 1130342827,
   "threeD": 4,
   "zips": 157
  },
@@ -5154,65 +5154,65 @@
    "zip": "umf/Goku_SSJ4_UMF.zip"
   },
   {
-   "bytes": 570585,
+   "bytes": 2091559,
    "cats": {
-    "audio": 19,
-    "data": 10,
+    "audio": 28,
+    "data": 11,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 170
+    "sprites": 284
    },
-   "excerpt": "Goku SSJ4 Vision UMF\nExact migration of the M.U.G.E.N pack Goku_SSJ4_Vision (chars/Goku_SSJ4_Vision.zip, by _Vision) made with ultimate-mugen tools/mugen2umf: original states, commands and animations load through the same engine path as the",
+   "excerpt": "Goku SSJ4 Vision UMF\nMigration of the M.U.G.E.N pack Goku_SSJ4_Vision (by _Vision) made with ultimate-mugen tools/mugen2umf. Art and sounds belong to the pack's author; personal, non-commercial use. A few effects come from Goku_SSJ4_UMF, cr",
    "ext": {
-    "act": 5,
+    "act": 6,
     "json": 2,
     "md": 2,
-    "ogg": 16,
-    "png": 170,
+    "ogg": 25,
+    "png": 284,
     "txt": 1,
     "wav": 3
    },
-   "files": 199,
+   "files": 323,
    "flags": {
     "3d": false,
     "heavy": false,
-    "light": true,
+    "light": false,
     "voice": false
    },
    "kind": "umf",
    "largest": [
     {
-     "bytes": 697442,
+     "bytes": 819824,
      "ext": "json",
      "path": "Goku_SSJ4_Vision_UMF/goku_ssj4_vision_umf.json"
     },
     {
-     "bytes": 32519,
-     "ext": "ogg",
-     "path": "Goku_SSJ4_Vision_UMF/sprites/snd_44_0.ogg"
-    },
-    {
-     "bytes": 26063,
+     "bytes": 36375,
      "ext": "png",
-     "path": "Goku_SSJ4_Vision_UMF/sprites/s9990_0.png"
+     "path": "Goku_SSJ4_Vision_UMF/sprites/s3350_1.png"
     },
     {
-     "bytes": 15196,
-     "ext": "json",
-     "path": "Goku_SSJ4_Vision_UMF/sprites/meta.json"
-    },
-    {
-     "bytes": 13364,
+     "bytes": 34522,
      "ext": "png",
-     "path": "Goku_SSJ4_Vision_UMF/sprites/s9797_0.png"
+     "path": "Goku_SSJ4_Vision_UMF/sprites/s3350_2.png"
+    },
+    {
+     "bytes": 33861,
+     "ext": "png",
+     "path": "Goku_SSJ4_Vision_UMF/sprites/s3355_35.png"
+    },
+    {
+     "bytes": 32538,
+     "ext": "png",
+     "path": "Goku_SSJ4_Vision_UMF/sprites/s3355_40.png"
     }
    ],
    "name": "Goku_SSJ4_Vision_UMF",
    "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
    "preview": "previews/umf/Goku_SSJ4_Vision_UMF.png",
-   "ratio": 2.2,
-   "rawBytes": 1253139,
+   "ratio": 1.38,
+   "rawBytes": 2891081,
    "zip": "umf/Goku_SSJ4_Vision_UMF.zip"
   },
   {

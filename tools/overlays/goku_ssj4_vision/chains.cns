@@ -1,0 +1,61 @@
+[Statedef -1]
+
+[State -1, Chain Into B]
+type = ChangeState
+value = 201
+triggerall = command = "b" && command != "holddown" && StateType != A
+trigger1 = StateNo = 200 && MoveContact
+
+[State -1, Chain Into C]
+type = ChangeState
+value = 202
+triggerall = command = "c" && command != "holddown" && StateType != A
+trigger1 = StateNo = [200,201] && MoveContact
+
+[State -1, Chain Into X]
+type = ChangeState
+value = 210
+triggerall = command = "x" && command != "holddown" && StateType != A
+trigger1 = StateNo = [200,202] && MoveContact
+
+[State -1, Chain Into Y]
+type = ChangeState
+value = 230
+triggerall = command = "y" && command != "holddown" && StateType != A
+trigger1 = StateNo = [200,210] && MoveContact
+
+[State -1, Chain Into Z]
+type = ChangeState
+value = 240
+triggerall = command = "z" && command != "holddown" && StateType != A
+trigger1 = StateNo = [200,230] && MoveContact
+
+[State -1, Air Chain Into B]
+type = ChangeState
+value = 601
+triggerall = command = "b" && StateType = A
+trigger1 = StateNo = 600 && MoveContact
+
+[State -1, Air Chain Into C]
+type = ChangeState
+value = 602
+triggerall = command = "c" && StateType = A
+trigger1 = StateNo = [600,601] && MoveContact
+
+[State -1, Air Chain Into X]
+type = ChangeState
+value = 610
+triggerall = command = "x" && StateType = A
+trigger1 = StateNo = [600,602] && MoveContact
+
+[State -1, Air Chain Into Y]
+type = ChangeState
+value = 611
+triggerall = command = "y" && StateType = A
+trigger1 = StateNo = [600,610] && MoveContact
+
+[State -1, Air Chain Into Z]
+type = ChangeState
+value = 612
+triggerall = command = "z" && StateType = A
+trigger1 = StateNo = [600,611] && MoveContact

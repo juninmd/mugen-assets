@@ -3,7 +3,7 @@
 CNS patches layered on the exact migration of a `chars/` fighter with `mugen2umf convert ... --extra tools/overlays/<name>_extra.json` (ultimate-mugen). An entry of `scripts.cns` in the extra file is read from this folder.
 
 - `goku_ssj4_extra.json` rebuilds `umf/Goku_SSJ4_UMF` from `chars/Goku_SS4.zip`, which now lives in the git history: `python -c "import sys; sys.path.insert(0, 'tools/native'); from original import original; print(original('Goku_SS4'))"` prints the path of a copy.
-- `goku_ssj4_vision_extra.json` and the `goku_ssj4_vision_*.cns` files belong to `umf/Goku_SSJ4_Vision_UMF`.
+- `goku_ssj4_vision_extra.json` and the `goku_ssj4_vision/` folder belong to `umf/Goku_SSJ4_Vision_UMF`: `python tools/overlays/layer.py goku_ssj4_vision`, then `python tools/pack_umf.py Goku_SSJ4_Vision_UMF`. No M.U.G.E.N zip is needed. See [Goku SSJ4 Vision](#goku-ssj4-vision).
 
 The engine tests of ultimate-mugen play some of these files. Its `fighters.lock.json` pins them in `scripts`, so after changing one run `node scripts/fetch-fighters.mjs --pin <commit>` there.
 
@@ -32,3 +32,24 @@ Every ability has one input of its own and no two inputs share an ability. `tool
 | `goku_ssj4_ki_barrage.cns` | Ki Barrage (hold `z`): shots for as long as the button is held, 40 power each, 200 to start. Every one chases `NearestFoe` at any side and height |
 | `goku_ssj4_zanzoken_counter.cns` | Zanzoken Counter (down and `x`, free): for 28 ticks any blow or shot hits only an afterimage, and he answers from behind. If nothing comes he is open for 12 ticks |
 | `goku_ssj4_forms.cns` | palette of each transformation: Limit Breaker and Super Saiyan 5 |
+
+## Goku SSJ4 Vision
+
+`layer.py` reads the scripts, commands, animations, palettes and art borrowed from `Goku_SSJ4_UMF` in the extra file and writes them over the pack. Running it twice gives the same pack. A `cns` entry is a file of this folder, or `{"from", "states", "replace"}` to reuse states of an overlay above with other numbers.
+
+| File | Changes |
+|---|---|
+| `speed.cns`, `chains.cns` | faster walk, run and blows; double tap runs, dashes back, dashes in the air and bursts in flight |
+| `flight.cns` | flight that `x+a` or the floor ends |
+| `routes.cns` | inputs, combo cancels and AI entries |
+| `charge_ki.cns` | hold Start to charge ki |
+| teleport of `goku_ssj4_ki_teleport.cns` | the same teleport as Goku SSJ4: hold `x+y` and aim, farther the longer it is held |
+| `kamehameha.cns`, `flash.cns` | the only Kamehameha (hold `b+c`, 400 power and more while it charges): from blue to the red x10, to the end of the stage. `x+y` while it charges moves him to the other side of the foe |
+| `dragon_fist.cns` | Dragon Fist (`x+z`, 1000 power): chases the foe at any distance and height until it lands |
+| `genki_dama.cns` | Genki Dama (hold `y+z`, 1000 power): he rises 300 px, three times the old height, with a sphere three times as wide that homes on the foe |
+| `echo_combos.cns` | teleport combos: Echo Dance (`a+b`), Echo Drop (down and `a+b`), Blow From Behind (back and `a+b`) and the Zanzoken counter (`y+b`) |
+| `echo_legion.cns` | Echo Legion (`a+c`, only as Super Saiyan 5, 1500 power) |
+| `taunts.cns` | three taunts that give ki: Start with forward, back or down |
+| `forms.cns` | silver palette of Super Saiyan 5 |
+
+`cns_compat.rs` of ultimate-mugen rewrites an `AngleDraw` scale that holds `Sin(` at load, so the sphere of `genki_dama.cns` uses `Cos(`.

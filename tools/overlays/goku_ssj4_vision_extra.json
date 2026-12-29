@@ -1,1 +1,1048 @@
-{"form":"Lua Dourada","awakening":{"element":"ki","emblem":"ape","color":"#e03020","accent":"#ffe08a"},"mugenRoutes":[{"id":"charge_ki","input":"/s","state":90200,"name":"Charge Ki (R)"},{"id":"after_image","input":"x+y","state":90300,"cost":200,"name":"After Image"}]}
+{
+ "pack": "Goku_SSJ4_Vision_UMF",
+ "donor": "Goku_SSJ4_UMF",
+ "bodyScale": 1.4,
+ "cns": [
+  "goku_ssj4_vision/flight.cns",
+  "goku_ssj4_vision/routes.cns",
+  "goku_ssj4_vision/speed.cns",
+  "goku_ssj4_vision/chains.cns",
+  "goku_ssj4_vision/charge_ki.cns",
+  {
+   "from": "goku_ssj4_ki_teleport.cns",
+   "states": [1350, 1351],
+   "replace": [
+    ["anim = 7400", "anim = 3132"]
+   ]
+  },
+  "goku_ssj4_vision/flash.cns",
+  "goku_ssj4_vision/kamehameha.cns",
+  {
+   "from": "goku_ssj4_beam_muzzle.cns",
+   "states": [1480],
+   "replace": [
+    ["trigger2 = Root,NumHelper(1750) + Root,NumHelper(1850) = 0", "trigger2 = Root,NumHelper(1850) = 0"],
+    ["[State 1480, Shade]", "[State 1480, Shade]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(30) = Parent,fvar(30)\n\n[State 1480, Shade]"],
+    ["[State 1480, Size]", "[State 1480, How Red It Is]\ntype = PalFX\ntrigger1 = fvar(30) > .05\ntime = 2\nadd = floor(90 * fvar(30)),floor(-60 * fvar(30)),floor(-90 * fvar(30))\nmul = 256,floor(256 - 140 * fvar(30)),floor(256 - 170 * fvar(30))\n\n[State 1480, Size]"],
+    ["anim = 1050", "anim = 3131"],
+    ["256 - (Time - var(21) - 4) * 16, 256), 256", "190 - (Time - var(21) - 4) * 12, 190), 256"]
+   ]
+  },
+  {
+   "from": "goku_ssj4_beam_stream.cns",
+   "states": [1481, 1485],
+   "replace": [
+    ["trigger2 = Root,NumHelper(1750) + Root,NumHelper(1850) = 0", "trigger2 = Root,NumHelper(1850) = 0"],
+    ["value = 1 + Root,fvar(2) + Root,fvar(3)", "value = 1"],
+    ["[State 1481, Shade]", "[State 1481, Shade]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(30) = Parent,fvar(30)\n\n[State 1481, Shade]"],
+    ["[State 1481, Size]", "[State 1481, How Red It Is]\ntype = PalFX\ntrigger1 = fvar(30) > .05\ntime = 2\nadd = floor(90 * fvar(30)),floor(-60 * fvar(30)),floor(-90 * fvar(30))\nmul = 256,floor(256 - 140 * fvar(30)),floor(256 - 170 * fvar(30))\n\n[State 1481, Size]"],
+    ["[State 1485, Shade]", "[State 1485, Shade]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(30) = Parent,fvar(30)\n\n[State 1485, Shade]"],
+    ["[State 1485, Size]", "[State 1485, How Red It Is]\ntype = PalFX\ntrigger1 = fvar(30) > .05\ntime = 2\nadd = floor(90 * fvar(30)),floor(-60 * fvar(30)),floor(-90 * fvar(30))\nmul = 256,floor(256 - 140 * fvar(30)),floor(256 - 170 * fvar(30))\n\n[State 1485, Size]"],
+    ["Time > var(21) - 2 && NumHelper(590) = 0", "0"],
+    ["256 - (Time - var(21) - 4) * 16, 256), 256", "190 - (Time - var(21) - 4) * 12, 190), 256"]
+   ]
+  },
+  "goku_ssj4_vision/dragon_fist.cns",
+  {
+   "from": "goku_ssj4_dragon_fist_finish.cns",
+   "states": [3210],
+   "replace": [
+    ["[Statedef 3210]", "[Statedef 3215]"],
+    ["[State 3210", "[State 3215"],
+    ["value = 3210", "value = 3215"],
+    ["alpha = 200 - var(0) * 5", "alpha = 150 - var(0) * 4"]
+   ]
+  },
+  "goku_ssj4_vision/genki_dama.cns",
+  {
+   "from": "goku_ssj4_genki_dama_sphere.cns",
+   "states": [3110, 3120],
+   "replace": [
+    ["/ 540", "/ 225"],
+    ["10 + 95 * Root,fvar(30) + Root,fvar(29) * (.56 * (Root,StageFrontEdgeDist + Root,StageBackEdgeDist) - 105)", "20 + 95 * Root,fvar(30) + 230 * Root,fvar(29)"],
+    ["scale = 1 / (1 + 2 * fvar(8))", "scale = 1 / (2.5 + 1.4 * fvar(8))"],
+    ["trigger1 = fvar(8) > 0\nscale", "trigger1 = 1\nscale"],
+    ["anim = 3111", "anim = 3132"],
+    ["anim = 3112", "anim = 3133"],
+    ["anim = 3113", "anim = 3134"],
+    ["scale = 4,4\ntrans = add", "scale = 3,3\ntrans = addalpha\nalpha = 80,256"],
+    ["Sin(Time * .5)", "Cos(Time * .5)"],
+    ["\nfvar(9) = fvar(0)\n", "\nfvar(9) = 1 * fvar(0)\n"]
+   ]
+  },
+  {
+   "from": "goku_ssj4_genki_dama_burst.cns",
+   "states": [3121],
+   "replace": [
+    ["/ 540", "/ 225"],
+    ["2100 * fvar(8) * fvar(8)", "2000 * fvar(8) * fvar(8)"],
+    ["anim = 3113", "anim = 3134"],
+    ["scale = fvar(0) / 60, fvar(0) / 60\ntrans = add", "scale = fvar(0) / 60, fvar(0) / 60\ntrans = addalpha\nalpha = 60,256"]
+   ]
+  },
+  "goku_ssj4_vision/echo_combos.cns",
+  "goku_ssj4_vision/echo_legion.cns",
+  {
+   "from": "goku_ssj4_ki_barrage.cns",
+   "states": [3400, 3410],
+   "replace": [
+    ["value = S0,21", "value = 0,2"],
+    ["Time % 60 = 4", "Time = 4"],
+    ["size.xscale = .13*Helper(999999),Fvar(16)", "size.xscale = 1.2"],
+    ["size.yscale = .13*Helper(999999),Fvar(16)", "size.yscale = 1.2"],
+    ["command != \"hold_z\" && (command != \"hold_y\" || command != \"holddown\")", "command != \"ki_barrage\""],
+    ["anim = 405", "anim = 3405"],
+    ["value = 410", "value = 3411"]
+   ]
+  },
+  {
+   "from": "goku_ssj4_zanzoken_counter.cns",
+   "states": [3500, 3501, 3502],
+   "replace": [
+    ["value = S0,17", "value = 0,3"],
+    ["anim = 7010", "anim = 3413"]
+   ]
+  },
+  {
+   "from": "goku_ssj4_aimed_kick.cns",
+   "states": [610, 3350, 3303],
+   "replace": [
+    ["[Statedef 610]", "[Statedef 615]"],
+    ["[State 610", "[State 615"],
+    ["anim = 3301", "anim = 6150"],
+    ["value = S0,12", "value = 0,1"],
+    ["anim = 7010", "anim = 3413"],
+    ["anim = 3302", "anim = 3350"],
+    ["value = S40,1", "value = S5,8"],
+    ["anim = 47", "anim = 3303"]
+   ]
+  },
+  "goku_ssj4_vision/taunts.cns",
+  "goku_ssj4_vision/forms.cns"
+ ],
+ "commands": [
+  {
+   "name": "umf_charge_ki",
+   "input": "/s",
+   "time": 15,
+   "buffer": 1,
+   "state": 90200,
+   "display": "Charge Ki"
+  },
+  {
+   "name": "UU",
+   "input": "U, U",
+   "time": 10,
+   "buffer": 1
+  },
+  {
+   "name": "DD",
+   "input": "D, D",
+   "time": 10,
+   "buffer": 1
+  },
+  {
+   "name": "hold_x",
+   "input": "/x",
+   "time": 1,
+   "buffer": 1
+  },
+  {
+   "name": "hold_y",
+   "input": "/y",
+   "time": 1,
+   "buffer": 1
+  },
+  {
+   "name": "ki_teleport",
+   "input": "/x+y",
+   "time": 1,
+   "buffer": 1,
+   "state": 1350,
+   "display": "Shunkan Ido (hold and aim)"
+  },
+  {
+   "name": "kamehameha_hold",
+   "input": "/b+c",
+   "time": 1,
+   "buffer": 1,
+   "state": 1800,
+   "display": "Kamehameha to x10 (hold)",
+   "cost": 400
+  },
+  {
+   "name": "dragon_fist",
+   "input": "/x+z",
+   "time": 1,
+   "buffer": 1,
+   "state": 3200,
+   "display": "Golpe do Dragão",
+   "cost": 1000
+  },
+  {
+   "name": "genki_dama",
+   "input": "/y+z",
+   "time": 1,
+   "buffer": 1,
+   "state": 3100,
+   "display": "Genki Dama (hold)",
+   "cost": 1000
+  },
+  {
+   "name": "echo_dance",
+   "input": "/a+b",
+   "time": 1,
+   "buffer": 1,
+   "state": 3600,
+   "display": "Dança dos Ecos",
+   "cost": 700
+  },
+  {
+   "name": "echo_drop",
+   "input": "/$D,a+b",
+   "time": 1,
+   "buffer": 1,
+   "state": 3620,
+   "display": "Queda do Eco",
+   "cost": 300
+  },
+  {
+   "name": "echo_back",
+   "input": "/$B,a+b",
+   "time": 1,
+   "buffer": 1,
+   "state": 3640,
+   "display": "Golpe pelas Costas",
+   "cost": 300
+  },
+  {
+   "name": "afterimage_counter",
+   "input": "/y+b",
+   "time": 1,
+   "buffer": 1,
+   "state": 3500,
+   "display": "Contra-ataque Zanzoken"
+  },
+  {
+   "name": "ki_barrage",
+   "input": "/z+c",
+   "time": 1,
+   "buffer": 1,
+   "state": 3400,
+   "display": "Rajada de Ki (hold)",
+   "cost": 200
+  },
+  {
+   "name": "echo_legion",
+   "input": "/a+c",
+   "time": 1,
+   "buffer": 1,
+   "state": 3900,
+   "display": "Legião de Ecos (SSJ5)",
+   "cost": 1500
+  },
+  {
+   "name": "homing_dive",
+   "input": "/$D,z",
+   "time": 1,
+   "buffer": 1,
+   "state": 615,
+   "display": "Mergulho Teleguiado (air)"
+  },
+  {
+   "name": "echo_taunt",
+   "input": "/$F,s",
+   "time": 1,
+   "buffer": 1,
+   "state": 195,
+   "display": "Taunts (F, or direction + Start)"
+  },
+  {
+   "name": "echo_taunt",
+   "input": "/$B,s",
+   "time": 1,
+   "buffer": 1
+  },
+  {
+   "name": "echo_taunt",
+   "input": "/$D,s",
+   "time": 1,
+   "buffer": 1
+  }
+ ],
+ "retired": [
+  "xbaikamehameha",
+  "kamehameha",
+  "chokamehameha",
+  "airkamehameha",
+  "airchokamehameha",
+  "supergenkidama",
+  "Dragon_Fist",
+  "teleport_a",
+  "teleport_a2",
+  "teleport_b",
+  "teleport_b2",
+  "airteleport_a",
+  "airteleport_b",
+  "fireball",
+  "fireballb",
+  "fireball3",
+  "fireball3b",
+  "slash1",
+  "slash2",
+  "slash3"
+ ],
+ "constants": {
+  "velocity.walk.fwd.x": 3.6,
+  "velocity.walk.back.x": -3.2,
+  "velocity.run.fwd.x": 8.5,
+  "velocity.jump.neu.y": -9.6,
+  "velocity.jump.fwd.x": 4.2,
+  "velocity.jump.back.x": -3.8,
+  "velocity.runjump.fwd.x": 7,
+  "movement.yaccel": 0.56
+ },
+ "ticks": {
+  "200": [3, 6, 2],
+  "201": [3, 8, 3],
+  "202": [3, 8, 3],
+  "210": [4, 8, 5],
+  "230": [5, 9, 3],
+  "240": [5, 9, 3],
+  "410": [4, 8, 4],
+  "400": [4, 8, 4],
+  "430": [3, 8, 3],
+  "600": [4, 6, -1],
+  "610": [4, 12, 5]
+ },
+ "anims": {
+  "1300": {
+   "frames": [
+    [7500, 0, 1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [7500, 0, 1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [7500, 0, 20, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [7500, 0, 5, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [7500, 0, 1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [45, 10, 3, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [0, 0, 3, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "1805": {
+   "loop": 1,
+   "frames": [
+    [1700, 0, 5, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [1700, 1, 3, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [1700, 2, 3, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [1700, 3, 3, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "1806": {
+   "frames": [
+    [1700, 5, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3100": {
+   "frames": [
+    [1912, 0, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3101": {
+   "frames": [
+    [1912, 1, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3110": {
+   "frames": [
+    [1912, 15, -1, {
+      "x": 14,
+      "y": 8,
+      "clsn1": [
+       [-170, -170, 170, 170]
+      ]
+     }
+    ]
+   ]
+  },
+  "3200": {
+   "frames": [
+    [1030, 50, 4, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [610, 0, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3202": {
+   "frames": [
+    [1040, 2, 4, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-10, -96, 76, 6]
+      ]
+     }
+    ],
+    [1040, 1, 4, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-10, -96, 76, 6]
+      ]
+     }
+    ],
+    [1040, 0, 5, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [1040, 3, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3400": {
+   "loop": 0,
+   "frames": [
+    [1222, 0, 4, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [201, 1, 4, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3405": {
+   "frames": [
+    [1006, 0, 2, {
+      "blend": "A",
+      "clsn1": [
+       [-20, -9, 20, 9]
+      ]
+     }
+    ],
+    [1006, 1, 2, {
+      "blend": "A",
+      "clsn1": [
+       [-20, -9, 20, 9]
+      ]
+     }
+    ]
+   ]
+  },
+  "3500": {
+   "frames": [
+    [5, 0, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3502": {
+   "frames": [
+    [230, 0, 2, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [230, 1, 14, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-6, -80, 60, -20]
+      ]
+     }
+    ],
+    [11, 0, 4, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3601": {
+   "frames": [
+    [200, 1, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-10, -74, 58, -6]
+      ]
+     }
+    ]
+   ]
+  },
+  "3602": {
+   "frames": [
+    [210, 1, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-10, -74, 58, -6]
+      ]
+     }
+    ]
+   ]
+  },
+  "3603": {
+   "frames": [
+    [230, 1, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-10, -80, 58, -6]
+      ]
+     }
+    ]
+   ]
+  },
+  "3604": {
+   "frames": [
+    [201, 1, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-10, -74, 60, -6]
+      ]
+     }
+    ]
+   ]
+  },
+  "3605": {
+   "frames": [
+    [240, 0, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-10, -74, 64, -6]
+      ]
+     }
+    ]
+   ]
+  },
+  "3606": {
+   "frames": [
+    [1041, 0, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3621": {
+   "frames": [
+    [610, 1, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-20, -66, 52, 26]
+      ]
+     }
+    ]
+   ]
+  },
+  "3641": {
+   "frames": [
+    [240, 0, 14, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-10, -78, 64, -6]
+      ]
+     }
+    ],
+    [230, 0, 3, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3900": {
+   "frames": [
+    [1881, 0, 6, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [1881, 1, 6, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [1881, 2, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3910": {
+   "frames": [
+    [45, 12, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3911": {
+   "frames": [
+    [200, 1, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-10, -74, 56, -6]
+      ]
+     }
+    ]
+   ]
+  },
+  "6150": {
+   "frames": [
+    [610, 1, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-6, -64, 46, 10]
+      ]
+     }
+    ]
+   ]
+  },
+  "196": {
+   "frames": [
+    [1222, 0, 9, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [5, 0, 6, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [1222, 0, 9, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [5, 0, 6, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [1222, 0, 12, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [0, 0, 3, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "197": {
+   "frames": [
+    [181, 0, 5, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [181, 1, 9, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [181, 2, 7, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [181, 3, 7, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [181, 2, 7, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [181, 3, 7, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [181, 0, 4, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "9999": {
+   "frames": [
+    [-1, 0, 7]
+   ]
+  },
+  "1980": {
+   "frames": [
+    [1881, 0, 5, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [1881, 1, 5, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [1881, 2, 8, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [1881, 3, 6, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [1881, 2, 6, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [1881, 3, 8, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [1881, 5, 5, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3203": {
+   "loop": 0,
+   "frames": [
+    [200, 1, 3, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-4, -70, 54, -8]
+      ]
+     }
+    ],
+    [45, 12, 3, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-4, -70, 54, -8]
+      ]
+     }
+    ]
+   ]
+  },
+  "3413": {
+   "frames": [
+    [1106, 0, 2, {
+      "blend": "A"
+     }
+    ],
+    [1106, 1, 2, {
+      "blend": "A"
+     }
+    ],
+    [1106, 2, 2, {
+      "blend": "A"
+     }
+    ],
+    [1106, 3, 2, {
+      "blend": "A"
+     }
+    ],
+    [1106, 4, 2, {
+      "blend": "A"
+     }
+    ],
+    [1106, 5, 2, {
+      "blend": "A"
+     }
+    ],
+    [1106, 6, 2, {
+      "blend": "A"
+     }
+    ]
+   ]
+  },
+  "3133": {
+   "frames": [
+    [1912, 15, -1, {
+      "blend": "A",
+      "x": 14,
+      "y": 8
+     }
+    ]
+   ]
+  },
+  "3350": {
+   "frames": [
+    [42, 1, 3, {
+      "clsn2": [
+       [-14, -60, 14, 0]
+      ]
+     }
+    ],
+    [42, 2, 3, {
+      "clsn2": [
+       [-14, -60, 14, 0]
+      ]
+     }
+    ],
+    [42, 3, 3, {
+      "clsn2": [
+       [-14, -60, 14, 0]
+      ]
+     }
+    ],
+    [42, 4, 3, {
+      "clsn2": [
+       [-14, -60, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3303": {
+   "frames": [
+    [11, 0, -1, {
+      "clsn2": [
+       [-14, -60, 14, 0]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "palettes": {
+  "7": {
+   "from": 1,
+   "colors": {
+    "223": "#1c2230",
+    "224": "#262d3d",
+    "226": "#7f8aa0",
+    "227": "#9aa5ba",
+    "228": "#b3bdd0",
+    "230": "#cdd6e6",
+    "233": "#eef2fb",
+    "159": "#5d6679",
+    "232": "#7d879b",
+    "236": "#9ca7bc",
+    "237": "#c6cfe0"
+   }
+  }
+ },
+ "borrow": {
+  "sprites": {
+   "3060": [],
+   "3061": [],
+   "3062": [],
+   "3070": [],
+   "3071": [],
+   "3072": [],
+   "3350": [],
+   "1681": [],
+   "3031": [],
+   "2560": [0, 1, 2, 3],
+   "3041": [],
+   "310": [],
+   "7052": [],
+   "1260": [0, 5, 10, 15, 20, 25, 30, 35, 40, 45],
+   "3355": [0, 5, 10, 15, 20, 25, 30, 35, 40, 45]
+  },
+  "sounds": [
+   [5, 22],
+   [5, 18],
+   [5, 26],
+   [5, 17],
+   [5, 12],
+   [5, 8],
+   [5, 29],
+   [5, 16],
+   [950, 1]
+  ],
+  "anims": {
+   "1480": null,
+   "1482": null,
+   "1486": null,
+   "1490": null,
+   "1492": null,
+   "1496": null,
+   "560": null,
+   "1620": null,
+   "580": null,
+   "1460": {
+    "images": [0, 5, 10, 15, 20, 25, 30, 35, 40, 45],
+    "ticks": 3
+   },
+   "1465": {
+    "images": [0, 5, 10, 15, 20, 25, 30, 35, 40, 45],
+    "ticks": 3
+   },
+   "3412": {
+    "from": "410"
+   },
+   "3131": {
+    "from": "1050"
+   },
+   "3132": {
+    "from": "3111"
+   },
+   "3134": {
+    "from": "3113"
+   },
+   "3215": {
+    "from": "3210"
+   }
+  }
+ },
+ "moveInputs": {
+  "Goku SSJ4 Vision Spirit Cataclysm": "~D, DF, F, y+a"
+ },
+ "description": "Goku Super Saiyan 4 by _Vision with a native kit: held teleport (x+y), one Kamehameha up to the red x10, a Dragon Fist that chases the foe, echo combos and Super Saiyan 5."
+}

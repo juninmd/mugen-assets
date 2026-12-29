@@ -27,6 +27,15 @@ color = "#ff2a3c"
 accent = "#ffd24a"
 line = ["Count how many of me you see. Now guess again.", "Conte quantos de mim você vê. Agora chute de novo.", "Cuenta cuántos de mí ves. Ahora adivina otra vez."]
 
+[[forms]]
+id = "ssj5"
+name = "Super Saiyajin 5"
+element = "light"
+emblem = "moon"
+color = "#cfd8ff"
+accent = "#ffffff"
+line = ["Moonlight turned silver. Now every one of me hits for real.", "A luz da lua virou prata. Agora cada um de mim bate de verdade.", "La luz de la luna se volvió plata. Ahora cada uno de mí golpea de verdad."]
+
 [lines]
 intro = [["Keep your eyes on me. Well, on the last one of me.", "Fique de olho em mim. Quer dizer, no último de mim.", "No me pierdas de vista. Bueno, al último de mí."], ["We both want to fight you. We drew straws, I won.", "Nós dois queremos lutar com você. Tiramos na sorte, deu eu.", "Los dos queremos pelear contigo. Lo echamos a suertes, gané."]]
 taunt = [["Nice hit. That one of me left a second ago.", "Belo golpe. Esse de mim já foi embora faz um segundo.", "Buen golpe. Ese de mí se fue hace un segundo."], ["The ape says you look tasty. I told him you're a guest.", "O macaco diz que você parece gostoso. Falei que é visita.", "El simio dice que te ves rico. Le dije que eres invitado."]]
