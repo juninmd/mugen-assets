@@ -13,6 +13,7 @@ BODY = 200
 SOUND = re.compile(r"(?im)^\s*value\s*=\s*S(\d+)\s*,\s*(\d+)")
 STATE = r"(?ims)^\[Statedef {number}\][^\n]*\n.*?(?=^\[Statedef |\Z)"
 GLOW = re.compile(r"(?i)(^add\s*=\s*)200,0,0", re.M)
+INSTINCT = "goku_ui_instinct.cns"
 LEAN = {"4300": ((5010, 21, 5), (5000, 11, -1)), "4301": ((5000, 0, 5), (5000, 11, -1))}
 
 
@@ -182,7 +183,7 @@ def graft(name, spec, folder, path):
     with zipfile.ZipFile(os.path.join(ROOT, "umf", f"{kit['donor']}_UMF.zip")) as donor:
         job = Graft(kit, name, spec, folder, doc, donor)
         job.actions()
-        if spec.get("overlays"):
+        if INSTINCT in spec.get("overlays", ()):
             job.lean()
         job.drop_retired()
         texts = [*job.rules(), *scripts(kit, spec.get("overlays", ()))]

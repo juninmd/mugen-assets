@@ -32,7 +32,7 @@ fetch "umf/Future_Trunks_UMF.zip" "umf/Future_Trunks_UMF.zip" "7706334870c773b1e
 fetch "umf/Gohan_Teen_SS2_UMF.zip" "umf/Gohan_Teen_SS2_UMF.zip" "a45dba60c8bce855772231a91f9cd0dd5c0270f50ba43f72d891354e47594258" 10120322
 fetch "umf/Gohan_Ultimate_UMF.zip" "umf/Gohan_Ultimate_UMF.zip" "205425a094c86a8d08e77b3772cb3466938e9b44fc009577aed5b9ee3ec3fdae" 11886932
 fetch "umf/Goku_Base_UMF.zip" "umf/Goku_Base_UMF.zip" "ef9a1de2dd5dafad4979b8016cf1a66346b168c8bea841e2a68db91cdb14fc6d" 7958976
-fetch "umf/Goku_Blue_UMF.zip" "umf/Goku_Blue_UMF.zip" "0a794e11dd90063cff01e957a6a7722c771f76a8cc94102d73bc118c6125840e" 8625332
+fetch "umf/Goku_Blue_UMF.zip" "umf/Goku_Blue_UMF.zip" "e85070da0d75b402acc5b1d06e316eedda5815c86747ae79c7971e92ac37a6c4" 8625302
 fetch "umf/Goku_God_UMF.zip" "umf/Goku_God_UMF.zip" "9b77a4df47399bfb7d9dd9738d9efe82d0b7b657fa7c5be06f7b3c0ec3e980c9" 7994633
 fetch "umf/Goku_SS2_UMF.zip" "umf/Goku_SS2_UMF.zip" "c652ea3e550cffb9cb07bf441814b81cea8b97e146c3e65dbac9c8456ee75b44" 8306946
 fetch "umf/Goku_SS3_UMF.zip" "umf/Goku_SS3_UMF.zip" "8d9e5025f42808e077dab6e0988326b3ea2b14121bc6fd2c3969ecdce61ad09a" 8434779

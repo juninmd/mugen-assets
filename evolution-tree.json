@@ -1,7 +1,7 @@
 {
  "chains": [
   {
-   "bytes": 70325685,
+   "bytes": 70325655,
    "id": "Goku_Base",
    "name": "Cadeia do Goku",
    "power": 3000,
@@ -197,7 +197,7 @@
     {
      "accent": "#e0f8ff",
      "attack": 1.0,
-     "bytes": 8625332,
+     "bytes": 8625302,
      "color": "#3ac8ff",
      "cost": 500,
      "cost_to_end": 500,
@@ -223,7 +223,7 @@
      "remaining": 500,
      "required": true,
      "series": "",
-     "sha256": "0a794e11dd90063cff01e957a6a7722c771f76a8cc94102d73bc118c6125840e",
+     "sha256": "e85070da0d75b402acc5b1d06e316eedda5815c86747ae79c7971e92ac37a6c4",
      "title": "Goku Super Saiyan Blue",
      "zip": "umf/Goku_Blue_UMF.zip"
     },
@@ -3741,7 +3741,7 @@
   }
  ],
  "totals": {
-  "chain_bytes": 83731714,
+  "chain_bytes": 83731684,
   "chain_zips": 11,
   "chains": 2,
   "cost_overrides": 1,
