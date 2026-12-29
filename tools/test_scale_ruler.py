@@ -64,14 +64,10 @@ class ScaleRuler(unittest.TestCase):
     def test_extremes(self):
         data, errors = scale_ruler.build(SPECS, RANKING)
         self.assertEqual(errors, [])
-        heights = []
-        for name in os.listdir(SPECS):
-            if not name.endswith(".toml"):
-                continue
-            with open(os.path.join(SPECS, name), "rb") as f:
-                heights.append(scale_ruler.tomllib.load(f)["height"])
-        self.assertEqual(data["totals"]["minHeight"], min(heights))
-        self.assertEqual(data["totals"]["maxHeight"], max(heights))
+        heights = {f["f"]: f["height"] for f in data["fighters"]}
+        self.assertEqual(heights["Goku_SS3_UMF"], heights["Aquaman_UMF"], "everyone is as tall as the reference")
+        self.assertGreater(heights["IncredibleHulk_UMF"], heights["Venom_UMF"])
+        self.assertLess(heights["Krilin_UMF"], heights["Goku_Base_UMF"])
         self.assertLess(data["totals"]["minHeight"], 113)
         self.assertGreater(data["totals"]["maxHeight"], 113)
 

@@ -97,6 +97,7 @@ class UniverseLevelsTest(unittest.TestCase):
             name = fighter_name(path)
             self.assertEqual("mugen" in doc, name in R.LEVELS, name)
             if name in R.LEVELS:
+                self.assertEqual(doc["mugen"].get("stature"), R.drawn_stature(R.LEVELS[name]), name)
                 fight = doc["mugen"]["constants"]
                 self.assertEqual(doc["stats"]["attack"], self.level(name), name)
                 self.assertEqual(fight["data.life"], doc["stats"]["life"], f"{name}: the menus and the fight disagree")

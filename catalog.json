@@ -466,8 +466,8 @@
    "data": "9/9",
    "moves": "31/31"
   },
-  "bytes": 3174835,
-  "sha256": "407f22c1d85df1e277ee9ec2a955e960d086612310c9e73afbd8b189224fa772",
+  "bytes": 3174846,
+  "sha256": "4a436566858ea6e7a0a439ea776ef3b345c7f16dbf977a5c0ef96749a120f7bf",
   "zip": "umf/Aquaman_UMF.zip",
   "preview": "previews/umf/Aquaman_UMF.png"
  },
@@ -482,8 +482,8 @@
    "data": "9/9",
    "moves": "38/38"
   },
-  "bytes": 11579788,
-  "sha256": "7bd407a752434f06328e97f479079b4e745c820cd6d9c7486edb33a4a19a8d42",
+  "bytes": 11579796,
+  "sha256": "1a9e695a1ab5f51f5581c00312684207f1b1fc70f97a582fe7a0c6da94d2b784",
   "zip": "umf/bane_UMF.zip",
   "preview": "previews/umf/bane_UMF.png"
  },
@@ -702,8 +702,8 @@
    "data": "9/9",
    "moves": "38/38"
   },
-  "bytes": 6694435,
-  "sha256": "3255d6c26421ba0ee3a392c54f96d3e6f67b91e9af2fa0f5de83f700abacf28e",
+  "bytes": 6694444,
+  "sha256": "122187a23f4a5ea70f08c79b38f092705686b4dc6049ca50283e293303d5060d",
   "zip": "umf/Buckus_Haggar_UMF.zip",
   "preview": "previews/umf/Buckus_Haggar_UMF.png"
  },
@@ -734,8 +734,8 @@
    "data": "9/9",
    "moves": "37/37"
   },
-  "bytes": 5320034,
-  "sha256": "312075e404e4b7a8657300fe43c55847c23675d1893f99b5fbe7909b02a95786",
+  "bytes": 5320041,
+  "sha256": "292dc1f5107b6c6a211b3e22a751f229040271f76ab42074c9b935d3caf1c5d8",
   "zip": "umf/Buckus_Ortega_UMF.zip",
   "preview": "previews/umf/Buckus_Ortega_UMF.png"
  },
@@ -782,8 +782,8 @@
    "data": "9/9",
    "moves": "44/44"
   },
-  "bytes": 5757399,
-  "sha256": "32b499b3feac7af3dcb6daba0b8dcf13ccc3d7542d955d13a5c4ee62f27ca145",
+  "bytes": 5757408,
+  "sha256": "d3f380bdd60ee5d78af1d8021c08c4a00d351f1721070047ac3c98e978e781a5",
   "zip": "umf/Buckus_Tiger_UMF.zip",
   "preview": "previews/umf/Buckus_Tiger_UMF.png"
  },
@@ -902,8 +902,8 @@
    "data": "9/9",
    "moves": "38/38"
   },
-  "bytes": 1837244,
-  "sha256": "499447c1229e316950706e2304d727d8bc26ffdd58c0889c09ee78c2eab65262",
+  "bytes": 1837252,
+  "sha256": "87e6ca29d5e79dccfbb4e3f3dba777e805dfeb239f5a2cfdbfbd45ad956333ca",
   "zip": "umf/Choujin_Android16_UMF.zip",
   "preview": "previews/umf/Choujin_Android16_UMF.png"
  },
@@ -950,8 +950,8 @@
    "data": "9/9",
    "moves": "41/41"
   },
-  "bytes": 2180457,
-  "sha256": "0c71be3c5960eacb46eebca02268be41fb1dc1158f7d61f6048a07f5b310c9fc",
+  "bytes": 2180460,
+  "sha256": "95bf569a60b1db41624a7985595959914ba1c0a1c4979dd927f624b045b77f98",
   "zip": "umf/Choujin_Daimaoh_UMF.zip",
   "preview": "previews/umf/Choujin_Daimaoh_UMF.png"
  },
@@ -1026,8 +1026,8 @@
    "data": "9/9",
    "moves": "35/35"
   },
-  "bytes": 2114589,
-  "sha256": "61b4ee3b4dcb1a49611a0e1b28abcf426bd030566ac5c41478de4c750a322632",
+  "bytes": 2114597,
+  "sha256": "c07c3935447b6653e863d4a7ba8cd0a8abcc3905adbc4a5a9866e1348c39feb1",
   "zip": "umf/Darkseid_UMF.zip",
   "preview": "previews/umf/Darkseid_UMF.png"
  },
@@ -1042,8 +1042,8 @@
    "data": "9/9",
    "moves": "51/51"
   },
-  "bytes": 6728651,
-  "sha256": "421b3da06473eafb606af129a2d0ff45da989031791b363582fd2c2dcbcfe5f9",
+  "bytes": 6728660,
+  "sha256": "fcef27fd9d8dcb80fbf5f94b0b6af0b277a3831bee9d31e7f3d4972364dfa23a",
   "zip": "umf/Deadpool_UMF.zip",
   "preview": "previews/umf/Deadpool_UMF.png"
  },
@@ -1106,8 +1106,8 @@
    "data": "9/9",
    "moves": "29/29"
   },
-  "bytes": 5929542,
-  "sha256": "375c256f446d62559fdfa0203e6c0176fe7a2686ea0768c803ce922c319602be",
+  "bytes": 5929550,
+  "sha256": "d36238d556d012ac79d68feecf9e9e86db3b0d993d10b6d2615a967f120066f3",
   "zip": "umf/doomsday_UMF.zip",
   "preview": "previews/umf/doomsday_UMF.png"
  },
@@ -1122,8 +1122,8 @@
    "data": "9/9",
    "moves": "20/20"
   },
-  "bytes": 14147796,
-  "sha256": "498d4abb00f261882d994f63b218126932291adc24676fe90c719a454bb3eaf4",
+  "bytes": 14147806,
+  "sha256": "e17a8025c620a930c499b9294187f63820386ec0a220213a1feb783fc2291ed4",
   "zip": "umf/Freezer_4_Form_UMF.zip",
   "preview": "previews/umf/Freezer_4_Form_UMF.png"
  },
@@ -1418,8 +1418,8 @@
    "data": "9/9",
    "moves": "11/11"
   },
-  "bytes": 8067496,
-  "sha256": "0eeb057fc55b25edb6350a46161d2b71819e3952a429df5ee947a8f248bf1fe2",
+  "bytes": 8067511,
+  "sha256": "2affe4933fbf82f74deb5cc3e3cb027c907a28066d5494e62695eb906d09eaf7",
   "zip": "umf/Hiruzen_UMF.zip",
   "preview": "previews/umf/Hiruzen_UMF.png"
  },
@@ -1446,8 +1446,8 @@
    "data": "9/9",
    "moves": "46/46"
   },
-  "bytes": 5479908,
-  "sha256": "e4fd664c8bc6f3d6adec676a78c3ba5a7d42288e9e1babe0e9ae722ebd2ecc19",
+  "bytes": 5479917,
+  "sha256": "114690f55d285bf63e6c2fe132725d7ad8724ae3f4950e38eb6db36511e226e0",
   "zip": "umf/IncredibleHulk_UMF.zip",
   "preview": "previews/umf/IncredibleHulk_UMF.png"
  },
@@ -1562,8 +1562,8 @@
    "data": "9/9",
    "moves": "20/20"
   },
-  "bytes": 11383467,
-  "sha256": "cdf19341b4afbff0e34a741ec870173784df03950d9f93223379639a663ace67",
+  "bytes": 11383477,
+  "sha256": "0b02b54bccd15d779490a0fc30d52295d95185cf9ed94fad41ae010221708986",
   "zip": "umf/Kid_Buu_UMF.zip",
   "preview": "previews/umf/Kid_Buu_UMF.png"
  },
@@ -1578,8 +1578,8 @@
    "data": "9/9",
    "moves": "18/18"
   },
-  "bytes": 10801452,
-  "sha256": "eee130056fb78ad88433625e07d955c9c9679c77f7e3d61c3f9566997689421a",
+  "bytes": 10801463,
+  "sha256": "0a552384e6395b9723e96aa360d9dfef8a8c3e94d6a584bd58338dbf067ed738",
   "zip": "umf/Krilin_UMF.zip",
   "preview": "previews/umf/Krilin_UMF.png"
  },
@@ -1698,8 +1698,8 @@
    "data": "9/9",
    "moves": "7/7"
   },
-  "bytes": 15350835,
-  "sha256": "1d33ad2d24e1c1e61edb58f488da3ffe4fc5408673434c9999040155d57fe2db",
+  "bytes": 15350844,
+  "sha256": "e65bb885b167159b9142cd69c23834179a73b93ef86db7e6ffbc092be1e5a652",
   "zip": "umf/MvC2_Sonson_UMF.zip",
   "preview": "previews/umf/MvC2_Sonson_UMF.png"
  },
@@ -1730,8 +1730,8 @@
    "data": "9/9",
    "moves": "30/30"
   },
-  "bytes": 8295374,
-  "sha256": "78b0d377e3741e41f901983b6ce7d2cc807fe188371e4309a2daf7f8bb3eba7e",
+  "bytes": 8295384,
+  "sha256": "ec2c59dfee7c4fbf9ed8a638ba41a5fc1561974e2e29207e66abb71c634e66e3",
   "zip": "umf/MvC_Harley_Quinn_UMF.zip",
   "preview": "previews/umf/MvC_Harley_Quinn_UMF.png"
  },
@@ -1914,8 +1914,8 @@
    "data": "9/9",
    "moves": "18/18"
   },
-  "bytes": 9377165,
-  "sha256": "8342b84e6f4f1e742ba203d4587ab639ab2de14f23b44dcf36f6ba216bc3e799",
+  "bytes": 9377176,
+  "sha256": "9b08375104a20d45d0f26e8d3f0f87100c6742c6fee2db51363528751b3d663b",
   "zip": "umf/Piccolo_UMF.zip",
   "preview": "previews/umf/Piccolo_UMF.png"
  },
@@ -1974,8 +1974,8 @@
    "data": "9/9",
    "moves": "57/57"
   },
-  "bytes": 8738168,
-  "sha256": "c6b876556f1c689e9eb406eaf9af605d1f593adcc9e2fec43d3bac2b35a12e1f",
+  "bytes": 8738177,
+  "sha256": "43f4abbc40713de91cc0a45218a07532cf6f3813abe7fec78395e28d0957f903",
   "zip": "umf/Silver_surfer_UMF.zip",
   "preview": "previews/umf/Silver_surfer_UMF.png"
  },
@@ -2062,8 +2062,8 @@
    "data": "9/9",
    "moves": "35/35"
   },
-  "bytes": 17753470,
-  "sha256": "42e4b54e2aae260002f6bb8cf4f50045772e809d2e7f8877162d0c91b479feb1",
+  "bytes": 17753476,
+  "sha256": "ce5e6706dfba8615a60b2d492a40e35b1c900cce46855ff494c0becb0047fdbb",
   "zip": "umf/Thanos_UMF.zip",
   "preview": "previews/umf/Thanos_UMF.png"
  },
@@ -2234,8 +2234,8 @@
    "data": "9/9",
    "moves": "39/39"
   },
-  "bytes": 29390569,
-  "sha256": "dc22f2101fb281e9a6a0f9ac8bea700829e80852f7aee9c17dd077b0c312cd42",
+  "bytes": 29390578,
+  "sha256": "97f33f4508e78da99668eddd77cd96820206a7e20d5655690933fe27d55dc3d2",
   "zip": "umf/Venom_UMF.zip",
   "preview": "previews/umf/Venom_UMF.png"
  },
@@ -2274,8 +2274,8 @@
    "data": "9/9",
    "moves": "32/32"
   },
-  "bytes": 4746898,
-  "sha256": "2c99feb09e9c3054d0eda3f7f04e38d2a5b2e823034d23b5e003c7c574e42bf5",
+  "bytes": 4746906,
+  "sha256": "93712be638cda5068ec41d579483d3cc28dd06772abae71d1b2191b32f3781e5",
   "zip": "umf/Wolverine_UMF.zip",
   "preview": "previews/umf/Wolverine_UMF.png"
  }

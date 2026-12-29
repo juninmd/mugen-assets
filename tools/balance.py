@@ -239,6 +239,10 @@ def _level_fighter(doc, name):
         constants.setdefault("velocity.walk.fwd.x", float(walk[1]))
     if "super" in known:
         doc["stats"]["superDamage"] = known["super"]
+    if stature := R.drawn_stature(known):
+        mugen["stature"] = stature
+    else:
+        mugen.pop("stature", None)
 
 
 def _balance_stats(doc, arch, budget):

@@ -116,7 +116,7 @@ Cada lutador convertido nasce de uma ficha curta em `tools/native/specs/<Nome>.t
 
 | Campo | O que define |
 |---|---|
-| `height`, `scale` | altura na tela (113 é a referência) e o fator aplicado ao desenho original, com distâncias e efeitos juntos |
+| `height`, `scale` | altura do desenho e o fator aplicado a ele, com distâncias e efeitos juntos; na luta o jogo iguala todos à altura do Goku SSJ4 Vision, e só gigantes e baixinhos saem dela (`stature` em `tools/levels.toml`) |
 | `attack`, `life` | força e vida em relação ao original |
 | `boost` | multiplicador de dano que o código do autor deixa sempre ligado, descontado dos golpes novos |
 | `palette`, `portrait` | cor inicial e retrato tirado de um desenho do próprio personagem, quando o do pacote é de outro |

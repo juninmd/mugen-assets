@@ -109,6 +109,13 @@ TEMPLATES = {
 }
 
 
+def drawn_stature(known):
+    """Height the game gives to the whole standing pose, or None for the standard one."""
+    if "stature" in known or "overhead" in known:
+        return round(known.get("stature", 1) / (1 - known.get("overhead", 0)), 3)
+    return None
+
+
 def slug(name):
     plain = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "_", plain).strip("_")

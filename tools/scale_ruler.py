@@ -1,10 +1,11 @@
-"""Generate scale-ruler.json from tools/native/specs and roster-ranking.json.
+"""Generate scale-ruler.json from tools/native/specs, tools/levels.toml and roster-ranking.json.
 
 Usage: python tools/scale_ruler.py           # write scale-ruler.json
        python tools/scale_ruler.py --check   # CI: fail if scale-ruler.json is out of date
        python tools/scale_ruler.py --out P   # write to another path
 Every native UMF spec gets its height, visual scale, ratio against the
 reference fighter (113 units) and the bucket it falls into for site/scale-ruler.html.
+The game draws every fighter as tall as the reference; only the `stature` of levels.toml changes it.
 """
 import argparse
 import glob
@@ -66,10 +67,18 @@ def _safe_preview(value, fighter):
     return f"previews/umf/{fighter}.png"
 
 
-def build(specs_dir, ranking_path):
+def _statures(path):
+    if not os.path.exists(path):
+        return {}
+    with open(path, "rb") as f:
+        return {name: known.get("stature", 1) for name, known in tomllib.load(f).items()}
+
+
+def build(specs_dir, ranking_path, levels_path=os.path.join(ROOT, "tools", "levels.toml")):
     """Return (scale-ruler object, errors)."""
     errors = []
     ranking = _load_ranking(ranking_path, errors)
+    statures = _statures(levels_path)
     paths = sorted(glob.glob(os.path.join(specs_dir, "*.toml")))
     if not paths:
         errors.append(f"no specs found in {specs_dir}")
@@ -94,6 +103,7 @@ def build(specs_dir, ranking_path):
         if scale is None or scale <= 0:
             errors.append(f"{stem}.toml: invalid scale {spec.get('scale')!r}")
             continue
+        height = round(REFERENCE * statures.get(stem, 1))
         fighter = f"{stem}_UMF"
         rank = ranking.get(fighter, {})
         title = spec.get("title")
@@ -153,7 +163,7 @@ def main(argv=None, root=ROOT):
 
     specs_dir = os.path.join(root, "tools", "native", "specs")
     ranking_path = os.path.join(root, "roster-ranking.json")
-    data, errors = build(specs_dir, ranking_path)
+    data, errors = build(specs_dir, ranking_path, os.path.join(root, "tools", "levels.toml"))
     expected = render(data)
     target = args.out
     try:

@@ -26,18 +26,18 @@ fetch "umf/BlackPanther_UMF.zip" "umf/BlackPanther_UMF.zip" "6ca8c774cd7fdcc865c
 fetch "umf/CaptainAmerica_UMF.zip" "umf/CaptainAmerica_UMF.zip" "f17b3a1e14528eb565c1951bd8994522a9efa261fb9474b2a5e95f871e808723" 5326345
 fetch "umf/Carnage_UMF.zip" "umf/Carnage_UMF.zip" "535705d05e6e1bfafd46d02759010eb16274054923dfe60b7128f754a8050b49" 3927750
 fetch "umf/Cyclops_UMF.zip" "umf/Cyclops_UMF.zip" "a0e0c9456dc38ea4b25b155ff8a5e7b3d40f20ea856cbcb06f61714c90d3186d" 14835490
-fetch "umf/Deadpool_UMF.zip" "umf/Deadpool_UMF.zip" "421b3da06473eafb606af129a2d0ff45da989031791b363582fd2c2dcbcfe5f9" 6728651
+fetch "umf/Deadpool_UMF.zip" "umf/Deadpool_UMF.zip" "fcef27fd9d8dcb80fbf5f94b0b6af0b277a3831bee9d31e7f3d4972364dfa23a" 6728660
 fetch "umf/Doctor_Doom_UMF.zip" "umf/Doctor_Doom_UMF.zip" "b66497ac449a3a5a2f999b81ac3116d71b881124a2d16d47fa8f093e12fb7dcc" 3516829
 fetch "umf/DoctorStrange_UMF.zip" "umf/DoctorStrange_UMF.zip" "d0f3ebd6080022fe867740d2c37dc6295c2b0e4c144292611a50fb8275a3da72" 23054359
 fetch "umf/Ghost_Rider_UMF.zip" "umf/Ghost_Rider_UMF.zip" "5619a5b4a8298bcb0b8093a7755f21e60b6c4436d1a6454a96313c811956468d" 4608814
 fetch "umf/Hawkeye_UMF.zip" "umf/Hawkeye_UMF.zip" "2feb34e3a56c355adfd11f57962d23d043914c7f104571272208904add4b4482" 5246689
-fetch "umf/IncredibleHulk_UMF.zip" "umf/IncredibleHulk_UMF.zip" "e4fd664c8bc6f3d6adec676a78c3ba5a7d42288e9e1babe0e9ae722ebd2ecc19" 5479908
+fetch "umf/IncredibleHulk_UMF.zip" "umf/IncredibleHulk_UMF.zip" "114690f55d285bf63e6c2fe132725d7ad8724ae3f4950e38eb6db36511e226e0" 5479917
 fetch "umf/Ironman_UMF.zip" "umf/Ironman_UMF.zip" "2b52ba8ae37242ec0073e44741c126cb7cd1e542083b46cff89cfec24f8ef64c" 4875119
 fetch "umf/Magneto_UMF.zip" "umf/Magneto_UMF.zip" "94c65b615b5707b7cb10d94e97365f82759de7ff587c880c9430468c66def9cc" 7663368
-fetch "umf/Silver_surfer_UMF.zip" "umf/Silver_surfer_UMF.zip" "c6b876556f1c689e9eb406eaf9af605d1f593adcc9e2fec43d3bac2b35a12e1f" 8738168
+fetch "umf/Silver_surfer_UMF.zip" "umf/Silver_surfer_UMF.zip" "43f4abbc40713de91cc0a45218a07532cf6f3813abe7fec78395e28d0957f903" 8738177
 fetch "umf/Spiderman_UMF.zip" "umf/Spiderman_UMF.zip" "8b40e70c9982b03c44d1b9c4342955993e96b37c1f39756b8174ccdad19624fc" 7561309
 fetch "umf/Storm_UMF.zip" "umf/Storm_UMF.zip" "e60ef8418eecff0fb10427352a2005f756151a7ab3d102ae7ad192724493f166" 9373923
-fetch "umf/Thanos_UMF.zip" "umf/Thanos_UMF.zip" "42e4b54e2aae260002f6bb8cf4f50045772e809d2e7f8877162d0c91b479feb1" 17753470
-fetch "umf/Venom_UMF.zip" "umf/Venom_UMF.zip" "dc22f2101fb281e9a6a0f9ac8bea700829e80852f7aee9c17dd077b0c312cd42" 29390569
-fetch "umf/Wolverine_UMF.zip" "umf/Wolverine_UMF.zip" "2c99feb09e9c3054d0eda3f7f04e38d2a5b2e823034d23b5e003c7c574e42bf5" 4746898
+fetch "umf/Thanos_UMF.zip" "umf/Thanos_UMF.zip" "ce5e6706dfba8615a60b2d492a40e35b1c900cce46855ff494c0becb0047fdbb" 17753476
+fetch "umf/Venom_UMF.zip" "umf/Venom_UMF.zip" "97f33f4508e78da99668eddd77cd96820206a7e20d5655690933fe27d55dc3d2" 29390578
+fetch "umf/Wolverine_UMF.zip" "umf/Wolverine_UMF.zip" "93712be638cda5068ec41d579483d3cc28dd06772abae71d1b2191b32f3781e5" 4746906
 echo "pronto: 23 zips verificados em $out"

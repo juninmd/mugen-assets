@@ -27,7 +27,7 @@ fetch "stages/Grand_Fisher_Stage.zip" "stages/Grand_Fisher_Stage.zip" "6ac9e0c7c
 fetch "stages/tenkaichiHR.zip" "stages/tenkaichiHR.zip" "a3f4edc90b347308066e76217c6aff857be92f82c44fe8424901bf7e13996222" 1062695
 fetch "umf/Cell_Perfect_Form_UMF.zip" "umf/Cell_Perfect_Form_UMF.zip" "47eeecb02247e8a4bea15ca7a5636433ba80dcd46c4b1bc842b74ffd98ead41a" 12188138
 fetch "umf/Deidara_UMF.zip" "umf/Deidara_UMF.zip" "78d1b81b85103105f1dc365afb9893ed00f2f133323d6dfe411afade3074931b" 8152289
-fetch "umf/Freezer_4_Form_UMF.zip" "umf/Freezer_4_Form_UMF.zip" "498d4abb00f261882d994f63b218126932291adc24676fe90c719a454bb3eaf4" 14147796
+fetch "umf/Freezer_4_Form_UMF.zip" "umf/Freezer_4_Form_UMF.zip" "e17a8025c620a930c499b9294187f63820386ec0a220213a1feb783fc2291ed4" 14147806
 fetch "umf/Future_Trunks_UMF.zip" "umf/Future_Trunks_UMF.zip" "7706334870c773b1e250a6f287d141ebea1ad50b3c98312e47c026ede4f1c231" 4346225
 fetch "umf/Gohan_Teen_SS2_UMF.zip" "umf/Gohan_Teen_SS2_UMF.zip" "a45dba60c8bce855772231a91f9cd0dd5c0270f50ba43f72d891354e47594258" 10120322
 fetch "umf/Gohan_Ultimate_UMF.zip" "umf/Gohan_Ultimate_UMF.zip" "205425a094c86a8d08e77b3772cb3466938e9b44fc009577aed5b9ee3ec3fdae" 11886932
@@ -39,11 +39,11 @@ fetch "umf/Goku_SS3_UMF.zip" "umf/Goku_SS3_UMF.zip" "8d9e5025f42808e077dab6e0988
 fetch "umf/Goku_SS_UMF.zip" "umf/Goku_SS_UMF.zip" "ce4d178e0bc50e17e2a06c2dc8121dec4722d0d83ce4bcf361ed701c15b1af6b" 8593947
 fetch "umf/Goku_UI_UMF.zip" "umf/Goku_UI_UMF.zip" "b17f77ffb21781277d3f162d7b668ce18f8ece2b827bd327f62cb143e18e6907" 7986195
 fetch "umf/Hashirama_UMF.zip" "umf/Hashirama_UMF.zip" "351d2df447394b63c25c65f6c8bbee0a8753210d9e95894e4feeed3203af2252" 6555081
-fetch "umf/Hiruzen_UMF.zip" "umf/Hiruzen_UMF.zip" "0eeb057fc55b25edb6350a46161d2b71819e3952a429df5ee947a8f248bf1fe2" 8067496
+fetch "umf/Hiruzen_UMF.zip" "umf/Hiruzen_UMF.zip" "2affe4933fbf82f74deb5cc3e3cb027c907a28066d5494e62695eb906d09eaf7" 8067511
 fetch "umf/Itachi_UMF.zip" "umf/Itachi_UMF.zip" "5ce355c5aff8186efd2da442b1c794a2d978b1cf2cf4a844c4710108fa1a7cf5" 13871887
 fetch "umf/Jiraiya_UMF.zip" "umf/Jiraiya_UMF.zip" "882108b897746216b32c511d742b3351dcfa5d6e4833aa75e43671aa0f191abb" 13205041
-fetch "umf/Kid_Buu_UMF.zip" "umf/Kid_Buu_UMF.zip" "cdf19341b4afbff0e34a741ec870173784df03950d9f93223379639a663ace67" 11383467
-fetch "umf/Krilin_UMF.zip" "umf/Krilin_UMF.zip" "eee130056fb78ad88433625e07d955c9c9679c77f7e3d61c3f9566997689421a" 10801452
+fetch "umf/Kid_Buu_UMF.zip" "umf/Kid_Buu_UMF.zip" "0b02b54bccd15d779490a0fc30d52295d95185cf9ed94fad41ae010221708986" 11383477
+fetch "umf/Krilin_UMF.zip" "umf/Krilin_UMF.zip" "0a552384e6395b9723e96aa360d9dfef8a8c3e94d6a584bd58338dbf067ed738" 10801463
 fetch "umf/Madara_Revived_UMF.zip" "umf/Madara_Revived_UMF.zip" "922b0f34dc96291d423f242e0a5195b358999d3b7c27f65a9db2350f4d1b8a10" 15901701
 fetch "umf/Minato_UMF.zip" "umf/Minato_UMF.zip" "2f2ffb15c69d37dc8a87528d4a495bdbae508a17cb1f44e0f51a0020406736f5" 7852977
 fetch "umf/Naruto_Sennin_UMF.zip" "umf/Naruto_Sennin_UMF.zip" "dae864c1c71c3d59272338edda633d1a44aa4f5fce39f74b8d5156d7e0b9704e" 8284280
@@ -51,7 +51,7 @@ fetch "umf/Naruto_Start_UMF.zip" "umf/Naruto_Start_UMF.zip" "7b12e0edb2f5c1b1914
 fetch "umf/Obito_UMF.zip" "umf/Obito_UMF.zip" "83e5325d1e42e13bbda02bde205b91829289d5973db400bae87f6fcdc484a77c" 7941541
 fetch "umf/Orochimaru_UMF.zip" "umf/Orochimaru_UMF.zip" "a926986b5b0236e6476b5842926c2110098f9d6b6073b26dfe625732b3c0aec2" 6132019
 fetch "umf/Pain_UMF.zip" "umf/Pain_UMF.zip" "a02f8af60cb03a830493158f2fda085c671570bdfe30e6cc8bef3196ce365781" 10069467
-fetch "umf/Piccolo_UMF.zip" "umf/Piccolo_UMF.zip" "8342b84e6f4f1e742ba203d4587ab639ab2de14f23b44dcf36f6ba216bc3e799" 9377165
+fetch "umf/Piccolo_UMF.zip" "umf/Piccolo_UMF.zip" "9b08375104a20d45d0f26e8d3f0f87100c6742c6fee2db51363528751b3d663b" 9377176
 fetch "umf/Sasuke_Akatsuki_UMF.zip" "umf/Sasuke_Akatsuki_UMF.zip" "835c30120e40981757ae7a067cb577ba5bbfbcd35b0e659a64a6cd5eeef0ec89" 11398417
 fetch "umf/Tobirama_UMF.zip" "umf/Tobirama_UMF.zip" "149c52e388d62697bc1a729f7b5bbe65ac78ad115b6b3dc6e7f7e70d33e9dbb6" 10630876
 fetch "umf/Trunks_Future_SS_UMF.zip" "umf/Trunks_Future_SS_UMF.zip" "3416201b5c7a062d15d6a1e3968314c4c9c9e3f0afc564bda99837739e00bd2e" 12457179
