@@ -1,0 +1,239 @@
+; He always reaches the foe, however far: a dash nothing stops, a knee that no guard holds, and a pillar of ki under the one he launched.
+[Statedef 42800]
+type = S
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 42800
+poweradd = -1000
+sprpriority = 3
+
+[State 42800, Stay Afloat]
+type = StateTypeSet
+trigger1 = Pos Y < 0
+statetype = A
+physics = N
+
+[State 42800, Voice]
+type = PlaySnd
+trigger1 = Time = 0
+value = S191,0
+
+[State 42800, Aura]
+type = Explod
+trigger1 = Time = 0
+anim = 760
+id = 42800
+pos = 0,4
+sprpriority = -1
+removetime = -1
+bindtime = -1
+ownpal = 1
+scale = .6,.6
+trans = addalpha
+alpha = 170,256
+removeongethit = 1
+
+[State 42800, Unstoppable]
+type = NotHitBy
+trigger1 = 1
+value = SCA
+time = 2
+
+[State 42800, Face The Foe]
+type = Turn
+trigger1 = P2Life > 0 && P2Dist X < -4
+
+[State 42800, Speed Trail]
+type = AfterImage
+trigger1 = Time = 12
+time = 90
+length = 10
+timegap = 1
+framegap = 2
+trans = add1
+palbright = 0,0,0
+palcontrast = 140,70,40
+paladd = 0,0,0
+palmul = .8,.7,.6
+
+[State 42800, Aim X]
+type = VarSet
+trigger1 = P2Life > 0
+fvar(36) = P2Dist X - 20
+
+[State 42800, Aim Y]
+type = VarSet
+trigger1 = P2Life > 0
+fvar(37) = P2Dist Y
+
+[State 42800, Distance]
+type = VarSet
+trigger1 = 1
+fvar(38) = sqrt(fvar(36) * fvar(36) + fvar(37) * fvar(37)) + .01
+
+[State 42800, Speed]
+type = VarSet
+trigger1 = 1
+fvar(39) = Min(Max(fvar(38) / 7.0, 14), fvar(38))
+
+[State 42800, Dash Pose]
+type = ChangeAnim
+trigger1 = Time = 12
+value = 42801
+
+[State 42800, Dash Sound]
+type = PlaySnd
+trigger1 = Time = 12
+value = S4000,0
+
+[State 42800, To The Foe]
+type = VelSet
+trigger1 = Time >= 12 && P2Life > 0
+x = fvar(39) * fvar(36) / fvar(38)
+y = fvar(39) * fvar(37) / fvar(38)
+
+[State 42800, Never Below The Floor]
+type = PosSet
+trigger1 = Pos Y > 0
+y = 0
+
+[State 42800, Reached]
+type = ChangeState
+trigger1 = Time > 12 && P2Life > 0 && fvar(38) < 14
+value = 42801
+
+[State 42800, No One Left]
+type = ChangeState
+trigger1 = Time > 14 && P2Life <= 0
+trigger2 = Time > 120
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1
+
+[Statedef 42801]
+type = S
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 42802
+sprpriority = 3
+
+[State 42801, Stay Afloat]
+type = StateTypeSet
+trigger1 = Pos Y < 0
+statetype = A
+physics = N
+
+[State 42801, Clear The Aura]
+type = RemoveExplod
+trigger1 = Time = 0
+id = 42800
+
+[State 42801, Unstoppable]
+type = NotHitBy
+trigger1 = 1
+value = SCA
+time = 2
+
+[State 42801, Follow Him]
+type = PosAdd
+trigger1 = Time < 4 && !MoveContact && P2Life > 0
+x = P2Dist X - 20
+y = P2Dist Y
+
+[State 42801, Never Below The Floor]
+type = PosSet
+trigger1 = Pos Y > 0
+y = 0
+
+[State 42801, Knee]
+type = HitDef
+triggerall = !MoveContact
+trigger1 = 1
+attr = S, SA
+animtype = heavy
+damage = 60
+hitflag = MAFDE
+guardflag =
+pausetime = 14,14
+sparkno = -1
+guard.sparkno = -1
+hitsound = S5,1
+ground.type = High
+ground.slidetime = 12
+ground.hittime = 40
+air.hittime = 40
+ground.velocity = 0,-2
+air.velocity = 0,-2
+fall = 0
+air.juggle = 0
+getpower = 0,0
+sprpriority = 2
+envshake.time = 14
+envshake.ampl = -6
+
+[State 42801, Spark]
+type = Explod
+trigger1 = MoveHit = 1 && NumExplod(42001) = 0
+anim = 6666
+id = 42001
+postype = p2
+pos = 0,-36
+sprpriority = 5
+removetime = 22
+bindtime = 1
+ownpal = 1
+scale = .9,.9
+ontop = 1
+ignorehitpause = 1
+
+[State 42801, Two Fingers Up]
+type = ChangeState
+trigger1 = Time >= 10
+value = 42802
+
+[Statedef 42802]
+type = S
+movetype = A
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 42803
+sprpriority = 1
+
+[State 42802, Stay Afloat]
+type = StateTypeSet
+trigger1 = Pos Y < 0
+statetype = A
+physics = N
+
+[State 42802, Unstoppable]
+type = NotHitBy
+trigger1 = Time < 60
+value = SCA
+time = 2
+
+[State 42802, Pillar Under The Foe]
+type = Helper
+trigger1 = Time = 4
+name = "Royal Pillar"
+id = 42810
+stateno = 42810
+pos = 0,0
+postype = p2
+facing = 1
+ownpal = 1
+
+[State 42802, Voice]
+type = PlaySnd
+trigger1 = Time = 4
+value = S5500,0
+
+[State 42802, End]
+type = ChangeState
+trigger1 = Time >= 66
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1

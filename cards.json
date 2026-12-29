@@ -17539,6 +17539,64 @@
    ]
   }
  },
+ "Vegeta_SSJ4_UMF": {
+  "color": "#c8321e",
+  "element": "fire",
+  "forms": [
+   {
+    "c": 1000,
+    "i": "",
+    "m": 0,
+    "n": "Limit Breaker"
+   },
+   {
+    "c": 1000,
+    "i": "",
+    "m": 0,
+    "n": "Super Saiyajin 5"
+   }
+  ],
+  "moves": [
+   {
+    "d": 50.85,
+    "i": "~B, D, DB, z",
+    "k": "special",
+    "n": "Vegeta SSJ4 Ember Step"
+   },
+   {
+    "c": 1000,
+    "d": 0,
+    "i": "~D, DF, F, y+z",
+    "k": "super",
+    "n": "Vegeta SSJ4 Ember Art"
+   }
+  ],
+  "series": "Dragon Ball",
+  "speed": null,
+  "stats": {
+   "airDashes": 1,
+   "airJumps": 1,
+   "attack": 168,
+   "defense": 104,
+   "jump": [
+    -9.4,
+    -3.02,
+    0.0,
+    3.0
+   ],
+   "life": 1060,
+   "meterRegen": 0.4,
+   "power": 3000,
+   "run": [
+    6.4,
+    4.8
+   ],
+   "walk": [
+    3.1,
+    2.6
+   ]
+  }
+ },
  "Venom_UMF": {
   "color": "#8a8ac8",
   "element": null,

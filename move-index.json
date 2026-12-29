@@ -29,7 +29,7 @@
    "p": "b"
   },
   {
-   "n": 58,
+   "n": 59,
    "p": "~236y+z"
   },
   {
@@ -57,7 +57,7 @@
    "p": "~421x"
   },
   {
-   "n": 38,
+   "n": 39,
    "p": "~421z"
   },
   {
@@ -26193,6 +26193,32 @@
   },
   {
    "c": 0,
+   "d": 50.85,
+   "f": "Vegeta_SSJ4_UMF",
+   "i": "~B, D, DB, z",
+   "k": "special",
+   "n": "Vegeta SSJ4 Ember Step",
+   "p": "~421z",
+   "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+   "preview": "previews/umf/Vegeta_SSJ4_UMF.png",
+   "t": "vegeta ssj4 umf vegeta ssj4 ember step ~b d db z ~421z vegeta hd por overmind (enviado pelo dono do repositorio)",
+   "zip": "umf/Vegeta_SSJ4_UMF.zip"
+  },
+  {
+   "c": 1000,
+   "d": 0,
+   "f": "Vegeta_SSJ4_UMF",
+   "i": "~D, DF, F, y+z",
+   "k": "super",
+   "n": "Vegeta SSJ4 Ember Art",
+   "p": "~236y+z",
+   "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+   "preview": "previews/umf/Vegeta_SSJ4_UMF.png",
+   "t": "vegeta ssj4 umf vegeta ssj4 ember art ~d df f y+z ~236y+z vegeta hd por overmind (enviado pelo dono do repositorio)",
+   "zip": "umf/Vegeta_SSJ4_UMF.zip"
+  },
+  {
+   "c": 0,
    "d": 18.54,
    "f": "Venom_UMF",
    "i": "x+a",
@@ -28026,14 +28052,14 @@
   }
  ],
  "totals": {
-  "fighters": 121,
+  "fighters": 122,
   "kinds": {
    "movement": 4,
    "normal": 626,
-   "special": 1108,
-   "super": 384
+   "special": 1109,
+   "super": 385
   },
-  "moves": 2122,
+  "moves": 2124,
   "numpadCommands": 109
  },
  "version": 1

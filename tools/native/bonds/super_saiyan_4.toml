@@ -60,3 +60,30 @@ a_opens = ["Look at you, no gold, no fur. You'll love what's next.", "Olha só, 
 b_answers = ["Whoa! I get the tail back? Tell me everything!", "Uau! Eu recupero o rabo? Me conta tudo!", "¡Vaya! ¿Recupero la cola? ¡Cuéntamelo todo!"]
 b_opens = ["Can you teach me the one where there's five of you?", "Me ensina aquele em que aparecem cinco de você?", "¿Me enseñas ese en el que salen cinco de ti?"]
 a_answers = ["Sure. Step one: be hungry in five places at once.", "Claro. Passo um: sinta fome em cinco lugares ao mesmo tempo.", "Claro. Paso uno: ten hambre en cinco sitios a la vez."]
+
+[[bond]]
+a = "Goku_SSJ4"
+b = "Vegeta_SSJ4"
+kind = "rival"
+a_opens = ["Your tail's back too! Want to race for dinner?", "O seu rabo também voltou! Vamos apostar corrida até o jantar?", "¡A ti también te volvió la cola! ¿Una carrera hasta la cena?"]
+b_answers = ["I race for first place. Dinner is what losers talk about.", "Eu corro pelo primeiro lugar. Jantar é conversa de perdedor.", "Yo corro por el primer puesto. La cena es tema de perdedores."]
+b_opens = ["You had this fur for one day before me. Savour it.", "Você teve esse pelo um dia antes de mim. Aproveite a lembrança.", "Tuviste este pelaje un día antes que yo. Guarda el recuerdo."]
+a_answers = ["Aw, you counted! That's kind of sweet, Vegeta!", "Ah, você contou! Que fofo, Vegeta!", "¡Ay, llevaste la cuenta! ¡Qué tierno, Vegeta!"]
+
+[[bond]]
+a = "Vegeta_HD3"
+b = "Vegeta_SSJ4"
+kind = "rival"
+a_opens = ["I keep that fur for emergencies. You wear it to breakfast.", "Eu guardo esse pelo para emergências. Você toma café com ele.", "Yo guardo ese pelaje para emergencias. Tú desayunas con él."]
+b_answers = ["Every fight is an emergency. For the other man.", "Toda luta é uma emergência. Para o outro.", "Toda pelea es una emergencia. Para el otro."]
+b_opens = ["You still knock before letting the beast out. How quaint.", "Você ainda bate na porta antes de soltar a fera. Que meigo.", "Aún tocas la puerta antes de soltar a la bestia. Qué tierno."]
+a_answers = ["Manners. Look them up.", "Educação. Procure no dicionário.", "Modales. Búscalo en el diccionario."]
+
+[[bond]]
+a = "Vegeta_Majin"
+b = "Vegeta_SSJ4"
+kind = "rival"
+a_opens = ["I sold my soul for power. What did you pay?", "Vendi a alma por poder. Você pagou quanto?", "Vendí el alma por poder. ¿Tú cuánto pagaste?"]
+b_answers = ["Nothing. I inherited it. You should have waited.", "Nada. Eu herdei. Você devia ter esperado.", "Nada. Lo heredé. Debiste esperar."]
+b_opens = ["That letter on your forehead. Does it stand for mistake?", "Essa letra na sua testa. É de mancada?", "Esa letra en tu frente. ¿Es de metedura de pata?"]
+a_answers = ["It stands for move. So move.", "É de mexa-se. Então mexa-se.", "Es de muévete. Así que muévete."]

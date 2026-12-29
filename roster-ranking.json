@@ -2041,7 +2041,7 @@
    "airDashes": 1,
    "airJumps": 1,
    "atk": 170,
-   "bytes": 12424741,
+   "bytes": 12424931,
    "color": "#c8321e",
    "damage": 158.53,
    "def": 100,
@@ -4420,7 +4420,7 @@
    "airDashes": 1,
    "airJumps": 1,
    "atk": 151,
-   "bytes": 11262693,
+   "bytes": 11262820,
    "color": "#ffe04a",
    "damage": 132.48,
    "def": 98,
@@ -4454,6 +4454,45 @@
    },
    "walk": 3.5,
    "zip": "umf/Vegeta_Majin_UMF.zip"
+  },
+  {
+   "airDashes": 1,
+   "airJumps": 1,
+   "atk": 168,
+   "bytes": 1347263,
+   "color": "#c8321e",
+   "damage": 50.85,
+   "def": 104,
+   "e": "fire",
+   "f": "Vegeta_SSJ4_UMF",
+   "forms": 2,
+   "jump": -9.4,
+   "kinds": {
+    "movement": 0,
+    "normal": 0,
+    "special": 1,
+    "super": 1
+   },
+   "life": 1060,
+   "maxHit": 50.85,
+   "meterRegen": 0.4,
+   "moves": 2,
+   "n": "Vegeta SSJ4",
+   "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+   "power": 3000,
+   "preview": "previews/umf/Vegeta_SSJ4_UMF.png",
+   "run": 6.4,
+   "s": "Dragon Ball",
+   "sig": "",
+   "speed": null,
+   "t": "vegeta ssj4 umf vegeta ssj4 dragon ball fire vegeta hd por overmind (enviado pelo dono do repositorio)",
+   "topSuper": {
+    "d": 0,
+    "i": "~D, DF, F, y+z",
+    "n": "Vegeta SSJ4 Ember Art"
+   },
+   "walk": 3.1,
+   "zip": "umf/Vegeta_SSJ4_UMF.zip"
   },
   {
    "airDashes": 0,
@@ -4767,7 +4806,7 @@
  ],
  "totals": {
   "elements": 7,
-  "fighters": 121,
+  "fighters": 122,
   "max": {
    "atk": 182,
    "damage": 3700.2,
@@ -4778,7 +4817,7 @@
    "run": 10.6,
    "walk": 5.4
   },
-  "moves": 2122,
+  "moves": 2124,
   "series": 34
  },
  "version": 1

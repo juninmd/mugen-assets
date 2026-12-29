@@ -1,0 +1,276 @@
+; Hold to feed the sphere, let go to throw it: it hunts the nearest foe and only then blows up.
+[Statedef 42700]
+type = S
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 42700
+poweradd = -1000
+sprpriority = 2
+
+[State 42700, Stay Afloat]
+type = StateTypeSet
+trigger1 = Pos Y < 0
+statetype = A
+physics = N
+
+[State 42700, Empty Sphere]
+type = VarSet
+trigger1 = Time = 0
+fvar(27) = 0
+
+[State 42700, Face The Foe]
+type = Turn
+trigger1 = Time % 10 = 0 && P2Life > 0 && P2Dist X < 0
+
+[State 42700, Voice]
+type = PlaySnd
+trigger1 = Time = 0
+value = S2500,0
+
+[State 42700, Sphere]
+type = Helper
+trigger1 = Time = 4
+name = "Big Bang"
+id = 42710
+stateno = 42710
+pos = 44,-44
+postype = p1
+facing = 1
+ownpal = 1
+
+[State 42700, Feed It]
+type = VarAdd
+trigger1 = Time > 14 && Power >= 8 && fvar(27) < 1
+fvar(27) = .0125
+
+[State 42700, Feeding It Spends Ki]
+type = PowerAdd
+trigger1 = Time > 14 && Power >= 8 && fvar(27) < 1
+value = -8
+
+[State 42700, Rumble]
+type = EnvShake
+trigger1 = Time > 14 && Time % 8 = 0
+time = 8
+ampl = -1 - floor(4 * fvar(27))
+
+[State 42700, Throw]
+type = ChangeState
+triggerall = Time >= 20
+trigger1 = AILevel = 0 && command != "big_bang"
+trigger2 = AILevel > 0 && Time > 60
+trigger3 = Time >= 300
+value = 42701
+
+[Statedef 42701]
+type = S
+movetype = A
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 42701
+sprpriority = 2
+
+[State 42701, Stay Afloat]
+type = StateTypeSet
+trigger1 = Pos Y < 0
+statetype = A
+physics = N
+
+[State 42701, Throw Sound]
+type = PlaySnd
+trigger1 = Time = 0
+value = S5500,0
+
+[State 42701, Recoil]
+type = VelSet
+trigger1 = Time < 6
+x = -1.5
+
+[State 42701, Still]
+type = VelSet
+trigger1 = Time = 6
+x = 0
+
+[State 42701, End]
+type = ChangeState
+trigger1 = Time >= 22
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1
+
+[Statedef 42710]
+type = S
+movetype = A
+physics = N
+juggle = 0
+ctrl = 0
+anim = 42999
+sprpriority = 4
+
+[State 42710, Look]
+type = ChangeAnim
+trigger1 = Time = 0
+value = 42710
+
+[State 42710, In The Hand]
+type = BindToRoot
+trigger1 = Root,StateNo = 42700
+pos = 38 + 26 * fvar(5), -44
+
+[State 42710, Fed By His Ki]
+type = VarSet
+trigger1 = Root,StateNo = 42700
+fvar(5) = Root,fvar(27)
+
+[State 42710, Thrown]
+type = VarAdd
+trigger1 = Root,StateNo != 42700
+var(3) = 1
+
+[State 42710, He Was Hit]
+type = DestroySelf
+trigger1 = var(3) = 1 && Root,StateNo != 42701
+
+[State 42710, Turn To The Foe]
+type = Turn
+trigger1 = var(3) > 3 && P2Life > 0 && P2Dist X < -10
+
+[State 42710, Aim X]
+type = VarSet
+trigger1 = P2Life > 0
+fvar(0) = P2Dist X
+
+[State 42710, Aim Y]
+type = VarSet
+trigger1 = P2Life > 0
+fvar(1) = P2Dist Y - 34
+
+[State 42710, Distance]
+type = VarSet
+trigger1 = 1
+fvar(3) = sqrt(fvar(0) * fvar(0) + fvar(1) * fvar(1)) + .01
+
+[State 42710, Fly]
+type = VelSet
+trigger1 = var(3) = 1
+x = 6
+y = 0
+
+[State 42710, Hunt The Foe]
+type = VelSet
+trigger1 = var(3) > 1 && P2Life > 0
+x = Min(Min(6 + var(3) * .5, 22), fvar(3)) * fvar(0) / fvar(3)
+y = Min(Min(6 + var(3) * .5, 22), fvar(3)) * fvar(1) / fvar(3)
+
+[State 42710, Point Where It Flies]
+type = AngleDraw
+trigger1 = 1
+value = ifelse(var(3) > 1, -Atan(Vel Y / (Abs(Vel X) + .01)) * 180 / pi, 0)
+scale = .3 + .9 * fvar(5) + .05 * (Time % 6 < 3), .3 + .9 * fvar(5) + .05 * (Time % 6 < 3)
+
+[State 42710, Glow]
+type = Trans
+trigger1 = 1
+trans = addalpha
+alpha = 150, 256
+
+[State 42710, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 42710, Touch]
+type = ChangeState
+trigger1 = var(3) > 1 && P2Life > 0 && fvar(3) < 26
+trigger2 = var(3) > 1 && P2Life <= 0 && (Pos Y >= -6 || StageFrontEdgeDist < -30)
+trigger3 = var(3) > 240
+value = 42711
+
+[Statedef 42711]
+type = S
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 42999
+sprpriority = 5
+
+[State 42711, Look]
+type = ChangeAnim
+trigger1 = Time = 0
+value = 42711
+
+[State 42711, Rest The Blast On Its Center]
+type = PosAdd
+trigger1 = Time = 0
+y = 34
+
+[State 42711, Bang]
+type = PlaySnd
+trigger1 = Time = 0
+value = S7075,0
+
+[State 42711, Quake]
+type = EnvShake
+trigger1 = Time = 0
+time = 30
+ampl = -6 - floor(8 * fvar(5))
+
+[State 42711, Shock Wave]
+type = Explod
+trigger1 = Time = 0
+anim = 42110
+id = 42712
+pos = 0,-34
+postype = p1
+sprpriority = 3
+removetime = 27
+bindtime = 1
+ownpal = 1
+scale = 1 + 1.6 * fvar(5), 1 + 1.6 * fvar(5)
+trans = addalpha
+alpha = 150, 256
+
+[State 42711, Size]
+type = AngleDraw
+trigger1 = 1
+scale = .7 + .8 * fvar(5), .7 + .8 * fvar(5)
+
+[State 42711, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 42711, Explosion]
+type = HitDef
+trigger1 = Time % 4 = 1 && Time < 24
+attr = A, SA
+animtype = heavy
+damage = 26 + floor(44 * fvar(5)), 6
+hitflag = MAFDE
+guardflag = MA
+pausetime = 0, 4
+sparkno = -1
+guard.sparkno = -1
+hitsound = S5,4
+guardsound = S6,0
+ground.type = High
+ground.slidetime = 12
+ground.hittime = 24
+air.hittime = 28
+ground.velocity = ifelse(Time > 18, -4, 0), ifelse(Time > 18, -6, 0)
+air.velocity = ifelse(Time > 18, -4, 0), ifelse(Time > 18, -6, -1)
+fall = Time > 18
+fall.recover = 0
+air.juggle = 0
+getpower = 0,0
+sprpriority = 2
+
+[State 42711, End]
+type = DestroySelf
+trigger1 = Time > 1 && AnimTime = 0
+trigger2 = Time > 40

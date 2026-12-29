@@ -1,0 +1,191 @@
+[Statedef 42400]
+type = S
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 42400
+sprpriority = 2
+
+[State 42400, Stay Afloat]
+type = StateTypeSet
+trigger1 = Pos Y < 0
+statetype = A
+physics = N
+
+[State 42400, Read The Attack]
+type = HitOverride
+trigger1 = Time < 28
+attr = SCA,AA,AP
+slot = 0
+stateno = 42401
+time = 1
+
+[State 42400, Calm Aura]
+type = Explod
+trigger1 = Time = 0
+anim = 760
+id = 42400
+pos = 0,4
+sprpriority = 1
+removetime = 28
+bindtime = -1
+ownpal = 1
+scale = .4,.5
+removeongethit = 1
+
+[State 42400, Focus]
+type = PlaySnd
+trigger1 = Time = 0
+value = S760,0
+volume = 40
+
+[State 42400, Nothing Came]
+type = ChangeState
+trigger1 = Time >= 40
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1
+
+[Statedef 42401]
+type = U
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 42400
+sprpriority = 2
+
+[State 42401, Out Of Phase]
+type = NotHitBy
+trigger1 = 1
+value = SCA
+time = 2
+
+[State 42401, Only An Afterimage Was Hit]
+type = Explod
+trigger1 = Time = 0
+anim = 42400
+id = 42401
+postype = p1
+pos = 0,0
+sprpriority = 1
+removetime = 22
+ownpal = 1
+scale = 1,1
+trans = addalpha
+alpha = 130,120
+
+[State 42401, Vanish Sound]
+type = PlaySnd
+trigger1 = Time = 0
+value = S4000,0
+volume = 50
+
+[State 42401, Vanish]
+type = ChangeAnim
+trigger1 = Time = 1
+value = 42999
+
+[State 42401, Behind The Foe]
+type = PosAdd
+trigger1 = Time = 5 && P2Life > 0
+x = P2Dist X + 26
+y = P2Dist Y
+
+[State 42401, Never Below The Floor]
+type = PosSet
+trigger1 = Pos Y > 0
+y = 0
+
+[State 42401, Strike]
+type = ChangeState
+trigger1 = Time = 7
+value = 42402
+
+[Statedef 42402]
+type = S
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 42402
+sprpriority = 3
+
+[State 42402, Stay Afloat]
+type = StateTypeSet
+trigger1 = Pos Y < 0
+statetype = A
+physics = N
+
+[State 42402, Face The Foe]
+type = Turn
+trigger1 = Time = 0 && P2Dist X < 0
+
+[State 42402, Flash]
+type = Explod
+trigger1 = Time = 0
+anim = 6666
+id = 42103
+pos = 0,-36
+sprpriority = 4
+removetime = 22
+bindtime = 1
+ownpal = 1
+scale = .5,.5
+
+[State 42402, Out Of Phase]
+type = NotHitBy
+trigger1 = Time < 10
+value = SCA
+time = 1
+
+[State 42402, Counter Blow]
+type = HitDef
+triggerall = !MoveContact
+trigger1 = 1
+attr = S, SA
+animtype = heavy
+damage = 86, 14
+hitflag = MAFDE
+pausetime = 10,16
+sparkno = -1
+guard.sparkno = -1
+hitsound = S5,4
+guardsound = S6,0
+ground.type = High
+ground.slidetime = 12
+ground.hittime = 22
+air.hittime = 28
+ground.velocity = -5, -4.4
+air.velocity = -5, -3.8
+fall = 1
+fall.recover = 0
+air.juggle = 0
+getpower = 0,0
+sprpriority = 2
+envshake.time = 12
+envshake.ampl = -6
+guardflag =
+
+[State 42402, Spark]
+type = Explod
+trigger1 = MoveHit = 1 && NumExplod(42001) = 0
+anim = 6666
+id = 42001
+postype = p2
+pos = 0,-30
+facing = -1
+sprpriority = 5
+removetime = -2
+bindtime = 1
+ownpal = 1
+scale = .8,.8
+ontop = 1
+ignorehitpause = 1
+
+[State 42402, Done]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1

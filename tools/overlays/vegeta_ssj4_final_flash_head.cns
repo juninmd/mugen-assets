@@ -1,0 +1,44 @@
+[Statedef 42252]
+type = S
+movetype = I
+physics = N
+ctrl = 0
+anim = 42999
+sprpriority = 4
+
+[State 42252, Look]
+type = ChangeAnim
+trigger1 = Time = 0
+value = 42252
+
+[State 42252, Bind]
+type = BindToRoot
+trigger1 = 1
+pos = Parent,fvar(26), Parent,fvar(21)
+
+[State 42252, Colors]
+type = RemapPal
+trigger1 = 1
+source = 1,1
+dest = 1, ifelse(Parent,var(20), 10, 9)
+
+[State 42252, Size]
+type = AngleDraw
+trigger1 = 1
+scale = Parent,fvar(22), Parent,fvar(22)
+
+[State 42252, Glow]
+type = Trans
+trigger1 = 1
+trans = addalpha
+alpha = 224, 256
+
+[State 42252, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 42252, End]
+type = DestroySelf
+trigger1 = Root,NumHelper(42251) = 0
+trigger2 = Parent,fvar(26) >= Parent,fvar(24)

@@ -17925,6 +17925,32 @@
    "s": "Dragon Ball Z"
   },
   {
+   "best_supers": [],
+   "color": "#c8321e",
+   "f": "Vegeta_SSJ4_UMF",
+   "moves": [
+    {
+     "c": 0,
+     "d": 50.85,
+     "i": "~B, D, DB, z",
+     "id": 0,
+     "k": "special",
+     "n": "Vegeta SSJ4 Ember Step"
+    },
+    {
+     "c": 1000,
+     "d": 0.0,
+     "i": "~D, DF, F, y+z",
+     "id": 1,
+     "k": "super",
+     "n": "Vegeta SSJ4 Ember Art"
+    }
+   ],
+   "n": "Vegeta SSJ4",
+   "preview": "previews/umf/Vegeta_SSJ4_UMF.png",
+   "s": "Dragon Ball"
+  },
+  {
    "best_supers": [
     {
      "c": 3000,
@@ -19219,7 +19245,7 @@
  ],
  "generated_by": "tools/meter_combo_lab.py",
  "totals": {
-  "costed": 490,
+  "costed": 491,
   "costs": [
    0,
    250,
@@ -19227,11 +19253,11 @@
    1000,
    3000
   ],
-  "damaging": 1453,
-  "fighters": 121,
+  "damaging": 1454,
+  "fighters": 122,
   "meter_max": 3000,
-  "moves": 2118,
-  "supers": 384
+  "moves": 2120,
+  "supers": 385
  },
  "version": 1
 }

@@ -45,7 +45,7 @@
      3.8
     ]
    },
-   "fighters": 20,
+   "fighters": 21,
    "id": "allrounder",
    "pt": "Equilibrado",
    "sample": [
@@ -396,7 +396,7 @@
   },
   {
    "color": "#ff6b4a",
-   "fighters": 25,
+   "fighters": 26,
    "id": "fire",
    "motif": "Ember",
    "pt": "Fogo",
@@ -1553,7 +1553,7 @@
    "id": "special",
    "maxDamage": 143.36,
    "minDamage": 0,
-   "moves": 1108,
+   "moves": 1109,
    "pt": "Golpe especial",
    "withCost": 106
   },
@@ -1567,9 +1567,9 @@
    "id": "super",
    "maxDamage": 1048.53,
    "minDamage": 0,
-   "moves": 384,
+   "moves": 385,
    "pt": "Super",
-   "withCost": 384
+   "withCost": 385
   },
   {
    "desc": "Corridas, esquivas e transições sem dano.",
@@ -1638,6 +1638,19 @@
    "series": "Dragon Ball",
    "super": 1060,
    "t": "goku ssj4 vision umf goku ssj4 vision dragon ball 170 1.0 170"
+  },
+  {
+   "budget": null,
+   "dataAttack": 185,
+   "gain": 1.1,
+   "id": "Vegeta_SSJ4_UMF",
+   "level": 168,
+   "name": "Vegeta SSJ4",
+   "preview": "previews/umf/Vegeta_SSJ4_UMF.png",
+   "script": 1.5,
+   "series": "Dragon Ball",
+   "super": 1055,
+   "t": "vegeta ssj4 umf vegeta ssj4 dragon ball 168 1.1 185"
   },
   {
    "budget": null,
@@ -2903,7 +2916,7 @@
     "t": "b b comet kick akio umf normal"
    },
    {
-    "c": 58,
+    "c": 59,
     "example": {
      "f": "Akio_UMF",
      "i": "~D, DF, F, y+z",
@@ -2980,7 +2993,7 @@
     "t": "~421x ~b, d, db, x tidal crash aquaman umf special"
    },
    {
-    "c": 38,
+    "c": 39,
     "example": {
      "f": "Aquaman_UMF",
      "i": "~B, D, DB, z",
@@ -4257,8 +4270,8 @@
   "elements": 7,
   "glossaryTerms": 86,
   "kinds": 4,
-  "levels": 95,
-  "moves": 2122,
+  "levels": 96,
+  "moves": 2124,
   "nations": 27,
   "passives": 10,
   "styles": 40,

@@ -1,0 +1,62 @@
+; The author's pillar let the same foe take dozens of blows for free; it keeps its look and hits as a special, not as a super.
+[Statedef 11400]
+type = S
+movetype = A
+physics = S
+velset = 0,0
+anim = 11400
+ctrl = 0
+
+[State 11400, Sound]
+type = PlaySnd
+trigger1 = AnimElem = 2
+value = 3000,0
+
+[State 11400, Rumble]
+type = EnvShake
+trigger1 = AnimElem = 2
+ampl = 3
+time = 40
+
+[State 11400, Pillar]
+type = Projectile
+trigger1 = AnimElem = 2
+projanim = 11450
+projhits = 6
+projmisstime = 6
+projremove = 0
+projpriority = 50
+projremovetime = 82
+projid = 2650
+velocity = 0,0
+offset = Max(Min(P2Dist X, 230), 60), 0
+attr = S, SA
+animtype = Hard
+damage = 16,6
+getpower = 0
+sparkno = -1
+sparkxy = -1
+priority = 6
+hitflag = MAFD
+guardflag = MA
+pausetime = 2,5
+hitsound = S5,4
+guardsound = S6,0
+ground.type = Low
+ground.slidetime = 12
+ground.hittime = 12
+ground.velocity = -.5,-8
+air.velocity = -.5,-8
+fall.animtype = Hard
+fall = 1
+
+[State 11400, Free]
+type = CtrlSet
+trigger1 = Time >= 52
+value = 1
+
+[State 11400, End]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = 0
+ctrl = 1

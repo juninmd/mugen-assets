@@ -1,0 +1,245 @@
+[Statedef 42500]
+type = S
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 42500
+sprpriority = 3
+
+[State 42500, Spend The Ki]
+type = PowerAdd
+trigger1 = Time = 5
+value = -500
+
+[State 42500, Stay Afloat]
+type = StateTypeSet
+trigger1 = Pos Y < 0
+statetype = A
+physics = N
+
+[State 42500, Face The Foe]
+type = Turn
+trigger1 = Time = 0 && P2Life > 0 && P2Dist X < 0
+
+[State 42500, Dash Sound]
+type = PlaySnd
+trigger1 = Time = 5
+value = S4000,0
+volume = 50
+
+[State 42500, Speed Trail]
+type = AfterImage
+trigger1 = Time = 5
+time = 60
+length = 8
+timegap = 1
+framegap = 2
+trans = add1
+palbright = 0,0,0
+palcontrast = 120,80,20
+paladd = 0,0,0
+palmul = .8,.7,.6
+
+[State 42500, Aim X]
+type = VarSet
+trigger1 = P2Life > 0
+fvar(36) = P2Dist X - 26
+
+[State 42500, Aim Y]
+type = VarSet
+trigger1 = P2Life > 0
+fvar(37) = P2Dist Y
+
+[State 42500, Distance]
+type = VarSet
+trigger1 = 1
+fvar(38) = sqrt(fvar(36) * fvar(36) + fvar(37) * fvar(37)) + .01
+
+[State 42500, Speed]
+type = VarSet
+trigger1 = 1
+fvar(39) = ifelse(fvar(38) > 150, fvar(38) / 12.0, 12.5)
+
+[State 42500, Dash To The Foe]
+type = VelSet
+trigger1 = Time >= 5 && P2Life > 0
+x = fvar(39) * fvar(36) / fvar(38)
+y = fvar(39) * fvar(37) / fvar(38)
+
+[State 42500, Through The Shots]
+type = NotHitBy
+trigger1 = 1
+value = SCA, NP, SP, HP
+time = 1
+
+[State 42500, Never Below The Floor]
+type = PosSet
+trigger1 = Pos Y > 0
+y = 0
+
+[State 42500, In Reach]
+type = ChangeState
+trigger1 = Time > 5 && P2Life > 0 && fvar(38) < 15
+value = 42501
+
+[State 42500, Out Of Breath]
+type = ChangeState
+trigger1 = Time > 50 || P2Life <= 0 && Time > 8
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1
+
+[Statedef 42501]
+type = S
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 42501
+sprpriority = 3
+
+[State 42501, Stay Afloat]
+type = StateTypeSet
+trigger1 = Pos Y < 0
+statetype = A
+physics = N
+
+[State 42501, Swing]
+type = PlaySnd
+trigger1 = Time % 5 = 0
+value = S200,1
+volume = 50
+
+[State 42501, Out Of Reach]
+type = NotHitBy
+trigger1 = 1
+value = SCA
+time = 1
+
+[State 42501, Flurry]
+type = HitDef
+trigger1 = Time % 5 = 1
+attr = S, SA
+animtype = heavy
+damage = 10, 3
+hitflag = MAFDE
+guardflag = MA
+pausetime = 0,7
+sparkno = -1
+guard.sparkno = -1
+hitsound = S5,2
+guardsound = S6,0
+ground.type = High
+ground.slidetime = 12
+ground.hittime = 18
+air.hittime = 24
+ground.velocity = 0, 0
+air.velocity = 0, -0.8
+fall = 0
+fall.recover = 0
+air.juggle = 0
+getpower = 0,0
+sprpriority = 2
+
+[State 42501, Spark]
+type = Explod
+trigger1 = MoveHit = 1 && NumExplod(42001) = 0
+anim = 6666
+id = 42001
+postype = p2
+pos = 0,-30
+facing = -1
+sprpriority = 5
+removetime = -2
+bindtime = 1
+ownpal = 1
+scale = .35,.35
+ontop = 1
+ignorehitpause = 1
+
+[State 42501, Whiff]
+type = ChangeState
+trigger1 = Time > 14 && !MoveContact
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1
+
+[State 42501, Uppercut]
+type = ChangeState
+trigger1 = Time >= 40
+value = 42502
+
+[Statedef 42502]
+type = S
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 42502
+sprpriority = 3
+
+[State 42502, Stay Afloat]
+type = StateTypeSet
+trigger1 = Pos Y < 0
+statetype = A
+physics = N
+
+[State 42502, Out Of Reach]
+type = NotHitBy
+trigger1 = 1
+value = SCA
+time = 1
+
+[State 42502, Uppercut]
+type = HitDef
+triggerall = !MoveContact
+trigger1 = 1
+attr = S, SA
+animtype = heavy
+damage = 26, 7
+hitflag = MAFDE
+guardflag = MA
+pausetime = 6,10
+sparkno = -1
+guard.sparkno = -1
+hitsound = S5,1
+guardsound = S6,0
+ground.type = High
+ground.slidetime = 12
+ground.hittime = 30
+air.hittime = 36
+ground.velocity = -0.6, -8.1
+air.velocity = -0.6, -8.1
+fall = 1
+fall.recover = 0
+air.juggle = 0
+getpower = 0,0
+sprpriority = 2
+
+[State 42502, Spark]
+type = Explod
+trigger1 = MoveHit = 1 && NumExplod(42001) = 0
+anim = 6666
+id = 42001
+postype = p2
+pos = 0,-30
+facing = -1
+sprpriority = 5
+removetime = -2
+bindtime = 1
+ownpal = 1
+scale = .7,.7
+ontop = 1
+ignorehitpause = 1
+
+[State 42502, After The Foe]
+type = ChangeState
+trigger1 = Time >= 20 && MoveContact
+value = 42503
+
+[State 42502, Blocked Or Missed]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1

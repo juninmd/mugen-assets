@@ -510,7 +510,7 @@ def _entry_name(names, name):
 
 def apply_folder(folder, name):
     files = glob.glob(os.path.join(folder, "*.json"))
-    files = [f for f in files if os.path.basename(f) not in ("meta.json",)]
+    files = [f for f in files if os.path.basename(f) not in ("meta.json", "routes.json")]
     if len(files) != 1:
         raise ValueError(f"{folder}: expected one fighter JSON")
     path = files[0]

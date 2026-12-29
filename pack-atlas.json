@@ -1,14 +1,14 @@
 {
  "generated_by": "tools/pack_atlas.py",
- "zips": 157,
- "bytes": 1035055271,
+ "zips": 158,
+ "bytes": 1036402851,
  "packs": [
   {
    "name": "Dragon Ball x Naruto Storm Budokai Mugen",
    "short": "Dragon Ball x Naruto",
    "url": "https://archive.org/details/dragon-ball-x-naruto-storm-budokai-mugen",
    "zips": 40,
-   "bytes": 353882692,
+   "bytes": 353882819,
    "kinds": {
     "stages": {
      "zips": 8,
@@ -16,7 +16,7 @@
     },
     "umf": {
      "zips": 32,
-     "bytes": 325906683
+     "bytes": 325906810
     }
    },
    "music": 8,
@@ -231,12 +231,12 @@
    "name": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
    "short": "Vegeta HD",
    "url": "",
-   "zips": 2,
-   "bytes": 2143209,
+   "zips": 3,
+   "bytes": 3490472,
    "kinds": {
     "umf": {
-     "zips": 2,
-     "bytes": 2143209
+     "zips": 3,
+     "bytes": 3490472
     }
    },
    "music": 0,
@@ -245,7 +245,8 @@
    ],
    "covers": [
     "umf/Vegeta_HD3_UMF.png",
-    "umf/Vegeta_HD_UMF.png"
+    "umf/Vegeta_HD_UMF.png",
+    "umf/Vegeta_SSJ4_UMF.png"
    ]
   },
   {
@@ -278,11 +279,11 @@
    "short": "UMF",
    "url": "https://github.com/juninmd/ultimate-mugen",
    "zips": 3,
-   "bytes": 16442255,
+   "bytes": 16442445,
    "kinds": {
     "umf": {
      "zips": 3,
-     "bytes": 16442255
+     "bytes": 16442445
     }
    },
    "music": 0,

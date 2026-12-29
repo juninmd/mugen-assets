@@ -1,7 +1,7 @@
 {
  "authors": [
   {
-   "bytes": 333985199,
+   "bytes": 333985516,
    "items": [
     {
      "bytes": 12188138,
@@ -114,7 +114,7 @@
      "zip": "umf/Goku_SS_UMF.zip"
     },
     {
-     "bytes": 12424741,
+     "bytes": 12424931,
      "id": "umf/Goku_SSJ4_UMF",
      "kind": "umf",
      "name": "Goku_SSJ4_UMF",
@@ -314,7 +314,7 @@
      "zip": "umf/Tsunade_UMF.zip"
     },
     {
-     "bytes": 11262693,
+     "bytes": 11262820,
      "id": "umf/Vegeta_Majin_UMF",
      "kind": "umf",
      "name": "Vegeta_Majin_UMF",
@@ -1269,6 +1269,58 @@
    "zips": 4
   },
   {
+   "bytes": 3490472,
+   "items": [
+    {
+     "bytes": 1327269,
+     "id": "umf/Vegeta_HD3_UMF",
+     "kind": "umf",
+     "name": "Vegeta_HD3_UMF",
+     "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+     "preview": "previews/umf/Vegeta_HD3_UMF.png",
+     "title": "Vegeta HD 3.0",
+     "zip": "umf/Vegeta_HD3_UMF.zip"
+    },
+    {
+     "bytes": 815940,
+     "id": "umf/Vegeta_HD_UMF",
+     "kind": "umf",
+     "name": "Vegeta_HD_UMF",
+     "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+     "preview": "previews/umf/Vegeta_HD_UMF.png",
+     "title": "Vegeta HD",
+     "zip": "umf/Vegeta_HD_UMF.zip"
+    },
+    {
+     "bytes": 1347263,
+     "id": "umf/Vegeta_SSJ4_UMF",
+     "kind": "umf",
+     "name": "Vegeta_SSJ4_UMF",
+     "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+     "preview": "previews/umf/Vegeta_SSJ4_UMF.png",
+     "title": "Vegeta SSJ4",
+     "zip": "umf/Vegeta_SSJ4_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 3
+   },
+   "name": "OverMind",
+   "packs": [
+    "Vegeta HD por OverMind (enviado pelo dono do repositório)"
+   ],
+   "previews": [
+    "previews/umf/Vegeta_HD3_UMF.png",
+    "previews/umf/Vegeta_HD_UMF.png",
+    "previews/umf/Vegeta_SSJ4_UMF.png"
+   ],
+   "raw_names": [
+    "OverMind (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 3
+  },
+  {
    "bytes": 36713899,
    "items": [
     {
@@ -1470,47 +1522,6 @@
    ],
    "raw_names": [
     "Daeron"
-   ],
-   "zips": 2
-  },
-  {
-   "bytes": 2143209,
-   "items": [
-    {
-     "bytes": 1327269,
-     "id": "umf/Vegeta_HD3_UMF",
-     "kind": "umf",
-     "name": "Vegeta_HD3_UMF",
-     "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
-     "preview": "previews/umf/Vegeta_HD3_UMF.png",
-     "title": "Vegeta HD 3.0",
-     "zip": "umf/Vegeta_HD3_UMF.zip"
-    },
-    {
-     "bytes": 815940,
-     "id": "umf/Vegeta_HD_UMF",
-     "kind": "umf",
-     "name": "Vegeta_HD_UMF",
-     "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
-     "preview": "previews/umf/Vegeta_HD_UMF.png",
-     "title": "Vegeta HD",
-     "zip": "umf/Vegeta_HD_UMF.zip"
-    }
-   ],
-   "kinds": {
-    "stages": 0,
-    "umf": 2
-   },
-   "name": "OverMind",
-   "packs": [
-    "Vegeta HD por OverMind (enviado pelo dono do repositório)"
-   ],
-   "previews": [
-    "previews/umf/Vegeta_HD3_UMF.png",
-    "previews/umf/Vegeta_HD_UMF.png"
-   ],
-   "raw_names": [
-    "OverMind (M.U.G.E.N); UMF conversion"
    ],
    "zips": 2
   },
@@ -2574,7 +2585,7 @@
     "Mikel8888",
     "SuperNaruto 64"
    ],
-   "bytes": 353882692,
+   "bytes": 353882819,
    "covers": [
     "previews/stages/Academia_Ninja.png",
     "previews/umf/Cell_Perfect_Form_UMF.png",
@@ -2713,15 +2724,16 @@
    "authors": [
     "OverMind"
    ],
-   "bytes": 2143209,
+   "bytes": 3490472,
    "covers": [
     "previews/umf/Vegeta_HD3_UMF.png",
-    "previews/umf/Vegeta_HD_UMF.png"
+    "previews/umf/Vegeta_HD_UMF.png",
+    "previews/umf/Vegeta_SSJ4_UMF.png"
    ],
    "name": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
    "short": "Vegeta HD",
    "url": "",
-   "zips": 2
+   "zips": 3
   },
   {
    "authors": [
@@ -2744,7 +2756,7 @@
     "Arkady, NIco & Hyper",
     "Mikel8888"
    ],
-   "bytes": 16442255,
+   "bytes": 16442445,
    "covers": [
     "previews/umf/BlackWidow_UMF.png",
     "previews/umf/Goku_SSJ4_UMF.png",
@@ -2757,7 +2769,7 @@
   }
  ],
  "totals": {
-  "bytes": 1035055271,
+  "bytes": 1036402851,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,
@@ -2766,7 +2778,7 @@
   "raw_author_strings": 49,
   "uncredited_zips": 22,
   "withheld": 10,
-  "zips": 157
+  "zips": 158
  },
  "version": 1,
  "withheld": [

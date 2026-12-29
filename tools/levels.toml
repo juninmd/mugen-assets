@@ -16,6 +16,7 @@ Goku_UI = { level = 182, gain = 2.53 }
 Goku_SSJ4 = { level = 170, gain = 0.59, script = 4.0, super = 1060 }
 Goku_SSJ4_Vision = { level = 170, gain = 1.0, super = 1060 }
 Goku_Blue = { level = 172, gain = 2.11 }
+Vegeta_SSJ4 = { level = 168, gain = 1.1, script = 1.5, super = 1055 }
 Goku_God = { level = 164, gain = 2.53 }
 Gohan_Ultimate = { level = 160, gain = 2.53 }
 Goku_SS3 = { level = 158, gain = 2.53 }

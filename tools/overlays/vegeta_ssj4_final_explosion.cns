@@ -1,0 +1,156 @@
+; Only as Super Saiyan 5: he burns his own light around him. A smaller cousin of the author's suicide, and he walks away from it.
+[Statedef 42900]
+type = S
+movetype = A
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 42900
+poweradd = -1500
+sprpriority = 2
+
+[State 42900, Stay Afloat]
+type = StateTypeSet
+trigger1 = Pos Y < 0
+statetype = A
+physics = N
+
+[State 42900, Voice]
+type = PlaySnd
+trigger1 = Time = 0
+value = S2000,0
+
+[State 42900, Pause]
+type = SuperPause
+trigger1 = Time = 1
+anim = -1
+time = 30
+movetime = 30
+darken = 1
+
+[State 42900, Armor]
+type = NotHitBy
+trigger1 = 1
+value = SCA
+time = 2
+
+[State 42900, Aura]
+type = Explod
+trigger1 = Time = 0
+anim = 750
+id = 42900
+pos = 0,4
+sprpriority = -1
+removetime = 120
+supermovetime = 120
+bindtime = -1
+ownpal = 1
+scale = .8,.9
+trans = addalpha
+alpha = 180,256
+
+[State 42900, Lightning]
+type = Explod
+trigger1 = Time % 7 = 3 && Time < 100
+anim = 9050
+id = 42901
+pos = -60 + Random % 120, 8
+postype = p1
+sprpriority = 4
+removetime = 18
+supermovetime = 18
+bindtime = 1
+ownpal = 1
+trans = add
+
+[State 42900, Sphere]
+type = Helper
+trigger1 = Time = 36
+name = "Final Explosion"
+id = 42910
+stateno = 42910
+pos = 0,-32
+postype = p1
+facing = 1
+ownpal = 1
+
+[State 42900, Boom]
+type = PlaySnd
+trigger1 = Time = 36
+value = S7075,0
+
+[State 42900, End]
+type = ChangeState
+trigger1 = Time >= 120
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1
+
+[Statedef 42910]
+type = S
+movetype = A
+physics = N
+juggle = 0
+ctrl = 0
+anim = 42999
+sprpriority = 5
+
+[State 42910, Look]
+type = ChangeAnim
+trigger1 = Time = 0
+value = 42910
+
+[State 42910, Swell]
+type = VarSet
+trigger1 = 1
+fvar(5) = .2 + 3.2 * Min(Time, 40) / 40.0
+
+[State 42910, Size]
+type = AngleDraw
+trigger1 = 1
+scale = fvar(5), fvar(5)
+
+[State 42910, Glow]
+type = Trans
+trigger1 = 1
+trans = addalpha
+alpha = ifelse(Time > 60, Max(0, 100 - (Time - 60) * 5), 100), 256
+
+[State 42910, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 42910, Quake]
+type = EnvShake
+trigger1 = Time % 6 = 0 && Time < 60
+time = 6
+ampl = -12
+
+[State 42910, Burn]
+type = HitDef
+trigger1 = Time % 5 = 1 && Time < 60
+attr = S, SA
+animtype = heavy
+damage = ifelse(Time > 54, 90, 26), 8
+hitflag = MAFDE
+guardflag = MA
+pausetime = 0,3
+sparkno = -1
+guard.sparkno = -1
+hitsound = S5,4
+guardsound = S6,0
+ground.type = High
+ground.slidetime = 10
+ground.hittime = 24
+air.hittime = 24
+ground.velocity = ifelse(Time > 54, -7, 0), ifelse(Time > 54, -7, -1)
+air.velocity = ifelse(Time > 54, -7, 0), ifelse(Time > 54, -7, -1)
+fall = Time > 54
+fall.recover = 0
+air.juggle = 0
+getpower = 0,0
+sprpriority = 2
+
+[State 42910, End]
+type = DestroySelf
+trigger1 = Time >= 80

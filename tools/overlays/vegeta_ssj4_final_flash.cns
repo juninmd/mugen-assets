@@ -1,0 +1,210 @@
+[Statedef 42200]
+type = U
+movetype = A
+physics = N
+juggle = 2
+velset = 0,0
+ctrl = 0
+anim = 42200
+poweradd = -1000
+sprpriority = 2
+
+[State 42200, Nothing Charged Yet]
+type = VarSet
+trigger1 = Time = 0
+fvar(28) = 0
+
+[State 42200, Not Announced Yet]
+type = VarSet
+trigger1 = Time = 0
+var(31) = 0
+
+[State 42200, Face The Foe]
+type = Turn
+trigger1 = Time % 10 = 0 && P2Life > 0 && P2Dist X < 0
+
+[State 42200, Float To The Height Of The Foe]
+type = VelSet
+trigger1 = 1
+y = ifelse(P2Life > 0, Max(Min(P2Dist Y * .1, 3), -3), 0)
+
+[State 42200, Never Below The Floor]
+type = PosSet
+trigger1 = Pos Y > 0
+y = 0
+
+[State 42200, Charge]
+type = VarAdd
+trigger1 = Time > 20 && Power >= 14 && fvar(28) < 1
+fvar(28) = .0075
+
+[State 42200, Charging Spends Ki]
+type = PowerAdd
+trigger1 = Time > 20 && Power >= 14 && fvar(28) < 1
+value = -14
+
+[State 42200, Ki Hum]
+type = PlaySnd
+trigger1 = Time % 60 = 8
+value = S800,0
+volume = 50
+channel = 3
+
+[State 42200, Ki In Both Hands]
+type = Helper
+trigger1 = Time = 4 || Time = 5
+name = "Ki In The Hand"
+id = 42210 + (Time = 5)
+stateno = 42210
+pos = 0,0
+postype = p1
+ownpal = 1
+
+[State 42200, Aura]
+type = Explod
+trigger1 = Time = 1
+anim = 760
+id = 42200
+pos = 0,4
+sprpriority = -1
+removetime = -1
+bindtime = -1
+ownpal = 1
+scale = .5,.5
+trans = addalpha
+alpha = 170,256
+removeongethit = 1
+
+[State 42200, Aura Grows]
+type = ModifyExplod
+trigger1 = Time > 1
+id = 42200
+scale = .5 + .5 * fvar(28), .5 + .5 * fvar(28)
+
+[State 42200, Fully Charged]
+type = PlaySnd
+trigger1 = fvar(28) >= 1 && var(31) = 0
+value = S191,0
+volume = 80
+
+[State 42200, Announce It Once]
+type = VarSet
+trigger1 = fvar(28) >= 1
+var(31) = 1
+
+[State 42200, The Ground Trembles]
+type = EnvShake
+trigger1 = fvar(28) > 0 && Time % 8 = 0
+time = 8
+ampl = -1 - floor(5 * fvar(28))
+
+[State 42200, Darken The World]
+type = BGPalFX
+trigger1 = 1
+time = 2
+add = -50 - floor(100 * fvar(28)), -50 - floor(110 * fvar(28)), -40 - floor(90 * fvar(28))
+
+[State 42200, Let Go]
+type = ChangeState
+triggerall = Time >= 24
+triggerall = AILevel = 0 || Time > 90
+trigger1 = command != "final_flash"
+trigger2 = Time >= 480
+value = 42201
+
+[Statedef 42201]
+type = U
+movetype = A
+physics = N
+juggle = 2
+velset = 0,0
+ctrl = 0
+anim = 42201
+sprpriority = 2
+
+[State 42201, Clear The Aura]
+type = RemoveExplod
+trigger1 = Time = 0
+id = 42200
+
+[State 42201, Roar]
+type = PlaySnd
+trigger1 = Time = 0
+value = S2000,0
+
+[State 42201, Fire]
+type = Helper
+trigger1 = Time = 0
+name = "Final Flash"
+id = 42250
+stateno = 42250
+pos = 0,0
+postype = p1
+ownpal = 1
+
+[State 42201, The Camera Steps Back]
+type = Zoom
+trigger1 = fvar(28) > .3 && NumHelper(42250) > 0
+scale = 1 / (1 + .5 * fvar(28))
+time = 2
+lag = .8
+bound = 0
+
+[State 42201, The Beam Pushes Him Back]
+type = VelSet
+trigger1 = Time < 60
+x = -.4 * fvar(28)
+
+[State 42201, He Holds His Ground]
+type = VelSet
+trigger1 = Time >= 60
+x = 0
+
+[State 42201, Lower The Hands]
+type = ChangeState
+trigger1 = Time > 8 && NumHelper(42250) = 0
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1
+
+[Statedef 42210]
+type = S
+movetype = I
+physics = N
+ctrl = 0
+anim = 42999
+sprpriority = 4
+
+[State 42210, Look]
+type = ChangeAnim
+trigger1 = Time = 0
+value = 42110
+
+[State 42210, In The Hand]
+type = BindToRoot
+trigger1 = 1
+pos = ifelse(IsHelper(42211), 17, -15), -44
+
+[State 42210, Yellow, Then Green]
+type = RemapPal
+trigger1 = 1
+source = 1,1
+dest = 1, ifelse(Root,fvar(28) >= 1, 10, 9)
+
+[State 42210, It Grows With The Charge]
+type = AngleDraw
+trigger1 = 1
+scale = (.1 + .22 * Root,fvar(28)) * (1 + .12 * (Time % 6 < 3)), (.1 + .22 * Root,fvar(28)) * (1 + .12 * (Time % 6 < 3))
+
+[State 42210, Glow]
+type = Trans
+trigger1 = 1
+trans = add
+
+[State 42210, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 42210, End]
+type = DestroySelf
+trigger1 = Root,StateNo != 42200
