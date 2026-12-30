@@ -1,0 +1,606 @@
+{
+  "remove": [
+    "awk_lotus",
+    "asc_ult_storm"
+  ],
+  "anims": {
+    "lianDragonRush": [
+      "special0_in*2",
+      "special0*3!",
+      "special1_in*2",
+      "special1*3!",
+      "special4*4!",
+      "special2_in*2",
+      "special2*4!",
+      "special3*4",
+      "idle0*4"
+    ],
+    "lianLanternFest": [
+      "15_power0_pre*2",
+      "15_power0*3",
+      "special0_in*2",
+      "special0*2!",
+      "special1_in*2",
+      "special1*2!",
+      "special4*3!",
+      "04_special_full*4!",
+      "16_power1*3",
+      "special2*4",
+      "idle0*5"
+    ],
+    "lianLanternFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "fire",
+          "color": "#ff6a4a",
+          "size": 20,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "fire",
+          "color": "#ff6a4a",
+          "size": 20,
+          "phase": 0.25
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "fire",
+          "color": "#ff6a4a",
+          "size": 20,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "fire",
+          "color": "#ff6a4a",
+          "size": 20,
+          "phase": 0.75
+        },
+        "ticks": 3
+      }
+    ],
+    "lianDragonFlameFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "fire",
+          "color": "#ffb060",
+          "size": 32,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "fire",
+          "color": "#ffb060",
+          "size": 32,
+          "phase": 0.25
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "fire",
+          "color": "#ffb060",
+          "size": 32,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "fire",
+          "color": "#ffb060",
+          "size": 32,
+          "phase": 0.75
+        },
+        "ticks": 3
+      }
+    ],
+    "lianLanternPillarFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "fire",
+          "color": "#ffe8d0",
+          "size": 22,
+          "phase": 0,
+          "length": 150
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "fire",
+          "color": "#ffe8d0",
+          "size": 22,
+          "phase": 0.25,
+          "length": 150
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "fire",
+          "color": "#ffe8d0",
+          "size": 22,
+          "phase": 0.5,
+          "length": 150
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "fire",
+          "color": "#ffe8d0",
+          "size": 22,
+          "phase": 0.75,
+          "length": 150
+        },
+        "ticks": 3
+      }
+    ],
+    "lianLanternImpactFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "fire",
+          "color": "#ffe8d0",
+          "size": 22,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "fire",
+          "color": "#ffe8d0",
+          "size": 22,
+          "phase": 0.16
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "fire",
+          "color": "#ffe8d0",
+          "size": 22,
+          "phase": 0.33
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "fire",
+          "color": "#ffe8d0",
+          "size": 22,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "fire",
+          "color": "#ffe8d0",
+          "size": 22,
+          "phase": 0.68
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "fire",
+          "color": "#ffe8d0",
+          "size": 22,
+          "phase": 0.86
+        },
+        "ticks": 3
+      }
+    ]
+  },
+  "forms": {
+    "lian_awakened": {
+      "moves": [
+        {
+          "id": "lian_lanterna",
+          "name": "Lantern Dragon Rush",
+          "input": "~D, DF, F, a+b",
+          "kind": "special",
+          "anim": "lianDragonRush",
+          "cost": 300,
+          "hits": [
+            {
+              "at": 2,
+              "damage": 24,
+              "level": "medium",
+              "knockback": [
+                -0.5,
+                0
+              ]
+            },
+            {
+              "at": 4,
+              "damage": 26,
+              "level": "medium",
+              "knockback": [
+                -0.5,
+                0
+              ]
+            },
+            {
+              "at": 5,
+              "damage": 32,
+              "level": "medium",
+              "knockback": [
+                -1,
+                0
+              ]
+            },
+            {
+              "at": 7,
+              "damage": 44,
+              "level": "heavy",
+              "knockback": [
+                -3,
+                -6
+              ],
+              "launch": true
+            }
+          ],
+          "moves": [
+            {
+              "at": 1,
+              "vel": [
+                5,
+                0
+              ]
+            },
+            {
+              "at": 4,
+              "vel": [
+                6.5,
+                0
+              ]
+            },
+            {
+              "at": 7,
+              "vel": [
+                2,
+                0
+              ]
+            }
+          ],
+          "projectile": [
+            {
+              "at": 5,
+              "anim": "lianLanternFx",
+              "hitAnim": "lianLanternImpactFx",
+              "speed": [
+                4.5,
+                0
+              ],
+              "offset": [
+                46,
+                -58
+              ],
+              "damage": 28,
+              "hits": 2,
+              "level": "medium",
+              "priority": 1,
+              "removeTime": 60,
+              "element": "fire",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ]
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxCharge",
+              "offset": [
+                30,
+                -58
+              ],
+              "time": 10,
+              "follow": true
+            },
+            {
+              "at": 5,
+              "anim": "fxSlash",
+              "offset": [
+                38,
+                -58
+              ],
+              "follow": true
+            },
+            {
+              "at": 7,
+              "anim": "fxNova",
+              "offset": [
+                42,
+                -50
+              ],
+              "time": 8
+            }
+          ],
+          "sounds": [
+            {
+              "at": 2,
+              "snd": [
+                0,
+                2
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ]
+    },
+    "lian_ascended": {
+      "moves": [
+        {
+          "id": "lian_festim",
+          "name": "Dragon Lantern Festival",
+          "input": "~D, DF, F, D, DF, F, a+b",
+          "kind": "super",
+          "anim": "lianLanternFest",
+          "cost": 1000,
+          "invuln": [
+            1,
+            8
+          ],
+          "hits": [
+            {
+              "at": 4,
+              "damage": 34,
+              "level": "medium",
+              "knockback": [
+                -0.5,
+                0
+              ]
+            },
+            {
+              "at": 6,
+              "damage": 34,
+              "level": "medium",
+              "knockback": [
+                -0.5,
+                0
+              ]
+            },
+            {
+              "at": 7,
+              "damage": 40,
+              "level": "medium",
+              "knockback": [
+                -1,
+                0
+              ]
+            },
+            {
+              "at": 8,
+              "damage": 60,
+              "level": "heavy",
+              "knockback": [
+                -4,
+                -7
+              ],
+              "launch": true
+            }
+          ],
+          "moves": [
+            {
+              "at": 1,
+              "vel": [
+                4,
+                0
+              ]
+            },
+            {
+              "at": 4,
+              "vel": [
+                5.5,
+                0
+              ]
+            },
+            {
+              "at": 8,
+              "vel": [
+                1.5,
+                0
+              ]
+            }
+          ],
+          "projectile": [
+            {
+              "at": 7,
+              "anim": "lianDragonFlameFx",
+              "hitAnim": "lianLanternImpactFx",
+              "speed": [
+                6,
+                0
+              ],
+              "offset": [
+                44,
+                -62
+              ],
+              "damage": 30,
+              "hits": 3,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 90,
+              "element": "fire",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -2,
+                0
+              ],
+              "scale": 1.2
+            },
+            {
+              "at": 7,
+              "anim": "lianDragonFlameFx",
+              "hitAnim": "lianLanternImpactFx",
+              "speed": [
+                5,
+                -1.8
+              ],
+              "offset": [
+                40,
+                -82
+              ],
+              "damage": 26,
+              "hits": 2,
+              "level": "medium",
+              "priority": 4,
+              "removeTime": 80,
+              "element": "fire",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ],
+              "accel": [
+                0,
+                -1.2
+              ]
+            },
+            {
+              "at": 8,
+              "anim": "lianLanternPillarFx",
+              "hitAnim": "lianLanternImpactFx",
+              "speed": [
+                0,
+                0
+              ],
+              "offset": [
+                58,
+                0
+              ],
+              "damage": 26,
+              "hits": 5,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 90,
+              "element": "fire",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                -5
+              ],
+              "launch": true
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxGather",
+              "offset": [
+                0,
+                -54
+              ],
+              "time": 14,
+              "follow": true,
+              "behind": true
+            },
+            {
+              "at": 4,
+              "anim": "fxNova",
+              "offset": [
+                18,
+                -56
+              ],
+              "time": 10
+            },
+            {
+              "at": 7,
+              "anim": "fxBlast",
+              "offset": [
+                40,
+                -56
+              ],
+              "time": 10
+            },
+            {
+              "at": 8,
+              "anim": "fxRing",
+              "offset": [
+                50,
+                -20
+              ],
+              "time": 10
+            }
+          ],
+          "sounds": [
+            {
+              "at": 4,
+              "snd": [
+                5,
+                4
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ],
+      "awakening": {
+        "accent": "#ffe8d0",
+        "color": "#b02a1a"
+      },
+      "palette": {
+        "colors": {
+          "aura": "#ff6a4a",
+          "energy": "#ff6a4a"
+        }
+      }
+    }
+  }
+}

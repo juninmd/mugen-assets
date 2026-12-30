@@ -1,14 +1,14 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1026757359,
+  "bytes": 1026794958,
   "cats": {
    "audio": 9250,
    "data": 1202,
    "defs": 72,
    "model3d": 6,
    "other": 0,
-   "sprites": 90266
+   "sprites": 90270
   },
   "ext": {
    "act": 628,
@@ -18,16 +18,16 @@
    "md": 102,
    "mp3": 17,
    "ogg": 9009,
-   "png": 90266,
+   "png": 90270,
    "sff": 36,
    "txt": 220,
    "wav": 224
   },
-  "files": 100796,
+  "files": 100800,
   "heavy": 32,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1119458015,
+  "rawBytes": 1119616878,
   "threeD": 4,
   "zips": 158
  },
@@ -5154,14 +5154,14 @@
    "zip": "umf/Goku_SSJ4_UMF.zip"
   },
   {
-   "bytes": 2090984,
+   "bytes": 2123457,
    "cats": {
     "audio": 28,
     "data": 11,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 284
+    "sprites": 288
    },
    "excerpt": "Goku SSJ4 Vision UMF\nMigration of the M.U.G.E.N pack Goku_SSJ4_Vision (by _Vision) made with ultimate-mugen tools/mugen2umf. Art and sounds belong to the pack's author; personal, non-commercial use. A few effects come from Goku_SSJ4_UMF, cr",
    "ext": {
@@ -5169,11 +5169,11 @@
     "json": 2,
     "md": 2,
     "ogg": 25,
-    "png": 284,
+    "png": 288,
     "txt": 1,
     "wav": 3
    },
-   "files": 323,
+   "files": 327,
    "flags": {
     "3d": false,
     "heavy": false,
@@ -5183,7 +5183,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 816327,
+     "bytes": 844008,
      "ext": "json",
      "path": "Goku_SSJ4_Vision_UMF/goku_ssj4_vision_umf.json"
     },
@@ -5211,8 +5211,8 @@
    "name": "Goku_SSJ4_Vision_UMF",
    "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
    "preview": "previews/umf/Goku_SSJ4_Vision_UMF.png",
-   "ratio": 1.38,
-   "rawBytes": 2887584,
+   "ratio": 1.39,
+   "rawBytes": 2945485,
    "zip": "umf/Goku_SSJ4_Vision_UMF.zip"
   },
   {
@@ -6010,7 +6010,7 @@
    "zip": "umf/JohnStewartwil_UMF.zip"
   },
   {
-   "bytes": 9957905,
+   "bytes": 9958834,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -6041,7 +6041,7 @@
      "path": "Kaito_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 308520,
+     "bytes": 328946,
      "ext": "json",
      "path": "Kaito_UMF/kaito.json"
     },
@@ -6065,11 +6065,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Kaito_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 10234184,
+   "rawBytes": 10254610,
    "zip": "umf/Kaito_UMF.zip"
   },
   {
-   "bytes": 8812636,
+   "bytes": 8813325,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -6100,7 +6100,7 @@
      "path": "Kaname_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 327791,
+     "bytes": 340617,
      "ext": "json",
      "path": "Kaname_UMF/kaname.json"
     },
@@ -6124,7 +6124,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Kaname_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 9104465,
+   "rawBytes": 9117291,
    "zip": "umf/Kaname_UMF.zip"
   },
   {
@@ -6252,7 +6252,7 @@
    "zip": "umf/Krilin_UMF.zip"
   },
   {
-   "bytes": 6166031,
+   "bytes": 6167233,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -6283,7 +6283,7 @@
      "path": "Lian_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 273642,
+     "bytes": 296361,
      "ext": "json",
      "path": "Lian_UMF/lian.json"
     },
@@ -6307,7 +6307,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Lian_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 6407046,
+   "rawBytes": 6429765,
    "zip": "umf/Lian_UMF.zip"
   },
   {
@@ -6434,7 +6434,7 @@
    "zip": "umf/Magneto_UMF.zip"
   },
   {
-   "bytes": 7412043,
+   "bytes": 7412632,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -6465,7 +6465,7 @@
      "path": "Marlow_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 315631,
+     "bytes": 331602,
      "ext": "json",
      "path": "Marlow_UMF/marlow.json"
     },
@@ -6489,7 +6489,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Marlow_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 7690137,
+   "rawBytes": 7706108,
    "zip": "umf/Marlow_UMF.zip"
   },
   {
@@ -8137,7 +8137,7 @@
    "zip": "umf/Suzume_UMF.zip"
   },
   {
-   "bytes": 11849590,
+   "bytes": 11850355,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -8168,7 +8168,7 @@
      "path": "Sylene_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 253222,
+     "bytes": 267078,
      "ext": "json",
      "path": "Sylene_UMF/sylene.json"
     },
@@ -8192,7 +8192,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Sylene_UMF.png",
    "ratio": 1.02,
-   "rawBytes": 12070035,
+   "rawBytes": 12083891,
    "zip": "umf/Sylene_UMF.zip"
   },
   {
@@ -8997,7 +8997,7 @@
    "zip": "umf/Vespera_UMF.zip"
   },
   {
-   "bytes": 6778031,
+   "bytes": 6778983,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -9028,7 +9028,7 @@
      "path": "Volta_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 294430,
+     "bytes": 309594,
      "ext": "json",
      "path": "Volta_UMF/volta.json"
     },
@@ -9052,7 +9052,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Volta_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 7037838,
+   "rawBytes": 7053002,
    "zip": "umf/Volta_UMF.zip"
   },
   {

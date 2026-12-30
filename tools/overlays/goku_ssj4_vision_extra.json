@@ -80,6 +80,27 @@
     ["scale = fvar(0) / 60, fvar(0) / 60\ntrans = add", "scale = fvar(0) / 60, fvar(0) / 60\ntrans = addalpha\nalpha = 60,256"]
    ]
   },
+  {
+   "from": "goku_ssj4_meteor_rush.cns",
+   "states": [3600, 3601, 3602, 3603],
+   "replace": [
+    ["[State 3600, Spend The Ki]\ntype = PowerAdd\ntrigger1 = Time = 5\nvalue = -500\n\n", ""],
+    ["360", "370"],
+    ["value = S0,13", "value = 0,0"],
+    ["value = S0,14", "value = 0,1"],
+    ["hitsound = S1,9", "hitsound = 1,0"],
+    ["hitsound = S1,14", "hitsound = S5,12"],
+    ["value = S5,5\nvolume = 50", "value = S5,22\nvolume = 20"],
+    ["guardsound = S4,1", "guardsound = 6,0"],
+    ["guard.sparkno = S7000\n", ""],
+    ["anim = 7010", "anim = 3413"],
+    ["type = Helper\ntrigger1 = Time = 5\nname = \"Teleport\"\nid = 580\nstateno = 580\npos = 0,-30*Helper(999999),Fvar(16)\npostype = p1\nownpal = 1\nsize.xscale = .3*Helper(999999),Fvar(16)\nsize.yscale = .3*Helper(999999),Fvar(16)", "type = Explod\ntrigger1 = Time = 5\nanim = 580\nid = 580\npos = 0,-40\nsprpriority = 4\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = .5,.5"],
+    ["[State 3703, Done]", "[State 3703, A Blast To Finish]\ntype = ChangeState\ntrigger1 = Time >= 22 && MoveHit && Power >= 300 && NearestFoe,Alive\nvalue = 3704\n\n[State 3703, Done]"]
+   ]
+  },
+  "goku_ssj4_vision/meteor_blast.cns",
+  "goku_ssj4_vision/kaioken.cns",
+  "goku_ssj4_vision/leigun.cns",
   "goku_ssj4_vision/echo_combos.cns",
   "goku_ssj4_vision/echo_legion.cns",
   {
@@ -125,9 +146,7 @@
    "name": "umf_charge_ki",
    "input": "/s",
    "time": 15,
-   "buffer": 1,
-   "state": 90200,
-   "display": "Charge Ki"
+   "buffer": 1
   },
   {
    "name": "UU",
@@ -189,8 +208,34 @@
    "cost": 1000
   },
   {
-   "name": "echo_dance",
+   "name": "meteor_combo",
    "input": "/a+b",
+   "time": 1,
+   "buffer": 1,
+   "state": 3700,
+   "display": "Meteor Combo"
+  },
+  {
+   "name": "kaioken",
+   "input": "/z+b",
+   "time": 1,
+   "buffer": 1,
+   "state": 3950,
+   "display": "Kaioken",
+   "cost": 500
+  },
+  {
+   "name": "leigun",
+   "input": "/x+b",
+   "time": 1,
+   "buffer": 1,
+   "state": 3960,
+   "display": "Leigun",
+   "cost": 500
+  },
+  {
+   "name": "echo_dance",
+   "input": "/y+c",
    "time": 1,
    "buffer": 1,
    "state": 3600,
@@ -290,7 +335,9 @@
   "fireball3b",
   "slash1",
   "slash2",
-  "slash3"
+  "slash3",
+  "charge",
+  "charge 1"
  ],
  "constants": {
   "velocity.walk.fwd.x": 3.6,
@@ -957,6 +1004,240 @@
      }
     ]
    ]
+  },
+  "3700": {
+   "frames": [
+    [100, 0, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3701": {
+   "loop": 0,
+   "frames": [
+    [201, 1, 3, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-10, -80, 66, -2]
+      ]
+     }
+    ],
+    [240, 0, 4, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-10, -80, 66, -2]
+      ]
+     }
+    ],
+    [200, 1, 3, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-10, -80, 66, -2]
+      ]
+     }
+    ],
+    [230, 1, 4, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-10, -80, 66, -2]
+      ]
+     }
+    ],
+    [210, 1, 3, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-10, -80, 66, -2]
+      ]
+     }
+    ]
+   ]
+  },
+  "3702": {
+   "frames": [
+    [202, 0, 4, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [202, 1, 16, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-14, -110, 60, 0]
+      ]
+     }
+    ],
+    [202, 1, 8, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3703": {
+   "frames": [
+    [1040, 2, 4, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-30, -96, 80, 40]
+      ]
+     }
+    ],
+    [1040, 1, 4, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-30, -96, 80, 40]
+      ]
+     }
+    ],
+    [1040, 0, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-30, -96, 80, 40]
+      ]
+     }
+    ]
+   ]
+  },
+  "3704": {
+   "frames": [
+    [1700, 0, 7, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [1700, 5, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ],
+      "clsn1": [
+       [-10, -90, 120, 20]
+      ]
+     }
+    ]
+   ]
+  },
+  "3950": {
+   "frames": [
+    [190, 6, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3955": {
+   "loop": 0,
+   "frames": [
+    [2550, 0, 3, {
+      "blend": "A"
+     }
+    ],
+    [2550, 1, 3, {
+      "blend": "A"
+     }
+    ],
+    [2550, 2, 3, {
+      "blend": "A"
+     }
+    ]
+   ]
+  },
+  "3960": {
+   "frames": [
+    [200, 0, 3, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [201, 0, 3, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ],
+    [201, 1, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3961": {
+   "frames": [
+    [201, 1, -1, {
+      "clsn2": [
+       [-14, -78, 14, 0]
+      ]
+     }
+    ]
+   ]
+  },
+  "3970": {
+   "loop": 0,
+   "frames": [
+    [3031, 0, 2, {
+      "blend": "A",
+      "clsn1": [
+       [-70, -70, 70, 70]
+      ]
+     }
+    ],
+    [3031, 2, 2, {
+      "blend": "A",
+      "clsn1": [
+       [-70, -70, 70, 70]
+      ]
+     }
+    ],
+    [3031, 4, 2, {
+      "blend": "A",
+      "clsn1": [
+       [-70, -70, 70, 70]
+      ]
+     }
+    ],
+    [3031, 6, 2, {
+      "blend": "A",
+      "clsn1": [
+       [-70, -70, 70, 70]
+      ]
+     }
+    ],
+    [3031, 8, 2, {
+      "blend": "A",
+      "clsn1": [
+       [-70, -70, 70, 70]
+      ]
+     }
+    ]
+   ]
   }
  },
  "palettes": {
@@ -993,7 +1274,8 @@
    "310": [],
    "7052": [],
    "1260": [0, 5, 10, 15, 20, 25, 30, 35, 40, 45],
-   "3355": [0, 5, 10, 15, 20, 25, 30, 35, 40, 45]
+   "3355": [0, 5, 10, 15, 20, 25, 30, 35, 40, 45],
+   "2550": []
   },
   "sounds": [
    [5, 22],
@@ -1044,5 +1326,8 @@
  "moveInputs": {
   "Goku SSJ4 Vision Spirit Cataclysm": "~D, DF, F, y+a"
  },
- "description": "Goku Super Saiyan 4 by _Vision with a native kit: held teleport (x+y), one Kamehameha up to the red x10, a Dragon Fist that chases the foe, echo combos and Super Saiyan 5."
+ "description": "Goku Super Saiyan 4 by _Vision with a native kit: held teleport (x+y), one Kamehameha up to the red x10, a Dragon Fist that chases the foe, Meteor Combo, Kaioken, Leigun, echo combos and Super Saiyan 5.",
+ "charge": {
+  "state": 90200
+ }
 }

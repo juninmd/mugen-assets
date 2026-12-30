@@ -1,0 +1,255 @@
+[Statedef 3960]
+type = U
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 3960
+poweradd = -500
+sprpriority = 2
+
+[State 3960, Face The Foe]
+type = Turn
+trigger1 = Time = 0 && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < 0
+
+[State 3960, Gathering Sound]
+type = PlaySnd
+trigger1 = Time = 2
+value = S950,1
+volume = 60
+
+[State 3960, How Long He Holds It]
+type = VarSet
+trigger1 = 1
+var(36) = Min(Max(Time - 14, 0), 36)
+
+[State 3960, Ki At The Fingertip]
+type = Explod
+trigger1 = Time >= 4 && Time % 2 = 0
+anim = 3132
+id = 3960
+pos = 54,-56
+sprpriority = 4
+removetime = 2
+bindtime = 2
+ownpal = 1
+scale = .06 + Time * .004,.06 + Time * .004
+removeongethit = 1
+
+[State 3960, Fire]
+type = ChangeState
+trigger1 = AILevel = 0 && Time >= 14 && command != "leigun"
+trigger2 = AILevel > 0 && Time >= 26
+trigger3 = Time >= 50
+value = 3961
+
+[Statedef 3961]
+type = U
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 3961
+sprpriority = 2
+
+[State 3961, Bang]
+type = PlaySnd
+trigger1 = Time = 0
+value = S5,16
+volume = 90
+
+[State 3961, Shout]
+type = PlaySnd
+trigger1 = Time = 0
+value = 0,2
+volume = 200
+
+[State 3961, Bullet]
+type = Helper
+trigger1 = Time = 0
+helpertype = normal
+name = "Leigun"
+id = 3970
+stateno = 3970
+pos = 66,-56
+postype = p1
+facing = 1
+keyctrl = 0
+ownpal = 1
+size.xscale = 1
+size.yscale = 1
+
+[State 3961, Muzzle Ring]
+type = Explod
+trigger1 = Time = 0
+anim = 3134
+id = 3961
+pos = 58,-56
+sprpriority = 4
+removetime = 5
+bindtime = 5
+ownpal = 1
+scale = .1,.18
+
+[State 3961, Recoil]
+type = PosAdd
+trigger1 = Time < 6
+x = -2
+
+[State 3961, Quake]
+type = EnvShake
+trigger1 = Time = 0
+time = 10
+ampl = -5
+
+[State 3961, End]
+type = ChangeState
+trigger1 = Time >= 20
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1
+
+[Statedef 3970]
+type = A
+movetype = A
+physics = N
+juggle = 0
+ctrl = 0
+anim = 3970
+sprpriority = 5
+
+[State 3970, As Strong As He Held It]
+type = VarSet
+trigger1 = Time = 0
+var(0) = Root,var(36)
+
+[State 3970, Launch]
+type = VelSet
+trigger1 = Time = 0
+x = 24
+y = 0
+
+[State 3970, Turn To The Foe]
+type = Turn
+trigger1 = Time >= 3 && !MoveContact && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < -8
+
+[State 3970, Aim X]
+type = VarSet
+trigger1 = NearestFoe,Alive
+fvar(0) = (NearestFoe,Pos X - Pos X) * Facing
+
+[State 3970, Aim Y]
+type = VarSet
+trigger1 = NearestFoe,Alive
+fvar(1) = NearestFoe,ScreenPos Y - 40 - ScreenPos Y
+
+[State 3970, Distance]
+type = VarSet
+trigger1 = 1
+fvar(2) = sqrt(fvar(0) * fvar(0) + fvar(1) * fvar(1)) + .01
+
+[State 3970, After The Foe]
+type = VelSet
+trigger1 = Time >= 2 && !MoveContact && NearestFoe,Alive
+x = Min(24 + Time, fvar(2)) * fvar(0) / fvar(2)
+y = Min(24 + Time, fvar(2)) * fvar(1) / fvar(2)
+
+[State 3970, Comet]
+type = AfterImage
+trigger1 = Time = 0
+time = 120
+length = 7
+timegap = 1
+framegap = 1
+trans = add
+palbright = 0,0,0
+palcontrast = 60,110,200
+paladd = 0,0,0
+palmul = .6,.68,.8
+
+[State 3970, Its Size]
+type = AngleDraw
+trigger1 = 1
+value = -Atan(Vel Y / (Abs(Vel X) + .01)) * 180 / pi
+scale = .34 + var(0) * .006,.2 + var(0) * .006
+
+[State 3970, Light]
+type = Trans
+trigger1 = 1
+trans = addalpha
+alpha = 200,256
+
+[State 3970, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 3970, Hit]
+type = HitDef
+triggerall = !MoveContact
+trigger1 = 1
+attr = S, SP
+animtype = heavy
+damage = 150 + var(0) * 4,20 + var(0)
+hitflag = MAFDE
+guardflag = MA
+pausetime = 0,14
+sparkno = -1
+hitsound = S5,26
+guardsound = 6,0
+ground.type = High
+ground.slidetime = 20
+ground.hittime = 24
+ground.velocity = -9,-6
+air.velocity = -9,-6
+fall = 1
+fall.recover = 0
+air.juggle = 0
+getpower = 0,0
+sprpriority = 2
+
+[State 3970, Burst]
+type = ChangeState
+trigger1 = MoveContact
+value = 3971
+
+[State 3970, Lost]
+type = DestroySelf
+trigger1 = Time > 100
+
+[Statedef 3971]
+type = A
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 1460
+sprpriority = 5
+
+[State 3971, Quake]
+type = EnvShake
+trigger1 = Time = 0
+time = 16
+ampl = -8
+
+[State 3971, Its Size]
+type = AngleDraw
+trigger1 = 1
+value = 0
+scale = .35 + var(0) * .007,.35 + var(0) * .007
+
+[State 3971, Light]
+type = Trans
+trigger1 = 1
+trans = addalpha
+alpha = Max(0, 120 - Time * 3),256
+
+[State 3971, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 3971, Gone]
+type = DestroySelf
+trigger1 = AnimTime = 0

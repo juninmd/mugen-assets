@@ -2,56 +2,68 @@
 type = S
 movetype = I
 physics = S
-anim = 735
+anim = 730
 velset = 0,0
 ctrl = 0
 
-[State 90200, Sound]
+[State 90200, He Also Charges In The Air]
+type = StateTypeSet
+trigger1 = Pos Y < 0
+statetype = A
+physics = N
+
+[State 90200, Hover]
+type = VelSet
+trigger1 = Pos Y < 0
+x = 0
+y = 0
+
+[State 90200, Burst Of The Aura]
 type = PlaySnd
 trigger1 = Time = 0
 value = 7,0
 volume = 255
 
-[State 90200, Loop Sound]
+[State 90200, Hum Of The Aura]
 type = PlaySnd
-trigger1 = TimeMod = 40,39
+trigger1 = Time % 48 = 8
 value = 1,0
 volume = 255
 
 [State 90200, Ki]
 type = PowerAdd
-trigger1 = Power < 3000
-value = 12
+trigger1 = Time >= 4
+value = 30
 
-[State 90200, Glow]
-type = PalFX
-trigger1 = TimeMod = 4,0
-time = 3
-add = 40,40,0
+[State 90200, The Ground Shakes]
+type = EnvShake
+trigger1 = Pos Y >= 0 && Time % 4 = 0
+time = 4
+ampl = 3
+freq = 300
 
 [State 90200, Aura Trail]
 type = AfterImage
-trigger1 = Time = 1
+trigger1 = Time = 16
 time = 2
-length = 6
-framegap = 4
 trans = add
 palbright = 10,10,10
 palcontrast = 225,255,255
 
 [State 90200, Keep Trail]
 type = AfterImageTime
-trigger1 = Time > 1
+trigger1 = Time > 16
 time = 2
 
-[State 90200, Loop Anim]
+[State 90200, Flames]
 type = ChangeAnim
-trigger1 = AnimTime = 0
+trigger1 = Anim = 730 && Time = 4
+trigger2 = Anim = 735 && AnimTime = 0
 value = 735
 
 [State 90200, Release]
 type = ChangeState
 trigger1 = Time >= 6 && command != "umf_charge_ki"
-trigger2 = Time >= 6 && Power >= 3000
-value = 0
+trigger2 = Time >= 6 && Power >= PowerMax
+value = ifelse(Pos Y < 0, 50, 0)
 ctrl = 1

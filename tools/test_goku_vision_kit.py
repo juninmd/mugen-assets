@@ -71,6 +71,19 @@ class GokuVisionKit(unittest.TestCase):
     def test_the_genki_sphere_escapes_the_rewrite_of_the_engine(self):
         self.assertNotRegex(SCRIPTS, r"(?m)^scale *=.*Sin\(")
 
+    def test_start_charges_with_his_own_flames_and_not_the_pose_of_the_engine(self):
+        state = PACK["abilities"]["charge"]["state"]
+        charge = SCRIPTS.split(f"[Statedef {state}]")[1].split("[Statedef ")[0]
+        self.assertRegex(charge, r"type = ChangeAnim\n[^\[]*value = 735")
+
+    def test_a_and_b_give_the_meteor_combo_even_without_power(self):
+        meteor = next(command for command in MOVES if command["input"] == "/a+b")
+        self.assertEqual((meteor["display"], meteor.get("cost", 0)), ("Meteor Combo", 0))
+        self.assertIn("charge", SPEC["retired"])
+
+    def test_kaioken_never_lifts_super_saiyan_5_over_ultra_instinct(self):
+        self.assertRegex(SCRIPTS, r"\*\* Form\) \* ifelse\(var\(35\) > 0 && Form < 3, 1\.25, 1\)")
+
     def test_the_hosted_pack_is_what_the_layer_writes(self):
         with tempfile.TemporaryDirectory() as temp:
             for name in (SPEC["pack"], SPEC["donor"]):

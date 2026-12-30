@@ -346,7 +346,7 @@
    "zips": 32
   },
   {
-   "bytes": 168121222,
+   "bytes": 168126348,
    "items": [
     {
      "bytes": 8298566,
@@ -449,7 +449,7 @@
      "zip": "umf/Jin_UMF.zip"
     },
     {
-     "bytes": 9957905,
+     "bytes": 9958834,
      "id": "umf/Kaito_UMF",
      "kind": "umf",
      "name": "Kaito_UMF",
@@ -459,7 +459,7 @@
      "zip": "umf/Kaito_UMF.zip"
     },
     {
-     "bytes": 8812636,
+     "bytes": 8813325,
      "id": "umf/Kaname_UMF",
      "kind": "umf",
      "name": "Kaname_UMF",
@@ -469,7 +469,7 @@
      "zip": "umf/Kaname_UMF.zip"
     },
     {
-     "bytes": 6166031,
+     "bytes": 6167233,
      "id": "umf/Lian_UMF",
      "kind": "umf",
      "name": "Lian_UMF",
@@ -479,7 +479,7 @@
      "zip": "umf/Lian_UMF.zip"
     },
     {
-     "bytes": 7412043,
+     "bytes": 7412632,
      "id": "umf/Marlow_UMF",
      "kind": "umf",
      "name": "Marlow_UMF",
@@ -569,7 +569,7 @@
      "zip": "umf/Suzume_UMF.zip"
     },
     {
-     "bytes": 11849590,
+     "bytes": 11850355,
      "id": "umf/Sylene_UMF",
      "kind": "umf",
      "name": "Sylene_UMF",
@@ -599,7 +599,7 @@
      "zip": "umf/Vespera_UMF.zip"
     },
     {
-     "bytes": 6778031,
+     "bytes": 6778983,
      "id": "umf/Volta_UMF",
      "kind": "umf",
      "name": "Volta_UMF",
@@ -2336,6 +2336,36 @@
    "zips": 1
   },
   {
+   "bytes": 2123457,
+   "items": [
+    {
+     "bytes": 2123457,
+     "id": "umf/Goku_SSJ4_Vision_UMF",
+     "kind": "umf",
+     "name": "Goku_SSJ4_Vision_UMF",
+     "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
+     "preview": "previews/umf/Goku_SSJ4_Vision_UMF.png",
+     "title": "Goku SSJ4 Vision",
+     "zip": "umf/Goku_SSJ4_Vision_UMF.zip"
+    }
+   ],
+   "kinds": {
+    "stages": 0,
+    "umf": 1
+   },
+   "name": "_Vision",
+   "packs": [
+    "Conversões umf/2 com mugen2umf (ultimate-mugen)"
+   ],
+   "previews": [
+    "previews/umf/Goku_SSJ4_Vision_UMF.png"
+   ],
+   "raw_names": [
+    "_Vision (M.U.G.E.N); UMF conversion"
+   ],
+   "zips": 1
+  },
+  {
    "bytes": 2114219,
    "items": [
     {
@@ -2362,36 +2392,6 @@
    ],
    "raw_names": [
     "Buyog2099 (M.U.G.E.N); UMF conversion"
-   ],
-   "zips": 1
-  },
-  {
-   "bytes": 2090984,
-   "items": [
-    {
-     "bytes": 2090984,
-     "id": "umf/Goku_SSJ4_Vision_UMF",
-     "kind": "umf",
-     "name": "Goku_SSJ4_Vision_UMF",
-     "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
-     "preview": "previews/umf/Goku_SSJ4_Vision_UMF.png",
-     "title": "Goku SSJ4 Vision",
-     "zip": "umf/Goku_SSJ4_Vision_UMF.zip"
-    }
-   ],
-   "kinds": {
-    "stages": 0,
-    "umf": 1
-   },
-   "name": "_Vision",
-   "packs": [
-    "Conversões umf/2 com mugen2umf (ultimate-mugen)"
-   ],
-   "previews": [
-    "previews/umf/Goku_SSJ4_Vision_UMF.png"
-   ],
-   "raw_names": [
-    "_Vision (M.U.G.E.N); UMF conversion"
    ],
    "zips": 1
   },
@@ -2739,7 +2739,7 @@
    "authors": [
     "Ultimate MUGEN"
    ],
-   "bytes": 168121222,
+   "bytes": 168126348,
    "covers": [
     "previews/umf/Akio_UMF.png",
     "previews/umf/Alvor_UMF.png",
@@ -2756,7 +2756,7 @@
     "Arkady, NIco & Hyper",
     "Mikel8888"
    ],
-   "bytes": 17962270,
+   "bytes": 17994743,
    "covers": [
     "previews/umf/BlackWidow_UMF.png",
     "previews/umf/Goku_SSJ4_UMF.png",
@@ -2769,7 +2769,7 @@
   }
  ],
  "totals": {
-  "bytes": 1026757359,
+  "bytes": 1026794958,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,

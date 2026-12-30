@@ -1,0 +1,105 @@
+[Statedef 3704]
+type = A
+movetype = A
+physics = N
+juggle = 0
+velset = 0,0
+ctrl = 0
+anim = 9999
+poweradd = -300
+sprpriority = 3
+
+[State 3704, Out Of Reach]
+type = NotHitBy
+trigger1 = 1
+value = SCA
+time = 1
+
+[State 3704, Vanish Sound]
+type = PlaySnd
+trigger1 = Time = 0
+value = S5,22
+volume = 50
+
+[State 3704, Beside The Fallen Foe]
+type = PosAdd
+trigger1 = Time = 3 && NearestFoe,Alive
+x = (NearestFoe,Pos X - Pos X) * Facing - 52
+y = NearestFoe,ScreenPos Y - ScreenPos Y
+
+[State 3704, Never Below The Floor]
+type = PosSet
+trigger1 = Pos Y > 0
+y = 0
+
+[State 3704, Hands Together]
+type = ChangeAnim
+trigger1 = Time = 4
+value = 3704
+
+[State 3704, Flash]
+type = Explod
+trigger1 = Time = 4
+anim = 580
+id = 580
+pos = 0,-40
+sprpriority = 4
+removetime = -2
+bindtime = 1
+ownpal = 1
+scale = .5,.5
+
+[State 3704, Shout]
+type = PlaySnd
+trigger1 = Time = 8
+value = 33,0
+volume = 999
+
+[State 3704, Ki At Point Blank]
+type = Explod
+trigger1 = Time = 12
+anim = 3132
+id = 3704
+pos = 52,-38
+sprpriority = 5
+removetime = 10
+bindtime = 10
+ownpal = 1
+scale = .5,.5
+trans = addalpha
+alpha = 150,256
+
+[State 3704, Blast]
+type = HitDef
+trigger1 = Time = 12
+attr = S, SA
+animtype = heavy
+damage = 90,15
+hitflag = MAFDE
+guardflag = MA
+pausetime = 8,14
+sparkno = -1
+hitsound = S5,26
+guardsound = 6,0
+ground.type = High
+ground.slidetime = 20
+ground.hittime = 24
+ground.velocity = -10,-7
+air.velocity = -10,-7
+fall = 1
+fall.recover = 0
+air.juggle = 0
+getpower = 0,0
+sprpriority = 2
+
+[State 3704, Quake]
+type = EnvShake
+trigger1 = Time = 12
+time = 18
+ampl = -9
+
+[State 3704, End]
+type = ChangeState
+trigger1 = Time >= 32
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1

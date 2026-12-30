@@ -14,7 +14,8 @@ from stamp import fingerprint  # noqa: E402
 
 KIT = json.loads((ROOT / "tools" / "originals" / "moves" / "Oboro.json").read_text(encoding="utf-8"))
 SKILL_SOUND = re.compile(r"snd_210_|voice\.")
-STORY_ORIGINALS = ("Akio", "Bruno", "Daichi", "Garan", "Haruki", "Jin", "Shion", "Valdric")
+STORY_ORIGINALS = ("Akio", "Bruno", "Daichi", "Garan", "Haruki", "Jin", "Kaito", "Kaname", "Lian",
+                   "Marlow", "Shion", "Sylene", "Valdric", "Volta")
 
 
 def pack(name):
