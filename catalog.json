@@ -498,8 +498,8 @@
    "data": "9/9",
    "moves": "35/35"
   },
-  "bytes": 4197694,
-  "sha256": "fa24c186021671916d5c38b71c6aa559478ceba02249d801bdf49ab17d3d4887",
+  "bytes": 4197696,
+  "sha256": "81c3ec4716e1107f82a37742abaa5d710dd824c604cf82cd4f18d7d2aafef980",
   "zip": "umf/Batman_Rebirth_UMF.zip",
   "preview": "previews/umf/Batman_Rebirth_UMF.png"
  },
@@ -1027,7 +1027,7 @@
    "moves": "35/35"
   },
   "bytes": 2114359,
-  "sha256": "80cd00ab67e47bdd65f71b651e19019dc6db42572775322055ae8cd4c2c22465",
+  "sha256": "44eb36eabe88fee7cf82663faf354a735f966a9af3d47211f24bef4d0fefd400",
   "zip": "umf/Darkseid_UMF.zip",
   "preview": "previews/umf/Darkseid_UMF.png"
  },
@@ -1463,7 +1463,7 @@
    "moves": "34/34"
   },
   "bytes": 4875097,
-  "sha256": "b62c81d5f56e2591608a464623f090139ef00916eaf090e6671d604f2f3f1d35",
+  "sha256": "a8513ebe9bbaadbe50aaacf29b2cda6a936ecb730fffc03211b83dd07c880baa",
   "zip": "umf/Ironman_UMF.zip",
   "preview": "previews/umf/Ironman_UMF.png"
  },
@@ -1607,7 +1607,7 @@
    "moves": "20/20"
   },
   "bytes": 15901746,
-  "sha256": "26396db35164e23852f89332453948d12f7077ad273b0312df302ef70bbca384",
+  "sha256": "4e3ab86043a8c7b2a9db6a7936f0f2daaac5af84837ca2a7bd162ba64c51d514",
   "zip": "umf/Madara_Revived_UMF.zip",
   "preview": "previews/umf/Madara_Revived_UMF.png"
  },
@@ -1747,7 +1747,7 @@
    "moves": "12/12"
   },
   "bytes": 8284200,
-  "sha256": "72faf197ac0aed6a1956c32f4f3d1879b25ffc79b9ecf71f1e21c1357cbe996e",
+  "sha256": "c504bfd99a5b25f4c9952e5b3f1c4a2998fde733620f7980678b14086ae00b8f",
   "zip": "umf/Naruto_Sennin_UMF.zip",
   "preview": "previews/umf/Naruto_Sennin_UMF.png"
  },
@@ -1990,8 +1990,8 @@
    "data": "9/9",
    "moves": "55/55"
   },
-  "bytes": 7561266,
-  "sha256": "63a4ae4d02496f61c3ea4eaccd2c2eae2ac06a19f5d5d5f4baaec665b44875d7",
+  "bytes": 7561265,
+  "sha256": "3e0afab0ef0dd12b49fd67c305644343d8c2a7dc6ff6bef196500908255eba28",
   "zip": "umf/Spiderman_UMF.zip",
   "preview": "previews/umf/Spiderman_UMF.png"
  },
@@ -2062,8 +2062,8 @@
    "data": "9/9",
    "moves": "35/35"
   },
-  "bytes": 17753306,
-  "sha256": "9390d9ed6f5009973189d98096122d97b799e339b6db5e9729e0233a220435de",
+  "bytes": 17753305,
+  "sha256": "2ee52a96ede294c2dc72e7cd798c633b1dfcb7b3b745ac465bdb99fe26aec6ae",
   "zip": "umf/Thanos_UMF.zip",
   "preview": "previews/umf/Thanos_UMF.png"
  },
@@ -2094,8 +2094,8 @@
    "data": "9/9",
    "moves": "25/25"
   },
-  "bytes": 5255147,
-  "sha256": "636a5ab0ce128adb15cefec705074b5479ff893d0ad9736ca9b6e29de905bae7",
+  "bytes": 5255149,
+  "sha256": "d23addaf47dd1f2d9c7736bf3ca11104dfab1c2da66e192f4ca87c4cd50e83d8",
   "zip": "umf/TheFlashnew52_UMF.zip",
   "preview": "previews/umf/TheFlashnew52_UMF.png"
  },
@@ -2218,8 +2218,8 @@
    "data": "9/9",
    "moves": "52/52"
   },
-  "bytes": 1347297,
-  "sha256": "5c74319829fdf0a6002a77d26d3e1d951a8ba595f686331bb4a8b3c84c2ca81b",
+  "bytes": 1347298,
+  "sha256": "29be50b024841553ad6048ce0f2e153e1eb3b764b1e845ffef258b7d2e6b554e",
   "zip": "umf/Vegeta_SSJ4_UMF.zip",
   "preview": "previews/umf/Vegeta_SSJ4_UMF.png"
  },

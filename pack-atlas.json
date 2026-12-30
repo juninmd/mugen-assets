@@ -1,7 +1,7 @@
 {
  "generated_by": "tools/pack_atlas.py",
  "zips": 158,
- "bytes": 1026796430,
+ "bytes": 1026796433,
  "packs": [
   {
    "name": "Dragon Ball x Naruto Storm Budokai Mugen",
@@ -39,7 +39,7 @@
    "short": "DC",
    "url": "https://archive.org/details/dc-comics-mugenation-project-for-android-pc-unotag.-7z",
    "zips": 21,
-   "bytes": 138475091,
+   "bytes": 138475095,
    "kinds": {
     "stages": {
      "zips": 5,
@@ -47,7 +47,7 @@
     },
     "umf": {
      "zips": 16,
-     "bytes": 115264227
+     "bytes": 115264231
     }
    },
    "music": 5,
@@ -83,7 +83,7 @@
    "short": "Marvel",
    "url": "https://archive.org/details/marvel-mugenation-project-2021-for-android-pc.-7z",
    "zips": 23,
-   "bytes": 187079130,
+   "bytes": 187079128,
    "kinds": {
     "stages": {
      "zips": 5,
@@ -91,7 +91,7 @@
     },
     "umf": {
      "zips": 18,
-     "bytes": 166375946
+     "bytes": 166375944
     }
    },
    "music": 4,
@@ -232,11 +232,11 @@
    "short": "Vegeta HD",
    "url": "",
    "zips": 3,
-   "bytes": 3548651,
+   "bytes": 3548652,
    "kinds": {
     "umf": {
      "zips": 3,
-     "bytes": 3548651
+     "bytes": 3548652
     }
    },
    "music": 0,

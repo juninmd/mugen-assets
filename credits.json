@@ -1132,7 +1132,7 @@
    "zips": 6
   },
   {
-   "bytes": 39681266,
+   "bytes": 39681265,
    "items": [
     {
      "bytes": 14835360,
@@ -1165,7 +1165,7 @@
      "zip": "umf/Magneto_UMF.zip"
     },
     {
-     "bytes": 7561266,
+     "bytes": 7561265,
      "id": "umf/Spiderman_UMF",
      "kind": "umf",
      "name": "Spiderman_UMF",
@@ -1269,7 +1269,7 @@
    "zips": 4
   },
   {
-   "bytes": 3548651,
+   "bytes": 3548652,
    "items": [
     {
      "bytes": 1342157,
@@ -1292,7 +1292,7 @@
      "zip": "umf/Vegeta_HD_UMF.zip"
     },
     {
-     "bytes": 1347297,
+     "bytes": 1347298,
      "id": "umf/Vegeta_SSJ4_UMF",
      "kind": "umf",
      "name": "Vegeta_SSJ4_UMF",
@@ -1444,7 +1444,7 @@
    "zips": 2
   },
   {
-   "bytes": 8624186,
+   "bytes": 8624188,
    "items": [
     {
      "bytes": 3369039,
@@ -1457,7 +1457,7 @@
      "zip": "umf/The_Joker_UMF.zip"
     },
     {
-     "bytes": 5255147,
+     "bytes": 5255149,
      "id": "umf/TheFlashnew52_UMF",
      "kind": "umf",
      "name": "TheFlashnew52_UMF",
@@ -1616,10 +1616,10 @@
    "zips": 1
   },
   {
-   "bytes": 17753306,
+   "bytes": 17753305,
    "items": [
     {
-     "bytes": 17753306,
+     "bytes": 17753305,
      "id": "umf/Thanos_UMF",
      "kind": "umf",
      "name": "Thanos_UMF",
@@ -2126,10 +2126,10 @@
    "zips": 1
   },
   {
-   "bytes": 4197694,
+   "bytes": 4197696,
    "items": [
     {
-     "bytes": 4197694,
+     "bytes": 4197696,
      "id": "umf/Batman_Rebirth_UMF",
      "kind": "umf",
      "name": "Batman_Rebirth_UMF",
@@ -2615,7 +2615,7 @@
     "Toni",
     "Wil.li.an and ZVitor/ modified by lp"
    ],
-   "bytes": 138475091,
+   "bytes": 138475095,
    "covers": [
     "previews/stages/Gotham-City.png",
     "previews/umf/Aquaman_UMF.png",
@@ -2644,7 +2644,7 @@
     "Unlimited Team - sprites, Wucash - code",
     "ZVitor"
    ],
-   "bytes": 187079130,
+   "bytes": 187079128,
    "covers": [
     "previews/stages/AvengersDay_1.1Zoom.png",
     "previews/umf/BlackPanther_UMF.png",
@@ -2724,7 +2724,7 @@
    "authors": [
     "OverMind"
    ],
-   "bytes": 3548651,
+   "bytes": 3548652,
    "covers": [
     "previews/umf/Vegeta_HD3_UMF.png",
     "previews/umf/Vegeta_HD_UMF.png",
@@ -2769,7 +2769,7 @@
   }
  ],
  "totals": {
-  "bytes": 1026796430,
+  "bytes": 1026796433,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,

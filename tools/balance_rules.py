@@ -111,7 +111,7 @@ SIGNATURE_SPEED_MAX = 1.25
 SIGNATURES = {
     "Darkseid": {
         "name": "Anti-Life Equation", "max": 100,
-        "gainHit": 5, "gainSpecial": 12, "gainHurt": 7,
+        "gainHit": 18, "gainSpecial": 12, "gainHurt": 8,
         "decayDelaySeconds": 4.0, "decayPerSecond": 8, "drainOnSuper": True,
         "tiers": [
             {"at": 34, "attack": 1.06, "defence": 1.03, "speed": 1.0},
@@ -121,7 +121,7 @@ SIGNATURES = {
     },
     "Madara_Revived": {
         "name": "Rinnegan", "max": 100,
-        "gainHit": 7, "gainSpecial": 14, "gainHurt": 3,
+        "gainHit": 18, "gainSpecial": 14, "gainHurt": 3,
         "decayDelaySeconds": 1.5, "decayPerSecond": 8, "drainOnSuper": True, "riskPerSecond": 14,
         "tiers": [
             {"at": 40, "attack": 1.08, "defence": 1.02, "speed": 1.03},
@@ -131,7 +131,7 @@ SIGNATURES = {
     },
     "Thanos": {
         "name": "Infinity Gauntlet", "max": 100,
-        "gainHit": 6, "gainSpecial": 12, "gainHurt": 4,
+        "gainHit": 18, "gainSpecial": 12, "gainHurt": 4,
         "decayDelaySeconds": 3.5, "decayPerSecond": 9, "drainOnSuper": True,
         "tiers": [
             {"at": 34, "attack": 1.07, "defence": 1.04, "speed": 1.0},
@@ -141,7 +141,7 @@ SIGNATURES = {
     },
     "Naruto_Sennin": {
         "name": "Sage Mode", "max": 100,
-        "gainHit": 7, "gainSpecial": 13, "gainHurt": 5,
+        "gainHit": 16, "gainSpecial": 13, "gainHurt": 5,
         "decayDelaySeconds": 2.5, "decayPerSecond": 12, "drainOnSuper": True,
         "tiers": [
             {"at": 34, "attack": 1.10, "defence": 1.04, "speed": 1.06},
@@ -151,7 +151,7 @@ SIGNATURES = {
     },
     "Vegeta_SSJ4": {
         "name": "Saiyan Pride", "max": 100,
-        "gainHit": 11, "gainSpecial": 14, "gainHurt": 4,
+        "gainHit": 25, "gainSpecial": 14, "gainHurt": 4,
         "decayDelaySeconds": 2.2, "decayPerSecond": 10, "drainOnSuper": True,
         "tiers": [
             {"at": 34, "attack": 1.18, "defence": 1.02, "speed": 1.05},
@@ -161,7 +161,7 @@ SIGNATURES = {
     },
     "Ironman": {
         "name": "Arc Reactor", "max": 100,
-        "gainHit": 5, "gainSpecial": 16, "gainHurt": 3,
+        "gainHit": 12, "gainSpecial": 16, "gainHurt": 3,
         "decayDelaySeconds": 2.5, "decayPerSecond": 12, "drainOnSuper": True,
         "tiers": [
             {"at": 34, "attack": 1.08, "defence": 1.05, "speed": 1.0},
@@ -171,7 +171,7 @@ SIGNATURES = {
     },
     "TheFlashnew52": {
         "name": "Speed Force", "max": 100,
-        "gainHit": 10, "gainSpecial": 12, "gainHurt": 2,
+        "gainHit": 16, "gainSpecial": 12, "gainHurt": 2,
         "decayDelaySeconds": 1.8, "decayPerSecond": 15, "drainOnSuper": True,
         "tiers": [
             {"at": 34, "attack": 1.10, "defence": 1.0, "speed": 1.10},
@@ -181,7 +181,7 @@ SIGNATURES = {
     },
     "Spiderman": {
         "name": "Spider-Sense", "max": 100,
-        "gainHit": 9, "gainSpecial": 10, "gainHurt": 5,
+        "gainHit": 18, "gainSpecial": 10, "gainHurt": 6,
         "decayDelaySeconds": 1.5, "decayPerSecond": 16, "drainOnSuper": True,
         "tiers": [
             {"at": 34, "attack": 1.08, "defence": 1.0, "speed": 1.05},
@@ -191,7 +191,7 @@ SIGNATURES = {
     },
     "Batman_Rebirth": {
         "name": "Preparedness", "max": 100,
-        "gainHit": 5, "gainSpecial": 15, "gainHurt": 4,
+        "gainHit": 12, "gainSpecial": 15, "gainHurt": 4,
         "decayDelaySeconds": 2.6, "decayPerSecond": 11, "drainOnSuper": True,
         "tiers": [
             {"at": 34, "attack": 1.06, "defence": 1.05, "speed": 1.0},

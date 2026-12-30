@@ -1,7 +1,7 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1026796430,
+  "bytes": 1026796433,
   "cats": {
    "audio": 9250,
    "data": 1202,
@@ -27,7 +27,7 @@
   "heavy": 32,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1119622060,
+  "rawBytes": 1119622067,
   "threeD": 4,
   "zips": 158
  },
@@ -1908,7 +1908,7 @@
    "zip": "umf/bane_UMF.zip"
   },
   {
-   "bytes": 4197694,
+   "bytes": 4197696,
    "cats": {
     "audio": 72,
     "data": 10,
@@ -1936,7 +1936,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 670957,
+     "bytes": 670958,
      "ext": "json",
      "path": "Batman_Rebirth_UMF/batman_rebirth_umf.json"
     },
@@ -1965,7 +1965,7 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/Batman_Rebirth_UMF.png",
    "ratio": 1.13,
-   "rawBytes": 4731793,
+   "rawBytes": 4731794,
    "zip": "umf/Batman_Rebirth_UMF.zip"
   },
   {
@@ -4012,7 +4012,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 346825,
+     "bytes": 346826,
      "ext": "json",
      "path": "Darkseid_UMF/darkseid_umf.json"
     },
@@ -4041,7 +4041,7 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/Darkseid_UMF.png",
    "ratio": 1.14,
-   "rawBytes": 2402682,
+   "rawBytes": 2402683,
    "zip": "umf/Darkseid_UMF.zip"
   },
   {
@@ -5733,7 +5733,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 808918,
+     "bytes": 808919,
      "ext": "json",
      "path": "Ironman_UMF/ironman_umf.json"
     },
@@ -5762,7 +5762,7 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/Ironman_UMF.png",
    "ratio": 1.14,
-   "rawBytes": 5534083,
+   "rawBytes": 5534084,
    "zip": "umf/Ironman_UMF.zip"
   },
   {
@@ -6340,7 +6340,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1082771,
+     "bytes": 1082772,
      "ext": "json",
      "path": "Madara_Revived_UMF/madara_revived_umf.json"
     },
@@ -6369,7 +6369,7 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Madara_Revived_UMF.png",
    "ratio": 1.06,
-   "rawBytes": 16831765,
+   "rawBytes": 16831766,
    "zip": "umf/Madara_Revived_UMF.zip"
   },
   {
@@ -6891,7 +6891,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 682309,
+     "bytes": 682310,
      "ext": "json",
      "path": "Naruto_Sennin_UMF/naruto_sennin_umf.json"
     },
@@ -6920,7 +6920,7 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Naruto_Sennin_UMF.png",
    "ratio": 1.07,
-   "rawBytes": 8853420,
+   "rawBytes": 8853421,
    "zip": "umf/Naruto_Sennin_UMF.zip"
   },
   {
@@ -7894,7 +7894,7 @@
    "zip": "umf/Silver_surfer_UMF.zip"
   },
   {
-   "bytes": 7561266,
+   "bytes": 7561265,
    "cats": {
     "audio": 162,
     "data": 10,
@@ -7923,7 +7923,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1687352,
+     "bytes": 1687353,
      "ext": "json",
      "path": "Spiderman_UMF/spiderman_umf.json"
     },
@@ -7952,7 +7952,7 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/Spiderman_UMF.png",
    "ratio": 1.19,
-   "rawBytes": 8972145,
+   "rawBytes": 8972146,
    "zip": "umf/Spiderman_UMF.zip"
   },
   {
@@ -8196,7 +8196,7 @@
    "zip": "umf/Sylene_UMF.zip"
   },
   {
-   "bytes": 17753306,
+   "bytes": 17753305,
    "cats": {
     "audio": 124,
     "data": 18,
@@ -8225,7 +8225,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1157078,
+     "bytes": 1157079,
      "ext": "json",
      "path": "Thanos_UMF/thanos_umf.json"
     },
@@ -8254,7 +8254,7 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/Thanos_UMF.png",
    "ratio": 1.05,
-   "rawBytes": 18690081,
+   "rawBytes": 18690082,
    "zip": "umf/Thanos_UMF.zip"
   },
   {
@@ -8319,7 +8319,7 @@
    "zip": "umf/The_Joker_UMF.zip"
   },
   {
-   "bytes": 5255147,
+   "bytes": 5255149,
    "cats": {
     "audio": 105,
     "data": 17,
@@ -8812,7 +8812,7 @@
    "zip": "umf/Vegeta_Majin_UMF.zip"
   },
   {
-   "bytes": 1347297,
+   "bytes": 1347298,
    "cats": {
     "audio": 35,
     "data": 17,

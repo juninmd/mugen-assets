@@ -68,7 +68,7 @@
    "zip": "umf/Aquaman_UMF.zip"
   },
   "Batman_Rebirth": {
-   "bytes": 4197694,
+   "bytes": 4197696,
    "color": "#5a6cff",
    "element": "",
    "id": "umf/Batman_Rebirth_UMF",
@@ -5227,7 +5227,7 @@
    "zip": "umf/Silver_surfer_UMF.zip"
   },
   "Spiderman": {
-   "bytes": 7561266,
+   "bytes": 7561265,
    "color": "#ff3a4a",
    "element": "wind",
    "id": "umf/Spiderman_UMF",
@@ -5428,7 +5428,7 @@
    "zip": "umf/Supergirl_UMF.zip"
   },
   "Thanos": {
-   "bytes": 17753306,
+   "bytes": 17753305,
    "color": "#a86aff",
    "element": "",
    "id": "umf/Thanos_UMF",
@@ -5495,7 +5495,7 @@
    "zip": "umf/Thanos_UMF.zip"
   },
   "TheFlashnew52": {
-   "bytes": 5255147,
+   "bytes": 5255149,
    "color": "#ffe04a",
    "element": "lightning",
    "id": "umf/TheFlashnew52_UMF",

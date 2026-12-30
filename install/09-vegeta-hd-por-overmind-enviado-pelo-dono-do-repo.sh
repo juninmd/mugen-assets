@@ -19,5 +19,5 @@ fetch() { # zip url sha256 bytes
 }
 fetch "umf/Vegeta_HD3_UMF.zip" "umf/Vegeta_HD3_UMF.zip" "f5c800e13ef4dbeffb5243b6bce287a78d17a32da6a9ee9f1a559a2118224854" 1342157
 fetch "umf/Vegeta_HD_UMF.zip" "umf/Vegeta_HD_UMF.zip" "fed6757c1e397497fc958ea0b5c2122b0f65b254302928478772dc08934d6f2a" 859197
-fetch "umf/Vegeta_SSJ4_UMF.zip" "umf/Vegeta_SSJ4_UMF.zip" "5c74319829fdf0a6002a77d26d3e1d951a8ba595f686331bb4a8b3c84c2ca81b" 1347297
+fetch "umf/Vegeta_SSJ4_UMF.zip" "umf/Vegeta_SSJ4_UMF.zip" "29be50b024841553ad6048ce0f2e153e1eb3b764b1e845ffef258b7d2e6b554e" 1347298
 echo "pronto: 3 zips verificados em $out"
