@@ -1,7 +1,7 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1026794610,
+  "bytes": 1026794958,
   "cats": {
    "audio": 9250,
    "data": 1202,
@@ -27,7 +27,7 @@
   "heavy": 32,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1119615337,
+  "rawBytes": 1119616878,
   "threeD": 4,
   "zips": 158
  },
@@ -1724,7 +1724,7 @@
    "zip": "umf/Akio_UMF.zip"
   },
   {
-   "bytes": 646420,
+   "bytes": 646501,
    "cats": {
     "audio": 19,
     "data": 6,
@@ -1757,7 +1757,7 @@
      "path": "Alvor_UMF/sprites/model.glb"
     },
     {
-     "bytes": 123290,
+     "bytes": 123576,
      "ext": "json",
      "path": "Alvor_UMF/alvor.json"
     },
@@ -1781,7 +1781,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Alvor_UMF.png",
    "ratio": 2.19,
-   "rawBytes": 1418080,
+   "rawBytes": 1418366,
    "zip": "umf/Alvor_UMF.zip"
   },
   {
@@ -2092,7 +2092,7 @@
    "zip": "umf/BlackPanther_UMF.zip"
   },
   {
-   "bytes": 3446894,
+   "bytes": 3446881,
    "cats": {
     "audio": 99,
     "data": 8,
@@ -2120,7 +2120,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 799726,
+     "bytes": 799709,
      "ext": "json",
      "path": "BlackWidow_UMF/black_widow.json"
     },
@@ -2149,7 +2149,7 @@
    "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
    "preview": "previews/umf/BlackWidow_UMF.png",
    "ratio": 1.33,
-   "rawBytes": 4585590,
+   "rawBytes": 4585573,
    "zip": "umf/BlackWidow_UMF.zip"
   },
   {
@@ -3251,7 +3251,7 @@
    "zip": "umf/Byakuren_UMF.zip"
   },
   {
-   "bytes": 930638,
+   "bytes": 930715,
    "cats": {
     "audio": 19,
     "data": 6,
@@ -3289,7 +3289,7 @@
      "path": "Cabure_UMF/sprites/model.glb"
     },
     {
-     "bytes": 120835,
+     "bytes": 121102,
      "ext": "json",
      "path": "Cabure_UMF/cabure.json"
     },
@@ -3308,7 +3308,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Cabure_UMF.png",
    "ratio": 2.74,
-   "rawBytes": 2550624,
+   "rawBytes": 2550891,
    "zip": "umf/Cabure_UMF.zip"
   },
   {
@@ -5582,7 +5582,7 @@
    "zip": "umf/Hiruzen_UMF.zip"
   },
   {
-   "bytes": 1013308,
+   "bytes": 1013425,
    "cats": {
     "audio": 19,
     "data": 6,
@@ -5620,7 +5620,7 @@
      "path": "Ichigo3D_UMF/sprites/model_awakened.glb"
     },
     {
-     "bytes": 181471,
+     "bytes": 182185,
      "ext": "json",
      "path": "Ichigo3D_UMF/ichigo3d.json"
     },
@@ -5639,7 +5639,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Ichigo3D_UMF.png",
    "ratio": 2.54,
-   "rawBytes": 2574680,
+   "rawBytes": 2575394,
    "zip": "umf/Ichigo3D_UMF.zip"
   },
   {
@@ -8078,7 +8078,7 @@
    "zip": "umf/Supergirl_UMF.zip"
   },
   {
-   "bytes": 11193061,
+   "bytes": 11193055,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -8936,7 +8936,7 @@
    "zip": "umf/Venom_UMF.zip"
   },
   {
-   "bytes": 642914,
+   "bytes": 643006,
    "cats": {
     "audio": 19,
     "data": 6,
@@ -8969,7 +8969,7 @@
      "path": "Vespera_UMF/sprites/model.glb"
     },
     {
-     "bytes": 119818,
+     "bytes": 120109,
      "ext": "json",
      "path": "Vespera_UMF/vespera.json"
     },
@@ -8993,7 +8993,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Vespera_UMF.png",
    "ratio": 2.16,
-   "rawBytes": 1390474,
+   "rawBytes": 1390765,
    "zip": "umf/Vespera_UMF.zip"
   },
   {

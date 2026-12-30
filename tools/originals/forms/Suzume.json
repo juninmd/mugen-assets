@@ -519,7 +519,7 @@
         "cost": 200,
         "moves": [
           {
-            "at": 2,
+            "at": 3,
             "vel": [
               7,
               0
@@ -528,7 +528,7 @@
         ],
         "hits": [
           {
-            "at": 2,
+            "at": 3,
             "damage": 75,
             "level": "heavy",
             "knockback": [
@@ -544,7 +544,7 @@
         ],
         "vfx": [
           {
-            "at": 2,
+            "at": 3,
             "anim": "fxSlash",
             "offset": [
               34,
@@ -553,7 +553,7 @@
             "follow": true
           },
           {
-            "at": 2,
+            "at": 3,
             "anim": "fxDust",
             "offset": [
               -14,
@@ -563,7 +563,7 @@
         ],
         "sounds": [
           {
-            "at": 2,
+            "at": 3,
             "snd": [
               210,
               8
