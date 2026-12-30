@@ -295,7 +295,7 @@ def transformations(kit, story):
     for n, (form, command) in enumerate(zip(story["forms"], FORM_INPUTS), 1):
         move = kit.build(form["move"], "super" if n == len(story["forms"]) else "special")
         move["input"] = command
-        out.append({"id": slug(form["name"]), "name": form["name"], "cost": 1500 if n == 3 else 1000, "attack": FORM_ATTACK, "defense": FORM_DEFENSE,
+        out.append({"id": slug(form["name"]), "name": form["name"], "cost": 1000, "attack": FORM_ATTACK, "defense": FORM_DEFENSE,
                     "awakening": {"element": LEXICON["aura"].get(form["element"], form["element"]), "emblem": form["emblem"], "color": form["color"], "accent": form["accent"]},
                     "moves": [move]})
     return out

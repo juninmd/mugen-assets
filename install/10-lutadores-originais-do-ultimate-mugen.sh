@@ -38,7 +38,7 @@ fetch "umf/NPC_Razor_UMF.zip" "umf/NPC_Razor_UMF.zip" "de00b244b7f560740a2531f3f
 fetch "umf/NPC_Spitfire_UMF.zip" "umf/NPC_Spitfire_UMF.zip" "d3ae8a31e6b2642fad5983a3961202c5b61b5079daf383c35d8917139bb11fe5" 2624172
 fetch "umf/Oboro_UMF.zip" "umf/Oboro_UMF.zip" "43c669f91e6bb55af7a6f59813d269efdebfef17544604d742850cf1ce027a49" 7699831
 fetch "umf/Shion_UMF.zip" "umf/Shion_UMF.zip" "5b52f01bc313234429089601c0c3d7bc4b14eaaeceba5daa87f2cf613a444c66" 11194970
-fetch "umf/Suzume_UMF.zip" "umf/Suzume_UMF.zip" "d008b812b1f20915d1ac306b4296ac26acc8b0dc692a35b481e8fe836aacde8e" 11193060
+fetch "umf/Suzume_UMF.zip" "umf/Suzume_UMF.zip" "e47bcc507c88febdb9f98af1dee0b054d3c5aff79186f730c8ae8a41eddc80cf" 11193052
 fetch "umf/Sylene_UMF.zip" "umf/Sylene_UMF.zip" "d1f52197465c77645b363fc1c3892967c47dc7f7c211ed716befdf649e82c5b9" 11849588
 fetch "umf/Valdric_UMF.zip" "umf/Valdric_UMF.zip" "6f9e61c7b03a4590317031d9f66dd814eea52b978e34e5a31502e46c68776d35" 9935522
 fetch "umf/Vespera_UMF.zip" "umf/Vespera_UMF.zip" "eca375757bc63ffcb742c48945f34f4d48558d047c7f24c56596daa642951bec" 642915

@@ -1606,8 +1606,8 @@
    "data": "9/9",
    "moves": "20/20"
   },
-  "bytes": 15901543,
-  "sha256": "d922555bcf003adc14fc8e2d86ae53a49192805ee964f5a1de3071782f50293c",
+  "bytes": 15901539,
+  "sha256": "90eb8b004dcf806b340f3cbb0def6ec9e3f9c35298fed6d260edaee7611d77b8",
   "zip": "umf/Madara_Revived_UMF.zip",
   "preview": "previews/umf/Madara_Revived_UMF.png"
  },
@@ -2034,8 +2034,8 @@
   "author": "Ultimate MUGEN",
   "title": "Suzume Kagerou",
   "parity": null,
-  "bytes": 11193060,
-  "sha256": "d008b812b1f20915d1ac306b4296ac26acc8b0dc692a35b481e8fe836aacde8e",
+  "bytes": 11193052,
+  "sha256": "e47bcc507c88febdb9f98af1dee0b054d3c5aff79186f730c8ae8a41eddc80cf",
   "zip": "umf/Suzume_UMF.zip",
   "preview": "previews/umf/Suzume_UMF.png"
  },

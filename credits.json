@@ -1,7 +1,7 @@
 {
  "authors": [
   {
-   "bytes": 322758435,
+   "bytes": 322758431,
    "items": [
     {
      "bytes": 12188018,
@@ -194,7 +194,7 @@
      "zip": "umf/Krilin_UMF.zip"
     },
     {
-     "bytes": 15901543,
+     "bytes": 15901539,
      "id": "umf/Madara_Revived_UMF",
      "kind": "umf",
      "name": "Madara_Revived_UMF",
@@ -346,7 +346,7 @@
    "zips": 32
   },
   {
-   "bytes": 168113557,
+   "bytes": 168113549,
    "items": [
     {
      "bytes": 8298568,
@@ -559,7 +559,7 @@
      "zip": "umf/Shion_UMF.zip"
     },
     {
-     "bytes": 11193060,
+     "bytes": 11193052,
      "id": "umf/Suzume_UMF",
      "kind": "umf",
      "name": "Suzume_UMF",
@@ -2585,7 +2585,7 @@
     "Mikel8888",
     "SuperNaruto 64"
    ],
-   "bytes": 342656029,
+   "bytes": 342656025,
    "covers": [
     "previews/stages/Academia_Ninja.png",
     "previews/umf/Cell_Perfect_Form_UMF.png",
@@ -2739,7 +2739,7 @@
    "authors": [
     "Ultimate MUGEN"
    ],
-   "bytes": 168113557,
+   "bytes": 168113549,
    "covers": [
     "previews/umf/Akio_UMF.png",
     "previews/umf/Alvor_UMF.png",
@@ -2769,7 +2769,7 @@
   }
  ],
  "totals": {
-  "bytes": 1026749142,
+  "bytes": 1026749130,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,

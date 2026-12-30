@@ -2543,7 +2543,7 @@
   },
   {
    "chain": null,
-   "cost": 1500,
+   "cost": 1000,
    "element": "fire",
    "fighter": "Madara Revived",
    "id": "umf/Madara_Revived_UMF",
@@ -3180,7 +3180,7 @@
   },
   {
    "chain": null,
-   "cost": 1500,
+   "cost": 1000,
    "element": null,
    "fighter": "Suzume",
    "id": "umf/Suzume_UMF",

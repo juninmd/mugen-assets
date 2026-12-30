@@ -283,6 +283,18 @@ class RosterBalanceTest(unittest.TestCase):
                     self.assertFalse(any(ours == t or inputs.steals(ours, t) for t in taken),
                                      f"{name}:{spec['id']} {moves[spec['id']]['input']} conflicts")
 
+    def test_form_chain_fits_in_the_power_bar(self):
+        for name, (doc, _anims, _sounds) in self.entries.items():
+            with self.subTest(name):
+                forms = (doc.get("abilities") or {}).get("forms") or []
+                for form in forms:
+                    cost = form.get("cost")
+                    self.assertIsInstance(cost, (int, float), f"{name}:{form.get('id')} cost")
+                    self.assertGreater(cost, 0, f"{name}:{form.get('id')} cost")
+                total = sum(form["cost"] for form in forms)
+                self.assertLessEqual(total, doc["stats"]["power"],
+                                     f"{name}: {total} meter buys every form and a full bar holds {doc['stats']['power']}")
+
     def test_every_move_reference_exists_in_the_pack(self):
         for name, (doc, anims, sounds) in self.entries.items():
             with self.subTest(name):
