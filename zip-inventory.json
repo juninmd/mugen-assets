@@ -1,14 +1,14 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1026795419,
+  "bytes": 1030315274,
   "cats": {
    "audio": 9250,
    "data": 1202,
    "defs": 72,
    "model3d": 6,
    "other": 0,
-   "sprites": 90270
+   "sprites": 90304
   },
   "ext": {
    "act": 628,
@@ -18,16 +18,16 @@
    "md": 102,
    "mp3": 17,
    "ogg": 9009,
-   "png": 90270,
+   "png": 90304,
    "sff": 36,
    "txt": 220,
    "wav": 224
   },
-  "files": 100800,
-  "heavy": 32,
+  "files": 100834,
+  "heavy": 33,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1119590134,
+  "rawBytes": 1123116167,
   "threeD": 4,
   "zips": 158
  },
@@ -7405,26 +7405,26 @@
    "zip": "umf/Obito_UMF.zip"
   },
   {
-   "bytes": 7699837,
+   "bytes": 11219692,
    "cats": {
     "audio": 3,
     "data": 3,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 189
+    "sprites": 223
    },
-   "excerpt": "Mikazuki Oboro (oboro)\nFighter of ultimate-mugen (https://github.com/juninmd/ultimate-mugen), format umf/2: 44 moves, 188 PNG poses.\nPlay it: import this zip in the game, or drop it in the M.U.G.E.N content folder.\nSource of truth: this zip",
+   "excerpt": "Mikazuki Oboro (oboro)\nFighter of ultimate-mugen (https://github.com/juninmd/ultimate-mugen), format umf/2: 44 moves, 222 PNG poses.\nPlay it: import this zip in the game, or drop it in the M.U.G.E.N content folder.\nSource of truth: this zip",
    "ext": {
     "json": 2,
-    "png": 189,
+    "png": 223,
     "txt": 1,
     "wav": 3
    },
-   "files": 195,
+   "files": 229,
    "flags": {
     "3d": false,
-    "heavy": false,
+    "heavy": true,
     "light": false,
     "voice": false
    },
@@ -7436,31 +7436,31 @@
      "path": "Oboro_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 360307,
+     "bytes": 368526,
      "ext": "json",
      "path": "Oboro_UMF/oboro.json"
     },
     {
-     "bytes": 87225,
+     "bytes": 145440,
      "ext": "png",
-     "path": "Oboro_UMF/sprites/ajab.png"
+     "path": "Oboro_UMF/sprites/espelho0.png"
     },
     {
-     "bytes": 87225,
+     "bytes": 144062,
      "ext": "png",
-     "path": "Oboro_UMF/sprites/flyFwd0.png"
+     "path": "Oboro_UMF/sprites/seize0.png"
     },
     {
-     "bytes": 85091,
+     "bytes": 142175,
      "ext": "png",
-     "path": "Oboro_UMF/sprites/tauntPose.png"
+     "path": "Oboro_UMF/sprites/seize0_hold.png"
     }
    ],
    "name": "Oboro_UMF",
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Oboro_UMF.png",
-   "ratio": 1.04,
-   "rawBytes": 8022089,
+   "ratio": 1.03,
+   "rawBytes": 11548122,
    "zip": "umf/Oboro_UMF.zip"
   },
   {
