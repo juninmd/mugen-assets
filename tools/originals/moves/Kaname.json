@@ -1,0 +1,553 @@
+{
+  "remove": [
+    "awk_frostarc",
+    "asc_ult_thousand"
+  ],
+  "anims": {
+    "kanameMoonArc": [
+      "special0_pre*2",
+      "special0*3",
+      "05_projectile*4!",
+      "special1*3",
+      "special6*3",
+      "04_special*3",
+      "idle0*4"
+    ],
+    "kanameShadowMoon": [
+      "16_power1*4",
+      "special0*3",
+      "04_special*4!",
+      "05_projectile*3",
+      "special6*4",
+      "idle0*5"
+    ],
+    "kanameArcFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "dark",
+          "color": "#b0e8ff",
+          "size": 30,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "dark",
+          "color": "#b0e8ff",
+          "size": 30,
+          "phase": 0.25
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "dark",
+          "color": "#b0e8ff",
+          "size": 30,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "dark",
+          "color": "#b0e8ff",
+          "size": 30,
+          "phase": 0.75
+        },
+        "ticks": 3
+      }
+    ],
+    "kanameShadowMoonFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "dark",
+          "color": "#e0f4ff",
+          "size": 42,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "dark",
+          "color": "#e0f4ff",
+          "size": 42,
+          "phase": 0.25
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "dark",
+          "color": "#e0f4ff",
+          "size": 42,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "dark",
+          "color": "#e0f4ff",
+          "size": 42,
+          "phase": 0.75
+        },
+        "ticks": 3
+      }
+    ],
+    "kanameShadowRingFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "dark",
+          "color": "#b0e8ff",
+          "size": 40,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "dark",
+          "color": "#b0e8ff",
+          "size": 40,
+          "phase": 0.25
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "dark",
+          "color": "#b0e8ff",
+          "size": 40,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "dark",
+          "color": "#b0e8ff",
+          "size": 40,
+          "phase": 0.75
+        },
+        "ticks": 3
+      }
+    ],
+    "kanameArcImpactFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "dark",
+          "color": "#e0f4ff",
+          "size": 22,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "dark",
+          "color": "#e0f4ff",
+          "size": 22,
+          "phase": 0.16
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "dark",
+          "color": "#e0f4ff",
+          "size": 22,
+          "phase": 0.33
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "dark",
+          "color": "#e0f4ff",
+          "size": 22,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "dark",
+          "color": "#e0f4ff",
+          "size": 22,
+          "phase": 0.68
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "dark",
+          "color": "#e0f4ff",
+          "size": 22,
+          "phase": 0.86
+        },
+        "ticks": 3
+      }
+    ]
+  },
+  "forms": {
+    "kaname_awakened": {
+      "moves": [
+        {
+          "id": "kaname_crescente",
+          "name": "Moonlit Eclipse Arc",
+          "input": "~D, DF, F, a+b",
+          "kind": "special",
+          "anim": "kanameMoonArc",
+          "cost": 300,
+          "hits": [
+            {
+              "at": 3,
+              "damage": 36,
+              "level": "heavy",
+              "knockback": [
+                -1,
+                0
+              ]
+            }
+          ],
+          "projectile": [
+            {
+              "at": 4,
+              "anim": "kanameArcFx",
+              "hitAnim": "kanameArcImpactFx",
+              "speed": [
+                6,
+                -1.5
+              ],
+              "offset": [
+                46,
+                -70
+              ],
+              "damage": 34,
+              "hits": 2,
+              "level": "heavy",
+              "priority": 1,
+              "removeTime": 70,
+              "element": "dark",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -2,
+                -6
+              ],
+              "launch": true,
+              "accel": [
+                0,
+                -0.3
+              ]
+            },
+            {
+              "at": 5,
+              "anim": "kanameArcFx",
+              "hitAnim": "kanameArcImpactFx",
+              "speed": [
+                6,
+                1.5
+              ],
+              "offset": [
+                46,
+                -38
+              ],
+              "damage": 34,
+              "hits": 2,
+              "level": "heavy",
+              "priority": 1,
+              "removeTime": 70,
+              "element": "dark",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -2,
+                -6
+              ],
+              "launch": true,
+              "accel": [
+                0,
+                0.3
+              ]
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxCharge",
+              "offset": [
+                34,
+                -56
+              ],
+              "time": 12,
+              "follow": true
+            },
+            {
+              "at": 3,
+              "anim": "fxSlash",
+              "offset": [
+                36,
+                -60
+              ],
+              "follow": true
+            },
+            {
+              "at": 4,
+              "anim": "fxNova",
+              "offset": [
+                44,
+                -62
+              ],
+              "time": 8
+            }
+          ],
+          "sounds": [
+            {
+              "at": 3,
+              "snd": [
+                5,
+                4
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ]
+    },
+    "kaname_ascended": {
+      "moves": [
+        {
+          "id": "kaname_umbra",
+          "name": "Thousand Moon Shadow",
+          "input": "~D, DF, F, D, DF, F, a+b",
+          "kind": "super",
+          "anim": "kanameShadowMoon",
+          "cost": 1000,
+          "invuln": [
+            1,
+            8
+          ],
+          "hits": [
+            {
+              "at": 3,
+              "damage": 70,
+              "level": "heavy",
+              "knockback": [
+                -3,
+                -7
+              ],
+              "launch": true
+            }
+          ],
+          "projectile": [
+            {
+              "at": 3,
+              "anim": "kanameShadowMoonFx",
+              "hitAnim": "kanameArcImpactFx",
+              "speed": [
+                5,
+                0
+              ],
+              "offset": [
+                48,
+                -62
+              ],
+              "damage": 30,
+              "hits": 8,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 120,
+              "element": "dark",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "scale": 1.35
+            },
+            {
+              "at": 4,
+              "anim": "kanameShadowRingFx",
+              "hitAnim": "kanameArcImpactFx",
+              "speed": [
+                0,
+                -2.5
+              ],
+              "offset": [
+                34,
+                -58
+              ],
+              "damage": 24,
+              "hits": 4,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 90,
+              "element": "dark",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ]
+            },
+            {
+              "at": 4,
+              "anim": "kanameArcFx",
+              "hitAnim": "kanameArcImpactFx",
+              "speed": [
+                4,
+                -3
+              ],
+              "offset": [
+                42,
+                -52
+              ],
+              "damage": 24,
+              "hits": 2,
+              "level": "medium",
+              "priority": 4,
+              "removeTime": 90,
+              "element": "dark",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ],
+              "accel": [
+                0,
+                -1.4
+              ]
+            },
+            {
+              "at": 4,
+              "anim": "kanameArcFx",
+              "hitAnim": "kanameArcImpactFx",
+              "speed": [
+                4,
+                3
+              ],
+              "offset": [
+                42,
+                -60
+              ],
+              "damage": 24,
+              "hits": 2,
+              "level": "medium",
+              "priority": 4,
+              "removeTime": 90,
+              "element": "dark",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ],
+              "accel": [
+                0,
+                1.4
+              ]
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxGather",
+              "offset": [
+                0,
+                -54
+              ],
+              "time": 14,
+              "follow": true,
+              "behind": true
+            },
+            {
+              "at": 3,
+              "anim": "fxNova",
+              "offset": [
+                20,
+                -60
+              ],
+              "time": 12
+            },
+            {
+              "at": 4,
+              "anim": "fxRing",
+              "offset": [
+                34,
+                -60
+              ],
+              "time": 12
+            },
+            {
+              "at": 5,
+              "anim": "fxBlast",
+              "offset": [
+                46,
+                -60
+              ],
+              "time": 10
+            }
+          ],
+          "sounds": [
+            {
+              "at": 4,
+              "snd": [
+                5,
+                4
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ],
+      "awakening": {
+        "accent": "#e0f4ff",
+        "color": "#3a7ad0"
+      },
+      "palette": {
+        "colors": {
+          "aura": "#b0e8ff",
+          "energy": "#b0e8ff"
+        }
+      }
+    }
+  }
+}

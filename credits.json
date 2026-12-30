@@ -346,7 +346,7 @@
    "zips": 32
   },
   {
-   "bytes": 168120861,
+   "bytes": 168125987,
    "items": [
     {
      "bytes": 8298566,
@@ -449,7 +449,7 @@
      "zip": "umf/Jin_UMF.zip"
     },
     {
-     "bytes": 9957905,
+     "bytes": 9958834,
      "id": "umf/Kaito_UMF",
      "kind": "umf",
      "name": "Kaito_UMF",
@@ -459,7 +459,7 @@
      "zip": "umf/Kaito_UMF.zip"
     },
     {
-     "bytes": 8812636,
+     "bytes": 8813325,
      "id": "umf/Kaname_UMF",
      "kind": "umf",
      "name": "Kaname_UMF",
@@ -469,7 +469,7 @@
      "zip": "umf/Kaname_UMF.zip"
     },
     {
-     "bytes": 6166031,
+     "bytes": 6167233,
      "id": "umf/Lian_UMF",
      "kind": "umf",
      "name": "Lian_UMF",
@@ -479,7 +479,7 @@
      "zip": "umf/Lian_UMF.zip"
     },
     {
-     "bytes": 7412043,
+     "bytes": 7412632,
      "id": "umf/Marlow_UMF",
      "kind": "umf",
      "name": "Marlow_UMF",
@@ -569,7 +569,7 @@
      "zip": "umf/Suzume_UMF.zip"
     },
     {
-     "bytes": 11849590,
+     "bytes": 11850355,
      "id": "umf/Sylene_UMF",
      "kind": "umf",
      "name": "Sylene_UMF",
@@ -599,7 +599,7 @@
      "zip": "umf/Vespera_UMF.zip"
     },
     {
-     "bytes": 6778031,
+     "bytes": 6778983,
      "id": "umf/Volta_UMF",
      "kind": "umf",
      "name": "Volta_UMF",
@@ -2739,7 +2739,7 @@
    "authors": [
     "Ultimate MUGEN"
    ],
-   "bytes": 168120861,
+   "bytes": 168125987,
    "covers": [
     "previews/umf/Akio_UMF.png",
     "previews/umf/Alvor_UMF.png",
@@ -2769,7 +2769,7 @@
   }
  ],
  "totals": {
-  "bytes": 1026757011,
+  "bytes": 1026762137,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,

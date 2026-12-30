@@ -1,0 +1,706 @@
+{
+  "remove": [
+    "awk_gale",
+    "asc_ult_triad"
+  ],
+  "anims": {
+    "kaitoGaleCoil": [
+      "special0*3",
+      "05_projectile*3",
+      "gale0*3",
+      "gale2*4!",
+      "jab0*3",
+      "idle0*3"
+    ],
+    "kaitoTempestEye": [
+      "powerup2*3",
+      "sup0*3",
+      "gale0*3",
+      "special0*3",
+      "gale2*4!",
+      "05_projectile*4",
+      "jab0*3",
+      "idle0*4"
+    ],
+    "kaitoGaleSpiralFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "vortex",
+          "element": "wind",
+          "color": "#7be86a",
+          "size": 24,
+          "phase": 0,
+          "length": 120
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "vortex",
+          "element": "wind",
+          "color": "#7be86a",
+          "size": 24,
+          "phase": 0.25,
+          "length": 120
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "vortex",
+          "element": "wind",
+          "color": "#7be86a",
+          "size": 24,
+          "phase": 0.5,
+          "length": 120
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "vortex",
+          "element": "wind",
+          "color": "#7be86a",
+          "size": 24,
+          "phase": 0.75,
+          "length": 120
+        },
+        "ticks": 3
+      }
+    ],
+    "kaitoGaleCoreFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "wind",
+          "color": "#e8ffe0",
+          "size": 15,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "wind",
+          "color": "#e8ffe0",
+          "size": 15,
+          "phase": 0.25
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "wind",
+          "color": "#e8ffe0",
+          "size": 15,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "wind",
+          "color": "#e8ffe0",
+          "size": 15,
+          "phase": 0.75
+        },
+        "ticks": 3
+      }
+    ],
+    "kaitoGaleImpactFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "wind",
+          "color": "#c8ffbe",
+          "size": 20,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "wind",
+          "color": "#c8ffbe",
+          "size": 20,
+          "phase": 0.16
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "wind",
+          "color": "#c8ffbe",
+          "size": 20,
+          "phase": 0.33
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "wind",
+          "color": "#c8ffbe",
+          "size": 20,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "wind",
+          "color": "#c8ffbe",
+          "size": 20,
+          "phase": 0.68
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "wind",
+          "color": "#c8ffbe",
+          "size": 20,
+          "phase": 0.86
+        },
+        "ticks": 3
+      }
+    ],
+    "kaitoTempestEyeFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "vortex",
+          "element": "wind",
+          "color": "#7be86a",
+          "size": 38,
+          "phase": 0,
+          "length": 190
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "vortex",
+          "element": "wind",
+          "color": "#7be86a",
+          "size": 38,
+          "phase": 0.25,
+          "length": 190
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "vortex",
+          "element": "wind",
+          "color": "#7be86a",
+          "size": 38,
+          "phase": 0.5,
+          "length": 190
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "vortex",
+          "element": "wind",
+          "color": "#7be86a",
+          "size": 38,
+          "phase": 0.75,
+          "length": 190
+        },
+        "ticks": 3
+      }
+    ],
+    "kaitoTempestRingFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "wind",
+          "color": "#e8ffe0",
+          "size": 44,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "wind",
+          "color": "#e8ffe0",
+          "size": 44,
+          "phase": 0.25
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "wind",
+          "color": "#e8ffe0",
+          "size": 44,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "wind",
+          "color": "#e8ffe0",
+          "size": 44,
+          "phase": 0.75
+        },
+        "ticks": 3
+      }
+    ],
+    "kaitoGaleBeamFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "wind",
+          "color": "#7be86a",
+          "size": 18,
+          "phase": 0,
+          "length": 240
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "wind",
+          "color": "#7be86a",
+          "size": 18,
+          "phase": 0.25,
+          "length": 240
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "wind",
+          "color": "#7be86a",
+          "size": 18,
+          "phase": 0.5,
+          "length": 240
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "wind",
+          "color": "#7be86a",
+          "size": 18,
+          "phase": 0.75,
+          "length": 240
+        },
+        "ticks": 3
+      }
+    ]
+  },
+  "forms": {
+    "kaito_awakened": {
+      "moves": [
+        {
+          "id": "kaito_redemoinho",
+          "name": "Gale Coil",
+          "input": "~D, DF, F, a+b",
+          "kind": "special",
+          "anim": "kaitoGaleCoil",
+          "cost": 300,
+          "hits": [
+            {
+              "at": 4,
+              "damage": 32,
+              "level": "medium",
+              "knockback": [
+                -0.5,
+                0
+              ]
+            }
+          ],
+          "projectile": [
+            {
+              "at": 3,
+              "anim": "kaitoGaleSpiralFx",
+              "hitAnim": "kaitoGaleImpactFx",
+              "speed": [
+                4,
+                1.6
+              ],
+              "offset": [
+                44,
+                -64
+              ],
+              "damage": 28,
+              "hits": 2,
+              "level": "medium",
+              "priority": 1,
+              "removeTime": 60,
+              "element": "wind",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ],
+              "accel": [
+                0,
+                -3.2
+              ]
+            },
+            {
+              "at": 3,
+              "anim": "kaitoGaleSpiralFx",
+              "hitAnim": "kaitoGaleImpactFx",
+              "speed": [
+                4,
+                -1.6
+              ],
+              "offset": [
+                44,
+                -64
+              ],
+              "damage": 28,
+              "hits": 2,
+              "level": "medium",
+              "priority": 1,
+              "removeTime": 60,
+              "element": "wind",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ],
+              "accel": [
+                0,
+                3.2
+              ]
+            },
+            {
+              "at": 4,
+              "anim": "kaitoGaleCoreFx",
+              "hitAnim": "kaitoGaleImpactFx",
+              "speed": [
+                6,
+                0
+              ],
+              "offset": [
+                44,
+                -64
+              ],
+              "damage": 20,
+              "hits": 1,
+              "level": "medium",
+              "priority": 1,
+              "removeTime": 50,
+              "element": "wind",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ]
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxCharge",
+              "offset": [
+                30,
+                -64
+              ],
+              "time": 12,
+              "follow": true
+            },
+            {
+              "at": 3,
+              "anim": "fxSlash",
+              "offset": [
+                38,
+                -60
+              ],
+              "follow": true
+            },
+            {
+              "at": 4,
+              "anim": "fxNova",
+              "offset": [
+                44,
+                -64
+              ],
+              "time": 8
+            }
+          ],
+          "sounds": [
+            {
+              "at": 3,
+              "snd": [
+                5,
+                4
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ]
+    },
+    "kaito_ascended": {
+      "moves": [
+        {
+          "id": "kaito_furacao",
+          "name": "Eye of the Tempest",
+          "input": "~D, DF, F, D, DF, F, a+b",
+          "kind": "super",
+          "anim": "kaitoTempestEye",
+          "cost": 1000,
+          "invuln": [
+            1,
+            8
+          ],
+          "hits": [
+            {
+              "at": 5,
+              "damage": 40,
+              "level": "heavy",
+              "knockback": [
+                -1,
+                0
+              ]
+            }
+          ],
+          "projectile": [
+            {
+              "at": 4,
+              "anim": "kaitoTempestEyeFx",
+              "hitAnim": "kaitoGaleImpactFx",
+              "speed": [
+                2,
+                0
+              ],
+              "offset": [
+                44,
+                -70
+              ],
+              "damage": 26,
+              "hits": 6,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 110,
+              "element": "wind",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                -3
+              ],
+              "launch": true,
+              "scale": 1.4
+            },
+            {
+              "at": 4,
+              "anim": "kaitoGaleSpiralFx",
+              "hitAnim": "kaitoGaleImpactFx",
+              "speed": [
+                6,
+                4
+              ],
+              "offset": [
+                40,
+                -92
+              ],
+              "damage": 22,
+              "hits": 2,
+              "level": "medium",
+              "priority": 4,
+              "removeTime": 80,
+              "element": "wind",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ],
+              "accel": [
+                0,
+                -2.4
+              ]
+            },
+            {
+              "at": 4,
+              "anim": "kaitoGaleSpiralFx",
+              "hitAnim": "kaitoGaleImpactFx",
+              "speed": [
+                6,
+                -4
+              ],
+              "offset": [
+                40,
+                -40
+              ],
+              "damage": 22,
+              "hits": 2,
+              "level": "medium",
+              "priority": 4,
+              "removeTime": 80,
+              "element": "wind",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ],
+              "accel": [
+                0,
+                2.4
+              ]
+            },
+            {
+              "at": 5,
+              "anim": "kaitoTempestRingFx",
+              "hitAnim": "kaitoGaleImpactFx",
+              "speed": [
+                3,
+                0
+              ],
+              "offset": [
+                34,
+                -64
+              ],
+              "damage": 24,
+              "hits": 3,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 90,
+              "element": "wind",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -2,
+                0
+              ]
+            },
+            {
+              "at": 6,
+              "anim": "kaitoGaleBeamFx",
+              "hitAnim": "kaitoGaleImpactFx",
+              "speed": [
+                9,
+                0
+              ],
+              "offset": [
+                50,
+                -64
+              ],
+              "damage": 30,
+              "hits": 4,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 50,
+              "element": "wind",
+              "hitflag": "MAFP",
+              "missTime": 3
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxGather",
+              "offset": [
+                0,
+                -54
+              ],
+              "time": 14,
+              "follow": true,
+              "behind": true
+            },
+            {
+              "at": 4,
+              "anim": "fxNova",
+              "offset": [
+                20,
+                -64
+              ],
+              "time": 12
+            },
+            {
+              "at": 5,
+              "anim": "fxRing",
+              "offset": [
+                34,
+                -64
+              ],
+              "time": 12
+            },
+            {
+              "at": 6,
+              "anim": "fxBlast",
+              "offset": [
+                48,
+                -64
+              ],
+              "time": 10
+            }
+          ],
+          "sounds": [
+            {
+              "at": 4,
+              "snd": [
+                5,
+                4
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ],
+      "awakening": {
+        "accent": "#e8ffe0",
+        "color": "#2fa84a"
+      },
+      "palette": {
+        "colors": {
+          "aura": "#7be86a",
+          "energy": "#7be86a"
+        }
+      }
+    }
+  }
+}
