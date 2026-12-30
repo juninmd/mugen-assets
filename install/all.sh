@@ -53,7 +53,7 @@ fetch "stages/OscorpLab_1.1Zoom.zip" "stages/OscorpLab_1.1Zoom.zip" "25df7e90fa7
 fetch "stages/tenkaichiHR.zip" "stages/tenkaichiHR.zip" "a3f4edc90b347308066e76217c6aff857be92f82c44fe8424901bf7e13996222" 1062695
 fetch "stages/WayneManorRuins_1.1Zoom.zip" "stages/WayneManorRuins_1.1Zoom.zip" "cc848c6a2aeb4fa7376f3cbaec05f677bfadb5e1be9809bfd294cbaabbea2884" 3267830
 fetch "stages/xmagneto.zip" "stages/xmagneto.zip" "78143b75b66f85bae91ec27b59ebadd7fb9ff5cf3face58abc95b842a07f426d" 159343
-fetch "umf/Akio_UMF.zip" "umf/Akio_UMF.zip" "d7c3ad8af852a41613a7e8a329bef6770ca86d830fd051cff02589bbf49db366" 8297589
+fetch "umf/Akio_UMF.zip" "umf/Akio_UMF.zip" "f81dd10bf37458822db8b0958b16b6dea7135e08ae69f5319b9c625ba602ff6f" 8298568
 fetch "umf/Alvor_UMF.zip" "umf/Alvor_UMF.zip" "9a21ef1e9162d9a6e285abdc1b888bc3584e60e997498432f0d8d0058c61d25c" 646423
 fetch "umf/Aquaman_UMF.zip" "umf/Aquaman_UMF.zip" "3243fcb34df2fea7a047d6729b5b6d099f4424fd14a82ce28e906a71e676bff3" 3174818
 fetch "umf/bane_UMF.zip" "umf/bane_UMF.zip" "18f9edf6a446fd1786aca2df5d047d66f9eee9e2f05dbcdb2083830ec0a3051d" 11579577
@@ -61,7 +61,7 @@ fetch "umf/Batman_Rebirth_UMF.zip" "umf/Batman_Rebirth_UMF.zip" "9b2ea0e6454a81d
 fetch "umf/blackadam_UMF.zip" "umf/blackadam_UMF.zip" "077020d0de6b592b2b04ec0b7cb6531da363b351da66e61b34ea727a8ee63a9d" 9459140
 fetch "umf/BlackPanther_UMF.zip" "umf/BlackPanther_UMF.zip" "1a9a700bb6928f6d6d543997c6033c4323cdd9c97ee9d7ce452a67fff13d2bc1" 3552041
 fetch "umf/BlackWidow_UMF.zip" "umf/BlackWidow_UMF.zip" "9a36bb31f377cefec512b3f433dfc97a81e4a0f096244c0688c4626479316e41" 3446884
-fetch "umf/Bruno_UMF.zip" "umf/Bruno_UMF.zip" "110b1b0173dcff8e048f1f492231b9187479e60d8efb9093bad9390bfa45331f" 12310475
+fetch "umf/Bruno_UMF.zip" "umf/Bruno_UMF.zip" "561b029a1277055a3a3d2cba4eef5e20940275dbe9156efc2c8127dfcf908825" 12311658
 fetch "umf/Buckus_Asura_UMF.zip" "umf/Buckus_Asura_UMF.zip" "7fe82d289b09103c01b16522553d888cc5dfbf6305d0f72988deaf0d6a7f4394" 11513156
 fetch "umf/Buckus_Axel_UMF.zip" "umf/Buckus_Axel_UMF.zip" "68c5e203640f3cbb8d9617765b17883dd9ea70d103af7d50b096beeb685a154a" 6910512
 fetch "umf/Buckus_CapAmerica_UMF.zip" "umf/Buckus_CapAmerica_UMF.zip" "62699d63cd820cde05bf3e595289a618ebe450bfef0c4ab23ed47e26bbfc807c" 8621979
@@ -90,7 +90,7 @@ fetch "umf/Choujin_Daimaoh_UMF.zip" "umf/Choujin_Daimaoh_UMF.zip" "72a0dc91bc152
 fetch "umf/Choujin_DrGero_UMF.zip" "umf/Choujin_DrGero_UMF.zip" "bda6773c67592f5d5b70ff42ec9e6c3b5b6ee43bba522c535f176866ca90ef5c" 1822499
 fetch "umf/Choujin_MrSatan_UMF.zip" "umf/Choujin_MrSatan_UMF.zip" "665e874574dfe313f351baf7ad99e8dfbf37a0a4af123811c58bd30a2019f6ee" 1862153
 fetch "umf/Cyclops_UMF.zip" "umf/Cyclops_UMF.zip" "cd6372174019f50e65faa8fc1ef45a126acc591a8ef1c37fd7ea793b5c9ef4be" 14835353
-fetch "umf/Daichi_UMF.zip" "umf/Daichi_UMF.zip" "e5d372b08a0cc630c4ff3bea6446e99f176ba83638cab41a80936d4d05af86ca" 9808218
+fetch "umf/Daichi_UMF.zip" "umf/Daichi_UMF.zip" "616ba7d47885b1ea07a7b19c069be45bfef487c73a2509c303268e8e87fe0359" 9809163
 fetch "umf/Darkseid_UMF.zip" "umf/Darkseid_UMF.zip" "f33135d66598da97090f2feadafaafacc2a479eb25ab659d063417331f96ee2c" 2114219
 fetch "umf/Deadpool_UMF.zip" "umf/Deadpool_UMF.zip" "2a123216e70a5087b84a51bf2874ca7407dabfd2fc3b4baffaf7a268d0c25f85" 6728528
 fetch "umf/Deidara_UMF.zip" "umf/Deidara_UMF.zip" "fca3fb57359fb91cbb665ac4014b5f56c3e9771a9ceba5d36f27bb52a41cd0e2" 8152096
@@ -99,7 +99,7 @@ fetch "umf/DoctorStrange_UMF.zip" "umf/DoctorStrange_UMF.zip" "4936a27d5adb94580
 fetch "umf/doomsday_UMF.zip" "umf/doomsday_UMF.zip" "c20d387739cf24ff0759030c4ea2f3c99f3d510d165ddefb6e3e7a6bb8f56800" 5928631
 fetch "umf/Freezer_4_Form_UMF.zip" "umf/Freezer_4_Form_UMF.zip" "5a8da4358d46a16911f8aaad8bf504454c8eb2e2f1d7f0eb4648928f460ffd56" 14147600
 fetch "umf/Future_Trunks_UMF.zip" "umf/Future_Trunks_UMF.zip" "75d55130b720e7db628ebb196186c62b92cc33d4f45611307013b4f0d5096b67" 4345990
-fetch "umf/Garan_UMF.zip" "umf/Garan_UMF.zip" "d11077a15f300790a8c1eb9dd7f169d12325b9cc9e506e7e98cae35c5731be21" 10281872
+fetch "umf/Garan_UMF.zip" "umf/Garan_UMF.zip" "4ff460c2f679ada4cc8b823ed282cfe04e97a1b8b68f5a886cbbace1579f8b63" 10282745
 fetch "umf/Ghost_Rider_UMF.zip" "umf/Ghost_Rider_UMF.zip" "3f4ae4f1fb12d00172a660c2bb5779a7efc453f53211238cb8b113899cc4a767" 4608621
 fetch "umf/Gohan_Teen_SS2_UMF.zip" "umf/Gohan_Teen_SS2_UMF.zip" "9e53d766e8bcdd6d4c94c8dcfa4463478397f1276db8fd4fe80855cb3a99c750" 10120202
 fetch "umf/Gohan_Ultimate_UMF.zip" "umf/Gohan_Ultimate_UMF.zip" "7bb8ae58801c65a88322f50e7f0dfd9982667827b7b9d9daca4640439d8f6f1c" 11886771
@@ -113,7 +113,7 @@ fetch "umf/Goku_SSJ4_UMF.zip" "umf/Goku_SSJ4_UMF.zip" "b07d52b6386032c5305891989
 fetch "umf/Goku_SSJ4_Vision_UMF.zip" "umf/Goku_SSJ4_Vision_UMF.zip" "610e3e92a4e3c3b7e41a512fd64f2a6a919150debcd0f24980d2fb3187dbca88" 2090984
 fetch "umf/Goku_UI_UMF.zip" "umf/Goku_UI_UMF.zip" "0a24b02c0dee7b83467df5ccf8c2e8228fc8448d12110ad70cdec10fb4f8e802" 7986114
 fetch "umf/GreenArrow_G_UMF.zip" "umf/GreenArrow_G_UMF.zip" "97657a37ec43695643bc7ccc6a87dd1145a6847ecc7627de6eaa973dda0e311d" 13283922
-fetch "umf/Haruki_UMF.zip" "umf/Haruki_UMF.zip" "2330fa5a8878e9572f67afdfbb96cdaef90e98c606fc0dcbba347abec1d4e281" 7154769
+fetch "umf/Haruki_UMF.zip" "umf/Haruki_UMF.zip" "800ebc7654f15da8b3437c39c3cd2c5a5f27b66a8cc3e7f66a71db98b3666c12" 7155957
 fetch "umf/Hashirama_UMF.zip" "umf/Hashirama_UMF.zip" "1179cee1c1d9e4fff5e77e0fd6de58d9d62f3abb3b1afa795eaacc92040b976c" 6554864
 fetch "umf/Hawkeye_UMF.zip" "umf/Hawkeye_UMF.zip" "89a3401e429d73ff441b3595aedd361a7c70821b086107e9bfc7996dbfee75e3" 5246438
 fetch "umf/Hiruzen_UMF.zip" "umf/Hiruzen_UMF.zip" "794abdcd7ad85c4035991b2991133aeadebed2ef02da7c400bb153938a142ac4" 8067300
@@ -121,7 +121,7 @@ fetch "umf/Ichigo3D_UMF.zip" "umf/Ichigo3D_UMF.zip" "6f66fc95b19961592ff99631f8f
 fetch "umf/IncredibleHulk_UMF.zip" "umf/IncredibleHulk_UMF.zip" "3411e6a613d537bb48166e05addc19c6baeb20fb5736ee6439942ed778e0acbf" 5479556
 fetch "umf/Ironman_UMF.zip" "umf/Ironman_UMF.zip" "56a4c61c071c6f72087b4140ba10f4781354328dd131fd65901590749afc0349" 4874920
 fetch "umf/Itachi_UMF.zip" "umf/Itachi_UMF.zip" "4326fecb3619c8627fa327d69125b8fecf13832e0769a62e44a1351eb73a54a0" 13871683
-fetch "umf/Jin_UMF.zip" "umf/Jin_UMF.zip" "2ba39a4c8c99b92106a0fb1441e936153570dcba034ed03cff25394f5035f390" 6608899
+fetch "umf/Jin_UMF.zip" "umf/Jin_UMF.zip" "2ad7a411ddfc0659a07118abe0d8f38aa4e7c67826fb5c6290ae2eb1f213778a" 6609755
 fetch "umf/Jiraiya_UMF.zip" "umf/Jiraiya_UMF.zip" "6940307a29a248cab65b2ed6543cd8b2cdb7a227dc0cf7847c79c3fda2174326" 13204809
 fetch "umf/JohnStewartwil_UMF.zip" "umf/JohnStewartwil_UMF.zip" "8c2b465744d13bce29b979e94d435a45abd0ab83dbac51e71f3237b26ac34e1e" 4318188
 fetch "umf/Kaito_UMF.zip" "umf/Kaito_UMF.zip" "cbcd3400d04429496e189c01dc91bc1e8c9f3a80d3798a2013678bd1821d06ae" 9957910
@@ -153,7 +153,7 @@ fetch "umf/Pain_UMF.zip" "umf/Pain_UMF.zip" "53bff63deaee333f17564f2d8cc8fbe56ff
 fetch "umf/Piccolo_UMF.zip" "umf/Piccolo_UMF.zip" "f7c46564ba5c5359ea6540b775dc8db17f8000c141c347cb894e2ec042f04e63" 9376947
 fetch "umf/Sasuke_Akatsuki_UMF.zip" "umf/Sasuke_Akatsuki_UMF.zip" "890a071948ebaf66d9a1a72009f06fb64859e881ad197f8f644373afa2e4bac8" 11398212
 fetch "umf/Shazam_G_UMF.zip" "umf/Shazam_G_UMF.zip" "66744215a437368ac62f15ed48e0db573522738e2c255744ce1e9fe1ad8aa63e" 23429329
-fetch "umf/Shion_UMF.zip" "umf/Shion_UMF.zip" "53c29059e8cd42fd780d6058740ba3d2f9b780f6a179a60bd114dbc5e6430156" 11193890
+fetch "umf/Shion_UMF.zip" "umf/Shion_UMF.zip" "5b52f01bc313234429089601c0c3d7bc4b14eaaeceba5daa87f2cf613a444c66" 11194970
 fetch "umf/Silver_surfer_UMF.zip" "umf/Silver_surfer_UMF.zip" "7a5a131dbebe3a96c8c5f7af739458c9e42ab47d66d550e923ca97953d5ff562" 8737908
 fetch "umf/Spiderman_UMF.zip" "umf/Spiderman_UMF.zip" "12e1e2325b17e71cd58c819d0fbb4d4867624751de0d8de4fa51caa0c4cb562b" 7561093
 fetch "umf/Storm_UMF.zip" "umf/Storm_UMF.zip" "45f9faf2c8ec410cce6f0a20c358d444cd8072d1ad5a632a83283b32bca869c6" 9373622
@@ -166,7 +166,7 @@ fetch "umf/TheFlashnew52_UMF.zip" "umf/TheFlashnew52_UMF.zip" "3f5b80f358fc70042
 fetch "umf/Tobirama_UMF.zip" "umf/Tobirama_UMF.zip" "4d1b228f67af46b35085f3e4e89c43cb9cc200ea09ba1a63d8e231bfd52cb4ab" 10630627
 fetch "umf/Trunks_Future_SS_UMF.zip" "umf/Trunks_Future_SS_UMF.zip" "e28d6c2742b49f6485f57fbf91ac2c4fe58190b10342b46395404a0a852ae73f" 12456884
 fetch "umf/Tsunade_UMF.zip" "umf/Tsunade_UMF.zip" "cf08c726d526fdc69b5a39a89f6944e8e996201eeeb74cd8283b0fb4e42fece0" 7374325
-fetch "umf/Valdric_UMF.zip" "umf/Valdric_UMF.zip" "1e6d8cdf33717f735b7e1229837934626fe38fb3633cab77fc80c8dd5c5319fa" 9934525
+fetch "umf/Valdric_UMF.zip" "umf/Valdric_UMF.zip" "6f9e61c7b03a4590317031d9f66dd814eea52b978e34e5a31502e46c68776d35" 9935522
 fetch "umf/Vegeta_HD3_UMF.zip" "umf/Vegeta_HD3_UMF.zip" "4caab1da7ce64f1011911f9478e2b0bd5f34c7bd221e9d12ca2e6b4f36b94e9a" 1342153
 fetch "umf/Vegeta_HD_UMF.zip" "umf/Vegeta_HD_UMF.zip" "5e577df8d757f3c26b07131bb58c287952a420b1e95f786eef40082f6c42e5cd" 859196
 fetch "umf/Vegeta_Majin_UMF.zip" "umf/Vegeta_Majin_UMF.zip" "ebc72a842826d031b36433a0502d75351bd0e69120ea24a363cc52828fdd1e98" 11262530

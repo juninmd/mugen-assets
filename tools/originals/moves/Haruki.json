@@ -1,0 +1,541 @@
+{
+  "remove": [
+    "awk_sigil",
+    "asc_ult_proof"
+  ],
+  "anims": {
+    "harukiSealExpand": [
+      "gale0*3",
+      "special0_in*2",
+      "special0*3",
+      "gale2*3",
+      "05_projectile*3",
+      "idle0*4"
+    ],
+    "harukiForbiddenChapter": [
+      "16_power1_pre*2",
+      "16_power1*4",
+      "bar1*3",
+      "bar2*3",
+      "bar3*3",
+      "special0_in*2",
+      "special0*4",
+      "02_attack1*3!",
+      "idle0*5"
+    ],
+    "harukiSealRingFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "lightning",
+          "color": "#8c7dff",
+          "size": 34,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "lightning",
+          "color": "#8c7dff",
+          "size": 34,
+          "phase": 0.16
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "lightning",
+          "color": "#8c7dff",
+          "size": 34,
+          "phase": 0.33
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "lightning",
+          "color": "#8c7dff",
+          "size": 34,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "lightning",
+          "color": "#8c7dff",
+          "size": 34,
+          "phase": 0.68
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "lightning",
+          "color": "#8c7dff",
+          "size": 34,
+          "phase": 0.86
+        },
+        "ticks": 3
+      }
+    ],
+    "harukiSealPulseFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "light",
+          "color": "#c8b8ff",
+          "size": 24,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "light",
+          "color": "#c8b8ff",
+          "size": 24,
+          "phase": 0.16
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "light",
+          "color": "#c8b8ff",
+          "size": 24,
+          "phase": 0.33
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "light",
+          "color": "#c8b8ff",
+          "size": 24,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "light",
+          "color": "#c8b8ff",
+          "size": 24,
+          "phase": 0.68
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "light",
+          "color": "#c8b8ff",
+          "size": 24,
+          "phase": 0.86
+        },
+        "ticks": 3
+      }
+    ],
+    "harukiInkBeamFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "light",
+          "color": "#a88cff",
+          "size": 16,
+          "phase": 0,
+          "length": 300
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "light",
+          "color": "#a88cff",
+          "size": 16,
+          "phase": 0.25,
+          "length": 300
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "light",
+          "color": "#a88cff",
+          "size": 16,
+          "phase": 0.5,
+          "length": 300
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "light",
+          "color": "#a88cff",
+          "size": 16,
+          "phase": 0.75,
+          "length": 300
+        },
+        "ticks": 3
+      }
+    ],
+    "harukiSealImpactFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "lightning",
+          "color": "#b8a8ff",
+          "size": 22,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "lightning",
+          "color": "#b8a8ff",
+          "size": 22,
+          "phase": 0.16
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "lightning",
+          "color": "#b8a8ff",
+          "size": 22,
+          "phase": 0.33
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "lightning",
+          "color": "#b8a8ff",
+          "size": 22,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "lightning",
+          "color": "#b8a8ff",
+          "size": 22,
+          "phase": 0.68
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "lightning",
+          "color": "#b8a8ff",
+          "size": 22,
+          "phase": 0.86
+        },
+        "ticks": 3
+      }
+    ]
+  },
+  "forms": {
+    "haruki_awakened": {
+      "moves": [
+        {
+          "id": "haruki_selo",
+          "name": "Expanding Seal",
+          "input": "~D, DF, F, a+b",
+          "kind": "special",
+          "anim": "harukiSealExpand",
+          "cost": 300,
+          "projectile": [
+            {
+              "at": 4,
+              "anim": "harukiSealRingFx",
+              "hitAnim": "harukiSealImpactFx",
+              "speed": [
+                2.4,
+                0
+              ],
+              "offset": [
+                50,
+                -64
+              ],
+              "damage": 55,
+              "hits": 3,
+              "level": "heavy",
+              "priority": 1,
+              "removeTime": 120,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "lightning",
+              "scale": 1.6
+            },
+            {
+              "at": 5,
+              "anim": "harukiSealPulseFx",
+              "hitAnim": "harukiSealImpactFx",
+              "speed": [
+                4.5,
+                0
+              ],
+              "offset": [
+                36,
+                -64
+              ],
+              "damage": 30,
+              "hits": 2,
+              "level": "heavy",
+              "priority": 1,
+              "removeTime": 90,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "lightning"
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxCharge",
+              "offset": [
+                28,
+                -64
+              ],
+              "time": 10,
+              "follow": true
+            },
+            {
+              "at": 4,
+              "anim": "fxRing",
+              "offset": [
+                10,
+                0
+              ],
+              "time": 12
+            }
+          ],
+          "sounds": [
+            {
+              "at": 4,
+              "snd": [
+                5,
+                4
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ]
+    },
+    "haruki_ascended": {
+      "moves": [
+        {
+          "id": "haruki_biblioteca",
+          "name": "Forbidden Chapter",
+          "input": "~D, DF, F, D, DF, F, a+b",
+          "kind": "super",
+          "anim": "harukiForbiddenChapter",
+          "cost": 1000,
+          "invuln": [
+            1,
+            10
+          ],
+          "hits": [
+            {
+              "at": 8,
+              "damage": 60,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -3,
+                -7
+              ],
+              "hitstun": 24
+            }
+          ],
+          "projectile": [
+            {
+              "at": 4,
+              "anim": "harukiSealRingFx",
+              "hitAnim": "harukiSealImpactFx",
+              "speed": [
+                3,
+                0
+              ],
+              "offset": [
+                40,
+                -110
+              ],
+              "damage": 26,
+              "hits": 3,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 120,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "lightning",
+              "scale": 1.1
+            },
+            {
+              "at": 5,
+              "anim": "harukiSealRingFx",
+              "hitAnim": "harukiSealImpactFx",
+              "speed": [
+                3.4,
+                0
+              ],
+              "offset": [
+                60,
+                -80
+              ],
+              "damage": 26,
+              "hits": 3,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 120,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "lightning",
+              "scale": 1.4
+            },
+            {
+              "at": 6,
+              "anim": "harukiSealRingFx",
+              "hitAnim": "harukiSealImpactFx",
+              "speed": [
+                3.8,
+                0
+              ],
+              "offset": [
+                80,
+                -50
+              ],
+              "damage": 26,
+              "hits": 3,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 120,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "lightning",
+              "scale": 1.7
+            },
+            {
+              "at": 7,
+              "anim": "harukiInkBeamFx",
+              "hitAnim": "harukiSealImpactFx",
+              "speed": [
+                10,
+                0
+              ],
+              "offset": [
+                46,
+                -64
+              ],
+              "damage": 40,
+              "hits": 5,
+              "level": "heavy",
+              "launch": true,
+              "priority": 4,
+              "removeTime": 50,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "lightning"
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxGather",
+              "offset": [
+                0,
+                -54
+              ],
+              "time": 16,
+              "follow": true,
+              "behind": true
+            },
+            {
+              "at": 5,
+              "anim": "fxNova",
+              "offset": [
+                24,
+                -40
+              ],
+              "time": 12
+            },
+            {
+              "at": 8,
+              "anim": "fxBlast",
+              "offset": [
+                34,
+                -60
+              ],
+              "time": 10
+            }
+          ],
+          "sounds": [
+            {
+              "at": 4,
+              "snd": [
+                5,
+                4
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ],
+      "awakening": {
+        "accent": "#e8e0ff",
+        "color": "#4a3ad8"
+      },
+      "palette": {
+        "colors": {
+          "aura": "#8c7dff",
+          "energy": "#8c7dff"
+        }
+      }
+    }
+  }
+}

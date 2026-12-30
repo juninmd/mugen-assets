@@ -1,0 +1,465 @@
+{
+  "remove": [
+    "awk_royallance",
+    "asc_ult_barrage"
+  ],
+  "anims": {
+    "valdricRoyalWave": [
+      "special0*3",
+      "special2_in*2",
+      "special2*4!",
+      "special3*3!",
+      "04_special*4",
+      "idle0*4"
+    ],
+    "valdricCrownVerdict": [
+      "15_power0_pre*2",
+      "16_power1_full*4",
+      "special0*3",
+      "special2_in*2",
+      "special2*3!",
+      "05_projectile*4",
+      "special3*4!",
+      "special4*3",
+      "idle0*5"
+    ],
+    "valdricLanceWaveFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "fire",
+          "color": "#ffb02e",
+          "size": 32,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "fire",
+          "color": "#ffb02e",
+          "size": 32,
+          "phase": 0.25
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "fire",
+          "color": "#ffb02e",
+          "size": 32,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "fire",
+          "color": "#ffb02e",
+          "size": 32,
+          "phase": 0.75
+        },
+        "ticks": 3
+      }
+    ],
+    "valdricLanceImpactFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "fire",
+          "color": "#ffe2b0",
+          "size": 22,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "fire",
+          "color": "#ffe2b0",
+          "size": 22,
+          "phase": 0.16
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "fire",
+          "color": "#ffe2b0",
+          "size": 22,
+          "phase": 0.33
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "fire",
+          "color": "#ffe2b0",
+          "size": 22,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "fire",
+          "color": "#ffe2b0",
+          "size": 22,
+          "phase": 0.68
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "fire",
+          "color": "#ffe2b0",
+          "size": 22,
+          "phase": 0.86
+        },
+        "ticks": 3
+      }
+    ],
+    "valdricVerdictBeamFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "fire",
+          "color": "#ffd166",
+          "size": 20,
+          "phase": 0,
+          "length": 340
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "fire",
+          "color": "#ffd166",
+          "size": 20,
+          "phase": 0.25,
+          "length": 340
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "fire",
+          "color": "#ffd166",
+          "size": 20,
+          "phase": 0.5,
+          "length": 340
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "fire",
+          "color": "#ffd166",
+          "size": 20,
+          "phase": 0.75,
+          "length": 340
+        },
+        "ticks": 3
+      }
+    ]
+  },
+  "forms": {
+    "valdric_awakened": {
+      "moves": [
+        {
+          "id": "valdric_onda",
+          "name": "Royal Tide Lance",
+          "input": "~D, DF, F, a+b",
+          "kind": "special",
+          "anim": "valdricRoyalWave",
+          "cost": 300,
+          "hits": [
+            {
+              "at": 3,
+              "damage": 50,
+              "level": "heavy",
+              "knockback": [
+                -1,
+                0
+              ],
+              "hitstun": 18
+            },
+            {
+              "at": 4,
+              "damage": 45,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -2,
+                -5
+              ],
+              "hitstun": 22
+            }
+          ],
+          "moves": [
+            {
+              "at": 1,
+              "vel": [
+                4.5,
+                0
+              ]
+            }
+          ],
+          "projectile": {
+            "at": 4,
+            "anim": "valdricLanceWaveFx",
+            "hitAnim": "valdricLanceImpactFx",
+            "speed": [
+              7,
+              0
+            ],
+            "offset": [
+              44,
+              0
+            ],
+            "damage": 45,
+            "hits": 3,
+            "level": "heavy",
+            "launch": true,
+            "knockback": [
+              -2,
+              -5
+            ],
+            "priority": 1,
+            "removeTime": 80,
+            "hitflag": "MAFP",
+            "missTime": 3,
+            "element": "fire"
+          },
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxCharge",
+              "offset": [
+                30,
+                -64
+              ],
+              "time": 10,
+              "follow": true
+            },
+            {
+              "at": 3,
+              "anim": "fxSlash",
+              "offset": [
+                34,
+                -60
+              ],
+              "follow": true
+            },
+            {
+              "at": 4,
+              "anim": "fxSlash",
+              "offset": [
+                40,
+                -40
+              ],
+              "follow": true
+            }
+          ],
+          "sounds": [
+            {
+              "at": 3,
+              "snd": [
+                0,
+                2
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ]
+    },
+    "valdric_ascended": {
+      "moves": [
+        {
+          "id": "valdric_veredito",
+          "name": "Crown Verdict",
+          "input": "~D, DF, F, D, DF, F, a+b",
+          "kind": "super",
+          "anim": "valdricCrownVerdict",
+          "cost": 1000,
+          "invuln": [
+            1,
+            8
+          ],
+          "hits": [
+            {
+              "at": 5,
+              "damage": 55,
+              "level": "heavy",
+              "knockback": [
+                -1,
+                0
+              ],
+              "hitstun": 20
+            },
+            {
+              "at": 7,
+              "damage": 60,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -3,
+                -6
+              ],
+              "hitstun": 24
+            }
+          ],
+          "projectile": [
+            {
+              "at": 5,
+              "anim": "valdricLanceWaveFx",
+              "hitAnim": "valdricLanceImpactFx",
+              "speed": [
+                8,
+                0
+              ],
+              "offset": [
+                44,
+                -4
+              ],
+              "damage": 30,
+              "hits": 2,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 70,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "fire",
+              "scale": 1.2
+            },
+            {
+              "at": 6,
+              "anim": "valdricVerdictBeamFx",
+              "hitAnim": "valdricLanceImpactFx",
+              "speed": [
+                12,
+                0
+              ],
+              "offset": [
+                44,
+                -64
+              ],
+              "damage": 60,
+              "hits": 6,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -2,
+                -5
+              ],
+              "priority": 4,
+              "removeTime": 60,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "fire"
+            },
+            {
+              "at": 7,
+              "anim": "valdricLanceWaveFx",
+              "hitAnim": "valdricLanceImpactFx",
+              "speed": [
+                8,
+                0
+              ],
+              "offset": [
+                44,
+                -116
+              ],
+              "damage": 30,
+              "hits": 2,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 70,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "fire",
+              "scale": 1.2
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxGather",
+              "offset": [
+                0,
+                -54
+              ],
+              "time": 16,
+              "follow": true,
+              "behind": true
+            },
+            {
+              "at": 5,
+              "anim": "fxNova",
+              "offset": [
+                24,
+                -40
+              ],
+              "time": 12
+            },
+            {
+              "at": 6,
+              "anim": "fxBlast",
+              "offset": [
+                44,
+                -64
+              ],
+              "time": 10
+            }
+          ],
+          "sounds": [
+            {
+              "at": 5,
+              "snd": [
+                0,
+                2
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ],
+      "awakening": {
+        "accent": "#fff0b8",
+        "color": "#c81e2c"
+      },
+      "palette": {
+        "colors": {
+          "aura": "#ffb02e",
+          "energy": "#ffb02e"
+        }
+      }
+    }
+  }
+}

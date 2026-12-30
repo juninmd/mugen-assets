@@ -1,0 +1,646 @@
+{
+  "remove": [
+    "awk_hellorb",
+    "asc_ult_onirush"
+  ],
+  "anims": {
+    "garanHellPillars": [
+      "special5*2",
+      "04_special*2",
+      "ho0*2",
+      "05_projectile*2",
+      "ho2*3",
+      "special5*2",
+      "ho2*2",
+      "idle0*4"
+    ],
+    "garanAshenGate": [
+      "15_power0_pre*2",
+      "16_power1*4",
+      "ig0*3",
+      "ig1*3",
+      "special3*3",
+      "special5*4",
+      "ig1*4",
+      "03_attack2*3!",
+      "idle0*5"
+    ],
+    "garanHellPillarFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "dark",
+          "color": "#d04aff",
+          "size": 24,
+          "phase": 0,
+          "length": 170
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "dark",
+          "color": "#d04aff",
+          "size": 24,
+          "phase": 0.16,
+          "length": 170
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "dark",
+          "color": "#d04aff",
+          "size": 24,
+          "phase": 0.33,
+          "length": 170
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "dark",
+          "color": "#d04aff",
+          "size": 24,
+          "phase": 0.5,
+          "length": 170
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "dark",
+          "color": "#d04aff",
+          "size": 24,
+          "phase": 0.68,
+          "length": 170
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "dark",
+          "color": "#d04aff",
+          "size": 24,
+          "phase": 0.86,
+          "length": 170
+        },
+        "ticks": 3
+      }
+    ],
+    "garanHellImpactFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "dark",
+          "color": "#f0c8ff",
+          "size": 22,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "dark",
+          "color": "#f0c8ff",
+          "size": 22,
+          "phase": 0.16
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "dark",
+          "color": "#f0c8ff",
+          "size": 22,
+          "phase": 0.33
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "dark",
+          "color": "#f0c8ff",
+          "size": 22,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "dark",
+          "color": "#f0c8ff",
+          "size": 22,
+          "phase": 0.68
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "dark",
+          "color": "#f0c8ff",
+          "size": 22,
+          "phase": 0.86
+        },
+        "ticks": 3
+      }
+    ],
+    "garanGateRingFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "dark",
+          "color": "#d04aff",
+          "size": 48,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "dark",
+          "color": "#d04aff",
+          "size": 48,
+          "phase": 0.16
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "dark",
+          "color": "#d04aff",
+          "size": 48,
+          "phase": 0.33
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "dark",
+          "color": "#d04aff",
+          "size": 48,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "dark",
+          "color": "#d04aff",
+          "size": 48,
+          "phase": 0.68
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "dark",
+          "color": "#d04aff",
+          "size": 48,
+          "phase": 0.86
+        },
+        "ticks": 3
+      }
+    ],
+    "garanGatePillarFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "fire",
+          "color": "#ffb86a",
+          "size": 22,
+          "phase": 0,
+          "length": 180
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "fire",
+          "color": "#ffb86a",
+          "size": 22,
+          "phase": 0.16,
+          "length": 180
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "fire",
+          "color": "#ffb86a",
+          "size": 22,
+          "phase": 0.33,
+          "length": 180
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "fire",
+          "color": "#ffb86a",
+          "size": 22,
+          "phase": 0.5,
+          "length": 180
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "fire",
+          "color": "#ffb86a",
+          "size": 22,
+          "phase": 0.68,
+          "length": 180
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "fire",
+          "color": "#ffb86a",
+          "size": 22,
+          "phase": 0.86,
+          "length": 180
+        },
+        "ticks": 3
+      }
+    ]
+  },
+  "forms": {
+    "garan_awakened": {
+      "moves": [
+        {
+          "id": "garan_pilar",
+          "name": "Inferno Pillar",
+          "input": "~D, DF, F, a+b",
+          "kind": "special",
+          "anim": "garanHellPillars",
+          "cost": 300,
+          "projectile": [
+            {
+              "at": 4,
+              "anim": "garanHellPillarFx",
+              "hitAnim": "garanHellImpactFx",
+              "speed": [
+                0,
+                0
+              ],
+              "offset": [
+                56,
+                0
+              ],
+              "damage": 40,
+              "hits": 2,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -2,
+                -7
+              ],
+              "priority": 1,
+              "removeTime": 30,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "dark"
+            },
+            {
+              "at": 5,
+              "anim": "garanHellPillarFx",
+              "hitAnim": "garanHellImpactFx",
+              "speed": [
+                0,
+                0
+              ],
+              "offset": [
+                108,
+                0
+              ],
+              "damage": 40,
+              "hits": 2,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -2,
+                -7
+              ],
+              "priority": 1,
+              "removeTime": 30,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "dark"
+            },
+            {
+              "at": 6,
+              "anim": "garanHellPillarFx",
+              "hitAnim": "garanHellImpactFx",
+              "speed": [
+                0,
+                0
+              ],
+              "offset": [
+                160,
+                0
+              ],
+              "damage": 40,
+              "hits": 2,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -2,
+                -7
+              ],
+              "priority": 1,
+              "removeTime": 30,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "dark"
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxGather",
+              "offset": [
+                0,
+                -54
+              ],
+              "time": 12,
+              "follow": true,
+              "behind": true
+            },
+            {
+              "at": 4,
+              "anim": "fxRing",
+              "offset": [
+                36,
+                0
+              ],
+              "time": 10
+            }
+          ],
+          "sounds": [
+            {
+              "at": 4,
+              "snd": [
+                5,
+                4
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ]
+    },
+    "garan_ascended": {
+      "moves": [
+        {
+          "id": "garan_portao",
+          "name": "Ashen Gate",
+          "input": "~D, DF, F, D, DF, F, a+b",
+          "kind": "super",
+          "anim": "garanAshenGate",
+          "cost": 1000,
+          "invuln": [
+            1,
+            10
+          ],
+          "hits": [
+            {
+              "at": 8,
+              "damage": 65,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -3,
+                -7
+              ],
+              "hitstun": 24
+            }
+          ],
+          "projectile": [
+            {
+              "at": 5,
+              "anim": "garanGateRingFx",
+              "hitAnim": "garanHellImpactFx",
+              "speed": [
+                3,
+                0
+              ],
+              "offset": [
+                48,
+                -64
+              ],
+              "damage": 34,
+              "hits": 4,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 60,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "dark"
+            },
+            {
+              "at": 5,
+              "anim": "garanGatePillarFx",
+              "hitAnim": "garanHellImpactFx",
+              "speed": [
+                0,
+                0
+              ],
+              "offset": [
+                70,
+                0
+              ],
+              "damage": 28,
+              "hits": 3,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -2,
+                -8
+              ],
+              "priority": 4,
+              "removeTime": 35,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "fire"
+            },
+            {
+              "at": 6,
+              "anim": "garanGatePillarFx",
+              "hitAnim": "garanHellImpactFx",
+              "speed": [
+                0,
+                0
+              ],
+              "offset": [
+                115,
+                0
+              ],
+              "damage": 28,
+              "hits": 3,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -2,
+                -8
+              ],
+              "priority": 4,
+              "removeTime": 35,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "fire"
+            },
+            {
+              "at": 7,
+              "anim": "garanGatePillarFx",
+              "hitAnim": "garanHellImpactFx",
+              "speed": [
+                0,
+                0
+              ],
+              "offset": [
+                160,
+                0
+              ],
+              "damage": 28,
+              "hits": 3,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -2,
+                -8
+              ],
+              "priority": 4,
+              "removeTime": 35,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "fire"
+            },
+            {
+              "at": 8,
+              "anim": "garanGatePillarFx",
+              "hitAnim": "garanHellImpactFx",
+              "speed": [
+                0,
+                0
+              ],
+              "offset": [
+                205,
+                0
+              ],
+              "damage": 28,
+              "hits": 3,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -2,
+                -8
+              ],
+              "priority": 4,
+              "removeTime": 35,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "fire"
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxGather",
+              "offset": [
+                0,
+                -54
+              ],
+              "time": 16,
+              "follow": true,
+              "behind": true
+            },
+            {
+              "at": 5,
+              "anim": "fxNova",
+              "offset": [
+                24,
+                -40
+              ],
+              "time": 12
+            },
+            {
+              "at": 8,
+              "anim": "fxPillar",
+              "offset": [
+                44,
+                0
+              ],
+              "time": 12
+            }
+          ],
+          "sounds": [
+            {
+              "at": 5,
+              "snd": [
+                5,
+                4
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ],
+      "awakening": {
+        "accent": "#f0d0ff",
+        "color": "#8a20ff"
+      },
+      "palette": {
+        "colors": {
+          "aura": "#c44aff",
+          "energy": "#c44aff"
+        }
+      }
+    }
+  }
+}
