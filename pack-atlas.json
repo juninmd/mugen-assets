@@ -1,7 +1,7 @@
 {
  "generated_by": "tools/pack_atlas.py",
  "zips": 158,
- "bytes": 1026757011,
+ "bytes": 1026757359,
  "packs": [
   {
    "name": "Dragon Ball x Naruto Storm Budokai Mugen",
@@ -254,11 +254,11 @@
    "short": "Ultimate MUGEN",
    "url": "https://github.com/juninmd/ultimate-mugen",
    "zips": 26,
-   "bytes": 168120861,
+   "bytes": 168121222,
    "kinds": {
     "umf": {
      "zips": 26,
-     "bytes": 168120861
+     "bytes": 168121222
     }
    },
    "music": 0,
@@ -279,11 +279,11 @@
    "short": "UMF",
    "url": "https://github.com/juninmd/ultimate-mugen",
    "zips": 3,
-   "bytes": 17962283,
+   "bytes": 17962270,
    "kinds": {
     "umf": {
      "zips": 3,
-     "bytes": 17962283
+     "bytes": 17962270
     }
    },
    "music": 0,

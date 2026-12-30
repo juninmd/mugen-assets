@@ -462,7 +462,6 @@
     }
    ],
    "cancels": [
-    "qcf_x",
     "bite_overload"
    ],
    "explods": [

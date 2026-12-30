@@ -450,8 +450,8 @@
   "author": "Ultimate MUGEN",
   "title": "Alvor",
   "parity": null,
-  "bytes": 646420,
-  "sha256": "81c6b39564df331d8a6572180f01b491cb3cee132546e3d021c1da311937747c",
+  "bytes": 646501,
+  "sha256": "a98971326b26cd9b456cb02b563e8935737651df973aae5ee81da84286333ac1",
   "zip": "umf/Alvor_UMF.zip",
   "preview": "previews/umf/Alvor_UMF.png"
  },
@@ -546,8 +546,8 @@
    "data": "9/9",
    "moves": "43/43"
   },
-  "bytes": 3446894,
-  "sha256": "38222ed5eba0e48099b20c2862172f99f0f260f2f88d27e3f813a6b4259164df",
+  "bytes": 3446881,
+  "sha256": "d61ed07b252831b5d0a1e923341fada1308adcfeae63c12ff47125b029d56a99",
   "zip": "umf/BlackWidow_UMF.zip",
   "preview": "previews/umf/BlackWidow_UMF.png"
  },
@@ -838,8 +838,8 @@
   "author": "Ultimate MUGEN",
   "title": "Caburé",
   "parity": null,
-  "bytes": 930638,
-  "sha256": "0d8fe25b3d6ffa527f3243540709971e9de8d4d03acdd2511c71c3939d23c990",
+  "bytes": 930715,
+  "sha256": "6e46afb7f65bdf58199cfeb20e71602a8c006c5cd5df85d684154548d985adc5",
   "zip": "umf/Cabure_UMF.zip",
   "preview": "previews/umf/Cabure_UMF.png"
  },
@@ -1430,8 +1430,8 @@
   "author": "Ultimate MUGEN",
   "title": "Ichigo Kurosaki",
   "parity": null,
-  "bytes": 1013308,
-  "sha256": "eca9faba5dc000584ddf9b9a742721562aec25e78a4aa07376c1c764bfe07c73",
+  "bytes": 1013425,
+  "sha256": "fab5a339391da958bfbf440830ecfc33b425455aee6af52bc880bb9e809e6dd2",
   "zip": "umf/Ichigo3D_UMF.zip",
   "preview": "previews/umf/Ichigo3D_UMF.png"
  },
@@ -2034,8 +2034,8 @@
   "author": "Ultimate MUGEN",
   "title": "Suzume Kagerou",
   "parity": null,
-  "bytes": 11193061,
-  "sha256": "f835c081260a84b9eaf5a483a00f48a1f3443ca7e32cc058944d3e2e3ee9cf89",
+  "bytes": 11193055,
+  "sha256": "84461bcedab317231f78f6b4dd9fcef2a1d977220db95d49a07e9d253b7e86ba",
   "zip": "umf/Suzume_UMF.zip",
   "preview": "previews/umf/Suzume_UMF.png"
  },
@@ -2246,8 +2246,8 @@
   "author": "Ultimate MUGEN",
   "title": "Véspera",
   "parity": null,
-  "bytes": 642914,
-  "sha256": "4cfff0d89bc8e6b722567284d39789fb88f8eea8380ccec733f8cfa8ef063d06",
+  "bytes": 643006,
+  "sha256": "88961257f2f94a8c3766874eaf01ab4d77b1f3123ef193a47cdf809951846d51",
   "zip": "umf/Vespera_UMF.zip",
   "preview": "previews/umf/Vespera_UMF.png"
  },

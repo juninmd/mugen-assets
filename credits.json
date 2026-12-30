@@ -346,7 +346,7 @@
    "zips": 32
   },
   {
-   "bytes": 168120861,
+   "bytes": 168121222,
    "items": [
     {
      "bytes": 8298566,
@@ -359,7 +359,7 @@
      "zip": "umf/Akio_UMF.zip"
     },
     {
-     "bytes": 646420,
+     "bytes": 646501,
      "id": "umf/Alvor_UMF",
      "kind": "umf",
      "name": "Alvor_UMF",
@@ -389,7 +389,7 @@
      "zip": "umf/Byakuren_UMF.zip"
     },
     {
-     "bytes": 930638,
+     "bytes": 930715,
      "id": "umf/Cabure_UMF",
      "kind": "umf",
      "name": "Cabure_UMF",
@@ -429,7 +429,7 @@
      "zip": "umf/Haruki_UMF.zip"
     },
     {
-     "bytes": 1013308,
+     "bytes": 1013425,
      "id": "umf/Ichigo3D_UMF",
      "kind": "umf",
      "name": "Ichigo3D_UMF",
@@ -559,7 +559,7 @@
      "zip": "umf/Shion_UMF.zip"
     },
     {
-     "bytes": 11193061,
+     "bytes": 11193055,
      "id": "umf/Suzume_UMF",
      "kind": "umf",
      "name": "Suzume_UMF",
@@ -589,7 +589,7 @@
      "zip": "umf/Valdric_UMF.zip"
     },
     {
-     "bytes": 642914,
+     "bytes": 643006,
      "id": "umf/Vespera_UMF",
      "kind": "umf",
      "name": "Vespera_UMF",
@@ -2246,10 +2246,10 @@
    "zips": 1
   },
   {
-   "bytes": 3446894,
+   "bytes": 3446881,
    "items": [
     {
-     "bytes": 3446894,
+     "bytes": 3446881,
      "id": "umf/BlackWidow_UMF",
      "kind": "umf",
      "name": "BlackWidow_UMF",
@@ -2739,7 +2739,7 @@
    "authors": [
     "Ultimate MUGEN"
    ],
-   "bytes": 168120861,
+   "bytes": 168121222,
    "covers": [
     "previews/umf/Akio_UMF.png",
     "previews/umf/Alvor_UMF.png",
@@ -2756,7 +2756,7 @@
     "Arkady, NIco & Hyper",
     "Mikel8888"
    ],
-   "bytes": 17962283,
+   "bytes": 17962270,
    "covers": [
     "previews/umf/BlackWidow_UMF.png",
     "previews/umf/Goku_SSJ4_UMF.png",
@@ -2769,7 +2769,7 @@
   }
  ],
  "totals": {
-  "bytes": 1026757011,
+  "bytes": 1026757359,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,
