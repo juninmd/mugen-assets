@@ -1,0 +1,35 @@
+# The kit every Vegeta of OverMind shares: the moves of Vegeta_SSJ4, whose layer is the [remix] table of exact/Vegeta_SSJ4.toml.
+# A spec asks for it with `kit = "vegeta"`; tools/native/vegeta_kit.py puts it on the converted fighter.
+
+donor = "Vegeta_SSJ4"
+source = "Vegeta_SSJ4"
+
+# Frames the donor draws as pure light or energy: copied whole into a fighter that lacks them.
+copy_groups = [13010, 11450, 42250, 42251, 42252]
+# A frame the donor leaves empty on purpose (the invisible flash before a pose).
+blank_groups = [42999]
+
+# Donor frames that only the Super Saiyan 4 look has; the base look shows the same pose with its own drawings.
+[stand_in]
+"10800,0" = [1000, 0]
+"11100,0" = [1500, 0]
+"11100,1" = [1500, 1]
+"11400,0" = [1500, 0]
+"11400,1" = [1500, 1]
+"16000,1" = [1000, 1]
+"16000,2" = [1500, 1]
+
+[[looks]]
+fighters = ["Vegeta_HD"]
+# The donor's own form look and power, and the shots of its Super Saiyan 4 mode, are not this fighter's.
+without_scripts = ["vegeta_ssj4_look_and_power.cns", "vegeta_ssj4_author_shots.cns", "vegeta_ssj4_author_air_shots.cns", "vegeta_ssj4_bakuhatsu_ha.cns"]
+final_display = "Explosão Final (última forma)"
+# The author's old states lead to the ability that took their place.
+old = { 2000 = 42200, 5500 = 42700, 7000 = 42700, 4000 = 42400, 4050 = 42400, 4100 = 42400, 4200 = 42400 }
+
+[[looks]]
+fighters = ["Vegeta_HD3"]
+without_scripts = ["vegeta_ssj4_look_and_power.cns"]
+final_display = "Explosão Final (última forma)"
+# Super Saiyan 4 look: every action the base look plays has a twin this many numbers above it.
+twin = 20000

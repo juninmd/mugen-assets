@@ -1,14 +1,14 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1026682779,
+  "bytes": 1026741029,
   "cats": {
    "audio": 9250,
    "data": 1202,
    "defs": 72,
    "model3d": 6,
    "other": 0,
-   "sprites": 90239
+   "sprites": 90266
   },
   "ext": {
    "act": 628,
@@ -18,16 +18,16 @@
    "md": 102,
    "mp3": 17,
    "ogg": 9009,
-   "png": 90239,
+   "png": 90266,
    "sff": 36,
    "txt": 220,
    "wav": 224
   },
-  "files": 100769,
+  "files": 100796,
   "heavy": 32,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1119608091,
+  "rawBytes": 1119316688,
   "threeD": 4,
   "zips": 158
  },
@@ -8626,14 +8626,14 @@
    "zip": "umf/Valdric_UMF.zip"
   },
   {
-   "bytes": 1327288,
+   "bytes": 1342153,
    "cats": {
     "audio": 35,
     "data": 17,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 506
+    "sprites": 512
    },
    "excerpt": "Vegeta HD 3.0 UMF\nOriginal M.U.G.E.N character by OverMind (Vegeta_HD3).\nArt, animations, sounds and moves belong to their authors; personal, non-commercial use.\numf/2 fighter for ultimate-mugen, converted with tools/mugen2umf (exact mode):",
    "ext": {
@@ -8641,11 +8641,11 @@
     "json": 2,
     "md": 1,
     "ogg": 33,
-    "png": 506,
+    "png": 512,
     "txt": 2,
     "wav": 2
    },
-   "files": 558,
+   "files": 564,
    "flags": {
     "3d": false,
     "heavy": false,
@@ -8655,12 +8655,12 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 757624,
+     "bytes": 544743,
      "ext": "json",
      "path": "Vegeta_HD3_UMF/vegeta_hd3_umf.json"
     },
     {
-     "bytes": 50979,
+     "bytes": 51453,
      "ext": "json",
      "path": "Vegeta_HD3_UMF/sprites/meta.json"
     },
@@ -8683,19 +8683,19 @@
    "name": "Vegeta_HD3_UMF",
    "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
    "preview": "previews/umf/Vegeta_HD3_UMF.png",
-   "ratio": 1.51,
-   "rawBytes": 2002193,
+   "ratio": 1.34,
+   "rawBytes": 1797966,
    "zip": "umf/Vegeta_HD3_UMF.zip"
   },
   {
-   "bytes": 815811,
+   "bytes": 859196,
    "cats": {
     "audio": 35,
     "data": 20,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 248
+    "sprites": 269
    },
    "excerpt": "Vegeta HD UMF\nOriginal M.U.G.E.N character by OverMind (Vegeta_HD).\nArt, animations, sounds and moves belong to their authors; personal, non-commercial use.\numf/2 fighter for ultimate-mugen, converted with tools/mugen2umf (exact mode): data",
    "ext": {
@@ -8703,11 +8703,11 @@
     "json": 2,
     "md": 1,
     "ogg": 33,
-    "png": 248,
+    "png": 269,
     "txt": 5,
     "wav": 2
    },
-   "files": 303,
+   "files": 324,
    "flags": {
     "3d": false,
     "heavy": false,
@@ -8717,12 +8717,12 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 377859,
+     "bytes": 255194,
      "ext": "json",
      "path": "Vegeta_HD_UMF/vegeta_hd_umf.json"
     },
     {
-     "bytes": 26712,
+     "bytes": 28381,
      "ext": "json",
      "path": "Vegeta_HD_UMF/sprites/meta.json"
     },
@@ -8745,8 +8745,8 @@
    "name": "Vegeta_HD_UMF",
    "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
    "preview": "previews/umf/Vegeta_HD_UMF.png",
-   "ratio": 1.43,
-   "rawBytes": 1163488,
+   "ratio": 1.25,
+   "rawBytes": 1076312,
    "zip": "umf/Vegeta_HD_UMF.zip"
   },
   {

@@ -2916,7 +2916,7 @@
     "t": "b b comet kick akio umf normal"
    },
    {
-    "c": 52,
+    "c": 53,
     "example": {
      "f": "Akio_UMF",
      "i": "~D, DF, F, y+z",
@@ -3303,17 +3303,6 @@
    {
     "c": 15,
     "example": {
-     "f": "Aquaman_UMF",
-     "i": "~D, D, z",
-     "k": "special",
-     "n": "Trident Parry"
-    },
-    "p": "~22z",
-    "t": "~22z ~d, d, z trident parry aquaman umf special"
-   },
-   {
-    "c": 15,
-    "example": {
      "f": "Buckus_Dudley_UMF",
      "i": "~D, DF, F, b+c",
      "k": "super",
@@ -3321,6 +3310,17 @@
     },
     "p": "~236b+c",
     "t": "~236b+c ~d, df, f, b+c dudley gale tempest buckus dudley umf super"
+   },
+   {
+    "c": 14,
+    "example": {
+     "f": "Aquaman_UMF",
+     "i": "~D, D, z",
+     "k": "special",
+     "n": "Trident Parry"
+    },
+    "p": "~22z",
+    "t": "~22z ~d, d, z trident parry aquaman umf special"
    },
    {
     "c": 14,
@@ -3611,17 +3611,6 @@
    {
     "c": 3,
     "example": {
-     "f": "Choujin_Bristol_UMF",
-     "i": "~D, DB, B, x+y",
-     "k": "super",
-     "n": "Midnight in Bristol"
-    },
-    "p": "~214x+y",
-    "t": "~214x+y ~d, db, b, x+y midnight in bristol choujin bristol umf super"
-   },
-   {
-    "c": 3,
-    "example": {
      "f": "Buckus_Asura_UMF",
      "i": "~B, DB, D, DF, F, c",
      "k": "special",
@@ -3739,6 +3728,17 @@
     },
     "p": "~214236a+b",
     "t": "~214236a+b ~d, db, b, d, df, f, a+b avengers assemble buckus capamerica umf super"
+   },
+   {
+    "c": 2,
+    "example": {
+     "f": "Choujin_Bristol_UMF",
+     "i": "~D, DB, B, x+y",
+     "k": "super",
+     "n": "Midnight in Bristol"
+    },
+    "p": "~214x+y",
+    "t": "~214x+y ~d, db, b, x+y midnight in bristol choujin bristol umf super"
    },
    {
     "c": 2,
@@ -3963,6 +3963,17 @@
    {
     "c": 1,
     "example": {
+     "f": "Vegeta_HD_UMF",
+     "i": "~D, D, y",
+     "k": "special",
+     "n": "Vegeta HD Volt Lance"
+    },
+    "p": "~22y",
+    "t": "~22y ~d, d, y vegeta hd volt lance vegeta hd umf special"
+   },
+   {
+    "c": 1,
+    "example": {
      "f": "Goku_SSJ4_Vision_UMF",
      "i": "~D, DF, F, y+a",
      "k": "super",
@@ -3974,6 +3985,17 @@
    {
     "c": 1,
     "example": {
+     "f": "Vegeta_HD3_UMF",
+     "i": "~B, DB, D, DF, F, x",
+     "k": "special",
+     "n": "Vegeta HD 3.0 Volt Lance"
+    },
+    "p": "~41236x",
+    "t": "~41236x ~b, db, d, df, f, x vegeta hd 3.0 volt lance vegeta hd3 umf special"
+   },
+   {
+    "c": 1,
+    "example": {
      "f": "BlackWidow_UMF",
      "i": "~B, DB, D, DF, F, x+y",
      "k": "super",
@@ -3981,17 +4003,6 @@
     },
     "p": "~41236x+y",
     "t": "~41236x+y ~b, db, d, df, f, x+y black widow volt judgement blackwidow umf super"
-   },
-   {
-    "c": 1,
-    "example": {
-     "f": "Vegeta_HD3_UMF",
-     "i": "~B, DB, D, DF, F, y",
-     "k": "special",
-     "n": "Vegeta HD 3.0 Volt Lance"
-    },
-    "p": "~41236y",
-    "t": "~41236y ~b, db, d, df, f, y vegeta hd 3.0 volt lance vegeta hd3 umf special"
    },
    {
     "c": 1,
@@ -4288,7 +4299,7 @@
  },
  "totals": {
   "archetypes": 7,
-  "commands": 111,
+  "commands": 112,
   "elements": 7,
   "glossaryTerms": 86,
   "kinds": 4,

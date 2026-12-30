@@ -1269,10 +1269,10 @@
    "zips": 4
   },
   {
-   "bytes": 3490241,
+   "bytes": 3548491,
    "items": [
     {
-     "bytes": 1327288,
+     "bytes": 1342153,
      "id": "umf/Vegeta_HD3_UMF",
      "kind": "umf",
      "name": "Vegeta_HD3_UMF",
@@ -1282,7 +1282,7 @@
      "zip": "umf/Vegeta_HD3_UMF.zip"
     },
     {
-     "bytes": 815811,
+     "bytes": 859196,
      "id": "umf/Vegeta_HD_UMF",
      "kind": "umf",
      "name": "Vegeta_HD_UMF",
@@ -2724,7 +2724,7 @@
    "authors": [
     "OverMind"
    ],
-   "bytes": 3490241,
+   "bytes": 3548491,
    "covers": [
     "previews/umf/Vegeta_HD3_UMF.png",
     "previews/umf/Vegeta_HD_UMF.png",
@@ -2769,7 +2769,7 @@
   }
  ],
  "totals": {
-  "bytes": 1026682779,
+  "bytes": 1026741029,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,

@@ -29,7 +29,7 @@
    "p": "b"
   },
   {
-   "n": 52,
+   "n": 53,
    "p": "~236y+z"
   },
   {
@@ -170,11 +170,11 @@
   },
   {
    "n": 15,
-   "p": "~22z"
+   "p": "~236b+c"
   },
   {
-   "n": 15,
-   "p": "~236b+c"
+   "n": 14,
+   "p": "~22z"
   },
   {
    "n": 14,
@@ -282,10 +282,6 @@
   },
   {
    "n": 3,
-   "p": "~214x+y"
-  },
-  {
-   "n": 3,
    "p": "~41236c"
   },
   {
@@ -327,6 +323,10 @@
   {
    "n": 2,
    "p": "~214236a+b"
+  },
+  {
+   "n": 2,
+   "p": "~214x+y"
   },
   {
    "n": 2,
@@ -410,15 +410,19 @@
   },
   {
    "n": 1,
+   "p": "~22y"
+  },
+  {
+   "n": 1,
    "p": "~236y+a"
   },
   {
    "n": 1,
-   "p": "~41236x+y"
+   "p": "~41236x"
   },
   {
    "n": 1,
-   "p": "~41236y"
+   "p": "~41236x+y"
   },
   {
    "n": 1,
@@ -25070,15 +25074,15 @@
   },
   {
    "c": 0,
-   "d": 0,
+   "d": 73.49,
    "f": "Vegeta_HD3_UMF",
-   "i": "~B, DB, D, DF, F, y",
+   "i": "~B, DB, D, DF, F, x",
    "k": "special",
    "n": "Vegeta HD 3.0 Volt Lance",
-   "p": "~41236y",
+   "p": "~41236x",
    "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
    "preview": "previews/umf/Vegeta_HD3_UMF.png",
-   "t": "vegeta hd3 umf vegeta hd 3.0 volt lance ~b db d df f y ~41236y vegeta hd por overmind (enviado pelo dono do repositorio)",
+   "t": "vegeta hd3 umf vegeta hd 3.0 volt lance ~b db d df f x ~41236x vegeta hd por overmind (enviado pelo dono do repositorio)",
    "zip": "umf/Vegeta_HD3_UMF.zip"
   },
   {
@@ -25111,13 +25115,13 @@
    "c": 1000,
    "d": 0,
    "f": "Vegeta_HD3_UMF",
-   "i": "~D, DB, B, x+y",
+   "i": "~D, DF, F, b+c",
    "k": "super",
    "n": "Vegeta HD 3.0 Volt Judgement",
-   "p": "~214x+y",
+   "p": "~236b+c",
    "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
    "preview": "previews/umf/Vegeta_HD3_UMF.png",
-   "t": "vegeta hd3 umf vegeta hd 3.0 volt judgement ~d db b x+y ~214x+y vegeta hd por overmind (enviado pelo dono do repositorio)",
+   "t": "vegeta hd3 umf vegeta hd 3.0 volt judgement ~d df f b+c ~236b+c vegeta hd por overmind (enviado pelo dono do repositorio)",
    "zip": "umf/Vegeta_HD3_UMF.zip"
   },
   {
@@ -25174,28 +25178,15 @@
   },
   {
    "c": 0,
-   "d": 0,
+   "d": 73.49,
    "f": "Vegeta_HD_UMF",
-   "i": "~D, D, z",
+   "i": "~D, D, y",
    "k": "special",
    "n": "Vegeta HD Volt Lance",
-   "p": "~22z",
+   "p": "~22y",
    "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
    "preview": "previews/umf/Vegeta_HD_UMF.png",
-   "t": "vegeta hd umf vegeta hd volt lance ~d d z ~22z vegeta hd por overmind (enviado pelo dono do repositorio)",
-   "zip": "umf/Vegeta_HD_UMF.zip"
-  },
-  {
-   "c": 1000,
-   "d": 274.55,
-   "f": "Vegeta_HD_UMF",
-   "i": "~D, DF, F, b+c",
-   "k": "super",
-   "n": "Vegeta HD Volt Judgement",
-   "p": "~236b+c",
-   "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
-   "preview": "previews/umf/Vegeta_HD_UMF.png",
-   "t": "vegeta hd umf vegeta hd volt judgement ~d df f b+c ~236b+c vegeta hd por overmind (enviado pelo dono do repositorio)",
+   "t": "vegeta hd umf vegeta hd volt lance ~d d y ~22y vegeta hd por overmind (enviado pelo dono do repositorio)",
    "zip": "umf/Vegeta_HD_UMF.zip"
   },
   {
@@ -25209,6 +25200,19 @@
    "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
    "preview": "previews/umf/Vegeta_HD_UMF.png",
    "t": "vegeta hd umf seven insults ~d df f x+y ~236x+y vegeta hd por overmind (enviado pelo dono do repositorio)",
+   "zip": "umf/Vegeta_HD_UMF.zip"
+  },
+  {
+   "c": 1000,
+   "d": 0,
+   "f": "Vegeta_HD_UMF",
+   "i": "~D, DF, F, y+z",
+   "k": "super",
+   "n": "Vegeta HD Volt Judgement",
+   "p": "~236y+z",
+   "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
+   "preview": "previews/umf/Vegeta_HD_UMF.png",
+   "t": "vegeta hd umf vegeta hd volt judgement ~d df f y+z ~236y+z vegeta hd por overmind (enviado pelo dono do repositorio)",
    "zip": "umf/Vegeta_HD_UMF.zip"
   },
   {
@@ -27223,7 +27227,7 @@
    "super": 371
   },
   "moves": 2059,
-  "numpadCommands": 111
+  "numpadCommands": 112
  },
  "version": 1
 }

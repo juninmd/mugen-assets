@@ -10,21 +10,45 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT / "tools" / "native")]
 import remix  # noqa: E402
+import vegeta_kit  # noqa: E402
 
 SPEC = tomllib.loads((ROOT / "tools" / "native" / "exact" / "Vegeta_SSJ4.toml").read_text(encoding="utf-8"))
 REMIX = SPEC["remix"]
 COMMANDS = REMIX["commands"]
 SCRIPTS = "\n".join((ROOT / "tools" / "overlays" / name).read_text(encoding="utf-8") for name in REMIX["scripts"])
 FACE = 9999
+KIT = vegeta_kit.read("vegeta")
+DONOR = "Vegeta_SSJ4"
+KIT_FIGHTERS = ("Vegeta_HD", "Vegeta_HD3")
 
 
 def repeated(values):
     return [value for value, times in Counter(values).items() if times > 1]
 
 
-def packed():
-    with zipfile.ZipFile(ROOT / "umf" / "Vegeta_SSJ4_UMF.zip") as pack:
-        return json.loads(pack.read("Vegeta_SSJ4_UMF/vegeta_ssj4_umf.json"))
+def pack(name):
+    with zipfile.ZipFile(ROOT / "umf" / f"{name}_UMF.zip") as archive:
+        return (json.loads(archive.read(f"{name}_UMF/{name.lower()}_umf.json")),
+                json.loads(archive.read(f"{name}_UMF/sprites/meta.json")), set(archive.namelist()))
+
+
+PACKS = {name: pack(name) for name in (DONOR, *KIT_FIGHTERS)}
+
+
+def packed(name=DONOR):
+    return PACKS[name][0]
+
+
+def moves_of(doc):
+    found = list(doc.get("moves", []))
+    for form in doc.get("abilities", {}).get("forms", []):
+        found += form.get("moves", [])
+    return found
+
+
+def kit_texts(name):
+    doc = PACKS[name][0]
+    return vegeta_kit.scripts(KIT, name, sorted({move["id"] for move in moves_of(doc) if move.get("id")}))
 
 
 class VegetaKit(unittest.TestCase):
@@ -63,6 +87,146 @@ class VegetaKit(unittest.TestCase):
 
     def test_the_pack_keeps_the_credit_of_the_author(self):
         self.assertIn("OverMind", json.dumps(packed(), ensure_ascii=False))
+
+
+class VegetaHDAndHD3(unittest.TestCase):
+    def test_both_play_the_same_kit_as_vegeta_ssj4(self):
+        donor = {command["name"]: command for command in packed(DONOR)["scripts"]["commands"]}
+        for name in KIT_FIGHTERS:
+            commands = packed(name)["scripts"]["commands"]
+            mine = {command["name"]: command for command in commands}
+            self.assertEqual(set(mine), set(donor), name)
+            for key, command in donor.items():
+                self.assertEqual({k: v for k, v in mine[key].items() if k != "display"},
+                                 {k: v for k, v in command.items() if k != "display"}, (name, key))
+            self.assertEqual(mine["final_explosion"]["display"], "Explosão Final (última forma)")
+
+    def test_every_ability_has_one_name_state_and_input(self):
+        for name in KIT_FIGHTERS:
+            commands = packed(name)["scripts"]["commands"]
+            moves = [command for command in commands if "state" in command]
+            for key in ("name", "state", "display"):
+                self.assertEqual(repeated(command[key] for command in moves), [], name)
+            # The same key is a rush on the ground and a kick in the air.
+            self.assertEqual(repeated(command["input"] for command in moves), ["c"], name)
+
+    def test_the_kit_states_exist_once_and_the_scripts_are_in_the_pack(self):
+        self.assertTrue(KIT["stand_in"])
+        for name in KIT_FIGHTERS:
+            doc = PACKS[name][0]
+            texts = kit_texts(name)
+            states = [int(number) for text in texts for number in re.findall(r"^\[Statedef (\d+)\]", text, re.M)]
+            self.assertEqual(repeated(states), [], name)
+            listed = {command["state"] for command in doc["scripts"]["commands"] if "state" in command}
+            self.assertEqual(listed - set(states), set(), name)
+            for text in texts:
+                if text.lstrip().startswith("[Statedef 42100]"):
+                    self.assertIn(text, doc["scripts"]["cns"], name)
+            self.assertIn("[Statedef -1]", "\n".join(texts))
+
+    def test_the_kit_never_waits_for_a_retired_command(self):
+        for name in KIT_FIGHTERS:
+            doc = PACKS[name][0]
+            texts = "\n".join(kit_texts(name))
+            for retired in doc["mugen"]["retired"]:
+                self.assertNotIn(f'"{retired}"', texts, (name, retired))
+            cmd = doc["mugen"]["cmd"]["text"]
+            known = {found.lower() for found in re.findall(r'(?im)^\s*name\s*=\s*"?([^"\r\n]+?)"?\s*$', cmd)}
+            self.assertEqual(set(doc["mugen"]["retired"]) - known, set(), name)
+        self.assertEqual(packed("Vegeta_HD")["mugen"]["retired"], ["zanzoken", "fflash", "bigbang"])
+        self.assertEqual(packed("Vegeta_HD3")["mugen"]["retired"], ["ssj4", "zanzoken", "fflash", "bigbang"])
+
+    def test_author_moves_keep_their_inputs_before_the_kit(self):
+        for name in KIT_FIGHTERS:
+            doc, _meta, files = PACKS[name]
+            texts = "\n".join(kit_texts(name))
+            for move in moves_of(doc):
+                self.assertIn(f'command != "m_{move["id"]}"', texts, (name, move["id"]))
+            self.assertTrue({"Vegeta_HD": {"Regent's Wrath", "Sovereign Dusk"}, "Vegeta_HD3": {"Super Saiyan 4", "Eclipse Crown"}}[name]
+                            <= {form["name"] for form in doc["abilities"]["forms"]})
+            self.assertIn(f"{name}_UMF/README.txt", files)
+            with zipfile.ZipFile(ROOT / "umf" / f"{name}_UMF.zip") as archive:
+                self.assertIn("OverMind", archive.read(f"{name}_UMF/README.txt").decode("utf-8"))
+            self.assertIn("OverMind", json.dumps(doc, ensure_ascii=False))
+
+    def test_every_action_and_picture_the_kit_plays_is_in_the_pack(self):
+        kit = KIT
+        ids = [int(key) for key in REMIX["anims"]] + [int(crop["anim"]) for crop in REMIX["crops"]]
+        donor_pictures = {(s["g"], s["i"]) for s in PACKS[DONOR][1]["sff"]["sprites"]}
+        for name in KIT_FIGHTERS:
+            doc, meta, files = PACKS[name]
+            anims = doc["mugen"]["anims"]
+            pictures = {(s["g"], s["i"]): s for s in meta["sff"]["sprites"]}
+            for number in ids + [9050, 10047]:
+                if str(number) not in anims:
+                    continue
+                for frame in anims[str(number)]["frames"]:
+                    if frame["g"] in kit["blank_groups"] or (frame["g"], frame["i"]) not in donor_pictures:
+                        continue
+                    self.assertIn((frame["g"], frame["i"]), pictures, (name, number, frame))
+                    self.assertIn(f"{name}_UMF/sprites/{pictures[frame['g'], frame['i']]['file']}", files, (name, number))
+            for number in ids:
+                self.assertIn(str(number), anims, (name, number))
+                for frame in anims[str(number)]["frames"]:
+                    if frame["g"] in kit["blank_groups"]:
+                        continue
+                    if frame["g"] >= 10000:
+                        self.assertIn(frame["g"], kit["copy_groups"], (name, number, frame))
+
+    def test_super_saiyan_4_look_has_its_own_twin_animations(self):
+        doc, meta, files = PACKS["Vegeta_HD3"]
+        texts = "\n".join(doc["scripts"]["cns"])
+        pictures = {(s["g"], s["i"]): s for s in meta["sff"]["sprites"]}
+        self.assertIn("Var(9) = 1", texts)
+        for base, twin in ((42100, 62100), (42200, 62200), (42501, 62501), (42803, 62803), (42900, 62900)):
+            self.assertIn(str(twin), doc["mugen"]["anims"])
+            self.assertIn(f"value = {twin}", texts)
+            self.assertNotEqual(doc["mugen"]["anims"][str(base)]["frames"], doc["mugen"]["anims"][str(twin)]["frames"])
+            self.assertTrue(any(frame["g"] >= 10000 for frame in doc["mugen"]["anims"][str(twin)]["frames"]))
+            for frame in doc["mugen"]["anims"][str(twin)]["frames"]:
+                if frame["g"] not in KIT["blank_groups"]:
+                    self.assertIn((frame["g"], frame["i"]), pictures, (twin, frame))
+                    self.assertIn(f"Vegeta_HD3_UMF/sprites/{pictures[frame['g'], frame['i']]['file']}", files)
+        hd = PACKS["Vegeta_HD"][0]
+        self.assertNotIn("62100", hd["mugen"]["anims"])
+        self.assertNotIn("kit look", "\n".join(hd["scripts"]["cns"]))
+
+    def test_the_kit_brings_the_gold_and_green_palettes_of_the_donor(self):
+        with zipfile.ZipFile(ROOT / "umf" / "Vegeta_SSJ4_UMF.zip") as archive:
+            palettes = {number: archive.read(f"Vegeta_SSJ4_UMF/sprites/pal{number}.act") for number in (9, 10)}
+        for name in KIT_FIGHTERS:
+            with zipfile.ZipFile(ROOT / "umf" / f"{name}_UMF.zip") as archive:
+                for number, data in palettes.items():
+                    self.assertEqual(archive.read(f"{name}_UMF/sprites/pal{number}.act"), data, (name, number))
+
+    def test_the_old_author_states_lead_to_the_new_abilities(self):
+        hd = "\n".join(kit_texts("Vegeta_HD"))
+        for old, new in ((2000, 42200), (5500, 42700), (7000, 42700), (4000, 42400), (4200, 42400)):
+            self.assertRegex(hd, rf"\[Statedef {old}\]\ntype = S\nanim = {new}\n")
+        hd3 = "\n".join(kit_texts("Vegeta_HD3"))
+        for old, new in ((13000, 42700), (14000, 42400), (15500, 42200)):
+            self.assertRegex(hd3, rf"\[Statedef {old}\]\ntype = S\nanim = {new}\n")
+
+
+class KitRules(unittest.TestCase):
+    def test_look_and_power_belongs_to_vegeta_ssj4_alone(self):
+        self.assertIn("vegeta_ssj4_look_and_power.cns", vegeta_kit.layer(KIT)["scripts"])
+        for name in KIT_FIGHTERS:
+            self.assertIn("vegeta_ssj4_look_and_power.cns", vegeta_kit.look(KIT, name)["without_scripts"])
+            self.assertNotIn("[State -2, Always The Fourth Level]", "\n".join(kit_texts(name)))
+
+    def test_routes_take_over_only_without_the_moves_of_this_fighter(self):
+        text = vegeta_kit.adapt_routes(vegeta_kit.overlay("vegeta_ssj4_routes.cns"), ["a_move"])
+        self.assertIn('command != "m_a_move"', text)
+        self.assertNotIn("m_vegeta_ssj4_ember_art", text)
+        self.assertIn("StateNo = [200,240]", text)
+        self.assertIn("StateNo = [10200,10430]", text)
+        self.assertIn("StateNo = [600,630]", text)
+
+    def test_old_ways_are_written_from_the_table(self):
+        text = vegeta_kit.old_ways_text({"2000": 42200})
+        self.assertEqual(text.count("[Statedef 2000]"), 1)
+        self.assertIn("value = 42200", text)
 
 
 class Remix(unittest.TestCase):

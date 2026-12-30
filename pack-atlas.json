@@ -1,7 +1,7 @@
 {
  "generated_by": "tools/pack_atlas.py",
  "zips": 158,
- "bytes": 1026682779,
+ "bytes": 1026741029,
  "packs": [
   {
    "name": "Dragon Ball x Naruto Storm Budokai Mugen",
@@ -232,11 +232,11 @@
    "short": "Vegeta HD",
    "url": "",
    "zips": 3,
-   "bytes": 3490241,
+   "bytes": 3548491,
    "kinds": {
     "umf": {
      "zips": 3,
-     "bytes": 3490241
+     "bytes": 3548491
     }
    },
    "music": 0,
