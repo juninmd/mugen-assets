@@ -1065,8 +1065,8 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 148,
-   "bytes": 12188021,
+   "atk": 230,
+   "bytes": 12188018,
    "color": "#9aff4a",
    "damage": 138.0,
    "def": 100,
@@ -1416,8 +1416,8 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 152,
-   "bytes": 2114219,
+   "atk": 262,
+   "bytes": 2114217,
    "color": "#ff2a2a",
    "damage": 471.42,
    "def": 108,
@@ -1533,8 +1533,8 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 146,
-   "bytes": 23054153,
+   "atk": 235,
+   "bytes": 23054148,
    "color": "#ffa03a",
    "damage": 208.5,
    "def": 100,
@@ -1611,8 +1611,8 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 142,
-   "bytes": 14147600,
+   "atk": 215,
+   "bytes": 14147603,
    "color": "#c86aff",
    "damage": 132.48,
    "def": 100,
@@ -1767,8 +1767,8 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 150,
-   "bytes": 10120202,
+   "atk": 238,
+   "bytes": 10120201,
    "color": "#ffe04a",
    "damage": 175.74,
    "def": 100,
@@ -1806,8 +1806,8 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 160,
-   "bytes": 11886771,
+   "atk": 255,
+   "bytes": 11886773,
    "color": "#f0f0ff",
    "damage": 175.42,
    "def": 100,
@@ -2274,8 +2274,8 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 120,
-   "bytes": 6554864,
+   "atk": 218,
+   "bytes": 6554866,
    "color": "#8ad05a",
    "damage": 138.0,
    "def": 100,
@@ -2430,8 +2430,8 @@
   {
    "airDashes": 0,
    "airJumps": 0,
-   "atk": 144,
-   "bytes": 5479556,
+   "atk": 228,
+   "bytes": 5479559,
    "color": "#6ae04a",
    "damage": 273.99,
    "def": 104,
@@ -2742,8 +2742,8 @@
   {
    "airDashes": 2,
    "airJumps": 1,
-   "atk": 156,
-   "bytes": 11383273,
+   "atk": 245,
+   "bytes": 11383274,
    "color": "#ff6ac8",
    "damage": 129.72,
    "def": 99,
@@ -2859,10 +2859,10 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 122,
-   "bytes": 15901539,
+   "atk": 225,
+   "bytes": 15901543,
    "color": "#ff5a3a",
-   "damage": 527.12,
+   "damage": 482.56,
    "def": 102,
    "e": "fire",
    "f": "Madara_Revived_UMF",
@@ -2875,7 +2875,7 @@
     "super": 3
    },
    "life": 1040,
-   "maxHit": 157.0,
+   "maxHit": 134.72,
    "meterRegen": 0.32,
    "moves": 11,
    "n": "Madara Revived",
@@ -2888,7 +2888,7 @@
    "speed": null,
    "t": "madara revived umf madara revived naruto fire dragon ball x naruto storm budokai mugen",
    "topSuper": {
-    "d": 157.0,
+    "d": 134.72,
     "i": "~D, DF, F, y+z",
     "n": "Susanoo Blades"
    },
@@ -3405,8 +3405,8 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 118,
-   "bytes": 8284030,
+   "atk": 212,
+   "bytes": 8284025,
    "color": "#ff9a2a",
    "damage": 142.07,
    "def": 100,
@@ -3522,8 +3522,8 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 117,
-   "bytes": 7941346,
+   "atk": 205,
+   "bytes": 7941347,
    "color": "#ff7a2a",
    "damage": 132.48,
    "def": 100,
@@ -3561,7 +3561,7 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 128,
+   "atk": 205,
    "bytes": 7699831,
    "color": "#c8102e",
    "damage": 2610.1,
@@ -3678,8 +3678,8 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 135,
-   "bytes": 9376947,
+   "atk": 208,
+   "bytes": 9376941,
    "color": "#ffe04a",
    "damage": 132.48,
    "def": 100,
@@ -3756,10 +3756,10 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 150,
+   "atk": 250,
    "bytes": 23429329,
    "color": "#ffe04a",
-   "damage": 1040.38,
+   "damage": 968.88,
    "def": 100,
    "e": "lightning",
    "f": "Shazam_G_UMF",
@@ -3772,7 +3772,7 @@
     "super": 3
    },
    "life": 1000,
-   "maxHit": 298.19,
+   "maxHit": 262.44,
    "meterRegen": 0.4,
    "moves": 11,
    "n": "Shazam G",
@@ -3785,7 +3785,7 @@
    "speed": null,
    "t": "shazam g umf shazam g dc comics lightning dc comics mugenation project",
    "topSuper": {
-    "d": 298.19,
+    "d": 262.44,
     "i": "~D, DF, F, a+b",
     "n": "Fists of Hercules"
    },
@@ -3834,8 +3834,8 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 156,
-   "bytes": 8737908,
+   "atk": 255,
+   "bytes": 8737919,
    "color": "#c8e0ff",
    "damage": 297.37,
    "def": 102,
@@ -3951,10 +3951,10 @@
   {
    "airDashes": 2,
    "airJumps": 1,
-   "atk": 150,
+   "atk": 252,
    "bytes": 2849246,
    "color": "#ff5a4a",
-   "damage": 876.02,
+   "damage": 812.47,
    "def": 99,
    "e": "fire",
    "f": "Supergirl_UMF",
@@ -3967,7 +3967,7 @@
     "super": 3
    },
    "life": 1000,
-   "maxHit": 532.03,
+   "maxHit": 468.48,
    "meterRegen": 0.45,
    "moves": 11,
    "n": "Supergirl",
@@ -3980,7 +3980,7 @@
    "speed": null,
    "t": "supergirl umf supergirl dc comics fire dc comics mugenation project",
    "topSuper": {
-    "d": 532.03,
+    "d": 468.48,
     "i": "~D, DB, B, D, DF, F, x+y",
     "n": "Solar Meteor"
    },
@@ -4068,8 +4068,8 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 148,
-   "bytes": 17753129,
+   "atk": 250,
+   "bytes": 17753132,
    "color": "#a86aff",
    "damage": 485.1,
    "def": 108,
@@ -4224,10 +4224,10 @@
   {
    "airDashes": 2,
    "airJumps": 1,
-   "atk": 144,
+   "atk": 220,
    "bytes": 12456884,
    "color": "#ffe04a",
-   "damage": 491.86,
+   "damage": 463.38,
    "def": 99,
    "e": "",
    "f": "Trunks_Future_SS_UMF",
@@ -4240,7 +4240,7 @@
     "super": 3
    },
    "life": 1000,
-   "maxHit": 141.59,
+   "maxHit": 127.35,
    "meterRegen": 0.45,
    "moves": 11,
    "n": "Trunks Future SS",
@@ -4253,7 +4253,7 @@
    "speed": null,
    "t": "trunks future ss umf trunks future ss dragon ball z dragon ball x naruto storm budokai mugen",
    "topSuper": {
-    "d": 141.59,
+    "d": 127.35,
     "i": "~D, DF, F, y+z",
     "n": "Shining Sword Attack"
    },
@@ -4692,8 +4692,8 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 152,
-   "bytes": 9459140,
+   "atk": 258,
+   "bytes": 9459141,
    "color": "#ffd84a",
    "damage": 165.73,
    "def": 100,
@@ -4731,10 +4731,10 @@
   {
    "airDashes": 1,
    "airJumps": 1,
-   "atk": 146,
-   "bytes": 5928631,
+   "atk": 245,
+   "bytes": 5928634,
    "color": "#c8b09a",
-   "damage": 898.4,
+   "damage": 824.61,
    "def": 108,
    "e": "earth",
    "f": "doomsday_UMF",
@@ -4747,7 +4747,7 @@
     "super": 3
    },
    "life": 1400,
-   "maxHit": 600.2,
+   "maxHit": 526.41,
    "meterRegen": 0.24,
    "moves": 11,
    "n": "doomsday",
@@ -4760,7 +4760,7 @@
    "speed": null,
    "t": "doomsday umf doomsday dc comics earth dc comics mugenation project",
    "topSuper": {
-    "d": 600.2,
+    "d": 526.41,
     "i": "~D, DB, B, D, DF, F, x+y",
     "n": "Death of a Hero"
    },

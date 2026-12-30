@@ -72,8 +72,9 @@ class UniverseLevelsTest(unittest.TestCase):
         for path in glob.glob(os.path.join(ROOT, "tools", "native", "specs", "*.toml")):
             with open(path, encoding="utf-8") as fh:
                 line = next(text for text in fh if text.startswith("series"))
-            if line.split('"')[1] in series:
-                found[os.path.basename(path)[:-5]] = self.level(os.path.basename(path)[:-5])
+            name = os.path.basename(path)[:-5]
+            if line.split('"')[1] in series and name in R.LEVELS:
+                found[name] = self.level(name)
         return found
 
     def test_dragon_ball_stands_above_naruto(self):
@@ -82,7 +83,39 @@ class UniverseLevelsTest(unittest.TestCase):
         warriors.pop("Choujin_MrSatan")
         self.assertGreater(len(ninjas), 10)
         self.assertGreater(len(warriors), 10)
-        self.assertGreater(min(warriors.values()), max(ninjas.values()))
+        # Dragon Ball's rivals stay above Naruto's apex; the Goku climb is checked separately.
+        rivals = [level for name, level in warriors.items() if not name.startswith("Goku_")]
+        self.assertGreater(max(rivals), max(ninjas.values()))
+
+    def test_every_non_goku_universe_reaches_the_new_ceiling_below_ultra_instinct(self):
+        summit = self.level("Goku_UI")
+        universes = {
+            "Dragon Ball": ("Dragon Ball", "Dragon Ball Z", "Dragon Ball Super"),
+            "Naruto": ("Naruto",),
+            "Marvel": ("Marvel Comics",),
+            "DC": ("DC Comics",),
+        }
+        for label, series in universes.items():
+            if label == "Dragon Ball":
+                top = max(value for name, value in self.universe(*series).items() if not name.startswith("Goku_"))
+            else:
+                top = max(self.universe(*series).values())
+            self.assertLess(top, summit, label)
+            self.assertGreaterEqual(top, 200, label)
+        self.assertGreaterEqual(R.OWN_BUDGETS["Oboro"]["attack"][0], 200)
+        self.assertLess(R.OWN_BUDGETS["Oboro"]["attack"][1], summit)
+
+    def test_each_capped_universe_keeps_its_internal_order(self):
+        chains = [
+            ("Gohan_Ultimate", "Kid_Buu", "Gohan_Teen_SS2", "Cell_Perfect_Form",
+             "Trunks_Future_SS", "Freezer_4_Form", "Piccolo"),
+            ("Silver_surfer", "Thanos", "DoctorStrange", "IncredibleHulk"),
+            ("Darkseid", "blackadam", "Supergirl", "Shazam_G", "doomsday"),
+            ("Madara_Revived", "Hashirama", "Naruto_Sennin", "Obito"),
+        ]
+        for chain in chains:
+            levels = [self.level(name) for name in chain]
+            self.assertEqual(levels, sorted(set(levels), reverse=True), chain)
 
     def test_each_transformation_of_goku_is_stronger_than_the_one_before(self):
         climb = [self.level(f"Goku_{form}") for form in ("Base", "SS", "SS2", "SS3", "God", "SSJ4", "Blue", "UI")]

@@ -1,7 +1,7 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1026749130,
+  "bytes": 1026749142,
   "cats": {
    "audio": 9250,
    "data": 1202,
@@ -27,7 +27,7 @@
   "heavy": 32,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1119456551,
+  "rawBytes": 1119456545,
   "threeD": 4,
   "zips": 158
  },
@@ -1969,7 +1969,7 @@
    "zip": "umf/Batman_Rebirth_UMF.zip"
   },
   {
-   "bytes": 9459140,
+   "bytes": 9459141,
    "cats": {
     "audio": 61,
     "data": 12,
@@ -1998,7 +1998,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 625478,
+     "bytes": 625480,
      "ext": "json",
      "path": "blackadam_UMF/blackadam_umf.json"
     },
@@ -2027,7 +2027,7 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/blackadam_UMF.png",
    "ratio": 1.05,
-   "rawBytes": 9920781,
+   "rawBytes": 9920783,
    "zip": "umf/blackadam_UMF.zip"
   },
   {
@@ -3434,7 +3434,7 @@
    "zip": "umf/Carnage_UMF.zip"
   },
   {
-   "bytes": 12188021,
+   "bytes": 12188018,
    "cats": {
     "audio": 111,
     "data": 11,
@@ -3984,7 +3984,7 @@
    "zip": "umf/Daichi_UMF.zip"
   },
   {
-   "bytes": 2114219,
+   "bytes": 2114217,
    "cats": {
     "audio": 40,
     "data": 11,
@@ -4012,7 +4012,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 346224,
+     "bytes": 346215,
      "ext": "json",
      "path": "Darkseid_UMF/darkseid_umf.json"
     },
@@ -4041,7 +4041,7 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/Darkseid_UMF.png",
    "ratio": 1.14,
-   "rawBytes": 2402081,
+   "rawBytes": 2402072,
    "zip": "umf/Darkseid_UMF.zip"
   },
   {
@@ -4229,7 +4229,7 @@
    "zip": "umf/Doctor_Doom_UMF.zip"
   },
   {
-   "bytes": 23054153,
+   "bytes": 23054148,
    "cats": {
     "audio": 143,
     "data": 11,
@@ -4257,7 +4257,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1433801,
+     "bytes": 1433799,
      "ext": "json",
      "path": "DoctorStrange_UMF/doctorstrange_umf.json"
     },
@@ -4286,11 +4286,11 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/DoctorStrange_UMF.png",
    "ratio": 1.05,
-   "rawBytes": 24161532,
+   "rawBytes": 24161530,
    "zip": "umf/DoctorStrange_UMF.zip"
   },
   {
-   "bytes": 5928631,
+   "bytes": 5928634,
    "cats": {
     "audio": 108,
     "data": 5,
@@ -4319,7 +4319,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1251055,
+     "bytes": 1251056,
      "ext": "json",
      "path": "doomsday_UMF/doomsday_umf.json"
     },
@@ -4348,11 +4348,11 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/doomsday_UMF.png",
    "ratio": 1.18,
-   "rawBytes": 7006441,
+   "rawBytes": 7006442,
    "zip": "umf/doomsday_UMF.zip"
   },
   {
-   "bytes": 14147600,
+   "bytes": 14147603,
    "cats": {
     "audio": 118,
     "data": 11,
@@ -4596,7 +4596,7 @@
    "zip": "umf/Ghost_Rider_UMF.zip"
   },
   {
-   "bytes": 10120202,
+   "bytes": 10120201,
    "cats": {
     "audio": 121,
     "data": 11,
@@ -4658,7 +4658,7 @@
    "zip": "umf/Gohan_Teen_SS2_UMF.zip"
   },
   {
-   "bytes": 11886771,
+   "bytes": 11886773,
    "cats": {
     "audio": 124,
     "data": 11,
@@ -5397,7 +5397,7 @@
    "zip": "umf/Haruki_UMF.zip"
   },
   {
-   "bytes": 6554864,
+   "bytes": 6554866,
    "cats": {
     "audio": 98,
     "data": 6,
@@ -5643,7 +5643,7 @@
    "zip": "umf/Ichigo3D_UMF.zip"
   },
   {
-   "bytes": 5479556,
+   "bytes": 5479559,
    "cats": {
     "audio": 132,
     "data": 6,
@@ -5671,7 +5671,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1078702,
+     "bytes": 1078697,
      "ext": "json",
      "path": "IncredibleHulk_UMF/incrediblehulk_umf.json"
     },
@@ -5700,7 +5700,7 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/IncredibleHulk_UMF.png",
    "ratio": 1.16,
-   "rawBytes": 6366670,
+   "rawBytes": 6366665,
    "zip": "umf/IncredibleHulk_UMF.zip"
   },
   {
@@ -6128,7 +6128,7 @@
    "zip": "umf/Kaname_UMF.zip"
   },
   {
-   "bytes": 11383273,
+   "bytes": 11383274,
    "cats": {
     "audio": 105,
     "data": 11,
@@ -6157,7 +6157,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 499211,
+     "bytes": 499212,
      "ext": "json",
      "path": "Kid_Buu_UMF/kid_buu_umf.json"
     },
@@ -6186,7 +6186,7 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Kid_Buu_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 11764127,
+   "rawBytes": 11764128,
    "zip": "umf/Kid_Buu_UMF.zip"
   },
   {
@@ -6311,7 +6311,7 @@
    "zip": "umf/Lian_UMF.zip"
   },
   {
-   "bytes": 15901539,
+   "bytes": 15901543,
    "cats": {
     "audio": 126,
     "data": 5,
@@ -6340,7 +6340,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1082138,
+     "bytes": 1082141,
      "ext": "json",
      "path": "Madara_Revived_UMF/madara_revived_umf.json"
     },
@@ -6369,7 +6369,7 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Madara_Revived_UMF.png",
    "ratio": 1.06,
-   "rawBytes": 16831132,
+   "rawBytes": 16831135,
    "zip": "umf/Madara_Revived_UMF.zip"
   },
   {
@@ -6862,7 +6862,7 @@
    "zip": "umf/MvC_Harley_Quinn_UMF.zip"
   },
   {
-   "bytes": 8284030,
+   "bytes": 8284025,
    "cats": {
     "audio": 120,
     "data": 6,
@@ -6891,7 +6891,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 681707,
+     "bytes": 681708,
      "ext": "json",
      "path": "Naruto_Sennin_UMF/naruto_sennin_umf.json"
     },
@@ -6920,7 +6920,7 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Naruto_Sennin_UMF.png",
    "ratio": 1.07,
-   "rawBytes": 8852818,
+   "rawBytes": 8852819,
    "zip": "umf/Naruto_Sennin_UMF.zip"
   },
   {
@@ -7343,7 +7343,7 @@
    "zip": "umf/NPC_Spitfire_UMF.zip"
   },
   {
-   "bytes": 7941346,
+   "bytes": 7941347,
    "cats": {
     "audio": 95,
     "data": 6,
@@ -7588,7 +7588,7 @@
    "zip": "umf/Pain_UMF.zip"
   },
   {
-   "bytes": 9376947,
+   "bytes": 9376941,
    "cats": {
     "audio": 98,
     "data": 11,
@@ -7833,7 +7833,7 @@
    "zip": "umf/Shion_UMF.zip"
   },
   {
-   "bytes": 8737908,
+   "bytes": 8737919,
    "cats": {
     "audio": 143,
     "data": 6,
@@ -8045,7 +8045,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 864461,
+     "bytes": 864463,
      "ext": "json",
      "path": "Supergirl_UMF/supergirl_umf.json"
     },
@@ -8074,7 +8074,7 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/Supergirl_UMF.png",
    "ratio": 1.26,
-   "rawBytes": 3587478,
+   "rawBytes": 3587480,
    "zip": "umf/Supergirl_UMF.zip"
   },
   {
@@ -8196,7 +8196,7 @@
    "zip": "umf/Sylene_UMF.zip"
   },
   {
-   "bytes": 17753129,
+   "bytes": 17753132,
    "cats": {
     "audio": 124,
     "data": 18,

@@ -34,7 +34,7 @@ ultimate = { do = "rain", name = "Heavenly Shaking Star", pose = 1500, n = 2, si
 [balance]
 archetype = "boss"
 life = 1040
-attack = 122
+attack = 225
 defense = 102
 meterRegen = 0.32
 newSpecial = "Madara Uchiha Ember Decree"

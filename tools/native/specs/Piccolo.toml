@@ -34,7 +34,7 @@ ultimate = { do = "rain", name = "Hellzone Grenade", pose = 1500, n = 12, size =
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 135
+attack = 208
 defense = 100
 meterRegen = 0.32
 newSpecial = "Piccolo Radiance Lance"
