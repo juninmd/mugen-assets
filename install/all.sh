@@ -129,7 +129,7 @@ fetch "umf/Kaname_UMF.zip" "umf/Kaname_UMF.zip" "4a4012246f2bfa670e604bedcf1fd26
 fetch "umf/Kid_Buu_UMF.zip" "umf/Kid_Buu_UMF.zip" "8fad4f8a775215590b877caff90aa37b7b3762cdd0cc0ef35a934eb918000082" 11383274
 fetch "umf/Krilin_UMF.zip" "umf/Krilin_UMF.zip" "5a3cfbb55c22fc9daa88f5ec8a1bf3472907e7fa48ea5954d06346834b13142d" 10801226
 fetch "umf/Lian_UMF.zip" "umf/Lian_UMF.zip" "6059ed88c4977c14479c708c1fbe8d1ec89565d758728ccb0b46dc0b0f9cd6dd" 6166026
-fetch "umf/Madara_Revived_UMF.zip" "umf/Madara_Revived_UMF.zip" "d922555bcf003adc14fc8e2d86ae53a49192805ee964f5a1de3071782f50293c" 15901543
+fetch "umf/Madara_Revived_UMF.zip" "umf/Madara_Revived_UMF.zip" "90eb8b004dcf806b340f3cbb0def6ec9e3f9c35298fed6d260edaee7611d77b8" 15901539
 fetch "umf/Magneto_UMF.zip" "umf/Magneto_UMF.zip" "9104f4cfe931588c65dd4086d8b035fe2a94c935e55c9ecf0feadd87c09efabd" 7662983
 fetch "umf/Marlow_UMF.zip" "umf/Marlow_UMF.zip" "a790c2f3588cb205d45b66fc0d7ff44c180fccd338aa829e2c4ca1fa2eca9aa9" 7412037
 fetch "umf/Minato_UMF.zip" "umf/Minato_UMF.zip" "5f739c1da08d31791f9784246ea2b7dabae201722e0b3d9ec3789234ab8b78e5" 7852750
@@ -158,7 +158,7 @@ fetch "umf/Silver_surfer_UMF.zip" "umf/Silver_surfer_UMF.zip" "506656a8039638ef2
 fetch "umf/Spiderman_UMF.zip" "umf/Spiderman_UMF.zip" "12e1e2325b17e71cd58c819d0fbb4d4867624751de0d8de4fa51caa0c4cb562b" 7561093
 fetch "umf/Storm_UMF.zip" "umf/Storm_UMF.zip" "45f9faf2c8ec410cce6f0a20c358d444cd8072d1ad5a632a83283b32bca869c6" 9373622
 fetch "umf/Supergirl_UMF.zip" "umf/Supergirl_UMF.zip" "963def85488f0c95193bf2b3024be7020f3d0aa81e09bf3bb87789abd96f9eda" 2849246
-fetch "umf/Suzume_UMF.zip" "umf/Suzume_UMF.zip" "d008b812b1f20915d1ac306b4296ac26acc8b0dc692a35b481e8fe836aacde8e" 11193060
+fetch "umf/Suzume_UMF.zip" "umf/Suzume_UMF.zip" "e47bcc507c88febdb9f98af1dee0b054d3c5aff79186f730c8ae8a41eddc80cf" 11193052
 fetch "umf/Sylene_UMF.zip" "umf/Sylene_UMF.zip" "d1f52197465c77645b363fc1c3892967c47dc7f7c211ed716befdf649e82c5b9" 11849588
 fetch "umf/Thanos_UMF.zip" "umf/Thanos_UMF.zip" "512e0f189d17ccd5e73dc811240c77b595feaca8b6e614ec877135f26f0ad852" 17753132
 fetch "umf/The_Joker_UMF.zip" "umf/The_Joker_UMF.zip" "f0a50fb130cc10d2222c060926d388a7b473b53872f0f77b7376b4ba1a3a0981" 3369032

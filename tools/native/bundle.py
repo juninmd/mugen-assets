@@ -142,7 +142,7 @@ def awakened_forms(kit, story, original, typed):
     for n, (f, m) in enumerate(built, 1):
         m["input"] = f["move"].get("input") or inputs[m["id"]]
         since[m["id"]] = n
-        forms.append({"id": slug(f["name"]), "name": f["name"], "cost": 1500 if n == 3 else 1000, "attack": f.get("attack", FORM_ATTACK), "defense": FORM_DEFENSE,
+        forms.append({"id": slug(f["name"]), "name": f["name"], "cost": 1000, "attack": f.get("attack", FORM_ATTACK), "defense": FORM_DEFENSE,
                       "awakening": {"element": LEXICON["aura"].get(f["element"], f["element"]), "emblem": f["emblem"], "color": f["color"], "accent": f["accent"]}, "moves": [m]})
     return forms, since, [m for _, m in built]
 

@@ -489,5 +489,175 @@
       "color": "#8fe6ff",
       "accent": "#fff0b8"
     }
+  },
+  "sombra_carmesim": {
+    "id": "sombra_carmesim",
+    "name": "Sombra Carmesim (Corpo Todo)",
+    "cost": 1000,
+    "attack": 1.6,
+    "defense": 1.35,
+    "palette": {
+      "colors": {
+        "hair": "#ff1a4a",
+        "eye": "#ffffff",
+        "top": "#1a0814",
+        "top2": "#ff1a4a",
+        "trim": "#ff1a4a",
+        "pants": "#12050e",
+        "cloth": "#ff1a4a",
+        "mask": "#0a0308"
+      }
+    },
+    "replaceMoves": true,
+    "moves": [
+      {
+        "id": "corte_fantasma",
+        "name": "Corte Fantasma",
+        "input": "~D, DB, B, y",
+        "kind": "special",
+        "anim": "strong",
+        "cost": 200,
+        "moves": [
+          {
+            "at": 2,
+            "vel": [
+              7,
+              0
+            ]
+          }
+        ],
+        "hits": [
+          {
+            "at": 2,
+            "damage": 75,
+            "level": "heavy",
+            "knockback": [
+              -4,
+              0
+            ],
+            "hitSound": [
+              210,
+              6
+            ],
+            "ownSound": true
+          }
+        ],
+        "vfx": [
+          {
+            "at": 2,
+            "anim": "fxSlash",
+            "offset": [
+              34,
+              -60
+            ],
+            "follow": true
+          },
+          {
+            "at": 2,
+            "anim": "fxDust",
+            "offset": [
+              -14,
+              0
+            ]
+          }
+        ],
+        "sounds": [
+          {
+            "at": 2,
+            "snd": [
+              210,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lotus_julgamento",
+        "name": "Lótus do Julgamento",
+        "input": "~D, DF, F, D, DF, F, x",
+        "kind": "super",
+        "anim": "judgement",
+        "cost": 1000,
+        "invuln": [
+          1,
+          5
+        ],
+        "hits": [
+          {
+            "at": 3,
+            "damage": 220,
+            "level": "heavy",
+            "launch": true,
+            "knockback": [
+              -6,
+              -7
+            ],
+            "hitSound": [
+              210,
+              12
+            ],
+            "ownSound": true
+          }
+        ],
+        "vfx": [
+          {
+            "at": 1,
+            "anim": "fxGather",
+            "offset": [
+              0,
+              -54
+            ],
+            "time": 30,
+            "follow": true,
+            "behind": true
+          },
+          {
+            "at": 3,
+            "anim": "fxCleave",
+            "offset": [
+              34,
+              -60
+            ],
+            "follow": true
+          },
+          {
+            "at": 3,
+            "anim": "fxBolt",
+            "offset": [
+              40,
+              0
+            ]
+          },
+          {
+            "at": 3,
+            "anim": "fxNova",
+            "offset": [
+              24,
+              0
+            ]
+          }
+        ],
+        "sounds": [
+          {
+            "at": 1,
+            "snd": [
+              210,
+              10
+            ]
+          },
+          {
+            "at": 3,
+            "snd": [
+              210,
+              11
+            ]
+          }
+        ]
+      }
+    ],
+    "awakening": {
+      "color": "#ff1a4a",
+      "accent": "#ffc0d0"
+    }
   }
 }
