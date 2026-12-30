@@ -1475,7 +1475,7 @@
    "zip": "umf/Carnage_UMF.zip"
   },
   "Cell_Perfect_Form": {
-   "bytes": 12188021,
+   "bytes": 12188018,
    "color": "#9aff4a",
    "element": "",
    "id": "umf/Cell_Perfect_Form_UMF",
@@ -2011,7 +2011,7 @@
    "zip": "umf/Cyclops_UMF.zip"
   },
   "Darkseid": {
-   "bytes": 2114219,
+   "bytes": 2114217,
    "color": "#ff2a2a",
    "element": "",
    "id": "umf/Darkseid_UMF",
@@ -2212,7 +2212,7 @@
    "zip": "umf/Deidara_UMF.zip"
   },
   "DoctorStrange": {
-   "bytes": 23054153,
+   "bytes": 23054148,
    "color": "#ffa03a",
    "element": "",
    "id": "umf/DoctorStrange_UMF",
@@ -2346,7 +2346,7 @@
    "zip": "umf/Doctor_Doom_UMF.zip"
   },
   "Freezer_4_Form": {
-   "bytes": 14147600,
+   "bytes": 14147603,
    "color": "#c86aff",
    "element": "",
    "id": "umf/Freezer_4_Form_UMF",
@@ -2547,7 +2547,7 @@
    "zip": "umf/Ghost_Rider_UMF.zip"
   },
   "Gohan_Teen_SS2": {
-   "bytes": 10120202,
+   "bytes": 10120201,
    "color": "#ffe04a",
    "element": "lightning",
    "id": "umf/Gohan_Teen_SS2_UMF",
@@ -2614,7 +2614,7 @@
    "zip": "umf/Gohan_Teen_SS2_UMF.zip"
   },
   "Gohan_Ultimate": {
-   "bytes": 11886771,
+   "bytes": 11886773,
    "color": "#f0f0ff",
    "element": "",
    "id": "umf/Gohan_Ultimate_UMF",
@@ -3351,7 +3351,7 @@
    "zip": "umf/GreenArrow_G_UMF.zip"
   },
   "Hashirama": {
-   "bytes": 6554864,
+   "bytes": 6554866,
    "color": "#8ad05a",
    "element": "earth",
    "id": "umf/Hashirama_UMF",
@@ -3552,7 +3552,7 @@
    "zip": "umf/Hiruzen_UMF.zip"
   },
   "IncredibleHulk": {
-   "bytes": 5479556,
+   "bytes": 5479559,
    "color": "#6ae04a",
    "element": "earth",
    "id": "umf/IncredibleHulk_UMF",
@@ -3887,7 +3887,7 @@
    "zip": "umf/JohnStewartwil_UMF.zip"
   },
   "Kid_Buu": {
-   "bytes": 11383273,
+   "bytes": 11383274,
    "color": "#ff6ac8",
    "element": "",
    "id": "umf/Kid_Buu_UMF",
@@ -4021,7 +4021,7 @@
    "zip": "umf/Krilin_UMF.zip"
   },
   "Madara_Revived": {
-   "bytes": 15901539,
+   "bytes": 15901543,
    "color": "#ff5a3a",
    "element": "fire",
    "id": "umf/Madara_Revived_UMF",
@@ -4557,7 +4557,7 @@
    "zip": "umf/MvC_Harley_Quinn_UMF.zip"
   },
   "Naruto_Sennin": {
-   "bytes": 8284030,
+   "bytes": 8284025,
    "color": "#ff9a2a",
    "element": "wind",
    "id": "umf/Naruto_Sennin_UMF",
@@ -4758,7 +4758,7 @@
    "zip": "umf/Nightwing_MvC_UMF.zip"
   },
   "Obito": {
-   "bytes": 7941346,
+   "bytes": 7941347,
    "color": "#ff7a2a",
    "element": "",
    "id": "umf/Obito_UMF",
@@ -4959,7 +4959,7 @@
    "zip": "umf/Pain_UMF.zip"
   },
   "Piccolo": {
-   "bytes": 9376947,
+   "bytes": 9376941,
    "color": "#ffe04a",
    "element": "",
    "id": "umf/Piccolo_UMF",
@@ -5160,7 +5160,7 @@
    "zip": "umf/Shazam_G_UMF.zip"
   },
   "Silver_surfer": {
-   "bytes": 8737908,
+   "bytes": 8737919,
    "color": "#c8e0ff",
    "element": "",
    "id": "umf/Silver_surfer_UMF",
@@ -5428,7 +5428,7 @@
    "zip": "umf/Supergirl_UMF.zip"
   },
   "Thanos": {
-   "bytes": 17753129,
+   "bytes": 17753132,
    "color": "#a86aff",
    "element": "",
    "id": "umf/Thanos_UMF",
@@ -6098,7 +6098,7 @@
    "zip": "umf/bane_UMF.zip"
   },
   "blackadam": {
-   "bytes": 9459140,
+   "bytes": 9459141,
    "color": "#ffd84a",
    "element": "lightning",
    "id": "umf/blackadam_UMF",
@@ -6165,7 +6165,7 @@
    "zip": "umf/blackadam_UMF.zip"
   },
   "doomsday": {
-   "bytes": 5928631,
+   "bytes": 5928634,
    "color": "#c8b09a",
    "element": "earth",
    "id": "umf/doomsday_UMF",

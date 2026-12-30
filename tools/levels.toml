@@ -22,21 +22,21 @@ Goku_SSJ4_Vision = { level = 170, gain = 1.0, super = 1060 }
 Goku_Blue = { level = 173, gain = 0.59, script = 4.0, super = 1080, signature = ["Azure Stillness", "Reflections on Still Water"] }
 Vegeta_SSJ4 = { level = 168, gain = 1.1, script = 1.5, super = 1055 }
 Goku_God = { level = 167, gain = 0.59, script = 4.0, super = 1040, signature = ["Crimson Tide", "Ritual of Six Lights"] }
-Gohan_Ultimate = { level = 160, gain = 2.53 }
+Gohan_Ultimate = { level = 255, gain = 2.53 }
 Goku_SS3 = { level = 159, gain = 0.59, script = 4.0, super = 990, signature = ["Tide of Gold", "Shattered Moonlight"] }
-Kid_Buu = { level = 156, gain = 2.0, stature = 0.85 }
+Kid_Buu = { level = 245, gain = 2.0, stature = 0.85 }
 Goku_SS2 = { level = 151, gain = 0.59, script = 4.0, super = 940, signature = ["Flash Step", "Sparking Fury"] }
 Vegeta_Majin = { level = 151, gain = 2.0 }
-Gohan_Teen_SS2 = { level = 150, gain = 2.53 }
-Cell_Perfect_Form = { level = 148, gain = 2.0 }
+Gohan_Teen_SS2 = { level = 238, gain = 2.53 }
+Cell_Perfect_Form = { level = 230, gain = 2.0 }
 Goku_SS = { level = 144, gain = 0.59, script = 4.0, super = 900, signature = ["Dying Planet Column", "Golden Meteor Shower"] }
-Trunks_Future_SS = { level = 144, gain = 2.0 }
+Trunks_Future_SS = { level = 220, gain = 2.0 }
 Vegeta_HD = { level = 144, gain = 1.1, super = 990 }
 Vegeta_HD3 = { level = 144, gain = 1.1, super = 990 }
-Freezer_4_Form = { level = 142, gain = 2.0, stature = 0.9 }
+Freezer_4_Form = { level = 215, gain = 2.0, stature = 0.9 }
 Goku_Base = { level = 138, gain = 0.59, script = 4.0, super = 860, signature = ["Turtle Hermit Wave", "Kaio-ken Afterimages"] }
 Choujin_Android16 = { level = 138, gain = 0.8, stature = 1.15 }
-Piccolo = { level = 135, gain = 2.0, stature = 1.1 }
+Piccolo = { level = 208, gain = 2.0, stature = 1.1 }
 Future_Trunks = { level = 134, gain = 2.0 }
 Choujin_DrGero = { level = 131, gain = 0.8 }
 Krilin = { level = 130, gain = 2.11, stature = 0.85 }
@@ -44,10 +44,10 @@ Choujin_Daimaoh = { level = 129, gain = 0.64, stature = 1.15 }
 Choujin_MrSatan = { level = 82, gain = 0.8 }
 
 # Naruto
-Madara_Revived = { level = 122, gain = 2.0, budget = "zoner" }
-Hashirama = { level = 120, gain = 2.0 }
-Naruto_Sennin = { level = 118, gain = 2.53 }
-Obito = { level = 117, gain = 2.0 }
+Madara_Revived = { level = 225, gain = 2.0, budget = "zoner" }
+Hashirama = { level = 218, gain = 2.0 }
+Naruto_Sennin = { level = 212, gain = 2.53 }
+Obito = { level = 205, gain = 2.0 }
 Pain = { level = 116, gain = 2.0 }
 Minato = { level = 116, gain = 2.53 }
 Itachi = { level = 115, gain = 2.0 }
@@ -61,10 +61,10 @@ Deidara = { level = 107, gain = 2.0 }
 Naruto_Start = { level = 104, gain = 2.53 }
 
 # Marvel
-Silver_surfer = { level = 156, gain = 0.89, overhead = 0.1 }
-Thanos = { level = 148, gain = 0.78, stature = 1.25 }
-DoctorStrange = { level = 146, gain = 1.66 }
-IncredibleHulk = { level = 144, gain = 0.77, stature = 1.3 }
+Silver_surfer = { level = 255, gain = 0.89, overhead = 0.1 }
+Thanos = { level = 250, gain = 0.78, stature = 1.25 }
+DoctorStrange = { level = 235, gain = 1.66 }
+IncredibleHulk = { level = 228, gain = 0.77, stature = 1.3 }
 Ghost_Rider = { level = 138, gain = 0.8 }
 Doctor_Doom = { level = 135, gain = 0.95 }
 Magneto = { level = 134, gain = 1.28 }
@@ -86,11 +86,11 @@ Hawkeye = { level = 92, gain = 1.0 }
 BlackWidow = { level = 90, gain = 1.2 }
 
 # DC
-Darkseid = { level = 152, gain = 0.8, stature = 1.25 }
-doomsday = { level = 146, gain = 1.27, stature = 1.3 }
-blackadam = { level = 152, gain = 1.6 }
-Supergirl = { level = 150, gain = 1.21 }
-Shazam_G = { level = 150, gain = 1.0 }
+Darkseid = { level = 262, gain = 0.8, stature = 1.25 }
+doomsday = { level = 245, gain = 1.27, stature = 1.3 }
+blackadam = { level = 258, gain = 1.6 }
+Supergirl = { level = 252, gain = 1.21 }
+Shazam_G = { level = 250, gain = 1.0 }
 JohnStewartwil = { level = 142, gain = 1.0 }
 TheFlashnew52 = { level = 140, gain = 1.6 }
 Aquaman = { level = 130, gain = 1.1, overhead = 0.17 }

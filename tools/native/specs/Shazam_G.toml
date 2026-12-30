@@ -33,7 +33,7 @@ ultimate = { do = "bolt", name = "Wrath of Zeus", pose = 3500, n = 7, size = 26 
 [balance]
 archetype = "allrounder"
 life = 1000
-attack = 150
+attack = 250
 defense = 100
 meterRegen = 0.40
 newSpecial = "Shazam Volt Step"

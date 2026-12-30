@@ -82,7 +82,7 @@ ARCHETYPES = {
 # Oboro closes the arcade ladder: he keeps the budget of a boss, but outruns and outhits the whole original roster.
 OWN_BUDGETS = {
     "Oboro": {
-        "attack": (126, 130), "walk_fwd": (5.4, 5.6), "run_fwd": (10.6, 11.0), "run_back": (6.6, 7.4), "speed": (1.4, 1.4),
+        "attack": (205, 215), "walk_fwd": (5.4, 5.6), "run_fwd": (10.6, 11.0), "run_back": (6.6, 7.4), "speed": (1.4, 1.4),
     },
 }
 

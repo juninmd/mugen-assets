@@ -34,7 +34,7 @@ ultimate = { do = "wave", name = "Uchiha Flame Formation", pose = 1100, n = 4, s
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 117
+attack = 205
 defense = 100
 meterRegen = 0.32
 newSpecial = "Obito Uchiha Umbra Lance"

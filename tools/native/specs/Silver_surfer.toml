@@ -33,7 +33,7 @@ ultimate = { do = "rain", name = "Meteor Herald", pose = 3200, n = 10, size = 26
 [balance]
 archetype = "zoner"
 life = 1040
-attack = 156
+attack = 255
 defense = 102
 meterRegen = 0.32
 newSpecial = "Silver Surfer Radiance Lance"

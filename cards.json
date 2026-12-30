@@ -4126,7 +4126,7 @@
   "stats": {
    "airDashes": 1,
    "airJumps": 1,
-   "attack": 148,
+   "attack": 230,
    "defense": 100,
    "jump": [
     -9.0,
@@ -5345,7 +5345,7 @@
   "stats": {
    "airDashes": 1,
    "airJumps": 1,
-   "attack": 152,
+   "attack": 262,
    "defense": 108,
    "jump": [
     -9.2,
@@ -5688,7 +5688,7 @@
   "stats": {
    "airDashes": 1,
    "airJumps": 1,
-   "attack": 146,
+   "attack": 235,
    "defense": 100,
    "jump": [
     -9.4,
@@ -5916,7 +5916,7 @@
   "stats": {
    "airDashes": 1,
    "airJumps": 1,
-   "attack": 142,
+   "attack": 215,
    "defense": 100,
    "jump": [
     -9.0,
@@ -6575,7 +6575,7 @@
   "stats": {
    "airDashes": 1,
    "airJumps": 1,
-   "attack": 150,
+   "attack": 238,
    "defense": 100,
    "jump": [
     -9.0,
@@ -6689,7 +6689,7 @@
   "stats": {
    "airDashes": 1,
    "airJumps": 1,
-   "attack": 160,
+   "attack": 255,
    "defense": 100,
    "jump": [
     -9.0,
@@ -7901,7 +7901,7 @@
   "stats": {
    "airDashes": 1,
    "airJumps": 1,
-   "attack": 120,
+   "attack": 218,
    "defense": 100,
    "jump": [
     -9.0,
@@ -8608,7 +8608,7 @@
   "stats": {
    "airDashes": 0,
    "airJumps": 0,
-   "attack": 144,
+   "attack": 228,
    "defense": 104,
    "jump": [
     -9.0,
@@ -10182,7 +10182,7 @@
   "stats": {
    "airDashes": 2,
    "airJumps": 1,
-   "attack": 156,
+   "attack": 245,
    "defense": 99,
    "jump": [
     -9.0,
@@ -10674,7 +10674,7 @@
    },
    {
     "c": 1000,
-    "d": 157.0,
+    "d": 134.72,
     "i": "~D, DF, F, y+z",
     "k": "super",
     "n": "Susanoo Blades"
@@ -10729,7 +10729,7 @@
    },
    {
     "c": 1000,
-    "d": 157.0,
+    "d": 134.72,
     "i": "~D, DB, B, a+b",
     "k": "super",
     "n": "Madara Uchiha Ember Cataclysm"
@@ -10740,7 +10740,7 @@
   "stats": {
    "airDashes": 1,
    "airJumps": 1,
-   "attack": 122,
+   "attack": 225,
    "defense": 102,
    "jump": [
     -9.0,
@@ -13171,7 +13171,7 @@
   "stats": {
    "airDashes": 1,
    "airJumps": 1,
-   "attack": 118,
+   "attack": 212,
    "defense": 100,
    "jump": [
     -9.0,
@@ -13513,7 +13513,7 @@
   "stats": {
    "airDashes": 1,
    "airJumps": 1,
-   "attack": 117,
+   "attack": 205,
    "defense": 100,
    "jump": [
     -9.0,
@@ -13835,7 +13835,7 @@
   "stats": {
    "airDashes": 1,
    "airJumps": 1,
-   "attack": 128,
+   "attack": 205,
    "defense": 114,
    "jump": [
     -9.2,
@@ -14179,7 +14179,7 @@
   "stats": {
    "airDashes": 1,
    "airJumps": 1,
-   "attack": 135,
+   "attack": 208,
    "defense": 100,
    "jump": [
     -9.0,
@@ -14341,7 +14341,7 @@
    },
    {
     "c": 1000,
-    "d": 298.19,
+    "d": 262.44,
     "i": "~D, DF, F, a+b",
     "k": "super",
     "n": "Fists of Hercules"
@@ -14396,7 +14396,7 @@
    },
    {
     "c": 1000,
-    "d": 298.19,
+    "d": 262.44,
     "i": "~D, DB, B, a+b",
     "k": "super",
     "n": "Shazam Volt Art"
@@ -14407,7 +14407,7 @@
   "stats": {
    "airDashes": 1,
    "airJumps": 1,
-   "attack": 150,
+   "attack": 250,
    "defense": 100,
    "jump": [
     -9.4,
@@ -14834,7 +14834,7 @@
   "stats": {
    "airDashes": 1,
    "airJumps": 1,
-   "attack": 156,
+   "attack": 255,
    "defense": 102,
    "jump": [
     -9.4,
@@ -15103,7 +15103,7 @@
   "moves": [
    {
     "c": 3000,
-    "d": 532.03,
+    "d": 468.48,
     "i": "~D, DB, B, D, DF, F, x+y",
     "k": "super",
     "n": "Solar Meteor"
@@ -15176,7 +15176,7 @@
   "stats": {
    "airDashes": 2,
    "airJumps": 1,
-   "attack": 150,
+   "attack": 252,
    "defense": 99,
    "jump": [
     -9.8,
@@ -15934,7 +15934,7 @@
   "stats": {
    "airDashes": 1,
    "airJumps": 1,
-   "attack": 148,
+   "attack": 250,
    "defense": 108,
    "jump": [
     -9.2,
@@ -16324,7 +16324,7 @@
    },
    {
     "c": 1000,
-    "d": 141.59,
+    "d": 127.35,
     "i": "~D, DF, F, y+z",
     "k": "super",
     "n": "Shining Sword Attack"
@@ -16379,7 +16379,7 @@
    },
    {
     "c": 1000,
-    "d": 141.59,
+    "d": 127.35,
     "i": "~D, DB, B, a+b",
     "k": "super",
     "n": "Super Trunks Radiance Tempest"
@@ -16390,7 +16390,7 @@
   "stats": {
    "airDashes": 2,
    "airJumps": 1,
-   "attack": 144,
+   "attack": 220,
    "defense": 99,
    "jump": [
     -9.0,
@@ -18253,7 +18253,7 @@
   "stats": {
    "airDashes": 1,
    "airJumps": 1,
-   "attack": 152,
+   "attack": 258,
    "defense": 100,
    "jump": [
     -9.2,
@@ -18294,7 +18294,7 @@
   "moves": [
    {
     "c": 3000,
-    "d": 600.2,
+    "d": 526.41,
     "i": "~D, DB, B, D, DF, F, x+y",
     "k": "super",
     "n": "Death of a Hero"
@@ -18368,7 +18368,7 @@
   "stats": {
    "airDashes": 1,
    "airJumps": 1,
-   "attack": 146,
+   "attack": 245,
    "defense": 108,
    "jump": [
     -9.0,

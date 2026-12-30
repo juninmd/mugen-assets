@@ -25,17 +25,17 @@ fetch "stages/WayneManorRuins_1.1Zoom.zip" "stages/WayneManorRuins_1.1Zoom.zip" 
 fetch "umf/Aquaman_UMF.zip" "umf/Aquaman_UMF.zip" "3243fcb34df2fea7a047d6729b5b6d099f4424fd14a82ce28e906a71e676bff3" 3174818
 fetch "umf/bane_UMF.zip" "umf/bane_UMF.zip" "18f9edf6a446fd1786aca2df5d047d66f9eee9e2f05dbcdb2083830ec0a3051d" 11579577
 fetch "umf/Batman_Rebirth_UMF.zip" "umf/Batman_Rebirth_UMF.zip" "9b2ea0e6454a81d349ff914a4b73975cdc5911d75cc0a13ef76a124a6c054d9c" 4197523
-fetch "umf/blackadam_UMF.zip" "umf/blackadam_UMF.zip" "077020d0de6b592b2b04ec0b7cb6531da363b351da66e61b34ea727a8ee63a9d" 9459140
-fetch "umf/Darkseid_UMF.zip" "umf/Darkseid_UMF.zip" "f33135d66598da97090f2feadafaafacc2a479eb25ab659d063417331f96ee2c" 2114219
-fetch "umf/doomsday_UMF.zip" "umf/doomsday_UMF.zip" "c20d387739cf24ff0759030c4ea2f3c99f3d510d165ddefb6e3e7a6bb8f56800" 5928631
+fetch "umf/blackadam_UMF.zip" "umf/blackadam_UMF.zip" "9a8971a0b8f375bf4b1446045b30fc89b6a65ad83fd50e937a63fa90ab3ff77c" 9459141
+fetch "umf/Darkseid_UMF.zip" "umf/Darkseid_UMF.zip" "a355faabeab2a37486918cc07ec471bdc205b4d6d46c21c3e9d7eabd79715a15" 2114217
+fetch "umf/doomsday_UMF.zip" "umf/doomsday_UMF.zip" "74481a2b76168017ff7e599cd1501a7009ef9986aa74564ee9beb61740e7a8e5" 5928634
 fetch "umf/GreenArrow_G_UMF.zip" "umf/GreenArrow_G_UMF.zip" "97657a37ec43695643bc7ccc6a87dd1145a6847ecc7627de6eaa973dda0e311d" 13283922
 fetch "umf/JohnStewartwil_UMF.zip" "umf/JohnStewartwil_UMF.zip" "8c2b465744d13bce29b979e94d435a45abd0ab83dbac51e71f3237b26ac34e1e" 4318188
 fetch "umf/MvC2_Cyborg_UMF.zip" "umf/MvC2_Cyborg_UMF.zip" "052bfa821eb50a6ae4fe3f3bd7c2e74b84ea2f2b5ce93ec2665effcf685086ab" 12986654
 fetch "umf/MvC_DeathstrokeEO_UMF.zip" "umf/MvC_DeathstrokeEO_UMF.zip" "21772b0d5177e596f1da2e04687cd2a917f834f66ab3d9f4a0b0e2b3a8c73293" 3399131
 fetch "umf/MvC_Harley_Quinn_UMF.zip" "umf/MvC_Harley_Quinn_UMF.zip" "0d8cd6ad6bf1453b291dd4f67b603751a0d089cf383757e9e86711148165e137" 8295145
 fetch "umf/Nightwing_MvC_UMF.zip" "umf/Nightwing_MvC_UMF.zip" "97a388c822ae477a131ac7d5fbe3f0341276019adf303010f9300514c80c17fe" 1624113
-fetch "umf/Shazam_G_UMF.zip" "umf/Shazam_G_UMF.zip" "66744215a437368ac62f15ed48e0db573522738e2c255744ce1e9fe1ad8aa63e" 23429329
-fetch "umf/Supergirl_UMF.zip" "umf/Supergirl_UMF.zip" "49658d610801c127d4891c652a42ce071a30fa3066f28cb179ea5a41597c464a" 2849246
+fetch "umf/Shazam_G_UMF.zip" "umf/Shazam_G_UMF.zip" "82342c02576c9afa8f0fbe7a6c12fd3f2eef8920313c932da09278711789dbc1" 23429329
+fetch "umf/Supergirl_UMF.zip" "umf/Supergirl_UMF.zip" "963def85488f0c95193bf2b3024be7020f3d0aa81e09bf3bb87789abd96f9eda" 2849246
 fetch "umf/The_Joker_UMF.zip" "umf/The_Joker_UMF.zip" "f0a50fb130cc10d2222c060926d388a7b473b53872f0f77b7376b4ba1a3a0981" 3369032
 fetch "umf/TheFlashnew52_UMF.zip" "umf/TheFlashnew52_UMF.zip" "3f5b80f358fc7004246e5fff862528c25b45329f97b09c2c03617d2c25db2091" 5254988
 echo "pronto: 21 zips verificados em $out"

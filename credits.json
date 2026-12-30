@@ -1,10 +1,10 @@
 {
  "authors": [
   {
-   "bytes": 322758437,
+   "bytes": 322758435,
    "items": [
     {
-     "bytes": 12188021,
+     "bytes": 12188018,
      "id": "umf/Cell_Perfect_Form_UMF",
      "kind": "umf",
      "name": "Cell_Perfect_Form_UMF",
@@ -24,7 +24,7 @@
      "zip": "umf/Deidara_UMF.zip"
     },
     {
-     "bytes": 14147600,
+     "bytes": 14147603,
      "id": "umf/Freezer_4_Form_UMF",
      "kind": "umf",
      "name": "Freezer_4_Form_UMF",
@@ -34,7 +34,7 @@
      "zip": "umf/Freezer_4_Form_UMF.zip"
     },
     {
-     "bytes": 10120202,
+     "bytes": 10120201,
      "id": "umf/Gohan_Teen_SS2_UMF",
      "kind": "umf",
      "name": "Gohan_Teen_SS2_UMF",
@@ -44,7 +44,7 @@
      "zip": "umf/Gohan_Teen_SS2_UMF.zip"
     },
     {
-     "bytes": 11886771,
+     "bytes": 11886773,
      "id": "umf/Gohan_Ultimate_UMF",
      "kind": "umf",
      "name": "Gohan_Ultimate_UMF",
@@ -134,7 +134,7 @@
      "zip": "umf/Goku_UI_UMF.zip"
     },
     {
-     "bytes": 6554864,
+     "bytes": 6554866,
      "id": "umf/Hashirama_UMF",
      "kind": "umf",
      "name": "Hashirama_UMF",
@@ -174,7 +174,7 @@
      "zip": "umf/Jiraiya_UMF.zip"
     },
     {
-     "bytes": 11383273,
+     "bytes": 11383274,
      "id": "umf/Kid_Buu_UMF",
      "kind": "umf",
      "name": "Kid_Buu_UMF",
@@ -194,7 +194,7 @@
      "zip": "umf/Krilin_UMF.zip"
     },
     {
-     "bytes": 15901539,
+     "bytes": 15901543,
      "id": "umf/Madara_Revived_UMF",
      "kind": "umf",
      "name": "Madara_Revived_UMF",
@@ -214,7 +214,7 @@
      "zip": "umf/Minato_UMF.zip"
     },
     {
-     "bytes": 8284030,
+     "bytes": 8284025,
      "id": "umf/Naruto_Sennin_UMF",
      "kind": "umf",
      "name": "Naruto_Sennin_UMF",
@@ -234,7 +234,7 @@
      "zip": "umf/Naruto_Start_UMF.zip"
     },
     {
-     "bytes": 7941346,
+     "bytes": 7941347,
      "id": "umf/Obito_UMF",
      "kind": "umf",
      "name": "Obito_UMF",
@@ -264,7 +264,7 @@
      "zip": "umf/Pain_UMF.zip"
     },
     {
-     "bytes": 9376947,
+     "bytes": 9376941,
      "id": "umf/Piccolo_UMF",
      "kind": "umf",
      "name": "Piccolo_UMF",
@@ -1403,7 +1403,7 @@
    "zips": 2
   },
   {
-   "bytes": 10805660,
+   "bytes": 10805663,
    "items": [
     {
      "bytes": 5326104,
@@ -1416,7 +1416,7 @@
      "zip": "umf/CaptainAmerica_UMF.zip"
     },
     {
-     "bytes": 5479556,
+     "bytes": 5479559,
      "id": "umf/IncredibleHulk_UMF",
      "kind": "umf",
      "name": "IncredibleHulk_UMF",
@@ -1586,10 +1586,10 @@
    "zips": 1
   },
   {
-   "bytes": 23054153,
+   "bytes": 23054148,
    "items": [
     {
-     "bytes": 23054153,
+     "bytes": 23054148,
      "id": "umf/DoctorStrange_UMF",
      "kind": "umf",
      "name": "DoctorStrange_UMF",
@@ -1616,10 +1616,10 @@
    "zips": 1
   },
   {
-   "bytes": 17753129,
+   "bytes": 17753132,
    "items": [
     {
-     "bytes": 17753129,
+     "bytes": 17753132,
      "id": "umf/Thanos_UMF",
      "kind": "umf",
      "name": "Thanos_UMF",
@@ -1736,10 +1736,10 @@
    "zips": 1
   },
   {
-   "bytes": 9459140,
+   "bytes": 9459141,
    "items": [
     {
-     "bytes": 9459140,
+     "bytes": 9459141,
      "id": "umf/blackadam_UMF",
      "kind": "umf",
      "name": "blackadam_UMF",
@@ -1796,10 +1796,10 @@
    "zips": 1
   },
   {
-   "bytes": 8737908,
+   "bytes": 8737919,
    "items": [
     {
-     "bytes": 8737908,
+     "bytes": 8737919,
      "id": "umf/Silver_surfer_UMF",
      "kind": "umf",
      "name": "Silver_surfer_UMF",
@@ -1916,10 +1916,10 @@
    "zips": 1
   },
   {
-   "bytes": 5928631,
+   "bytes": 5928634,
    "items": [
     {
-     "bytes": 5928631,
+     "bytes": 5928634,
      "id": "umf/doomsday_UMF",
      "kind": "umf",
      "name": "doomsday_UMF",
@@ -2336,10 +2336,10 @@
    "zips": 1
   },
   {
-   "bytes": 2114219,
+   "bytes": 2114217,
    "items": [
     {
-     "bytes": 2114219,
+     "bytes": 2114217,
      "id": "umf/Darkseid_UMF",
      "kind": "umf",
      "name": "Darkseid_UMF",
@@ -2585,7 +2585,7 @@
     "Mikel8888",
     "SuperNaruto 64"
    ],
-   "bytes": 342656031,
+   "bytes": 342656029,
    "covers": [
     "previews/stages/Academia_Ninja.png",
     "previews/umf/Cell_Perfect_Form_UMF.png",
@@ -2615,7 +2615,7 @@
     "Toni",
     "Wil.li.an and ZVitor/ modified by lp"
    ],
-   "bytes": 138474520,
+   "bytes": 138474522,
    "covers": [
     "previews/stages/Gotham-City.png",
     "previews/umf/Aquaman_UMF.png",
@@ -2644,7 +2644,7 @@
     "Unlimited Team - sprites, Wucash - code",
     "ZVitor"
    ],
-   "bytes": 187078495,
+   "bytes": 187078507,
    "covers": [
     "previews/stages/AvengersDay_1.1Zoom.png",
     "previews/umf/BlackPanther_UMF.png",
@@ -2769,7 +2769,7 @@
   }
  ],
  "totals": {
-  "bytes": 1026749130,
+  "bytes": 1026749142,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,
