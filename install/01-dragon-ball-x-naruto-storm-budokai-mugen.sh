@@ -44,9 +44,9 @@ fetch "umf/Itachi_UMF.zip" "umf/Itachi_UMF.zip" "0743f3f3f6cdb9b854f486e7328efec
 fetch "umf/Jiraiya_UMF.zip" "umf/Jiraiya_UMF.zip" "2b297aa7dd833f21a960b96e604143aa16515d401d0490c84bd8051da4e295ef" 13204818
 fetch "umf/Kid_Buu_UMF.zip" "umf/Kid_Buu_UMF.zip" "03780e7911574634e594b5f493927a01ad4b257e140fe56fc4833c0de3f3f2e5" 11383284
 fetch "umf/Krilin_UMF.zip" "umf/Krilin_UMF.zip" "a7a49cc7404195bc4e6ae033b11c98ea7738176aaecdc5936a6603495a430a58" 10801230
-fetch "umf/Madara_Revived_UMF.zip" "umf/Madara_Revived_UMF.zip" "b1fbc88358722bcc904ab3667374147825d90d64b3895f70cfd88a5a51c24054" 15901556
+fetch "umf/Madara_Revived_UMF.zip" "umf/Madara_Revived_UMF.zip" "4e3ab86043a8c7b2a9db6a7936f0f2daaac5af84837ca2a7bd162ba64c51d514" 15901746
 fetch "umf/Minato_UMF.zip" "umf/Minato_UMF.zip" "10c7737a21fde2902e4b633fa0271ab4d7b1601c7d613cd6e23e66e650b54ec3" 7852753
-fetch "umf/Naruto_Sennin_UMF.zip" "umf/Naruto_Sennin_UMF.zip" "9969b8945f7d95cfef740285cd499e70fd9d2bab876076c77060133314c6ac4f" 8284032
+fetch "umf/Naruto_Sennin_UMF.zip" "umf/Naruto_Sennin_UMF.zip" "c504bfd99a5b25f4c9952e5b3f1c4a2998fde733620f7980678b14086ae00b8f" 8284200
 fetch "umf/Naruto_Start_UMF.zip" "umf/Naruto_Start_UMF.zip" "17e09f4c814422aead52b2b82f6f0982be30d4b3efc2acdd7848de744a181737" 13376999
 fetch "umf/Obito_UMF.zip" "umf/Obito_UMF.zip" "1489f5e5c6034d672220a0bba4bd528a44373490535d889f0374bf3f1a65eea9" 7941355
 fetch "umf/Orochimaru_UMF.zip" "umf/Orochimaru_UMF.zip" "860c4dd1420882c9597cc5680180d96fdc5d8acf662f209a55c05804d531d548" 6131920

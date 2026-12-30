@@ -102,6 +102,104 @@ MOTIFS = {
     "wind": "Gale", "light": "Radiance", "shadow": "Umbra", "dark": "Umbra", "ki_blaze": "Blaze",
     "neutral": "Spirit", "ki": "Spirit",
 }
+SIGNATURE_ATTACK_MAX = 2.0
+SIGNATURE_DEFENCE_MAX = 1.5
+SIGNATURE_SPEED_MAX = 1.25
+# Named momentum passives of the converted flagships: the HUD meter fills on hits and specials,
+# decays when idle and grants three escalating tiers. Attack tiers are capped by signature_of()
+# so no fighter passes the 290 summit.
+SIGNATURES = {
+    "Darkseid": {
+        "name": "Anti-Life Equation", "max": 100,
+        "gainHit": 18, "gainSpecial": 12, "gainHurt": 8,
+        "decayDelaySeconds": 4.0, "decayPerSecond": 8, "drainOnSuper": True,
+        "tiers": [
+            {"at": 34, "attack": 1.06, "defence": 1.03, "speed": 1.0},
+            {"at": 67, "attack": 1.13, "defence": 1.06, "speed": 1.0},
+            {"at": 100, "attack": 1.21, "defence": 1.10, "speed": 1.02},
+        ],
+    },
+    "Madara_Revived": {
+        "name": "Rinnegan", "max": 100,
+        "gainHit": 18, "gainSpecial": 14, "gainHurt": 3,
+        "decayDelaySeconds": 1.5, "decayPerSecond": 8, "drainOnSuper": True, "riskPerSecond": 14,
+        "tiers": [
+            {"at": 40, "attack": 1.08, "defence": 1.02, "speed": 1.03},
+            {"at": 75, "attack": 1.18, "defence": 1.05, "speed": 1.06},
+            {"at": 100, "attack": 1.30, "defence": 1.08, "speed": 1.10},
+        ],
+    },
+    "Thanos": {
+        "name": "Infinity Gauntlet", "max": 100,
+        "gainHit": 18, "gainSpecial": 12, "gainHurt": 4,
+        "decayDelaySeconds": 3.5, "decayPerSecond": 9, "drainOnSuper": True,
+        "tiers": [
+            {"at": 34, "attack": 1.07, "defence": 1.04, "speed": 1.0},
+            {"at": 67, "attack": 1.14, "defence": 1.08, "speed": 1.0},
+            {"at": 100, "attack": 1.22, "defence": 1.12, "speed": 1.0},
+        ],
+    },
+    "Naruto_Sennin": {
+        "name": "Sage Mode", "max": 100,
+        "gainHit": 16, "gainSpecial": 13, "gainHurt": 5,
+        "decayDelaySeconds": 2.5, "decayPerSecond": 12, "drainOnSuper": True,
+        "tiers": [
+            {"at": 34, "attack": 1.10, "defence": 1.04, "speed": 1.06},
+            {"at": 67, "attack": 1.22, "defence": 1.08, "speed": 1.10},
+            {"at": 100, "attack": 1.36, "defence": 1.12, "speed": 1.14},
+        ],
+    },
+    "Vegeta_SSJ4": {
+        "name": "Saiyan Pride", "max": 100,
+        "gainHit": 25, "gainSpecial": 14, "gainHurt": 4,
+        "decayDelaySeconds": 2.2, "decayPerSecond": 10, "drainOnSuper": True,
+        "tiers": [
+            {"at": 34, "attack": 1.18, "defence": 1.02, "speed": 1.05},
+            {"at": 67, "attack": 1.40, "defence": 1.05, "speed": 1.10},
+            {"at": 100, "attack": 1.72, "defence": 1.08, "speed": 1.16},
+        ],
+    },
+    "Ironman": {
+        "name": "Arc Reactor", "max": 100,
+        "gainHit": 12, "gainSpecial": 16, "gainHurt": 3,
+        "decayDelaySeconds": 2.5, "decayPerSecond": 12, "drainOnSuper": True,
+        "tiers": [
+            {"at": 34, "attack": 1.08, "defence": 1.05, "speed": 1.0},
+            {"at": 67, "attack": 1.18, "defence": 1.10, "speed": 1.0},
+            {"at": 100, "attack": 1.30, "defence": 1.15, "speed": 1.04},
+        ],
+    },
+    "TheFlashnew52": {
+        "name": "Speed Force", "max": 100,
+        "gainHit": 16, "gainSpecial": 12, "gainHurt": 2,
+        "decayDelaySeconds": 1.8, "decayPerSecond": 15, "drainOnSuper": True,
+        "tiers": [
+            {"at": 34, "attack": 1.10, "defence": 1.0, "speed": 1.10},
+            {"at": 67, "attack": 1.22, "defence": 1.0, "speed": 1.18},
+            {"at": 100, "attack": 1.36, "defence": 1.0, "speed": 1.25},
+        ],
+    },
+    "Spiderman": {
+        "name": "Spider-Sense", "max": 100,
+        "gainHit": 18, "gainSpecial": 10, "gainHurt": 6,
+        "decayDelaySeconds": 1.5, "decayPerSecond": 16, "drainOnSuper": True,
+        "tiers": [
+            {"at": 34, "attack": 1.08, "defence": 1.0, "speed": 1.05},
+            {"at": 67, "attack": 1.16, "defence": 1.03, "speed": 1.09},
+            {"at": 100, "attack": 1.26, "defence": 1.06, "speed": 1.14},
+        ],
+    },
+    "Batman_Rebirth": {
+        "name": "Preparedness", "max": 100,
+        "gainHit": 12, "gainSpecial": 15, "gainHurt": 4,
+        "decayDelaySeconds": 2.6, "decayPerSecond": 11, "drainOnSuper": True,
+        "tiers": [
+            {"at": 34, "attack": 1.06, "defence": 1.05, "speed": 1.0},
+            {"at": 67, "attack": 1.14, "defence": 1.12, "speed": 1.0},
+            {"at": 100, "attack": 1.24, "defence": 1.20, "speed": 1.03},
+        ],
+    },
+}
 TEMPLATES = {
     "allrounder": ("{} {} Step", "{} {} Art"),
     "rushdown": ("{} {} Rush", "{} {} Tempest"),
@@ -134,6 +232,26 @@ def form_curve(level, count):
     return [(round(FORM_ATTACK[0] + (top_attack - FORM_ATTACK[0]) * i / steps, 3),
              round(FORM_DEFENSE[0] + (top_defense - FORM_DEFENSE[0]) * i / steps, 3))
             for i in range(count)]
+
+
+def signature_of(name, level):
+    """Signature passive of a fighter, with its attack tiers capped so no blow passes the summit."""
+    base = SIGNATURES.get(name)
+    if not base:
+        return None
+    cap = min(SIGNATURE_ATTACK_MAX, FORM_CEILING / level) if level else SIGNATURE_ATTACK_MAX
+    tiers = []
+    for tier in base["tiers"]:
+        attack = min(tier.get("attack", 1.0), cap)
+        tiers.append({
+            "at": tier["at"],
+            "attack": int(attack * 1000) / 1000,
+            "defence": min(tier.get("defence", 1.0), SIGNATURE_DEFENCE_MAX),
+            "speed": min(tier.get("speed", 1.0), SIGNATURE_SPEED_MAX),
+        })
+    rule = {key: value for key, value in base.items() if key != "tiers"}
+    rule["tiers"] = tiers
+    return rule
 
 
 def slug(name):
