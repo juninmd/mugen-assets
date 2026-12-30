@@ -110,7 +110,7 @@ fetch "umf/Goku_SS2_UMF.zip" "umf/Goku_SS2_UMF.zip" "c6a493336c2953a167d06c5f513
 fetch "umf/Goku_SS3_UMF.zip" "umf/Goku_SS3_UMF.zip" "baa3c8891c1d8bcaf0120f564c3794b8abe3c11219ee20495ada56bd1b211c42" 8434469
 fetch "umf/Goku_SS_UMF.zip" "umf/Goku_SS_UMF.zip" "0a0703d8b344c54ed2694f3c114e928fde8c634d83f70b89c101ab68c82af182" 8593602
 fetch "umf/Goku_SSJ4_UMF.zip" "umf/Goku_SSJ4_UMF.zip" "b07d52b6386032c53058919890cfcd7648fb0ac45af2017e90abfeb869aa77a3" 12424405
-fetch "umf/Goku_SSJ4_Vision_UMF.zip" "umf/Goku_SSJ4_Vision_UMF.zip" "610e3e92a4e3c3b7e41a512fd64f2a6a919150debcd0f24980d2fb3187dbca88" 2090984
+fetch "umf/Goku_SSJ4_Vision_UMF.zip" "umf/Goku_SSJ4_Vision_UMF.zip" "b303b33e0ab43ecdc8057c1a89ccf57d58c3cb4934f9105510de0ef670bd9b1d" 2123457
 fetch "umf/Goku_UI_UMF.zip" "umf/Goku_UI_UMF.zip" "0a24b02c0dee7b83467df5ccf8c2e8228fc8448d12110ad70cdec10fb4f8e802" 7986114
 fetch "umf/GreenArrow_G_UMF.zip" "umf/GreenArrow_G_UMF.zip" "6c126d01702810de6ba6b3a760ce49eb9e5f317b7c9ccc035fb245ca526b1362" 13283929
 fetch "umf/Haruki_UMF.zip" "umf/Haruki_UMF.zip" "9b2bbe803d9232197e02a2f9fa4f793f0095047799a7daf3893c1ad2f369b9e9" 7155958

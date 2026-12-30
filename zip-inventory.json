@@ -1,14 +1,14 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1026762137,
+  "bytes": 1026794610,
   "cats": {
    "audio": 9250,
    "data": 1202,
    "defs": 72,
    "model3d": 6,
    "other": 0,
-   "sprites": 90266
+   "sprites": 90270
   },
   "ext": {
    "act": 628,
@@ -18,16 +18,16 @@
    "md": 102,
    "mp3": 17,
    "ogg": 9009,
-   "png": 90266,
+   "png": 90270,
    "sff": 36,
    "txt": 220,
    "wav": 224
   },
-  "files": 100796,
+  "files": 100800,
   "heavy": 32,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1119557436,
+  "rawBytes": 1119615337,
   "threeD": 4,
   "zips": 158
  },
@@ -5154,14 +5154,14 @@
    "zip": "umf/Goku_SSJ4_UMF.zip"
   },
   {
-   "bytes": 2090984,
+   "bytes": 2123457,
    "cats": {
     "audio": 28,
     "data": 11,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 284
+    "sprites": 288
    },
    "excerpt": "Goku SSJ4 Vision UMF\nMigration of the M.U.G.E.N pack Goku_SSJ4_Vision (by _Vision) made with ultimate-mugen tools/mugen2umf. Art and sounds belong to the pack's author; personal, non-commercial use. A few effects come from Goku_SSJ4_UMF, cr",
    "ext": {
@@ -5169,11 +5169,11 @@
     "json": 2,
     "md": 2,
     "ogg": 25,
-    "png": 284,
+    "png": 288,
     "txt": 1,
     "wav": 3
    },
-   "files": 323,
+   "files": 327,
    "flags": {
     "3d": false,
     "heavy": false,
@@ -5183,7 +5183,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 816327,
+     "bytes": 844008,
      "ext": "json",
      "path": "Goku_SSJ4_Vision_UMF/goku_ssj4_vision_umf.json"
     },
@@ -5211,8 +5211,8 @@
    "name": "Goku_SSJ4_Vision_UMF",
    "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
    "preview": "previews/umf/Goku_SSJ4_Vision_UMF.png",
-   "ratio": 1.38,
-   "rawBytes": 2887584,
+   "ratio": 1.39,
+   "rawBytes": 2945485,
    "zip": "umf/Goku_SSJ4_Vision_UMF.zip"
   },
   {

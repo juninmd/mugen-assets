@@ -79,6 +79,16 @@ trigger3 = StateNo = [600,699] && MoveContact
 trigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact
 trigger5 = Time < 5 && (StateNo = 200 || StateNo = 300 || StateNo = 430 || StateNo = 600 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)
 
+[State -1, Meteor Combo]
+type = ChangeState
+value = 3700
+triggerall = command = "meteor_combo"
+trigger1 = Ctrl || StateNo = 3001
+trigger2 = StateNo = [200,499] && MoveContact
+trigger3 = StateNo = [600,699] && MoveContact
+trigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact
+trigger5 = Time < 5 && (StateNo = 200 || StateNo = 300 || StateNo = 430 || StateNo = 600 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)
+
 [State -1, Dance Of Echoes]
 type = ChangeState
 value = 3600
@@ -88,7 +98,29 @@ trigger1 = Ctrl || StateNo = 3001
 trigger2 = StateNo = [200,499] && MoveContact
 trigger3 = StateNo = [600,699] && MoveContact
 trigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact
-trigger5 = Time < 5 && (StateNo = 200 || StateNo = 300 || StateNo = 430 || StateNo = 600 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)
+trigger5 = Time < 5 && (StateNo = 230 || StateNo = 330 || StateNo = 410 || StateNo = 611 || StateNo = 202 || StateNo = 302 || StateNo = 437 || StateNo = 602)
+
+[State -1, Kaioken]
+type = ChangeState
+value = 3950
+triggerall = command = "kaioken"
+triggerall = Power >= 500 || var(35) > 0
+trigger1 = Ctrl || StateNo = 3001
+trigger2 = StateNo = [200,499] && MoveContact
+trigger3 = StateNo = [600,699] && MoveContact
+trigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact
+trigger5 = Time < 5 && (StateNo = 240 || StateNo = 340 || StateNo = 440 || StateNo = 612 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)
+
+[State -1, Leigun]
+type = ChangeState
+value = 3960
+triggerall = command = "leigun"
+triggerall = Power >= 500 && NumHelper(3970) = 0
+trigger1 = Ctrl || StateNo = 3001
+trigger2 = StateNo = [200,499] && MoveContact
+trigger3 = StateNo = [600,699] && MoveContact
+trigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact
+trigger5 = Time < 5 && (StateNo = 210 || StateNo = 310 || StateNo = 400 || StateNo = 610 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)
 
 [State -1, Afterimage Counter]
 type = ChangeState
@@ -153,6 +185,27 @@ triggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl
 triggerall = Power >= 700 && P2BodyDist X < 260
 trigger1 = Random < (AILevel * 100) / 40
 value = 3600
+
+[State -2, Meteor Combo On A Foe In Range]
+type = ChangeState
+triggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl
+triggerall = P2BodyDist X = [20,300] && P2MoveType != A
+trigger1 = Random < (AILevel * 100) / 40
+value = 3700
+
+[State -2, Leigun From Afar]
+type = ChangeState
+triggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl
+triggerall = Power >= 800 && P2BodyDist X > 160 && NumHelper(3970) = 0
+trigger1 = Random < (AILevel * 100) / 50
+value = 3960
+
+[State -2, Kaioken While He Can Pay]
+type = ChangeState
+triggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl
+triggerall = Power >= 1500 && var(35) = 0 && Life > LifeMax / 2
+trigger1 = Random < (AILevel * 100) / 120
+value = 3950
 
 [State -2, Drop On A Foe In The Air]
 type = ChangeState

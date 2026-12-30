@@ -1,5 +1,8 @@
 {
   "abilities": {
+    "charge": {
+      "state": 90200
+    },
     "forms": [
       {
         "attack": 1.15,
@@ -54,7 +57,7 @@
     "emblem": "ape"
   },
   "color": "#c8102e",
-  "description": "Goku Super Saiyan 4 by _Vision with a native kit: held teleport (x+y), one Kamehameha up to the red x10, a Dragon Fist that chases the foe, echo combos and Super Saiyan 5.",
+  "description": "Goku Super Saiyan 4 by _Vision with a native kit: held teleport (x+y), one Kamehameha up to the red x10, a Dragon Fist that chases the foe, Meteor Combo, Kaioken, Leigun, echo combos and Super Saiyan 5.",
   "form": "Lua Dourada",
   "format": "umf/2",
   "id": "goku_ssj4_vision_umf",
@@ -192,9 +195,19 @@
         3606,
         3621,
         3641,
+        3700,
+        3701,
+        3702,
+        3703,
+        3704,
         3900,
         3910,
         3911,
+        3950,
+        3955,
+        3960,
+        3961,
+        3970,
         6150,
         9999
       ],
@@ -265,6 +278,18 @@
         [
           1681,
           0
+        ],
+        [
+          2550,
+          0
+        ],
+        [
+          2550,
+          1
+        ],
+        [
+          2550,
+          2
         ],
         [
           2560,
@@ -20858,6 +20883,289 @@
           }
         ]
       },
+      "3700": {
+        "frames": [
+          {
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 100,
+            "i": 0,
+            "t": -1
+          }
+        ]
+      },
+      "3701": {
+        "frames": [
+          {
+            "clsn1": [
+              [
+                -10,
+                -80,
+                66,
+                -2
+              ]
+            ],
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 201,
+            "i": 1,
+            "t": 3
+          },
+          {
+            "clsn1": [
+              [
+                -10,
+                -80,
+                66,
+                -2
+              ]
+            ],
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 240,
+            "i": 0,
+            "t": 4
+          },
+          {
+            "clsn1": [
+              [
+                -10,
+                -80,
+                66,
+                -2
+              ]
+            ],
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 200,
+            "i": 1,
+            "t": 3
+          },
+          {
+            "clsn1": [
+              [
+                -10,
+                -80,
+                66,
+                -2
+              ]
+            ],
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 230,
+            "i": 1,
+            "t": 4
+          },
+          {
+            "clsn1": [
+              [
+                -10,
+                -80,
+                66,
+                -2
+              ]
+            ],
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 210,
+            "i": 1,
+            "t": 3
+          }
+        ],
+        "loop": 0
+      },
+      "3702": {
+        "frames": [
+          {
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 202,
+            "i": 0,
+            "t": 4
+          },
+          {
+            "clsn1": [
+              [
+                -14,
+                -110,
+                60,
+                0
+              ]
+            ],
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 202,
+            "i": 1,
+            "t": 16
+          },
+          {
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 202,
+            "i": 1,
+            "t": 8
+          }
+        ]
+      },
+      "3703": {
+        "frames": [
+          {
+            "clsn1": [
+              [
+                -30,
+                -96,
+                80,
+                40
+              ]
+            ],
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 1040,
+            "i": 2,
+            "t": 4
+          },
+          {
+            "clsn1": [
+              [
+                -30,
+                -96,
+                80,
+                40
+              ]
+            ],
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 1040,
+            "i": 1,
+            "t": 4
+          },
+          {
+            "clsn1": [
+              [
+                -30,
+                -96,
+                80,
+                40
+              ]
+            ],
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 1040,
+            "i": 0,
+            "t": -1
+          }
+        ]
+      },
+      "3704": {
+        "frames": [
+          {
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 1700,
+            "i": 0,
+            "t": 7
+          },
+          {
+            "clsn1": [
+              [
+                -10,
+                -90,
+                120,
+                20
+              ]
+            ],
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 1700,
+            "i": 5,
+            "t": -1
+          }
+        ]
+      },
       "3900": {
         "frames": [
           {
@@ -20942,6 +21250,181 @@
             "t": -1
           }
         ]
+      },
+      "3950": {
+        "frames": [
+          {
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 190,
+            "i": 6,
+            "t": -1
+          }
+        ]
+      },
+      "3955": {
+        "frames": [
+          {
+            "blend": "A",
+            "g": 2550,
+            "i": 0,
+            "t": 3
+          },
+          {
+            "blend": "A",
+            "g": 2550,
+            "i": 1,
+            "t": 3
+          },
+          {
+            "blend": "A",
+            "g": 2550,
+            "i": 2,
+            "t": 3
+          }
+        ],
+        "loop": 0
+      },
+      "3960": {
+        "frames": [
+          {
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 200,
+            "i": 0,
+            "t": 3
+          },
+          {
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 201,
+            "i": 0,
+            "t": 3
+          },
+          {
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 201,
+            "i": 1,
+            "t": -1
+          }
+        ]
+      },
+      "3961": {
+        "frames": [
+          {
+            "clsn2": [
+              [
+                -14,
+                -78,
+                14,
+                0
+              ]
+            ],
+            "g": 201,
+            "i": 1,
+            "t": -1
+          }
+        ]
+      },
+      "3970": {
+        "frames": [
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                -70,
+                -70,
+                70,
+                70
+              ]
+            ],
+            "g": 3031,
+            "i": 0,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                -70,
+                -70,
+                70,
+                70
+              ]
+            ],
+            "g": 3031,
+            "i": 2,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                -70,
+                -70,
+                70,
+                70
+              ]
+            ],
+            "g": 3031,
+            "i": 4,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                -70,
+                -70,
+                70,
+                70
+              ]
+            ],
+            "g": 3031,
+            "i": 6,
+            "t": 2
+          },
+          {
+            "blend": "A",
+            "clsn1": [
+              [
+                -70,
+                -70,
+                70,
+                70
+              ]
+            ],
+            "g": 3031,
+            "i": 8,
+            "t": 2
+          }
+        ],
+        "loop": 0
       },
       "40": {
         "frames": [
@@ -28692,7 +29175,9 @@
       "fireball3b",
       "slash1",
       "slash2",
-      "slash3"
+      "slash3",
+      "charge",
+      "charge 1"
     ],
     "st": [
       {
@@ -28819,10 +29304,10 @@
   "scripts": {
     "cns": [
       "[Statedef 3001]\ntype = A\nmovetype = I\nphysics = N\nctrl = 0\nanim = 3001\nsprpriority = 1\n\n[State 3001, Take Off]\ntype = PosAdd\ntrigger1 = Time = 0 && Pos Y >= -2\ny = -14\n\n[State 3001, Moves Come Back To The Flight]\ntype = VarSet\ntrigger1 = Time = 0\nvar(33) = 1\n\n[State 3001, No Burst Yet]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(27) = 0\n\n[State 3001, Forward Or Back]\ntype = VarSet\ntrigger1 = 1\nfvar(24) = (command = \"holdfwd\") - (command = \"holdback\")\n\n[State 3001, Up Or Down]\ntype = VarSet\ntrigger1 = 1\nfvar(25) = (command = \"holddown\") - (command = \"holdup\")\n\n[State 3001, A Double Tap Bursts]\ntype = VarSet\ntrigger1 = command = \"FF\" || command = \"BB\" || command = \"UU\" || command = \"DD\"\nfvar(27) = 9\n\n[State 3001, The Burst Fades]\ntype = VarSet\ntrigger1 = 1\nfvar(27) = ifelse(fvar(24) = 0 && fvar(25) = 0, fvar(27) * .7, Max(fvar(27) - .12, 0))\n\n[State 3001, Steer]\ntype = VelSet\ntrigger1 = 1\nx = Vel X * .7 + fvar(24) * (8 + fvar(27)) * .3 * ifelse(fvar(25) != 0, .75, 1)\ny = Vel Y * .7 + fvar(25) * (7 + fvar(27) * .7) * .3 * ifelse(fvar(24) != 0, .75, 1)\n\n[State 3001, Hover]\ntype = VelAdd\ntrigger1 = fvar(24) = 0 && fvar(25) = 0\ny = Sin(GameTime * .1) * .06\n\n[State 3001, Not Above The Sky]\ntype = VelSet\ntrigger1 = Vel Y < 0 && Pos Y < -190 && StageVar(Camera.BoundRight) <= 1000\ny = 0\n\n[State 3001, Face The Foe]\ntype = Turn\ntrigger1 = NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < -30\n\n[State 3001, Fly Pose]\ntype = ChangeAnim\ntrigger1 = Anim != 3112 && fvar(24) > 0\nvalue = 3112\n\n[State 3001, Retreat Pose]\ntype = ChangeAnim\ntrigger1 = Anim != 3113 && fvar(24) < 0\nvalue = 3113\n\n[State 3001, Rise Pose]\ntype = ChangeAnim\ntrigger1 = Anim != 3011 && fvar(24) = 0 && fvar(25) < 0\nvalue = 3011\n\n[State 3001, Drop Pose]\ntype = ChangeAnim\ntrigger1 = Anim != 3111 && fvar(24) = 0 && fvar(25) > 0\nvalue = 3111\n\n[State 3001, Hover Pose]\ntype = ChangeAnim\ntrigger1 = Anim != 3001 && fvar(24) = 0 && fvar(25) = 0\nvalue = 3001\n\n[State 3001, Speed Trail]\ntype = AfterImage\ntrigger1 = Time % 12 = 0 && Abs(Vel X) + Abs(Vel Y) > 9\ntime = 14\nlength = 8\ntimegap = 1\nframegap = 2\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\npaladd = 0,0,0\npalmul = .8,.8,.8\n\n[State 3001, Land For Good]\ntype = VarSet\ntrigger1 = Time > 8 && Pos Y >= -2 && command = \"holddown\"\nvar(33) = 0\n\n[State 3001, Land]\ntype = ChangeState\ntrigger1 = Time > 8 && Pos Y >= -2 && command = \"holddown\"\nvalue = 50\nctrl = 1\n\n[State 3001, Never Below The Floor]\ntype = PosSet\ntrigger1 = Pos Y > -2\ny = -2\n\n[State 3001, The Round Is Over For Good]\ntype = VarSet\ntrigger1 = RoundState > 2\nvar(33) = 0\n\n[State 3001, The Round Is Over]\ntype = ChangeState\ntrigger1 = RoundState > 2\nvalue = 50\nctrl = 1\n\n[Statedef -1]\n\n[State -1, Stop Flying For Good]\ntype = VarSet\ntriggerall = command = \"fly\" && var(33) = 1\ntrigger1 = StateNo = 3001 && Time > 14\ntrigger2 = Time < 5 && (StateNo = 300 || StateNo = 310)\nvar(33) = 0\n\n[State -1, Stop Flying]\ntype = ChangeState\nvalue = 50\ntriggerall = command = \"fly\" && var(33) = 0\ntrigger1 = StateNo = 3001 && Time > 14\ntrigger2 = Time < 5 && (StateNo = 300 || StateNo = 310)\nctrl = 1\n\n[State -1, Fly]\ntype = ChangeState\nvalue = 3001\ntriggerall = command = \"fly\"\ntrigger1 = Ctrl && StateNo != 3001 && (PrevStateNo != 3001 && PrevStateNo != 300 && PrevStateNo != 310 || Time > 8)\ntrigger2 = Time < 5 && (StateNo = 200 || StateNo = 210 || StateNo = 600 || StateNo = 610)\ntrigger3 = StateNo = [200,299] && MoveContact\ntrigger4 = StateNo = [600,699] && MoveContact\n\n[Statedef -2]\n\n[State -2, A Blow Ends The Flight]\ntype = VarSet\ntrigger1 = !IsHelper && var(33) = 1\ntrigger1 = MoveType = H || RoundState != 2 || (StateType != A && Ctrl)\nvar(33) = 0\n\n[State -2, Back To The Flight After A Move]\ntype = ChangeState\ntrigger1 = !IsHelper && var(33) = 1 && StateNo = 50 && Ctrl\nvalue = 3001\n",
-      "[Statedef -1]\n\n[State -1, Instant Transmission]\ntype = ChangeState\nvalue = 1350\ntriggerall = command = \"ki_teleport\"\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 210 || StateNo = 310 || StateNo = 400 || StateNo = 610 || StateNo = 230 || StateNo = 330 || StateNo = 410 || StateNo = 611)\n\n[State -1, Dragon Fist]\ntype = ChangeState\nvalue = 3200\ntriggerall = command = \"dragon_fist\"\ntriggerall = Power >= 1000\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 210 || StateNo = 310 || StateNo = 400 || StateNo = 610 || StateNo = 240 || StateNo = 340 || StateNo = 440 || StateNo = 612)\n\n[State -1, Genki Dama]\ntype = ChangeState\nvalue = 3100\ntriggerall = command = \"genki_dama\"\ntriggerall = Power >= 1000\ntriggerall = NumHelper(3110) = 0\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 230 || StateNo = 330 || StateNo = 410 || StateNo = 611 || StateNo = 240 || StateNo = 340 || StateNo = 440 || StateNo = 612)\n\n[State -1, Legion Of Echoes]\ntype = ChangeState\nvalue = 3900\ntriggerall = command = \"echo_legion\"\ntriggerall = Power >= 1500\ntriggerall = Form = 3 && NumHelper(3910) = 0\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 200 || StateNo = 300 || StateNo = 430 || StateNo = 600 || StateNo = 202 || StateNo = 302 || StateNo = 437 || StateNo = 602)\n\n[State -1, Kamehameha]\ntype = ChangeState\nvalue = 1800\ntriggerall = command = \"kamehameha_hold\"\ntriggerall = Power >= 400\ntriggerall = NumHelper(1850) = 0\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601 || StateNo = 202 || StateNo = 302 || StateNo = 437 || StateNo = 602)\n\n[State -1, Echo Drop]\ntype = ChangeState\nvalue = 3620\ntriggerall = command = \"echo_drop\"\ntriggerall = Power >= 300\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 200 || StateNo = 300 || StateNo = 430 || StateNo = 600 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)\n\n[State -1, Echo Back Kick]\ntype = ChangeState\nvalue = 3640\ntriggerall = command = \"echo_back\"\ntriggerall = Power >= 300\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 200 || StateNo = 300 || StateNo = 430 || StateNo = 600 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)\n\n[State -1, Dance Of Echoes]\ntype = ChangeState\nvalue = 3600\ntriggerall = command = \"echo_dance\"\ntriggerall = Power >= 700\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 200 || StateNo = 300 || StateNo = 430 || StateNo = 600 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)\n\n[State -1, Afterimage Counter]\ntype = ChangeState\nvalue = 3500\ntriggerall = command = \"afterimage_counter\"\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 230 || StateNo = 330 || StateNo = 410 || StateNo = 611 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)\n\n[State -1, Ki Barrage]\ntype = ChangeState\nvalue = 3400\ntriggerall = command = \"ki_barrage\"\ntriggerall = Power >= 200\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 240 || StateNo = 340 || StateNo = 440 || StateNo = 612 || StateNo = 202 || StateNo = 302 || StateNo = 437 || StateNo = 602)\n\n[State -1, Taunt]\ntype = ChangeState\nvalue = 195\ntriggerall = command = \"echo_taunt\" && StateType != A\ntrigger1 = Ctrl\n\n[State -1, Homing Dive]\ntype = ChangeState\nvalue = 615\ntriggerall = command = \"homing_dive\" && StateType = A\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [600,612] && MoveContact\n\n[Statedef -2]\n\n[State -2, Kamehameha Across The Screen]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = Power >= 1500 && P2BodyDist X > 180 && NumHelper(1850) = 0\ntrigger1 = Random < (AILevel * 100) / 24\nvalue = 1800\n\n[State -2, Dragon Fist Wherever The Foe Is]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = Power >= 1000 && P2BodyDist X > 60\ntrigger1 = Random < (AILevel * 100) / 30\nvalue = 3200\n\n[State -2, Genki Dama From Afar]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = Power >= 1500 && P2BodyDist X > 220 && NumHelper(3110) = 0\ntrigger1 = Random < (AILevel * 100) / 40\nvalue = 3100\n\n[State -2, Dance On A Foe In Range]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = Power >= 700 && P2BodyDist X < 260\ntrigger1 = Random < (AILevel * 100) / 40\nvalue = 3600\n\n[State -2, Drop On A Foe In The Air]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = Power >= 300 && P2StateType = A && P2MoveType != H\ntrigger1 = Random < (AILevel * 100) / 30\nvalue = 3620\n\n[State -2, Vanish From A Blow]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = P2MoveType = A && P2BodyDist X < 90\ntrigger1 = Random < (AILevel * 100) / 24\nvalue = 3500\n\n[State -2, Barrage]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = Power >= 600 && P2BodyDist X > 160\ntrigger1 = Random < (AILevel * 100) / 50\nvalue = 3400\n\n[State -2, Legion]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = Form = 3 && Power >= 1500 && NumHelper(3910) = 0\ntrigger1 = Random < (AILevel * 100) / 50\nvalue = 3900\n\n[State -2, Close The Distance]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = StateType = S && P2BodyDist X > 140\ntrigger1 = Random < (AILevel * 100) / 20\nvalue = 100\n",
+      "[Statedef -1]\n\n[State -1, Instant Transmission]\ntype = ChangeState\nvalue = 1350\ntriggerall = command = \"ki_teleport\"\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 210 || StateNo = 310 || StateNo = 400 || StateNo = 610 || StateNo = 230 || StateNo = 330 || StateNo = 410 || StateNo = 611)\n\n[State -1, Dragon Fist]\ntype = ChangeState\nvalue = 3200\ntriggerall = command = \"dragon_fist\"\ntriggerall = Power >= 1000\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 210 || StateNo = 310 || StateNo = 400 || StateNo = 610 || StateNo = 240 || StateNo = 340 || StateNo = 440 || StateNo = 612)\n\n[State -1, Genki Dama]\ntype = ChangeState\nvalue = 3100\ntriggerall = command = \"genki_dama\"\ntriggerall = Power >= 1000\ntriggerall = NumHelper(3110) = 0\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 230 || StateNo = 330 || StateNo = 410 || StateNo = 611 || StateNo = 240 || StateNo = 340 || StateNo = 440 || StateNo = 612)\n\n[State -1, Legion Of Echoes]\ntype = ChangeState\nvalue = 3900\ntriggerall = command = \"echo_legion\"\ntriggerall = Power >= 1500\ntriggerall = Form = 3 && NumHelper(3910) = 0\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 200 || StateNo = 300 || StateNo = 430 || StateNo = 600 || StateNo = 202 || StateNo = 302 || StateNo = 437 || StateNo = 602)\n\n[State -1, Kamehameha]\ntype = ChangeState\nvalue = 1800\ntriggerall = command = \"kamehameha_hold\"\ntriggerall = Power >= 400\ntriggerall = NumHelper(1850) = 0\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601 || StateNo = 202 || StateNo = 302 || StateNo = 437 || StateNo = 602)\n\n[State -1, Echo Drop]\ntype = ChangeState\nvalue = 3620\ntriggerall = command = \"echo_drop\"\ntriggerall = Power >= 300\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 200 || StateNo = 300 || StateNo = 430 || StateNo = 600 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)\n\n[State -1, Echo Back Kick]\ntype = ChangeState\nvalue = 3640\ntriggerall = command = \"echo_back\"\ntriggerall = Power >= 300\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 200 || StateNo = 300 || StateNo = 430 || StateNo = 600 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)\n\n[State -1, Meteor Combo]\ntype = ChangeState\nvalue = 3700\ntriggerall = command = \"meteor_combo\"\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 200 || StateNo = 300 || StateNo = 430 || StateNo = 600 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)\n\n[State -1, Dance Of Echoes]\ntype = ChangeState\nvalue = 3600\ntriggerall = command = \"echo_dance\"\ntriggerall = Power >= 700\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 230 || StateNo = 330 || StateNo = 410 || StateNo = 611 || StateNo = 202 || StateNo = 302 || StateNo = 437 || StateNo = 602)\n\n[State -1, Kaioken]\ntype = ChangeState\nvalue = 3950\ntriggerall = command = \"kaioken\"\ntriggerall = Power >= 500 || var(35) > 0\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 240 || StateNo = 340 || StateNo = 440 || StateNo = 612 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)\n\n[State -1, Leigun]\ntype = ChangeState\nvalue = 3960\ntriggerall = command = \"leigun\"\ntriggerall = Power >= 500 && NumHelper(3970) = 0\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 210 || StateNo = 310 || StateNo = 400 || StateNo = 610 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)\n\n[State -1, Afterimage Counter]\ntype = ChangeState\nvalue = 3500\ntriggerall = command = \"afterimage_counter\"\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 230 || StateNo = 330 || StateNo = 410 || StateNo = 611 || StateNo = 201 || StateNo = 301 || StateNo = 435 || StateNo = 601)\n\n[State -1, Ki Barrage]\ntype = ChangeState\nvalue = 3400\ntriggerall = command = \"ki_barrage\"\ntriggerall = Power >= 200\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [200,499] && MoveContact\ntrigger3 = StateNo = [600,699] && MoveContact\ntrigger4 = (StateNo = 3621 || StateNo = 3641 || StateNo = 3502) && MoveContact\ntrigger5 = Time < 5 && (StateNo = 240 || StateNo = 340 || StateNo = 440 || StateNo = 612 || StateNo = 202 || StateNo = 302 || StateNo = 437 || StateNo = 602)\n\n[State -1, Taunt]\ntype = ChangeState\nvalue = 195\ntriggerall = command = \"echo_taunt\" && StateType != A\ntrigger1 = Ctrl\n\n[State -1, Homing Dive]\ntype = ChangeState\nvalue = 615\ntriggerall = command = \"homing_dive\" && StateType = A\ntrigger1 = Ctrl || StateNo = 3001\ntrigger2 = StateNo = [600,612] && MoveContact\n\n[Statedef -2]\n\n[State -2, Kamehameha Across The Screen]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = Power >= 1500 && P2BodyDist X > 180 && NumHelper(1850) = 0\ntrigger1 = Random < (AILevel * 100) / 24\nvalue = 1800\n\n[State -2, Dragon Fist Wherever The Foe Is]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = Power >= 1000 && P2BodyDist X > 60\ntrigger1 = Random < (AILevel * 100) / 30\nvalue = 3200\n\n[State -2, Genki Dama From Afar]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = Power >= 1500 && P2BodyDist X > 220 && NumHelper(3110) = 0\ntrigger1 = Random < (AILevel * 100) / 40\nvalue = 3100\n\n[State -2, Dance On A Foe In Range]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = Power >= 700 && P2BodyDist X < 260\ntrigger1 = Random < (AILevel * 100) / 40\nvalue = 3600\n\n[State -2, Meteor Combo On A Foe In Range]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = P2BodyDist X = [20,300] && P2MoveType != A\ntrigger1 = Random < (AILevel * 100) / 40\nvalue = 3700\n\n[State -2, Leigun From Afar]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = Power >= 800 && P2BodyDist X > 160 && NumHelper(3970) = 0\ntrigger1 = Random < (AILevel * 100) / 50\nvalue = 3960\n\n[State -2, Kaioken While He Can Pay]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = Power >= 1500 && var(35) = 0 && Life > LifeMax / 2\ntrigger1 = Random < (AILevel * 100) / 120\nvalue = 3950\n\n[State -2, Drop On A Foe In The Air]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = Power >= 300 && P2StateType = A && P2MoveType != H\ntrigger1 = Random < (AILevel * 100) / 30\nvalue = 3620\n\n[State -2, Vanish From A Blow]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = P2MoveType = A && P2BodyDist X < 90\ntrigger1 = Random < (AILevel * 100) / 24\nvalue = 3500\n\n[State -2, Barrage]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = Power >= 600 && P2BodyDist X > 160\ntrigger1 = Random < (AILevel * 100) / 50\nvalue = 3400\n\n[State -2, Legion]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = Form = 3 && Power >= 1500 && NumHelper(3910) = 0\ntrigger1 = Random < (AILevel * 100) / 50\nvalue = 3900\n\n[State -2, Close The Distance]\ntype = ChangeState\ntriggerall = AILevel > 0 && RoundState = 2 && !IsHelper && Ctrl\ntriggerall = StateType = S && P2BodyDist X > 140\ntrigger1 = Random < (AILevel * 100) / 20\nvalue = 100\n",
       "[Statedef 100]\ntype = S\nmovetype = I\nphysics = N\nctrl = 1\nanim = 100\nsprpriority = 1\n\n[State 100, Burst Off The Double Tap]\ntype = VelSet\ntrigger1 = 1\nx = Min(8.5 + Time * .4, 13)\ny = 0\n\n[State 100, Take Off Sound]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,22\nvolume = 30\n\n[State 100, Trail]\ntype = AfterImage\ntrigger1 = Time % 20 = 0\ntime = 20\nlength = 9\ntimegap = 1\nframegap = 2\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\npaladd = 0,0,0\npalmul = .8,.8,.8\n\n[State 100, Run Not Walk]\ntype = AssertSpecial\ntrigger1 = 1\nflag = nowalk\n\n[State 100, Let Go]\ntype = ChangeState\ntrigger1 = command != \"holdfwd\"\nvalue = 0\nctrl = 1\n\n[Statedef 105]\ntype = S\nmovetype = I\nphysics = N\nctrl = 1\nanim = 105\nsprpriority = 1\n\n[State 105, Burst Off The Double Tap]\ntype = VelSet\ntrigger1 = 1\nx = -Min(8 + Time * .35, 11.5)\ny = 0\n\n[State 105, Take Off Sound]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,22\nvolume = 30\n\n[State 105, Trail]\ntype = AfterImage\ntrigger1 = Time % 20 = 0\ntime = 20\nlength = 9\ntimegap = 1\nframegap = 2\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\npaladd = 0,0,0\npalmul = .8,.8,.8\n\n[State 105, Run Not Walk]\ntype = AssertSpecial\ntrigger1 = 1\nflag = nowalk\n\n[State 105, Let Go]\ntype = ChangeState\ntrigger1 = command != \"holdback\"\nvalue = 0\nctrl = 1\n\n[Statedef 110]\ntype = A\nmovetype = I\nphysics = N\nctrl = 0\nvelset = 13,0\nanim = 3112\nsprpriority = 1\n\n[State 110, One Less Air Dash]\ntype = VarAdd\ntrigger1 = Time = 0\nvar(34) = 1\n\n[State 110, Take Off Sound]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,22\nvolume = 40\n\n[State 110, Trail]\ntype = AfterImage\ntrigger1 = Time = 0\ntime = 18\nlength = 9\ntimegap = 1\nframegap = 2\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\npaladd = 0,0,0\npalmul = .8,.8,.8\n\n[State 110, Free To Strike]\ntype = CtrlSet\ntrigger1 = Time = 5\nvalue = 1\n\n[State 110, Fall]\ntype = ChangeState\ntrigger1 = Time >= 13\nvalue = 50\nctrl = 1\n\n[Statedef 115]\ntype = A\nmovetype = I\nphysics = N\nctrl = 0\nvelset = -12,0\nanim = 3113\nsprpriority = 1\n\n[State 115, One Less Air Dash]\ntype = VarAdd\ntrigger1 = Time = 0\nvar(34) = 1\n\n[State 115, Take Off Sound]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,22\nvolume = 40\n\n[State 115, Trail]\ntype = AfterImage\ntrigger1 = Time = 0\ntime = 18\nlength = 9\ntimegap = 1\nframegap = 2\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\npaladd = 0,0,0\npalmul = .8,.8,.8\n\n[State 115, Free To Strike]\ntype = CtrlSet\ntrigger1 = Time = 5\nvalue = 1\n\n[State 115, Fall]\ntype = ChangeState\ntrigger1 = Time >= 12\nvalue = 50\nctrl = 1\n\n[Statedef -1]\n\n[State -1, Air Dash]\ntype = ChangeState\nvalue = 110\ntriggerall = command = \"FF\" && StateType = A && var(34) < 2\ntrigger1 = Ctrl && StateNo != 110 && StateNo != 3001\n\n[State -1, Air Retreat]\ntype = ChangeState\nvalue = 115\ntriggerall = command = \"BB\" && StateType = A && var(34) < 2\ntrigger1 = Ctrl && StateNo != 115 && StateNo != 3001\n\n[Statedef -2]\n\n[State -2, The Floor Gives The Air Dashes Back]\ntype = VarSet\ntrigger1 = !IsHelper && StateType != A && var(34) != 0\nvar(34) = 0\n\n[State -2, A Blow Clears The Trail]\ntype = AfterImageTime\ntrigger1 = MoveType = H\ntime = 0\n",
       "[Statedef -1]\n\n[State -1, Chain Into B]\ntype = ChangeState\nvalue = 201\ntriggerall = command = \"b\" && command != \"holddown\" && StateType != A\ntrigger1 = StateNo = 200 && MoveContact\n\n[State -1, Chain Into C]\ntype = ChangeState\nvalue = 202\ntriggerall = command = \"c\" && command != \"holddown\" && StateType != A\ntrigger1 = StateNo = [200,201] && MoveContact\n\n[State -1, Chain Into X]\ntype = ChangeState\nvalue = 210\ntriggerall = command = \"x\" && command != \"holddown\" && StateType != A\ntrigger1 = StateNo = [200,202] && MoveContact\n\n[State -1, Chain Into Y]\ntype = ChangeState\nvalue = 230\ntriggerall = command = \"y\" && command != \"holddown\" && StateType != A\ntrigger1 = StateNo = [200,210] && MoveContact\n\n[State -1, Chain Into Z]\ntype = ChangeState\nvalue = 240\ntriggerall = command = \"z\" && command != \"holddown\" && StateType != A\ntrigger1 = StateNo = [200,230] && MoveContact\n\n[State -1, Air Chain Into B]\ntype = ChangeState\nvalue = 601\ntriggerall = command = \"b\" && StateType = A\ntrigger1 = StateNo = 600 && MoveContact\n\n[State -1, Air Chain Into C]\ntype = ChangeState\nvalue = 602\ntriggerall = command = \"c\" && StateType = A\ntrigger1 = StateNo = [600,601] && MoveContact\n\n[State -1, Air Chain Into X]\ntype = ChangeState\nvalue = 610\ntriggerall = command = \"x\" && StateType = A\ntrigger1 = StateNo = [600,602] && MoveContact\n\n[State -1, Air Chain Into Y]\ntype = ChangeState\nvalue = 611\ntriggerall = command = \"y\" && StateType = A\ntrigger1 = StateNo = [600,610] && MoveContact\n\n[State -1, Air Chain Into Z]\ntype = ChangeState\nvalue = 612\ntriggerall = command = \"z\" && StateType = A\ntrigger1 = StateNo = [600,611] && MoveContact\n",
-      "[Statedef 90200]\ntype = S\nmovetype = I\nphysics = S\nanim = 735\nvelset = 0,0\nctrl = 0\n\n[State 90200, Sound]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = 7,0\nvolume = 255\n\n[State 90200, Loop Sound]\ntype = PlaySnd\ntrigger1 = TimeMod = 40,39\nvalue = 1,0\nvolume = 255\n\n[State 90200, Ki]\ntype = PowerAdd\ntrigger1 = Power < 3000\nvalue = 12\n\n[State 90200, Glow]\ntype = PalFX\ntrigger1 = TimeMod = 4,0\ntime = 3\nadd = 40,40,0\n\n[State 90200, Aura Trail]\ntype = AfterImage\ntrigger1 = Time = 1\ntime = 2\nlength = 6\nframegap = 4\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State 90200, Keep Trail]\ntype = AfterImageTime\ntrigger1 = Time > 1\ntime = 2\n\n[State 90200, Loop Anim]\ntype = ChangeAnim\ntrigger1 = AnimTime = 0\nvalue = 735\n\n[State 90200, Release]\ntype = ChangeState\ntrigger1 = Time >= 6 && command != \"umf_charge_ki\"\ntrigger2 = Time >= 6 && Power >= 3000\nvalue = 0\nctrl = 1\n",
+      "[Statedef 90200]\ntype = S\nmovetype = I\nphysics = S\nanim = 730\nvelset = 0,0\nctrl = 0\n\n[State 90200, He Also Charges In The Air]\ntype = StateTypeSet\ntrigger1 = Pos Y < 0\nstatetype = A\nphysics = N\n\n[State 90200, Hover]\ntype = VelSet\ntrigger1 = Pos Y < 0\nx = 0\ny = 0\n\n[State 90200, Burst Of The Aura]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = 7,0\nvolume = 255\n\n[State 90200, Hum Of The Aura]\ntype = PlaySnd\ntrigger1 = Time % 48 = 8\nvalue = 1,0\nvolume = 255\n\n[State 90200, Ki]\ntype = PowerAdd\ntrigger1 = Time >= 4\nvalue = 30\n\n[State 90200, The Ground Shakes]\ntype = EnvShake\ntrigger1 = Pos Y >= 0 && Time % 4 = 0\ntime = 4\nampl = 3\nfreq = 300\n\n[State 90200, Aura Trail]\ntype = AfterImage\ntrigger1 = Time = 16\ntime = 2\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\n\n[State 90200, Keep Trail]\ntype = AfterImageTime\ntrigger1 = Time > 16\ntime = 2\n\n[State 90200, Flames]\ntype = ChangeAnim\ntrigger1 = Anim = 730 && Time = 4\ntrigger2 = Anim = 735 && AnimTime = 0\nvalue = 735\n\n[State 90200, Release]\ntype = ChangeState\ntrigger1 = Time >= 6 && command != \"umf_charge_ki\"\ntrigger2 = Time >= 6 && Power >= PowerMax\nvalue = ifelse(Pos Y < 0, 50, 0)\nctrl = 1\n",
       "[Statedef 1350]\ntype = U\nmovetype = I\nphysics = N\nvelset = 0,0\nctrl = 0\nanim = 1300\nsprpriority = 2\n\n[State 1350, Nothing Aimed Yet]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(30) = 0\n\n[State 1350, A Step Ahead]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(33) = 60\n\n[State 1350, At His Own Height]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(34) = 0\n\n[State 1350, Hold The Focus Pose]\ntype = ChangeAnim\ntrigger1 = AnimElem = 4\nvalue = 1300\nelem = 3\n\n[State 1350, Every New Push Starts Slow]\ntype = VarSet\ntrigger1 = Time = 0\ntrigger2 = fvar(31) != (command = \"holdfwd\") - (command = \"holdback\")\ntrigger3 = fvar(32) != (command = \"holddown\") - (command = \"holdup\")\nfvar(35) = 0\n\n[State 1350, Forward Or Back]\ntype = VarSet\ntrigger1 = 1\nfvar(31) = (command = \"holdfwd\") - (command = \"holdback\")\n\n[State 1350, Up Or Down]\ntype = VarSet\ntrigger1 = 1\nfvar(32) = (command = \"holddown\") - (command = \"holdup\")\n\n[State 1350, The First Push Picks The Side]\ntype = VarSet\ntrigger1 = fvar(30) = 0 && (fvar(31) != 0 || fvar(32) != 0)\nfvar(33) = 60 * fvar(31)\n\n[State 1350, The First Push Picks The Height]\ntype = VarSet\ntrigger1 = fvar(30) = 0 && (fvar(31) != 0 || fvar(32) != 0)\nfvar(34) = 60 * fvar(32)\n\n[State 1350, Pushing Gathers Speed]\ntype = VarAdd\ntrigger1 = fvar(31) != 0 || fvar(32) != 0\nfvar(35) = 1\n\n[State 1350, Speed Of The Shadow]\ntype = VarSet\ntrigger1 = fvar(31) != 0 || fvar(32) != 0\nfvar(30) = Min(6 + fvar(35) * .5, 40) * ifelse(fvar(31) != 0 && fvar(32) != 0, .7071, 1)\n\n[State 1350, The Shadow Goes Sideways]\ntype = VarAdd\ntrigger1 = fvar(31) != 0\nfvar(33) = fvar(31) * fvar(30)\n\n[State 1350, The Shadow Goes Up And Down]\ntype = VarAdd\ntrigger1 = fvar(32) != 0\nfvar(34) = fvar(32) * fvar(30)\n\n[State 1350, Stay On The Stage]\ntype = VarSet\ntrigger1 = StageVar(Camera.BoundRight) > 1000\nfvar(33) = Max(Min(fvar(33), Max(StageFrontEdgeDist - ScreenWidth / 2 - 60, 0)), -Max(StageBackEdgeDist - ScreenWidth / 2 - 60, 0))\n\n[State 1350, Stay On The Screen]\ntype = VarSet\ntrigger1 = StageVar(Camera.BoundRight) <= 1000\nfvar(33) = Max(Min(fvar(33), Max(FrontEdgeDist - 16, 0)), -Max(BackEdgeDist - 16, 0))\n\n[State 1350, Stay Between The Sky And The Floor]\ntype = VarSet\ntrigger1 = 1\nfvar(34) = Max(Min(fvar(34), 380), -ifelse(StageVar(Camera.BoundRight) > 1000, 380, 120))\n\n[State 1350, The Camera Follows The Shadow]\ntype = Zoom\ntrigger1 = StageVar(Camera.BoundRight) > 1000\nscale = Min(1, 426.0 / (Abs(fvar(33)) + 180 + 10 * fvar(30)))\npos = Facing * ifelse(Abs(fvar(33)) < 1100, fvar(33) / 2, fvar(33) - 550 * fvar(33) / Abs(fvar(33))), Min(fvar(34), 0)\ntime = 2\n\n[State 1350, Focus Sound]\ntype = PlaySnd\ntrigger1 = Time % 60 = 0\nvalue = S950,1\nvolume = 50\nchannel = 6\n\n[State 1350, Aura]\ntype = Explod\ntrigger1 = Time = 1\nanim = 560\nid = 1352\npos = 0,-26*1.4\nsprpriority = 1\nremovetime = -1\nbindtime = -1\nownpal = 1\nscale = .5*1.4,.5*1.4\nremoveongethit = 1\n\n[State 1350, Aura Grows With The Ki]\ntype = ModifyExplod\ntrigger1 = Time > 1\nid = 1352\npos = 0,-52 * (.5 + ifelse(Time < 60, Time, 60) * .018) * 1.4\nscale = (.5 + ifelse(Time < 60, Time, 60) * .018) * 1.4, (.5 + ifelse(Time < 60, Time, 60) * .018) * 1.4\n\n[State 1350, Ki Gathers At The Fingers]\ntype = Explod\ntrigger1 = Time % 18 = 1\nanim = 3132\nid = 1350\npos = 8*1.4,-52*1.4\nsprpriority = 3\nremovetime = -2\nbindtime = -1\nownpal = 1\nscale = (.06 + Time * .0011)*1.4, (.06 + Time * .0011)*1.4\nremoveongethit = 1\n\n[State 1350, Landing Shadow]\ntype = Explod\ntrigger1 = Time = 1\nanim = 0\nid = 1351\npostype = p1\npos = fvar(33), fvar(34)\nsprpriority = 1\nremovetime = -1\nbindtime = -1\nscale = 1.4, 1.4\ntrans = addalpha\nalpha = 110,150\nremoveongethit = 1\n\n[State 1350, Landing Shadow Follows The Aim]\ntype = ModifyExplod\ntrigger1 = Time > 1\nid = 1351\npos = fvar(33), fvar(34)\n\n[State 1350, Release]\ntype = ChangeState\ntrigger1 = Time >= 1\ntrigger1 = command != \"hold_x\" || command != \"hold_y\"\nvalue = 1351\n\n[Statedef 1351]\ntype = U\nmovetype = I\nphysics = N\nvelset = 0,0\nctrl = 0\nanim = 9999\nsprpriority = 2\n\n[State 1351, Out Of Phase]\ntype = NotHitBy\ntrigger1 = Time <= 6\nvalue = SCA\ntime = 1\n\n[State 1351, Clear]\ntype = RemoveExplod\ntrigger1 = Time = 0\nid = 1350\n\n[State 1351, Clear The Aura]\ntype = RemoveExplod\ntrigger1 = Time = 0\nid = 1352\n\n[State 1351, Clear The Shadow]\ntype = RemoveExplod\ntrigger1 = Time = 0\nid = 1351\n\n[State 1351, Vanish Sound]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,22\nvolume = 50\n\n[State 1351, Flash]\ntype = Helper\ntrigger1 = Time = 0 || Time = 3\nname = \"Teleport\"\nid = 580\nstateno = 580\npos = 0,-30*1.4\npostype = p1\nownpal = 1\nsize.xscale = .3*1.4\nsize.yscale = .3*1.4\n\n[State 1351, Travel]\ntype = PosAdd\ntrigger1 = Time = 1\nx = fvar(33)\ny = fvar(34)\n\n[State 1351, Never Below The Floor]\ntype = PosSet\ntrigger1 = Time = 2 && Pos Y > 0\ny = 0\n\n[State 1351, Face The Foe]\ntype = Turn\ntrigger1 = Time = 3 && (NearestFoe,Pos X - Pos X) * Facing < 0\n\n[State 1351, Appear]\ntype = ChangeAnim\ntrigger1 = Time = 3\nvalue = 1300\nelem = 6\n\n[State 1351, End]\ntype = ChangeState\ntrigger1 = Time = 6\nvalue = ifelse(Pos Y < 0, 50, 0)\nctrl = 1\n",
       "[Statedef 580]\ntype = A\nmovetype = I\nphysics = N\nvelset = 0,0\nctrl = 0\nanim = 580\nsprpriority = 4\n\n[State 580, No Shadow]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 580, End]\ntype = DestroySelf\ntrigger1 = AnimTime = 0\n\n[Statedef 3411]\ntype = A\nmovetype = I\nphysics = N\nvelset = 0,0\nctrl = 0\nanim = 3413\nsprpriority = 4\n\n[State 3411, End]\ntype = DestroySelf\ntrigger1 = AnimTime = 0\n",
       "[Statedef 1800]\ntype = U\nmovetype = A\nphysics = N\njuggle = 2\nvelset = 0,0\nctrl = 0\nanim = 1805\nsprpriority = 2\n\n[State 1800, Spend The Ki]\ntype = PowerAdd\ntrigger1 = Time = 0 && PrevStateNo != 1802\nvalue = -400\n\n[State 1800, Nothing Charged Yet]\ntype = VarSet\ntrigger1 = Time = 0 && PrevStateNo != 1802\nfvar(28) = 0\n\n[State 1800, Not Announced Yet]\ntype = VarSet\ntrigger1 = Time = 0 && PrevStateNo != 1802\nvar(31) = 0\n\n[State 1800, Face The Foe]\ntype = Turn\ntrigger1 = Time % 10 = 0 && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < 0\n\n[State 1800, Float To The Height Of The Foe]\ntype = VelSet\ntrigger1 = 1\ny = ifelse(NearestFoe,Alive, Max(Min((NearestFoe,ScreenPos Y - ScreenPos Y) * .12, 7), -7), 0)\n\n[State 1800, Never Below The Floor]\ntype = PosSet\ntrigger1 = Pos Y > 0\ny = 0\n\n[State 1800, Charge]\ntype = VarAdd\ntrigger1 = Time > 10 && Power >= 19 && fvar(28) < 1\nfvar(28) = .0075\n\n[State 1800, Charging Spends Ki]\ntype = PowerAdd\ntrigger1 = Time > 10 && Power >= 19 && fvar(28) < 1\nvalue = -19\n\n[State 1800, Kame Hame]\ntype = PlaySnd\ntrigger1 = Time = 1 && PrevStateNo != 1802\nvalue = 4,0\nvolume = 999\n\n[State 1800, Ki Hum]\ntype = PlaySnd\ntrigger1 = Time % 60 = 8\nvalue = S5,17\nvolume = 50\nchannel = 3\n\n[State 1800, Aura]\ntype = Helper\ntrigger1 = Time = 1\nname = \"Kamehameha Aura\"\nid = 1830\nstateno = 1830\npos = 0,0\npostype = p1\nownpal = 1\nsize.xscale = 1\nsize.yscale = 1\n\n[State 1800, Ki In The Hands]\ntype = Helper\ntrigger1 = Time = 1\nname = \"Kamehameha Charge\"\nid = 1831\nstateno = 1831\npos = 0,0\npostype = p1\nownpal = 1\nsize.xscale = 1\nsize.yscale = 1\n\n[State 1800, Lightning Of The Charge]\ntype = Explod\ntrigger1 = Time % 11 = 0 && fvar(28) > .5\nanim = 1620\nid = 1802\npos = Random % 90 - 45,-20 - Random % 60\nfacing = ifelse(Random < 500, 1, -1)\nsprpriority = 4\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = .12 + .12 * fvar(28),.12 + .12 * fvar(28)\ntrans = add\nremoveongethit = 1\n\n[State 1800, Fully Charged]\ntype = PlaySnd\ntrigger1 = fvar(28) >= 1 && var(31) = 0\nvalue = S5,18\nvolume = 80\n\n[State 1800, Kamehameha Times Ten]\ntype = PlaySnd\ntrigger1 = fvar(28) >= 1 && var(31) = 0\nvalue = 44,0\nvolume = 999\n\n[State 1800, Fully Charged Ring]\ntype = Explod\ntrigger1 = fvar(28) >= 1 && var(31) = 0\nanim = 3134\nid = 3113\npos = 0,-40\nsprpriority = 4\nremovetime = 9\nbindtime = 1\nownpal = 1\nscale = 1.1,1.1\ntrans = addalpha\nalpha = 90,256\n\n[State 1800, Announce It Once]\ntype = VarSet\ntrigger1 = fvar(28) >= 1\nvar(31) = 1\n\n[State 1800, The Ground Trembles]\ntype = EnvShake\ntrigger1 = fvar(28) > 0 && Time % 8 = 0\ntime = 8\nampl = -1 - floor(5 * fvar(28))\n\n[State 1800, Darken The World]\ntype = BGPalFX\ntrigger1 = 1\ntime = 2\nadd = -40 - floor(50 * fvar(28)),-50 - floor(110 * fvar(28)),-40 - floor(110 * fvar(28))\n\n[State 1800, Vanish With The Charge]\ntype = ChangeState\ntrigger1 = Time > 6 && command = \"ki_teleport\" && NearestFoe,Alive\nvalue = 1802\n\n[State 1800, Let Go]\ntype = ChangeState\ntriggerall = Time >= 14\ntriggerall = AILevel = 0 || Time > 60 + Random % 60\ntrigger1 = command != \"kamehameha_hold\"\ntrigger2 = Time >= 480\nvalue = 1801\n\n[Statedef 1801]\ntype = U\nmovetype = A\nphysics = N\njuggle = 2\nvelset = 0,0\nctrl = 0\nanim = 1806\nsprpriority = 2\n\n[State 1801, Ha]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,29\nvolume = 90\n\n[State 1801, Fire]\ntype = Helper\ntrigger1 = Time = 0\nname = \"Kamehameha\"\nid = 1850\nstateno = 1850\npos = 0,0\npostype = p1\nownpal = 1\nsize.xscale = 1\nsize.yscale = 1\n\n[State 1801, The Camera Steps Back]\ntype = Zoom\ntrigger1 = fvar(28) > .3 && NumHelper(1850) > 0\nscale = 1 / (1 + .5 * fvar(28))\ntime = 2\nlag = .8\nbound = 0\n\n[State 1801, The Beam Pushes Him Back]\ntype = VelSet\ntrigger1 = 1\nx = ifelse(Time < 60, -.6 * fvar(28), 0)\n\n[State 1801, The Beam Follows The Foe]\ntype = VelSet\ntrigger1 = 1\ny = ifelse(NearestFoe,Alive, Max(Min((NearestFoe,ScreenPos Y - ScreenPos Y) * .08, 3), -3), 0)\n\n[State 1801, Never Below The Floor]\ntype = PosSet\ntrigger1 = Pos Y > 0\ny = 0\n\n[State 1801, Lower The Hands]\ntype = ChangeState\ntrigger1 = Time > 8 && NumHelper(1850) = 0\nvalue = ifelse(Pos Y < 0, 50, 0)\nctrl = 1\n\n[Statedef 1802]\ntype = U\nmovetype = I\nphysics = N\nvelset = 0,0\nctrl = 0\nanim = 9999\nsprpriority = 2\n\n[State 1802, Out Of Phase]\ntype = NotHitBy\ntrigger1 = 1\nvalue = SCA\ntime = 2\n\n[State 1802, Vanish Sound]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,22\nvolume = 50\n\n[State 1802, Flash]\ntype = Explod\ntrigger1 = Time = 0 || Time = 4\nanim = 580\nid = 580\npos = 0,-40\nsprpriority = 4\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = .5,.5\n\n[State 1802, To The Other Side Of The Foe]\ntype = PosAdd\ntrigger1 = Time = 2 && NearestFoe,Alive\nx = (NearestFoe,Pos X - Pos X) * Facing + 110\ny = NearestFoe,ScreenPos Y - ScreenPos Y\n\n[State 1802, Never Below The Floor]\ntype = PosSet\ntrigger1 = Pos Y > 0\ny = 0\n\n[State 1802, Face The Foe]\ntype = Turn\ntrigger1 = Time = 4 && (NearestFoe,Pos X - Pos X) * Facing < 0\n\n[State 1802, The Charge Goes On]\ntype = ChangeState\ntrigger1 = Time = 5\nvalue = 1800\n\n[Statedef 1830]\ntype = S\nmovetype = I\nphysics = N\nctrl = 0\nanim = 560\nsprpriority = 1\n\n[State 1830, With Him]\ntype = BindToRoot\ntrigger1 = 1\npos = 0,-(46 + 14 * Root,fvar(28))\n\n[State 1830, Grows With The Charge]\ntype = AngleDraw\ntrigger1 = 1\nscale = 1 + .4 * Root,fvar(28),1.2 + .4 * Root,fvar(28)\n\n[State 1830, From Blue To Red]\ntype = PalFX\ntrigger1 = Root,fvar(28) > .1\ntime = 2\nadd = floor(110 * Root,fvar(28)),floor(-70 * Root,fvar(28)),floor(-110 * Root,fvar(28))\nmul = 256,floor(256 - 150 * Root,fvar(28)),floor(256 - 190 * Root,fvar(28))\n\n[State 1830, Glow]\ntype = Trans\ntrigger1 = 1\ntrans = addalpha\nalpha = 150,256\n\n[State 1830, No Shadow]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 1830, End]\ntype = DestroySelf\ntrigger1 = Root,StateNo != 1800\n\n[Statedef 1831]\ntype = S\nmovetype = I\nphysics = N\nctrl = 0\nanim = 3132\nsprpriority = 3\n\n[State 1831, With Him]\ntype = BindToRoot\ntrigger1 = 1\npos = -22,-39\n\n[State 1831, Grows With The Charge]\ntype = AngleDraw\ntrigger1 = 1\nscale = .12 + .3 * Root,fvar(28) + .02 * Cos(Time * .6),.12 + .3 * Root,fvar(28) + .02 * Cos(Time * .6)\n\n[State 1831, From Blue To Red]\ntype = PalFX\ntrigger1 = Root,fvar(28) > .1\ntime = 2\nadd = floor(110 * Root,fvar(28)),floor(-70 * Root,fvar(28)),floor(-110 * Root,fvar(28))\nmul = 256,floor(256 - 150 * Root,fvar(28)),floor(256 - 190 * Root,fvar(28))\n\n[State 1831, Glow]\ntype = Trans\ntrigger1 = 1\ntrans = addalpha\nalpha = 210,256\n\n[State 1831, No Shadow]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 1831, End]\ntype = DestroySelf\ntrigger1 = Root,StateNo != 1800\n\n[Statedef 1850]\ntype = S\nmovetype = I\nphysics = N\nctrl = 0\nanim = 9999\nsprpriority = 3\n\n[State 1850, Shade]\ntype = VarSet\ntrigger1 = Time = 0\nvar(20) = Root,fvar(28) < 1\n\n[State 1850, Hit Window]\ntype = VarSet\ntrigger1 = Time = 0\nvar(21) = 50 + floor(60 * Root,fvar(28))\n\n[State 1850, Damage]\ntype = VarSet\ntrigger1 = Time = 0\nvar(22) = 3 + floor(5 * Root,fvar(28) * Root,fvar(28))\n\n[State 1850, How Red It Is]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(30) = ifelse(var(20) = 0, .85, Root,fvar(28))\n\n[State 1850, Thickness]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(22) = .42 + 1.25 * Root,fvar(28)\n\n[State 1850, Muzzle End]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(20) = 18 + 440 * fvar(22)\n\n[State 1850, Height]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(21) = -53\n\n[State 1850, Anchor]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(23) = 18 + 590 * fvar(22)\n\n[State 1850, Fire]\ntype = Helper\ntrigger1 = Time = 0\nname = \"Beam Muzzle\"\nid = 1480\nstateno = 1480\npos = 0,0\npostype = p1\nownpal = 1\nsize.xscale = 1\nsize.yscale = 1\n\n[State 1850, End]\ntype = DestroySelf\ntrigger1 = Time >= var(21) + 20\ntrigger2 = Root,StateNo != 1801\n",
@@ -28833,21 +29318,23 @@
       "[Statedef 3100]\ntype = A\nmovetype = A\nphysics = N\njuggle = 4\nvelset = 0,0\nctrl = 0\nanim = 3100\npoweradd = -1000\nsprpriority = 2\n\n[State 3100, Reset]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(30) = 0\n\n[State 3100, Reset The Growth]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(29) = 0\n\n[State 3100, Gather Energy]\ntype = VarSet\ntrigger1 = 1\nfvar(30) = Min(Time / 45.0, 1)\n\n[State 3100, Grow With All The Ki He Has]\ntype = VarAdd\ntrigger1 = Time > 45 && Power >= 14 && fvar(29) < 1\nfvar(29) = .007\n\n[State 3100, Growing Spends Ki]\ntype = PowerAdd\ntrigger1 = Time > 45 && Power >= 14 && fvar(29) < 1\nvalue = -14\n\n[State 3100, Three Times The Old Height]\ntype = VelSet\ntrigger1 = 1\ny = Max((-300 - Pos Y) * .16, -26)\n\n[State 3100, The Sphere]\ntype = Helper\ntrigger1 = Time = 4\nname = \"Genki Dama\"\nid = 3110\nstateno = 3110\npos = 0,0\npostype = p1\nownpal = 1\nsize.xscale = 1\nsize.yscale = 1\n\n[State 3100, Speed Trail]\ntype = AfterImage\ntrigger1 = Time = 0\ntime = 20\nlength = 9\ntimegap = 1\nframegap = 2\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\npaladd = 0,0,0\npalmul = .8,.8,.8\n\n[State 3100, Aura]\ntype = Explod\ntrigger1 = Time = 1\nanim = 560\nid = 3100\npos = 0,-50\nsprpriority = 1\nremovetime = -1\nbindtime = -1\nownpal = 1\nscale = 1,1.3\nremoveongethit = 1\n\n[State 3100, Rise Sound]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,22\nvolume = 50\n\n[State 3100, Call For Energy]\ntype = PlaySnd\ntrigger1 = Time = 1\nvalue = S950,1\nvolume = 50\n\n[State 3100, Energy Hum]\ntype = PlaySnd\ntrigger1 = Time % 60 = 5\nvalue = S5,17\nvolume = 40\nchannel = 6\n\n[State 3100, The Ground Trembles]\ntype = EnvShake\ntrigger1 = fvar(29) > 0 && Time % 8 = 0\ntime = 8\nampl = -1 - floor(5 * fvar(29))\n\n[State 3100, The Camera Steps Back]\ntype = Zoom\ntrigger1 = 1\nscale = 1 / (1 + 1.5 * fvar(30) + 1.4 * fvar(29))\ntime = 2\nlag = .8\nbound = 0\n\n[State 3100, Darken The World]\ntype = BGPalFX\ntrigger1 = 1\ntime = 2\nadd = floor(-110 * fvar(30)),floor(-90 * fvar(30)),floor(-40 * fvar(30))\n\n[State 3100, Throw]\ntype = ChangeState\ntriggerall = Time >= 26\ntriggerall = AILevel = 0 || Time > 100\ntrigger1 = command != \"genki_dama\"\ntrigger2 = Time >= 600\nvalue = 3101\n\n[Statedef 3101]\ntype = A\nmovetype = A\nphysics = N\nvelset = 0,0\nctrl = 0\nanim = 3101\nsprpriority = 2\n\n[State 3101, Clear The Aura]\ntype = RemoveExplod\ntrigger1 = Time = 0\nid = 3100\n\n[State 3101, Shout]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = 33,0\nvolume = 999\n\n[State 3101, Launch Sound]\ntype = PlaySnd\ntrigger1 = Time = 4\nvalue = S5,18\nvolume = 60\n\n[State 3101, The Camera Steps Back]\ntype = Zoom\ntrigger1 = 1\nscale = 1 / (2.5 + 1.4 * fvar(29))\ntime = 2\nlag = .8\nbound = 0\n\n[State 3101, Recoil]\ntype = VelSet\ntrigger1 = Time = 4\nx = -1.5\n\n[State 3101, End]\ntype = ChangeState\ntrigger1 = Time = 24\nvalue = 50\nctrl = 1\n",
       "[Statedef 3110]\ntype = A\nmovetype = I\nphysics = N\nvelset = 0,0\nctrl = 0\nanim = 9999\nsprpriority = 3\n\n[State 3110, Appear]\ntype = ChangeAnim\ntrigger1 = Time = 0\nvalue = 3110\n\n[State 3110, Radius]\ntype = VarSet\ntrigger1 = Root,StateNo = 3100\nfvar(0) = 20 + 95 * Root,fvar(30) + 230 * Root,fvar(29)\n\n[State 3110, Remember The Growth]\ntype = VarSet\ntrigger1 = Root,StateNo = 3100\nfvar(8) = Root,fvar(29)\n\n[State 3110, Remember The Charge]\ntype = VarSet\ntrigger1 = Root,StateNo = 3100\nfvar(1) = Root,fvar(30)\n\n[State 3110, Over The Hands]\ntype = BindToRoot\ntrigger1 = 1\npos = 0, -60*1.4 - fvar(0)\n\n[State 3110, Size]\ntype = AngleDraw\ntrigger1 = 1\nscale = fvar(0) * (1 + .03 * Cos(Time * .5)) / 225, fvar(0) * (1 + .03 * Cos(Time * .5)) / 225\n\n[State 3110, The Fight Shows Through]\ntype = Trans\ntrigger1 = fvar(8) > 0\ntrans = addalpha\nalpha = floor(256 - 80 * fvar(8)), 256\n\n[State 3110, Crown Of Light]\ntype = Explod\ntrigger1 = Time = 0\nanim = 3132\nid = 3111\npos = 0,0\nsprpriority = 2\nremovetime = -1\nbindtime = -1\nownpal = 1\nscale = .1,.1\n\n[State 3110, Crown Grows]\ntype = ModifyExplod\ntrigger1 = Time > 0\nid = 3111\nscale = fvar(0) / 62, fvar(0) / 62\n\n[State 3110, The Giant Needs No Crown]\ntype = RemoveExplod\ntrigger1 = fvar(8) > .05\nid = 3111\n\n[State 3110, Fully Charged]\ntype = PlaySnd\ntrigger1 = fvar(8) >= 1 && var(2) = 0\nvalue = S5,18\nvolume = 80\n\n[State 3110, Fully Charged Ring]\ntype = Explod\ntrigger1 = fvar(8) >= 1 && var(2) = 0\nanim = 3134\nid = 3113\npos = 0,floor(fvar(0))\nsprpriority = 4\nremovetime = 20\nbindtime = 1\nownpal = 1\nscale = 3,3\ntrans = addalpha\nalpha = 80,256\n\n[State 3110, Announce It Once]\ntype = VarSet\ntrigger1 = fvar(8) >= 1\nvar(2) = 1\n\n[State 3110, Where The Energy Comes From]\ntype = VarSet\ntrigger1 = Time % 3 = 0\nfvar(2) = Random % 320 - 160\n\n[State 3110, How High It Comes From]\ntype = VarSet\ntrigger1 = Time % 3 = 0\nfvar(3) = Random % 220 - 90\n\n[State 3110, Energy Of The World]\ntype = Explod\ntrigger1 = Time % 3 = 0\nanim = 3133\nid = 3112\npos = floor(fvar(2)), floor(fvar(3))\nvel = fvar(2) / -18.0, fvar(3) / -18.0\nsprpriority = 4\nremovetime = 18\nbindtime = 1\nownpal = 1\nscale = .016,.016\ntrans = add\n\n[State 3110, No Shadow]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 3110, Thrown]\ntype = ChangeState\ntrigger1 = Root,StateNo = 3101 && Root,Time >= 4\nvalue = 3120\n\n[State 3110, Interrupted]\ntype = RemoveExplod\ntrigger1 = Root,StateNo != 3100 && Root,StateNo != 3101\nid = 3111\n\n[State 3110, Lost]\ntype = DestroySelf\ntrigger1 = Root,StateNo != 3100 && Root,StateNo != 3101\n\n[Statedef 3120]\ntype = A\nmovetype = A\nphysics = N\njuggle = 4\nctrl = 0\nanim = 3110\nsprpriority = 3\n\n[State 3120, Leave With All Its Size]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(9) = 1 * fvar(0)\n\n[State 3120, It Condenses Right Above The Hands]\ntype = PosAdd\ntrigger1 = fvar(9) > 230\ny = fvar(9) - Max(fvar(9) * .82, 230)\n\n[State 3120, The Energy Condenses To Hunt]\ntype = VarSet\ntrigger1 = fvar(9) > 230\nfvar(9) = Max(fvar(9) * .82, 230)\n\n[State 3120, Aim X]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfvar(4) = (NearestFoe,Pos X - Pos X) * Facing\n\n[State 3120, Aim Y]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfvar(5) = NearestFoe,ScreenPos Y - 50 - ScreenPos Y\n\n[State 3120, No One Left]\ntype = VarSet\ntrigger1 = !(NearestFoe,Alive) && Time = 0\nfvar(4) = 200\n\n[State 3120, Distance]\ntype = VarSet\ntrigger1 = 1\nfvar(6) = sqrt(fvar(4) * fvar(4) + fvar(5) * fvar(5)) + .01\n\n[State 3120, Speed]\ntype = VarSet\ntrigger1 = 1\nfvar(7) = ifelse(var(1) > 0, 1 + 9 * fvar(8), ifelse(4 + Time * .3 > fvar(6) / 14.0, 4 + Time * .3, ifelse(fvar(6) / 14.0 < 4 + Time * 1.6, fvar(6) / 14.0, 4 + Time * 1.6)))\n\n[State 3120, Never Overshoot]\ntype = VarSet\ntrigger1 = fvar(7) > fvar(6)\nfvar(7) = fvar(6)\n\n[State 3120, Seek]\ntype = VelSet\ntrigger1 = (NearestFoe,Alive || Time = 0) && fvar(9) <= 230\nx = fvar(7) * fvar(4) / fvar(6)\ny = fvar(7) * fvar(5) / fvar(6)\n\n[State 3120, Contact]\ntype = VarAdd\ntrigger1 = var(1) > 0 || MoveContact\nvar(1) = 1\n\n[State 3120, Size]\ntype = AngleDraw\ntrigger1 = 1\nscale = fvar(9) * (1 + .03 * Cos(Time * .5)) / 225, fvar(9) * (1 + .03 * Cos(Time * .5)) / 225\n\n[State 3120, The Fight Shows Through]\ntype = Trans\ntrigger1 = fvar(8) > 0\ntrans = addalpha\nalpha = floor(256 - 80 * fvar(8)), 256\n\n[State 3120, The Camera Follows The Hunt]\ntype = Zoom\ntrigger1 = 1\nscale = 1 / (2.5 + 1.4 * fvar(8))\npos = ifelse(StageVar(Camera.BoundRight) > 1000, RootDist X * Facing + Max(Min(RootDist X * Facing / -2, 500), -500), 0)\ntime = 2\nlag = .8\nbound = 0\n\n[State 3120, No Shadow]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 3120, Rumble]\ntype = EnvShake\ntrigger1 = Time % 6 = 0\ntime = 6\nampl = -3 - floor(5 * fvar(1) + 6 * fvar(8))\n\n[State 3120, Grind]\ntype = HitDef\ntrigger1 = Time % 4 = 0 && fvar(9) <= 230\nattr = A, HA\nanimtype = heavy\ndamage = 6 + floor(20 * fvar(1) + 104 * fvar(8) * fvar(8)), 3\nhitflag = MAFDE\nguardflag = MA\npausetime = 0,0\nsparkno = -1\nguard.sparkno = -1\nhitsound = S5,2666\nguardsound = S4,1\nground.type = High\nground.slidetime = 12\nground.hittime = 18\nground.velocity = 0,0\nair.velocity = 0,0\nfall = 0\ngetpower = 0,0\nsprpriority = 3\n\n[State 3120, Explode]\ntype = ChangeState\ntrigger1 = var(1) >= 40\ntrigger2 = Time > 420\ntrigger3 = Time > 60 && !(NearestFoe,Alive)\nvalue = 3121\n",
       "[Statedef 3121]\ntype = A\nmovetype = A\nphysics = N\njuggle = 4\nvelset = 0,0\nctrl = 0\nanim = 3110\nsprpriority = 3\n\n[State 3121, Clear The Crown]\ntype = RemoveExplod\ntrigger1 = Time = 0\nid = 3111\n\n[State 3121, All The Energy At Once]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(0) = fvar(0) * (1 + .6 * fvar(8))\n\n[State 3121, Blast]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,26\nvolume = 80\n\n[State 3121, Quake]\ntype = EnvShake\ntrigger1 = Time = 0\ntime = 36\nampl = -8 - floor(8 * fvar(1))\n\n[State 3121, Expand]\ntype = AngleDraw\ntrigger1 = 1\nscale = fvar(0) * (1 + Time * .09) / 225, fvar(0) * (1 + Time * .09) / 225\n\n[State 3121, Fade]\ntype = Trans\ntrigger1 = 1\ntrans = addalpha\nalpha = floor(ifelse(Time < 6, 150, 150 - (Time - 6) * 7) * (1 - .6 * fvar(8))), 256\n\n[State 3121, Shock Ring]\ntype = Explod\ntrigger1 = Time = 0 || Time = 6 || Time = 12\nanim = 3134\nid = 3113\npos = 0,0\nsprpriority = 4\nremovetime = 20\nbindtime = 1\nownpal = 1\nscale = fvar(0) / 60, fvar(0) / 60\ntrans = addalpha\nalpha = 60,256\n\n[State 3121, Ring Grows]\ntype = ModifyExplod\ntrigger1 = 1\nid = 3113\nscale = fvar(0) * (1 + Time * .12) / 60, fvar(0) * (1 + Time * .12) / 60\n\n[State 3121, Sparks]\ntype = Explod\ntrigger1 = Time % 3 = 0 && Time < 16\nanim = 1465\nid = 3114\npos = floor((Random % 200 - 100) * fvar(0) / 100), floor((Random % 200 - 100) * fvar(0) / 100)\nsprpriority = 5\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = .3 + fvar(1) * .6 + fvar(8) * 2, .3 + fvar(1) * .6 + fvar(8) * 2\n\n[State 3121, No Shadow]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 3121, Final Hit]\ntype = HitDef\ntrigger1 = Time = 1\nattr = A, HA\nanimtype = heavy\ndamage = 90 + floor(160 * fvar(1) + 2000 * fvar(8) * fvar(8)), 30\nhitflag = MAFDE\nguardflag = MA\npausetime = 0,6\nsparkno = -1\nguard.sparkno = -1\nhitsound = S5,12\nguardsound = S4,1\nground.type = High\nground.slidetime = 20\nground.hittime = 24\nground.velocity = -5,-9\nair.velocity = -5,-9\nfall = 1\nfall.recover = 0\ngetpower = 0,0\nsprpriority = 3\npalfx.time = 30\npalfx.add = 60,90,160\npalfx.mul = 256,256,256\n\n[State 3121, End]\ntype = DestroySelf\ntrigger1 = Time = 27\n",
+      "[Statedef 3700]\ntype = S\nmovetype = I\nphysics = N\nvelset = 0,0\nctrl = 0\nanim = 3700\nsprpriority = 3\n\n[State 3700, Stay Afloat]\ntype = StateTypeSet\ntrigger1 = Pos Y < 0\nstatetype = A\nphysics = N\n\n[State 3700, Face The Foe]\ntype = Turn\ntrigger1 = Time = 0 && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < 0\n\n[State 3700, Dash Sound]\ntype = PlaySnd\ntrigger1 = Time = 5\nvalue = S5,22\nvolume = 50\n\n[State 3700, Speed Trail]\ntype = AfterImage\ntrigger1 = Time = 5\ntime = 60\nlength = 8\ntimegap = 1\nframegap = 2\ntrans = add1\npalbright = 0,0,0\npalcontrast = 120,80,20\npaladd = 0,0,0\npalmul = .8,.7,.6\n\n[State 3700, Aim X]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfvar(36) = (NearestFoe,Pos X - Pos X) * Facing - 26*1.4\n\n[State 3700, Aim Y]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfvar(37) = NearestFoe,ScreenPos Y - ScreenPos Y\n\n[State 3700, Distance]\ntype = VarSet\ntrigger1 = 1\nfvar(38) = sqrt(fvar(36) * fvar(36) + fvar(37) * fvar(37)) + .01\n\n[State 3700, Speed]\ntype = VarSet\ntrigger1 = 1\nfvar(39) = ifelse(fvar(38) > 240, fvar(38) / 12.0, 20)\n\n[State 3700, Dash To The Foe]\ntype = VelSet\ntrigger1 = Time >= 5 && NearestFoe,Alive\nx = fvar(39) * fvar(36) / fvar(38)\ny = fvar(39) * fvar(37) / fvar(38)\n\n[State 3700, Through The Shots]\ntype = NotHitBy\ntrigger1 = 1\nvalue = SCA, NP, SP, HP\ntime = 1\n\n[State 3700, Never Below The Floor]\ntype = PosSet\ntrigger1 = Pos Y > 0\ny = 0\n\n[State 3700, In Reach]\ntype = ChangeState\ntrigger1 = Time > 5 && NearestFoe,Alive && fvar(38) < 24\nvalue = 3701\n\n[State 3700, Out Of Breath]\ntype = ChangeState\ntrigger1 = Time > 50 || !(NearestFoe,Alive) && Time > 8\nvalue = ifelse(Pos Y < 0, 50, 0)\nctrl = 1\n\n[Statedef 3701]\ntype = S\nmovetype = A\nphysics = N\njuggle = 0\nvelset = 0,0\nctrl = 0\nanim = 3701\nsprpriority = 3\n\n[State 3701, Stay Afloat]\ntype = StateTypeSet\ntrigger1 = Pos Y < 0\nstatetype = A\nphysics = N\n\n[State 3701, Shout]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = 0,0\nvolume = 999\n\n[State 3701, Swing]\ntype = PlaySnd\ntrigger1 = Time % 5 = 0\nvalue = S5,22\nvolume = 20\n\n[State 3701, Out Of Reach]\ntype = NotHitBy\ntrigger1 = 1\nvalue = SCA\ntime = 1\n\n[State 3701, Flurry]\ntype = HitDef\ntrigger1 = Time % 5 = 1\nattr = S, SA\nanimtype = heavy\ndamage = 7, 2\nhitflag = MAFDE\nguardflag = MA\npausetime = 0,7\nsparkno = -1\nhitsound = 1,0\nguardsound = 6,0\nground.type = High\nground.slidetime = 12\nground.hittime = 18\nair.hittime = 24\nground.velocity = 0,0\nair.velocity = 0,-1.2\nfall = 0\nfall.recover = 0\nair.juggle = 0\ngetpower = 0,0\nsprpriority = 2\n\n[State 3701, Spark]\ntype = Explod\ntrigger1 = MoveHit = 1 && NumExplod(7001) = 0\nanim = 3413\nID = 7001\npostype = p2\npos = 0,-30\nfacing = -1\nsprpriority = 5\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = .35*1.4,.35*1.4\nontop = 1\nignorehitpause = 1\n\n[State 3701, Whiff]\ntype = ChangeState\ntrigger1 = Time > 14 && !MoveContact\nvalue = ifelse(Pos Y < 0, 50, 0)\nctrl = 1\n\n[State 3701, Uppercut]\ntype = ChangeState\ntrigger1 = Time >= 40\nvalue = 3702\n\n[Statedef 3702]\ntype = S\nmovetype = A\nphysics = N\njuggle = 0\nvelset = 0,0\nctrl = 0\nanim = 3702\nsprpriority = 3\n\n[State 3702, Stay Afloat]\ntype = StateTypeSet\ntrigger1 = Pos Y < 0\nstatetype = A\nphysics = N\n\n[State 3702, Shout]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = 0,1\nvolume = 999\n\n[State 3702, Out Of Reach]\ntype = NotHitBy\ntrigger1 = 1\nvalue = SCA\ntime = 1\n\n[State 3702, Uppercut]\ntype = HitDef\ntriggerall = !MoveContact\ntrigger1 = 1\nattr = S, SA\nanimtype = heavy\ndamage = 18, 5\nhitflag = MAFDE\nguardflag = MA\npausetime = 6,10\nsparkno = -1\nhitsound = S5,12\nguardsound = 6,0\nground.type = High\nground.slidetime = 12\nground.hittime = 30\nair.hittime = 36\nground.velocity = -1,-13\nair.velocity = -1,-13\nfall = 1\nfall.recover = 0\nair.juggle = 0\ngetpower = 0,0\nsprpriority = 2\n\n[State 3702, Spark]\ntype = Explod\ntrigger1 = MoveHit = 1 && NumExplod(7001) = 0\nanim = 3413\nID = 7001\npostype = p2\npos = 0,-30\nfacing = -1\nsprpriority = 5\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = .7*1.4,.7*1.4\nontop = 1\nignorehitpause = 1\n\n[State 3702, After The Foe]\ntype = ChangeState\ntrigger1 = Time >= 20 && MoveContact\nvalue = 3703\n\n[State 3702, Blocked Or Missed]\ntype = ChangeState\ntrigger1 = AnimTime = 0\nvalue = ifelse(Pos Y < 0, 50, 0)\nctrl = 1\n\n[Statedef 3703]\ntype = A\nmovetype = A\nphysics = N\njuggle = 0\nvelset = 0,0\nctrl = 0\nanim = 9999\nsprpriority = 3\n\n[State 3703, Out Of Reach]\ntype = NotHitBy\ntrigger1 = Time < 24\nvalue = SCA\ntime = 1\n\n[State 3703, Vanish Sound]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,22\nvolume = 50\n\n[State 3703, Above The Foe]\ntype = PosAdd\ntrigger1 = Time = 4 && NearestFoe,Alive\nx = (NearestFoe,Pos X - Pos X) * Facing - 14*1.4\ny = NearestFoe,ScreenPos Y - 24*1.4 - ScreenPos Y\n\n[State 3703, Never Under The Floor]\ntype = PosSet\ntrigger1 = Time = 4 && Pos Y > -30\ny = -30\n\n[State 3703, Appear]\ntype = ChangeAnim\ntrigger1 = Time = 5\nvalue = 3703\n\n[State 3703, Flash]\ntype = Explod\ntrigger1 = Time = 5\nanim = 580\nid = 580\npos = 0,-40\nsprpriority = 4\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = .5,.5\n\n[State 3703, Meteor Smash]\ntype = HitDef\ntriggerall = !MoveContact\ntrigger1 = Time >= 5\nattr = A, SA\nanimtype = heavy\ndamage = 70, 15\nhitflag = MAFDE\nguardflag = MA\npausetime = 10,16\nsparkno = -1\nhitsound = S5,12\nguardsound = 6,0\nground.type = High\nground.slidetime = 12\nground.hittime = 30\nair.hittime = 36\nground.velocity = -4,14\nair.velocity = -4,14\nfall = 1\nfall.recover = 0\nair.juggle = 0\ngetpower = 0,0\nsprpriority = 2\nfall.envshake.time = 20\nfall.envshake.ampl = -12\n\n[State 3703, Spark]\ntype = Explod\ntrigger1 = MoveHit = 1 && NumExplod(7001) = 0\nanim = 3413\nID = 7001\npostype = p2\npos = 0,-30\nfacing = -1\nsprpriority = 5\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = 1*1.4,1*1.4\nontop = 1\nignorehitpause = 1\n\n[State 3703, Quake]\ntype = EnvShake\ntrigger1 = MoveHit = 1\ntime = 16\nampl = -8\n\n[State 3703, A Blast To Finish]\ntype = ChangeState\ntrigger1 = Time >= 22 && MoveHit && Power >= 300 && NearestFoe,Alive\nvalue = 3704\n\n[State 3703, Done]\ntype = ChangeState\ntrigger1 = Time >= 30\nvalue = 50\nctrl = 1\n",
+      "[Statedef 3704]\ntype = A\nmovetype = A\nphysics = N\njuggle = 0\nvelset = 0,0\nctrl = 0\nanim = 9999\npoweradd = -300\nsprpriority = 3\n\n[State 3704, Out Of Reach]\ntype = NotHitBy\ntrigger1 = 1\nvalue = SCA\ntime = 1\n\n[State 3704, Vanish Sound]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,22\nvolume = 50\n\n[State 3704, Beside The Fallen Foe]\ntype = PosAdd\ntrigger1 = Time = 3 && NearestFoe,Alive\nx = (NearestFoe,Pos X - Pos X) * Facing - 52\ny = NearestFoe,ScreenPos Y - ScreenPos Y\n\n[State 3704, Never Below The Floor]\ntype = PosSet\ntrigger1 = Pos Y > 0\ny = 0\n\n[State 3704, Hands Together]\ntype = ChangeAnim\ntrigger1 = Time = 4\nvalue = 3704\n\n[State 3704, Flash]\ntype = Explod\ntrigger1 = Time = 4\nanim = 580\nid = 580\npos = 0,-40\nsprpriority = 4\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = .5,.5\n\n[State 3704, Shout]\ntype = PlaySnd\ntrigger1 = Time = 8\nvalue = 33,0\nvolume = 999\n\n[State 3704, Ki At Point Blank]\ntype = Explod\ntrigger1 = Time = 12\nanim = 3132\nid = 3704\npos = 52,-38\nsprpriority = 5\nremovetime = 10\nbindtime = 10\nownpal = 1\nscale = .5,.5\ntrans = addalpha\nalpha = 150,256\n\n[State 3704, Blast]\ntype = HitDef\ntrigger1 = Time = 12\nattr = S, SA\nanimtype = heavy\ndamage = 90,15\nhitflag = MAFDE\nguardflag = MA\npausetime = 8,14\nsparkno = -1\nhitsound = S5,26\nguardsound = 6,0\nground.type = High\nground.slidetime = 20\nground.hittime = 24\nground.velocity = -10,-7\nair.velocity = -10,-7\nfall = 1\nfall.recover = 0\nair.juggle = 0\ngetpower = 0,0\nsprpriority = 2\n\n[State 3704, Quake]\ntype = EnvShake\ntrigger1 = Time = 12\ntime = 18\nampl = -9\n\n[State 3704, End]\ntype = ChangeState\ntrigger1 = Time >= 32\nvalue = ifelse(Pos Y < 0, 50, 0)\nctrl = 1\n",
+      "[Statedef 3950]\ntype = U\nmovetype = I\nphysics = N\nvelset = 0,0\nctrl = 0\nanim = 3950\nsprpriority = 2\n\n[State 3950, Asked Again It Stops]\ntype = VarSet\ntrigger1 = Time = 0\nvar(35) = ifelse(var(35) > 0, 0, 480)\n\n[State 3950, Its Price]\ntype = PowerAdd\ntrigger1 = Time = 0 && var(35) > 0\nvalue = -500\n\n[State 3950, Back To Normal]\ntype = ChangeState\ntrigger1 = Time >= 1 && var(35) = 0 && command != \"kaioken\"\nvalue = ifelse(Pos Y < 0, 50, 0)\nctrl = 1\n\n[State 3950, Out Of Reach]\ntype = NotHitBy\ntrigger1 = var(35) > 0 && Time < 24\nvalue = SCA\ntime = 1\n\n[State 3950, Shout]\ntype = PlaySnd\ntrigger1 = Time = 1 && var(35) > 0\nvalue = 33,0\nvolume = 999\n\n[State 3950, Aura Sound]\ntype = PlaySnd\ntrigger1 = Time = 1 && var(35) > 0\nvalue = S5,29\nvolume = 80\n\n[State 3950, Red Ring]\ntype = Helper\ntrigger1 = Time = 2 && var(35) > 0\nname = \"Kaioken Ring\"\nid = 3956\nstateno = 3956\npos = 0,-40\npostype = p1\nownpal = 1\n\n[State 3950, Quake]\ntype = EnvShake\ntrigger1 = Time = 2 && var(35) > 0\ntime = 18\nampl = -6\n\n[State 3950, Go]\ntype = ChangeState\ntrigger1 = Time >= 22 && var(35) > 0 && command != \"kaioken\"\ntrigger2 = Time >= 60\nvalue = ifelse(Pos Y < 0, 50, 0)\nctrl = 1\n\n[Statedef 3955]\ntype = A\nmovetype = I\nphysics = N\nctrl = 0\nanim = 3955\nsprpriority = -1\n\n[State 3955, Around Him]\ntype = BindToRoot\ntrigger1 = 1\ntime = 1\nfacing = 1\npos = 0,6\n\n[State 3955, Red]\ntype = PalFX\ntrigger1 = 1\ntime = 2\nadd = 30,0,0\nmul = 256,50,30\n\n[State 3955, See Through]\ntype = Trans\ntrigger1 = 1\ntrans = addalpha\nalpha = 236 + floor(20 * Sin(Time * .4)),130\n\n[State 3955, As Big As He Is]\ntype = AngleDraw\ntrigger1 = 1\nvalue = 0\nscale = .62,.62 + .04 * Cos(Time * .7)\n\n[State 3955, No Shadow]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 3955, It Goes Out]\ntype = DestroySelf\ntrigger1 = Root,var(35) <= 0\n\n[Statedef 3956]\ntype = A\nmovetype = I\nphysics = N\nctrl = 0\nanim = 3134\nsprpriority = 4\n\n[State 3956, Red]\ntype = PalFX\ntrigger1 = 1\ntime = 2\nadd = 40,-60,-60\nmul = 256,70,60\n\n[State 3956, Fading]\ntype = Trans\ntrigger1 = 1\ntrans = addalpha\nalpha = Max(0, 170 - Time * 10),256\n\n[State 3956, Growing]\ntype = AngleDraw\ntrigger1 = 1\nvalue = 0\nscale = .3 + Time * .11,.3 + Time * .11\n\n[State 3956, End]\ntype = DestroySelf\ntrigger1 = Time >= 17\n\n[Statedef -2]\n\n[State -2, Kaioken Runs Out]\ntype = VarAdd\ntrigger1 = !IsHelper && var(35) > 0 && RoundState = 2 && StateNo != 3950\nvar(35) = -1\n\n[State -2, Kaioken Ends With The Round Or His Strength]\ntype = VarSet\ntrigger1 = !IsHelper && var(35) > 0 && (RoundState != 2 || Life <= LifeMax / 10)\nvar(35) = 0\n\n[State -2, The Body Pays For Kaioken]\ntype = LifeAdd\ntrigger1 = !IsHelper && var(35) > 0 && var(35) % 4 = 0 && StateNo != 3950\nvalue = -1\nkill = 0\nabsolute = 1\n\n[State -2, Kaioken Aura]\ntype = Helper\ntrigger1 = !IsHelper && var(35) > 0 && NumHelper(3955) = 0\nname = \"Kaioken Aura\"\nid = 3955\nstateno = 3955\npos = 0,6\npostype = p1\nownpal = 1\n\n[State -2, Kaioken Skin]\ntype = PalFX\ntrigger1 = !IsHelper && var(35) > 0 && MoveType != H\ntime = 2\nadd = 50,-14,-14\nmul = 256,190,130\n\n[State -2, Kaioken Is Faster]\ntype = PosAdd\ntrigger1 = !IsHelper && var(35) > 0 && (StateNo = 20 || StateNo = 50 || StateNo = [100,115])\nx = Vel X * .35\n",
+      "[Statedef 3960]\ntype = U\nmovetype = A\nphysics = N\njuggle = 0\nvelset = 0,0\nctrl = 0\nanim = 3960\npoweradd = -500\nsprpriority = 2\n\n[State 3960, Face The Foe]\ntype = Turn\ntrigger1 = Time = 0 && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < 0\n\n[State 3960, Gathering Sound]\ntype = PlaySnd\ntrigger1 = Time = 2\nvalue = S950,1\nvolume = 60\n\n[State 3960, How Long He Holds It]\ntype = VarSet\ntrigger1 = 1\nvar(36) = Min(Max(Time - 14, 0), 36)\n\n[State 3960, Ki At The Fingertip]\ntype = Explod\ntrigger1 = Time >= 4 && Time % 2 = 0\nanim = 3132\nid = 3960\npos = 54,-56\nsprpriority = 4\nremovetime = 2\nbindtime = 2\nownpal = 1\nscale = .06 + Time * .004,.06 + Time * .004\nremoveongethit = 1\n\n[State 3960, Fire]\ntype = ChangeState\ntrigger1 = AILevel = 0 && Time >= 14 && command != \"leigun\"\ntrigger2 = AILevel > 0 && Time >= 26\ntrigger3 = Time >= 50\nvalue = 3961\n\n[Statedef 3961]\ntype = U\nmovetype = A\nphysics = N\njuggle = 0\nvelset = 0,0\nctrl = 0\nanim = 3961\nsprpriority = 2\n\n[State 3961, Bang]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,16\nvolume = 90\n\n[State 3961, Shout]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = 0,2\nvolume = 200\n\n[State 3961, Bullet]\ntype = Helper\ntrigger1 = Time = 0\nhelpertype = normal\nname = \"Leigun\"\nid = 3970\nstateno = 3970\npos = 66,-56\npostype = p1\nfacing = 1\nkeyctrl = 0\nownpal = 1\nsize.xscale = 1\nsize.yscale = 1\n\n[State 3961, Muzzle Ring]\ntype = Explod\ntrigger1 = Time = 0\nanim = 3134\nid = 3961\npos = 58,-56\nsprpriority = 4\nremovetime = 5\nbindtime = 5\nownpal = 1\nscale = .1,.18\n\n[State 3961, Recoil]\ntype = PosAdd\ntrigger1 = Time < 6\nx = -2\n\n[State 3961, Quake]\ntype = EnvShake\ntrigger1 = Time = 0\ntime = 10\nampl = -5\n\n[State 3961, End]\ntype = ChangeState\ntrigger1 = Time >= 20\nvalue = ifelse(Pos Y < 0, 50, 0)\nctrl = 1\n\n[Statedef 3970]\ntype = A\nmovetype = A\nphysics = N\njuggle = 0\nctrl = 0\nanim = 3970\nsprpriority = 5\n\n[State 3970, As Strong As He Held It]\ntype = VarSet\ntrigger1 = Time = 0\nvar(0) = Root,var(36)\n\n[State 3970, Launch]\ntype = VelSet\ntrigger1 = Time = 0\nx = 24\ny = 0\n\n[State 3970, Turn To The Foe]\ntype = Turn\ntrigger1 = Time >= 3 && !MoveContact && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < -8\n\n[State 3970, Aim X]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfvar(0) = (NearestFoe,Pos X - Pos X) * Facing\n\n[State 3970, Aim Y]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfvar(1) = NearestFoe,ScreenPos Y - 40 - ScreenPos Y\n\n[State 3970, Distance]\ntype = VarSet\ntrigger1 = 1\nfvar(2) = sqrt(fvar(0) * fvar(0) + fvar(1) * fvar(1)) + .01\n\n[State 3970, After The Foe]\ntype = VelSet\ntrigger1 = Time >= 2 && !MoveContact && NearestFoe,Alive\nx = Min(24 + Time, fvar(2)) * fvar(0) / fvar(2)\ny = Min(24 + Time, fvar(2)) * fvar(1) / fvar(2)\n\n[State 3970, Comet]\ntype = AfterImage\ntrigger1 = Time = 0\ntime = 120\nlength = 7\ntimegap = 1\nframegap = 1\ntrans = add\npalbright = 0,0,0\npalcontrast = 60,110,200\npaladd = 0,0,0\npalmul = .6,.68,.8\n\n[State 3970, Its Size]\ntype = AngleDraw\ntrigger1 = 1\nvalue = -Atan(Vel Y / (Abs(Vel X) + .01)) * 180 / pi\nscale = .34 + var(0) * .006,.2 + var(0) * .006\n\n[State 3970, Light]\ntype = Trans\ntrigger1 = 1\ntrans = addalpha\nalpha = 200,256\n\n[State 3970, No Shadow]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 3970, Hit]\ntype = HitDef\ntriggerall = !MoveContact\ntrigger1 = 1\nattr = S, SP\nanimtype = heavy\ndamage = 150 + var(0) * 4,20 + var(0)\nhitflag = MAFDE\nguardflag = MA\npausetime = 0,14\nsparkno = -1\nhitsound = S5,26\nguardsound = 6,0\nground.type = High\nground.slidetime = 20\nground.hittime = 24\nground.velocity = -9,-6\nair.velocity = -9,-6\nfall = 1\nfall.recover = 0\nair.juggle = 0\ngetpower = 0,0\nsprpriority = 2\n\n[State 3970, Burst]\ntype = ChangeState\ntrigger1 = MoveContact\nvalue = 3971\n\n[State 3970, Lost]\ntype = DestroySelf\ntrigger1 = Time > 100\n\n[Statedef 3971]\ntype = A\nmovetype = I\nphysics = N\nvelset = 0,0\nctrl = 0\nanim = 1460\nsprpriority = 5\n\n[State 3971, Quake]\ntype = EnvShake\ntrigger1 = Time = 0\ntime = 16\nampl = -8\n\n[State 3971, Its Size]\ntype = AngleDraw\ntrigger1 = 1\nvalue = 0\nscale = .35 + var(0) * .007,.35 + var(0) * .007\n\n[State 3971, Light]\ntype = Trans\ntrigger1 = 1\ntrans = addalpha\nalpha = Max(0, 120 - Time * 3),256\n\n[State 3971, No Shadow]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 3971, Gone]\ntype = DestroySelf\ntrigger1 = AnimTime = 0\n",
       "[Statedef 3600]\ntype = A\nmovetype = A\nphysics = N\njuggle = 0\nvelset = 0,0\nctrl = 0\nanim = 9999\nsprpriority = 3\n\n[State 3600, The First Echo Costs Ki]\ntype = PowerAdd\ntrigger1 = Time = 0 && PrevStateNo != 3601\nvalue = -700\n\n[State 3600, Count From The First Echo]\ntype = VarSet\ntrigger1 = Time = 0 && PrevStateNo != 3601\nvar(32) = 0\n\n[State 3600, Out Of Phase]\ntype = NotHitBy\ntrigger1 = 1\nvalue = SCA\ntime = 2\n\n[State 3600, Vanish Sound]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,22\nvolume = 40\n\n[State 3600, He Leaves An Echo]\ntype = Explod\ntrigger1 = Time = 0\nanim = 3601 + var(32)\nid = 3600\npos = 0,0\nsprpriority = 1\nremovetime = 14\nbindtime = 1\nownpal = 0\ntrans = addalpha\nalpha = 110,140\n\n[State 3600, Flash]\ntype = Explod\ntrigger1 = Time = 0\nanim = 580\nid = 580\npos = 0,-40\nsprpriority = 4\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = .4,.4\n\n[State 3600, A New Side Every Time]\ntype = PosAdd\ntrigger1 = Time = 2 && NearestFoe,Alive\nx = (NearestFoe,Pos X - Pos X) * Facing + ifelse(var(32) = 0, -34, 34)\ny = NearestFoe,ScreenPos Y - ScreenPos Y - ifelse(var(32) = 2, 34, 0)\n\n[State 3600, Never Below The Floor]\ntype = PosSet\ntrigger1 = Pos Y > 0\ny = 0\n\n[State 3600, Face The Foe]\ntype = Turn\ntrigger1 = Time = 3 && (NearestFoe,Pos X - Pos X) * Facing < 0\n\n[State 3600, The Last Echo Strikes From Above]\ntype = ChangeState\ntrigger1 = Time = 3 && var(32) >= 5\nvalue = 3621\n\n[State 3600, Strike]\ntype = ChangeState\ntrigger1 = Time = 3\nvalue = 3601\n\n[Statedef 3601]\ntype = A\nmovetype = A\nphysics = N\njuggle = 0\nvelset = 0,0\nctrl = 0\nanim = 3601 + var(32)\nsprpriority = 3\n\n[State 3601, Flash]\ntype = Explod\ntrigger1 = Time = 0\nanim = 580\nid = 580\npos = 0,-40\nsprpriority = 4\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = .4,.4\n\n[State 3601, Shout]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = 0,ifelse(var(32) % 2 = 0, 0, 2)\nvolume = 200\n\n[State 3601, Out Of Phase]\ntype = NotHitBy\ntrigger1 = 1\nvalue = SCA\ntime = 1\n\n[State 3601, Through The Foe]\ntype = PlayerPush\ntrigger1 = 1\nvalue = 0\n\n[State 3601, Echo Blow]\ntype = HitDef\ntrigger1 = Time = 0\nattr = A, SA\nanimtype = medium\ndamage = 34,6\nhitflag = MAFDE\nguardflag = MA\npausetime = 3,8\nsparkxy = -10,-50\nhitsound = 1,0\nguardsound = 6,0\nground.type = High\nground.slidetime = 6\nground.hittime = 26\nair.hittime = 34\nground.velocity = -.5,-2.2\nair.velocity = -.5,-2.2\nyaccel = .16\nfall = 0\nair.juggle = 0\ngetpower = 0,0\nsprpriority = 2\n\n[State 3601, Next Echo]\ntype = VarAdd\ntrigger1 = Time = 7\nvar(32) = 1\n\n[State 3601, Nothing There]\ntype = ChangeState\ntrigger1 = Time >= 7 && (!MoveContact || !(NearestFoe,Alive))\nvalue = ifelse(Pos Y < 0, 50, 0)\nctrl = 1\n\n[State 3601, Go On]\ntype = ChangeState\ntrigger1 = Time >= 7\nvalue = 3600\n\n[Statedef 3620]\ntype = A\nmovetype = I\nphysics = N\nvelset = 0,0\nctrl = 0\nanim = 9999\npoweradd = -300\nsprpriority = 3\n\n[State 3620, Out Of Phase]\ntype = NotHitBy\ntrigger1 = 1\nvalue = SCA\ntime = 2\n\n[State 3620, Vanish Sound]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,22\nvolume = 50\n\n[State 3620, Flash]\ntype = Explod\ntrigger1 = Time = 0\nanim = 580\nid = 580\npos = 0,-40\nsprpriority = 4\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = .5,.5\n\n[State 3620, Right Above The Foe]\ntype = PosAdd\ntrigger1 = Time = 4 && NearestFoe,Alive\nx = (NearestFoe,Pos X - Pos X) * Facing - 14\ny = NearestFoe,ScreenPos Y - ScreenPos Y - 96\n\n[State 3620, Strike]\ntype = ChangeState\ntrigger1 = Time = 5\nvalue = 3621\n\n[Statedef 3621]\ntype = A\nmovetype = A\nphysics = N\njuggle = 0\nvelset = 0,0\nctrl = 0\nanim = 3621\nsprpriority = 3\n\n[State 3621, From Above After The Dance]\ntype = PosAdd\ntrigger1 = Time = 0 && PrevStateNo = 3600 && NearestFoe,Alive\nx = (NearestFoe,Pos X - Pos X) * Facing - 14\ny = NearestFoe,ScreenPos Y - ScreenPos Y - 90\n\n[State 3621, Flash]\ntype = Explod\ntrigger1 = Time = 1\nanim = 580\nid = 580\npos = 0,-40\nsprpriority = 4\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = .5,.5\n\n[State 3621, Shout]\ntype = PlaySnd\ntrigger1 = Time = 2\nvalue = 33,0\nvolume = 999\n\n[State 3621, Out Of Phase]\ntype = NotHitBy\ntrigger1 = Time < 8\nvalue = SCA\ntime = 1\n\n[State 3621, Dive]\ntype = VelSet\ntrigger1 = Time >= 3 && !MoveContact\nx = ifelse(NearestFoe,Alive, Max(Min(((NearestFoe,Pos X - Pos X) * Facing - 10) * .3, 14), -14), 0)\ny = 18\n\n[State 3621, Bounce Off]\ntype = VelSet\ntrigger1 = MoveContact = 1\nx = -2.5\ny = -5\n\n[State 3621, Fall]\ntype = VelAdd\ntrigger1 = MoveContact > 1\ny = .45\n\n[State 3621, Smash]\ntype = HitDef\ntrigger1 = Time = 3\nattr = A, SA\nanimtype = heavy\ndamage = ifelse(PrevStateNo = 3600, 110, 70),10\nhitflag = MAFDE\nguardflag = MA\npausetime = 6,10\nsparkxy = -10,-50\nhitsound = S5,12\nguardsound = 6,0\nground.type = Low\nground.slidetime = 14\nground.hittime = 22\nground.velocity = -2,-6\nair.velocity = -1,16\nfall = 1\nfall.recover = 0\nfall.yvelocity = -8\nair.juggle = 0\ngetpower = 40,10\nsprpriority = 2\nenvshake.time = 14\nenvshake.ampl = -7\nfall.envshake.time = 14\nfall.envshake.ampl = -8\n\n[State 3621, Land]\ntype = ChangeState\ntrigger1 = Time > 3 && Pos Y >= 0 && Vel Y > 0\nvalue = 52\n\n[State 3621, Free To Go On]\ntype = ChangeState\ntrigger1 = MoveContact > 14\nvalue = 50\nctrl = 1\n\n[Statedef 3640]\ntype = U\nmovetype = I\nphysics = N\nvelset = 0,0\nctrl = 0\nanim = 9999\npoweradd = -300\nsprpriority = 3\n\n[State 3640, Out Of Phase]\ntype = NotHitBy\ntrigger1 = 1\nvalue = SCA\ntime = 2\n\n[State 3640, Vanish Sound]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,22\nvolume = 50\n\n[State 3640, Flash]\ntype = Explod\ntrigger1 = Time = 0\nanim = 580\nid = 580\npos = 0,-40\nsprpriority = 4\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = .5,.5\n\n[State 3640, Behind The Foe]\ntype = PosAdd\ntrigger1 = Time = 4 && NearestFoe,Alive\nx = (NearestFoe,Pos X - Pos X) * Facing + ifelse((NearestFoe,Pos X - Pos X) * Facing > 0, 36, -36)\ny = NearestFoe,ScreenPos Y - ScreenPos Y\n\n[State 3640, Never Below The Floor]\ntype = PosSet\ntrigger1 = Pos Y > 0\ny = 0\n\n[State 3640, Face The Foe]\ntype = Turn\ntrigger1 = Time = 5 && (NearestFoe,Pos X - Pos X) * Facing < 0\n\n[State 3640, Strike]\ntype = ChangeState\ntrigger1 = Time = 5\nvalue = 3641\n\n[Statedef 3641]\ntype = U\nmovetype = A\nphysics = N\njuggle = 0\nvelset = 0,0\nctrl = 0\nanim = 3641\nsprpriority = 3\n\n[State 3641, Flash]\ntype = Explod\ntrigger1 = Time = 0\nanim = 580\nid = 580\npos = 0,-40\nsprpriority = 4\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = .5,.5\n\n[State 3641, Shout]\ntype = PlaySnd\ntrigger1 = Time = 1\nvalue = 0,3\nvolume = 200\n\n[State 3641, Out Of Phase]\ntype = NotHitBy\ntrigger1 = Time < 6\nvalue = SCA\ntime = 1\n\n[State 3641, Kick In The Back]\ntype = HitDef\ntrigger1 = Time = 1\nattr = S, SA\nanimtype = heavy\ndamage = 80,10\nhitflag = MAFDE\nguardflag = MA\npausetime = 7,12\nsparkxy = -10,-50\nhitsound = S5,12\nguardsound = 6,0\nground.type = High\nground.slidetime = 14\nground.hittime = 24\nair.hittime = 30\nground.velocity = -9,-5\nair.velocity = -9,-5\nyaccel = .35\nfall = 1\nfall.recover = 0\nair.juggle = 0\ngetpower = 40,10\nsprpriority = 2\nenvshake.time = 10\nenvshake.ampl = -5\n\n[State 3641, Done]\ntype = ChangeState\ntrigger1 = AnimTime = 0\nvalue = ifelse(Pos Y < 0, 50, 0)\nctrl = 1\n",
       "[Statedef 3900]\ntype = U\nmovetype = A\nphysics = N\njuggle = 0\nvelset = 0,0\nctrl = 0\nanim = 3900\npoweradd = -1500\nsprpriority = 3\n\n[State 3900, Face The Foe]\ntype = Turn\ntrigger1 = Time = 0 && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < 0\n\n[State 3900, The Silver Awakens]\ntype = SuperPause\ntrigger1 = Time = 1\ntime = 18\nmovetime = 18\nanim = -1\nsound = -1\ndarken = 0\nunhittable = 1\n\n[State 3900, Roar]\ntype = PlaySnd\ntrigger1 = Time = 1\nvalue = S5,29\nvolume = 90\n\n[State 3900, Aura]\ntype = Explod\ntrigger1 = Time = 1\nanim = 560\nid = 3900\npos = 0,-60\nsprpriority = 1\nremovetime = 100\nbindtime = -1\nownpal = 1\nscale = 1.4,1.7\nsupermovetime = 99\nremoveongethit = 1\npalfx.time = 100\npalfx.mul = 230,240,256\npalfx.color = 40\n\n[State 3900, Ring]\ntype = Explod\ntrigger1 = Time = 1 || Time = 9\nanim = 3134\nid = 3113\npos = 0,-40\nsprpriority = 4\nremovetime = 20\nbindtime = 1\nownpal = 1\nscale = 2.4,2.4\nsupermovetime = 99\ntrans = add\n\n[State 3900, Darken The World]\ntype = BGPalFX\ntrigger1 = 1\ntime = 2\nadd = -90,-80,-40\n\n[State 3900, Out Of Reach]\ntype = NotHitBy\ntrigger1 = 1\nvalue = SCA\ntime = 1\n\n[State 3900, Eight Echoes]\ntype = Helper\ntrigger1 = Time >= 20 && Time < 68 && (Time - 20) % 6 = 0\nname = \"Silver Echo\"\nid = 3910\nstateno = 3910\npos = 0,0\npostype = p1\nownpal = 1\nsize.xscale = 1\nsize.yscale = 1\n\n[State 3900, He Joins Them]\ntype = ChangeState\ntrigger1 = Time >= 80\nvalue = 3901\n\n[Statedef 3901]\ntype = A\nmovetype = A\nphysics = N\njuggle = 0\nvelset = 0,0\nctrl = 0\nanim = 9999\nsprpriority = 4\n\n[State 3901, Out Of Reach]\ntype = NotHitBy\ntrigger1 = Time < 26\nvalue = SCA\ntime = 1\n\n[State 3901, Vanish Sound]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,22\nvolume = 60\n\n[State 3901, Above Them All]\ntype = PosAdd\ntrigger1 = Time = 2 && NearestFoe,Alive\nx = (NearestFoe,Pos X - Pos X) * Facing - 20\ny = NearestFoe,ScreenPos Y - ScreenPos Y - 100\n\n[State 3901, Hammer]\ntype = ChangeAnim\ntrigger1 = Time = 4\nvalue = 3621\n\n[State 3901, Down]\ntype = VelSet\ntrigger1 = Time >= 6 && !MoveContact\nx = ifelse(NearestFoe,Alive, Max(Min(((NearestFoe,Pos X - Pos X) * Facing - 10) * .3, 16), -16), 0)\ny = 22\n\n[State 3901, Final Blow]\ntype = HitDef\ntrigger1 = Time = 6\nattr = A, HA\nanimtype = heavy\ndamage = 260,20\nhitflag = MAFDE\nguardflag = MA\npausetime = 8,14\nsparkno = -1\nhitsound = S5,26\nguardsound = 6,0\nground.type = Low\nground.slidetime = 18\nground.hittime = 24\nground.velocity = -5,-10\nair.velocity = -4,14\nfall = 1\nfall.recover = 0\nfall.yvelocity = -9\nair.juggle = 0\ngetpower = 0,0\nsprpriority = 2\nenvshake.time = 24\nenvshake.ampl = -12\n\n[State 3901, Blast]\ntype = Explod\ntrigger1 = MoveContact = 1 && NumExplod(3902) = 0\nanim = 3412\nid = 3902\npos = 10,-20\nsprpriority = 5\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = 2,2\npalfx.time = 20\npalfx.color = 0\nignorehitpause = 1\n\n[State 3901, Bounce Off]\ntype = VelSet\ntrigger1 = MoveContact = 1\nx = -3\ny = -6\n\n[State 3901, Fall]\ntype = VelAdd\ntrigger1 = MoveContact > 1\ny = .45\n\n[State 3901, Land]\ntype = ChangeState\ntrigger1 = Time > 6 && Pos Y >= 0 && Vel Y > 0\nvalue = 52\n\n[State 3901, End]\ntype = ChangeState\ntrigger1 = MoveContact > 16\nvalue = 50\nctrl = 1\n\n[Statedef 3910]\ntype = A\nmovetype = I\nphysics = N\njuggle = 0\nvelset = 0,0\nctrl = 0\nanim = 3910\nsprpriority = 3\n\n[State 3910, Which Echo]\ntype = VarSet\ntrigger1 = Time = 0\nvar(0) = floor((Root,Time - 20) / 6) % 8\n\n[State 3910, Its Side]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(0) = ifelse(var(0) % 2 = 0, -1, 1) * (120 - 14 * (var(0) / 2))\n\n[State 3910, Its Height]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(1) = -30 * (var(0) / 2)\n\n[State 3910, Silver]\ntype = RemapPal\ntrigger1 = Time = 0\nsource = 1,1\ndest = 1,7\n\n[State 3910, Around The Foe]\ntype = PosAdd\ntrigger1 = Time = 0 && NearestFoe,Alive\nx = (NearestFoe,Pos X - Pos X) * Facing + fvar(0)\ny = NearestFoe,ScreenPos Y - ScreenPos Y + fvar(1)\n\n[State 3910, Face The Foe]\ntype = Turn\ntrigger1 = Time = 1 && (NearestFoe,Pos X - Pos X) * Facing < 0\n\n[State 3910, Appear]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,22\nvolume = 25\n\n[State 3910, Flash]\ntype = Explod\ntrigger1 = Time = 0\nanim = 580\nid = 580\npos = 0,-40\nsprpriority = 4\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = .35,.35\n\n[State 3910, Dash]\ntype = VelSet\ntrigger1 = Time = 7 && NearestFoe,Alive\nx = 17\ny = (NearestFoe,ScreenPos Y - ScreenPos Y) / Max(Abs(NearestFoe,Pos X - Pos X) / 17, 1)\n\n[State 3910, Dash Pose]\ntype = ChangeAnim\ntrigger1 = Time = 7\nvalue = 3911\n\n[State 3910, Active]\ntype = StateTypeSet\ntrigger1 = Time = 7\nmovetype = A\n\n[State 3910, Trail]\ntype = AfterImage\ntrigger1 = Time = 7\ntime = 20\nlength = 8\ntimegap = 1\nframegap = 2\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\npaladd = 0,0,0\npalmul = .75,.75,.8\n\n[State 3910, Blow]\ntype = HitDef\ntrigger1 = Time = 7\nattr = A, SA\nanimtype = medium\ndamage = 40,6\nhitflag = MAFDE\nguardflag = MA\npausetime = 0,5\nsparkxy = -10,-50\nhitsound = 1,0\nguardsound = 6,0\nground.type = High\nground.slidetime = 4\nground.hittime = 30\nair.hittime = 40\nground.velocity = 0,-2\nair.velocity = 0,-2\nyaccel = .12\nfall = 0\nair.juggle = 0\ngetpower = 0,0\nsprpriority = 2\n\n[State 3910, It Is Only An Echo]\ntype = Trans\ntrigger1 = 1\ntrans = addalpha\nalpha = ifelse(Time < 16, 200, 200 - (Time - 16) * 20),ifelse(Time < 16, 90, 90 + (Time - 16) * 14)\n\n[State 3910, No Shadow]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 3910, End]\ntype = DestroySelf\ntrigger1 = Time >= 26\n",
       "[Statedef 3400]\ntype = S\nmovetype = A\nphysics = N\njuggle = 0\nvelset = 0,0\nctrl = 0\nanim = 3400\nsprpriority = 2\n\n[State 3400, Stay Afloat]\ntype = StateTypeSet\ntrigger1 = Pos Y < 0\nstatetype = A\nphysics = N\n\n[State 3400, Light Knockback]\ntype = VarSet\ntrigger1 = Time = 0\nvar(13) = 0\n\n[State 3400, Face The Foe]\ntype = Turn\ntrigger1 = Time % 10 = 0 && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < 0\n\n[State 3400, Shout]\ntype = PlaySnd\ntrigger1 = Time = 4\nvalue = 0,2\nvolume = 999\n\n[State 3400, Shot Sound]\ntype = PlaySnd\ntrigger1 = Time >= 6 && Time % 8 = 2 && Power >= 40\nvalue = S5,16\nvolume = 40\n\n[State 3400, Ki Bullet]\ntype = Helper\ntrigger1 = Time >= 6 && Time % 4 = 2 && Power >= 40\nhelpertype = normal\nname = \"Ki Bullet\"\nID = 3410\nstateno = 3410\npos = 40*1.4,(-36 + 6 * (floor(Time / 4) % 3))*1.4\npostype = p1\nfacing = 1\nkeyctrl = 0\nownpal = 1\nsize.xscale = 1.2\nsize.yscale = 1.2\n\n[State 3400, Each Bullet Spends Ki]\ntype = PowerAdd\ntrigger1 = Time >= 6 && Time % 4 = 2 && Power >= 40\nvalue = -40\n\n[State 3400, Recoil]\ntype = EnvShake\ntrigger1 = Time % 8 = 2\ntime = 4\nampl = -2\n\n[State 3400, Release]\ntype = ChangeState\ntriggerall = Time >= 14\ntrigger1 = AILevel = 0 && command != \"ki_barrage\"\ntrigger2 = Power < 40\ntrigger3 = Time >= 360\ntrigger4 = AILevel > 0 && Time > 70\nvalue = ifelse(Pos Y < 0, 50, 0)\nctrl = 1\n\n[Statedef 3410]\ntype = S\nmovetype = A\nphysics = N\njuggle = 0\nctrl = 0\nanim = 3405\nsprpriority = 3\n\n[State 3410, Turn To The Foe]\ntype = Turn\ntrigger1 = Time >= 3 && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < -8\n\n[State 3410, Aim X]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfvar(0) = (NearestFoe,Pos X - Pos X) * Facing\n\n[State 3410, Aim Y]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfvar(1) = NearestFoe,ScreenPos Y - 40 - ScreenPos Y\n\n[State 3410, Top Speed]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(2) = ifelse(StageFrontEdgeDist > 2700, StageFrontEdgeDist / 60.0, 45)\n\n[State 3410, Distance]\ntype = VarSet\ntrigger1 = 1\nfvar(3) = sqrt(fvar(0) * fvar(0) + fvar(1) * fvar(1)) + .01\n\n[State 3410, Speed]\ntype = VarSet\ntrigger1 = 1\nfvar(4) = Min(Min(16 + Time * 2, fvar(2)), fvar(3))\n\n[State 3410, Launch]\ntype = VelSet\ntrigger1 = Time = 0\nx = 16\ny = 3 * (floor(Root,Time / 4) % 3 - 1)\n\n[State 3410, Chase The Nearest Foe]\ntype = VelSet\ntrigger1 = Time >= 3 && NearestFoe,Alive\nx = fvar(4) * fvar(0) / fvar(3)\ny = fvar(4) * fvar(1) / fvar(3)\n\n[State 3410, Point Where It Flies]\ntype = AngleDraw\ntrigger1 = 1\nvalue = -Atan(Vel Y / (Abs(Vel X) + .01)) * 180 / pi\n\n[State 3410, Cover The Whole Step]\ntype = ResizeClsn\ntrigger1 = Time > 0\nclsn = 1\nindex = -1\nvalue = Vel X * -5, 0, 0, 0\ntime = 1\n\n[State 3410, Glow]\ntype = Trans\ntrigger1 = 1\ntrans = add\n\n[State 3410, No Shadow]\ntype = AssertSpecial\ntrigger1 = 1\nflag = noshadow\n\n[State 3410, Bullet]\ntype = HitDef\ntriggerall = !MoveContact\ntrigger1 = 1\nattr = A, NP\nanimtype = heavy\ndamage = 7, 2\nhitflag = MAFDE\nguardflag = MA\npausetime = 0,4\nsparkno = -1\nguard.sparkno = S7000\nhitsound = S5,2666\nguardsound = S4,1\nground.type = High\nground.slidetime = 12\nground.hittime = 14\nair.hittime = 20\nground.velocity = -2,0\nair.velocity = -2,-3\nfall = 0\nfall.recover = 0\nair.juggle = 0\ngetpower = 0,0\nsprpriority = 2\n\n[State 3410, Burst]\ntype = ChangeState\ntrigger1 = MoveContact\ntrigger2 = Pos Y >= -5 && !(NearestFoe,Alive)\ntrigger3 = StageFrontEdgeDist < -40 && !(NearestFoe,Alive)\ntrigger4 = Time = 300\nvalue = 3411\n",
       "[Statedef 3500]\ntype = S\nmovetype = I\nphysics = N\nvelset = 0,0\nctrl = 0\nanim = 3500\nsprpriority = 2\n\n[State 3500, Stay Afloat]\ntype = StateTypeSet\ntrigger1 = Pos Y < 0\nstatetype = A\nphysics = N\n\n[State 3500, Read The Attack]\ntype = HitOverride\ntrigger1 = Time < 28\nattr = SCA,AA,AP\nslot = 0\nstateno = 3501\ntime = 1\n\n[State 3500, Calm Aura]\ntype = Explod\ntrigger1 = Time = 0\nanim = 560\nid = 3500\npos = 0,-26*1.4\nsprpriority = 1\nremovetime = 28\nbindtime = -1\nownpal = 1\nscale = .5*1.4,.6*1.4\nremoveongethit = 1\n\n[State 3500, Focus]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S950,1\nvolume = 40\n\n[State 3500, Nothing Came]\ntype = ChangeState\ntrigger1 = Time >= 40\nvalue = ifelse(Pos Y < 0, 50, 0)\nctrl = 1\n\n[Statedef 3501]\ntype = U\nmovetype = I\nphysics = N\nvelset = 0,0\nctrl = 0\nanim = 3500\nsprpriority = 2\n\n[State 3501, Out Of Phase]\ntype = NotHitBy\ntrigger1 = 1\nvalue = SCA\ntime = 2\n\n[State 3501, Only An Afterimage Was Hit]\ntype = Explod\ntrigger1 = Time = 0\nanim = 3500\nid = 3501\npostype = p1\npos = 0,0\nsprpriority = 1\nremovetime = 22\nownpal = 1\nscale = 1.4,1.4\ntrans = addalpha\nalpha = 130,120\n\n[State 3501, Vanish Sound]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,22\nvolume = 50\n\n[State 3501, Vanish]\ntype = ChangeAnim\ntrigger1 = Time = 1\nvalue = 9999\n\n[State 3501, Behind The Foe]\ntype = PosAdd\ntrigger1 = Time = 5 && NearestFoe,Alive\nx = (NearestFoe,Pos X - Pos X) * Facing + 26*1.4\ny = NearestFoe,ScreenPos Y - ScreenPos Y\n\n[State 3501, Never Below The Floor]\ntype = PosSet\ntrigger1 = Pos Y > 0\ny = 0\n\n[State 3501, Strike]\ntype = ChangeState\ntrigger1 = Time = 7\nvalue = 3502\n\n[Statedef 3502]\ntype = S\nmovetype = A\nphysics = N\njuggle = 0\nvelset = 0,0\nctrl = 0\nanim = 3502\nsprpriority = 3\n\n[State 3502, Stay Afloat]\ntype = StateTypeSet\ntrigger1 = Pos Y < 0\nstatetype = A\nphysics = N\n\n[State 3502, Face The Foe]\ntype = Turn\ntrigger1 = Time = 0 && (NearestFoe,Pos X - Pos X) * Facing < 0\n\n[State 3502, Flash]\ntype = Helper\ntrigger1 = Time = 0\nname = \"Teleport\"\nid = 580\nstateno = 580\npos = 0,-30*1.4\npostype = p1\nownpal = 1\nsize.xscale = .3*1.4\nsize.yscale = .3*1.4\n\n[State 3502, Out Of Phase]\ntype = NotHitBy\ntrigger1 = Time < 10\nvalue = SCA\ntime = 1\n\n[State 3502, Shout]\ntype = PlaySnd\ntrigger1 = Time = 3\nvalue = 0,3\nvolume = 999\n\n[State 3502, Counter Blow]\ntype = HitDef\ntriggerall = !MoveContact\ntrigger1 = 1\nattr = S, SA\nanimtype = heavy\ndamage = 60, 10\nhitflag = MAFDE\npausetime = 10,16\nsparkno = -1\nguard.sparkno = S7000\nhitsound = S5,12\nguardsound = S4,1\nground.type = High\nground.slidetime = 12\nground.hittime = 22\nair.hittime = 28\nground.velocity = -8,-7\nair.velocity = -8,-6\nfall = 1\nfall.recover = 0\nair.juggle = 0\ngetpower = 0,0\nsprpriority = 2\nenvshake.time = 12\nenvshake.ampl = -6\nguardflag =\n\n[State 3502, Spark]\ntype = Explod\ntrigger1 = MoveHit = 1 && NumExplod(7001) = 0\nanim = 3413\nID = 7001\npostype = p2\npos = 0,-30\nfacing = -1\nsprpriority = 5\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = .8*1.4,.8*1.4\nontop = 1\nignorehitpause = 1\n\n[State 3502, Done]\ntype = ChangeState\ntrigger1 = AnimTime = 0\nvalue = ifelse(Pos Y < 0, 50, 0)\nctrl = 1\n",
       "[Statedef 615]\ntype = A\nmovetype = A\nphysics = N\njuggle = 5\npoweradd = 100\nvelset = 0,0\nctrl = 0\nanim = 6150\nsprpriority = 3\n\n[State 615, Face The Foe]\ntype = Turn\ntrigger1 = Time = 0 && NearestFoe,Alive && (NearestFoe,Pos X - Pos X) * Facing < 0\n\n[State 615, Shout]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = 0,1\nvolume = 999\n\n[State 615, Dive Sound]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,8\nvolume = 50\n\n[State 615, No One To Aim At X]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(36) = 60\n\n[State 615, No One To Aim At Y]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(37) = 60\n\n[State 615, Aim X]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfvar(36) = (NearestFoe,Pos X - Pos X) * Facing\n\n[State 615, Aim Y]\ntype = VarSet\ntrigger1 = NearestFoe,Alive\nfvar(37) = NearestFoe,ScreenPos Y - 24*1.4 - ScreenPos Y\n\n[State 615, Distance]\ntype = VarSet\ntrigger1 = 1\nfvar(38) = sqrt(fvar(36) * fvar(36) + fvar(37) * fvar(37)) + .01\n\n[State 615, Speed]\ntype = VarSet\ntrigger1 = Time = 0\nfvar(39) = Max(18, Min(fvar(38) / 15.0, 45))\n\n[State 615, Dive At The Foe]\ntype = VelSet\ntrigger1 = Time < 24 && !MoveContact\nx = Min(fvar(39), fvar(38)) * fvar(36) / fvar(38)\ny = Min(fvar(39), fvar(38)) * fvar(37) / fvar(38)\n\n[State 615, Fall After The Dive]\ntype = VelAdd\ntrigger1 = Time >= 24\ny = .6\n\n[State 615, Foot First]\ntype = AngleDraw\ntrigger1 = 1\nvalue = 25 - Atan(Vel Y / (Abs(Vel X) + .01)) * 180 / pi\n\n[State 615, Trail]\ntype = AfterImage\ntrigger1 = Time = 0\ntime = 26\nlength = 10\ntimegap = 1\nframegap = 2\ntrans = add\npalbright = 10,10,10\npalcontrast = 225,255,255\npaladd = 0,0,0\npalmul = .75,.75,.75\n\n[State 615, Kick]\ntype = HitDef\ntriggerall = !MoveContact\ntrigger1 = 1\nattr = A, NA\nanimtype = medium\ndamage = 34, 8\nhitflag = MAFDE\nguardflag = MA\npausetime = 11,11\nsparkno = -1\nguard.sparkno = S7000\nhitsound = S1,14\nguardsound = S4,1\nground.type = Trip\nground.slidetime = 11\nground.hittime = 13\nground.velocity = -3,-4\nair.velocity = -2.2,-3.2\nfall = 1\nsprpriority = 2\nenvshake.time = 6\n\n[State 615, Spark]\ntype = Explod\ntrigger1 = MoveContact = 1 && NumExplod(7001) = 0\nanim = 3413\nID = 7001\npostype = p2\npos = 0,-30\nfacing = -1\nsprpriority = 5\nremovetime = -2\nbindtime = 1\nownpal = 1\nscale = .6*1.4,.6*1.4\nontop = 1\nignorehitpause = 1\n\n[State 615, Bounce Off]\ntype = ChangeState\ntrigger1 = MoveContact\nvalue = 3350\n\n[State 615, Land]\ntype = ChangeState\ntrigger1 = Pos Y >= 0 && Vel Y > 0 && Time > 0\nvalue = 3303\n\n[State 615, Missed]\ntype = ChangeState\ntrigger1 = Time > 40\nvalue = 50\nctrl = 1\n\n[Statedef 3350]\ntype = A\nmovetype = I\nphysics = A\nctrl = 0\nanim = 3350\nsprpriority = 2\n\n[State 3350, Back And Up]\ntype = VelSet\ntrigger1 = Time = 0\nx = -4\ny = -7\n\n[State 3350, Free To Dive Again]\ntype = ChangeState\ntrigger1 = Time >= 13\nvalue = 50\nctrl = 1\n\n[Statedef 3303]\ntype = S\nmovetype = I\nphysics = S\nvelset = 0,0\nctrl = 0\nanim = 3303\nsprpriority = 2\n\n[State 3303, Never Below The Floor]\ntype = PosSet\ntrigger1 = Pos Y > 0\ny = 0\n\n[State 3303, Landing Sound]\ntype = PlaySnd\ntrigger1 = Time = 0\nvalue = S5,8\nvolume = 50\n\n[State 3303, Quake]\ntype = EnvShake\ntrigger1 = Time = 0\ntime = 8\nampl = -4\n\n[State 3303, Done]\ntype = ChangeState\ntrigger1 = Time >= 9\nvalue = 0\nctrl = 1\n",
       "[Statedef 195]\ntype = S\nmovetype = I\nphysics = S\nvelset = 0,0\nctrl = 0\nanim = 195\n\n[State 195, Come Closer]\ntype = ChangeState\ntrigger1 = Time = 0 && command = \"holdfwd\"\nvalue = 196\n\n[State 195, One Of Me Here And One There]\ntype = ChangeState\ntrigger1 = Time = 0 && command = \"holdback\"\nvalue = 197\n\n[State 195, Fist Up]\ntype = ChangeState\ntrigger1 = Time = 0 && (command = \"holddown\" || Random < 400)\nvalue = 198\n\n[State 195, He Gathers Ki While He Laughs]\ntype = PowerAdd\ntrigger1 = Time > 10\nvalue = 6\n\n[State 195, Laugh]\ntype = PlaySnd\ntrigger1 = Time = 4\nvalue = 11,0\nvolume = 999\n\n[State 195, Free To Go]\ntype = CtrlSet\ntrigger1 = Time = 14\nvalue = 1\n\n[State 195, End]\ntype = ChangeState\ntrigger1 = AnimTime = 0\nvalue = 0\nctrl = 1\n\n[Statedef 196]\ntype = S\nmovetype = I\nphysics = S\nvelset = 0,0\nctrl = 0\nanim = 196\n\n[State 196, He Gathers Ki While He Calls]\ntype = PowerAdd\ntrigger1 = Time > 10\nvalue = 6\n\n[State 196, Call]\ntype = PlaySnd\ntrigger1 = Time = 4\nvalue = 20,0\nvolume = 999\n\n[State 196, Free To Go]\ntype = CtrlSet\ntrigger1 = Time = 14\nvalue = 1\n\n[State 196, End]\ntype = ChangeState\ntrigger1 = AnimTime = 0\nvalue = 0\nctrl = 1\n\n[Statedef 197]\ntype = S\nmovetype = I\nphysics = S\nvelset = 0,0\nctrl = 0\nanim = 197\n\n[State 197, He Gathers Ki While He Waves]\ntype = PowerAdd\ntrigger1 = Time > 10\nvalue = 6\n\n[State 197, Shunkan Ido As A Joke]\ntype = PlaySnd\ntrigger1 = Time = 12 || Time = 20 || Time = 28\nvalue = S5,22\nvolume = 30\n\n[State 197, One Echo Here]\ntype = Explod\ntrigger1 = Time = 12 || Time = 20 || Time = 28\nanim = 3911\nid = 197\npos = ifelse(Time = 20, 46, ifelse(Time = 12, -46, 0)),0\nfacing = ifelse(Time = 20, -1, 1)\nsprpriority = 1\nremovetime = 18\nbindtime = 1\nownpal = 0\ntrans = addalpha\nalpha = 130,120\n\n[State 197, Free To Go]\ntype = CtrlSet\ntrigger1 = Time = 14\nvalue = 1\n\n[State 197, End]\ntype = ChangeState\ntrigger1 = AnimTime = 0\nvalue = 0\nctrl = 1\n\n[Statedef 198]\ntype = S\nmovetype = I\nphysics = S\nvelset = 0,0\nctrl = 0\nanim = 1980\n\n[State 198, He Gathers Ki While He Cheers]\ntype = PowerAdd\ntrigger1 = Time > 10\nvalue = 6\n\n[State 198, Cheer]\ntype = PlaySnd\ntrigger1 = Time = 6\nvalue = 21,0\nvolume = 999\n\n[State 198, Free To Go]\ntype = CtrlSet\ntrigger1 = Time = 14\nvalue = 1\n\n[State 198, End]\ntype = ChangeState\ntrigger1 = AnimTime = 0\nvalue = 0\nctrl = 1\n",
-      "[Statedef -2]\n\n[State -2, Super Saiyan 4 Colors]\ntype = RemapPal\ntrigger1 = !IsHelper && Form < 3\nsource = 1,1\ndest = 1,1\n\n[State -2, Super Saiyan 5 Colors]\ntype = RemapPal\ntrigger1 = !IsHelper && Form >= 3\nsource = 1,1\ndest = 1,7\n\n[State -2, Strength Of Each Transformation]\ntype = AttackMulSet\ntrigger1 = !IsHelper\nvalue = ifelse(Form >= 3, 1.706, 1.15 ** Form)\nignorehitpause = 1\n\n[State -2, Super Saiyan 5 Skin]\ntype = DefenceMulSet\ntrigger1 = !IsHelper && Form >= 3\nvalue = 4.15\nignorehitpause = 1\n\n[State -2, The Skin Goes With The Form]\ntype = DefenceMulSet\ntrigger1 = !IsHelper && Form = 0 && DefenceMul > 1.5\nvalue = 1\n"
+      "[Statedef -2]\n\n[State -2, Super Saiyan 4 Colors]\ntype = RemapPal\ntrigger1 = !IsHelper && Form < 3\nsource = 1,1\ndest = 1,1\n\n[State -2, Super Saiyan 5 Colors]\ntype = RemapPal\ntrigger1 = !IsHelper && Form >= 3\nsource = 1,1\ndest = 1,7\n\n[State -2, Strength Of Each Transformation]\ntype = AttackMulSet\ntrigger1 = !IsHelper\nvalue = ifelse(Form >= 3, 1.706, 1.15 ** Form) * ifelse(var(35) > 0 && Form < 3, 1.25, 1)\nignorehitpause = 1\n\n[State -2, Super Saiyan 5 Skin]\ntype = DefenceMulSet\ntrigger1 = !IsHelper && Form >= 3\nvalue = 4.15\nignorehitpause = 1\n\n[State -2, The Skin Goes With The Form]\ntype = DefenceMulSet\ntrigger1 = !IsHelper && Form = 0 && DefenceMul > 1.5\nvalue = 1\n"
     ],
     "commands": [
       {
         "buffer": 1,
-        "display": "Charge Ki",
         "input": "/s",
         "name": "umf_charge_ki",
-        "state": 90200,
         "time": 15
       },
       {
@@ -28911,9 +29398,35 @@
       },
       {
         "buffer": 1,
+        "display": "Meteor Combo",
+        "input": "/a+b",
+        "name": "meteor_combo",
+        "state": 3700,
+        "time": 1
+      },
+      {
+        "buffer": 1,
+        "cost": 500,
+        "display": "Kaioken",
+        "input": "/z+b",
+        "name": "kaioken",
+        "state": 3950,
+        "time": 1
+      },
+      {
+        "buffer": 1,
+        "cost": 500,
+        "display": "Leigun",
+        "input": "/x+b",
+        "name": "leigun",
+        "state": 3960,
+        "time": 1
+      },
+      {
+        "buffer": 1,
         "cost": 700,
         "display": "Dança dos Ecos",
-        "input": "/a+b",
+        "input": "/y+c",
         "name": "echo_dance",
         "state": 3600,
         "time": 1
