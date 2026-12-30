@@ -119,6 +119,8 @@ def apply(name, umf=UMF):
     for move in pack.json["moves"]:
         move["input"] = spec["moveInputs"].get(move["name"], move["input"])
     pack.json["description"] = spec["description"]
+    if "charge" in spec:
+        pack.json["abilities"]["charge"] = spec["charge"]
     mugen["retired"] = spec["retired"]
     mugen["constants"] = {**mugen.get("constants", {}), **spec["constants"]}
     for number, ticks in spec["ticks"].items():

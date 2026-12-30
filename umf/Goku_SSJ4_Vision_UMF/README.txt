@@ -7,8 +7,11 @@ Native kit on top (tools/overlays/goku_ssj4_vision_extra.json and tools/overlays
 - Hold x+y and aim: teleport, farther the longer it is held.
 - Hold b+c: the only Kamehameha, from blue to the red x10. x+y while it charges moves him to the other side of the foe.
 - x+z: Dragon Fist, chases the foe until it lands. Hold y+z: Genki Dama.
-- a+b, down a+b, back a+b, y+b, z+c, down z in the air: echo combos, counter, ki barrage and homing dive.
-- Start with a direction: taunts. Hold Start: charge ki.
+- a+b: Meteor Combo, free; with 300 power it ends in a blast.
+- z+b: Kaioken for 8 seconds, faster and stronger, paid with life. Again to stop. In Super Saiyan 5 it only gives speed.
+- x+b: Leigun, stronger the longer it is held.
+- y+c, down a+b, back a+b, y+b, z+c, down z in the air: echo combos, counter, ki barrage and homing dive.
+- x+a or up, up: fly. Start with a direction: taunts. Hold Start: charge ki, also in the air.
 - Forms: Lua Dourada, Eco Carmesim and Super Saiyajin 5 (a+c: Echo Legion).
 
 parity.md and report.md describe the exact base, before the kit.

@@ -15,7 +15,7 @@ dest = 1,7
 [State -2, Strength Of Each Transformation]
 type = AttackMulSet
 trigger1 = !IsHelper
-value = ifelse(Form >= 3, 1.706, 1.15 ** Form)
+value = ifelse(Form >= 3, 1.706, 1.15 ** Form) * ifelse(var(35) > 0 && Form < 3, 1.25, 1)
 ignorehitpause = 1
 
 [State -2, Super Saiyan 5 Skin]

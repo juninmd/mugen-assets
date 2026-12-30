@@ -1,0 +1,180 @@
+[Statedef 3950]
+type = U
+movetype = I
+physics = N
+velset = 0,0
+ctrl = 0
+anim = 3950
+sprpriority = 2
+
+[State 3950, Asked Again It Stops]
+type = VarSet
+trigger1 = Time = 0
+var(35) = ifelse(var(35) > 0, 0, 480)
+
+[State 3950, Its Price]
+type = PowerAdd
+trigger1 = Time = 0 && var(35) > 0
+value = -500
+
+[State 3950, Back To Normal]
+type = ChangeState
+trigger1 = Time >= 1 && var(35) = 0 && command != "kaioken"
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1
+
+[State 3950, Out Of Reach]
+type = NotHitBy
+trigger1 = var(35) > 0 && Time < 24
+value = SCA
+time = 1
+
+[State 3950, Shout]
+type = PlaySnd
+trigger1 = Time = 1 && var(35) > 0
+value = 33,0
+volume = 999
+
+[State 3950, Aura Sound]
+type = PlaySnd
+trigger1 = Time = 1 && var(35) > 0
+value = S5,29
+volume = 80
+
+[State 3950, Red Ring]
+type = Helper
+trigger1 = Time = 2 && var(35) > 0
+name = "Kaioken Ring"
+id = 3956
+stateno = 3956
+pos = 0,-40
+postype = p1
+ownpal = 1
+
+[State 3950, Quake]
+type = EnvShake
+trigger1 = Time = 2 && var(35) > 0
+time = 18
+ampl = -6
+
+[State 3950, Go]
+type = ChangeState
+trigger1 = Time >= 22 && var(35) > 0 && command != "kaioken"
+trigger2 = Time >= 60
+value = ifelse(Pos Y < 0, 50, 0)
+ctrl = 1
+
+[Statedef 3955]
+type = A
+movetype = I
+physics = N
+ctrl = 0
+anim = 3955
+sprpriority = -1
+
+[State 3955, Around Him]
+type = BindToRoot
+trigger1 = 1
+time = 1
+facing = 1
+pos = 0,6
+
+[State 3955, Red]
+type = PalFX
+trigger1 = 1
+time = 2
+add = 30,0,0
+mul = 256,50,30
+
+[State 3955, See Through]
+type = Trans
+trigger1 = 1
+trans = addalpha
+alpha = 236 + floor(20 * Sin(Time * .4)),130
+
+[State 3955, As Big As He Is]
+type = AngleDraw
+trigger1 = 1
+value = 0
+scale = .62,.62 + .04 * Cos(Time * .7)
+
+[State 3955, No Shadow]
+type = AssertSpecial
+trigger1 = 1
+flag = noshadow
+
+[State 3955, It Goes Out]
+type = DestroySelf
+trigger1 = Root,var(35) <= 0
+
+[Statedef 3956]
+type = A
+movetype = I
+physics = N
+ctrl = 0
+anim = 3134
+sprpriority = 4
+
+[State 3956, Red]
+type = PalFX
+trigger1 = 1
+time = 2
+add = 40,-60,-60
+mul = 256,70,60
+
+[State 3956, Fading]
+type = Trans
+trigger1 = 1
+trans = addalpha
+alpha = Max(0, 170 - Time * 10),256
+
+[State 3956, Growing]
+type = AngleDraw
+trigger1 = 1
+value = 0
+scale = .3 + Time * .11,.3 + Time * .11
+
+[State 3956, End]
+type = DestroySelf
+trigger1 = Time >= 17
+
+[Statedef -2]
+
+[State -2, Kaioken Runs Out]
+type = VarAdd
+trigger1 = !IsHelper && var(35) > 0 && RoundState = 2 && StateNo != 3950
+var(35) = -1
+
+[State -2, Kaioken Ends With The Round Or His Strength]
+type = VarSet
+trigger1 = !IsHelper && var(35) > 0 && (RoundState != 2 || Life <= LifeMax / 10)
+var(35) = 0
+
+[State -2, The Body Pays For Kaioken]
+type = LifeAdd
+trigger1 = !IsHelper && var(35) > 0 && var(35) % 4 = 0 && StateNo != 3950
+value = -1
+kill = 0
+absolute = 1
+
+[State -2, Kaioken Aura]
+type = Helper
+trigger1 = !IsHelper && var(35) > 0 && NumHelper(3955) = 0
+name = "Kaioken Aura"
+id = 3955
+stateno = 3955
+pos = 0,6
+postype = p1
+ownpal = 1
+
+[State -2, Kaioken Skin]
+type = PalFX
+trigger1 = !IsHelper && var(35) > 0 && MoveType != H
+time = 2
+add = 50,-14,-14
+mul = 256,190,130
+
+[State -2, Kaioken Is Faster]
+type = PosAdd
+trigger1 = !IsHelper && var(35) > 0 && (StateNo = 20 || StateNo = 50 || StateNo = [100,115])
+x = Vel X * .35
