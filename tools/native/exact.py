@@ -27,6 +27,7 @@ from readme import parity_line  # noqa: E402
 import remix  # noqa: E402
 from sounds import add_bank, compress  # noqa: E402
 from story import AURAS, COUNTS, EMBLEMS, LINE, MOTIVE, bonds, rivals, three_problem  # noqa: E402
+from vegeta_kit import graft as vegeta_graft  # noqa: E402
 
 EXACT = os.path.join(HERE, "exact")
 BIO = 260
@@ -170,6 +171,10 @@ def make(name, out):
     json.loads(clean)
     with open(path, "wb") as fh:
         fh.write(clean)
+    if spec.get("kit") == "vegeta":
+        vegeta_graft(name, spec, out, path)
+    elif spec.get("kit"):
+        raise ValueError(f"{name}: unknown kit {spec['kit']}")
     balance.apply_folder(out, name)
     compress(os.path.join(out, "sprites"))
     if "moves" in spec:

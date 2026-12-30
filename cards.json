@@ -16887,15 +16887,15 @@
     "n": "Phantom Guard"
    },
    {
-    "d": 0,
-    "i": "~B, DB, D, DF, F, y",
+    "d": 73.49,
+    "i": "~B, DB, D, DF, F, x",
     "k": "special",
     "n": "Vegeta HD 3.0 Volt Lance"
    },
    {
     "c": 1000,
     "d": 0,
-    "i": "~D, DB, B, x+y",
+    "i": "~D, DF, F, b+c",
     "k": "super",
     "n": "Vegeta HD 3.0 Volt Judgement"
    }
@@ -16982,15 +16982,15 @@
     "n": "Seven Insults"
    },
    {
-    "d": 0,
-    "i": "~D, D, z",
+    "d": 73.49,
+    "i": "~D, D, y",
     "k": "special",
     "n": "Vegeta HD Volt Lance"
    },
    {
     "c": 1000,
-    "d": 274.55,
-    "i": "~D, DF, F, b+c",
+    "d": 0,
+    "i": "~D, DF, F, y+z",
     "k": "super",
     "n": "Vegeta HD Volt Judgement"
    }

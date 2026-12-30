@@ -7071,11 +7071,11 @@
    "best_supers": [
     {
      "c": 1000,
-     "d": 112.03,
+     "d": 107.0,
      "i": "a+c",
      "id": 0,
      "n": "A Thousand Quiet Blows",
-     "roi": 112.03
+     "roi": 107.0
     }
    ],
    "color": "#dce6ff",
@@ -7083,7 +7083,7 @@
    "moves": [
     {
      "c": 1000,
-     "d": 112.03,
+     "d": 107.0,
      "i": "a+c",
      "id": 0,
      "k": "super",
@@ -7091,7 +7091,7 @@
     },
     {
      "c": 0,
-     "d": 35.49,
+     "d": 35.61,
      "i": "~D, DB, B, b",
      "id": 1,
      "k": "special",
@@ -7099,7 +7099,7 @@
     },
     {
      "c": 0,
-     "d": 35.49,
+     "d": 35.61,
      "i": "~D, DF, F, c",
      "id": 2,
      "k": "special",
@@ -17176,8 +17176,8 @@
     },
     {
      "c": 0,
-     "d": 0.0,
-     "i": "~B, DB, D, DF, F, y",
+     "d": 73.49,
+     "i": "~B, DB, D, DF, F, x",
      "id": 4,
      "k": "special",
      "n": "Vegeta HD 3.0 Volt Lance"
@@ -17185,7 +17185,7 @@
     {
      "c": 1000,
      "d": 0.0,
-     "i": "~D, DB, B, x+y",
+     "i": "~D, DF, F, b+c",
      "id": 5,
      "k": "super",
      "n": "Vegeta HD 3.0 Volt Judgement"
@@ -17203,14 +17203,6 @@
      "i": "~D, DF, F, x+y",
      "id": 3,
      "n": "Seven Insults",
-     "roi": 274.55
-    },
-    {
-     "c": 1000,
-     "d": 274.55,
-     "i": "~D, DF, F, b+c",
-     "id": 5,
-     "n": "Vegeta HD Volt Judgement",
      "roi": 274.55
     }
    ],
@@ -17251,16 +17243,16 @@
     },
     {
      "c": 0,
-     "d": 0.0,
-     "i": "~D, D, z",
+     "d": 73.49,
+     "i": "~D, D, y",
      "id": 4,
      "k": "special",
      "n": "Vegeta HD Volt Lance"
     },
     {
      "c": 1000,
-     "d": 274.55,
-     "i": "~D, DF, F, b+c",
+     "d": 0.0,
+     "i": "~D, DF, F, y+z",
      "id": 5,
      "k": "super",
      "n": "Vegeta HD Volt Judgement"
@@ -18697,7 +18689,7 @@
    1000,
    3000
   ],
-  "damaging": 1413,
+  "damaging": 1414,
   "fighters": 122,
   "meter_max": 3000,
   "moves": 2055,
