@@ -7,7 +7,7 @@ emblem = "cyclone"
 color = "#b0ff7a"
 accent = "#e0ffd0"
 line = ["Warning: the virus is now airborne.", "Alerta: o vírus agora se espalha pelo ar.", "Alerta: el virus ahora se propaga por el aire."]
-move = { do = "wave", name = "Contagion Cloud", pose = "none" }
+move = { do = "summon", name = "Contagion Cloud", pose = "none", fly = ["CROW"], who = [[1000, 1410, "Zombie2"], [1000, 1410, "Zombie2"], [1200, 1210, "CROW"]] }
 
 [[forms]]
 name = "T-Virus Outbreak"
@@ -16,7 +16,7 @@ emblem = "eclipse"
 color = "#6aff3a"
 accent = "#ff2a2a"
 line = ["Maximum outbreak. Nobody leaves the city.", "Surto máximo. Ninguém sai da cidade.", "Brote máximo. Nadie sale de la ciudad."]
-move = { do = "nova", name = "Quarantine Breach", pose = "none" }
+move = { do = "summon", name = "Quarantine Breach", pose = "none", fly = ["CROW"], who = [[1500, 1510, "Zombie3"], [1100, 1110, "CERBERUS"], [1200, 1210, "CROW"], [1500, 1510, "Zombie3"]] }
 
 [extra]
 do = "heal"

@@ -1,7 +1,7 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1026794958,
+  "bytes": 1026793944,
   "cats": {
    "audio": 9250,
    "data": 1202,
@@ -27,7 +27,7 @@
   "heavy": 32,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1119616878,
+  "rawBytes": 1119584945,
   "threeD": 4,
   "zips": 158
  },
@@ -3557,7 +3557,7 @@
    "zip": "umf/Choujin_Android16_UMF.zip"
   },
   {
-   "bytes": 1323020,
+   "bytes": 1322006,
    "cats": {
     "audio": 48,
     "data": 7,
@@ -3566,7 +3566,7 @@
     "other": 0,
     "sprites": 416
    },
-   "excerpt": "Biohazard Horde UMF\nOriginal M.U.G.E.N character by CHOUJIN (chars/Choujin_Biohazard.zip in this repository).\nArt, animations, sounds and original moves belong to their authors; personal, non-commercial use.\numf/2 fighter for ultimate-mugen",
+   "excerpt": "Biohazard Horde UMF\nOriginal M.U.G.E.N character by CHOUJIN (Choujin_Biohazard).\nArt, animations, sounds and original moves belong to their authors; personal, non-commercial use.\numf/2 fighter for ultimate-mugen, converted with tools/mugen2",
    "ext": {
     "act": 1,
     "json": 2,
@@ -3585,7 +3585,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 826935,
+     "bytes": 795007,
      "ext": "json",
      "path": "Choujin_Biohazard_UMF/choujin_biohazard_umf.json"
     },
@@ -3613,8 +3613,8 @@
    "name": "Choujin_Biohazard_UMF",
    "pack": "Choujin's Mugen Stuff",
    "preview": "previews/umf/Choujin_Biohazard_UMF.png",
-   "ratio": 1.56,
-   "rawBytes": 2063911,
+   "ratio": 1.54,
+   "rawBytes": 2031978,
    "zip": "umf/Choujin_Biohazard_UMF.zip"
   },
   {

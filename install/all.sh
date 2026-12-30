@@ -84,7 +84,7 @@ fetch "umf/CaptainAmerica_UMF.zip" "umf/CaptainAmerica_UMF.zip" "dc4071756a1a018
 fetch "umf/Carnage_UMF.zip" "umf/Carnage_UMF.zip" "de6dd06dd0933afb38b1e645260a21f8da2dce6f2e904137aa22904155204d8a" 3927510
 fetch "umf/Cell_Perfect_Form_UMF.zip" "umf/Cell_Perfect_Form_UMF.zip" "e0adc7fde20c28d3601e98676c77aabc6a49e915b44797d82f225dcbf1c19e48" 12188023
 fetch "umf/Choujin_Android16_UMF.zip" "umf/Choujin_Android16_UMF.zip" "dcb3c96846f5a49d155394a1a840bd679774dfb64c72aa92a234acfcbb2d3942" 1837118
-fetch "umf/Choujin_Biohazard_UMF.zip" "umf/Choujin_Biohazard_UMF.zip" "8750548976e0298cd85f4e251647494520ac6dd3fee56420f8785edaf686ff51" 1323020
+fetch "umf/Choujin_Biohazard_UMF.zip" "umf/Choujin_Biohazard_UMF.zip" "9a60a953c7b581c44af50038bcc91953837a1cc23065768c29812259e64ed89a" 1322006
 fetch "umf/Choujin_Bristol_UMF.zip" "umf/Choujin_Bristol_UMF.zip" "0afc79e6743f18e8b7928c4fd9c62f60eff02ad69cc2c1f995e0205354f7120e" 2861272
 fetch "umf/Choujin_Daimaoh_UMF.zip" "umf/Choujin_Daimaoh_UMF.zip" "a259f2484b7d804521487c83a37780a99f0210cd721ed2cc521bfb88fb7002a2" 2180279
 fetch "umf/Choujin_DrGero_UMF.zip" "umf/Choujin_DrGero_UMF.zip" "70c02a9787f8a55f4c926cba3de785882cb05d217f3fddba4f9f3a80baeaa693" 1822502

@@ -1144,7 +1144,7 @@
    "airDashes": 1,
    "airJumps": 1,
    "atk": 98,
-   "bytes": 1323020,
+   "bytes": 1322006,
    "color": "#8aff5a",
    "damage": 0,
    "def": 100,
@@ -1155,13 +1155,13 @@
    "kinds": {
     "movement": 0,
     "normal": 0,
-    "special": 5,
-    "super": 3
+    "special": 4,
+    "super": 2
    },
    "life": 1000,
    "maxHit": 0,
    "meterRegen": 0.32,
-   "moves": 8,
+   "moves": 6,
    "n": "Choujin Biohazard",
    "pack": "Choujin's Mugen Stuff",
    "power": 3000,
@@ -4817,7 +4817,7 @@
    "run": 10.6,
    "walk": 5.4
   },
-  "moves": 2059,
+  "moves": 2057,
   "series": 34
  },
  "version": 1

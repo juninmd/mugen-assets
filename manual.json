@@ -1553,7 +1553,7 @@
    "id": "special",
    "maxDamage": 143.36,
    "minDamage": 0,
-   "moves": 1058,
+   "moves": 1057,
    "pt": "Golpe especial",
    "withCost": 106
   },
@@ -1567,9 +1567,9 @@
    "id": "super",
    "maxDamage": 1048.53,
    "minDamage": 0,
-   "moves": 371,
+   "moves": 370,
    "pt": "Super",
-   "withCost": 371
+   "withCost": 370
   },
   {
    "desc": "Corridas, esquivas e transições sem dano.",
@@ -3015,7 +3015,7 @@
     "t": "~236z ~d, df, f, z akio hoshi ember flurry akio umf special"
    },
    {
-    "c": 34,
+    "c": 33,
     "example": {
      "f": "Aquaman_UMF",
      "i": "~B, D, DB, x",
@@ -3301,17 +3301,6 @@
     "t": "~214y ~d, db, b, y star burst slow akio umf special"
    },
    {
-    "c": 15,
-    "example": {
-     "f": "Buckus_Dudley_UMF",
-     "i": "~D, DF, F, b+c",
-     "k": "super",
-     "n": "Dudley Gale Tempest"
-    },
-    "p": "~236b+c",
-    "t": "~236b+c ~d, df, f, b+c dudley gale tempest buckus dudley umf super"
-   },
-   {
     "c": 14,
     "example": {
      "f": "Aquaman_UMF",
@@ -3321,6 +3310,17 @@
     },
     "p": "~22z",
     "t": "~22z ~d, d, z trident parry aquaman umf special"
+   },
+   {
+    "c": 14,
+    "example": {
+     "f": "Buckus_Dudley_UMF",
+     "i": "~D, DF, F, b+c",
+     "k": "super",
+     "n": "Dudley Gale Tempest"
+    },
+    "p": "~236b+c",
+    "t": "~236b+c ~d, df, f, b+c dudley gale tempest buckus dudley umf super"
    },
    {
     "c": 14,
@@ -4304,7 +4304,7 @@
   "glossaryTerms": 86,
   "kinds": 4,
   "levels": 96,
-  "moves": 2059,
+  "moves": 2057,
   "nations": 27,
   "passives": 10,
   "styles": 40,
