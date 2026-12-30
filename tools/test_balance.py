@@ -136,6 +136,51 @@ class UniverseLevelsTest(unittest.TestCase):
                 self.assertEqual(fight["data.life"], doc["stats"]["life"], f"{name}: the menus and the fight disagree")
 
 
+SIGNATURE_FIGHTERS = (
+    "Darkseid", "Madara_Revived", "Thanos", "Naruto_Sennin", "Vegeta_SSJ4",
+    "Ironman", "TheFlashnew52", "Spiderman", "Batman_Rebirth",
+)
+
+
+class SignaturePassiveTest(unittest.TestCase):
+    def test_flagship_signatures_have_three_valid_tiers_under_the_summit(self):
+        for name in SIGNATURE_FIGHTERS:
+            path = os.path.join(UMF, name + "_UMF.zip")
+            if not os.path.exists(path):
+                self.skipTest("zips are not in this clone")
+            with zipfile.ZipFile(path) as zf:
+                doc = json.loads(zf.read(next(n for n in zf.namelist() if n.count("/") == 1 and n.endswith(".json"))))
+            with self.subTest(name):
+                sig = (doc.get("passives") or {}).get("signature")
+                self.assertIsInstance(sig, dict, name)
+                self.assertTrue(sig.get("name"), name)
+                self.assertEqual(sig.get("max"), 100, name)
+                self.assertIs(sig.get("drainOnSuper"), True, name)
+                for key in ("gainHit", "gainSpecial", "gainHurt"):
+                    self.assertGreater(sig.get(key, 0), 0, f"{name}.{key}")
+                self.assertGreater(sig.get("decayPerSecond", 0), 0, name)
+                tiers = sig.get("tiers") or []
+                self.assertEqual(len(tiers), 3, name)
+                ats = [t["at"] for t in tiers]
+                self.assertEqual(ats, sorted(set(ats)), name)
+                self.assertTrue(all(0 < at <= sig["max"] for at in ats), name)
+                for tier in tiers:
+                    self.assertTrue(1.0 <= tier["attack"] <= 2.0, name)
+                    self.assertTrue(1.0 <= tier["defence"] <= 1.5, name)
+                    self.assertTrue(1.0 <= tier["speed"] <= 1.25, name)
+                self.assertEqual([t["attack"] for t in tiers], sorted(t["attack"] for t in tiers), name)
+                self.assertLessEqual(doc["stats"]["attack"] * max(t["attack"] for t in tiers), 290, name)
+
+    def test_signature_tier_caps_respect_the_summit(self):
+        for name in SIGNATURE_FIGHTERS:
+            level = R.LEVELS[name]["level"]
+            sig = R.signature_of(name, level)
+            self.assertEqual(sig["name"], R.SIGNATURES[name]["name"], name)
+            for tier in sig["tiers"]:
+                self.assertLessEqual(level * tier["attack"], 290, name)
+                self.assertLessEqual(tier["attack"], 2.0, name)
+
+
 class FinalBossTest(unittest.TestCase):
     def test_the_final_boss_outruns_and_outhits_the_original_roster(self):
         stats = {}

@@ -247,7 +247,7 @@ def _level_fighter(doc, name):
         mugen.pop("stature", None)
 
 
-def _balance_stats(doc, arch, budget):
+def _balance_stats(doc, arch, budget, name=None):
     stats = doc.setdefault("stats", {})
     stats["life"] = int(_clamp(
         stats.get("life") if isinstance(stats.get("life"), (int, float)) and stats.get("life") > 0 else 1000,
@@ -298,6 +298,9 @@ def _balance_stats(doc, arch, budget):
         doc["speed"] = _clamp_round(doc["speed"], budget["speed"], 3)
     passives = doc.setdefault("passives", {})
     passives["meterRegen"] = budget["meter_regen"]
+    signature = R.signature_of(name, (R.LEVELS.get(name) or {}).get("level"))
+    if signature:
+        passives["signature"] = signature
 
 
 def _occupied_commands(doc):
@@ -487,7 +490,7 @@ def apply_document(doc, name):
     """Balances one fighter document in place and returns the new abilities it carries."""
     arch = R.classify(name, doc)
     budget = R.budget_of(name, doc)
-    _balance_stats(doc, arch, budget)
+    _balance_stats(doc, arch, budget, name)
     _level_fighter(doc, name)
     _rebalance_forms(doc, name)
     for move in doc.get("moves") or []:

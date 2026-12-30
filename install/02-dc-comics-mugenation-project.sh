@@ -24,9 +24,9 @@ fetch "stages/LTDsLexcorpDemolished.zip" "stages/LTDsLexcorpDemolished.zip" "346
 fetch "stages/WayneManorRuins_1.1Zoom.zip" "stages/WayneManorRuins_1.1Zoom.zip" "cc848c6a2aeb4fa7376f3cbaec05f677bfadb5e1be9809bfd294cbaabbea2884" 3267830
 fetch "umf/Aquaman_UMF.zip" "umf/Aquaman_UMF.zip" "3ed2bc7a5cf682a92c76ed2798117def13ee96e5bff7b2026308b873850cee60" 3174825
 fetch "umf/bane_UMF.zip" "umf/bane_UMF.zip" "fda7b9a600b110139cebd2a6d9577cf940e7f1fd9185f3eda70368873b64ea6d" 11579583
-fetch "umf/Batman_Rebirth_UMF.zip" "umf/Batman_Rebirth_UMF.zip" "ef94d18340fa9460fc3028ee3ab4cb11934a55f7960bb010361c904c6220a318" 4197528
+fetch "umf/Batman_Rebirth_UMF.zip" "umf/Batman_Rebirth_UMF.zip" "fa24c186021671916d5c38b71c6aa559478ceba02249d801bdf49ab17d3d4887" 4197694
 fetch "umf/blackadam_UMF.zip" "umf/blackadam_UMF.zip" "46812c3f96845becaa8e9e5b9881b9c668590cd894d164204ba667b98d9410f8" 9459148
-fetch "umf/Darkseid_UMF.zip" "umf/Darkseid_UMF.zip" "ef5b972eea753fdb6283b9c41319b4a64ff854a5bfa5ab468e62b08f019936a0" 2114219
+fetch "umf/Darkseid_UMF.zip" "umf/Darkseid_UMF.zip" "80cd00ab67e47bdd65f71b651e19019dc6db42572775322055ae8cd4c2c22465" 2114359
 fetch "umf/doomsday_UMF.zip" "umf/doomsday_UMF.zip" "248b5da06eaa91d26b835c4733211dc90a3c292a3aecca700b65680f367252c6" 5928646
 fetch "umf/GreenArrow_G_UMF.zip" "umf/GreenArrow_G_UMF.zip" "6c126d01702810de6ba6b3a760ce49eb9e5f317b7c9ccc035fb245ca526b1362" 13283929
 fetch "umf/JohnStewartwil_UMF.zip" "umf/JohnStewartwil_UMF.zip" "86b6ba618dcc5235cb4c39e4b70ce55f533b4f174c5240e7907fe0ba881629a4" 4318192
@@ -37,5 +37,5 @@ fetch "umf/Nightwing_MvC_UMF.zip" "umf/Nightwing_MvC_UMF.zip" "a4ab8ed9fc958b1b4
 fetch "umf/Shazam_G_UMF.zip" "umf/Shazam_G_UMF.zip" "96a0d9749fa19fd995a67c0691490fa2e7d2f8e440d0aece3a8950a77aa770d9" 23429338
 fetch "umf/Supergirl_UMF.zip" "umf/Supergirl_UMF.zip" "cdf725fd33aa7d839c53227fe5e47aeed739b44ff515859bf784697221ce8e04" 2849256
 fetch "umf/The_Joker_UMF.zip" "umf/The_Joker_UMF.zip" "0dc4db6c57210ae737cfd4400b3801ad19a93b376e1a126de2084d41a34e0a7b" 3369039
-fetch "umf/TheFlashnew52_UMF.zip" "umf/TheFlashnew52_UMF.zip" "0d33fd52e9b6f832c0265167f8ad560204b8ae3ca5dcf319bf67b33b669813a3" 5254995
+fetch "umf/TheFlashnew52_UMF.zip" "umf/TheFlashnew52_UMF.zip" "636a5ab0ce128adb15cefec705074b5479ff893d0ad9736ca9b6e29de905bae7" 5255147
 echo "pronto: 21 zips verificados em $out"

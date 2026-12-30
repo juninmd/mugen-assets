@@ -806,6 +806,7 @@
    }
   ],
   "series": "DC Comics",
+  "signature": "Preparedness",
   "speed": null,
   "stats": {
    "airDashes": 1,
@@ -5341,6 +5342,7 @@
    }
   ],
   "series": "DC Comics",
+  "signature": "Anti-Life Equation",
   "speed": null,
   "stats": {
    "airDashes": 1,
@@ -8718,6 +8720,7 @@
    }
   ],
   "series": "Marvel Comics",
+  "signature": "Arc Reactor",
   "speed": null,
   "stats": {
    "airDashes": 1,
@@ -10736,6 +10739,7 @@
    }
   ],
   "series": "Naruto",
+  "signature": "Rinnegan",
   "speed": null,
   "stats": {
    "airDashes": 1,
@@ -13167,6 +13171,7 @@
    }
   ],
   "series": "Naruto",
+  "signature": "Sage Mode",
   "speed": null,
   "stats": {
    "airDashes": 1,
@@ -14944,6 +14949,7 @@
    }
   ],
   "series": "Marvel Comics",
+  "signature": "Spider-Sense",
   "speed": null,
   "stats": {
    "airDashes": 2,
@@ -15930,6 +15936,7 @@
    }
   ],
   "series": "Marvel Comics",
+  "signature": "Infinity Gauntlet",
   "speed": null,
   "stats": {
    "airDashes": 1,
@@ -16044,6 +16051,7 @@
    }
   ],
   "series": "DC Comics",
+  "signature": "Speed Force",
   "speed": null,
   "stats": {
    "airDashes": 2,
@@ -17174,6 +17182,7 @@
    }
   ],
   "series": "Dragon Ball",
+  "signature": "Saiyan Pride",
   "speed": null,
   "stats": {
    "airDashes": 1,

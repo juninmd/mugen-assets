@@ -68,7 +68,7 @@
    "zip": "umf/Aquaman_UMF.zip"
   },
   "Batman_Rebirth": {
-   "bytes": 4197528,
+   "bytes": 4197694,
    "color": "#5a6cff",
    "element": "",
    "id": "umf/Batman_Rebirth_UMF",
@@ -2011,7 +2011,7 @@
    "zip": "umf/Cyclops_UMF.zip"
   },
   "Darkseid": {
-   "bytes": 2114219,
+   "bytes": 2114359,
    "color": "#ff2a2a",
    "element": "",
    "id": "umf/Darkseid_UMF",
@@ -3619,7 +3619,7 @@
    "zip": "umf/IncredibleHulk_UMF.zip"
   },
   "Ironman": {
-   "bytes": 4874927,
+   "bytes": 4875097,
    "color": "#ff4a3a",
    "element": "lightning",
    "id": "umf/Ironman_UMF",
@@ -4021,7 +4021,7 @@
    "zip": "umf/Krilin_UMF.zip"
   },
   "Madara_Revived": {
-   "bytes": 15901556,
+   "bytes": 15901746,
    "color": "#ff5a3a",
    "element": "fire",
    "id": "umf/Madara_Revived_UMF",
@@ -4557,7 +4557,7 @@
    "zip": "umf/MvC_Harley_Quinn_UMF.zip"
   },
   "Naruto_Sennin": {
-   "bytes": 8284032,
+   "bytes": 8284200,
    "color": "#ff9a2a",
    "element": "wind",
    "id": "umf/Naruto_Sennin_UMF",
@@ -5227,7 +5227,7 @@
    "zip": "umf/Silver_surfer_UMF.zip"
   },
   "Spiderman": {
-   "bytes": 7561099,
+   "bytes": 7561266,
    "color": "#ff3a4a",
    "element": "wind",
    "id": "umf/Spiderman_UMF",
@@ -5428,7 +5428,7 @@
    "zip": "umf/Supergirl_UMF.zip"
   },
   "Thanos": {
-   "bytes": 17753138,
+   "bytes": 17753306,
    "color": "#a86aff",
    "element": "",
    "id": "umf/Thanos_UMF",
@@ -5495,7 +5495,7 @@
    "zip": "umf/Thanos_UMF.zip"
   },
   "TheFlashnew52": {
-   "bytes": 5254995,
+   "bytes": 5255147,
    "color": "#ffe04a",
    "element": "lightning",
    "id": "umf/TheFlashnew52_UMF",
