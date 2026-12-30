@@ -17,7 +17,8 @@ from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.dirname(HERE)]
 from build import ROOT, author_notes, convert, pack  # noqa: E402
-from bundle import FORM_ATTACK, FORM_DEFENSE, LEXICON, profile, read_toml, speech, three  # noqa: E402
+from bundle import LEXICON, profile, read_toml, speech, three  # noqa: E402
+import balance_rules as R  # noqa: E402
 from effects import Effects  # noqa: E402
 from kit import BANK, KICK, STRIKE, SWING, slug  # noqa: E402
 from moves import Moves  # noqa: E402
@@ -290,12 +291,14 @@ def link(ordinary, specials, supers, ultimate):
         m["cancels"] = [ultimate["id"]]
 
 
-def transformations(kit, story):
+def transformations(kit, story, name=None):
     out = []
+    curve = R.form_curve((R.LEVELS.get(name) or {}).get("level"), len(story["forms"]))
     for n, (form, command) in enumerate(zip(story["forms"], FORM_INPUTS), 1):
         move = kit.build(form["move"], "super" if n == len(story["forms"]) else "special")
         move["input"] = command
-        out.append({"id": slug(form["name"]), "name": form["name"], "cost": 1000, "attack": FORM_ATTACK, "defense": FORM_DEFENSE,
+        attack, defense = curve[n - 1]
+        out.append({"id": slug(form["name"]), "name": form["name"], "cost": 1000, "attack": attack, "defense": defense,
                     "awakening": {"element": LEXICON["aura"].get(form["element"], form["element"]), "emblem": form["emblem"], "color": form["color"], "accent": form["accent"]},
                     "moves": [move]})
     return out
@@ -346,7 +349,7 @@ def fighter(name, spec, story, poses, bond_lines):
     ultimate = kit.build(spec["ultimate"], "ult")
     ultimate.update(input=ULTIMATE_INPUT, cost=3000)
     link(ordinary, [*specials, *exes], supers, ultimate)
-    forms = transformations(kit, story)
+    forms = transformations(kit, story, name)
     anims.update({key: poses.native(anim) for key, anim in poses.made.items()})
     anims.update(fx.anims)
     lines = story["lines"]

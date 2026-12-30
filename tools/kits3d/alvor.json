@@ -140,9 +140,9 @@
     },
     "forms": [
       {
-        "attack": 1.28,
+        "attack": 1.35,
         "cost": 1000,
-        "defense": 1.25,
+        "defense": 1.3,
         "id": "alvor_high_tide",
         "moves": [
           {

@@ -13,6 +13,7 @@ import tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.dirname(HERE)]
 import balance  # noqa: E402
+import balance_rules as R  # noqa: E402
 import build  # noqa: E402
 from bundle import LEXICON, awakened_forms, cancels, commands, constants, paced, profile, read_toml, speech, three  # noqa: E402
 from effects import Effects  # noqa: E402
@@ -31,7 +32,7 @@ from vegeta_kit import graft as vegeta_graft  # noqa: E402
 
 EXACT = os.path.join(HERE, "exact")
 BIO = 260
-FORM = {"cost": 1000, "attack": 1.3, "defense": 1.2}
+FORM = {"cost": 1000}
 
 
 def names():
@@ -58,10 +59,16 @@ def look(spec):
     return {"element": LEXICON["aura"].get(spec["element"], spec["element"]), **{k: spec[k] for k in ("emblem", "color", "accent")}}
 
 
-def forms(spec, own=()):
+def forms(spec, own=(), name=None):
     """The transformations in order; `own` are the ones that bring a move, as the kit built them."""
     built = {f["name"]: f for f in own}
-    return [{**FORM, **built.get(f["name"], {}), **{k: FORM[k] for k in ("attack", "defense")}, "id": f["id"], "name": f["name"], "awakening": look(f)} for f in spec.get("forms", [])]
+    curve = R.form_curve((R.LEVELS.get(name) or {}).get("level"), len(spec.get("forms", [])))
+    out = []
+    for index, f in enumerate(spec.get("forms", [])):
+        attack, defense = curve[index]
+        out.append({**FORM, **built.get(f["name"], {}), "attack": attack, "defense": defense,
+                    "id": f["id"], "name": f["name"], "awakening": look(f)})
+    return out
 
 
 def kit_for(spec, folder, mugen):
@@ -98,7 +105,7 @@ def swaps(poses, moves, spec):
     return out
 
 
-def added(spec, folder, mugen):
+def added(spec, folder, mugen, name=None):
     """Extra moves of the base look and of each transformation, with the free commands the author left."""
     if "moves" not in spec:
         return {}, [], []
@@ -110,14 +117,14 @@ def added(spec, folder, mugen):
     for move in built:
         move["input"] = typed[move["id"]]
     script = swaps(kit.poses, built, spec)
-    own, since, unlocked = awakened_forms(kit, {"forms": [f for f in spec.get("forms", []) if "move" in f]}, original, list(typed.values()))
+    own, since, unlocked = awakened_forms(kit, {"forms": [f for f in spec.get("forms", []) if "move" in f]}, original, list(typed.values()), name)
     layered = {"mugenAnims": kit.poses.made, "anims": kit.fx.anims, "moves": built}
     return layered, own, [cancels([*built, *unlocked], since), "[Statedef -2]\n\n" + "\n".join([*kit.script, *script])]
 
 
 def layer(spec, folder, base, rivalries, name=None):
     first = {key: spec["lines"][at][0][0] for key, at in (("intro", "intro"), ("taunt", "taunt"), ("winQuote", "win"))}
-    more, own, cns = added(spec, folder, base["mugen"])
+    more, own, cns = added(spec, folder, base["mugen"], name)
     if "script" in spec:
         cns = [*cns, "[Statedef -2]\n" + spec["script"]["text"]]
     return {"name": spec["name"], "series": spec["series"], "color": spec["color"], "description": spec["bio"][0], **first,
@@ -125,7 +132,7 @@ def layer(spec, folder, base, rivalries, name=None):
             "element": spec["element"], "awakening": look(spec), "passives": LEXICON["passive"][spec["passive"]],
             "mugenScale": spec["scale"], "mugenConstants": paced(constants(base["mugen"]["cns"]["text"]), spec["scale"]), **more,
             "speech": speech({"forms": [], **spec}, name), "rivals": rivalries,
-            **({"form": spec["form"], "abilities": {"forms": [*forms(spec, own), *links(name, LEXICON["aura"])]}} if "forms" in spec else {}),
+            **({"form": spec["form"], "abilities": {"forms": [*forms(spec, own, name), *links(name, LEXICON["aura"])]}} if "forms" in spec else {}),
             **({"scripts": {"cns": cns}} if cns else {})}
 
 

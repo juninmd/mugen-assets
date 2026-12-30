@@ -17,7 +17,7 @@ fetch() { # zip url sha256 bytes
   mv "$tmp/zip" "$dest"
   echo "ok      $1"
 }
-fetch "umf/Vegeta_HD3_UMF.zip" "umf/Vegeta_HD3_UMF.zip" "4caab1da7ce64f1011911f9478e2b0bd5f34c7bd221e9d12ca2e6b4f36b94e9a" 1342153
-fetch "umf/Vegeta_HD_UMF.zip" "umf/Vegeta_HD_UMF.zip" "5e577df8d757f3c26b07131bb58c287952a420b1e95f786eef40082f6c42e5cd" 859196
-fetch "umf/Vegeta_SSJ4_UMF.zip" "umf/Vegeta_SSJ4_UMF.zip" "cf3956c8d94491e25817a0df8a04fa4d34826d25eca822cd936345bf23a70fef" 1347142
+fetch "umf/Vegeta_HD3_UMF.zip" "umf/Vegeta_HD3_UMF.zip" "f5c800e13ef4dbeffb5243b6bce287a78d17a32da6a9ee9f1a559a2118224854" 1342157
+fetch "umf/Vegeta_HD_UMF.zip" "umf/Vegeta_HD_UMF.zip" "fed6757c1e397497fc958ea0b5c2122b0f65b254302928478772dc08934d6f2a" 859197
+fetch "umf/Vegeta_SSJ4_UMF.zip" "umf/Vegeta_SSJ4_UMF.zip" "f2c2d4cf64211e0754c9cfbc3ee2663b6d97e26303473a423fd73124d28194b7" 1347146
 echo "pronto: 3 zips verificados em $out"

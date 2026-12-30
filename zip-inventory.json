@@ -1,7 +1,7 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1026754255,
+  "bytes": 1026762137,
   "cats": {
    "audio": 9250,
    "data": 1202,
@@ -27,7 +27,7 @@
   "heavy": 32,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1119557507,
+  "rawBytes": 1119557436,
   "threeD": 4,
   "zips": 158
  },
@@ -1665,7 +1665,7 @@
    "zip": "stages/xmagneto.zip"
   },
   {
-   "bytes": 8298568,
+   "bytes": 8298566,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -1724,7 +1724,7 @@
    "zip": "umf/Akio_UMF.zip"
   },
   {
-   "bytes": 646423,
+   "bytes": 646420,
    "cats": {
     "audio": 19,
     "data": 6,
@@ -1757,7 +1757,7 @@
      "path": "Alvor_UMF/sprites/model.glb"
     },
     {
-     "bytes": 123291,
+     "bytes": 123290,
      "ext": "json",
      "path": "Alvor_UMF/alvor.json"
     },
@@ -1781,11 +1781,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Alvor_UMF.png",
    "ratio": 2.19,
-   "rawBytes": 1418081,
+   "rawBytes": 1418080,
    "zip": "umf/Alvor_UMF.zip"
   },
   {
-   "bytes": 3174818,
+   "bytes": 3174825,
    "cats": {
     "audio": 78,
     "data": 14,
@@ -1813,7 +1813,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 581164,
+     "bytes": 581163,
      "ext": "json",
      "path": "Aquaman_UMF/aquaman_umf.json"
     },
@@ -1842,11 +1842,11 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/Aquaman_UMF.png",
    "ratio": 1.15,
-   "rawBytes": 3652978,
+   "rawBytes": 3652977,
    "zip": "umf/Aquaman_UMF.zip"
   },
   {
-   "bytes": 11579577,
+   "bytes": 11579583,
    "cats": {
     "audio": 69,
     "data": 11,
@@ -1875,7 +1875,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 799472,
+     "bytes": 799471,
      "ext": "json",
      "path": "bane_UMF/bane_umf.json"
     },
@@ -1904,11 +1904,11 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/bane_UMF.png",
    "ratio": 1.06,
-   "rawBytes": 12229304,
+   "rawBytes": 12229303,
    "zip": "umf/bane_UMF.zip"
   },
   {
-   "bytes": 4197523,
+   "bytes": 4197528,
    "cats": {
     "audio": 72,
     "data": 10,
@@ -1936,7 +1936,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 670354,
+     "bytes": 670353,
      "ext": "json",
      "path": "Batman_Rebirth_UMF/batman_rebirth_umf.json"
     },
@@ -1965,11 +1965,11 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/Batman_Rebirth_UMF.png",
    "ratio": 1.13,
-   "rawBytes": 4731190,
+   "rawBytes": 4731189,
    "zip": "umf/Batman_Rebirth_UMF.zip"
   },
   {
-   "bytes": 9459141,
+   "bytes": 9459148,
    "cats": {
     "audio": 61,
     "data": 12,
@@ -1998,7 +1998,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 625480,
+     "bytes": 625482,
      "ext": "json",
      "path": "blackadam_UMF/blackadam_umf.json"
     },
@@ -2027,11 +2027,11 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/blackadam_UMF.png",
    "ratio": 1.05,
-   "rawBytes": 9920783,
+   "rawBytes": 9920785,
    "zip": "umf/blackadam_UMF.zip"
   },
   {
-   "bytes": 3552041,
+   "bytes": 3552047,
    "cats": {
     "audio": 122,
     "data": 17,
@@ -2059,7 +2059,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 901964,
+     "bytes": 901963,
      "ext": "json",
      "path": "BlackPanther_UMF/blackpanther_umf.json"
     },
@@ -2088,11 +2088,11 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/BlackPanther_UMF.png",
    "ratio": 1.22,
-   "rawBytes": 4324497,
+   "rawBytes": 4324496,
    "zip": "umf/BlackPanther_UMF.zip"
   },
   {
-   "bytes": 3446884,
+   "bytes": 3446894,
    "cats": {
     "audio": 99,
     "data": 8,
@@ -2120,7 +2120,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 799727,
+     "bytes": 799726,
      "ext": "json",
      "path": "BlackWidow_UMF/black_widow.json"
     },
@@ -2149,11 +2149,11 @@
    "pack": "Conversões umf/2 com mugen2umf (ultimate-mugen)",
    "preview": "previews/umf/BlackWidow_UMF.png",
    "ratio": 1.33,
-   "rawBytes": 4585591,
+   "rawBytes": 4585590,
    "zip": "umf/BlackWidow_UMF.zip"
   },
   {
-   "bytes": 12311658,
+   "bytes": 12311662,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -2212,7 +2212,7 @@
    "zip": "umf/Bruno_UMF.zip"
   },
   {
-   "bytes": 11513156,
+   "bytes": 11513163,
    "cats": {
     "audio": 113,
     "data": 17,
@@ -2240,7 +2240,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1256033,
+     "bytes": 1256032,
      "ext": "json",
      "path": "Buckus_Asura_UMF/buckus_asura_umf.json"
     },
@@ -2269,11 +2269,11 @@
    "pack": "Buckus's Mugen Characters",
    "preview": "previews/umf/Buckus_Asura_UMF.png",
    "ratio": 1.09,
-   "rawBytes": 12581551,
+   "rawBytes": 12581550,
    "zip": "umf/Buckus_Asura_UMF.zip"
   },
   {
-   "bytes": 6910512,
+   "bytes": 6910520,
    "cats": {
     "audio": 66,
     "data": 17,
@@ -2301,7 +2301,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 785166,
+     "bytes": 785165,
      "ext": "json",
      "path": "Buckus_Axel_UMF/buckus_axel_umf.json"
     },
@@ -2330,11 +2330,11 @@
    "pack": "Buckus's Mugen Characters",
    "preview": "previews/umf/Buckus_Axel_UMF.png",
    "ratio": 1.1,
-   "rawBytes": 7591677,
+   "rawBytes": 7591676,
    "zip": "umf/Buckus_Axel_UMF.zip"
   },
   {
-   "bytes": 8621979,
+   "bytes": 8621984,
    "cats": {
     "audio": 117,
     "data": 11,
@@ -2363,7 +2363,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 2135843,
+     "bytes": 2135842,
      "ext": "json",
      "path": "Buckus_CapAmerica_UMF/buckus_capamerica_umf.json"
     },
@@ -2392,11 +2392,11 @@
    "pack": "Buckus's Mugen Characters",
    "preview": "previews/umf/Buckus_CapAmerica_UMF.png",
    "ratio": 1.22,
-   "rawBytes": 10513053,
+   "rawBytes": 10513052,
    "zip": "umf/Buckus_CapAmerica_UMF.zip"
   },
   {
-   "bytes": 6282173,
+   "bytes": 6282180,
    "cats": {
     "audio": 75,
     "data": 17,
@@ -2425,7 +2425,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 822974,
+     "bytes": 822973,
      "ext": "json",
      "path": "Buckus_Cyclops_UMF/buckus_cyclops_umf.json"
     },
@@ -2454,11 +2454,11 @@
    "pack": "Buckus's Mugen Characters",
    "preview": "previews/umf/Buckus_Cyclops_UMF.png",
    "ratio": 1.11,
-   "rawBytes": 6978717,
+   "rawBytes": 6978716,
    "zip": "umf/Buckus_Cyclops_UMF.zip"
   },
   {
-   "bytes": 5765923,
+   "bytes": 5765928,
    "cats": {
     "audio": 72,
     "data": 17,
@@ -2487,7 +2487,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 938435,
+     "bytes": 938434,
      "ext": "json",
      "path": "Buckus_Dudley_UMF/buckus_dudley_umf.json"
     },
@@ -2516,11 +2516,11 @@
    "pack": "Buckus's Mugen Characters",
    "preview": "previews/umf/Buckus_Dudley_UMF.png",
    "ratio": 1.14,
-   "rawBytes": 6564968,
+   "rawBytes": 6564967,
    "zip": "umf/Buckus_Dudley_UMF.zip"
   },
   {
-   "bytes": 5512340,
+   "bytes": 5512348,
    "cats": {
     "audio": 80,
     "data": 17,
@@ -2548,7 +2548,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 698958,
+     "bytes": 698957,
      "ext": "json",
      "path": "Buckus_Eins_UMF/buckus_eins_umf.json"
     },
@@ -2577,11 +2577,11 @@
    "pack": "Buckus's Mugen Characters",
    "preview": "previews/umf/Buckus_Eins_UMF.png",
    "ratio": 1.11,
-   "rawBytes": 6113176,
+   "rawBytes": 6113175,
    "zip": "umf/Buckus_Eins_UMF.zip"
   },
   {
-   "bytes": 6280399,
+   "bytes": 6280407,
    "cats": {
     "audio": 78,
     "data": 17,
@@ -2609,7 +2609,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 820987,
+     "bytes": 820986,
      "ext": "json",
      "path": "Buckus_Gambit_UMF/buckus_gambit_umf.json"
     },
@@ -2638,11 +2638,11 @@
    "pack": "Buckus's Mugen Characters",
    "preview": "previews/umf/Buckus_Gambit_UMF.png",
    "ratio": 1.11,
-   "rawBytes": 6961633,
+   "rawBytes": 6961632,
    "zip": "umf/Buckus_Gambit_UMF.zip"
   },
   {
-   "bytes": 5480155,
+   "bytes": 5480164,
    "cats": {
     "audio": 71,
     "data": 17,
@@ -2670,7 +2670,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 912433,
+     "bytes": 912432,
      "ext": "json",
      "path": "Buckus_Ghostkick_UMF/buckus_ghostkick_umf.json"
     },
@@ -2699,11 +2699,11 @@
    "pack": "Buckus's Mugen Characters",
    "preview": "previews/umf/Buckus_Ghostkick_UMF.png",
    "ratio": 1.14,
-   "rawBytes": 6271400,
+   "rawBytes": 6271399,
    "zip": "umf/Buckus_Ghostkick_UMF.zip"
   },
   {
-   "bytes": 6694279,
+   "bytes": 6694285,
    "cats": {
     "audio": 58,
     "data": 17,
@@ -2731,7 +2731,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 724569,
+     "bytes": 724568,
      "ext": "json",
      "path": "Buckus_Haggar_UMF/buckus_haggar_umf.json"
     },
@@ -2760,11 +2760,11 @@
    "pack": "Buckus's Mugen Characters",
    "preview": "previews/umf/Buckus_Haggar_UMF.png",
    "ratio": 1.09,
-   "rawBytes": 7318500,
+   "rawBytes": 7318499,
    "zip": "umf/Buckus_Haggar_UMF.zip"
   },
   {
-   "bytes": 5574434,
+   "bytes": 5574441,
    "cats": {
     "audio": 71,
     "data": 17,
@@ -2792,7 +2792,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 810824,
+     "bytes": 810823,
      "ext": "json",
      "path": "Buckus_Marrow_UMF/buckus_marrow_umf.json"
     },
@@ -2821,11 +2821,11 @@
    "pack": "Buckus's Mugen Characters",
    "preview": "previews/umf/Buckus_Marrow_UMF.png",
    "ratio": 1.12,
-   "rawBytes": 6257556,
+   "rawBytes": 6257555,
    "zip": "umf/Buckus_Marrow_UMF.zip"
   },
   {
-   "bytes": 5319880,
+   "bytes": 5319881,
    "cats": {
     "audio": 65,
     "data": 17,
@@ -2853,7 +2853,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 658227,
+     "bytes": 658226,
      "ext": "json",
      "path": "Buckus_Ortega_UMF/buckus_ortega_umf.json"
     },
@@ -2882,11 +2882,11 @@
    "pack": "Buckus's Mugen Characters",
    "preview": "previews/umf/Buckus_Ortega_UMF.png",
    "ratio": 1.1,
-   "rawBytes": 5877918,
+   "rawBytes": 5877917,
    "zip": "umf/Buckus_Ortega_UMF.zip"
   },
   {
-   "bytes": 5012461,
+   "bytes": 5012468,
    "cats": {
     "audio": 63,
     "data": 17,
@@ -2914,7 +2914,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 899782,
+     "bytes": 899781,
      "ext": "json",
      "path": "Buckus_Scorp_UMF/buckus_scorp_umf.json"
     },
@@ -2943,11 +2943,11 @@
    "pack": "Buckus's Mugen Characters",
    "preview": "previews/umf/Buckus_Scorp_UMF.png",
    "ratio": 1.16,
-   "rawBytes": 5794316,
+   "rawBytes": 5794315,
    "zip": "umf/Buckus_Scorp_UMF.zip"
   },
   {
-   "bytes": 7363205,
+   "bytes": 7363210,
    "cats": {
     "audio": 83,
     "data": 17,
@@ -2976,7 +2976,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 903191,
+     "bytes": 903190,
      "ext": "json",
      "path": "Buckus_Sean_UMF/buckus_sean_umf.json"
     },
@@ -3005,11 +3005,11 @@
    "pack": "Buckus's Mugen Characters",
    "preview": "previews/umf/Buckus_Sean_UMF.png",
    "ratio": 1.1,
-   "rawBytes": 8131117,
+   "rawBytes": 8131116,
    "zip": "umf/Buckus_Sean_UMF.zip"
   },
   {
-   "bytes": 5757206,
+   "bytes": 5757213,
    "cats": {
     "audio": 77,
     "data": 17,
@@ -3037,7 +3037,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 857997,
+     "bytes": 857996,
      "ext": "json",
      "path": "Buckus_Tiger_UMF/buckus_tiger_umf.json"
     },
@@ -3066,11 +3066,11 @@
    "pack": "Buckus's Mugen Characters",
    "preview": "previews/umf/Buckus_Tiger_UMF.png",
    "ratio": 1.13,
-   "rawBytes": 6489967,
+   "rawBytes": 6489966,
    "zip": "umf/Buckus_Tiger_UMF.zip"
   },
   {
-   "bytes": 6622216,
+   "bytes": 6622220,
    "cats": {
     "audio": 76,
     "data": 17,
@@ -3098,7 +3098,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1076719,
+     "bytes": 1076718,
      "ext": "json",
      "path": "Buckus_Yang_UMF/buckus_yang_umf.json"
     },
@@ -3127,11 +3127,11 @@
    "pack": "Buckus's Mugen Characters",
    "preview": "previews/umf/Buckus_Yang_UMF.png",
    "ratio": 1.14,
-   "rawBytes": 7566008,
+   "rawBytes": 7566007,
    "zip": "umf/Buckus_Yang_UMF.zip"
   },
   {
-   "bytes": 7545530,
+   "bytes": 7545538,
    "cats": {
     "audio": 73,
     "data": 17,
@@ -3159,7 +3159,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1236505,
+     "bytes": 1236504,
      "ext": "json",
      "path": "Buckus_Yun_UMF/buckus_yun_umf.json"
     },
@@ -3188,11 +3188,11 @@
    "pack": "Buckus's Mugen Characters",
    "preview": "previews/umf/Buckus_Yun_UMF.png",
    "ratio": 1.14,
-   "rawBytes": 8628928,
+   "rawBytes": 8628927,
    "zip": "umf/Buckus_Yun_UMF.zip"
   },
   {
-   "bytes": 6173825,
+   "bytes": 6173958,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -3223,7 +3223,7 @@
      "path": "Byakuren_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 328333,
+     "bytes": 328330,
      "ext": "json",
      "path": "Byakuren_UMF/byakuren.json"
     },
@@ -3247,11 +3247,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Byakuren_UMF.png",
    "ratio": 1.05,
-   "rawBytes": 6510683,
+   "rawBytes": 6510680,
    "zip": "umf/Byakuren_UMF.zip"
   },
   {
-   "bytes": 930640,
+   "bytes": 930638,
    "cats": {
     "audio": 19,
     "data": 6,
@@ -3289,7 +3289,7 @@
      "path": "Cabure_UMF/sprites/model.glb"
     },
     {
-     "bytes": 120834,
+     "bytes": 120835,
      "ext": "json",
      "path": "Cabure_UMF/cabure.json"
     },
@@ -3308,11 +3308,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Cabure_UMF.png",
    "ratio": 2.74,
-   "rawBytes": 2550623,
+   "rawBytes": 2550624,
    "zip": "umf/Cabure_UMF.zip"
   },
   {
-   "bytes": 5326104,
+   "bytes": 5326113,
    "cats": {
     "audio": 69,
     "data": 7,
@@ -3340,7 +3340,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1382998,
+     "bytes": 1382997,
      "ext": "json",
      "path": "CaptainAmerica_UMF/captainamerica_umf.json"
     },
@@ -3369,11 +3369,11 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/CaptainAmerica_UMF.png",
    "ratio": 1.23,
-   "rawBytes": 6528994,
+   "rawBytes": 6528993,
    "zip": "umf/CaptainAmerica_UMF.zip"
   },
   {
-   "bytes": 3927502,
+   "bytes": 3927510,
    "cats": {
     "audio": 71,
     "data": 13,
@@ -3401,7 +3401,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1127748,
+     "bytes": 1127747,
      "ext": "json",
      "path": "Carnage_UMF/carnage_umf.json"
     },
@@ -3430,11 +3430,11 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/Carnage_UMF.png",
    "ratio": 1.26,
-   "rawBytes": 4929529,
+   "rawBytes": 4929528,
    "zip": "umf/Carnage_UMF.zip"
   },
   {
-   "bytes": 12188018,
+   "bytes": 12188023,
    "cats": {
     "audio": 111,
     "data": 11,
@@ -3463,7 +3463,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 533540,
+     "bytes": 533539,
      "ext": "json",
      "path": "Cell_Perfect_Form_UMF/cell_perfect_form_umf.json"
     },
@@ -3492,11 +3492,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Cell_Perfect_Form_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 12584094,
+   "rawBytes": 12584093,
    "zip": "umf/Cell_Perfect_Form_UMF.zip"
   },
   {
-   "bytes": 1837110,
+   "bytes": 1837118,
    "cats": {
     "audio": 82,
     "data": 11,
@@ -3524,7 +3524,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 715857,
+     "bytes": 715856,
      "ext": "json",
      "path": "Choujin_Android16_UMF/choujin_android16_umf.json"
     },
@@ -3553,11 +3553,11 @@
    "pack": "Choujin's Mugen Stuff",
    "preview": "previews/umf/Choujin_Android16_UMF.png",
    "ratio": 1.34,
-   "rawBytes": 2454838,
+   "rawBytes": 2454837,
    "zip": "umf/Choujin_Android16_UMF.zip"
   },
   {
-   "bytes": 1323014,
+   "bytes": 1323020,
    "cats": {
     "audio": 48,
     "data": 7,
@@ -3585,7 +3585,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 826936,
+     "bytes": 826935,
      "ext": "json",
      "path": "Choujin_Biohazard_UMF/choujin_biohazard_umf.json"
     },
@@ -3614,11 +3614,11 @@
    "pack": "Choujin's Mugen Stuff",
    "preview": "previews/umf/Choujin_Biohazard_UMF.png",
    "ratio": 1.56,
-   "rawBytes": 2063912,
+   "rawBytes": 2063911,
    "zip": "umf/Choujin_Biohazard_UMF.zip"
   },
   {
-   "bytes": 2861266,
+   "bytes": 2861272,
    "cats": {
     "audio": 69,
     "data": 17,
@@ -3646,7 +3646,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 765839,
+     "bytes": 765838,
      "ext": "json",
      "path": "Choujin_Bristol_UMF/choujin_bristol_umf.json"
     },
@@ -3675,11 +3675,11 @@
    "pack": "Choujin's Mugen Stuff",
    "preview": "previews/umf/Choujin_Bristol_UMF.png",
    "ratio": 1.22,
-   "rawBytes": 3491944,
+   "rawBytes": 3491943,
    "zip": "umf/Choujin_Bristol_UMF.zip"
   },
   {
-   "bytes": 2180273,
+   "bytes": 2180279,
    "cats": {
     "audio": 90,
     "data": 11,
@@ -3708,7 +3708,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 611123,
+     "bytes": 611122,
      "ext": "json",
      "path": "Choujin_Daimaoh_UMF/choujin_daimaoh_umf.json"
     },
@@ -3737,11 +3737,11 @@
    "pack": "Choujin's Mugen Stuff",
    "preview": "previews/umf/Choujin_Daimaoh_UMF.png",
    "ratio": 1.23,
-   "rawBytes": 2691353,
+   "rawBytes": 2691352,
    "zip": "umf/Choujin_Daimaoh_UMF.zip"
   },
   {
-   "bytes": 1822499,
+   "bytes": 1822502,
    "cats": {
     "audio": 91,
     "data": 13,
@@ -3769,7 +3769,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 827111,
+     "bytes": 827110,
      "ext": "json",
      "path": "Choujin_DrGero_UMF/choujin_drgero_umf.json"
     },
@@ -3798,11 +3798,11 @@
    "pack": "Choujin's Mugen Stuff",
    "preview": "previews/umf/Choujin_DrGero_UMF.png",
    "ratio": 1.39,
-   "rawBytes": 2538933,
+   "rawBytes": 2538932,
    "zip": "umf/Choujin_DrGero_UMF.zip"
   },
   {
-   "bytes": 1862153,
+   "bytes": 1862156,
    "cats": {
     "audio": 88,
     "data": 11,
@@ -3830,7 +3830,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 846773,
+     "bytes": 846772,
      "ext": "json",
      "path": "Choujin_MrSatan_UMF/choujin_mrsatan_umf.json"
     },
@@ -3859,11 +3859,11 @@
    "pack": "Choujin's Mugen Stuff",
    "preview": "previews/umf/Choujin_MrSatan_UMF.png",
    "ratio": 1.4,
-   "rawBytes": 2605940,
+   "rawBytes": 2605939,
    "zip": "umf/Choujin_MrSatan_UMF.zip"
   },
   {
-   "bytes": 14835353,
+   "bytes": 14835360,
    "cats": {
     "audio": 95,
     "data": 11,
@@ -3892,7 +3892,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 817976,
+     "bytes": 817975,
      "ext": "json",
      "path": "Cyclops_UMF/cyclops_umf.json"
     },
@@ -3921,11 +3921,11 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/Cyclops_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 15473838,
+   "rawBytes": 15473837,
    "zip": "umf/Cyclops_UMF.zip"
   },
   {
-   "bytes": 9809163,
+   "bytes": 9809164,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -3956,7 +3956,7 @@
      "path": "Daichi_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 324213,
+     "bytes": 324212,
      "ext": "json",
      "path": "Daichi_UMF/daichi.json"
     },
@@ -3980,11 +3980,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Daichi_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 10096576,
+   "rawBytes": 10096575,
    "zip": "umf/Daichi_UMF.zip"
   },
   {
-   "bytes": 2114217,
+   "bytes": 2114219,
    "cats": {
     "audio": 40,
     "data": 11,
@@ -4045,7 +4045,7 @@
    "zip": "umf/Darkseid_UMF.zip"
   },
   {
-   "bytes": 6728528,
+   "bytes": 6728532,
    "cats": {
     "audio": 191,
     "data": 12,
@@ -4073,7 +4073,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1093827,
+     "bytes": 1093826,
      "ext": "json",
      "path": "Deadpool_UMF/deadpool_umf.json"
     },
@@ -4102,11 +4102,11 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/Deadpool_UMF.png",
    "ratio": 1.13,
-   "rawBytes": 7629082,
+   "rawBytes": 7629081,
    "zip": "umf/Deadpool_UMF.zip"
   },
   {
-   "bytes": 8152096,
+   "bytes": 8152102,
    "cats": {
     "audio": 97,
     "data": 13,
@@ -4135,7 +4135,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 714717,
+     "bytes": 714716,
      "ext": "json",
      "path": "Deidara_UMF/deidara_umf.json"
     },
@@ -4164,11 +4164,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Deidara_UMF.png",
    "ratio": 1.08,
-   "rawBytes": 8769221,
+   "rawBytes": 8769220,
    "zip": "umf/Deidara_UMF.zip"
   },
   {
-   "bytes": 3516585,
+   "bytes": 3516595,
    "cats": {
     "audio": 55,
     "data": 6,
@@ -4196,7 +4196,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1363523,
+     "bytes": 1363522,
      "ext": "json",
      "path": "Doctor_Doom_UMF/doctor_doom_umf.json"
     },
@@ -4225,11 +4225,11 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/Doctor_Doom_UMF.png",
    "ratio": 1.35,
-   "rawBytes": 4737519,
+   "rawBytes": 4737518,
    "zip": "umf/Doctor_Doom_UMF.zip"
   },
   {
-   "bytes": 23054148,
+   "bytes": 23054156,
    "cats": {
     "audio": 143,
     "data": 11,
@@ -4257,7 +4257,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1433799,
+     "bytes": 1433801,
      "ext": "json",
      "path": "DoctorStrange_UMF/doctorstrange_umf.json"
     },
@@ -4286,11 +4286,11 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/DoctorStrange_UMF.png",
    "ratio": 1.05,
-   "rawBytes": 24161530,
+   "rawBytes": 24161532,
    "zip": "umf/DoctorStrange_UMF.zip"
   },
   {
-   "bytes": 5928634,
+   "bytes": 5928646,
    "cats": {
     "audio": 108,
     "data": 5,
@@ -4319,7 +4319,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1251056,
+     "bytes": 1251055,
      "ext": "json",
      "path": "doomsday_UMF/doomsday_umf.json"
     },
@@ -4348,11 +4348,11 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/doomsday_UMF.png",
    "ratio": 1.18,
-   "rawBytes": 7006442,
+   "rawBytes": 7006441,
    "zip": "umf/doomsday_UMF.zip"
   },
   {
-   "bytes": 14147603,
+   "bytes": 14147611,
    "cats": {
     "audio": 118,
     "data": 11,
@@ -4414,7 +4414,7 @@
    "zip": "umf/Freezer_4_Form_UMF.zip"
   },
   {
-   "bytes": 4345990,
+   "bytes": 4345998,
    "cats": {
     "audio": 57,
     "data": 10,
@@ -4443,7 +4443,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 316588,
+     "bytes": 316587,
      "ext": "json",
      "path": "Future_Trunks_UMF/future_trunks_umf.json"
     },
@@ -4472,11 +4472,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Future_Trunks_UMF.png",
    "ratio": 1.06,
-   "rawBytes": 4598671,
+   "rawBytes": 4598670,
    "zip": "umf/Future_Trunks_UMF.zip"
   },
   {
-   "bytes": 10282745,
+   "bytes": 10282743,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -4507,7 +4507,7 @@
      "path": "Garan_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 296780,
+     "bytes": 296779,
      "ext": "json",
      "path": "Garan_UMF/garan.json"
     },
@@ -4531,11 +4531,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Garan_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 10543713,
+   "rawBytes": 10543712,
    "zip": "umf/Garan_UMF.zip"
   },
   {
-   "bytes": 4608621,
+   "bytes": 4608627,
    "cats": {
     "audio": 72,
     "data": 10,
@@ -4563,7 +4563,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 709729,
+     "bytes": 709728,
      "ext": "json",
      "path": "Ghost_Rider_UMF/ghost_rider_umf.json"
     },
@@ -4592,11 +4592,11 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/Ghost_Rider_UMF.png",
    "ratio": 1.12,
-   "rawBytes": 5184253,
+   "rawBytes": 5184252,
    "zip": "umf/Ghost_Rider_UMF.zip"
   },
   {
-   "bytes": 10120201,
+   "bytes": 10120209,
    "cats": {
     "audio": 121,
     "data": 11,
@@ -4625,7 +4625,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 488661,
+     "bytes": 488663,
      "ext": "json",
      "path": "Gohan_Teen_SS2_UMF/gohan_teen_ss2_umf.json"
     },
@@ -4654,11 +4654,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Gohan_Teen_SS2_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 10483828,
+   "rawBytes": 10483830,
    "zip": "umf/Gohan_Teen_SS2_UMF.zip"
   },
   {
-   "bytes": 11886773,
+   "bytes": 11886780,
    "cats": {
     "audio": 124,
     "data": 11,
@@ -4687,7 +4687,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 583730,
+     "bytes": 583731,
      "ext": "json",
      "path": "Gohan_Ultimate_UMF/gohan_ultimate_umf.json"
     },
@@ -4716,7 +4716,7 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Gohan_Ultimate_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 12336300,
+   "rawBytes": 12336301,
    "zip": "umf/Gohan_Ultimate_UMF.zip"
   },
   {
@@ -5278,7 +5278,7 @@
    "zip": "umf/Goku_UI_UMF.zip"
   },
   {
-   "bytes": 13283922,
+   "bytes": 13283929,
    "cats": {
     "audio": 117,
     "data": 5,
@@ -5305,7 +5305,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1324251,
+     "bytes": 1324250,
      "ext": "json",
      "path": "GreenArrow_G_UMF/greenarrow_g_umf.json"
     },
@@ -5334,11 +5334,11 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/GreenArrow_G_UMF.png",
    "ratio": 1.08,
-   "rawBytes": 14371775,
+   "rawBytes": 14371774,
    "zip": "umf/GreenArrow_G_UMF.zip"
   },
   {
-   "bytes": 7155957,
+   "bytes": 7155958,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -5369,7 +5369,7 @@
      "path": "Haruki_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 288847,
+     "bytes": 288844,
      "ext": "json",
      "path": "Haruki_UMF/haruki.json"
     },
@@ -5393,11 +5393,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Haruki_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 7410398,
+   "rawBytes": 7410395,
    "zip": "umf/Haruki_UMF.zip"
   },
   {
-   "bytes": 6554866,
+   "bytes": 6554873,
    "cats": {
     "audio": 98,
     "data": 6,
@@ -5459,7 +5459,7 @@
    "zip": "umf/Hashirama_UMF.zip"
   },
   {
-   "bytes": 5246438,
+   "bytes": 5246445,
    "cats": {
     "audio": 109,
     "data": 12,
@@ -5487,7 +5487,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 814840,
+     "bytes": 814839,
      "ext": "json",
      "path": "Hawkeye_UMF/hawkeye_umf.json"
     },
@@ -5516,11 +5516,11 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/Hawkeye_UMF.png",
    "ratio": 1.13,
-   "rawBytes": 5928282,
+   "rawBytes": 5928281,
    "zip": "umf/Hawkeye_UMF.zip"
   },
   {
-   "bytes": 8067300,
+   "bytes": 8067306,
    "cats": {
     "audio": 94,
     "data": 6,
@@ -5549,7 +5549,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 533121,
+     "bytes": 533120,
      "ext": "json",
      "path": "Hiruzen_UMF/hiruzen_umf.json"
     },
@@ -5578,11 +5578,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Hiruzen_UMF.png",
    "ratio": 1.05,
-   "rawBytes": 8503724,
+   "rawBytes": 8503723,
    "zip": "umf/Hiruzen_UMF.zip"
   },
   {
-   "bytes": 1006141,
+   "bytes": 1013308,
    "cats": {
     "audio": 19,
     "data": 6,
@@ -5638,12 +5638,12 @@
    "name": "Ichigo3D_UMF",
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Ichigo3D_UMF.png",
-   "ratio": 2.56,
+   "ratio": 2.54,
    "rawBytes": 2574680,
    "zip": "umf/Ichigo3D_UMF.zip"
   },
   {
-   "bytes": 5479559,
+   "bytes": 5479564,
    "cats": {
     "audio": 132,
     "data": 6,
@@ -5704,7 +5704,7 @@
    "zip": "umf/IncredibleHulk_UMF.zip"
   },
   {
-   "bytes": 4874920,
+   "bytes": 4874927,
    "cats": {
     "audio": 105,
     "data": 7,
@@ -5733,7 +5733,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 808317,
+     "bytes": 808316,
      "ext": "json",
      "path": "Ironman_UMF/ironman_umf.json"
     },
@@ -5762,11 +5762,11 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/Ironman_UMF.png",
    "ratio": 1.14,
-   "rawBytes": 5533482,
+   "rawBytes": 5533481,
    "zip": "umf/Ironman_UMF.zip"
   },
   {
-   "bytes": 13871683,
+   "bytes": 13871689,
    "cats": {
     "audio": 104,
     "data": 12,
@@ -5795,7 +5795,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 763551,
+     "bytes": 763550,
      "ext": "json",
      "path": "Itachi_UMF/itachi_umf.json"
     },
@@ -5824,11 +5824,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Itachi_UMF.png",
    "ratio": 1.05,
-   "rawBytes": 14510417,
+   "rawBytes": 14510416,
    "zip": "umf/Itachi_UMF.zip"
   },
   {
-   "bytes": 6609755,
+   "bytes": 6609756,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -5859,7 +5859,7 @@
      "path": "Jin_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 305952,
+     "bytes": 305951,
      "ext": "json",
      "path": "Jin_UMF/jin.json"
     },
@@ -5883,11 +5883,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Jin_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 6882987,
+   "rawBytes": 6882986,
    "zip": "umf/Jin_UMF.zip"
   },
   {
-   "bytes": 13204809,
+   "bytes": 13204818,
    "cats": {
     "audio": 101,
     "data": 6,
@@ -5916,7 +5916,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 993282,
+     "bytes": 993281,
      "ext": "json",
      "path": "Jiraiya_UMF/jiraiya_umf.json"
     },
@@ -5945,11 +5945,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Jiraiya_UMF.png",
    "ratio": 1.06,
-   "rawBytes": 14044904,
+   "rawBytes": 14044903,
    "zip": "umf/Jiraiya_UMF.zip"
   },
   {
-   "bytes": 4318188,
+   "bytes": 4318192,
    "cats": {
     "audio": 72,
     "data": 18,
@@ -5977,7 +5977,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1056641,
+     "bytes": 1056640,
      "ext": "json",
      "path": "JohnStewartwil_UMF/johnstewartwil_umf.json"
     },
@@ -6006,11 +6006,11 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/JohnStewartwil_UMF.png",
    "ratio": 1.21,
-   "rawBytes": 5215232,
+   "rawBytes": 5215231,
    "zip": "umf/JohnStewartwil_UMF.zip"
   },
   {
-   "bytes": 9958837,
+   "bytes": 9958834,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -6041,7 +6041,7 @@
      "path": "Kaito_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 328947,
+     "bytes": 328946,
      "ext": "json",
      "path": "Kaito_UMF/kaito.json"
     },
@@ -6065,11 +6065,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Kaito_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 10254611,
+   "rawBytes": 10254610,
    "zip": "umf/Kaito_UMF.zip"
   },
   {
-   "bytes": 8813326,
+   "bytes": 8813325,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -6128,7 +6128,7 @@
    "zip": "umf/Kaname_UMF.zip"
   },
   {
-   "bytes": 11383274,
+   "bytes": 11383284,
    "cats": {
     "audio": 105,
     "data": 11,
@@ -6157,7 +6157,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 499212,
+     "bytes": 499214,
      "ext": "json",
      "path": "Kid_Buu_UMF/kid_buu_umf.json"
     },
@@ -6186,11 +6186,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Kid_Buu_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 11764128,
+   "rawBytes": 11764130,
    "zip": "umf/Kid_Buu_UMF.zip"
   },
   {
-   "bytes": 10801226,
+   "bytes": 10801230,
    "cats": {
     "audio": 103,
     "data": 11,
@@ -6219,7 +6219,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 505944,
+     "bytes": 505943,
      "ext": "json",
      "path": "Krilin_UMF/krilin_umf.json"
     },
@@ -6248,11 +6248,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Krilin_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 11203980,
+   "rawBytes": 11203979,
    "zip": "umf/Krilin_UMF.zip"
   },
   {
-   "bytes": 6167228,
+   "bytes": 6167233,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -6283,7 +6283,7 @@
      "path": "Lian_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 296364,
+     "bytes": 296361,
      "ext": "json",
      "path": "Lian_UMF/lian.json"
     },
@@ -6307,11 +6307,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Lian_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 6429768,
+   "rawBytes": 6429765,
    "zip": "umf/Lian_UMF.zip"
   },
   {
-   "bytes": 15901539,
+   "bytes": 15901556,
    "cats": {
     "audio": 126,
     "data": 5,
@@ -6340,7 +6340,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1082141,
+     "bytes": 1082142,
      "ext": "json",
      "path": "Madara_Revived_UMF/madara_revived_umf.json"
     },
@@ -6369,11 +6369,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Madara_Revived_UMF.png",
    "ratio": 1.06,
-   "rawBytes": 16831135,
+   "rawBytes": 16831136,
    "zip": "umf/Madara_Revived_UMF.zip"
   },
   {
-   "bytes": 7662983,
+   "bytes": 7662989,
    "cats": {
     "audio": 123,
     "data": 11,
@@ -6401,7 +6401,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1154155,
+     "bytes": 1154154,
      "ext": "json",
      "path": "Magneto_UMF/magneto_umf.json"
     },
@@ -6430,11 +6430,11 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/Magneto_UMF.png",
    "ratio": 1.12,
-   "rawBytes": 8616440,
+   "rawBytes": 8616439,
    "zip": "umf/Magneto_UMF.zip"
   },
   {
-   "bytes": 7412628,
+   "bytes": 7412632,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -6493,7 +6493,7 @@
    "zip": "umf/Marlow_UMF.zip"
   },
   {
-   "bytes": 7852750,
+   "bytes": 7852753,
    "cats": {
     "audio": 104,
     "data": 16,
@@ -6532,7 +6532,7 @@
      "path": "Minato_UMF/sprites/s9017_51.png"
     },
     {
-     "bytes": 813481,
+     "bytes": 813480,
      "ext": "json",
      "path": "Minato_UMF/minato_umf.json"
     },
@@ -6551,11 +6551,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Minato_UMF.png",
    "ratio": 1.09,
-   "rawBytes": 8568612,
+   "rawBytes": 8568611,
    "zip": "umf/Minato_UMF.zip"
   },
   {
-   "bytes": 12986654,
+   "bytes": 12986662,
    "cats": {
     "audio": 131,
     "data": 12,
@@ -6584,7 +6584,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 745939,
+     "bytes": 745938,
      "ext": "json",
      "path": "MvC2_Cyborg_UMF/mvc2_cyborg_umf.json"
     },
@@ -6613,11 +6613,11 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/MvC2_Cyborg_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 13529752,
+   "rawBytes": 13529751,
    "zip": "umf/MvC2_Cyborg_UMF.zip"
   },
   {
-   "bytes": 24915737,
+   "bytes": 24915742,
    "cats": {
     "audio": 108,
     "data": 5,
@@ -6645,7 +6645,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1222945,
+     "bytes": 1222944,
      "ext": "json",
      "path": "MvC2_Iori_UMF/mvc2_iori_umf.json"
     },
@@ -6674,11 +6674,11 @@
    "pack": "Ferchogt X's Mugen Characters",
    "preview": "previews/umf/MvC2_Iori_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 25859167,
+   "rawBytes": 25859166,
    "zip": "umf/MvC2_Iori_UMF.zip"
   },
   {
-   "bytes": 15350507,
+   "bytes": 15350515,
    "cats": {
     "audio": 87,
     "data": 12,
@@ -6707,7 +6707,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1157917,
+     "bytes": 1157916,
      "ext": "json",
      "path": "MvC2_Sonson_UMF/mvc2_sonson_umf.json"
     },
@@ -6736,11 +6736,11 @@
    "pack": "Ferchogt X's Mugen Characters",
    "preview": "previews/umf/MvC2_Sonson_UMF.png",
    "ratio": 1.06,
-   "rawBytes": 16246477,
+   "rawBytes": 16246476,
    "zip": "umf/MvC2_Sonson_UMF.zip"
   },
   {
-   "bytes": 3399131,
+   "bytes": 3399139,
    "cats": {
     "audio": 82,
     "data": 11,
@@ -6768,7 +6768,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 580400,
+     "bytes": 580399,
      "ext": "json",
      "path": "MvC_DeathstrokeEO_UMF/mvc_deathstrokeeo_umf.json"
     },
@@ -6797,11 +6797,11 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/MvC_DeathstrokeEO_UMF.png",
    "ratio": 1.15,
-   "rawBytes": 3901371,
+   "rawBytes": 3901370,
    "zip": "umf/MvC_DeathstrokeEO_UMF.zip"
   },
   {
-   "bytes": 8295145,
+   "bytes": 8295150,
    "cats": {
     "audio": 84,
     "data": 14,
@@ -6829,7 +6829,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 562616,
+     "bytes": 562615,
      "ext": "json",
      "path": "MvC_Harley_Quinn_UMF/mvc_harley_quinn_umf.json"
     },
@@ -6858,11 +6858,11 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/MvC_Harley_Quinn_UMF.png",
    "ratio": 1.05,
-   "rawBytes": 8742933,
+   "rawBytes": 8742932,
    "zip": "umf/MvC_Harley_Quinn_UMF.zip"
   },
   {
-   "bytes": 8284025,
+   "bytes": 8284032,
    "cats": {
     "audio": 120,
     "data": 6,
@@ -6891,7 +6891,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 681708,
+     "bytes": 681707,
      "ext": "json",
      "path": "Naruto_Sennin_UMF/naruto_sennin_umf.json"
     },
@@ -6920,11 +6920,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Naruto_Sennin_UMF.png",
    "ratio": 1.07,
-   "rawBytes": 8852819,
+   "rawBytes": 8852818,
    "zip": "umf/Naruto_Sennin_UMF.zip"
   },
   {
-   "bytes": 13376993,
+   "bytes": 13376999,
    "cats": {
     "audio": 135,
     "data": 6,
@@ -6953,7 +6953,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 870340,
+     "bytes": 870339,
      "ext": "json",
      "path": "Naruto_Start_UMF/naruto_start_umf.json"
     },
@@ -6982,11 +6982,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Naruto_Start_UMF.png",
    "ratio": 1.05,
-   "rawBytes": 14095854,
+   "rawBytes": 14095853,
    "zip": "umf/Naruto_Start_UMF.zip"
   },
   {
-   "bytes": 1624113,
+   "bytes": 1624120,
    "cats": {
     "audio": 80,
     "data": 16,
@@ -7015,7 +7015,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 575523,
+     "bytes": 575522,
      "ext": "json",
      "path": "Nightwing_MvC_UMF/nightwing_mvc_umf.json"
     },
@@ -7044,7 +7044,7 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/Nightwing_MvC_UMF.png",
    "ratio": 1.32,
-   "rawBytes": 2136929,
+   "rawBytes": 2136928,
    "zip": "umf/Nightwing_MvC_UMF.zip"
   },
   {
@@ -7343,7 +7343,7 @@
    "zip": "umf/NPC_Spitfire_UMF.zip"
   },
   {
-   "bytes": 7941347,
+   "bytes": 7941355,
    "cats": {
     "audio": 95,
     "data": 6,
@@ -7372,7 +7372,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 546749,
+     "bytes": 546748,
      "ext": "json",
      "path": "Obito_UMF/obito_umf.json"
     },
@@ -7401,11 +7401,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Obito_UMF.png",
    "ratio": 1.06,
-   "rawBytes": 8398622,
+   "rawBytes": 8398621,
    "zip": "umf/Obito_UMF.zip"
   },
   {
-   "bytes": 7699831,
+   "bytes": 7699837,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -7436,7 +7436,7 @@
      "path": "Oboro_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 360308,
+     "bytes": 360307,
      "ext": "json",
      "path": "Oboro_UMF/oboro.json"
     },
@@ -7460,11 +7460,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Oboro_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 8022090,
+   "rawBytes": 8022089,
    "zip": "umf/Oboro_UMF.zip"
   },
   {
-   "bytes": 6131916,
+   "bytes": 6131920,
    "cats": {
     "audio": 92,
     "data": 6,
@@ -7493,7 +7493,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 664505,
+     "bytes": 664504,
      "ext": "json",
      "path": "Orochimaru_UMF/orochimaru_umf.json"
     },
@@ -7522,11 +7522,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Orochimaru_UMF.png",
    "ratio": 1.09,
-   "rawBytes": 6691283,
+   "rawBytes": 6691282,
    "zip": "umf/Orochimaru_UMF.zip"
   },
   {
-   "bytes": 10069248,
+   "bytes": 10069255,
    "cats": {
     "audio": 99,
     "data": 6,
@@ -7555,7 +7555,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 826915,
+     "bytes": 826914,
      "ext": "json",
      "path": "Pain_UMF/pain_umf.json"
     },
@@ -7584,11 +7584,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Pain_UMF.png",
    "ratio": 1.07,
-   "rawBytes": 10773698,
+   "rawBytes": 10773697,
    "zip": "umf/Pain_UMF.zip"
   },
   {
-   "bytes": 9376941,
+   "bytes": 9376950,
    "cats": {
     "audio": 98,
     "data": 11,
@@ -7617,7 +7617,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 517844,
+     "bytes": 517843,
      "ext": "json",
      "path": "Piccolo_UMF/piccolo_umf.json"
     },
@@ -7646,11 +7646,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Piccolo_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 9785426,
+   "rawBytes": 9785425,
    "zip": "umf/Piccolo_UMF.zip"
   },
   {
-   "bytes": 11398212,
+   "bytes": 11398219,
    "cats": {
     "audio": 135,
     "data": 6,
@@ -7679,7 +7679,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 780625,
+     "bytes": 780624,
      "ext": "json",
      "path": "Sasuke_Akatsuki_UMF/sasuke_akatsuki_umf.json"
     },
@@ -7708,11 +7708,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Sasuke_Akatsuki_UMF.png",
    "ratio": 1.06,
-   "rawBytes": 12042374,
+   "rawBytes": 12042373,
    "zip": "umf/Sasuke_Akatsuki_UMF.zip"
   },
   {
-   "bytes": 23429329,
+   "bytes": 23429338,
    "cats": {
     "audio": 130,
     "data": 12,
@@ -7741,7 +7741,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 948409,
+     "bytes": 948410,
      "ext": "json",
      "path": "Shazam_G_UMF/shazam_g_umf.json"
     },
@@ -7770,11 +7770,11 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/Shazam_G_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 24139937,
+   "rawBytes": 24139938,
    "zip": "umf/Shazam_G_UMF.zip"
   },
   {
-   "bytes": 11194970,
+   "bytes": 11194971,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -7805,7 +7805,7 @@
      "path": "Shion_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 322631,
+     "bytes": 322630,
      "ext": "json",
      "path": "Shion_UMF/shion.json"
     },
@@ -7829,11 +7829,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Shion_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 11475386,
+   "rawBytes": 11475385,
    "zip": "umf/Shion_UMF.zip"
   },
   {
-   "bytes": 8737919,
+   "bytes": 8737923,
    "cats": {
     "audio": 143,
     "data": 6,
@@ -7861,7 +7861,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 2077737,
+     "bytes": 2077739,
      "ext": "json",
      "path": "Silver_surfer_UMF/silver_surfer_umf.json"
     },
@@ -7890,11 +7890,11 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/Silver_surfer_UMF.png",
    "ratio": 1.21,
-   "rawBytes": 10537756,
+   "rawBytes": 10537758,
    "zip": "umf/Silver_surfer_UMF.zip"
   },
   {
-   "bytes": 7561093,
+   "bytes": 7561099,
    "cats": {
     "audio": 162,
     "data": 10,
@@ -7923,7 +7923,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1686747,
+     "bytes": 1686746,
      "ext": "json",
      "path": "Spiderman_UMF/spiderman_umf.json"
     },
@@ -7952,11 +7952,11 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/Spiderman_UMF.png",
    "ratio": 1.19,
-   "rawBytes": 8971540,
+   "rawBytes": 8971539,
    "zip": "umf/Spiderman_UMF.zip"
   },
   {
-   "bytes": 9373622,
+   "bytes": 9373625,
    "cats": {
     "audio": 118,
     "data": 11,
@@ -7984,7 +7984,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1485052,
+     "bytes": 1485051,
      "ext": "json",
      "path": "Storm_UMF/storm_umf.json"
     },
@@ -8013,11 +8013,11 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/Storm_UMF.png",
    "ratio": 1.14,
-   "rawBytes": 10654354,
+   "rawBytes": 10654353,
    "zip": "umf/Storm_UMF.zip"
   },
   {
-   "bytes": 2849246,
+   "bytes": 2849256,
    "cats": {
     "audio": 87,
     "data": 11,
@@ -8045,7 +8045,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 864463,
+     "bytes": 864464,
      "ext": "json",
      "path": "Supergirl_UMF/supergirl_umf.json"
     },
@@ -8074,11 +8074,11 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/Supergirl_UMF.png",
    "ratio": 1.26,
-   "rawBytes": 3587480,
+   "rawBytes": 3587481,
    "zip": "umf/Supergirl_UMF.zip"
   },
   {
-   "bytes": 11193052,
+   "bytes": 11193061,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -8109,7 +8109,7 @@
      "path": "Suzume_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 309603,
+     "bytes": 309602,
      "ext": "json",
      "path": "Suzume_UMF/suzume.json"
     },
@@ -8133,11 +8133,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Suzume_UMF.png",
    "ratio": 1.02,
-   "rawBytes": 11463693,
+   "rawBytes": 11463692,
    "zip": "umf/Suzume_UMF.zip"
   },
   {
-   "bytes": 11850354,
+   "bytes": 11850355,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -8168,7 +8168,7 @@
      "path": "Sylene_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 267079,
+     "bytes": 267078,
      "ext": "json",
      "path": "Sylene_UMF/sylene.json"
     },
@@ -8192,11 +8192,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Sylene_UMF.png",
    "ratio": 1.02,
-   "rawBytes": 12083892,
+   "rawBytes": 12083891,
    "zip": "umf/Sylene_UMF.zip"
   },
   {
-   "bytes": 17753132,
+   "bytes": 17753138,
    "cats": {
     "audio": 124,
     "data": 18,
@@ -8225,7 +8225,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 1156468,
+     "bytes": 1156469,
      "ext": "json",
      "path": "Thanos_UMF/thanos_umf.json"
     },
@@ -8254,11 +8254,11 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/Thanos_UMF.png",
    "ratio": 1.05,
-   "rawBytes": 18689471,
+   "rawBytes": 18689472,
    "zip": "umf/Thanos_UMF.zip"
   },
   {
-   "bytes": 3369032,
+   "bytes": 3369039,
    "cats": {
     "audio": 57,
     "data": 11,
@@ -8286,7 +8286,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 440074,
+     "bytes": 440073,
      "ext": "json",
      "path": "The_Joker_UMF/the_joker_umf.json"
     },
@@ -8315,11 +8315,11 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/The_Joker_UMF.png",
    "ratio": 1.11,
-   "rawBytes": 3726958,
+   "rawBytes": 3726957,
    "zip": "umf/The_Joker_UMF.zip"
   },
   {
-   "bytes": 5254988,
+   "bytes": 5254995,
    "cats": {
     "audio": 105,
     "data": 17,
@@ -8348,7 +8348,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 562799,
+     "bytes": 562798,
      "ext": "json",
      "path": "TheFlashnew52_UMF/theflashnew52_umf.json"
     },
@@ -8377,11 +8377,11 @@
    "pack": "DC Comics Mugenation Project",
    "preview": "previews/umf/TheFlashnew52_UMF.png",
    "ratio": 1.09,
-   "rawBytes": 5719827,
+   "rawBytes": 5719826,
    "zip": "umf/TheFlashnew52_UMF.zip"
   },
   {
-   "bytes": 10630627,
+   "bytes": 10630634,
    "cats": {
     "audio": 92,
     "data": 6,
@@ -8410,7 +8410,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 508200,
+     "bytes": 508199,
      "ext": "json",
      "path": "Tobirama_UMF/tobirama_umf.json"
     },
@@ -8439,11 +8439,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Tobirama_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 11041133,
+   "rawBytes": 11041132,
    "zip": "umf/Tobirama_UMF.zip"
   },
   {
-   "bytes": 12456884,
+   "bytes": 12456888,
    "cats": {
     "audio": 109,
     "data": 11,
@@ -8505,7 +8505,7 @@
    "zip": "umf/Trunks_Future_SS_UMF.zip"
   },
   {
-   "bytes": 7374325,
+   "bytes": 7374332,
    "cats": {
     "audio": 82,
     "data": 6,
@@ -8534,7 +8534,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 746607,
+     "bytes": 746606,
      "ext": "json",
      "path": "Tsunade_UMF/tsunade_umf.json"
     },
@@ -8563,11 +8563,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Tsunade_UMF.png",
    "ratio": 1.09,
-   "rawBytes": 8017870,
+   "rawBytes": 8017869,
    "zip": "umf/Tsunade_UMF.zip"
   },
   {
-   "bytes": 9935522,
+   "bytes": 9935518,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -8598,7 +8598,7 @@
      "path": "Valdric_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 275446,
+     "bytes": 275445,
      "ext": "json",
      "path": "Valdric_UMF/valdric.json"
     },
@@ -8622,11 +8622,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Valdric_UMF.png",
    "ratio": 1.02,
-   "rawBytes": 10176333,
+   "rawBytes": 10176332,
    "zip": "umf/Valdric_UMF.zip"
   },
   {
-   "bytes": 1342153,
+   "bytes": 1342157,
    "cats": {
     "audio": 35,
     "data": 17,
@@ -8655,7 +8655,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 544743,
+     "bytes": 544744,
      "ext": "json",
      "path": "Vegeta_HD3_UMF/vegeta_hd3_umf.json"
     },
@@ -8684,11 +8684,11 @@
    "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
    "preview": "previews/umf/Vegeta_HD3_UMF.png",
    "ratio": 1.34,
-   "rawBytes": 1797966,
+   "rawBytes": 1797967,
    "zip": "umf/Vegeta_HD3_UMF.zip"
   },
   {
-   "bytes": 859196,
+   "bytes": 859197,
    "cats": {
     "audio": 35,
     "data": 20,
@@ -8717,7 +8717,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 255194,
+     "bytes": 255195,
      "ext": "json",
      "path": "Vegeta_HD_UMF/vegeta_hd_umf.json"
     },
@@ -8746,11 +8746,11 @@
    "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
    "preview": "previews/umf/Vegeta_HD_UMF.png",
    "ratio": 1.25,
-   "rawBytes": 1076312,
+   "rawBytes": 1076313,
    "zip": "umf/Vegeta_HD_UMF.zip"
   },
   {
-   "bytes": 11262530,
+   "bytes": 11262534,
    "cats": {
     "audio": 111,
     "data": 11,
@@ -8779,7 +8779,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 527486,
+     "bytes": 527485,
      "ext": "json",
      "path": "Vegeta_Majin_UMF/vegeta_majin_umf.json"
     },
@@ -8808,11 +8808,11 @@
    "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
    "preview": "previews/umf/Vegeta_Majin_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 11661183,
+   "rawBytes": 11661182,
    "zip": "umf/Vegeta_Majin_UMF.zip"
   },
   {
-   "bytes": 1347142,
+   "bytes": 1347146,
    "cats": {
     "audio": 35,
     "data": 17,
@@ -8841,7 +8841,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 499784,
+     "bytes": 499785,
      "ext": "json",
      "path": "Vegeta_SSJ4_UMF/vegeta_ssj4_umf.json"
     },
@@ -8870,11 +8870,11 @@
    "pack": "Vegeta HD por OverMind (enviado pelo dono do repositório)",
    "preview": "previews/umf/Vegeta_SSJ4_UMF.png",
    "ratio": 1.31,
-   "rawBytes": 1759576,
+   "rawBytes": 1759577,
    "zip": "umf/Vegeta_SSJ4_UMF.zip"
   },
   {
-   "bytes": 29390230,
+   "bytes": 29390237,
    "cats": {
     "audio": 95,
     "data": 9,
@@ -8903,7 +8903,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 878599,
+     "bytes": 878598,
      "ext": "json",
      "path": "Venom_UMF/venom_umf.json"
     },
@@ -8932,11 +8932,11 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/Venom_UMF.png",
    "ratio": 1.02,
-   "rawBytes": 30080089,
+   "rawBytes": 30080088,
    "zip": "umf/Venom_UMF.zip"
   },
   {
-   "bytes": 642915,
+   "bytes": 642914,
    "cats": {
     "audio": 19,
     "data": 6,
@@ -8969,7 +8969,7 @@
      "path": "Vespera_UMF/sprites/model.glb"
     },
     {
-     "bytes": 119819,
+     "bytes": 119818,
      "ext": "json",
      "path": "Vespera_UMF/vespera.json"
     },
@@ -8993,11 +8993,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Vespera_UMF.png",
    "ratio": 2.16,
-   "rawBytes": 1390475,
+   "rawBytes": 1390474,
    "zip": "umf/Vespera_UMF.zip"
   },
   {
-   "bytes": 6778985,
+   "bytes": 6778983,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -9028,7 +9028,7 @@
      "path": "Volta_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 309595,
+     "bytes": 309594,
      "ext": "json",
      "path": "Volta_UMF/volta.json"
     },
@@ -9052,11 +9052,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Volta_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 7053003,
+   "rawBytes": 7053002,
    "zip": "umf/Volta_UMF.zip"
   },
   {
-   "bytes": 4746545,
+   "bytes": 4746554,
    "cats": {
     "audio": 81,
     "data": 6,
@@ -9084,7 +9084,7 @@
    "kind": "umf",
    "largest": [
     {
-     "bytes": 734248,
+     "bytes": 734247,
      "ext": "json",
      "path": "Wolverine_UMF/wolverine_umf.json"
     },
@@ -9113,7 +9113,7 @@
    "pack": "Marvel Mugenation Project 2021",
    "preview": "previews/umf/Wolverine_UMF.png",
    "ratio": 1.13,
-   "rawBytes": 5345269,
+   "rawBytes": 5345268,
    "zip": "umf/Wolverine_UMF.zip"
   }
  ]

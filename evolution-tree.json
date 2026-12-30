@@ -274,14 +274,14 @@
    ]
   },
   {
-   "bytes": 13463879,
+   "bytes": 13463888,
    "id": "Vegeta_HD",
    "name": "Cadeia do Vegeta",
    "power": 3000,
    "steps": [
     {
      "accent": "#8ad8ff",
-     "bytes": 859196,
+     "bytes": 859197,
      "color": "#8ad8ff",
      "cost_to_end": 1000,
      "cost_to_here": 0,
@@ -298,14 +298,14 @@
      "remaining": 1000,
      "required": false,
      "series": "",
-     "sha256": "5e577df8d757f3c26b07131bb58c287952a420b1e95f786eef40082f6c42e5cd",
+     "sha256": "fed6757c1e397497fc958ea0b5c2122b0f65b254302928478772dc08934d6f2a",
      "title": "Vegeta HD",
      "zip": "umf/Vegeta_HD_UMF.zip"
     },
     {
      "accent": "#ffd24a",
      "attack": 1.0,
-     "bytes": 11262530,
+     "bytes": 11262534,
      "color": "#c83aff",
      "cost": 400,
      "cost_to_end": 1000,
@@ -337,14 +337,14 @@
      "remaining": 1000,
      "required": true,
      "series": "",
-     "sha256": "ebc72a842826d031b36433a0502d75351bd0e69120ea24a363cc52828fdd1e98",
+     "sha256": "24cbb28a429e7eef0ca0a52aae52796e7c81bc114fad221ec1817f2ba831823b",
      "title": "Majin Vegeta",
      "zip": "umf/Vegeta_Majin_UMF.zip"
     },
     {
      "accent": "#ffd24a",
      "attack": 0.8,
-     "bytes": 1342153,
+     "bytes": 1342157,
      "color": "#ff4a3a",
      "cost": 600,
      "cost_to_end": 0,
@@ -370,7 +370,7 @@
      "remaining": 0,
      "required": true,
      "series": "",
-     "sha256": "4caab1da7ce64f1011911f9478e2b0bd5f34c7bd221e9d12ca2e6b4f36b94e9a",
+     "sha256": "f5c800e13ef4dbeffb5243b6bce287a78d17a32da6a9ee9f1a559a2118224854",
      "title": "Vegeta HD 3.0",
      "zip": "umf/Vegeta_HD3_UMF.zip"
     }
@@ -3741,7 +3741,7 @@
   }
  ],
  "totals": {
-  "chain_bytes": 83787124,
+  "chain_bytes": 83787133,
   "chain_zips": 11,
   "chains": 2,
   "cost_overrides": 1,
