@@ -1,7 +1,7 @@
 {
  "generated_by": "tools/pack_atlas.py",
  "zips": 158,
- "bytes": 1026796433,
+ "bytes": 1026795419,
  "packs": [
   {
    "name": "Dragon Ball x Naruto Storm Budokai Mugen",
@@ -174,7 +174,7 @@
    "short": "Choujin",
    "url": "https://archive.org/details/choujin-mugen-stuff",
    "zips": 18,
-   "bytes": 12914573,
+   "bytes": 12913559,
    "kinds": {
     "stages": {
      "zips": 12,
@@ -182,7 +182,7 @@
     },
     "umf": {
      "zips": 6,
-     "bytes": 11886347
+     "bytes": 11885333
     }
    },
    "music": 0,

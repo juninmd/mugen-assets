@@ -4310,7 +4310,7 @@
     "d": 0,
     "i": "~F, D, DF, x",
     "k": "special",
-    "n": "Virus Leak"
+    "n": "Burning Dead"
    },
    {
     "c": 500,
@@ -4318,19 +4318,6 @@
     "i": "~F, D, DF, y",
     "k": "special",
     "n": "Dead Cell Regrowth"
-   },
-   {
-    "d": 0,
-    "i": "~B, D, DB, x",
-    "k": "special",
-    "n": "Biohazard Horde Umbra Lance"
-   },
-   {
-    "c": 1000,
-    "d": 0,
-    "i": "~D, DF, F, b+c",
-    "k": "super",
-    "n": "Biohazard Horde Umbra Judgement"
    }
   ],
   "series": "Capcom",

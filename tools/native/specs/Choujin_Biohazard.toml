@@ -30,20 +30,70 @@ trigger1 = command = "m_ult_tyrant_unleashed"
 trigger2 = command = "m_undead_march"
 trigger3 = command = "m_cerberus_pack"
 trigger4 = command = "m_crow_flock"
-trigger5 = command = "m_virus_leak"
+trigger5 = command = "m_burning_dead"
 trigger6 = command = "m_contagion_cloud"
 trigger7 = command = "m_quarantine_breach"
 trigger8 = command = "m_dead_cell_regrowth"
 statetype = S
 ignorehitpause = 1
+
+[State -2, the machine calls the dead]
+type = ChangeState
+triggerall = !IsHelper && AILevel > 0 && RoundState = 2 && StateNo = 0 && ctrl && Life > 0
+triggerall = NumHelper(1300) = 0 && NumHelper <= 5
+trigger1 = NumHelper(1000) = 0 && Random < 60
+trigger2 = NumHelper(1000) < 2 + AILevel / 3 && Random < 12
+value = 1000
+
+[State -2, the machine calls the burning dead]
+type = ChangeState
+triggerall = !IsHelper && AILevel > 0 && RoundState = 2 && StateNo = 0 && ctrl && Life > 0
+triggerall = NumHelper(1300) = 0 && NumHelper <= 5
+triggerall = Var(1) = 1 || Life <= LifeMax / 2
+trigger1 = NumHelper(1500) = 0 && Random < 6
+value = 1500
+
+[State -2, the machine calls a dog]
+type = ChangeState
+triggerall = !IsHelper && AILevel > 0 && RoundState = 2 && StateNo = 0 && ctrl && Life > 0
+triggerall = NumHelper(1300) = 0 && NumHelper <= 5
+triggerall = Var(1) = 1 || Life <= LifeMax / 2
+trigger1 = NumHelper(1100) = 0 && Random < 6
+value = 1100
+
+[State -2, the machine calls a crow]
+type = ChangeState
+triggerall = !IsHelper && AILevel > 0 && RoundState = 2 && StateNo = 0 && ctrl && Life > 0
+triggerall = NumHelper(1300) = 0 && NumHelper <= 5
+triggerall = Var(1) = 1 || Life <= LifeMax / 2
+trigger1 = NumHelper(1200) = 0 && Random < 6
+value = 1200
+
+[State -2, the Tyrant heals the horde and never wounds it]
+type = LifeSet
+triggerall = !IsHelper && NumHelper(1300) && Var(20) > 1000
+trigger1 = Helper(1300), StateNo = 1300 && Helper(1300), AnimElem = 15
+value = Var(20)
+
+[State -2, the life the horde had]
+type = VarSet
+triggerall = !IsHelper
+trigger1 = 1
+v = 20
+value = Life
+
+[State -2, the Tyrant is tougher than the horde]
+type = DefenceMulSet
+trigger1 = !IsHelper && NumHelper(1300)
+value = 1.5
 '''
 specials = [
-  { do = "clones", name = "Cerberus Pack", pose = "none", body = 1120, n = 2, speed = 6, from = "back", time = 90 },
-  { do = "shot", name = "Crow Flock", pose = "none", body = 1220, n = 3, speed = 6, fan = 1.2, from = "back" },
-  { do = "pillar", name = "Virus Leak", pose = "none", size = 26 },
+  { do = "summon", name = "Cerberus Pack", pose = "none", who = [[1100, 1110, "CERBERUS"], [1100, 1110, "CERBERUS"]] },
+  { do = "summon", name = "Crow Flock", pose = "none", fly = ["CROW"], who = [[1200, 1210, "CROW"], [1200, 1210, "CROW"], [1200, 1210, "CROW"]] },
+  { do = "summon", name = "Burning Dead", pose = "none", who = [[1500, 1510, "Zombie3"]] },
 ]
-super = { do = "clones", name = "Undead March", pose = "none", body = 1010, n = 5, speed = 3, from = "back", time = 150 }
-ultimate = { do = "clones", name = "Tyrant Unleashed", pose = "none", body = 1310, n = 3, speed = 5, from = "back", time = 110 }
+super = { do = "summon", name = "Undead March", pose = "none", who = [[1000, 1010, "Zombie1"], [1000, 1410, "Zombie2"], [1000, 1410, "Zombie2"], [1000, 1010, "Zombie1"]] }
+ultimate = { do = "summon", name = "Tyrant Unleashed", pose = "none", only = true, room = 95, who = [[1300, 1300, "TYRANT"]] }
 
 [balance]
 archetype = "zoner"
@@ -51,5 +101,3 @@ life = 1000
 attack = 98
 defense = 100
 meterRegen = 0.32
-newSpecial = "Biohazard Horde Umbra Lance"
-newSuper = "Biohazard Horde Umbra Judgement"

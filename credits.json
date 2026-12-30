@@ -1049,7 +1049,7 @@
    "zips": 15
   },
   {
-   "bytes": 11886347,
+   "bytes": 11885333,
    "items": [
     {
      "bytes": 1837118,
@@ -1062,7 +1062,7 @@
      "zip": "umf/Choujin_Android16_UMF.zip"
     },
     {
-     "bytes": 1323020,
+     "bytes": 1322006,
      "id": "umf/Choujin_Biohazard_UMF",
      "kind": "umf",
      "name": "Choujin_Biohazard_UMF",
@@ -2690,7 +2690,7 @@
    "authors": [
     "CHOUJIN"
    ],
-   "bytes": 12914573,
+   "bytes": 12913559,
    "covers": [
     "previews/stages/Choujin_Armageddon.png",
     "previews/umf/Choujin_Android16_UMF.png",
@@ -2769,7 +2769,7 @@
   }
  ],
  "totals": {
-  "bytes": 1026796433,
+  "bytes": 1026795419,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,

@@ -176,6 +176,23 @@ class Moves(Kit):
         if spec.get("drain"):
             self.add_life(spec["drain"], f"AnimElem = {off} && NumTarget")
 
+    def do_summon(self, spec):
+        """Creatures of the author himself, each one with a body that can be seen and struck: `who` lists [id, state, name]."""
+        who, room = spec["who"], spec.get("room", 7)
+        if self.tier == "special":
+            self.move["cost"] = 0
+        at, _ = self.release(spec, repeat=len(who), every=9)
+        state = f"@move({self.ref})"
+        for n, (ident, first, name) in enumerate(who):
+            height = "enemy, Const(size.head.pos.y)" if spec.get("fly") and name in spec["fly"] else "0"
+            self.script.append("\n".join([
+                f"[State -2, {self.ref} {n + 1}]", "type = Helper", f"triggerall = !IsHelper && NumHelper <= {room}",
+                *([f"triggerall = NumHelper({ident}) = 0"] if spec.get("only") else []),
+                f"trigger1 = (StateNo = {state} || StateNo = {state} + 20000) && AnimElem = {at + n}",
+                f"id = {ident}", f'name = "{name}"', f"stateno = {first}", f"pos = {-20 * (n // 2)}, {height}",
+                "postype = " + ("p1" if spec.get("only") else ("back", "front")[n % 2]),
+                "helpertype = normal", "keyctrl = 0", "ownpal = 1", "size.xscale = .83", ""]))
+
     def do_heal(self, spec):
         self.self_boost(spec, "LifeAdd", spec.get("amount", 120), 1000)
 
