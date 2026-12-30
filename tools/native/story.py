@@ -5,7 +5,7 @@ import tomllib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STORIES, BONDS = os.path.join(HERE, "stories"), os.path.join(HERE, "bonds")
-CAST = {"shot", "wave", "beam", "pillar", "bolt", "rain", "nova", "clones", "heal", "power"}
+CAST = {"summon", "shot", "wave", "beam", "pillar", "bolt", "rain", "nova", "clones", "heal", "power"}
 STRIKE = {"rush", "rise", "blink", "counter", "throw"}
 KINDS = {"rival", "enemy", "family", "friend", "mentor", "teammate", "love"}
 AURAS = {"fire", "ice", "lightning", "water", "earth", "wind", "dark", "light"}

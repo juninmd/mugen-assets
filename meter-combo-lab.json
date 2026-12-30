@@ -4467,7 +4467,7 @@
      "i": "~F, D, DF, x",
      "id": 4,
      "k": "special",
-     "n": "Virus Leak"
+     "n": "Burning Dead"
     },
     {
      "c": 500,
@@ -4476,22 +4476,6 @@
      "id": 5,
      "k": "special",
      "n": "Dead Cell Regrowth"
-    },
-    {
-     "c": 0,
-     "d": 0.0,
-     "i": "~B, D, DB, x",
-     "id": 6,
-     "k": "special",
-     "n": "Biohazard Horde Umbra Lance"
-    },
-    {
-     "c": 1000,
-     "d": 0.0,
-     "i": "~D, DF, F, b+c",
-     "id": 7,
-     "k": "super",
-     "n": "Biohazard Horde Umbra Judgement"
     }
    ],
    "n": "Choujin Biohazard",
@@ -18681,7 +18665,7 @@
  ],
  "generated_by": "tools/meter_combo_lab.py",
  "totals": {
-  "costed": 477,
+  "costed": 476,
   "costs": [
    0,
    250,
@@ -18692,8 +18676,8 @@
   "damaging": 1414,
   "fighters": 122,
   "meter_max": 3000,
-  "moves": 2055,
-  "supers": 371
+  "moves": 2053,
+  "supers": 370
  },
  "version": 1
 }

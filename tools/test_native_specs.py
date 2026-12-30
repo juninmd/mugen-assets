@@ -68,6 +68,12 @@ class SpecsTest(unittest.TestCase):
             self.assertIn(spec["credit"], note, name)
             self.assertIn("do not put it in the public game", note, name)
 
+    def test_the_horde_only_hurts_through_creatures_that_can_be_struck(self):
+        with zipfile.ZipFile(os.path.join(ROOT, "umf", "Choujin_Biohazard_UMF.zip")) as pack_file:
+            horde = json.loads(pack_file.read("Choujin_Biohazard_UMF/choujin_biohazard_umf.json"))
+        self.assertTrue(horde["moves"])
+        self.assertEqual([m["id"] for m in horde["moves"] if {"hit", "hits", "projectile", "damage", "throw"} & set(m)], [])
+
     def test_every_spec_has_a_complete_story(self):
         self.assertEqual([p for name, spec in EVERY.items() for p in (problems(name, spec, load(name), climbs(name)) if load(name) else [f"{name} has no story"])], [])
 

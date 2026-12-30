@@ -30,7 +30,7 @@ fetch "stages/Choujin_Shinden.zip" "stages/Choujin_Shinden.zip" "870061954dc42b3
 fetch "stages/Choujin_Suikoenbu_Shijin.zip" "stages/Choujin_Suikoenbu_Shijin.zip" "3f50d87c1a0a75b41e6020148b8b36ceadbbaa3112cc7a9340682e4481df4e1c" 158712
 fetch "stages/Choujin_Tsuki.zip" "stages/Choujin_Tsuki.zip" "4060334d96e00147f28b80a9753b97bb87103eb85efcc263a5dbcda08a45a198" 79501
 fetch "umf/Choujin_Android16_UMF.zip" "umf/Choujin_Android16_UMF.zip" "dcb3c96846f5a49d155394a1a840bd679774dfb64c72aa92a234acfcbb2d3942" 1837118
-fetch "umf/Choujin_Biohazard_UMF.zip" "umf/Choujin_Biohazard_UMF.zip" "8750548976e0298cd85f4e251647494520ac6dd3fee56420f8785edaf686ff51" 1323020
+fetch "umf/Choujin_Biohazard_UMF.zip" "umf/Choujin_Biohazard_UMF.zip" "9a60a953c7b581c44af50038bcc91953837a1cc23065768c29812259e64ed89a" 1322006
 fetch "umf/Choujin_Bristol_UMF.zip" "umf/Choujin_Bristol_UMF.zip" "0afc79e6743f18e8b7928c4fd9c62f60eff02ad69cc2c1f995e0205354f7120e" 2861272
 fetch "umf/Choujin_Daimaoh_UMF.zip" "umf/Choujin_Daimaoh_UMF.zip" "a259f2484b7d804521487c83a37780a99f0210cd721ed2cc521bfb88fb7002a2" 2180279
 fetch "umf/Choujin_DrGero_UMF.zip" "umf/Choujin_DrGero_UMF.zip" "70c02a9787f8a55f4c926cba3de785882cb05d217f3fddba4f9f3a80baeaa693" 1822502

@@ -114,7 +114,7 @@ Buckus_Scorp = { level = 100, gain = 1.0 }
 Buckus_Yun = { level = 98, gain = 1.0 }
 Buckus_Yang = { level = 98, gain = 1.0 }
 Buckus_Axel = { level = 98, gain = 1.14 }
-Choujin_Biohazard = { level = 98, gain = 1.0 }
+Choujin_Biohazard = { level = 98, gain = 1.0, signature = ["Burning Dead", "Undead March"] }
 Buckus_Eins = { level = 97, gain = 1.0 }
 Buckus_Dudley = { level = 97, gain = 1.0 }
 Buckus_Ghostkick = { level = 97, gain = 1.14 }

@@ -65,7 +65,7 @@
    "p": "~236z"
   },
   {
-   "n": 34,
+   "n": 33,
    "p": "~421x"
   },
   {
@@ -169,12 +169,12 @@
    "p": "~214y"
   },
   {
-   "n": 15,
-   "p": "~236b+c"
+   "n": 14,
+   "p": "~22z"
   },
   {
    "n": 14,
-   "p": "~22z"
+   "p": "~236b+c"
   },
   {
    "n": 14,
@@ -6639,19 +6639,6 @@
    "zip": "umf/Choujin_Android16_UMF.zip"
   },
   {
-   "c": 0,
-   "d": 0,
-   "f": "Choujin_Biohazard_UMF",
-   "i": "~B, D, DB, x",
-   "k": "special",
-   "n": "Biohazard Horde Umbra Lance",
-   "p": "~421x",
-   "pack": "Choujin's Mugen Stuff",
-   "preview": "previews/umf/Choujin_Biohazard_UMF.png",
-   "t": "choujin biohazard umf biohazard horde umbra lance ~b d db x ~421x choujin's mugen stuff",
-   "zip": "umf/Choujin_Biohazard_UMF.zip"
-  },
-  {
    "c": 3000,
    "d": 0,
    "f": "Choujin_Biohazard_UMF",
@@ -6691,19 +6678,6 @@
    "zip": "umf/Choujin_Biohazard_UMF.zip"
   },
   {
-   "c": 1000,
-   "d": 0,
-   "f": "Choujin_Biohazard_UMF",
-   "i": "~D, DF, F, b+c",
-   "k": "super",
-   "n": "Biohazard Horde Umbra Judgement",
-   "p": "~236b+c",
-   "pack": "Choujin's Mugen Stuff",
-   "preview": "previews/umf/Choujin_Biohazard_UMF.png",
-   "t": "choujin biohazard umf biohazard horde umbra judgement ~d df f b+c ~236b+c choujin's mugen stuff",
-   "zip": "umf/Choujin_Biohazard_UMF.zip"
-  },
-  {
    "c": 0,
    "d": 0,
    "f": "Choujin_Biohazard_UMF",
@@ -6722,11 +6696,11 @@
    "f": "Choujin_Biohazard_UMF",
    "i": "~F, D, DF, x",
    "k": "special",
-   "n": "Virus Leak",
+   "n": "Burning Dead",
    "p": "~623x",
    "pack": "Choujin's Mugen Stuff",
    "preview": "previews/umf/Choujin_Biohazard_UMF.png",
-   "t": "choujin biohazard umf virus leak ~f d df x ~623x choujin's mugen stuff",
+   "t": "choujin biohazard umf burning dead ~f d df x ~623x choujin's mugen stuff",
    "zip": "umf/Choujin_Biohazard_UMF.zip"
   },
   {
@@ -27223,10 +27197,10 @@
   "kinds": {
    "movement": 4,
    "normal": 626,
-   "special": 1058,
-   "super": 371
+   "special": 1057,
+   "super": 370
   },
-  "moves": 2059,
+  "moves": 2057,
   "numpadCommands": 112
  },
  "version": 1
