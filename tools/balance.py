@@ -215,15 +215,17 @@ def balance_move(move, arch, budget, in_form=False):
 
 def _rebalance_forms(doc, name):
     steps = {pack_id(step["fighter"]): step for step in steps_after(name)}
-    for form in (doc.get("abilities") or {}).get("forms") or []:
+    forms = (doc.get("abilities") or {}).get("forms") or []
+    for form in forms:
         if "character" in form:
             step = steps.get(form["character"], form)
             form["attack"], form["defense"] = step["attack"], step["defense"]
-            continue
-        for key, bounds in (("attack", (1.10, 1.35)), ("defense", (1.10, 1.30))):
-            value = form.get(key)
-            if isinstance(value, (int, float)):
-                form[key] = _clamp_round(value, bounds, 3)
+    if name.startswith("Goku_"):
+        return
+    own = [form for form in forms if "character" not in form]
+    level = (R.LEVELS.get(name) or {}).get("level")
+    for form, (attack, defense) in zip(own, R.form_curve(level, len(own))):
+        form["attack"], form["defense"] = attack, defense
 
 
 def _level_fighter(doc, name):

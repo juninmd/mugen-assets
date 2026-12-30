@@ -34,7 +34,7 @@ ultimate = { do = "nova", name = "The Snap", pose = 3000, size = 88, color = "#f
 [balance]
 archetype = "boss"
 life = 1400
-attack = 250
+attack = 238
 defense = 108
 meterRegen = 0.24
 newSpecial = "Thanos Umbra Decree"

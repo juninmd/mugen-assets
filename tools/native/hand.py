@@ -40,7 +40,7 @@ def told(name, spec, layer, folder, mugen):
                 *(m["input"] for m in [*layer["moves"], *layer.get("mugenRoutes", [])] if "input" in m)]
     extra = kit.build(story["extra"], "special")
     extra["input"] = assign([extra["id"]], [], [], original)[extra["id"]]
-    forms, since, unlocked = awakened_forms(kit, story, original, [extra["input"]])
+    forms, since, unlocked = awakened_forms(kit, story, original, [extra["input"]], name)
     built = [extra, *signature_combo(kit, kit.poses, spec, original)]
     script = [layer["scripts"]["cns"]] if isinstance(layer["scripts"]["cns"], str) else layer["scripts"]["cns"]
     script = [*script, cancels([*built, *unlocked], since)] + (["[Statedef -2]\n\n" + "\n".join(kit.script)] if kit.script else [])

@@ -13,6 +13,7 @@ import zipfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.dirname(HERE)]
 from balance import apply_document  # noqa: E402
+import balance_rules as R  # noqa: E402
 from bundle import LEXICON, profile, speech  # noqa: E402
 from ladder import links  # noqa: E402
 from pack_umf import build as zip_folder  # noqa: E402
@@ -49,8 +50,17 @@ def forms(name, told, layer):
     have = {f["id"]: f for f in layer.get("abilities", {}).get("forms", []) if "character" not in f}
     if stray := [i for i in have if i not in [f["id"] for f in told["forms"]]]:
         raise ValueError(f"{name} has no line for the form {stray[0]}")
-    return [{**FORM, "attack": f.get("attack", FORM["attack"]), "defense": f.get("defense", FORM["defense"]), "id": f["id"], "name": f["name"], "awakening": {k: f[k] for k in ("accent", "color", "element", "emblem")}} if "name" in f
-            else have[f["id"]] for f in told["forms"]] + links(name, LEXICON["aura"])
+    goku = name.startswith("Goku_")
+    curve = None if goku else R.form_curve((R.LEVELS.get(name) or {}).get("level"), len(told["forms"]))
+    out = []
+    for index, f in enumerate(told["forms"]):
+        if "name" in f:
+            attack, defense = (f.get("attack", FORM["attack"]), f.get("defense", FORM["defense"])) if goku else curve[index]
+            out.append({**FORM, "attack": attack, "defense": defense, "id": f["id"], "name": f["name"],
+                        "awakening": {k: f[k] for k in ("accent", "color", "element", "emblem")}})
+        else:
+            out.append(have[f["id"]])
+    return out + links(name, LEXICON["aura"])
 
 
 def tell(name, layer, found):

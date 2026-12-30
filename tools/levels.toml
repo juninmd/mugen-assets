@@ -22,9 +22,9 @@ Goku_SSJ4_Vision = { level = 170, gain = 1.0, super = 1060 }
 Goku_Blue = { level = 173, gain = 0.59, script = 4.0, super = 1080, signature = ["Azure Stillness", "Reflections on Still Water"] }
 Vegeta_SSJ4 = { level = 168, gain = 1.1, script = 1.5, super = 1055 }
 Goku_God = { level = 167, gain = 0.59, script = 4.0, super = 1040, signature = ["Crimson Tide", "Ritual of Six Lights"] }
-Gohan_Ultimate = { level = 255, gain = 2.53 }
+Gohan_Ultimate = { level = 241, gain = 2.53 }
 Goku_SS3 = { level = 159, gain = 0.59, script = 4.0, super = 990, signature = ["Tide of Gold", "Shattered Moonlight"] }
-Kid_Buu = { level = 245, gain = 2.0, stature = 0.85 }
+Kid_Buu = { level = 240, gain = 2.0, stature = 0.85 }
 Goku_SS2 = { level = 151, gain = 0.59, script = 4.0, super = 940, signature = ["Flash Step", "Sparking Fury"] }
 Vegeta_Majin = { level = 151, gain = 2.0 }
 Gohan_Teen_SS2 = { level = 238, gain = 2.53 }
@@ -61,8 +61,8 @@ Deidara = { level = 107, gain = 2.0 }
 Naruto_Start = { level = 104, gain = 2.53 }
 
 # Marvel
-Silver_surfer = { level = 255, gain = 0.89, overhead = 0.1 }
-Thanos = { level = 250, gain = 0.78, stature = 1.25 }
+Silver_surfer = { level = 240, gain = 0.89, overhead = 0.1 }
+Thanos = { level = 238, gain = 0.78, stature = 1.25 }
 DoctorStrange = { level = 235, gain = 1.66 }
 IncredibleHulk = { level = 228, gain = 0.77, stature = 1.3 }
 Ghost_Rider = { level = 138, gain = 0.8 }
@@ -86,11 +86,11 @@ Hawkeye = { level = 92, gain = 1.0 }
 BlackWidow = { level = 90, gain = 1.2 }
 
 # DC
-Darkseid = { level = 262, gain = 0.8, stature = 1.25 }
-doomsday = { level = 245, gain = 1.27, stature = 1.3 }
-blackadam = { level = 258, gain = 1.6 }
-Supergirl = { level = 252, gain = 1.21 }
-Shazam_G = { level = 250, gain = 1.0 }
+Darkseid = { level = 241, gain = 0.8, stature = 1.25 }
+doomsday = { level = 235, gain = 1.27, stature = 1.3 }
+blackadam = { level = 240, gain = 1.6 }
+Supergirl = { level = 238, gain = 1.21 }
+Shazam_G = { level = 237, gain = 1.0 }
 JohnStewartwil = { level = 142, gain = 1.0 }
 TheFlashnew52 = { level = 140, gain = 1.6 }
 Aquaman = { level = 130, gain = 1.1, overhead = 0.17 }

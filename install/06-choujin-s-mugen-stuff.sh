@@ -29,10 +29,10 @@ fetch "stages/Choujin_Room_of_Spirit_and_Time.zip" "stages/Choujin_Room_of_Spiri
 fetch "stages/Choujin_Shinden.zip" "stages/Choujin_Shinden.zip" "870061954dc42b3654d340465adafed9cbc3500c11a50e81e79bef8a30a6be20" 47846
 fetch "stages/Choujin_Suikoenbu_Shijin.zip" "stages/Choujin_Suikoenbu_Shijin.zip" "3f50d87c1a0a75b41e6020148b8b36ceadbbaa3112cc7a9340682e4481df4e1c" 158712
 fetch "stages/Choujin_Tsuki.zip" "stages/Choujin_Tsuki.zip" "4060334d96e00147f28b80a9753b97bb87103eb85efcc263a5dbcda08a45a198" 79501
-fetch "umf/Choujin_Android16_UMF.zip" "umf/Choujin_Android16_UMF.zip" "6c0e4eafa90d6c9ac5fcdde7c6eecaba65247b6644e3d5142274875afe7a9ada" 1837110
-fetch "umf/Choujin_Biohazard_UMF.zip" "umf/Choujin_Biohazard_UMF.zip" "cbd536677f6d64c50655fc4fab7f1ef39a66e4619994f7b70cf950332f4c5214" 1323014
-fetch "umf/Choujin_Bristol_UMF.zip" "umf/Choujin_Bristol_UMF.zip" "00b847c0feb9d1c18f39caaae3a60f2363a990e8a7dfc54f76c351fcedd64ced" 2861266
-fetch "umf/Choujin_Daimaoh_UMF.zip" "umf/Choujin_Daimaoh_UMF.zip" "72a0dc91bc152346e6e138052646183698961faf02dd74d553a34d2f4d20ba9a" 2180273
-fetch "umf/Choujin_DrGero_UMF.zip" "umf/Choujin_DrGero_UMF.zip" "bda6773c67592f5d5b70ff42ec9e6c3b5b6ee43bba522c535f176866ca90ef5c" 1822499
-fetch "umf/Choujin_MrSatan_UMF.zip" "umf/Choujin_MrSatan_UMF.zip" "665e874574dfe313f351baf7ad99e8dfbf37a0a4af123811c58bd30a2019f6ee" 1862153
+fetch "umf/Choujin_Android16_UMF.zip" "umf/Choujin_Android16_UMF.zip" "dcb3c96846f5a49d155394a1a840bd679774dfb64c72aa92a234acfcbb2d3942" 1837118
+fetch "umf/Choujin_Biohazard_UMF.zip" "umf/Choujin_Biohazard_UMF.zip" "8750548976e0298cd85f4e251647494520ac6dd3fee56420f8785edaf686ff51" 1323020
+fetch "umf/Choujin_Bristol_UMF.zip" "umf/Choujin_Bristol_UMF.zip" "0afc79e6743f18e8b7928c4fd9c62f60eff02ad69cc2c1f995e0205354f7120e" 2861272
+fetch "umf/Choujin_Daimaoh_UMF.zip" "umf/Choujin_Daimaoh_UMF.zip" "a259f2484b7d804521487c83a37780a99f0210cd721ed2cc521bfb88fb7002a2" 2180279
+fetch "umf/Choujin_DrGero_UMF.zip" "umf/Choujin_DrGero_UMF.zip" "70c02a9787f8a55f4c926cba3de785882cb05d217f3fddba4f9f3a80baeaa693" 1822502
+fetch "umf/Choujin_MrSatan_UMF.zip" "umf/Choujin_MrSatan_UMF.zip" "eca8e277358a04800e67dcc794b6702683cb2b08d26b8898d6353a07ac3e3969" 1862156
 echo "pronto: 18 zips verificados em $out"

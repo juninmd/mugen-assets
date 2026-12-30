@@ -2,7 +2,7 @@
   "abilities": {
     "forms": [
       {
-        "attack": 1.2,
+        "attack": 1.1,
         "awakening": {
           "accent": "#9adcff",
           "color": "#ff2030",
@@ -10,7 +10,7 @@
           "emblem": "hourglass"
         },
         "cost": 1000,
-        "defense": 1.12,
+        "defense": 1.1,
         "id": "lethal_widow",
         "moves": [
           {
@@ -184,7 +184,7 @@
         "name": "Lethal Widow"
       },
       {
-        "attack": 1.2,
+        "attack": 1.35,
         "awakening": {
           "accent": "#ff2030",
           "color": "#e8f4ff",
@@ -192,7 +192,7 @@
           "emblem": "moon"
         },
         "cost": 1000,
-        "defense": 1.12,
+        "defense": 1.3,
         "id": "white_suit",
         "moves": [
           {
