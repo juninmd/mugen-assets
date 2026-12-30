@@ -17,6 +17,6 @@ fetch() { # zip url sha256 bytes
   mv "$tmp/zip" "$dest"
   echo "ok      $1"
 }
-fetch "umf/MvC2_Iori_UMF.zip" "umf/MvC2_Iori_UMF.zip" "5fab76cb42d8b68e39015b6d330069dfd607c424141267b198fcb2fd6bbdcf5b" 24915737
-fetch "umf/MvC2_Sonson_UMF.zip" "umf/MvC2_Sonson_UMF.zip" "f4332065495f2816836b1c87e2af1f266098a27ac7d93b14ed0f5043d8462445" 15350507
+fetch "umf/MvC2_Iori_UMF.zip" "umf/MvC2_Iori_UMF.zip" "5bae9b19c0532405bdb23536ebed493fb828623a548e378539591480281510a7" 24915742
+fetch "umf/MvC2_Sonson_UMF.zip" "umf/MvC2_Sonson_UMF.zip" "d7db8efab9b8dd88923d1b1b527cd1d2fb1223ac5c89362b3778579b9a6dfd31" 15350515
 echo "pronto: 2 zips verificados em $out"

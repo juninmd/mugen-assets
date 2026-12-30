@@ -1,14 +1,14 @@
 {
  "generated_by": "tools/pack_atlas.py",
  "zips": 158,
- "bytes": 1026749130,
+ "bytes": 1026757011,
  "packs": [
   {
    "name": "Dragon Ball x Naruto Storm Budokai Mugen",
    "short": "Dragon Ball x Naruto",
    "url": "https://archive.org/details/dragon-ball-x-naruto-storm-budokai-mugen",
    "zips": 40,
-   "bytes": 342656025,
+   "bytes": 342656199,
    "kinds": {
     "stages": {
      "zips": 8,
@@ -16,7 +16,7 @@
     },
     "umf": {
      "zips": 32,
-     "bytes": 314680016
+     "bytes": 314680190
     }
    },
    "music": 8,
@@ -39,7 +39,7 @@
    "short": "DC",
    "url": "https://archive.org/details/dc-comics-mugenation-project-for-android-pc-unotag.-7z",
    "zips": 21,
-   "bytes": 138474522,
+   "bytes": 138474633,
    "kinds": {
     "stages": {
      "zips": 5,
@@ -47,7 +47,7 @@
     },
     "umf": {
      "zips": 16,
-     "bytes": 115263658
+     "bytes": 115263769
     }
    },
    "music": 5,
@@ -83,7 +83,7 @@
    "short": "Marvel",
    "url": "https://archive.org/details/marvel-mugenation-project-2021-for-android-pc.-7z",
    "zips": 23,
-   "bytes": 187078507,
+   "bytes": 187078625,
    "kinds": {
     "stages": {
      "zips": 5,
@@ -91,7 +91,7 @@
     },
     "umf": {
      "zips": 18,
-     "bytes": 166375323
+     "bytes": 166375441
     }
    },
    "music": 4,
@@ -126,11 +126,11 @@
    "short": "Ferchogt X",
    "url": "https://archive.org/details/ferchogt-x-mugen-characters",
    "zips": 2,
-   "bytes": 40266244,
+   "bytes": 40266257,
    "kinds": {
     "umf": {
      "zips": 2,
-     "bytes": 40266244
+     "bytes": 40266257
     }
    },
    "music": 0,
@@ -148,11 +148,11 @@
    "short": "Buckus",
    "url": "https://archive.org/details/Buckus-mugen-characters",
    "zips": 16,
-   "bytes": 106255848,
+   "bytes": 106255950,
    "kinds": {
     "umf": {
      "zips": 16,
-     "bytes": 106255848
+     "bytes": 106255950
     }
    },
    "music": 0,
@@ -174,7 +174,7 @@
    "short": "Choujin",
    "url": "https://archive.org/details/choujin-mugen-stuff",
    "zips": 18,
-   "bytes": 12914541,
+   "bytes": 12914573,
    "kinds": {
     "stages": {
      "zips": 12,
@@ -182,7 +182,7 @@
     },
     "umf": {
      "zips": 6,
-     "bytes": 11886315
+     "bytes": 11886347
     }
    },
    "music": 0,
@@ -232,11 +232,11 @@
    "short": "Vegeta HD",
    "url": "",
    "zips": 3,
-   "bytes": 3548491,
+   "bytes": 3548500,
    "kinds": {
     "umf": {
      "zips": 3,
-     "bytes": 3548491
+     "bytes": 3548500
     }
    },
    "music": 0,
@@ -254,11 +254,11 @@
    "short": "Ultimate MUGEN",
    "url": "https://github.com/juninmd/ultimate-mugen",
    "zips": 26,
-   "bytes": 168113549,
+   "bytes": 168120861,
    "kinds": {
     "umf": {
      "zips": 26,
-     "bytes": 168113549
+     "bytes": 168120861
     }
    },
    "music": 0,
@@ -279,11 +279,11 @@
    "short": "UMF",
    "url": "https://github.com/juninmd/ultimate-mugen",
    "zips": 3,
-   "bytes": 17962273,
+   "bytes": 17962283,
    "kinds": {
     "umf": {
      "zips": 3,
-     "bytes": 17962273
+     "bytes": 17962283
     }
    },
    "music": 0,

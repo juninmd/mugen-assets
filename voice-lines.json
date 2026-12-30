@@ -1,7 +1,7 @@
 {
  "fighters": {
   "Aquaman": {
-   "bytes": 3174818,
+   "bytes": 3174825,
    "color": "#2fb4e8",
    "element": "water",
    "id": "umf/Aquaman_UMF",
@@ -68,7 +68,7 @@
    "zip": "umf/Aquaman_UMF.zip"
   },
   "Batman_Rebirth": {
-   "bytes": 4197523,
+   "bytes": 4197528,
    "color": "#5a6cff",
    "element": "",
    "id": "umf/Batman_Rebirth_UMF",
@@ -135,7 +135,7 @@
    "zip": "umf/Batman_Rebirth_UMF.zip"
   },
   "BlackPanther": {
-   "bytes": 3552041,
+   "bytes": 3552047,
    "color": "#a05aff",
    "element": "",
    "id": "umf/BlackPanther_UMF",
@@ -202,7 +202,7 @@
    "zip": "umf/BlackPanther_UMF.zip"
   },
   "BlackWidow": {
-   "bytes": 3446884,
+   "bytes": 3446894,
    "color": "#b3131b",
    "element": "",
    "id": "umf/BlackWidow_UMF",
@@ -269,7 +269,7 @@
    "zip": "umf/BlackWidow_UMF.zip"
   },
   "Buckus_Asura": {
-   "bytes": 11513156,
+   "bytes": 11513163,
    "color": "#ff5a2a",
    "element": "fire",
    "id": "umf/Buckus_Asura_UMF",
@@ -336,7 +336,7 @@
    "zip": "umf/Buckus_Asura_UMF.zip"
   },
   "Buckus_Axel": {
-   "bytes": 6910512,
+   "bytes": 6910520,
    "color": "#ff8a1e",
    "element": "fire",
    "id": "umf/Buckus_Axel_UMF",
@@ -403,7 +403,7 @@
    "zip": "umf/Buckus_Axel_UMF.zip"
   },
   "Buckus_CapAmerica": {
-   "bytes": 8621979,
+   "bytes": 8621984,
    "color": "#5aa0ff",
    "element": "",
    "id": "umf/Buckus_CapAmerica_UMF",
@@ -470,7 +470,7 @@
    "zip": "umf/Buckus_CapAmerica_UMF.zip"
   },
   "Buckus_Cyclops": {
-   "bytes": 6282173,
+   "bytes": 6282180,
    "color": "#ff3a4a",
    "element": "fire",
    "id": "umf/Buckus_Cyclops_UMF",
@@ -537,7 +537,7 @@
    "zip": "umf/Buckus_Cyclops_UMF.zip"
   },
   "Buckus_Dudley": {
-   "bytes": 5765923,
+   "bytes": 5765928,
    "color": "#ff8ad0",
    "element": "wind",
    "id": "umf/Buckus_Dudley_UMF",
@@ -604,7 +604,7 @@
    "zip": "umf/Buckus_Dudley_UMF.zip"
   },
   "Buckus_Eins": {
-   "bytes": 5512340,
+   "bytes": 5512348,
    "color": "#6ad0ff",
    "element": "lightning",
    "id": "umf/Buckus_Eins_UMF",
@@ -671,7 +671,7 @@
    "zip": "umf/Buckus_Eins_UMF.zip"
   },
   "Buckus_Gambit": {
-   "bytes": 6280399,
+   "bytes": 6280407,
    "color": "#ff4ad0",
    "element": "fire",
    "id": "umf/Buckus_Gambit_UMF",
@@ -738,7 +738,7 @@
    "zip": "umf/Buckus_Gambit_UMF.zip"
   },
   "Buckus_Ghostkick": {
-   "bytes": 5480155,
+   "bytes": 5480164,
    "color": "#8ae0ff",
    "element": "ice",
    "id": "umf/Buckus_Ghostkick_UMF",
@@ -805,7 +805,7 @@
    "zip": "umf/Buckus_Ghostkick_UMF.zip"
   },
   "Buckus_Haggar": {
-   "bytes": 6694279,
+   "bytes": 6694285,
    "color": "#ffb03a",
    "element": "earth",
    "id": "umf/Buckus_Haggar_UMF",
@@ -872,7 +872,7 @@
    "zip": "umf/Buckus_Haggar_UMF.zip"
   },
   "Buckus_Marrow": {
-   "bytes": 5574434,
+   "bytes": 5574441,
    "color": "#f0e0c0",
    "element": "earth",
    "id": "umf/Buckus_Marrow_UMF",
@@ -939,7 +939,7 @@
    "zip": "umf/Buckus_Marrow_UMF.zip"
   },
   "Buckus_Ortega": {
-   "bytes": 5319880,
+   "bytes": 5319881,
    "color": "#ff7a2a",
    "element": "fire",
    "id": "umf/Buckus_Ortega_UMF",
@@ -1006,7 +1006,7 @@
    "zip": "umf/Buckus_Ortega_UMF.zip"
   },
   "Buckus_Scorp": {
-   "bytes": 5012461,
+   "bytes": 5012468,
    "color": "#d8b04a",
    "element": "earth",
    "id": "umf/Buckus_Scorp_UMF",
@@ -1073,7 +1073,7 @@
    "zip": "umf/Buckus_Scorp_UMF.zip"
   },
   "Buckus_Sean": {
-   "bytes": 7363205,
+   "bytes": 7363210,
    "color": "#ffd84a",
    "element": "",
    "id": "umf/Buckus_Sean_UMF",
@@ -1140,7 +1140,7 @@
    "zip": "umf/Buckus_Sean_UMF.zip"
   },
   "Buckus_Tiger": {
-   "bytes": 5757206,
+   "bytes": 5757213,
    "color": "#ffa02a",
    "element": "fire",
    "id": "umf/Buckus_Tiger_UMF",
@@ -1207,7 +1207,7 @@
    "zip": "umf/Buckus_Tiger_UMF.zip"
   },
   "Buckus_Yang": {
-   "bytes": 6622216,
+   "bytes": 6622220,
    "color": "#8af0a0",
    "element": "wind",
    "id": "umf/Buckus_Yang_UMF",
@@ -1274,7 +1274,7 @@
    "zip": "umf/Buckus_Yang_UMF.zip"
   },
   "Buckus_Yun": {
-   "bytes": 7545530,
+   "bytes": 7545538,
    "color": "#ffd23a",
    "element": "lightning",
    "id": "umf/Buckus_Yun_UMF",
@@ -1341,7 +1341,7 @@
    "zip": "umf/Buckus_Yun_UMF.zip"
   },
   "CaptainAmerica": {
-   "bytes": 5326104,
+   "bytes": 5326113,
    "color": "#4a90ff",
    "element": "",
    "id": "umf/CaptainAmerica_UMF",
@@ -1408,7 +1408,7 @@
    "zip": "umf/CaptainAmerica_UMF.zip"
   },
   "Carnage": {
-   "bytes": 3927502,
+   "bytes": 3927510,
    "color": "#e0182c",
    "element": "",
    "id": "umf/Carnage_UMF",
@@ -1475,7 +1475,7 @@
    "zip": "umf/Carnage_UMF.zip"
   },
   "Cell_Perfect_Form": {
-   "bytes": 12188018,
+   "bytes": 12188023,
    "color": "#9aff4a",
    "element": "",
    "id": "umf/Cell_Perfect_Form_UMF",
@@ -1542,7 +1542,7 @@
    "zip": "umf/Cell_Perfect_Form_UMF.zip"
   },
   "Choujin_Android16": {
-   "bytes": 1837110,
+   "bytes": 1837118,
    "color": "#ff5a3a",
    "element": "earth",
    "id": "umf/Choujin_Android16_UMF",
@@ -1609,7 +1609,7 @@
    "zip": "umf/Choujin_Android16_UMF.zip"
   },
   "Choujin_Biohazard": {
-   "bytes": 1323014,
+   "bytes": 1323020,
    "color": "#8aff5a",
    "element": "",
    "id": "umf/Choujin_Biohazard_UMF",
@@ -1676,7 +1676,7 @@
    "zip": "umf/Choujin_Biohazard_UMF.zip"
   },
   "Choujin_Bristol": {
-   "bytes": 2861266,
+   "bytes": 2861272,
    "color": "#8a7aff",
    "element": "",
    "id": "umf/Choujin_Bristol_UMF",
@@ -1743,7 +1743,7 @@
    "zip": "umf/Choujin_Bristol_UMF.zip"
   },
   "Choujin_Daimaoh": {
-   "bytes": 2180273,
+   "bytes": 2180279,
    "color": "#a84aff",
    "element": "",
    "id": "umf/Choujin_Daimaoh_UMF",
@@ -1810,7 +1810,7 @@
    "zip": "umf/Choujin_Daimaoh_UMF.zip"
   },
   "Choujin_DrGero": {
-   "bytes": 1822499,
+   "bytes": 1822502,
    "color": "#ff4a5a",
    "element": "lightning",
    "id": "umf/Choujin_DrGero_UMF",
@@ -1877,7 +1877,7 @@
    "zip": "umf/Choujin_DrGero_UMF.zip"
   },
   "Choujin_MrSatan": {
-   "bytes": 1862153,
+   "bytes": 1862156,
    "color": "#ff9a2a",
    "element": "fire",
    "id": "umf/Choujin_MrSatan_UMF",
@@ -1944,7 +1944,7 @@
    "zip": "umf/Choujin_MrSatan_UMF.zip"
   },
   "Cyclops": {
-   "bytes": 14835353,
+   "bytes": 14835360,
    "color": "#ff3a3a",
    "element": "fire",
    "id": "umf/Cyclops_UMF",
@@ -2011,7 +2011,7 @@
    "zip": "umf/Cyclops_UMF.zip"
   },
   "Darkseid": {
-   "bytes": 2114217,
+   "bytes": 2114219,
    "color": "#ff2a2a",
    "element": "",
    "id": "umf/Darkseid_UMF",
@@ -2078,7 +2078,7 @@
    "zip": "umf/Darkseid_UMF.zip"
   },
   "Deadpool": {
-   "bytes": 6728528,
+   "bytes": 6728532,
    "color": "#ff3a3a",
    "element": "fire",
    "id": "umf/Deadpool_UMF",
@@ -2145,7 +2145,7 @@
    "zip": "umf/Deadpool_UMF.zip"
   },
   "Deidara": {
-   "bytes": 8152096,
+   "bytes": 8152102,
    "color": "#ffd86a",
    "element": "fire",
    "id": "umf/Deidara_UMF",
@@ -2212,7 +2212,7 @@
    "zip": "umf/Deidara_UMF.zip"
   },
   "DoctorStrange": {
-   "bytes": 23054148,
+   "bytes": 23054156,
    "color": "#ffa03a",
    "element": "",
    "id": "umf/DoctorStrange_UMF",
@@ -2279,7 +2279,7 @@
    "zip": "umf/DoctorStrange_UMF.zip"
   },
   "Doctor_Doom": {
-   "bytes": 3516585,
+   "bytes": 3516595,
    "color": "#6aff8a",
    "element": "lightning",
    "id": "umf/Doctor_Doom_UMF",
@@ -2346,7 +2346,7 @@
    "zip": "umf/Doctor_Doom_UMF.zip"
   },
   "Freezer_4_Form": {
-   "bytes": 14147603,
+   "bytes": 14147611,
    "color": "#c86aff",
    "element": "",
    "id": "umf/Freezer_4_Form_UMF",
@@ -2413,7 +2413,7 @@
    "zip": "umf/Freezer_4_Form_UMF.zip"
   },
   "Future_Trunks": {
-   "bytes": 4345990,
+   "bytes": 4345998,
    "color": "#8ac8ff",
    "element": "",
    "id": "umf/Future_Trunks_UMF",
@@ -2480,7 +2480,7 @@
    "zip": "umf/Future_Trunks_UMF.zip"
   },
   "Ghost_Rider": {
-   "bytes": 4608621,
+   "bytes": 4608627,
    "color": "#ff7a1a",
    "element": "fire",
    "id": "umf/Ghost_Rider_UMF",
@@ -2547,7 +2547,7 @@
    "zip": "umf/Ghost_Rider_UMF.zip"
   },
   "Gohan_Teen_SS2": {
-   "bytes": 10120201,
+   "bytes": 10120209,
    "color": "#ffe04a",
    "element": "lightning",
    "id": "umf/Gohan_Teen_SS2_UMF",
@@ -2614,7 +2614,7 @@
    "zip": "umf/Gohan_Teen_SS2_UMF.zip"
   },
   "Gohan_Ultimate": {
-   "bytes": 11886773,
+   "bytes": 11886780,
    "color": "#f0f0ff",
    "element": "",
    "id": "umf/Gohan_Ultimate_UMF",
@@ -3284,7 +3284,7 @@
    "zip": "umf/Goku_UI_UMF.zip"
   },
   "GreenArrow_G": {
-   "bytes": 13283922,
+   "bytes": 13283929,
    "color": "#4ae05a",
    "element": "fire",
    "id": "umf/GreenArrow_G_UMF",
@@ -3351,7 +3351,7 @@
    "zip": "umf/GreenArrow_G_UMF.zip"
   },
   "Hashirama": {
-   "bytes": 6554866,
+   "bytes": 6554873,
    "color": "#8ad05a",
    "element": "earth",
    "id": "umf/Hashirama_UMF",
@@ -3418,7 +3418,7 @@
    "zip": "umf/Hashirama_UMF.zip"
   },
   "Hawkeye": {
-   "bytes": 5246438,
+   "bytes": 5246445,
    "color": "#b06aff",
    "element": "lightning",
    "id": "umf/Hawkeye_UMF",
@@ -3485,7 +3485,7 @@
    "zip": "umf/Hawkeye_UMF.zip"
   },
   "Hiruzen": {
-   "bytes": 8067300,
+   "bytes": 8067306,
    "color": "#ff8a2a",
    "element": "fire",
    "id": "umf/Hiruzen_UMF",
@@ -3552,7 +3552,7 @@
    "zip": "umf/Hiruzen_UMF.zip"
   },
   "IncredibleHulk": {
-   "bytes": 5479559,
+   "bytes": 5479564,
    "color": "#6ae04a",
    "element": "earth",
    "id": "umf/IncredibleHulk_UMF",
@@ -3619,7 +3619,7 @@
    "zip": "umf/IncredibleHulk_UMF.zip"
   },
   "Ironman": {
-   "bytes": 4874920,
+   "bytes": 4874927,
    "color": "#ff4a3a",
    "element": "lightning",
    "id": "umf/Ironman_UMF",
@@ -3686,7 +3686,7 @@
    "zip": "umf/Ironman_UMF.zip"
   },
   "Itachi": {
-   "bytes": 13871683,
+   "bytes": 13871689,
    "color": "#ff3a3a",
    "element": "fire",
    "id": "umf/Itachi_UMF",
@@ -3753,7 +3753,7 @@
    "zip": "umf/Itachi_UMF.zip"
   },
   "Jiraiya": {
-   "bytes": 13204809,
+   "bytes": 13204818,
    "color": "#ff6a3a",
    "element": "fire",
    "id": "umf/Jiraiya_UMF",
@@ -3820,7 +3820,7 @@
    "zip": "umf/Jiraiya_UMF.zip"
   },
   "JohnStewartwil": {
-   "bytes": 4318188,
+   "bytes": 4318192,
    "color": "#4aff6a",
    "element": "",
    "id": "umf/JohnStewartwil_UMF",
@@ -3887,7 +3887,7 @@
    "zip": "umf/JohnStewartwil_UMF.zip"
   },
   "Kid_Buu": {
-   "bytes": 11383274,
+   "bytes": 11383284,
    "color": "#ff6ac8",
    "element": "",
    "id": "umf/Kid_Buu_UMF",
@@ -3954,7 +3954,7 @@
    "zip": "umf/Kid_Buu_UMF.zip"
   },
   "Krilin": {
-   "bytes": 10801226,
+   "bytes": 10801230,
    "color": "#ffe04a",
    "element": "",
    "id": "umf/Krilin_UMF",
@@ -4021,7 +4021,7 @@
    "zip": "umf/Krilin_UMF.zip"
   },
   "Madara_Revived": {
-   "bytes": 15901539,
+   "bytes": 15901556,
    "color": "#ff5a3a",
    "element": "fire",
    "id": "umf/Madara_Revived_UMF",
@@ -4088,7 +4088,7 @@
    "zip": "umf/Madara_Revived_UMF.zip"
   },
   "Magneto": {
-   "bytes": 7662983,
+   "bytes": 7662989,
    "color": "#c86aff",
    "element": "lightning",
    "id": "umf/Magneto_UMF",
@@ -4155,7 +4155,7 @@
    "zip": "umf/Magneto_UMF.zip"
   },
   "Minato": {
-   "bytes": 7852750,
+   "bytes": 7852753,
    "color": "#ffe04a",
    "element": "wind",
    "id": "umf/Minato_UMF",
@@ -4222,7 +4222,7 @@
    "zip": "umf/Minato_UMF.zip"
   },
   "MvC2_Cyborg": {
-   "bytes": 12986654,
+   "bytes": 12986662,
    "color": "#4ac8ff",
    "element": "lightning",
    "id": "umf/MvC2_Cyborg_UMF",
@@ -4289,7 +4289,7 @@
    "zip": "umf/MvC2_Cyborg_UMF.zip"
   },
   "MvC2_Iori": {
-   "bytes": 24915737,
+   "bytes": 24915742,
    "color": "#c84aff",
    "element": "fire",
    "id": "umf/MvC2_Iori_UMF",
@@ -4356,7 +4356,7 @@
    "zip": "umf/MvC2_Iori_UMF.zip"
   },
   "MvC2_Sonson": {
-   "bytes": 15350507,
+   "bytes": 15350515,
    "color": "#ffb03a",
    "element": "fire",
    "id": "umf/MvC2_Sonson_UMF",
@@ -4423,7 +4423,7 @@
    "zip": "umf/MvC2_Sonson_UMF.zip"
   },
   "MvC_DeathstrokeEO": {
-   "bytes": 3399131,
+   "bytes": 3399139,
    "color": "#ff8a2a",
    "element": "fire",
    "id": "umf/MvC_DeathstrokeEO_UMF",
@@ -4490,7 +4490,7 @@
    "zip": "umf/MvC_DeathstrokeEO_UMF.zip"
   },
   "MvC_Harley_Quinn": {
-   "bytes": 8295145,
+   "bytes": 8295150,
    "color": "#ff5aa0",
    "element": "fire",
    "id": "umf/MvC_Harley_Quinn_UMF",
@@ -4557,7 +4557,7 @@
    "zip": "umf/MvC_Harley_Quinn_UMF.zip"
   },
   "Naruto_Sennin": {
-   "bytes": 8284025,
+   "bytes": 8284032,
    "color": "#ff9a2a",
    "element": "wind",
    "id": "umf/Naruto_Sennin_UMF",
@@ -4624,7 +4624,7 @@
    "zip": "umf/Naruto_Sennin_UMF.zip"
   },
   "Naruto_Start": {
-   "bytes": 13376993,
+   "bytes": 13376999,
    "color": "#ff9a2a",
    "element": "wind",
    "id": "umf/Naruto_Start_UMF",
@@ -4691,7 +4691,7 @@
    "zip": "umf/Naruto_Start_UMF.zip"
   },
   "Nightwing_MvC": {
-   "bytes": 1624113,
+   "bytes": 1624120,
    "color": "#3a9aff",
    "element": "lightning",
    "id": "umf/Nightwing_MvC_UMF",
@@ -4758,7 +4758,7 @@
    "zip": "umf/Nightwing_MvC_UMF.zip"
   },
   "Obito": {
-   "bytes": 7941347,
+   "bytes": 7941355,
    "color": "#ff7a2a",
    "element": "",
    "id": "umf/Obito_UMF",
@@ -4825,7 +4825,7 @@
    "zip": "umf/Obito_UMF.zip"
   },
   "Orochimaru": {
-   "bytes": 6131916,
+   "bytes": 6131920,
    "color": "#a86aff",
    "element": "wind",
    "id": "umf/Orochimaru_UMF",
@@ -4892,7 +4892,7 @@
    "zip": "umf/Orochimaru_UMF.zip"
   },
   "Pain": {
-   "bytes": 10069248,
+   "bytes": 10069255,
    "color": "#ff8a3a",
    "element": "earth",
    "id": "umf/Pain_UMF",
@@ -4959,7 +4959,7 @@
    "zip": "umf/Pain_UMF.zip"
   },
   "Piccolo": {
-   "bytes": 9376941,
+   "bytes": 9376950,
    "color": "#ffe04a",
    "element": "",
    "id": "umf/Piccolo_UMF",
@@ -5026,7 +5026,7 @@
    "zip": "umf/Piccolo_UMF.zip"
   },
   "Sasuke_Akatsuki": {
-   "bytes": 11398212,
+   "bytes": 11398219,
    "color": "#8a8aff",
    "element": "lightning",
    "id": "umf/Sasuke_Akatsuki_UMF",
@@ -5093,7 +5093,7 @@
    "zip": "umf/Sasuke_Akatsuki_UMF.zip"
   },
   "Shazam_G": {
-   "bytes": 23429329,
+   "bytes": 23429338,
    "color": "#ffe04a",
    "element": "lightning",
    "id": "umf/Shazam_G_UMF",
@@ -5160,7 +5160,7 @@
    "zip": "umf/Shazam_G_UMF.zip"
   },
   "Silver_surfer": {
-   "bytes": 8737919,
+   "bytes": 8737923,
    "color": "#c8e0ff",
    "element": "",
    "id": "umf/Silver_surfer_UMF",
@@ -5227,7 +5227,7 @@
    "zip": "umf/Silver_surfer_UMF.zip"
   },
   "Spiderman": {
-   "bytes": 7561093,
+   "bytes": 7561099,
    "color": "#ff3a4a",
    "element": "wind",
    "id": "umf/Spiderman_UMF",
@@ -5294,7 +5294,7 @@
    "zip": "umf/Spiderman_UMF.zip"
   },
   "Storm": {
-   "bytes": 9373622,
+   "bytes": 9373625,
    "color": "#8ad8ff",
    "element": "lightning",
    "id": "umf/Storm_UMF",
@@ -5361,7 +5361,7 @@
    "zip": "umf/Storm_UMF.zip"
   },
   "Supergirl": {
-   "bytes": 2849246,
+   "bytes": 2849256,
    "color": "#ff5a4a",
    "element": "fire",
    "id": "umf/Supergirl_UMF",
@@ -5428,7 +5428,7 @@
    "zip": "umf/Supergirl_UMF.zip"
   },
   "Thanos": {
-   "bytes": 17753132,
+   "bytes": 17753138,
    "color": "#a86aff",
    "element": "",
    "id": "umf/Thanos_UMF",
@@ -5495,7 +5495,7 @@
    "zip": "umf/Thanos_UMF.zip"
   },
   "TheFlashnew52": {
-   "bytes": 5254988,
+   "bytes": 5254995,
    "color": "#ffe04a",
    "element": "lightning",
    "id": "umf/TheFlashnew52_UMF",
@@ -5562,7 +5562,7 @@
    "zip": "umf/TheFlashnew52_UMF.zip"
   },
   "The_Joker": {
-   "bytes": 3369032,
+   "bytes": 3369039,
    "color": "#b06aff",
    "element": "fire",
    "id": "umf/The_Joker_UMF",
@@ -5629,7 +5629,7 @@
    "zip": "umf/The_Joker_UMF.zip"
   },
   "Tobirama": {
-   "bytes": 10630627,
+   "bytes": 10630634,
    "color": "#4ac8ff",
    "element": "water",
    "id": "umf/Tobirama_UMF",
@@ -5696,7 +5696,7 @@
    "zip": "umf/Tobirama_UMF.zip"
   },
   "Trunks_Future_SS": {
-   "bytes": 12456884,
+   "bytes": 12456888,
    "color": "#ffe04a",
    "element": "",
    "id": "umf/Trunks_Future_SS_UMF",
@@ -5763,7 +5763,7 @@
    "zip": "umf/Trunks_Future_SS_UMF.zip"
   },
   "Tsunade": {
-   "bytes": 7374325,
+   "bytes": 7374332,
    "color": "#ffd86a",
    "element": "earth",
    "id": "umf/Tsunade_UMF",
@@ -5830,7 +5830,7 @@
    "zip": "umf/Tsunade_UMF.zip"
   },
   "Vegeta_Majin": {
-   "bytes": 11262530,
+   "bytes": 11262534,
    "color": "#ffe04a",
    "element": "lightning",
    "id": "umf/Vegeta_Majin_UMF",
@@ -5897,7 +5897,7 @@
    "zip": "umf/Vegeta_Majin_UMF.zip"
   },
   "Venom": {
-   "bytes": 29390230,
+   "bytes": 29390237,
    "color": "#8a8ac8",
    "element": "",
    "id": "umf/Venom_UMF",
@@ -5964,7 +5964,7 @@
    "zip": "umf/Venom_UMF.zip"
   },
   "Wolverine": {
-   "bytes": 4746545,
+   "bytes": 4746554,
    "color": "#ffd23a",
    "element": "earth",
    "id": "umf/Wolverine_UMF",
@@ -6031,7 +6031,7 @@
    "zip": "umf/Wolverine_UMF.zip"
   },
   "bane": {
-   "bytes": 11579577,
+   "bytes": 11579583,
    "color": "#6aff5a",
    "element": "earth",
    "id": "umf/bane_UMF",
@@ -6098,7 +6098,7 @@
    "zip": "umf/bane_UMF.zip"
   },
   "blackadam": {
-   "bytes": 9459141,
+   "bytes": 9459148,
    "color": "#ffd84a",
    "element": "lightning",
    "id": "umf/blackadam_UMF",
@@ -6165,7 +6165,7 @@
    "zip": "umf/blackadam_UMF.zip"
   },
   "doomsday": {
-   "bytes": 5928634,
+   "bytes": 5928646,
    "color": "#c8b09a",
    "element": "earth",
    "id": "umf/doomsday_UMF",

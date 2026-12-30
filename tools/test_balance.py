@@ -283,6 +283,28 @@ class RosterBalanceTest(unittest.TestCase):
                     self.assertFalse(any(ours == t or inputs.steals(ours, t) for t in taken),
                                      f"{name}:{spec['id']} {moves[spec['id']]['input']} conflicts")
 
+    def test_every_form_chain_progresses_without_breaking_the_290_summit(self):
+        summit = R.LEVELS["Goku_UI"]["level"]
+        for name, (doc, _anims, _sounds) in self.entries.items():
+            with self.subTest(name):
+                own = [f for f in (doc.get("abilities") or {}).get("forms") or [] if "character" not in f]
+                if not own:
+                    continue
+                attacks, defenses = [], []
+                for form in own:
+                    attack, defense = form.get("attack"), form.get("defense")
+                    self.assertIsInstance(attack, (int, float), f"{name}:{form.get('id')} attack")
+                    self.assertIsInstance(defense, (int, float), f"{name}:{form.get('id')} defense")
+                    self.assertTrue(1.10 <= attack <= 1.35, f"{name}:{form.get('id')} attack {attack}")
+                    self.assertTrue(1.10 <= defense <= 1.30, f"{name}:{form.get('id')} defense {defense}")
+                    attacks.append(attack)
+                    defenses.append(defense)
+                if not name.startswith("Goku_"):
+                    self.assertEqual(attacks, sorted(set(attacks)), f"{name}: attack chain {attacks}")
+                    self.assertEqual(defenses, sorted(set(defenses)), f"{name}: defense chain {defenses}")
+                    self.assertLess(doc["stats"]["attack"] * max(attacks), summit,
+                                    f"{name}: final form eclipses Goku UI")
+
     def test_form_chain_fits_in_the_power_bar(self):
         for name, (doc, _anims, _sounds) in self.entries.items():
             with self.subTest(name):

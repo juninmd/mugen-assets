@@ -34,7 +34,7 @@ ultimate = { do = "bolt", name = "Fury of Six Gods", pose = 1123, n = 6, size = 
 [balance]
 archetype = "zoner"
 life = 1000
-attack = 258
+attack = 240
 defense = 100
 meterRegen = 0.32
 newSpecial = "Black Adam Volt Lance"

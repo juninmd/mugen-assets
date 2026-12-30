@@ -93,6 +93,10 @@ TIERS = {
     "super": 330.0, "ult": 760.0, "throw": 85.0,
 }
 POWER_MAX = 3000
+SUMMIT = 290.0
+FORM_CEILING = 289.9
+FORM_ATTACK = (1.10, 1.35)
+FORM_DEFENSE = (1.10, 1.30)
 MOTIFS = {
     "fire": "Ember", "water": "Tide", "lightning": "Volt", "ice": "Frost", "earth": "Stone",
     "wind": "Gale", "light": "Radiance", "shadow": "Umbra", "dark": "Umbra", "ki_blaze": "Blaze",
@@ -114,6 +118,22 @@ def drawn_stature(known):
     if "stature" in known or "overhead" in known:
         return round(known.get("stature", 1) / (1 - known.get("overhead", 0)), 3)
     return None
+
+
+def form_curve(level, count):
+    """Attack and defense of each own form, climbing from 1.10 to a cap that stays under the summit."""
+    if count <= 0:
+        return []
+    top_attack = min(FORM_ATTACK[1], FORM_CEILING / level) if level else FORM_ATTACK[1]
+    top_attack = int(top_attack * 1000) / 1000
+    top_defense = min(FORM_DEFENSE[1], top_attack + 0.05)
+    top_defense = int(top_defense * 1000) / 1000
+    if count == 1:
+        return [(top_attack, top_defense)]
+    steps = count - 1
+    return [(round(FORM_ATTACK[0] + (top_attack - FORM_ATTACK[0]) * i / steps, 3),
+             round(FORM_DEFENSE[0] + (top_defense - FORM_DEFENSE[0]) * i / steps, 3))
+            for i in range(count)]
 
 
 def slug(name):

@@ -2,6 +2,7 @@
 import json
 import os
 import re
+import sys
 import tomllib
 
 from effects import Effects
@@ -14,10 +15,11 @@ from poses import Poses
 from story import extras
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path[:0] = [HERE, os.path.dirname(HERE)]
+import balance_rules as R  # noqa: E402
 SPEEDS = ("velocity.walk.fwd.x", "velocity.walk.back.x", "velocity.run.fwd.x", "velocity.run.back.x", "velocity.run.back.y", "velocity.run.fwd.y",
           "velocity.jump.neu.x", "velocity.jump.y", "velocity.jump.back.x", "velocity.jump.fwd.x", "velocity.runjump.y", "velocity.runjump.fwd.x",
           "velocity.runjump.back.x", "velocity.airjump.y", "velocity.airjump.neu.x", "velocity.airjump.back.x", "velocity.airjump.fwd.x", "movement.yaccel")
-FORM_ATTACK, FORM_DEFENSE = 1.2, 1.12
 SPECIAL_KEYS = ("sp1", "sp2", "sp3", "sp3", "sp3")
 
 
@@ -133,16 +135,19 @@ def signature_combo(kit, poses, spec, original):
     return out
 
 
-def awakened_forms(kit, story, original, typed):
+def awakened_forms(kit, story, original, typed, name=None):
     """The transformations of the story, each one with a move of its own; also says from which form each move works."""
     built = [(f, kit.build(f["move"], "super" if n == len(story["forms"]) else "special")) for n, f in enumerate(story["forms"], 1)]
     supers = [m["id"] for _, m in built if m["kind"] == "super"]
     inputs = assign([m["id"] for _, m in built if m["kind"] != "super"], supers, [], [*original, *typed])
+    goku = (name or "").startswith("Goku_")
+    curve = None if goku else R.form_curve((R.LEVELS.get(name) or {}).get("level"), len(built))
     forms, since = [], {}
     for n, (f, m) in enumerate(built, 1):
         m["input"] = f["move"].get("input") or inputs[m["id"]]
         since[m["id"]] = n
-        forms.append({"id": slug(f["name"]), "name": f["name"], "cost": 1000, "attack": f.get("attack", FORM_ATTACK), "defense": FORM_DEFENSE,
+        attack, defense = curve[n - 1] if curve else (f.get("attack", 1.15), f.get("defense", 1.12))
+        forms.append({"id": slug(f["name"]), "name": f["name"], "cost": 1000, "attack": attack, "defense": defense,
                       "awakening": {"element": LEXICON["aura"].get(f["element"], f["element"]), "emblem": f["emblem"], "color": f["color"], "accent": f["accent"]}, "moves": [m]})
     return forms, since, [m for _, m in built]
 
@@ -187,7 +192,7 @@ def native_layer(spec, folder, base, story=None, rivalries=None, name=None):
             extra = kit.build(told, "special")
             extra["input"] = assign([extra["id"]], [], [], [*original, *(m["input"] for m in built)])[extra["id"]]
             built.append(extra)
-        forms, since, unlocked = awakened_forms(kit, story, original, [m["input"] for m in built])
+        forms, since, unlocked = awakened_forms(kit, story, original, [m["input"] for m in built], name)
         forms += links(name, LEXICON["aura"])
         built += [] if kitted else signature_combo(kit, poses, spec, original)
     numbers = body(found, spec["scale"]) if kitted else paced(found, spec["scale"]) if scale != 1 else {}

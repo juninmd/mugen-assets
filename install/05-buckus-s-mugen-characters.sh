@@ -17,20 +17,20 @@ fetch() { # zip url sha256 bytes
   mv "$tmp/zip" "$dest"
   echo "ok      $1"
 }
-fetch "umf/Buckus_Asura_UMF.zip" "umf/Buckus_Asura_UMF.zip" "7fe82d289b09103c01b16522553d888cc5dfbf6305d0f72988deaf0d6a7f4394" 11513156
-fetch "umf/Buckus_Axel_UMF.zip" "umf/Buckus_Axel_UMF.zip" "68c5e203640f3cbb8d9617765b17883dd9ea70d103af7d50b096beeb685a154a" 6910512
-fetch "umf/Buckus_CapAmerica_UMF.zip" "umf/Buckus_CapAmerica_UMF.zip" "62699d63cd820cde05bf3e595289a618ebe450bfef0c4ab23ed47e26bbfc807c" 8621979
-fetch "umf/Buckus_Cyclops_UMF.zip" "umf/Buckus_Cyclops_UMF.zip" "29fbc09c296d536c167fbb47ee390aa430041658bdcdd588af2fae120ca36b11" 6282173
-fetch "umf/Buckus_Dudley_UMF.zip" "umf/Buckus_Dudley_UMF.zip" "1ef3990a061cf54124bc273812eaf3e26444d407700dca770f390166f905ffe5" 5765923
-fetch "umf/Buckus_Eins_UMF.zip" "umf/Buckus_Eins_UMF.zip" "3507c513e85aad4b00f0e2c8c1c763e7724ab59fa475aeb2e2cb1e07771cc807" 5512340
-fetch "umf/Buckus_Gambit_UMF.zip" "umf/Buckus_Gambit_UMF.zip" "8d58b9564a32367f370055c51c73f5bb31e71a52661edb7b1094138e8138d2ff" 6280399
-fetch "umf/Buckus_Ghostkick_UMF.zip" "umf/Buckus_Ghostkick_UMF.zip" "e7b5863c30a0eefa93105e24c3d364933f6d04013cb743b116c28e60bb802d04" 5480155
-fetch "umf/Buckus_Haggar_UMF.zip" "umf/Buckus_Haggar_UMF.zip" "15f3f6f64eeac5bc9cc6b173432e5047398ae2d7c2632413a30f62169e88c892" 6694279
-fetch "umf/Buckus_Marrow_UMF.zip" "umf/Buckus_Marrow_UMF.zip" "ceeaec1e025d60d49f2705c78d305e2489b2fbb515fb966c7e59ec1bbf31bdc8" 5574434
-fetch "umf/Buckus_Ortega_UMF.zip" "umf/Buckus_Ortega_UMF.zip" "820af9c6f2cdb2c23767dc7c388663eba7fc47774ad9af102b4bd0aa0e6c3e2c" 5319880
-fetch "umf/Buckus_Scorp_UMF.zip" "umf/Buckus_Scorp_UMF.zip" "9555e0641e14496df6578857a01e4e080385a62e9ce5890597472bd65eab7a9e" 5012461
-fetch "umf/Buckus_Sean_UMF.zip" "umf/Buckus_Sean_UMF.zip" "f5cd44416b6cbf68b6ce0f7736e285202b07df68051d7cd42c1beae5ed410152" 7363205
-fetch "umf/Buckus_Tiger_UMF.zip" "umf/Buckus_Tiger_UMF.zip" "85a5a992ec9fb7817812add177aa6d66bf3b3951618f4fecc02bae56bce3949b" 5757206
-fetch "umf/Buckus_Yang_UMF.zip" "umf/Buckus_Yang_UMF.zip" "9903eb99dc262385659dbef5d7660009c151d52173247a9315b0699a8273e45c" 6622216
-fetch "umf/Buckus_Yun_UMF.zip" "umf/Buckus_Yun_UMF.zip" "ef1f20fe6a55771d764afb15dfef0b1c94fbfc2d297191941bf1600dceabe278" 7545530
+fetch "umf/Buckus_Asura_UMF.zip" "umf/Buckus_Asura_UMF.zip" "b0418b7257f491c2f3db173dfdb2243d226450f2313ee1fe2603aec666b5afdf" 11513163
+fetch "umf/Buckus_Axel_UMF.zip" "umf/Buckus_Axel_UMF.zip" "f844186846f1ac4449930d20b4308ac15e5e6eba7e0efeb672bf10c1eba8b6f1" 6910520
+fetch "umf/Buckus_CapAmerica_UMF.zip" "umf/Buckus_CapAmerica_UMF.zip" "b25248b46ccb14636577fd18bdd05fc48d233fd536ba0af635b43f8e3f3e61f2" 8621984
+fetch "umf/Buckus_Cyclops_UMF.zip" "umf/Buckus_Cyclops_UMF.zip" "4897809b366f6397a73e7045dc166182a93bff7ebdaa5c25998ae7a8dd94356d" 6282180
+fetch "umf/Buckus_Dudley_UMF.zip" "umf/Buckus_Dudley_UMF.zip" "821dbb0fb9489ce23b89dee9a0e48159bcf6d7f588c8aa8baf7c1f15aa23bad8" 5765928
+fetch "umf/Buckus_Eins_UMF.zip" "umf/Buckus_Eins_UMF.zip" "f809f138b7a11229f7c3f13fb75a2cbc654ae14e97277537e7a3e1225d829332" 5512348
+fetch "umf/Buckus_Gambit_UMF.zip" "umf/Buckus_Gambit_UMF.zip" "a2bce24b80a0b1917a117e39611c6d7447cf4bcb350f791e33c6b4cc0aeeb327" 6280407
+fetch "umf/Buckus_Ghostkick_UMF.zip" "umf/Buckus_Ghostkick_UMF.zip" "bdba872860ac9a7f4e417b1f8a4bfca78bc935750a5c7d91c9218ddfcdc2e912" 5480164
+fetch "umf/Buckus_Haggar_UMF.zip" "umf/Buckus_Haggar_UMF.zip" "8157a2409964683f25ae6fafb042494a80506ab7e2537de7abedd06f5bc6e8b7" 6694285
+fetch "umf/Buckus_Marrow_UMF.zip" "umf/Buckus_Marrow_UMF.zip" "3bb218c4309627b4fa98c74c6e431f57deb7350cabdd282c4a8ac9c12e798085" 5574441
+fetch "umf/Buckus_Ortega_UMF.zip" "umf/Buckus_Ortega_UMF.zip" "0fb2ee4ce5455d9c1a916d0b7ad9b36d4174458d75c58d0a95f7b387baea4f60" 5319881
+fetch "umf/Buckus_Scorp_UMF.zip" "umf/Buckus_Scorp_UMF.zip" "d76023083709ba5004ec270c836523fe9965be2715debfa547d6780d0bc61744" 5012468
+fetch "umf/Buckus_Sean_UMF.zip" "umf/Buckus_Sean_UMF.zip" "846fb17fab88e42037e9451918571ede137dd8ea0ad32fe2a4d7afe52269fd2b" 7363210
+fetch "umf/Buckus_Tiger_UMF.zip" "umf/Buckus_Tiger_UMF.zip" "50cedbfdfc546fb2186066712bb4f07a97b55a2c949389ae4afe3b3ecc27f7ee" 5757213
+fetch "umf/Buckus_Yang_UMF.zip" "umf/Buckus_Yang_UMF.zip" "4c26d0aaba77dbf9290f3402b3fdbaa62ba0c30a27af72fb850950676d0eff86" 6622220
+fetch "umf/Buckus_Yun_UMF.zip" "umf/Buckus_Yun_UMF.zip" "cdc65b45d30203e0eac7e93731bbe4b9087822dc0cb745b3e31872f695f9312d" 7545538
 echo "pronto: 16 zips verificados em $out"
