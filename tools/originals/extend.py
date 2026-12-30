@@ -44,11 +44,22 @@ def moves(mine, wanted):
             mine.append(copy.deepcopy(m))
 
 
+def drop(doc, ids):
+    """Remove moves by id from the fighter and its forms before adding the new ones."""
+    gone = set(ids)
+    if not gone:
+        return
+    doc["moves"] = [m for m in doc.get("moves", []) if m.get("id") not in gone]
+    for form in doc.get("abilities", {}).get("forms", []):
+        form["moves"] = [m for m in form.get("moves", []) if m.get("id") not in gone]
+
+
 def extend(doc, name):
     path = HERE / "moves" / f"{name}.json"
     if not path.exists():
         return
     kit = json.loads(path.read_text(encoding="utf-8"))
+    drop(doc, kit.get("remove", []))
     for a, spec in kit.get("anims", {}).items():
         spec = spec if isinstance(spec, dict) else {"frames": spec}
         doc["anims"][a] = {**spec, "frames": [frame(f) for f in spec["frames"]]}

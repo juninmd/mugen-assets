@@ -1,0 +1,526 @@
+{
+  "remove": [
+    "awk_quake",
+    "asc_ult_titansuplex"
+  ],
+  "anims": {
+    "brunoBullCharge": [
+      "15_power0_pre*2",
+      "15_power0*2",
+      "br0_pre*2",
+      "br0*3",
+      "special2*3",
+      "special1*4!",
+      "special3*3",
+      "br1*3",
+      "idle0*4"
+    ],
+    "brunoSeismicTitan": [
+      "15_power0_pre*2",
+      "15_power0*3",
+      "sl0_pre*2",
+      "sl0*3",
+      "sl1*4",
+      "sl2*5!",
+      "special1*4!",
+      "02_attack1*4",
+      "idle0*6"
+    ],
+    "brunoFissureFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "earth",
+          "color": "#ff8c3a",
+          "size": 28,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "earth",
+          "color": "#ff8c3a",
+          "size": 28,
+          "phase": 0.25
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "earth",
+          "color": "#ff8c3a",
+          "size": 28,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "earth",
+          "color": "#ff8c3a",
+          "size": 28,
+          "phase": 0.75
+        },
+        "ticks": 3
+      }
+    ],
+    "brunoQuakePillarFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "earth",
+          "color": "#ff9a3c",
+          "size": 26,
+          "phase": 0,
+          "length": 150
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "earth",
+          "color": "#ff9a3c",
+          "size": 26,
+          "phase": 0.16,
+          "length": 150
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "earth",
+          "color": "#ff9a3c",
+          "size": 26,
+          "phase": 0.33,
+          "length": 150
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "earth",
+          "color": "#ff9a3c",
+          "size": 26,
+          "phase": 0.5,
+          "length": 150
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "earth",
+          "color": "#ff9a3c",
+          "size": 26,
+          "phase": 0.68,
+          "length": 150
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "earth",
+          "color": "#ff9a3c",
+          "size": 26,
+          "phase": 0.86,
+          "length": 150
+        },
+        "ticks": 3
+      }
+    ],
+    "brunoFissureHitFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "earth",
+          "color": "#ffd0a0",
+          "size": 20,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "earth",
+          "color": "#ffd0a0",
+          "size": 20,
+          "phase": 0.16
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "earth",
+          "color": "#ffd0a0",
+          "size": 20,
+          "phase": 0.33
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "earth",
+          "color": "#ffd0a0",
+          "size": 20,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "earth",
+          "color": "#ffd0a0",
+          "size": 20,
+          "phase": 0.68
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "earth",
+          "color": "#ffd0a0",
+          "size": 20,
+          "phase": 0.86
+        },
+        "ticks": 3
+      }
+    ]
+  },
+  "forms": {
+    "bruno_awakened": {
+      "moves": [
+        {
+          "id": "bruno_investida",
+          "name": "Bulldozer Breaker",
+          "input": "~D, DF, F, a+b",
+          "kind": "special",
+          "anim": "brunoBullCharge",
+          "cost": 300,
+          "armor": {
+            "hits": 2,
+            "threshold": 100
+          },
+          "hits": [
+            {
+              "at": 6,
+              "damage": 80,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -4,
+                -6
+              ],
+              "hitstun": 22
+            }
+          ],
+          "moves": [
+            {
+              "at": 1,
+              "vel": [
+                6,
+                0
+              ]
+            },
+            {
+              "at": 4,
+              "vel": [
+                10,
+                0
+              ]
+            },
+            {
+              "at": 6,
+              "vel": [
+                2,
+                0
+              ]
+            }
+          ],
+          "projectile": {
+            "at": 6,
+            "anim": "brunoFissureFx",
+            "hitAnim": "brunoFissureHitFx",
+            "speed": [
+              8,
+              0
+            ],
+            "offset": [
+              50,
+              0
+            ],
+            "damage": 60,
+            "hits": 2,
+            "level": "heavy",
+            "launch": true,
+            "knockback": [
+              -3,
+              -6
+            ],
+            "priority": 1,
+            "removeTime": 60,
+            "hitflag": "MAFP",
+            "missTime": 3,
+            "element": "earth"
+          },
+          "afterimage": {
+            "at": 1,
+            "time": 18,
+            "length": 6,
+            "framegap": 2,
+            "trans": "add",
+            "palAdd": [
+              95,
+              40,
+              10
+            ],
+            "palMul": [
+              1,
+              0.85,
+              0.7
+            ]
+          },
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxCharge",
+              "offset": [
+                20,
+                -52
+              ],
+              "time": 12,
+              "follow": true
+            },
+            {
+              "at": 6,
+              "anim": "fxStrike",
+              "offset": [
+                40,
+                -46
+              ],
+              "follow": true
+            },
+            {
+              "at": 6,
+              "anim": "fxDust",
+              "offset": [
+                -10,
+                0
+              ],
+              "time": 10
+            }
+          ],
+          "sounds": [
+            {
+              "at": 6,
+              "snd": [
+                0,
+                2
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ]
+    },
+    "bruno_ascended": {
+      "moves": [
+        {
+          "id": "bruno_terremoto",
+          "name": "Titan's Verdict",
+          "input": "~D, DF, F, D, DF, F, a+b",
+          "kind": "super",
+          "anim": "brunoSeismicTitan",
+          "cost": 1000,
+          "invuln": [
+            1,
+            10
+          ],
+          "hits": [
+            {
+              "at": 6,
+              "damage": 80,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -3,
+                -7
+              ],
+              "hitstun": 24,
+              "shake": 8
+            },
+            {
+              "at": 7,
+              "damage": 55,
+              "level": "heavy",
+              "knockback": [
+                -2,
+                -2
+              ],
+              "hitstun": 20
+            }
+          ],
+          "projectile": [
+            {
+              "at": 5,
+              "anim": "brunoQuakePillarFx",
+              "hitAnim": "brunoFissureHitFx",
+              "speed": [
+                0,
+                0
+              ],
+              "offset": [
+                55,
+                0
+              ],
+              "damage": 30,
+              "hits": 3,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -2,
+                -7
+              ],
+              "priority": 4,
+              "removeTime": 35,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "earth"
+            },
+            {
+              "at": 6,
+              "anim": "brunoQuakePillarFx",
+              "hitAnim": "brunoFissureHitFx",
+              "speed": [
+                0,
+                0
+              ],
+              "offset": [
+                105,
+                0
+              ],
+              "damage": 30,
+              "hits": 3,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -2,
+                -7
+              ],
+              "priority": 4,
+              "removeTime": 35,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "earth"
+            },
+            {
+              "at": 7,
+              "anim": "brunoQuakePillarFx",
+              "hitAnim": "brunoFissureHitFx",
+              "speed": [
+                0,
+                0
+              ],
+              "offset": [
+                155,
+                0
+              ],
+              "damage": 30,
+              "hits": 3,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -2,
+                -7
+              ],
+              "priority": 4,
+              "removeTime": 35,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "earth"
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxGather",
+              "offset": [
+                0,
+                -54
+              ],
+              "time": 16,
+              "follow": true,
+              "behind": true
+            },
+            {
+              "at": 6,
+              "anim": "fxNova",
+              "offset": [
+                20,
+                0
+              ],
+              "time": 12
+            },
+            {
+              "at": 6,
+              "anim": "fxPillar",
+              "offset": [
+                40,
+                0
+              ],
+              "time": 12
+            }
+          ],
+          "sounds": [
+            {
+              "at": 6,
+              "snd": [
+                0,
+                2
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ],
+      "awakening": {
+        "accent": "#ffe2b8",
+        "color": "#b34a18"
+      },
+      "palette": {
+        "colors": {
+          "aura": "#ff8c3a",
+          "energy": "#ff8c3a"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,568 @@
+{
+  "remove": [
+    "awk_starburst",
+    "asc_ult_cometstorm"
+  ],
+  "anims": {
+    "akioCometPiercer": [
+      "special0_pre*2",
+      "special0*2",
+      "special4*3",
+      "special5*2",
+      "05_projectile*2",
+      "idle0*4"
+    ],
+    "akioSupernovaOrbit": [
+      "16_power1_pre*2",
+      "16_power1*4",
+      "special4*4",
+      "05_projectile*3",
+      "special5*3",
+      "special2*3",
+      "jumpTop*3",
+      "idle0*4"
+    ],
+    "akioCometBeamFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "light",
+          "color": "#ffc83d",
+          "size": 14,
+          "phase": 0,
+          "length": 280
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "light",
+          "color": "#ffc83d",
+          "size": 14,
+          "phase": 0.25,
+          "length": 280
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "light",
+          "color": "#ffc83d",
+          "size": 14,
+          "phase": 0.5,
+          "length": 280
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "light",
+          "color": "#ffc83d",
+          "size": 14,
+          "phase": 0.75,
+          "length": 280
+        },
+        "ticks": 3
+      }
+    ],
+    "akioCometOrbFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "light",
+          "color": "#fff0a6",
+          "size": 15,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "light",
+          "color": "#fff0a6",
+          "size": 15,
+          "phase": 0.25
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "light",
+          "color": "#fff0a6",
+          "size": 15,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "light",
+          "color": "#fff0a6",
+          "size": 15,
+          "phase": 0.75
+        },
+        "ticks": 3
+      }
+    ],
+    "akioOrbitOrbFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "light",
+          "color": "#ffd84a",
+          "size": 18,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "light",
+          "color": "#ffd84a",
+          "size": 18,
+          "phase": 0.25
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "light",
+          "color": "#ffd84a",
+          "size": 18,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "light",
+          "color": "#ffd84a",
+          "size": 18,
+          "phase": 0.75
+        },
+        "ticks": 3
+      }
+    ],
+    "akioStarImpactFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "light",
+          "color": "#ffc83d",
+          "size": 22,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "light",
+          "color": "#ffc83d",
+          "size": 22,
+          "phase": 0.16
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "light",
+          "color": "#ffc83d",
+          "size": 22,
+          "phase": 0.33
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "light",
+          "color": "#ffc83d",
+          "size": 22,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "light",
+          "color": "#ffc83d",
+          "size": 22,
+          "phase": 0.68
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "light",
+          "color": "#ffc83d",
+          "size": 22,
+          "phase": 0.86
+        },
+        "ticks": 3
+      }
+    ]
+  },
+  "forms": {
+    "akio_awakened": {
+      "moves": [
+        {
+          "id": "akio_cometa",
+          "name": "Hoshi Comet Piercer",
+          "input": "~D, DF, F, a+b",
+          "kind": "special",
+          "anim": "akioCometPiercer",
+          "cost": 300,
+          "projectile": [
+            {
+              "at": 4,
+              "anim": "akioCometBeamFx",
+              "hitAnim": "akioStarImpactFx",
+              "speed": [
+                11,
+                0
+              ],
+              "offset": [
+                46,
+                -64
+              ],
+              "damage": 48,
+              "hits": 3,
+              "level": "heavy",
+              "priority": 1,
+              "removeTime": 36,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "lightning"
+            },
+            {
+              "at": 5,
+              "anim": "akioCometOrbFx",
+              "hitAnim": "akioStarImpactFx",
+              "speed": [
+                6,
+                0
+              ],
+              "accel": [
+                0,
+                -2.2
+              ],
+              "offset": [
+                38,
+                -88
+              ],
+              "damage": 24,
+              "hits": 2,
+              "level": "heavy",
+              "priority": 1,
+              "removeTime": 60,
+              "element": "lightning",
+              "knockback": [
+                -1,
+                0
+              ]
+            },
+            {
+              "at": 6,
+              "anim": "akioCometOrbFx",
+              "hitAnim": "akioStarImpactFx",
+              "speed": [
+                6,
+                0
+              ],
+              "accel": [
+                0,
+                2.2
+              ],
+              "offset": [
+                38,
+                -40
+              ],
+              "damage": 24,
+              "hits": 2,
+              "level": "heavy",
+              "priority": 1,
+              "removeTime": 60,
+              "element": "lightning",
+              "knockback": [
+                -1,
+                0
+              ]
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxCharge",
+              "offset": [
+                30,
+                -64
+              ],
+              "time": 12,
+              "follow": true
+            },
+            {
+              "at": 4,
+              "anim": "fxNova",
+              "offset": [
+                46,
+                -64
+              ],
+              "time": 10
+            }
+          ],
+          "sounds": [
+            {
+              "at": 4,
+              "snd": [
+                5,
+                4
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ]
+    },
+    "akio_ascended": {
+      "moves": [
+        {
+          "id": "akio_supernova",
+          "name": "Supernova Orbit",
+          "input": "~D, DF, F, D, DF, F, a+b",
+          "kind": "super",
+          "anim": "akioSupernovaOrbit",
+          "cost": 1000,
+          "invuln": [
+            1,
+            8
+          ],
+          "projectile": [
+            {
+              "at": 4,
+              "anim": "akioOrbitOrbFx",
+              "hitAnim": "akioStarImpactFx",
+              "speed": [
+                5,
+                4
+              ],
+              "accel": [
+                0,
+                -2.5
+              ],
+              "offset": [
+                46,
+                -112
+              ],
+              "damage": 26,
+              "hits": 3,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 90,
+              "element": "lightning"
+            },
+            {
+              "at": 4,
+              "anim": "akioOrbitOrbFx",
+              "hitAnim": "akioStarImpactFx",
+              "speed": [
+                5,
+                -4
+              ],
+              "accel": [
+                0,
+                2.5
+              ],
+              "offset": [
+                46,
+                -16
+              ],
+              "damage": 26,
+              "hits": 3,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 90,
+              "element": "lightning"
+            },
+            {
+              "at": 5,
+              "anim": "akioOrbitOrbFx",
+              "hitAnim": "akioStarImpactFx",
+              "speed": [
+                7,
+                3
+              ],
+              "accel": [
+                0,
+                -1.5
+              ],
+              "offset": [
+                58,
+                -92
+              ],
+              "damage": 26,
+              "hits": 3,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 90,
+              "element": "lightning"
+            },
+            {
+              "at": 5,
+              "anim": "akioOrbitOrbFx",
+              "hitAnim": "akioStarImpactFx",
+              "speed": [
+                7,
+                -3
+              ],
+              "accel": [
+                0,
+                1.5
+              ],
+              "offset": [
+                58,
+                -36
+              ],
+              "damage": 26,
+              "hits": 3,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 90,
+              "element": "lightning"
+            },
+            {
+              "at": 6,
+              "anim": "akioOrbitOrbFx",
+              "hitAnim": "akioStarImpactFx",
+              "speed": [
+                9,
+                0
+              ],
+              "offset": [
+                34,
+                -70
+              ],
+              "damage": 26,
+              "hits": 3,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 80,
+              "element": "lightning"
+            },
+            {
+              "at": 7,
+              "anim": "akioCometBeamFx",
+              "hitAnim": "akioStarImpactFx",
+              "speed": [
+                9,
+                0
+              ],
+              "offset": [
+                50,
+                -64
+              ],
+              "damage": 30,
+              "hits": 4,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 50,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "lightning"
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxGather",
+              "offset": [
+                0,
+                -54
+              ],
+              "time": 14,
+              "follow": true,
+              "behind": true
+            },
+            {
+              "at": 4,
+              "anim": "fxNova",
+              "offset": [
+                20,
+                -64
+              ],
+              "time": 12
+            },
+            {
+              "at": 6,
+              "anim": "fxRing",
+              "offset": [
+                40,
+                -64
+              ],
+              "time": 10
+            },
+            {
+              "at": 7,
+              "anim": "fxBlast",
+              "offset": [
+                50,
+                -64
+              ],
+              "time": 10
+            }
+          ],
+          "sounds": [
+            {
+              "at": 4,
+              "snd": [
+                5,
+                4
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ],
+      "awakening": {
+        "accent": "#fff0a6",
+        "color": "#ff6b1f"
+      },
+      "palette": {
+        "colors": {
+          "aura": "#ffc83d",
+          "energy": "#ffc83d"
+        }
+      }
+    }
+  }
+}

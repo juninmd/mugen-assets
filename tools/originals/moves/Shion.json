@@ -1,0 +1,572 @@
+{
+  "remove": [
+    "awk_crescent",
+    "asc_ult_eclipse"
+  ],
+  "anims": {
+    "shionRisingMoon": [
+      "mr0_pre*2",
+      "special7_in*2",
+      "special7*4!",
+      "special1*3!",
+      "04_special_full*3",
+      "mr2*3",
+      "idle0*4"
+    ],
+    "shionBlackMoon": [
+      "16_power1_pre*2",
+      "16_power1*4",
+      "special8_in*2",
+      "special8*4!",
+      "special1*3!",
+      "special5*4!",
+      "ult0*4",
+      "ult0_out*3",
+      "idle0*5"
+    ],
+    "shionMoonArcFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "dark",
+          "color": "#ff7aa8",
+          "size": 34,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "dark",
+          "color": "#ff7aa8",
+          "size": 34,
+          "phase": 0.25
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "dark",
+          "color": "#ff7aa8",
+          "size": 34,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "dark",
+          "color": "#ff7aa8",
+          "size": 34,
+          "phase": 0.75
+        },
+        "ticks": 3
+      }
+    ],
+    "shionMoonHitFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "ice",
+          "color": "#ffb0c8",
+          "size": 22,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "ice",
+          "color": "#ffb0c8",
+          "size": 22,
+          "phase": 0.16
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "ice",
+          "color": "#ffb0c8",
+          "size": 22,
+          "phase": 0.33
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "ice",
+          "color": "#ffb0c8",
+          "size": 22,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "ice",
+          "color": "#ffb0c8",
+          "size": 22,
+          "phase": 0.68
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "ice",
+          "color": "#ffb0c8",
+          "size": 22,
+          "phase": 0.86
+        },
+        "ticks": 3
+      }
+    ],
+    "shionMoonRingFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "dark",
+          "color": "#ff7aa8",
+          "size": 48,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "dark",
+          "color": "#ff7aa8",
+          "size": 48,
+          "phase": 0.16
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "dark",
+          "color": "#ff7aa8",
+          "size": 48,
+          "phase": 0.33
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "dark",
+          "color": "#ff7aa8",
+          "size": 48,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "dark",
+          "color": "#ff7aa8",
+          "size": 48,
+          "phase": 0.68
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "dark",
+          "color": "#ff7aa8",
+          "size": 48,
+          "phase": 0.86
+        },
+        "ticks": 3
+      }
+    ],
+    "shionMoonDropFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "dark",
+          "color": "#ffa0bc",
+          "size": 28,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "dark",
+          "color": "#ffa0bc",
+          "size": 28,
+          "phase": 0.25
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "dark",
+          "color": "#ffa0bc",
+          "size": 28,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "dark",
+          "color": "#ffa0bc",
+          "size": 28,
+          "phase": 0.75
+        },
+        "ticks": 3
+      }
+    ]
+  },
+  "forms": {
+    "shion_awakened": {
+      "moves": [
+        {
+          "id": "shion_lua",
+          "name": "Rising Moon",
+          "input": "~D, DF, F, a+b",
+          "kind": "special",
+          "anim": "shionRisingMoon",
+          "cost": 300,
+          "hits": [
+            {
+              "at": 3,
+              "damage": 48,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -2,
+                -7
+              ],
+              "hitstun": 22
+            },
+            {
+              "at": 4,
+              "damage": 40,
+              "level": "heavy",
+              "knockback": [
+                -1,
+                0
+              ],
+              "hitstun": 18
+            }
+          ],
+          "moves": [
+            {
+              "at": 1,
+              "vel": [
+                4.5,
+                0
+              ]
+            }
+          ],
+          "projectile": {
+            "at": 4,
+            "anim": "shionMoonArcFx",
+            "hitAnim": "shionMoonHitFx",
+            "speed": [
+              5,
+              -2.6
+            ],
+            "offset": [
+              52,
+              -54
+            ],
+            "damage": 40,
+            "hits": 3,
+            "level": "heavy",
+            "launch": true,
+            "knockback": [
+              -2,
+              -8
+            ],
+            "priority": 1,
+            "removeTime": 80,
+            "hitflag": "MAFP",
+            "missTime": 3,
+            "element": "ice",
+            "scale": 1.2
+          },
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxCharge",
+              "offset": [
+                36,
+                -52
+              ],
+              "time": 10,
+              "follow": true
+            },
+            {
+              "at": 3,
+              "anim": "fxSlash",
+              "offset": [
+                34,
+                -60
+              ],
+              "follow": true
+            },
+            {
+              "at": 4,
+              "anim": "fxSlash",
+              "offset": [
+                40,
+                -48
+              ],
+              "follow": true
+            }
+          ],
+          "sounds": [
+            {
+              "at": 3,
+              "snd": [
+                0,
+                2
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ]
+    },
+    "shion_ascended": {
+      "moves": [
+        {
+          "id": "shion_eclipse",
+          "name": "Black Moon Eclipse",
+          "input": "~D, DF, F, D, DF, F, a+b",
+          "kind": "super",
+          "anim": "shionBlackMoon",
+          "cost": 1000,
+          "invuln": [
+            1,
+            10
+          ],
+          "hits": [
+            {
+              "at": 4,
+              "damage": 50,
+              "level": "heavy",
+              "knockback": [
+                -0.5,
+                0
+              ],
+              "hitstun": 20
+            },
+            {
+              "at": 5,
+              "damage": 50,
+              "level": "heavy",
+              "knockback": [
+                -0.5,
+                0
+              ],
+              "hitstun": 20
+            },
+            {
+              "at": 6,
+              "damage": 65,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -3,
+                -7
+              ],
+              "hitstun": 24,
+              "shake": 7
+            }
+          ],
+          "projectile": [
+            {
+              "at": 4,
+              "anim": "shionMoonRingFx",
+              "hitAnim": "shionMoonHitFx",
+              "speed": [
+                1.6,
+                0
+              ],
+              "offset": [
+                48,
+                -64
+              ],
+              "damage": 46,
+              "hits": 5,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 70,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "ice",
+              "scale": 1.8
+            },
+            {
+              "at": 5,
+              "anim": "shionMoonDropFx",
+              "hitAnim": "shionMoonHitFx",
+              "speed": [
+                0.5,
+                5.5
+              ],
+              "offset": [
+                55,
+                -180
+              ],
+              "damage": 24,
+              "hits": 2,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -2,
+                -6
+              ],
+              "priority": 4,
+              "removeTime": 80,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "ice"
+            },
+            {
+              "at": 7,
+              "anim": "shionMoonDropFx",
+              "hitAnim": "shionMoonHitFx",
+              "speed": [
+                0.5,
+                5.5
+              ],
+              "offset": [
+                95,
+                -180
+              ],
+              "damage": 24,
+              "hits": 2,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -2,
+                -6
+              ],
+              "priority": 4,
+              "removeTime": 80,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "ice"
+            },
+            {
+              "at": 9,
+              "anim": "shionMoonDropFx",
+              "hitAnim": "shionMoonHitFx",
+              "speed": [
+                0.5,
+                5.5
+              ],
+              "offset": [
+                135,
+                -180
+              ],
+              "damage": 24,
+              "hits": 2,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -2,
+                -6
+              ],
+              "priority": 4,
+              "removeTime": 80,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "ice"
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxGather",
+              "offset": [
+                0,
+                -54
+              ],
+              "time": 16,
+              "follow": true,
+              "behind": true
+            },
+            {
+              "at": 4,
+              "anim": "fxNova",
+              "offset": [
+                20,
+                -54
+              ],
+              "time": 12
+            },
+            {
+              "at": 4,
+              "anim": "fxSlash",
+              "offset": [
+                34,
+                -60
+              ],
+              "follow": true
+            }
+          ],
+          "sounds": [
+            {
+              "at": 4,
+              "snd": [
+                0,
+                2
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ],
+      "awakening": {
+        "accent": "#ffe6f4",
+        "color": "#c82068"
+      },
+      "palette": {
+        "colors": {
+          "aura": "#ff7aa8",
+          "energy": "#ff7aa8"
+        }
+      }
+    }
+  }
+}

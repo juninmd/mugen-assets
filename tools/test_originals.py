@@ -14,6 +14,7 @@ from stamp import fingerprint  # noqa: E402
 
 KIT = json.loads((ROOT / "tools" / "originals" / "moves" / "Oboro.json").read_text(encoding="utf-8"))
 SKILL_SOUND = re.compile(r"snd_210_|voice\.")
+STORY_ORIGINALS = ("Akio", "Bruno", "Daichi", "Garan", "Haruki", "Jin", "Shion", "Valdric")
 
 
 def pack(name):
@@ -64,6 +65,15 @@ class OriginalsTest(unittest.TestCase):
         extend.moves(mine, [{"id": "jab", "teleport": None, "cancels": ["strong"]}, {"id": "lunge", "input": "F+y"}])
         self.assertEqual(mine, [{"id": "jab", "input": "x", "cancels": ["strong"]}, {"id": "lunge", "input": "F+y"}])
 
+    def test_a_removed_move_leaves_the_fighter_and_its_forms(self):
+        doc = {
+            "moves": [{"id": "awk"}, {"id": "jab"}],
+            "abilities": {"forms": [{"id": "awake", "moves": [{"id": "awk"}, {"id": "ult"}]}]},
+        }
+        extend.drop(doc, ["awk"])
+        self.assertEqual([m["id"] for m in doc["moves"]], ["jab"])
+        self.assertEqual([m["id"] for m in doc["abilities"]["forms"][0]["moves"]], ["ult"])
+
     def test_a_lifted_kit_frame_lifts_its_boxes(self):
         lifted = next(a for a, f in KIT["anims"].items() if isinstance(f, list) and any(isinstance(x, str) and "@" in x for x in f))
         frame = {"pose": "a", "offset": [0, -10.0], "hurt": [[0, -20, 5, 0]], "hit": {"box": [0, -20, 9, -5]}}
@@ -77,6 +87,46 @@ class OriginalsTest(unittest.TestCase):
             doc = json.loads(z.read("Oboro_UMF/oboro.json"))
         asked = [(m["input"], m.get("when"), str(m.get("rekka", {}).get("after"))) for m in doc["moves"]]
         self.assertEqual(len(asked), len(set(asked)))
+
+    def test_every_story_original_has_its_own_awakening(self):
+        special_anims, super_anims, looks, names = set(), set(), set(), set()
+        for name in STORY_ORIGINALS:
+            with self.subTest(name), pack(name) as z:
+                doc = json.loads(z.read(next(n for n in z.namelist() if n.count("/") == 1 and n.endswith(".json"))))
+                forms = {f["id"]: f for f in doc["abilities"]["forms"]}
+                awakened = forms[f"{name.lower()}_awakened"]
+                ascended = forms[f"{name.lower()}_ascended"]
+                self.assertEqual(len(awakened["moves"]), 1)
+                self.assertEqual(len(ascended["moves"]), 1)
+                special = awakened["moves"][0]
+                ultimate = ascended["moves"][0]
+                self.assertEqual((special["input"], special["kind"], special["cost"]), ("~D, DF, F, a+b", "special", 300))
+                self.assertEqual((ultimate["input"], ultimate["kind"], ultimate["cost"]), ("~D, DF, F, D, DF, F, a+b", "super", 1000))
+                self.assertFalse([m["id"] for m in doc["moves"] if m["id"].startswith(("awk_", "asc_ult_"))])
+                for move in (special, ultimate):
+                    frames = doc["anims"][move["anim"]]["frames"]
+                    self.assertTrue(frames)
+                    for hit in move.get("hits") or []:
+                        frame = frames[hit["at"] - 1]
+                        self.assertTrue(frame.get("hit") and "box" in frame["hit"], f"{name}:{move['id']} at {hit['at']}")
+                    projectiles = move.get("projectile") or []
+                    if isinstance(projectiles, dict):
+                        projectiles = [projectiles]
+                    for projectile in projectiles:
+                        self.assertIn(projectile["anim"], doc["anims"], f"{name}:{move['id']}")
+                colors = ascended["palette"]["colors"]
+                self.assertEqual(colors["aura"].lower(), colors["energy"].lower())
+                self.assertNotEqual(colors["aura"].lower(), "#fff3b0")
+                look = (colors["aura"].lower(), ascended["awakening"]["accent"].lower(), ascended["awakening"]["color"].lower())
+                self.assertEqual(len(set(look)), 3, name)
+                special_anims.add(special["anim"])
+                super_anims.add(ultimate["anim"])
+                looks.add(look)
+                names.update((special["name"], ultimate["name"]))
+        self.assertEqual(len(special_anims), len(STORY_ORIGINALS))
+        self.assertEqual(len(super_anims), len(STORY_ORIGINALS))
+        self.assertEqual(len(looks), len(STORY_ORIGINALS))
+        self.assertEqual(len(names), 2 * len(STORY_ORIGINALS))
 
     def test_no_synthetic_voice_or_skill_sound_comes_back(self):
         for name in NAMES:

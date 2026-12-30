@@ -1,0 +1,483 @@
+{
+  "remove": [
+    "awk_ridgeblast",
+    "asc_ult_avalanche"
+  ],
+  "anims": {
+    "daichiFangRush": [
+      "special0_pre*2",
+      "special0*2",
+      "special4_in*2",
+      "special4*3!",
+      "special1_in*2",
+      "special1*3!",
+      "02_attack1_in*2",
+      "02_attack1*4!",
+      "special3*4",
+      "idle0*4"
+    ],
+    "daichiMoonHunt": [
+      "15_power0_pre*2",
+      "15_power0*3",
+      "special3*3",
+      "02_attack1_in*2",
+      "02_attack1*3!",
+      "special1_in*2",
+      "special1*3!",
+      "special4_in*2",
+      "special4*3!",
+      "04_special_in*2",
+      "04_special_full*4!",
+      "idle0*5"
+    ],
+    "daichiMoonArcFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "earth",
+          "color": "#9ad4ff",
+          "size": 32,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "earth",
+          "color": "#9ad4ff",
+          "size": 32,
+          "phase": 0.25
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "earth",
+          "color": "#9ad4ff",
+          "size": 32,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "crescent",
+          "element": "earth",
+          "color": "#9ad4ff",
+          "size": 32,
+          "phase": 0.75
+        },
+        "ticks": 3
+      }
+    ],
+    "daichiMoonHitFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "earth",
+          "color": "#d8ecff",
+          "size": 20,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "earth",
+          "color": "#d8ecff",
+          "size": 20,
+          "phase": 0.16
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "earth",
+          "color": "#d8ecff",
+          "size": 20,
+          "phase": 0.33
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "earth",
+          "color": "#d8ecff",
+          "size": 20,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "earth",
+          "color": "#d8ecff",
+          "size": 20,
+          "phase": 0.68
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "earth",
+          "color": "#d8ecff",
+          "size": 20,
+          "phase": 0.86
+        },
+        "ticks": 3
+      }
+    ]
+  },
+  "forms": {
+    "daichi_awakened": {
+      "moves": [
+        {
+          "id": "daichi_presas",
+          "name": "Wolf Fang Rush",
+          "input": "~D, DF, F, a+b",
+          "kind": "special",
+          "anim": "daichiFangRush",
+          "cost": 300,
+          "hits": [
+            {
+              "at": 4,
+              "damage": 30,
+              "level": "medium",
+              "knockback": [
+                -0.5,
+                0
+              ],
+              "hitstun": 16
+            },
+            {
+              "at": 6,
+              "damage": 34,
+              "level": "medium",
+              "knockback": [
+                -0.5,
+                0
+              ],
+              "hitstun": 18
+            },
+            {
+              "at": 8,
+              "damage": 48,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -3,
+                -6
+              ],
+              "hitstun": 24
+            }
+          ],
+          "moves": [
+            {
+              "at": 1,
+              "vel": [
+                5,
+                0
+              ]
+            },
+            {
+              "at": 4,
+              "vel": [
+                7.5,
+                0
+              ]
+            },
+            {
+              "at": 7,
+              "vel": [
+                3,
+                0
+              ]
+            }
+          ],
+          "afterimage": {
+            "at": 1,
+            "time": 18,
+            "length": 6,
+            "framegap": 2,
+            "trans": "add",
+            "palAdd": [
+              55,
+              75,
+              90
+            ],
+            "palMul": [
+              0.92,
+              0.98,
+              1
+            ]
+          },
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxCharge",
+              "offset": [
+                26,
+                -58
+              ],
+              "time": 10,
+              "follow": true
+            },
+            {
+              "at": 4,
+              "anim": "fxSlash",
+              "offset": [
+                34,
+                -60
+              ],
+              "follow": true
+            },
+            {
+              "at": 6,
+              "anim": "fxSlash",
+              "offset": [
+                38,
+                -76
+              ],
+              "follow": true
+            },
+            {
+              "at": 8,
+              "anim": "fxSlash",
+              "offset": [
+                36,
+                -46
+              ],
+              "follow": true
+            }
+          ],
+          "sounds": [
+            {
+              "at": 4,
+              "snd": [
+                0,
+                2
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ]
+    },
+    "daichi_ascended": {
+      "moves": [
+        {
+          "id": "daichi_luar",
+          "name": "Silver Moon Hunt",
+          "input": "~D, DF, F, D, DF, F, a+b",
+          "kind": "super",
+          "anim": "daichiMoonHunt",
+          "cost": 1000,
+          "invuln": [
+            1,
+            10
+          ],
+          "hits": [
+            {
+              "at": 5,
+              "damage": 45,
+              "level": "medium",
+              "knockback": [
+                -0.5,
+                0
+              ],
+              "hitstun": 18
+            },
+            {
+              "at": 7,
+              "damage": 45,
+              "level": "medium",
+              "knockback": [
+                -0.5,
+                0
+              ],
+              "hitstun": 18
+            },
+            {
+              "at": 9,
+              "damage": 50,
+              "level": "heavy",
+              "knockback": [
+                -0.5,
+                0
+              ],
+              "hitstun": 20
+            },
+            {
+              "at": 11,
+              "damage": 70,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -3,
+                -8
+              ],
+              "hitstun": 24,
+              "groundBounce": true,
+              "shake": 8
+            }
+          ],
+          "moves": [
+            {
+              "at": 1,
+              "vel": [
+                6,
+                0
+              ]
+            },
+            {
+              "at": 3,
+              "vel": [
+                3,
+                0
+              ]
+            }
+          ],
+          "projectile": [
+            {
+              "at": 9,
+              "anim": "daichiMoonArcFx",
+              "hitAnim": "daichiMoonHitFx",
+              "speed": [
+                6,
+                2
+              ],
+              "offset": [
+                50,
+                -86
+              ],
+              "damage": 30,
+              "hits": 2,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -2,
+                -7
+              ],
+              "priority": 4,
+              "removeTime": 80,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "earth"
+            },
+            {
+              "at": 11,
+              "anim": "daichiMoonArcFx",
+              "hitAnim": "daichiMoonHitFx",
+              "speed": [
+                6,
+                -1
+              ],
+              "offset": [
+                50,
+                -44
+              ],
+              "damage": 30,
+              "hits": 2,
+              "level": "heavy",
+              "launch": true,
+              "knockback": [
+                -2,
+                -7
+              ],
+              "priority": 4,
+              "removeTime": 80,
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "element": "earth"
+            }
+          ],
+          "afterimage": {
+            "at": 1,
+            "time": 24,
+            "length": 7,
+            "framegap": 2,
+            "trans": "add",
+            "palAdd": [
+              55,
+              75,
+              90
+            ],
+            "palMul": [
+              0.92,
+              0.98,
+              1
+            ]
+          },
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxGather",
+              "offset": [
+                0,
+                -54
+              ],
+              "time": 16,
+              "follow": true,
+              "behind": true
+            },
+            {
+              "at": 5,
+              "anim": "fxSlash",
+              "offset": [
+                34,
+                -60
+              ],
+              "follow": true
+            },
+            {
+              "at": 11,
+              "anim": "fxNova",
+              "offset": [
+                24,
+                -40
+              ],
+              "time": 12
+            }
+          ],
+          "sounds": [
+            {
+              "at": 4,
+              "snd": [
+                0,
+                2
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ],
+      "awakening": {
+        "accent": "#f2fbff",
+        "color": "#4f86e8"
+      },
+      "palette": {
+        "colors": {
+          "aura": "#9ad4ff",
+          "energy": "#9ad4ff"
+        }
+      }
+    }
+  }
+}

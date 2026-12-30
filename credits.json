@@ -346,10 +346,10 @@
    "zips": 32
   },
   {
-   "bytes": 168105456,
+   "bytes": 168113557,
    "items": [
     {
-     "bytes": 8297589,
+     "bytes": 8298568,
      "id": "umf/Akio_UMF",
      "kind": "umf",
      "name": "Akio_UMF",
@@ -369,7 +369,7 @@
      "zip": "umf/Alvor_UMF.zip"
     },
     {
-     "bytes": 12310475,
+     "bytes": 12311658,
      "id": "umf/Bruno_UMF",
      "kind": "umf",
      "name": "Bruno_UMF",
@@ -399,7 +399,7 @@
      "zip": "umf/Cabure_UMF.zip"
     },
     {
-     "bytes": 9808218,
+     "bytes": 9809163,
      "id": "umf/Daichi_UMF",
      "kind": "umf",
      "name": "Daichi_UMF",
@@ -409,7 +409,7 @@
      "zip": "umf/Daichi_UMF.zip"
     },
     {
-     "bytes": 10281872,
+     "bytes": 10282745,
      "id": "umf/Garan_UMF",
      "kind": "umf",
      "name": "Garan_UMF",
@@ -419,7 +419,7 @@
      "zip": "umf/Garan_UMF.zip"
     },
     {
-     "bytes": 7154769,
+     "bytes": 7155957,
      "id": "umf/Haruki_UMF",
      "kind": "umf",
      "name": "Haruki_UMF",
@@ -439,7 +439,7 @@
      "zip": "umf/Ichigo3D_UMF.zip"
     },
     {
-     "bytes": 6608899,
+     "bytes": 6609755,
      "id": "umf/Jin_UMF",
      "kind": "umf",
      "name": "Jin_UMF",
@@ -549,7 +549,7 @@
      "zip": "umf/Oboro_UMF.zip"
     },
     {
-     "bytes": 11193890,
+     "bytes": 11194970,
      "id": "umf/Shion_UMF",
      "kind": "umf",
      "name": "Shion_UMF",
@@ -579,7 +579,7 @@
      "zip": "umf/Sylene_UMF.zip"
     },
     {
-     "bytes": 9934525,
+     "bytes": 9935522,
      "id": "umf/Valdric_UMF",
      "kind": "umf",
      "name": "Valdric_UMF",
@@ -2739,7 +2739,7 @@
    "authors": [
     "Ultimate MUGEN"
    ],
-   "bytes": 168105456,
+   "bytes": 168113557,
    "covers": [
     "previews/umf/Akio_UMF.png",
     "previews/umf/Alvor_UMF.png",
@@ -2769,7 +2769,7 @@
   }
  ],
  "totals": {
-  "bytes": 1026741029,
+  "bytes": 1026749130,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,
