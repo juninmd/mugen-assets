@@ -1,7 +1,7 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1026749130,
+  "bytes": 1026754255,
   "cats": {
    "audio": 9250,
    "data": 1202,
@@ -27,7 +27,7 @@
   "heavy": 32,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1119456545,
+  "rawBytes": 1119557507,
   "threeD": 4,
   "zips": 158
  },
@@ -6010,7 +6010,7 @@
    "zip": "umf/JohnStewartwil_UMF.zip"
   },
   {
-   "bytes": 9957910,
+   "bytes": 9958837,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -6041,7 +6041,7 @@
      "path": "Kaito_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 308521,
+     "bytes": 328947,
      "ext": "json",
      "path": "Kaito_UMF/kaito.json"
     },
@@ -6065,11 +6065,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Kaito_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 10234185,
+   "rawBytes": 10254611,
    "zip": "umf/Kaito_UMF.zip"
   },
   {
-   "bytes": 8812638,
+   "bytes": 8813326,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -6100,7 +6100,7 @@
      "path": "Kaname_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 327791,
+     "bytes": 340617,
      "ext": "json",
      "path": "Kaname_UMF/kaname.json"
     },
@@ -6124,7 +6124,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Kaname_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 9104465,
+   "rawBytes": 9117291,
    "zip": "umf/Kaname_UMF.zip"
   },
   {
@@ -6252,7 +6252,7 @@
    "zip": "umf/Krilin_UMF.zip"
   },
   {
-   "bytes": 6166026,
+   "bytes": 6167228,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -6283,7 +6283,7 @@
      "path": "Lian_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 273645,
+     "bytes": 296364,
      "ext": "json",
      "path": "Lian_UMF/lian.json"
     },
@@ -6307,7 +6307,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Lian_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 6407049,
+   "rawBytes": 6429768,
    "zip": "umf/Lian_UMF.zip"
   },
   {
@@ -6434,7 +6434,7 @@
    "zip": "umf/Magneto_UMF.zip"
   },
   {
-   "bytes": 7412037,
+   "bytes": 7412628,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -6465,7 +6465,7 @@
      "path": "Marlow_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 315631,
+     "bytes": 331602,
      "ext": "json",
      "path": "Marlow_UMF/marlow.json"
     },
@@ -6489,7 +6489,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Marlow_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 7690137,
+   "rawBytes": 7706108,
    "zip": "umf/Marlow_UMF.zip"
   },
   {
@@ -8137,7 +8137,7 @@
    "zip": "umf/Suzume_UMF.zip"
   },
   {
-   "bytes": 11849588,
+   "bytes": 11850354,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -8168,7 +8168,7 @@
      "path": "Sylene_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 253223,
+     "bytes": 267079,
      "ext": "json",
      "path": "Sylene_UMF/sylene.json"
     },
@@ -8192,7 +8192,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Sylene_UMF.png",
    "ratio": 1.02,
-   "rawBytes": 12070036,
+   "rawBytes": 12083892,
    "zip": "umf/Sylene_UMF.zip"
   },
   {
@@ -8997,7 +8997,7 @@
    "zip": "umf/Vespera_UMF.zip"
   },
   {
-   "bytes": 6778034,
+   "bytes": 6778985,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -9028,7 +9028,7 @@
      "path": "Volta_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 294431,
+     "bytes": 309595,
      "ext": "json",
      "path": "Volta_UMF/volta.json"
     },
@@ -9052,7 +9052,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Volta_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 7037839,
+   "rawBytes": 7053003,
    "zip": "umf/Volta_UMF.zip"
   },
   {

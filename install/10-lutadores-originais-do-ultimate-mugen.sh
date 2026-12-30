@@ -27,10 +27,10 @@ fetch "umf/Garan_UMF.zip" "umf/Garan_UMF.zip" "4ff460c2f679ada4cc8b823ed282cfe04
 fetch "umf/Haruki_UMF.zip" "umf/Haruki_UMF.zip" "800ebc7654f15da8b3437c39c3cd2c5a5f27b66a8cc3e7f66a71db98b3666c12" 7155957
 fetch "umf/Ichigo3D_UMF.zip" "umf/Ichigo3D_UMF.zip" "6f66fc95b19961592ff99631f8f3f2ba3fcbdcefcec7df79f8b744977cde280f" 1006141
 fetch "umf/Jin_UMF.zip" "umf/Jin_UMF.zip" "2ad7a411ddfc0659a07118abe0d8f38aa4e7c67826fb5c6290ae2eb1f213778a" 6609755
-fetch "umf/Kaito_UMF.zip" "umf/Kaito_UMF.zip" "cbcd3400d04429496e189c01dc91bc1e8c9f3a80d3798a2013678bd1821d06ae" 9957910
-fetch "umf/Kaname_UMF.zip" "umf/Kaname_UMF.zip" "4a4012246f2bfa670e604bedcf1fd263019f237356e8cf2c3c43ae3ed4f26449" 8812638
-fetch "umf/Lian_UMF.zip" "umf/Lian_UMF.zip" "6059ed88c4977c14479c708c1fbe8d1ec89565d758728ccb0b46dc0b0f9cd6dd" 6166026
-fetch "umf/Marlow_UMF.zip" "umf/Marlow_UMF.zip" "a790c2f3588cb205d45b66fc0d7ff44c180fccd338aa829e2c4ca1fa2eca9aa9" 7412037
+fetch "umf/Kaito_UMF.zip" "umf/Kaito_UMF.zip" "a4bda2fb232c73c10c4ae02f00e95eea5974f2253e514b6be9348171685570a2" 9958837
+fetch "umf/Kaname_UMF.zip" "umf/Kaname_UMF.zip" "76e6c81eb90201cdb3d626e9d33a493bb565f1df2c16d3449a4834a8a0aa3968" 8813326
+fetch "umf/Lian_UMF.zip" "umf/Lian_UMF.zip" "80fa32be0eb7cb5d96c6440cfb75f1ff9eb306d655d0c4259a4646e237b76284" 6167228
+fetch "umf/Marlow_UMF.zip" "umf/Marlow_UMF.zip" "f292cfec3b0cccb91ea5345237bb44ec086806cd198670e039849b38ed23aded" 7412628
 fetch "umf/NPC_Brute_UMF.zip" "umf/NPC_Brute_UMF.zip" "0215eaf539ae21cf268793b1ce50f722c9538a5b44b0da6b0a53e9bd1fe54400" 2709301
 fetch "umf/NPC_Colossus_UMF.zip" "umf/NPC_Colossus_UMF.zip" "ae236920878cb4dce7cf6eab749310c0a805e8376b4ddec2c83d5163abea188b" 3174013
 fetch "umf/NPC_Phantom_UMF.zip" "umf/NPC_Phantom_UMF.zip" "345fa911ce8688364ff08bdc5e1fa9eb8d0d401a269cf54e9bbaaf775e5215f3" 2358286
@@ -39,8 +39,8 @@ fetch "umf/NPC_Spitfire_UMF.zip" "umf/NPC_Spitfire_UMF.zip" "d3ae8a31e6b2642fad5
 fetch "umf/Oboro_UMF.zip" "umf/Oboro_UMF.zip" "43c669f91e6bb55af7a6f59813d269efdebfef17544604d742850cf1ce027a49" 7699831
 fetch "umf/Shion_UMF.zip" "umf/Shion_UMF.zip" "5b52f01bc313234429089601c0c3d7bc4b14eaaeceba5daa87f2cf613a444c66" 11194970
 fetch "umf/Suzume_UMF.zip" "umf/Suzume_UMF.zip" "e47bcc507c88febdb9f98af1dee0b054d3c5aff79186f730c8ae8a41eddc80cf" 11193052
-fetch "umf/Sylene_UMF.zip" "umf/Sylene_UMF.zip" "d1f52197465c77645b363fc1c3892967c47dc7f7c211ed716befdf649e82c5b9" 11849588
+fetch "umf/Sylene_UMF.zip" "umf/Sylene_UMF.zip" "e84d6b0ec8a99cae30b3eb156351979507f5cf54566a42c796bba43faed015e8" 11850354
 fetch "umf/Valdric_UMF.zip" "umf/Valdric_UMF.zip" "6f9e61c7b03a4590317031d9f66dd814eea52b978e34e5a31502e46c68776d35" 9935522
 fetch "umf/Vespera_UMF.zip" "umf/Vespera_UMF.zip" "eca375757bc63ffcb742c48945f34f4d48558d047c7f24c56596daa642951bec" 642915
-fetch "umf/Volta_UMF.zip" "umf/Volta_UMF.zip" "fedf0bc711797b1e81a3436bbdfe391c215f00ce27b6c5242b09b68cf12d2740" 6778034
+fetch "umf/Volta_UMF.zip" "umf/Volta_UMF.zip" "ad6d5102e6d67d039d3c8f4298c0ccbfa3e020a1d82cf7aae2cf34af33e74751" 6778985
 echo "pronto: 26 zips verificados em $out"

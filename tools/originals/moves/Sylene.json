@@ -1,0 +1,530 @@
+{
+  "remove": [
+    "awk_lance",
+    "asc_ult_crown"
+  ],
+  "anims": {
+    "syleneLanceBarrage": [
+      "fl0*4",
+      "02_attack1*3!",
+      "fl1*3",
+      "04_special*3",
+      "idle0*4"
+    ],
+    "syleneWinterSpires": [
+      "16_power1*4",
+      "special5*3",
+      "04_special*4!",
+      "special6*3",
+      "special7*4",
+      "idle0*5"
+    ],
+    "syleneLanceFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "ice",
+          "color": "#c0e8ff",
+          "size": 16,
+          "phase": 0,
+          "length": 140
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "ice",
+          "color": "#c0e8ff",
+          "size": 16,
+          "phase": 0.25,
+          "length": 140
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "ice",
+          "color": "#c0e8ff",
+          "size": 16,
+          "phase": 0.5,
+          "length": 140
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "beam",
+          "element": "ice",
+          "color": "#c0e8ff",
+          "size": 16,
+          "phase": 0.75,
+          "length": 140
+        },
+        "ticks": 3
+      }
+    ],
+    "syleneSpireFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "ice",
+          "color": "#f0f8ff",
+          "size": 24,
+          "phase": 0,
+          "length": 170
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "ice",
+          "color": "#f0f8ff",
+          "size": 24,
+          "phase": 0.25,
+          "length": 170
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "ice",
+          "color": "#f0f8ff",
+          "size": 24,
+          "phase": 0.5,
+          "length": 170
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "pillar",
+          "element": "ice",
+          "color": "#f0f8ff",
+          "size": 24,
+          "phase": 0.75,
+          "length": 170
+        },
+        "ticks": 3
+      }
+    ],
+    "syleneLanceImpactFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "ice",
+          "color": "#f0f8ff",
+          "size": 22,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "ice",
+          "color": "#f0f8ff",
+          "size": 22,
+          "phase": 0.16
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "ice",
+          "color": "#f0f8ff",
+          "size": 22,
+          "phase": 0.33
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "ice",
+          "color": "#f0f8ff",
+          "size": 22,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "ice",
+          "color": "#f0f8ff",
+          "size": 22,
+          "phase": 0.68
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "ice",
+          "color": "#f0f8ff",
+          "size": 22,
+          "phase": 0.86
+        },
+        "ticks": 3
+      }
+    ]
+  },
+  "forms": {
+    "sylene_awakened": {
+      "moves": [
+        {
+          "id": "sylene_estilhaco",
+          "name": "Glacier Lance Barrage",
+          "input": "~D, DF, F, a+b",
+          "kind": "special",
+          "anim": "syleneLanceBarrage",
+          "cost": 300,
+          "hits": [
+            {
+              "at": 2,
+              "damage": 30,
+              "level": "heavy",
+              "knockback": [
+                -1,
+                0
+              ]
+            }
+          ],
+          "projectile": [
+            {
+              "at": 2,
+              "anim": "syleneLanceFx",
+              "hitAnim": "syleneLanceImpactFx",
+              "speed": [
+                8,
+                0
+              ],
+              "offset": [
+                44,
+                -78
+              ],
+              "damage": 32,
+              "hits": 2,
+              "level": "heavy",
+              "priority": 1,
+              "removeTime": 40,
+              "element": "ice",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ]
+            },
+            {
+              "at": 3,
+              "anim": "syleneLanceFx",
+              "hitAnim": "syleneLanceImpactFx",
+              "speed": [
+                8,
+                0
+              ],
+              "offset": [
+                44,
+                -52
+              ],
+              "damage": 32,
+              "hits": 2,
+              "level": "heavy",
+              "priority": 1,
+              "removeTime": 40,
+              "element": "ice",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ]
+            },
+            {
+              "at": 4,
+              "anim": "syleneLanceFx",
+              "hitAnim": "syleneLanceImpactFx",
+              "speed": [
+                8,
+                0
+              ],
+              "offset": [
+                44,
+                -26
+              ],
+              "damage": 32,
+              "hits": 2,
+              "level": "heavy",
+              "priority": 1,
+              "removeTime": 40,
+              "element": "ice",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ]
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxCharge",
+              "offset": [
+                32,
+                -58
+              ],
+              "time": 10,
+              "follow": true
+            },
+            {
+              "at": 2,
+              "anim": "fxSlash",
+              "offset": [
+                38,
+                -62
+              ],
+              "follow": true
+            },
+            {
+              "at": 4,
+              "anim": "fxNova",
+              "offset": [
+                44,
+                -48
+              ],
+              "time": 8
+            }
+          ],
+          "sounds": [
+            {
+              "at": 2,
+              "snd": [
+                5,
+                4
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ]
+    },
+    "sylene_ascended": {
+      "moves": [
+        {
+          "id": "sylene_inverno",
+          "name": "Eternal Winter Spires",
+          "input": "~D, DF, F, D, DF, F, a+b",
+          "kind": "super",
+          "anim": "syleneWinterSpires",
+          "cost": 1000,
+          "invuln": [
+            1,
+            8
+          ],
+          "hits": [
+            {
+              "at": 3,
+              "damage": 70,
+              "level": "heavy",
+              "knockback": [
+                -3,
+                -7
+              ],
+              "launch": true
+            }
+          ],
+          "projectile": [
+            {
+              "at": 3,
+              "anim": "syleneSpireFx",
+              "hitAnim": "syleneLanceImpactFx",
+              "speed": [
+                0,
+                0
+              ],
+              "offset": [
+                50,
+                0
+              ],
+              "damage": 30,
+              "hits": 4,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 80,
+              "element": "ice",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                -5
+              ],
+              "launch": true
+            },
+            {
+              "at": 4,
+              "anim": "syleneSpireFx",
+              "hitAnim": "syleneLanceImpactFx",
+              "speed": [
+                0,
+                0
+              ],
+              "offset": [
+                100,
+                0
+              ],
+              "damage": 30,
+              "hits": 4,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 80,
+              "element": "ice",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                -6
+              ],
+              "launch": true
+            },
+            {
+              "at": 5,
+              "anim": "syleneSpireFx",
+              "hitAnim": "syleneLanceImpactFx",
+              "speed": [
+                0,
+                0
+              ],
+              "offset": [
+                150,
+                0
+              ],
+              "damage": 30,
+              "hits": 4,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 80,
+              "element": "ice",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                -7
+              ],
+              "launch": true
+            },
+            {
+              "at": 4,
+              "anim": "syleneLanceFx",
+              "hitAnim": "syleneLanceImpactFx",
+              "speed": [
+                6,
+                -2
+              ],
+              "offset": [
+                44,
+                -90
+              ],
+              "damage": 28,
+              "hits": 3,
+              "level": "medium",
+              "priority": 4,
+              "removeTime": 70,
+              "element": "ice",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ],
+              "accel": [
+                0,
+                -0.8
+              ]
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxGather",
+              "offset": [
+                0,
+                -54
+              ],
+              "time": 14,
+              "follow": true,
+              "behind": true
+            },
+            {
+              "at": 3,
+              "anim": "fxNova",
+              "offset": [
+                20,
+                -20
+              ],
+              "time": 12
+            },
+            {
+              "at": 4,
+              "anim": "fxRing",
+              "offset": [
+                40,
+                -20
+              ],
+              "time": 12
+            },
+            {
+              "at": 5,
+              "anim": "fxBlast",
+              "offset": [
+                60,
+                -20
+              ],
+              "time": 10
+            }
+          ],
+          "sounds": [
+            {
+              "at": 4,
+              "snd": [
+                5,
+                4
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ],
+      "awakening": {
+        "accent": "#f0f8ff",
+        "color": "#7a5ad8"
+      },
+      "palette": {
+        "colors": {
+          "aura": "#c0e8ff",
+          "energy": "#c0e8ff"
+        }
+      }
+    }
+  }
+}

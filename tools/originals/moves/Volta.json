@@ -1,0 +1,566 @@
+{
+  "remove": [
+    "awk_arcbolt",
+    "asc_ult_relay"
+  ],
+  "anims": {
+    "voltaArcRelay": [
+      "04_special_pre*2",
+      "04_special*3",
+      "ab0*3",
+      "special0*3!",
+      "special4*3",
+      "idle0*4"
+    ],
+    "voltaOverclock": [
+      "16_power1_pre*2",
+      "16_power1*3",
+      "04_special*3",
+      "special2*3!",
+      "03_attack2*3!",
+      "special4*4!",
+      "04_special*4",
+      "idle0*5"
+    ],
+    "voltaRelayBoltFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "bolt",
+          "element": "lightning",
+          "color": "#ffe040",
+          "size": 18,
+          "phase": 0,
+          "length": 130
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "bolt",
+          "element": "lightning",
+          "color": "#ffe040",
+          "size": 18,
+          "phase": 0.25,
+          "length": 130
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "bolt",
+          "element": "lightning",
+          "color": "#ffe040",
+          "size": 18,
+          "phase": 0.5,
+          "length": 130
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "bolt",
+          "element": "lightning",
+          "color": "#ffe040",
+          "size": 18,
+          "phase": 0.75,
+          "length": 130
+        },
+        "ticks": 3
+      }
+    ],
+    "voltaCoreRingFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "lightning",
+          "color": "#fffbe0",
+          "size": 44,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "lightning",
+          "color": "#fffbe0",
+          "size": 44,
+          "phase": 0.25
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "lightning",
+          "color": "#fffbe0",
+          "size": 44,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "ring",
+          "element": "lightning",
+          "color": "#fffbe0",
+          "size": 44,
+          "phase": 0.75
+        },
+        "ticks": 3
+      }
+    ],
+    "voltaArcImpactFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "lightning",
+          "color": "#fffbe0",
+          "size": 22,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "lightning",
+          "color": "#fffbe0",
+          "size": 22,
+          "phase": 0.16
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "lightning",
+          "color": "#fffbe0",
+          "size": 22,
+          "phase": 0.33
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "lightning",
+          "color": "#fffbe0",
+          "size": 22,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "lightning",
+          "color": "#fffbe0",
+          "size": 22,
+          "phase": 0.68
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "lightning",
+          "color": "#fffbe0",
+          "size": 22,
+          "phase": 0.86
+        },
+        "ticks": 3
+      }
+    ]
+  },
+  "forms": {
+    "volta_awakened": {
+      "moves": [
+        {
+          "id": "volta_corrente",
+          "name": "Arc Relay Chain",
+          "input": "~D, DF, F, a+b",
+          "kind": "special",
+          "anim": "voltaArcRelay",
+          "cost": 300,
+          "hits": [
+            {
+              "at": 4,
+              "damage": 32,
+              "level": "medium",
+              "knockback": [
+                -0.5,
+                0
+              ]
+            }
+          ],
+          "projectile": [
+            {
+              "at": 3,
+              "anim": "voltaRelayBoltFx",
+              "hitAnim": "voltaArcImpactFx",
+              "speed": [
+                8,
+                0
+              ],
+              "offset": [
+                46,
+                -64
+              ],
+              "damage": 30,
+              "hits": 2,
+              "level": "medium",
+              "priority": 1,
+              "removeTime": 45,
+              "element": "lightning",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ]
+            },
+            {
+              "at": 4,
+              "anim": "voltaRelayBoltFx",
+              "hitAnim": "voltaArcImpactFx",
+              "speed": [
+                7,
+                2
+              ],
+              "offset": [
+                52,
+                -44
+              ],
+              "damage": 28,
+              "hits": 2,
+              "level": "medium",
+              "priority": 1,
+              "removeTime": 45,
+              "element": "lightning",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ]
+            },
+            {
+              "at": 5,
+              "anim": "voltaRelayBoltFx",
+              "hitAnim": "voltaArcImpactFx",
+              "speed": [
+                7,
+                -2
+              ],
+              "offset": [
+                58,
+                -84
+              ],
+              "damage": 28,
+              "hits": 2,
+              "level": "medium",
+              "priority": 1,
+              "removeTime": 45,
+              "element": "lightning",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ]
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxCharge",
+              "offset": [
+                30,
+                -64
+              ],
+              "time": 10,
+              "follow": true
+            },
+            {
+              "at": 3,
+              "anim": "fxSlash",
+              "offset": [
+                38,
+                -64
+              ],
+              "follow": true
+            },
+            {
+              "at": 4,
+              "anim": "fxNova",
+              "offset": [
+                46,
+                -64
+              ],
+              "time": 8
+            }
+          ],
+          "sounds": [
+            {
+              "at": 3,
+              "snd": [
+                5,
+                4
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ]
+    },
+    "volta_ascended": {
+      "moves": [
+        {
+          "id": "volta_sobrecarga",
+          "name": "Overclock Singularity",
+          "input": "~D, DF, F, D, DF, F, a+b",
+          "kind": "super",
+          "anim": "voltaOverclock",
+          "cost": 1000,
+          "invuln": [
+            1,
+            8
+          ],
+          "hits": [
+            {
+              "at": 4,
+              "damage": 32,
+              "level": "medium",
+              "knockback": [
+                -0.5,
+                0
+              ]
+            },
+            {
+              "at": 5,
+              "damage": 32,
+              "level": "medium",
+              "knockback": [
+                -0.5,
+                0
+              ]
+            },
+            {
+              "at": 6,
+              "damage": 62,
+              "level": "heavy",
+              "knockback": [
+                -3,
+                -7
+              ],
+              "launch": true
+            }
+          ],
+          "moves": [
+            {
+              "at": 1,
+              "vel": [
+                3,
+                0
+              ]
+            },
+            {
+              "at": 5,
+              "vel": [
+                4.5,
+                0
+              ]
+            }
+          ],
+          "projectile": [
+            {
+              "at": 6,
+              "anim": "voltaCoreRingFx",
+              "hitAnim": "voltaArcImpactFx",
+              "speed": [
+                0,
+                0
+              ],
+              "offset": [
+                44,
+                -60
+              ],
+              "damage": 26,
+              "hits": 4,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 90,
+              "element": "lightning",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                -4
+              ],
+              "launch": true
+            },
+            {
+              "at": 6,
+              "anim": "voltaRelayBoltFx",
+              "hitAnim": "voltaArcImpactFx",
+              "speed": [
+                7,
+                3
+              ],
+              "offset": [
+                48,
+                -76
+              ],
+              "damage": 26,
+              "hits": 3,
+              "level": "medium",
+              "priority": 4,
+              "removeTime": 70,
+              "element": "lightning",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ]
+            },
+            {
+              "at": 6,
+              "anim": "voltaRelayBoltFx",
+              "hitAnim": "voltaArcImpactFx",
+              "speed": [
+                8,
+                0
+              ],
+              "offset": [
+                52,
+                -60
+              ],
+              "damage": 28,
+              "hits": 3,
+              "level": "medium",
+              "priority": 4,
+              "removeTime": 70,
+              "element": "lightning",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ]
+            },
+            {
+              "at": 6,
+              "anim": "voltaRelayBoltFx",
+              "hitAnim": "voltaArcImpactFx",
+              "speed": [
+                7,
+                -3
+              ],
+              "offset": [
+                48,
+                -44
+              ],
+              "damage": 26,
+              "hits": 3,
+              "level": "medium",
+              "priority": 4,
+              "removeTime": 70,
+              "element": "lightning",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ]
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxGather",
+              "offset": [
+                0,
+                -54
+              ],
+              "time": 14,
+              "follow": true,
+              "behind": true
+            },
+            {
+              "at": 3,
+              "anim": "fxSlash",
+              "offset": [
+                26,
+                -56
+              ],
+              "follow": true
+            },
+            {
+              "at": 5,
+              "anim": "fxNova",
+              "offset": [
+                20,
+                -56
+              ],
+              "time": 10
+            },
+            {
+              "at": 6,
+              "anim": "fxBlast",
+              "offset": [
+                42,
+                -60
+              ],
+              "time": 10
+            },
+            {
+              "at": 6,
+              "anim": "fxRing",
+              "offset": [
+                42,
+                -20
+              ],
+              "time": 10
+            }
+          ],
+          "sounds": [
+            {
+              "at": 4,
+              "snd": [
+                5,
+                4
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ],
+      "awakening": {
+        "accent": "#fffbe0",
+        "color": "#c09a00"
+      },
+      "palette": {
+        "colors": {
+          "aura": "#ffe040",
+          "energy": "#ffe040"
+        }
+      }
+    }
+  }
+}

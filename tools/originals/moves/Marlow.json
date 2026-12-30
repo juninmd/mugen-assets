@@ -1,0 +1,542 @@
+{
+  "remove": [
+    "awk_riptide",
+    "asc_ult_kraken"
+  ],
+  "anims": {
+    "marlowTideSurge": [
+      "special5_pre*2",
+      "special5*3",
+      "02_attack1_in*2",
+      "02_attack1*3!",
+      "special1*3",
+      "special4*4",
+      "idle0*4"
+    ],
+    "marlowAbyss": [
+      "16_power1_pre*2",
+      "16_power1*3",
+      "special5*3",
+      "04_special*4!",
+      "special2*3",
+      "special3*4",
+      "special6*4",
+      "idle0*5"
+    ],
+    "marlowSurgeFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "water",
+          "color": "#30c8a0",
+          "size": 30,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "water",
+          "color": "#30c8a0",
+          "size": 30,
+          "phase": 0.25
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "water",
+          "color": "#30c8a0",
+          "size": 30,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "water",
+          "color": "#30c8a0",
+          "size": 30,
+          "phase": 0.75
+        },
+        "ticks": 3
+      }
+    ],
+    "marlowTideFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "water",
+          "color": "#c8fff0",
+          "size": 40,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "water",
+          "color": "#c8fff0",
+          "size": 40,
+          "phase": 0.25
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "water",
+          "color": "#c8fff0",
+          "size": 40,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "wave",
+          "element": "water",
+          "color": "#c8fff0",
+          "size": 40,
+          "phase": 0.75
+        },
+        "ticks": 3
+      }
+    ],
+    "marlowWhirlFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "water",
+          "color": "#0c6a78",
+          "size": 26,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "water",
+          "color": "#0c6a78",
+          "size": 26,
+          "phase": 0.25
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "water",
+          "color": "#0c6a78",
+          "size": 26,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "orb",
+          "element": "water",
+          "color": "#0c6a78",
+          "size": 26,
+          "phase": 0.75
+        },
+        "ticks": 3
+      }
+    ],
+    "marlowTideImpactFx": [
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "water",
+          "color": "#c8fff0",
+          "size": 22,
+          "phase": 0
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "water",
+          "color": "#c8fff0",
+          "size": 22,
+          "phase": 0.16
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "water",
+          "color": "#c8fff0",
+          "size": 22,
+          "phase": 0.33
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "water",
+          "color": "#c8fff0",
+          "size": 22,
+          "phase": 0.5
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "water",
+          "color": "#c8fff0",
+          "size": 22,
+          "phase": 0.68
+        },
+        "ticks": 3
+      },
+      {
+        "effect": {
+          "type": "pixel",
+          "shape": "impact",
+          "element": "water",
+          "color": "#c8fff0",
+          "size": 22,
+          "phase": 0.86
+        },
+        "ticks": 3
+      }
+    ]
+  },
+  "forms": {
+    "marlow_awakened": {
+      "moves": [
+        {
+          "id": "marlow_mare",
+          "name": "Kraken Tide Surge",
+          "input": "~D, DF, F, a+b",
+          "kind": "special",
+          "anim": "marlowTideSurge",
+          "cost": 300,
+          "hits": [
+            {
+              "at": 4,
+              "damage": 40,
+              "level": "heavy",
+              "knockback": [
+                -1,
+                0
+              ]
+            }
+          ],
+          "projectile": [
+            {
+              "at": 4,
+              "anim": "marlowSurgeFx",
+              "hitAnim": "marlowTideImpactFx",
+              "speed": [
+                3.5,
+                0
+              ],
+              "offset": [
+                42,
+                -24
+              ],
+              "damage": 34,
+              "hits": 3,
+              "level": "heavy",
+              "priority": 1,
+              "removeTime": 70,
+              "element": "water",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ]
+            },
+            {
+              "at": 5,
+              "anim": "marlowTideFx",
+              "hitAnim": "marlowTideImpactFx",
+              "speed": [
+                4.5,
+                0
+              ],
+              "offset": [
+                46,
+                -40
+              ],
+              "damage": 30,
+              "hits": 2,
+              "level": "medium",
+              "priority": 1,
+              "removeTime": 70,
+              "element": "water",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ]
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxCharge",
+              "offset": [
+                32,
+                -40
+              ],
+              "time": 12,
+              "follow": true
+            },
+            {
+              "at": 4,
+              "anim": "fxSlash",
+              "offset": [
+                38,
+                -36
+              ],
+              "follow": true
+            },
+            {
+              "at": 5,
+              "anim": "fxDust",
+              "offset": [
+                40,
+                0
+              ],
+              "time": 10
+            }
+          ],
+          "sounds": [
+            {
+              "at": 4,
+              "snd": [
+                5,
+                4
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ]
+    },
+    "marlow_ascended": {
+      "moves": [
+        {
+          "id": "marlow_abismo",
+          "name": "Abyssal Deluge",
+          "input": "~D, DF, F, D, DF, F, a+b",
+          "kind": "super",
+          "anim": "marlowAbyss",
+          "cost": 1000,
+          "invuln": [
+            1,
+            8
+          ],
+          "hits": [
+            {
+              "at": 4,
+              "damage": 70,
+              "level": "heavy",
+              "knockback": [
+                -3,
+                -7
+              ],
+              "launch": true
+            }
+          ],
+          "projectile": [
+            {
+              "at": 4,
+              "anim": "marlowTideFx",
+              "hitAnim": "marlowTideImpactFx",
+              "speed": [
+                4.5,
+                0
+              ],
+              "offset": [
+                42,
+                -24
+              ],
+              "damage": 30,
+              "hits": 4,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 110,
+              "element": "water",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ],
+              "scale": 1.3
+            },
+            {
+              "at": 5,
+              "anim": "marlowTideFx",
+              "hitAnim": "marlowTideImpactFx",
+              "speed": [
+                6,
+                0
+              ],
+              "offset": [
+                46,
+                -52
+              ],
+              "damage": 30,
+              "hits": 4,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 110,
+              "element": "water",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ]
+            },
+            {
+              "at": 6,
+              "anim": "marlowTideFx",
+              "hitAnim": "marlowTideImpactFx",
+              "speed": [
+                7.5,
+                0
+              ],
+              "offset": [
+                50,
+                -78
+              ],
+              "damage": 30,
+              "hits": 4,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 100,
+              "element": "water",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                0
+              ]
+            },
+            {
+              "at": 6,
+              "anim": "marlowWhirlFx",
+              "hitAnim": "marlowTideImpactFx",
+              "speed": [
+                2,
+                0
+              ],
+              "offset": [
+                44,
+                -64
+              ],
+              "damage": 26,
+              "hits": 5,
+              "level": "heavy",
+              "priority": 4,
+              "removeTime": 100,
+              "element": "water",
+              "hitflag": "MAFP",
+              "missTime": 3,
+              "knockback": [
+                -1,
+                -4
+              ],
+              "launch": true
+            }
+          ],
+          "vfx": [
+            {
+              "at": 1,
+              "anim": "fxGather",
+              "offset": [
+                0,
+                -54
+              ],
+              "time": 14,
+              "follow": true,
+              "behind": true
+            },
+            {
+              "at": 4,
+              "anim": "fxNova",
+              "offset": [
+                20,
+                -40
+              ],
+              "time": 12
+            },
+            {
+              "at": 5,
+              "anim": "fxRing",
+              "offset": [
+                34,
+                -40
+              ],
+              "time": 12
+            },
+            {
+              "at": 6,
+              "anim": "fxBlast",
+              "offset": [
+                48,
+                -40
+              ],
+              "time": 10
+            }
+          ],
+          "sounds": [
+            {
+              "at": 4,
+              "snd": [
+                5,
+                4
+              ],
+              "fight": true
+            }
+          ]
+        }
+      ],
+      "awakening": {
+        "accent": "#c8fff0",
+        "color": "#0c6a78"
+      },
+      "palette": {
+        "colors": {
+          "aura": "#30c8a0",
+          "energy": "#30c8a0"
+        }
+      }
+    }
+  }
+}

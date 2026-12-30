@@ -124,14 +124,14 @@ fetch "umf/Itachi_UMF.zip" "umf/Itachi_UMF.zip" "4326fecb3619c8627fa327d69125b8f
 fetch "umf/Jin_UMF.zip" "umf/Jin_UMF.zip" "2ad7a411ddfc0659a07118abe0d8f38aa4e7c67826fb5c6290ae2eb1f213778a" 6609755
 fetch "umf/Jiraiya_UMF.zip" "umf/Jiraiya_UMF.zip" "6940307a29a248cab65b2ed6543cd8b2cdb7a227dc0cf7847c79c3fda2174326" 13204809
 fetch "umf/JohnStewartwil_UMF.zip" "umf/JohnStewartwil_UMF.zip" "8c2b465744d13bce29b979e94d435a45abd0ab83dbac51e71f3237b26ac34e1e" 4318188
-fetch "umf/Kaito_UMF.zip" "umf/Kaito_UMF.zip" "cbcd3400d04429496e189c01dc91bc1e8c9f3a80d3798a2013678bd1821d06ae" 9957910
-fetch "umf/Kaname_UMF.zip" "umf/Kaname_UMF.zip" "4a4012246f2bfa670e604bedcf1fd263019f237356e8cf2c3c43ae3ed4f26449" 8812638
+fetch "umf/Kaito_UMF.zip" "umf/Kaito_UMF.zip" "a4bda2fb232c73c10c4ae02f00e95eea5974f2253e514b6be9348171685570a2" 9958837
+fetch "umf/Kaname_UMF.zip" "umf/Kaname_UMF.zip" "76e6c81eb90201cdb3d626e9d33a493bb565f1df2c16d3449a4834a8a0aa3968" 8813326
 fetch "umf/Kid_Buu_UMF.zip" "umf/Kid_Buu_UMF.zip" "8fad4f8a775215590b877caff90aa37b7b3762cdd0cc0ef35a934eb918000082" 11383274
 fetch "umf/Krilin_UMF.zip" "umf/Krilin_UMF.zip" "5a3cfbb55c22fc9daa88f5ec8a1bf3472907e7fa48ea5954d06346834b13142d" 10801226
-fetch "umf/Lian_UMF.zip" "umf/Lian_UMF.zip" "6059ed88c4977c14479c708c1fbe8d1ec89565d758728ccb0b46dc0b0f9cd6dd" 6166026
+fetch "umf/Lian_UMF.zip" "umf/Lian_UMF.zip" "80fa32be0eb7cb5d96c6440cfb75f1ff9eb306d655d0c4259a4646e237b76284" 6167228
 fetch "umf/Madara_Revived_UMF.zip" "umf/Madara_Revived_UMF.zip" "90eb8b004dcf806b340f3cbb0def6ec9e3f9c35298fed6d260edaee7611d77b8" 15901539
 fetch "umf/Magneto_UMF.zip" "umf/Magneto_UMF.zip" "9104f4cfe931588c65dd4086d8b035fe2a94c935e55c9ecf0feadd87c09efabd" 7662983
-fetch "umf/Marlow_UMF.zip" "umf/Marlow_UMF.zip" "a790c2f3588cb205d45b66fc0d7ff44c180fccd338aa829e2c4ca1fa2eca9aa9" 7412037
+fetch "umf/Marlow_UMF.zip" "umf/Marlow_UMF.zip" "f292cfec3b0cccb91ea5345237bb44ec086806cd198670e039849b38ed23aded" 7412628
 fetch "umf/Minato_UMF.zip" "umf/Minato_UMF.zip" "5f739c1da08d31791f9784246ea2b7dabae201722e0b3d9ec3789234ab8b78e5" 7852750
 fetch "umf/MvC2_Cyborg_UMF.zip" "umf/MvC2_Cyborg_UMF.zip" "052bfa821eb50a6ae4fe3f3bd7c2e74b84ea2f2b5ce93ec2665effcf685086ab" 12986654
 fetch "umf/MvC2_Iori_UMF.zip" "umf/MvC2_Iori_UMF.zip" "5fab76cb42d8b68e39015b6d330069dfd607c424141267b198fcb2fd6bbdcf5b" 24915737
@@ -159,7 +159,7 @@ fetch "umf/Spiderman_UMF.zip" "umf/Spiderman_UMF.zip" "12e1e2325b17e71cd58c819d0
 fetch "umf/Storm_UMF.zip" "umf/Storm_UMF.zip" "45f9faf2c8ec410cce6f0a20c358d444cd8072d1ad5a632a83283b32bca869c6" 9373622
 fetch "umf/Supergirl_UMF.zip" "umf/Supergirl_UMF.zip" "963def85488f0c95193bf2b3024be7020f3d0aa81e09bf3bb87789abd96f9eda" 2849246
 fetch "umf/Suzume_UMF.zip" "umf/Suzume_UMF.zip" "e47bcc507c88febdb9f98af1dee0b054d3c5aff79186f730c8ae8a41eddc80cf" 11193052
-fetch "umf/Sylene_UMF.zip" "umf/Sylene_UMF.zip" "d1f52197465c77645b363fc1c3892967c47dc7f7c211ed716befdf649e82c5b9" 11849588
+fetch "umf/Sylene_UMF.zip" "umf/Sylene_UMF.zip" "e84d6b0ec8a99cae30b3eb156351979507f5cf54566a42c796bba43faed015e8" 11850354
 fetch "umf/Thanos_UMF.zip" "umf/Thanos_UMF.zip" "512e0f189d17ccd5e73dc811240c77b595feaca8b6e614ec877135f26f0ad852" 17753132
 fetch "umf/The_Joker_UMF.zip" "umf/The_Joker_UMF.zip" "f0a50fb130cc10d2222c060926d388a7b473b53872f0f77b7376b4ba1a3a0981" 3369032
 fetch "umf/TheFlashnew52_UMF.zip" "umf/TheFlashnew52_UMF.zip" "3f5b80f358fc7004246e5fff862528c25b45329f97b09c2c03617d2c25db2091" 5254988
@@ -173,6 +173,6 @@ fetch "umf/Vegeta_Majin_UMF.zip" "umf/Vegeta_Majin_UMF.zip" "ebc72a842826d031b36
 fetch "umf/Vegeta_SSJ4_UMF.zip" "umf/Vegeta_SSJ4_UMF.zip" "cf3956c8d94491e25817a0df8a04fa4d34826d25eca822cd936345bf23a70fef" 1347142
 fetch "umf/Venom_UMF.zip" "umf/Venom_UMF.zip" "91d7eafa01b51b10441af73e1bcbb7fffad12c843198fbb20a1537527b63e5e3" 29390230
 fetch "umf/Vespera_UMF.zip" "umf/Vespera_UMF.zip" "eca375757bc63ffcb742c48945f34f4d48558d047c7f24c56596daa642951bec" 642915
-fetch "umf/Volta_UMF.zip" "umf/Volta_UMF.zip" "fedf0bc711797b1e81a3436bbdfe391c215f00ce27b6c5242b09b68cf12d2740" 6778034
+fetch "umf/Volta_UMF.zip" "umf/Volta_UMF.zip" "ad6d5102e6d67d039d3c8f4298c0ccbfa3e020a1d82cf7aae2cf34af33e74751" 6778985
 fetch "umf/Wolverine_UMF.zip" "umf/Wolverine_UMF.zip" "beda2636c942864772ef7e1d76d8a8d5f1d9dba22163811af7be840f6b52460b" 4746545
 echo "pronto: 158 zips verificados em $out"
