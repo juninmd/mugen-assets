@@ -66,3 +66,7 @@ airLowKick = [215, 240, 350, 385]
 12_fall1 = [[0, 0, 400, 400]]
 special2 = [[0, 0, 400, 400]]
 ig0 = [[150, 105, 205, 126]]
+
+[extraScale]
+dizzy0 = 0.966
+tauntPose = 0.92

@@ -71,3 +71,8 @@ airLowKick = [200, 250, 350, 375]
 # White steel and pale hair went with the effect here: what was inside their outline comes back.
 [refill]
 05_projectile = [[0, 0, 400, 400]]
+
+# The guard was drawn behind the axis, so he jumped back when blocking.
+[shift]
+guard = 60
+guardHit = 64

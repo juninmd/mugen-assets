@@ -121,3 +121,16 @@ special4 = [[0, 0, 400, 400]]
 special5 = [[98, 98, 154, 114], [18, 255, 55, 286], [235, 269, 294, 326], [98, 275, 152, 297]]
 special6 = [[200, 18, 214, 130], [127, 212, 169, 243]]
 special8 = [[160, 15, 200, 40]]
+
+# This drawing shows him bigger than the stance.
+[extraScale]
+dizzy0 = 1.238
+
+# His body fell back behind the axis on every step.
+[shift]
+walk0 = 53
+walk1 = 53
+walk2 = 53
+walk3 = 53
+walk4 = 53
+walk5 = 53
