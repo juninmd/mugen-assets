@@ -346,7 +346,7 @@
    "zips": 32
   },
   {
-   "bytes": 183679770,
+   "bytes": 181714174,
    "items": [
     {
      "bytes": 8673661,
@@ -539,7 +539,7 @@
      "zip": "umf/NPC_Spitfire_UMF.zip"
     },
     {
-     "bytes": 11219681,
+     "bytes": 9254085,
      "id": "umf/Oboro_UMF",
      "kind": "umf",
      "name": "Oboro_UMF",
@@ -2739,7 +2739,7 @@
    "authors": [
     "Ultimate MUGEN"
    ],
-   "bytes": 183679770,
+   "bytes": 181714174,
    "covers": [
     "previews/umf/Akio_UMF.png",
     "previews/umf/Alvor_UMF.png",
@@ -2769,7 +2769,7 @@
   }
  ],
  "totals": {
-  "bytes": 1042348841,
+  "bytes": 1040383245,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,

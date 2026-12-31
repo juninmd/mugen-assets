@@ -45,6 +45,8 @@ python -m http.server 8000 -d _site
 - `stages/` - stage zips with paths relative to the MUGEN root (`stages/`, `sound/`)
 - `umf/` - UMF 2 fighters: `<Nome>.zip`; the `<Nome>/` source folder is optional (legacy packs keep it)
 - `previews/<chars|stages|umf>/` - one PNG per zip, same name
+- `.agents/skills/` - skills for agents: `fighter-animation` (size, axis, timing and colour of the original fighters; its `references/` are copies, see `SOURCES.md`) and `wet-pixels-audit` (stray pixels and holes)
+- `tools/pose_audit.py` - flags poses of a fighter that leave the axis or never move; `--sheet out.png` draws them at fight size
 - `tools/` - packer, preview generator, `.sff`/`.def` readers, checker, catalog generator and tests
 - `tools/overlays/` - CNS patches and extra files that rebuild the converted Goku SSJ4; some are pinned by the engine tests of ultimate-mugen (see its README)
 - `tools/kits3d/` - source kits of the 3D fighters built on ready-made clips (Alvor, Véspera, Caburé); `tools/roster3d/kit.py` in ultimate-mugen lays one over the neutral `base.json` and writes the UMF file and `model.json`; `voices.json` is their voice cast for `tools/voices/generate.py` there
