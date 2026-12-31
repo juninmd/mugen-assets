@@ -9417,25 +9417,25 @@
   ],
   "moves": [
    {
-    "d": 24,
+    "d": 24.0,
     "i": "x",
     "k": "normal",
     "n": "Snap Jab"
    },
    {
-    "d": 70,
+    "d": 70.0,
     "i": "y",
     "k": "normal",
     "n": "Reverse Punch"
    },
    {
-    "d": 24,
+    "d": 24.0,
     "i": "a",
     "k": "normal",
     "n": "Front Snap Kick"
    },
    {
-    "d": 70,
+    "d": 70.0,
     "i": "b",
     "k": "normal",
     "n": "Crescent Roundhouse"
@@ -9447,25 +9447,25 @@
     "n": "Low Jab"
    },
    {
-    "d": 24,
+    "d": 24.0,
     "i": "a",
     "k": "normal",
     "n": "Shin Kick"
    },
    {
-    "d": 70,
+    "d": 70.0,
     "i": "b",
     "k": "normal",
     "n": "Storm Sweep"
    },
    {
-    "d": 24,
+    "d": 24.0,
     "i": "x",
     "k": "normal",
     "n": "Air Jab"
    },
    {
-    "d": 46,
+    "d": 46.0,
     "i": "b",
     "k": "normal",
     "n": "Diving Kick"
@@ -9483,7 +9483,7 @@
     "n": "Rising Tempest"
    },
    {
-    "d": 84,
+    "d": 84.0,
     "i": "~D, DB, B, a",
     "k": "special",
     "n": "Thunderstep Kick"
@@ -9515,7 +9515,7 @@
     "n": "Storm Rush"
    },
    {
-    "d": 84,
+    "d": 84.0,
     "i": "~D, DB, B, b",
     "k": "special",
     "n": "Counter Tide"
@@ -9548,92 +9548,92 @@
     "n": "Storm Eye Ultimate"
    },
    {
-    "d": 46,
+    "d": 46.0,
     "i": "x+b",
     "k": "normal",
     "n": "Tempest Chop"
    },
    {
-    "d": 70,
+    "d": 70.0,
     "i": "y",
     "k": "normal",
     "n": "Whirl Launcher"
    },
    {
-    "d": 70,
+    "d": 70.0,
     "i": "y",
     "k": "normal",
     "n": "Thunder Drop"
    },
    {
-    "d": 70,
+    "d": 70.0,
     "i": "F+a",
     "k": "normal",
     "n": "Storm Slide"
    },
    {
-    "d": 84,
+    "d": 84.0,
     "i": "x",
     "k": "special",
     "n": "Storm Finish"
    },
    {
     "c": 500,
-    "d": 34,
+    "d": 34.0,
     "i": "x+a+b",
     "k": "special",
     "n": "Squall Burst"
    },
    {
-    "d": 70,
+    "d": 70.0,
     "i": "F+y",
     "k": "normal",
     "n": "Lunge Strike"
    },
    {
-    "d": 46,
+    "d": 46.0,
     "i": "F+b",
     "k": "normal",
     "n": "Falcon Dive"
    },
    {
-    "d": 24,
+    "d": 24.0,
     "i": "x",
     "k": "normal",
     "n": "Rapid Jab"
    },
    {
-    "d": 46,
+    "d": 46.0,
     "i": "x",
     "k": "normal",
     "n": "Cross Finisher"
    },
    {
-    "d": 24,
+    "d": 24.0,
     "i": "a",
     "k": "normal",
     "n": "Quick Kick"
    },
    {
-    "d": 46,
+    "d": 46.0,
     "i": "a",
     "k": "normal",
     "n": "Rising Kick"
    },
    {
-    "d": 46,
+    "d": 46.0,
     "i": "y",
     "k": "normal",
     "n": "Follow-up Strike"
    },
    {
-    "d": 24,
+    "d": 24.0,
     "i": "x",
     "k": "normal",
     "n": "Low Rapid Jab"
    },
    {
-    "d": 24,
+    "d": 24.0,
     "i": "x",
     "k": "normal",
     "n": "Air Rapid Jab"
@@ -9651,13 +9651,13 @@
     "n": "Dragon Step Chain"
    },
    {
-    "d": 70,
+    "d": 70.0,
     "i": "B+y",
     "k": "normal",
     "n": "Thunder Roundhouse"
    },
    {
-    "d": 84,
+    "d": 84.0,
     "i": "~B, DB, D, DF, F, a+x",
     "k": "special",
     "n": "Meia-Lua"
@@ -9687,7 +9687,7 @@
     "n": "Gale Fist High"
    },
    {
-    "d": 84,
+    "d": 84.0,
     "i": "~D, DB, B, a+b",
     "k": "special",
     "n": "Kangaroo Kick"

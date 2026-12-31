@@ -346,7 +346,7 @@
    "zips": 32
   },
   {
-   "bytes": 171646203,
+   "bytes": 173050525,
    "items": [
     {
      "bytes": 8298566,
@@ -449,7 +449,7 @@
      "zip": "umf/Jin_UMF.zip"
     },
     {
-     "bytes": 9958834,
+     "bytes": 10092481,
      "id": "umf/Kaito_UMF",
      "kind": "umf",
      "name": "Kaito_UMF",
@@ -469,7 +469,7 @@
      "zip": "umf/Kaname_UMF.zip"
     },
     {
-     "bytes": 6167233,
+     "bytes": 6270129,
      "id": "umf/Lian_UMF",
      "kind": "umf",
      "name": "Lian_UMF",
@@ -479,7 +479,7 @@
      "zip": "umf/Lian_UMF.zip"
     },
     {
-     "bytes": 7412632,
+     "bytes": 7600805,
      "id": "umf/Marlow_UMF",
      "kind": "umf",
      "name": "Marlow_UMF",
@@ -549,7 +549,7 @@
      "zip": "umf/Oboro_UMF.zip"
     },
     {
-     "bytes": 11194971,
+     "bytes": 11459632,
      "id": "umf/Shion_UMF",
      "kind": "umf",
      "name": "Shion_UMF",
@@ -559,7 +559,7 @@
      "zip": "umf/Shion_UMF.zip"
     },
     {
-     "bytes": 11193055,
+     "bytes": 11354506,
      "id": "umf/Suzume_UMF",
      "kind": "umf",
      "name": "Suzume_UMF",
@@ -569,7 +569,7 @@
      "zip": "umf/Suzume_UMF.zip"
     },
     {
-     "bytes": 11850355,
+     "bytes": 12006796,
      "id": "umf/Sylene_UMF",
      "kind": "umf",
      "name": "Sylene_UMF",
@@ -579,7 +579,7 @@
      "zip": "umf/Sylene_UMF.zip"
     },
     {
-     "bytes": 9935518,
+     "bytes": 10211220,
      "id": "umf/Valdric_UMF",
      "kind": "umf",
      "name": "Valdric_UMF",
@@ -599,7 +599,7 @@
      "zip": "umf/Vespera_UMF.zip"
     },
     {
-     "bytes": 6778983,
+     "bytes": 6900334,
      "id": "umf/Volta_UMF",
      "kind": "umf",
      "name": "Volta_UMF",
@@ -2739,7 +2739,7 @@
    "authors": [
     "Ultimate MUGEN"
    ],
-   "bytes": 171646203,
+   "bytes": 173050525,
    "covers": [
     "previews/umf/Akio_UMF.png",
     "previews/umf/Alvor_UMF.png",
@@ -2769,7 +2769,7 @@
   }
  ],
  "totals": {
-  "bytes": 1030315274,
+  "bytes": 1031719596,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,
