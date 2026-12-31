@@ -147,7 +147,7 @@ fetch "umf/NPC_Phantom_UMF.zip" "umf/NPC_Phantom_UMF.zip" "345fa911ce8688364ff08
 fetch "umf/NPC_Razor_UMF.zip" "umf/NPC_Razor_UMF.zip" "de00b244b7f560740a2531f3fc107ddf0a538c00944f718b4d441eaeb3206cfb" 2380379
 fetch "umf/NPC_Spitfire_UMF.zip" "umf/NPC_Spitfire_UMF.zip" "d3ae8a31e6b2642fad5983a3961202c5b61b5079daf383c35d8917139bb11fe5" 2624172
 fetch "umf/Obito_UMF.zip" "umf/Obito_UMF.zip" "1489f5e5c6034d672220a0bba4bd528a44373490535d889f0374bf3f1a65eea9" 7941355
-fetch "umf/Oboro_UMF.zip" "umf/Oboro_UMF.zip" "b789eec1984318bedc9b7b428e6e0daf466704d89f097df9a150e541c51e3364" 11219681
+fetch "umf/Oboro_UMF.zip" "umf/Oboro_UMF.zip" "6a46f424d058af0c12171dd93edfb50e794968f04f7ea777de52a90a9aceeee4" 9254085
 fetch "umf/Orochimaru_UMF.zip" "umf/Orochimaru_UMF.zip" "860c4dd1420882c9597cc5680180d96fdc5d8acf662f209a55c05804d531d548" 6131920
 fetch "umf/Pain_UMF.zip" "umf/Pain_UMF.zip" "b2c535fe379060478d5e91a916800b2e746650cb0c7d6b191f3caad49f37301b" 10069255
 fetch "umf/Piccolo_UMF.zip" "umf/Piccolo_UMF.zip" "a6344b7c5872f7675c97ec437dd971aac54d177e0c3e0f300720e347680ecc22" 9376950

@@ -1,7 +1,7 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1031719585,
+  "bytes": 1029753989,
   "cats": {
    "audio": 9250,
    "data": 1202,
@@ -24,10 +24,10 @@
    "wav": 224
   },
   "files": 100842,
-  "heavy": 35,
+  "heavy": 34,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1124582010,
+  "rawBytes": 1122616441,
   "threeD": 4,
   "zips": 158
  },
@@ -7405,7 +7405,7 @@
    "zip": "umf/Obito_UMF.zip"
   },
   {
-   "bytes": 11219681,
+   "bytes": 9254085,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -7424,7 +7424,7 @@
    "files": 229,
    "flags": {
     "3d": false,
-    "heavy": true,
+    "heavy": false,
     "light": false,
     "voice": false
    },
@@ -7441,26 +7441,26 @@
      "path": "Oboro_UMF/oboro.json"
     },
     {
-     "bytes": 145440,
+     "bytes": 87225,
      "ext": "png",
-     "path": "Oboro_UMF/sprites/espelho0.png"
+     "path": "Oboro_UMF/sprites/ajab.png"
     },
     {
-     "bytes": 144062,
+     "bytes": 87225,
      "ext": "png",
-     "path": "Oboro_UMF/sprites/seize0.png"
+     "path": "Oboro_UMF/sprites/flyFwd0.png"
     },
     {
-     "bytes": 142175,
+     "bytes": 73226,
      "ext": "png",
-     "path": "Oboro_UMF/sprites/seize0_hold.png"
+     "path": "Oboro_UMF/sprites/intro0.png"
     }
    ],
    "name": "Oboro_UMF",
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Oboro_UMF.png",
-   "ratio": 1.03,
-   "rawBytes": 11548111,
+   "ratio": 1.04,
+   "rawBytes": 9582542,
    "zip": "umf/Oboro_UMF.zip"
   },
   {
