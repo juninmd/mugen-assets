@@ -64,6 +64,13 @@ sprites = ["ab0", "jab0", "jab1", "jab2", "04_special", "airLowKick"]
 material = [215, 310, 0.04, 0.6, 0.05]
 grey = 0.85
 
+# Yellow dots of an effect stayed on the suit, which has no yellow in the stance.
+[[tint]]
+sprites = ["walk0", "walk1", "walk2", "walk3", "walk4", "walk5", "09_hit1", "15_power0", "getUp1", "intro0", "intro1", "lose", "turn", "sg_run_run0_fx", "sg_run_run1_fx", "sg_run_run2_fx", "sg_run_run3_fx"]
+material = [38, 66, 0.45, 1.0, 0.4]
+grey = 0.95
+gain = [0.45, 0.45, 0.48]
+
 [limb]
 jab1 = [236, 185, 356, 189]
 jab2 = [241, 189, 345, 213]

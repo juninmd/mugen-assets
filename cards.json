@@ -1067,7 +1067,7 @@
     "n": "Knife-Edge Chop"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "y",
     "k": "normal",
     "n": "Hammer Fist"
@@ -1079,7 +1079,7 @@
     "n": "Big Boot"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "b",
     "k": "normal",
     "n": "Thunder Boot"
@@ -1097,7 +1097,7 @@
     "n": "Shin Stomp"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "b",
     "k": "normal",
     "n": "Ring Sweep"
@@ -1198,19 +1198,19 @@
     "n": "Belt Hammer"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "y",
     "k": "normal",
     "n": "Gut Hook Launcher"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "y",
     "k": "normal",
     "n": "Elbow Drop"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "F+a",
     "k": "normal",
     "n": "Bulldozer Slide"
@@ -1223,13 +1223,13 @@
     "n": "Iron Burst"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "F+y",
     "k": "normal",
     "n": "Armored Shoulder"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "F+b",
     "k": "normal",
     "n": "Meteor Drop"
@@ -1289,7 +1289,7 @@
     "n": "Clinch Knee Chain"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "B+y",
     "k": "normal",
     "n": "Ring Breaker"
@@ -4942,7 +4942,7 @@
     "n": "Mountain Jab"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "y",
     "k": "normal",
     "n": "Boulder Straight"
@@ -4954,7 +4954,7 @@
     "n": "Low Roundhouse"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "b",
     "k": "normal",
     "n": "Crane Hook Kick"
@@ -4972,7 +4972,7 @@
     "n": "Root Kick"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "b",
     "k": "normal",
     "n": "Rockslide Sweep"
@@ -5073,19 +5073,19 @@
     "n": "Axe Heel"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "y",
     "k": "normal",
     "n": "Summit Launcher"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "y",
     "k": "normal",
     "n": "Peak Plunge"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "F+a",
     "k": "normal",
     "n": "Wolf Slide"
@@ -5098,13 +5098,13 @@
     "n": "Summit Burst"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "F+y",
     "k": "normal",
     "n": "Armored Shoulder"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "F+b",
     "k": "normal",
     "n": "Meteor Drop"
@@ -5164,7 +5164,7 @@
     "n": "Ridge Combination"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "B+y",
     "k": "normal",
     "n": "Summit Rise"
@@ -6065,7 +6065,7 @@
     "n": "Claw Jab"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "y",
     "k": "normal",
     "n": "Demon Rake"
@@ -6077,7 +6077,7 @@
     "n": "Hoof Kick"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "b",
     "k": "normal",
     "n": "Cinder Roundhouse"
@@ -6095,7 +6095,7 @@
     "n": "Ash Kick"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "b",
     "k": "normal",
     "n": "Grave Sweep"
@@ -6190,19 +6190,19 @@
     "n": "Oni Cleaver"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "y",
     "k": "normal",
     "n": "Cinder Launcher"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "y",
     "k": "normal",
     "n": "Ash Stomp"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "F+a",
     "k": "normal",
     "n": "Oni Slide"
@@ -6215,13 +6215,13 @@
     "n": "Ember Burst"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "F+y",
     "k": "normal",
     "n": "Armored Shoulder"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "F+b",
     "k": "normal",
     "n": "Meteor Drop"
@@ -6281,7 +6281,7 @@
     "n": "Ember Rake"
    },
    {
-    "d": 77,
+    "d": 77.0,
     "i": "B+y",
     "k": "normal",
     "n": "Hell Maw"

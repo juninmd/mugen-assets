@@ -1537,7 +1537,7 @@
     "p": "y"
    },
    "id": "normal",
-   "maxDamage": 77,
+   "maxDamage": 77.0,
    "minDamage": 0,
    "moves": 626,
    "pt": "Golpe normal",

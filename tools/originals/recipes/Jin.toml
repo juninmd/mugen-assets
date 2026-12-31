@@ -58,3 +58,10 @@ special0 = [223, 184, 339, 188]
 special2 = [209, 174, 313, 245]
 lowKick = [200, 325, 386, 380]
 airLowKick = [191, 200, 356, 384]
+
+# The guards were drawn behind the axis, so he jumped back when blocking.
+[shift]
+guard = 36
+guardHit = 24
+crouchGuard = 32
+crouchGuardHit = 34
