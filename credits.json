@@ -346,7 +346,7 @@
    "zips": 32
   },
   {
-   "bytes": 181714174,
+   "bytes": 181714181,
    "items": [
     {
      "bytes": 8673661,
@@ -409,7 +409,7 @@
      "zip": "umf/Daichi_UMF.zip"
     },
     {
-     "bytes": 11304978,
+     "bytes": 11304981,
      "id": "umf/Garan_UMF",
      "kind": "umf",
      "name": "Garan_UMF",
@@ -459,7 +459,7 @@
      "zip": "umf/Kaito_UMF.zip"
     },
     {
-     "bytes": 9408411,
+     "bytes": 9408415,
      "id": "umf/Kaname_UMF",
      "kind": "umf",
      "name": "Kaname_UMF",
@@ -2739,7 +2739,7 @@
    "authors": [
     "Ultimate MUGEN"
    ],
-   "bytes": 181714174,
+   "bytes": 181714181,
    "covers": [
     "previews/umf/Akio_UMF.png",
     "previews/umf/Alvor_UMF.png",
@@ -2769,7 +2769,7 @@
   }
  ],
  "totals": {
-  "bytes": 1040383245,
+  "bytes": 1040383252,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,
