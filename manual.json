@@ -45,7 +45,7 @@
      3.8
     ]
    },
-   "fighters": 21,
+   "fighters": 22,
    "id": "allrounder",
    "pt": "Equilibrado",
    "sample": [
@@ -1553,7 +1553,7 @@
    "id": "special",
    "maxDamage": 143.36,
    "minDamage": 0,
-   "moves": 1057,
+   "moves": 1066,
    "pt": "Golpe especial",
    "withCost": 106
   },
@@ -1567,9 +1567,9 @@
    "id": "super",
    "maxDamage": 1048.53,
    "minDamage": 0,
-   "moves": 370,
+   "moves": 374,
    "pt": "Super",
-   "withCost": 370
+   "withCost": 374
   },
   {
    "desc": "Corridas, esquivas e transições sem dano.",
@@ -1599,6 +1599,19 @@
    "series": "Dragon Ball Super",
    "super": 1812,
    "t": "goku ui umf goku ui dragon ball super 290 0.59 171"
+  },
+  {
+   "budget": null,
+   "dataAttack": 627,
+   "gain": 2.53,
+   "id": "Gohan_Beast_UMF",
+   "level": 248,
+   "name": "Gohan Beast",
+   "preview": "previews/umf/Gohan_Beast_UMF.png",
+   "script": null,
+   "series": "Dragon Ball Super",
+   "super": null,
+   "t": "gohan beast umf gohan beast dragon ball super 248 2.53 627"
   },
   {
    "budget": null,
@@ -2839,7 +2852,7 @@
  "notation": {
   "commands": [
    {
-    "c": 174,
+    "c": 177,
     "example": {
      "f": "Alvor_UMF",
      "i": "x+a",
@@ -2894,7 +2907,7 @@
     "t": "x+b x+b falling star chop akio umf normal"
    },
    {
-    "c": 80,
+    "c": 81,
     "example": {
      "f": "Aquaman_UMF",
      "i": "~D, DB, B, D, DF, F, x+y",
@@ -2916,7 +2929,7 @@
     "t": "b b comet kick akio umf normal"
    },
    {
-    "c": 53,
+    "c": 54,
     "example": {
      "f": "Akio_UMF",
      "i": "~D, DF, F, y+z",
@@ -2927,7 +2940,7 @@
     "t": "~236y+z ~d, df, f, y+z akio hoshi ember overdrive akio umf super"
    },
    {
-    "c": 42,
+    "c": 43,
     "example": {
      "f": "Aquaman_UMF",
      "i": "~B, D, DB, y",
@@ -2938,7 +2951,7 @@
     "t": "~421y ~b, d, db, y neptune's geyser aquaman umf special"
    },
    {
-    "c": 41,
+    "c": 42,
     "example": {
      "f": "Carnage_UMF",
      "i": "~F, D, DF, z",
@@ -2949,7 +2962,7 @@
     "t": "~623z ~f, d, df, z bone shard volley carnage umf special"
    },
    {
-    "c": 39,
+    "c": 40,
     "example": {
      "f": "Cell_Perfect_Form_UMF",
      "i": "~F, D, DF, x",
@@ -2960,7 +2973,7 @@
     "t": "~623x ~f, d, df, x instant perfection cell perfect form umf special"
    },
    {
-    "c": 37,
+    "c": 38,
     "example": {
      "f": "Aquaman_UMF",
      "i": "~B, D, DB, z",
@@ -2971,7 +2984,7 @@
     "t": "~421z ~b, d, db, z atlantean charge aquaman umf special"
    },
    {
-    "c": 37,
+    "c": 38,
     "example": {
      "f": "Cell_Perfect_Form_UMF",
      "i": "~F, D, DF, y",
@@ -2982,7 +2995,7 @@
     "t": "~623y ~f, d, df, y namekian cells cell perfect form umf special"
    },
    {
-    "c": 35,
+    "c": 36,
     "example": {
      "f": "Buckus_Cyclops_UMF",
      "i": "~D, DB, B, a+b",
@@ -2993,7 +3006,7 @@
     "t": "~214a+b ~d, db, b, a+b cyclops (sf3) ember judgement buckus cyclops umf super"
    },
    {
-    "c": 35,
+    "c": 36,
     "example": {
      "f": "Cell_Perfect_Form_UMF",
      "i": "~D, DB, B, z",
@@ -3391,17 +3404,6 @@
    {
     "c": 9,
     "example": {
-     "f": "Buckus_Marrow_UMF",
-     "i": "~D, DF, F, c",
-     "k": "special",
-     "n": "Tunnel Ambush"
-    },
-    "p": "~236c",
-    "t": "~236c ~d, df, f, c tunnel ambush buckus marrow umf special"
-   },
-   {
-    "c": 8,
-    "example": {
      "f": "Buckus_Asura_UMF",
      "i": "~D, DB, B, y+z",
      "k": "super",
@@ -3409,6 +3411,17 @@
     },
     "p": "~214y+z",
     "t": "~214y+z ~d, db, b, y+z wrath combo buckus asura umf super"
+   },
+   {
+    "c": 9,
+    "example": {
+     "f": "Buckus_Marrow_UMF",
+     "i": "~D, DF, F, c",
+     "k": "special",
+     "n": "Tunnel Ambush"
+    },
+    "p": "~236c",
+    "t": "~236c ~d, df, f, c tunnel ambush buckus marrow umf special"
    },
    {
     "c": 8,
@@ -4303,8 +4316,8 @@
   "elements": 7,
   "glossaryTerms": 86,
   "kinds": 4,
-  "levels": 96,
-  "moves": 2057,
+  "levels": 97,
+  "moves": 2070,
   "nations": 27,
   "passives": 10,
   "styles": 40,

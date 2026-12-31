@@ -6471,6 +6471,139 @@
    ]
   }
  },
+ "Gohan_Beast_UMF": {
+  "color": "#dce6ff",
+  "element": null,
+  "forms": [
+   {
+    "c": 1000,
+    "i": "",
+    "m": 1,
+    "n": "Frenesi Bestial"
+   },
+   {
+    "c": 1000,
+    "i": "",
+    "m": 1,
+    "n": "Presa Carmesim"
+   },
+   {
+    "c": 1000,
+    "i": "",
+    "m": 1,
+    "n": "Predador Alfa"
+   }
+  ],
+  "moves": [
+   {
+    "c": 3000,
+    "d": 0,
+    "i": "~D, DB, B, D, DF, F, x+y",
+    "k": "super",
+    "n": "Apocalyptic Beast Awakening"
+   },
+   {
+    "c": 1000,
+    "d": 0,
+    "i": "~D, DF, F, y+z",
+    "k": "super",
+    "n": "Special Beam Cannon: Beast"
+   },
+   {
+    "d": 0,
+    "i": "~D, DB, B, z",
+    "k": "special",
+    "n": "Crimson Flash"
+   },
+   {
+    "d": 33.22,
+    "i": "~F, D, DF, x",
+    "k": "special",
+    "n": "Feral Blitz"
+   },
+   {
+    "d": 33.22,
+    "i": "~F, D, DF, y",
+    "k": "special",
+    "n": "Apex Counter"
+   },
+   {
+    "d": 33.22,
+    "i": "~F, D, DF, z",
+    "k": "special",
+    "n": "Savage Upper"
+   },
+   {
+    "d": 33.22,
+    "i": "x+a",
+    "k": "special",
+    "n": "Beast Fang 1"
+   },
+   {
+    "d": 33.22,
+    "i": "x+a",
+    "k": "special",
+    "n": "Beast Fang 2"
+   },
+   {
+    "d": 33.22,
+    "i": "x+a",
+    "k": "special",
+    "n": "Beast Fang 3"
+   },
+   {
+    "d": 33.22,
+    "i": "~B, D, DB, y",
+    "k": "special",
+    "n": "Predator Step"
+   },
+   {
+    "c": 1000,
+    "d": 0,
+    "i": "~D, DB, B, a+b",
+    "k": "super",
+    "n": "Beast Cataclysm"
+   },
+   {
+    "d": 33.22,
+    "i": "~B, D, DB, z",
+    "k": "special",
+    "n": "Gohan Beast Volt Step"
+   },
+   {
+    "c": 1000,
+    "d": 0,
+    "i": "~D, DB, B, y+z",
+    "k": "super",
+    "n": "Gohan Beast Volt Art"
+   }
+  ],
+  "series": "Dragon Ball Super",
+  "speed": null,
+  "stats": {
+   "airDashes": 1,
+   "airJumps": 1,
+   "attack": 248,
+   "defense": 104,
+   "jump": [
+    -9.4,
+    -5.0,
+    0.0,
+    5.0
+   ],
+   "life": 1060,
+   "meterRegen": 0.4,
+   "power": 3000,
+   "run": [
+    7.6,
+    5.8
+   ],
+   "walk": [
+    3.8,
+    3.2
+   ]
+  }
+ },
  "Gohan_Teen_SS2_UMF": {
   "color": "#ffe04a",
   "element": "lightning",

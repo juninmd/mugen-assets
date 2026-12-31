@@ -1,7 +1,7 @@
 {
  "authors": [
   {
-   "bytes": 322758955,
+   "bytes": 334702653,
    "items": [
     {
      "bytes": 12188023,
@@ -32,6 +32,16 @@
      "preview": "previews/umf/Freezer_4_Form_UMF.png",
      "title": "Frieza",
      "zip": "umf/Freezer_4_Form_UMF.zip"
+    },
+    {
+     "bytes": 11943698,
+     "id": "umf/Gohan_Beast_UMF",
+     "kind": "umf",
+     "name": "Gohan_Beast_UMF",
+     "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+     "preview": "previews/umf/Gohan_Beast_UMF.png",
+     "title": "Gohan Beast",
+     "zip": "umf/Gohan_Beast_UMF.zip"
     },
     {
      "bytes": 10120209,
@@ -326,7 +336,7 @@
    ],
    "kinds": {
     "stages": 0,
-    "umf": 32
+    "umf": 33
    },
    "name": "Mikel8888",
    "packs": [
@@ -337,13 +347,13 @@
     "previews/umf/Cell_Perfect_Form_UMF.png",
     "previews/umf/Deidara_UMF.png",
     "previews/umf/Freezer_4_Form_UMF.png",
-    "previews/umf/Gohan_Teen_SS2_UMF.png"
+    "previews/umf/Gohan_Beast_UMF.png"
    ],
    "raw_names": [
     "Mikel8888",
     "Mikel8888 (M.U.G.E.N); UMF conversion"
    ],
-   "zips": 32
+   "zips": 33
   },
   {
    "bytes": 178356549,
@@ -2585,7 +2595,7 @@
     "Mikel8888",
     "SuperNaruto 64"
    ],
-   "bytes": 342656557,
+   "bytes": 354600255,
    "covers": [
     "previews/stages/Academia_Ninja.png",
     "previews/umf/Cell_Perfect_Form_UMF.png",
@@ -2594,7 +2604,7 @@
    "name": "Dragon Ball x Naruto Storm Budokai Mugen",
    "short": "Dragon Ball x Naruto",
    "url": "https://archive.org/details/dragon-ball-x-naruto-storm-budokai-mugen",
-   "zips": 40
+   "zips": 41
   },
   {
    "authors": [
@@ -2769,7 +2779,7 @@
   }
  ],
  "totals": {
-  "bytes": 1037025620,
+  "bytes": 1048969318,
   "creators": 47,
   "omitted_bond_fighters": 9,
   "omitted_bonds": 23,
@@ -2778,7 +2788,7 @@
   "raw_author_strings": 49,
   "uncredited_zips": 22,
   "withheld": 10,
-  "zips": 158
+  "zips": 159
  },
  "version": 1,
  "withheld": [

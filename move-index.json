@@ -1,7 +1,7 @@
 {
  "commands": [
   {
-   "n": 174,
+   "n": 177,
    "p": "x+a"
   },
   {
@@ -21,7 +21,7 @@
    "p": "x+b"
   },
   {
-   "n": 80,
+   "n": 81,
    "p": "~214236x+y"
   },
   {
@@ -29,35 +29,35 @@
    "p": "b"
   },
   {
-   "n": 53,
+   "n": 54,
    "p": "~236y+z"
   },
   {
-   "n": 42,
+   "n": 43,
    "p": "~421y"
   },
   {
-   "n": 41,
+   "n": 42,
    "p": "~623z"
   },
   {
-   "n": 39,
+   "n": 40,
    "p": "~623x"
   },
   {
-   "n": 37,
+   "n": 38,
    "p": "~421z"
   },
   {
-   "n": 37,
+   "n": 38,
    "p": "~623y"
   },
   {
-   "n": 35,
+   "n": 36,
    "p": "~214a+b"
   },
   {
-   "n": 35,
+   "n": 36,
    "p": "~214z"
   },
   {
@@ -202,11 +202,11 @@
   },
   {
    "n": 9,
-   "p": "~236c"
+   "p": "~214y+z"
   },
   {
-   "n": 8,
-   "p": "~214y+z"
+   "n": 9,
+   "p": "~236c"
   },
   {
    "n": 8,
@@ -9731,6 +9731,175 @@
    "preview": "previews/umf/Ghost_Rider_UMF.png",
    "t": "ghost rider umf ghost rider ember lance ~f df d db b x ~63214x marvel mugenation project 2021",
    "zip": "umf/Ghost_Rider_UMF.zip"
+  },
+  {
+   "c": 0,
+   "d": 33.22,
+   "f": "Gohan_Beast_UMF",
+   "i": "x+a",
+   "k": "special",
+   "n": "Beast Fang 1",
+   "p": "x+a",
+   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "preview": "previews/umf/Gohan_Beast_UMF.png",
+   "t": "gohan beast umf beast fang 1 x+a x+a dragon ball x naruto storm budokai mugen",
+   "zip": "umf/Gohan_Beast_UMF.zip"
+  },
+  {
+   "c": 0,
+   "d": 33.22,
+   "f": "Gohan_Beast_UMF",
+   "i": "x+a",
+   "k": "special",
+   "n": "Beast Fang 2",
+   "p": "x+a",
+   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "preview": "previews/umf/Gohan_Beast_UMF.png",
+   "t": "gohan beast umf beast fang 2 x+a x+a dragon ball x naruto storm budokai mugen",
+   "zip": "umf/Gohan_Beast_UMF.zip"
+  },
+  {
+   "c": 0,
+   "d": 33.22,
+   "f": "Gohan_Beast_UMF",
+   "i": "x+a",
+   "k": "special",
+   "n": "Beast Fang 3",
+   "p": "x+a",
+   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "preview": "previews/umf/Gohan_Beast_UMF.png",
+   "t": "gohan beast umf beast fang 3 x+a x+a dragon ball x naruto storm budokai mugen",
+   "zip": "umf/Gohan_Beast_UMF.zip"
+  },
+  {
+   "c": 0,
+   "d": 33.22,
+   "f": "Gohan_Beast_UMF",
+   "i": "~B, D, DB, y",
+   "k": "special",
+   "n": "Predator Step",
+   "p": "~421y",
+   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "preview": "previews/umf/Gohan_Beast_UMF.png",
+   "t": "gohan beast umf predator step ~b d db y ~421y dragon ball x naruto storm budokai mugen",
+   "zip": "umf/Gohan_Beast_UMF.zip"
+  },
+  {
+   "c": 0,
+   "d": 33.22,
+   "f": "Gohan_Beast_UMF",
+   "i": "~B, D, DB, z",
+   "k": "special",
+   "n": "Gohan Beast Volt Step",
+   "p": "~421z",
+   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "preview": "previews/umf/Gohan_Beast_UMF.png",
+   "t": "gohan beast umf gohan beast volt step ~b d db z ~421z dragon ball x naruto storm budokai mugen",
+   "zip": "umf/Gohan_Beast_UMF.zip"
+  },
+  {
+   "c": 3000,
+   "d": 0,
+   "f": "Gohan_Beast_UMF",
+   "i": "~D, DB, B, D, DF, F, x+y",
+   "k": "super",
+   "n": "Apocalyptic Beast Awakening",
+   "p": "~214236x+y",
+   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "preview": "previews/umf/Gohan_Beast_UMF.png",
+   "t": "gohan beast umf apocalyptic beast awakening ~d db b d df f x+y ~214236x+y dragon ball x naruto storm budokai mugen",
+   "zip": "umf/Gohan_Beast_UMF.zip"
+  },
+  {
+   "c": 1000,
+   "d": 0,
+   "f": "Gohan_Beast_UMF",
+   "i": "~D, DB, B, a+b",
+   "k": "super",
+   "n": "Beast Cataclysm",
+   "p": "~214a+b",
+   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "preview": "previews/umf/Gohan_Beast_UMF.png",
+   "t": "gohan beast umf beast cataclysm ~d db b a+b ~214a+b dragon ball x naruto storm budokai mugen",
+   "zip": "umf/Gohan_Beast_UMF.zip"
+  },
+  {
+   "c": 1000,
+   "d": 0,
+   "f": "Gohan_Beast_UMF",
+   "i": "~D, DB, B, y+z",
+   "k": "super",
+   "n": "Gohan Beast Volt Art",
+   "p": "~214y+z",
+   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "preview": "previews/umf/Gohan_Beast_UMF.png",
+   "t": "gohan beast umf gohan beast volt art ~d db b y+z ~214y+z dragon ball x naruto storm budokai mugen",
+   "zip": "umf/Gohan_Beast_UMF.zip"
+  },
+  {
+   "c": 0,
+   "d": 0,
+   "f": "Gohan_Beast_UMF",
+   "i": "~D, DB, B, z",
+   "k": "special",
+   "n": "Crimson Flash",
+   "p": "~214z",
+   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "preview": "previews/umf/Gohan_Beast_UMF.png",
+   "t": "gohan beast umf crimson flash ~d db b z ~214z dragon ball x naruto storm budokai mugen",
+   "zip": "umf/Gohan_Beast_UMF.zip"
+  },
+  {
+   "c": 1000,
+   "d": 0,
+   "f": "Gohan_Beast_UMF",
+   "i": "~D, DF, F, y+z",
+   "k": "super",
+   "n": "Special Beam Cannon: Beast",
+   "p": "~236y+z",
+   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "preview": "previews/umf/Gohan_Beast_UMF.png",
+   "t": "gohan beast umf special beam cannon: beast ~d df f y+z ~236y+z dragon ball x naruto storm budokai mugen",
+   "zip": "umf/Gohan_Beast_UMF.zip"
+  },
+  {
+   "c": 0,
+   "d": 33.22,
+   "f": "Gohan_Beast_UMF",
+   "i": "~F, D, DF, x",
+   "k": "special",
+   "n": "Feral Blitz",
+   "p": "~623x",
+   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "preview": "previews/umf/Gohan_Beast_UMF.png",
+   "t": "gohan beast umf feral blitz ~f d df x ~623x dragon ball x naruto storm budokai mugen",
+   "zip": "umf/Gohan_Beast_UMF.zip"
+  },
+  {
+   "c": 0,
+   "d": 33.22,
+   "f": "Gohan_Beast_UMF",
+   "i": "~F, D, DF, y",
+   "k": "special",
+   "n": "Apex Counter",
+   "p": "~623y",
+   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "preview": "previews/umf/Gohan_Beast_UMF.png",
+   "t": "gohan beast umf apex counter ~f d df y ~623y dragon ball x naruto storm budokai mugen",
+   "zip": "umf/Gohan_Beast_UMF.zip"
+  },
+  {
+   "c": 0,
+   "d": 33.22,
+   "f": "Gohan_Beast_UMF",
+   "i": "~F, D, DF, z",
+   "k": "special",
+   "n": "Savage Upper",
+   "p": "~623z",
+   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "preview": "previews/umf/Gohan_Beast_UMF.png",
+   "t": "gohan beast umf savage upper ~f d df z ~623z dragon ball x naruto storm budokai mugen",
+   "zip": "umf/Gohan_Beast_UMF.zip"
   },
   {
    "c": 0,
@@ -27193,14 +27362,14 @@
   }
  ],
  "totals": {
-  "fighters": 122,
+  "fighters": 123,
   "kinds": {
    "movement": 4,
    "normal": 626,
-   "special": 1057,
-   "super": 370
+   "special": 1066,
+   "super": 374
   },
-  "moves": 2057,
+  "moves": 2070,
   "numpadCommands": 112
  },
  "version": 1
