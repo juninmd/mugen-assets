@@ -1582,6 +1582,45 @@
   {
    "chain": null,
    "cost": 1000,
+   "element": null,
+   "fighter": "Gohan Beast",
+   "id": "umf/Gohan_Beast_UMF",
+   "moves": 1,
+   "name": "Frenesi Bestial",
+   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "preview": "previews/umf/Gohan_Beast_UMF.png",
+   "series": "Dragon Ball Super",
+   "title": "Gohan Beast"
+  },
+  {
+   "chain": null,
+   "cost": 1000,
+   "element": null,
+   "fighter": "Gohan Beast",
+   "id": "umf/Gohan_Beast_UMF",
+   "moves": 1,
+   "name": "Presa Carmesim",
+   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "preview": "previews/umf/Gohan_Beast_UMF.png",
+   "series": "Dragon Ball Super",
+   "title": "Gohan Beast"
+  },
+  {
+   "chain": null,
+   "cost": 1000,
+   "element": null,
+   "fighter": "Gohan Beast",
+   "id": "umf/Gohan_Beast_UMF",
+   "moves": 1,
+   "name": "Predador Alfa",
+   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "preview": "previews/umf/Gohan_Beast_UMF.png",
+   "series": "Dragon Ball Super",
+   "title": "Gohan Beast"
+  },
+  {
+   "chain": null,
+   "cost": 1000,
    "element": "lightning",
    "fighter": "Gohan Teen SS2",
    "id": "umf/Gohan_Teen_SS2_UMF",
@@ -3746,8 +3785,8 @@
   "chains": 2,
   "cost_overrides": 1,
   "dependent_zips": 9,
-  "fighters": 122,
-  "forms": 253,
+  "fighters": 123,
+  "forms": 256,
   "lines": 27,
   "steps": 9
  }

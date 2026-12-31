@@ -16,6 +16,7 @@
 # The original fighters of the game are not here: they keep the budget of their class (tools/balance_rules.py).
 
 # Dragon Ball
+Gohan_Beast = { level = 248, gain = 2.53 }
 Goku_UI = { level = 290, gain = 0.59, script = 4.0, super = 1812, signature = ["Already Elsewhere", "A Thousand Quiet Blows"] }
 Goku_SSJ4 = { level = 170, gain = 0.59, script = 4.0, super = 1060 }
 Goku_SSJ4_Vision = { level = 170, gain = 1.0, super = 1060 }

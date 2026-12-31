@@ -1173,6 +1173,22 @@
  },
  {
   "kind": "umf",
+  "name": "Gohan_Beast_UMF",
+  "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+  "author": "Mikel8888 (M.U.G.E.N); UMF conversion",
+  "title": "Gohan Beast",
+  "parity": {
+   "result": "IDENTICAL",
+   "data": "9/9",
+   "moves": "17/17"
+  },
+  "bytes": 11943698,
+  "sha256": "f979f549851f0a075b40922737d60b895eea9ef2dc21d8bc4b46184d1b2baf1c",
+  "zip": "umf/Gohan_Beast_UMF.zip",
+  "preview": "previews/umf/Gohan_Beast_UMF.png"
+ },
+ {
+  "kind": "umf",
   "name": "Gohan_Teen_SS2_UMF",
   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
   "author": "Mikel8888 (M.U.G.E.N); UMF conversion",

@@ -29,6 +29,7 @@ fetch "umf/Cell_Perfect_Form_UMF.zip" "umf/Cell_Perfect_Form_UMF.zip" "e0adc7fde
 fetch "umf/Deidara_UMF.zip" "umf/Deidara_UMF.zip" "7126447a5694b1b96f7a5c831af89b2c0785a6b2d43679cf31d37e2c3ad27a49" 8152102
 fetch "umf/Freezer_4_Form_UMF.zip" "umf/Freezer_4_Form_UMF.zip" "20dc181fa5a923a723210b0d73f6a920940d457c0baa27a8c0770b9423d521f4" 14147611
 fetch "umf/Future_Trunks_UMF.zip" "umf/Future_Trunks_UMF.zip" "d02bbe3ab16b4d5ec21268a4b143d620f2e47ec8a0d8e49b04ee60da7b98c1ed" 4345998
+fetch "umf/Gohan_Beast_UMF.zip" "umf/Gohan_Beast_UMF.zip" "f979f549851f0a075b40922737d60b895eea9ef2dc21d8bc4b46184d1b2baf1c" 11943698
 fetch "umf/Gohan_Teen_SS2_UMF.zip" "umf/Gohan_Teen_SS2_UMF.zip" "1cfba4d285ff758aae97abcc7070e2c4f04854ea6839b965da9d78cd5b48004c" 10120209
 fetch "umf/Gohan_Ultimate_UMF.zip" "umf/Gohan_Ultimate_UMF.zip" "dfc613741eed127eb07e7aef75cdf2363ed3de80f096084d5bf8ca8d4995ed70" 11886780
 fetch "umf/Goku_Base_UMF.zip" "umf/Goku_Base_UMF.zip" "2d96be4c779600ac73b81e4ea8515eba7acfe68ae1d12b9bf296d577ec221063" 7958556
@@ -57,4 +58,4 @@ fetch "umf/Tobirama_UMF.zip" "umf/Tobirama_UMF.zip" "f3a41a0a02a50d164f5a2912f3b
 fetch "umf/Trunks_Future_SS_UMF.zip" "umf/Trunks_Future_SS_UMF.zip" "d0ea03392e0002846381e31ab626c7d230923276ead6f4e5554ac121f9dbdf06" 12456888
 fetch "umf/Tsunade_UMF.zip" "umf/Tsunade_UMF.zip" "0bc4d4eb384b23e9af48340dd59afb53ccae1a274a4c0df4c5d859894da31b6c" 7374332
 fetch "umf/Vegeta_Majin_UMF.zip" "umf/Vegeta_Majin_UMF.zip" "24cbb28a429e7eef0ca0a52aae52796e7c81bc114fad221ec1817f2ba831823b" 11262534
-echo "pronto: 40 zips verificados em $out"
+echo "pronto: 41 zips verificados em $out"

@@ -1,22 +1,22 @@
 {
  "generated_by": "tools/pack_atlas.py",
- "zips": 158,
- "bytes": 1037025620,
+ "zips": 159,
+ "bytes": 1048969318,
  "packs": [
   {
    "name": "Dragon Ball x Naruto Storm Budokai Mugen",
    "short": "Dragon Ball x Naruto",
    "url": "https://archive.org/details/dragon-ball-x-naruto-storm-budokai-mugen",
-   "zips": 40,
-   "bytes": 342656557,
+   "zips": 41,
+   "bytes": 354600255,
    "kinds": {
     "stages": {
      "zips": 8,
      "bytes": 27976009
     },
     "umf": {
-     "zips": 32,
-     "bytes": 314680548
+     "zips": 33,
+     "bytes": 326624246
     }
    },
    "music": 8,

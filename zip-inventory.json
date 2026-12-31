@@ -1,35 +1,35 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1037025620,
+  "bytes": 1048969318,
   "cats": {
-   "audio": 9250,
-   "data": 1202,
+   "audio": 9374,
+   "data": 1215,
    "defs": 72,
    "model3d": 6,
    "other": 0,
-   "sprites": 90472
+   "sprites": 91379
   },
   "ext": {
-   "act": 628,
+   "act": 636,
    "def": 36,
    "glb": 6,
-   "json": 252,
-   "md": 102,
+   "json": 254,
+   "md": 103,
    "mp3": 17,
-   "ogg": 9009,
-   "png": 90472,
+   "ogg": 9129,
+   "png": 91379,
    "sff": 36,
-   "txt": 220,
-   "wav": 224
+   "txt": 222,
+   "wav": 228
   },
-  "files": 101002,
-  "heavy": 35,
+  "files": 102046,
+  "heavy": 36,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1129942799,
+  "rawBytes": 1142489255,
   "threeD": 4,
-  "zips": 158
+  "zips": 159
  },
  "zips": [
   {
@@ -4594,6 +4594,68 @@
    "ratio": 1.12,
    "rawBytes": 5184252,
    "zip": "umf/Ghost_Rider_UMF.zip"
+  },
+  {
+   "bytes": 11943698,
+   "cats": {
+    "audio": 124,
+    "data": 13,
+    "defs": 0,
+    "model3d": 0,
+    "other": 0,
+    "sprites": 907
+   },
+   "excerpt": "Gohan Beast (UMF 2)\nBase sprites & scripts: Mikel8888 (from Gohan_Ultimate_UMF).\nRepaint, Vision-inspired 3-form progression, aggressive stats and moveset: tools/native/build_gohan_beast.py.",
+   "ext": {
+    "act": 8,
+    "json": 2,
+    "md": 1,
+    "ogg": 120,
+    "png": 907,
+    "txt": 2,
+    "wav": 4
+   },
+   "files": 1044,
+   "flags": {
+    "3d": false,
+    "heavy": true,
+    "light": false,
+    "voice": false
+   },
+   "kind": "umf",
+   "largest": [
+    {
+     "bytes": 593973,
+     "ext": "json",
+     "path": "Gohan_Beast_UMF/gohan_beast_umf.json"
+    },
+    {
+     "bytes": 108846,
+     "ext": "png",
+     "path": "Gohan_Beast_UMF/sprites/s9000_3.png"
+    },
+    {
+     "bytes": 87877,
+     "ext": "png",
+     "path": "Gohan_Beast_UMF/sprites/s9000_2.png"
+    },
+    {
+     "bytes": 68467,
+     "ext": "png",
+     "path": "Gohan_Beast_UMF/sprites/s950_75.png"
+    },
+    {
+     "bytes": 67785,
+     "ext": "png",
+     "path": "Gohan_Beast_UMF/sprites/s950_77.png"
+    }
+   ],
+   "name": "Gohan_Beast_UMF",
+   "pack": "Dragon Ball x Naruto Storm Budokai Mugen",
+   "preview": "previews/umf/Gohan_Beast_UMF.png",
+   "ratio": 1.05,
+   "rawBytes": 12546456,
+   "zip": "umf/Gohan_Beast_UMF.zip"
   },
   {
    "bytes": 10120209,
