@@ -1,7 +1,7 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1031719596,
+  "bytes": 1031719585,
   "cats": {
    "audio": 9250,
    "data": 1202,
@@ -27,7 +27,7 @@
   "heavy": 35,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1124582021,
+  "rawBytes": 1124582010,
   "threeD": 4,
   "zips": 158
  },
@@ -7405,7 +7405,7 @@
    "zip": "umf/Obito_UMF.zip"
   },
   {
-   "bytes": 11219692,
+   "bytes": 11219681,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -7460,7 +7460,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Oboro_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 11548122,
+   "rawBytes": 11548111,
    "zip": "umf/Oboro_UMF.zip"
   },
   {
