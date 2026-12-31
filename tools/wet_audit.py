@@ -5,39 +5,67 @@ import shutil
 import subprocess
 import tempfile
 import zipfile
+from collections import deque
 from pathlib import Path
 
 import numpy as np
 from PIL import Image
-from scipy import ndimage as nd
 
 ROOT = Path(__file__).resolve().parents[1]
-EIGHT = np.ones((3, 3), dtype=bool)
+_NEIGHBORS_4 = ((-1, 0), (1, 0), (0, -1), (0, 1))
+_NEIGHBORS_8 = _NEIGHBORS_4 + ((-1, -1), (-1, 1), (1, -1), (1, 1))
+
+
+def _label_components(mask: np.ndarray, eight: bool = False):
+    """Label connected True regions in a 2D bool array; returns (labels, count)."""
+    h, w = mask.shape
+    labels = np.zeros((h, w), dtype=np.int32)
+    neighbors = _NEIGHBORS_8 if eight else _NEIGHBORS_4
+    arr = mask.tolist()
+    count = 0
+    for y0 in range(h):
+        row = arr[y0]
+        for x0 in range(w):
+            if not row[x0] or labels[y0, x0]:
+                continue
+            count += 1
+            labels[y0, x0] = count
+            q = deque([(y0, x0)])
+            while q:
+                y, x = q.popleft()
+                for dy, dx in neighbors:
+                    ny, nx = y + dy, x + dx
+                    if 0 <= ny < h and 0 <= nx < w and arr[ny][nx] and not labels[ny, nx]:
+                        labels[ny, nx] = count
+                        q.append((ny, nx))
+    return labels, count
 
 
 def analyze_array(rgba: np.ndarray, largest: int = 10):
     """Return (islands, holes, small_holes, stray_islands) for an RGBA uint8 array."""
     fg = rgba[..., 3] > 0
-    lab, n_isl = nd.label(fg, structure=EIGHT)
+    lab, n_isl = _label_components(fg, eight=True)
     stray = []
     if n_isl > 1:
-        sizes = [(int((lab == i).sum()), i) for i in range(1, n_isl + 1)]
+        counts = np.bincount(lab.ravel())
+        sizes = [(int(counts[i]), i) for i in range(1, n_isl + 1)]
         sizes.sort(reverse=True)
         for sz, idx in sizes[1:]:
             ys, xs = np.where(lab == idx)
             stray.append({"size": sz, "bbox": [int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())]})
 
     bg = ~fg
-    bg_lab, n_bg = nd.label(bg, structure=np.array([[0, 1, 0], [1, 1, 1], [0, 1, 0]], dtype=bool))
-    border = set(bg_lab[0, :]) | set(bg_lab[-1, :]) | set(bg_lab[:, 0]) | set(bg_lab[:, -1])
+    bg_lab, n_bg = _label_components(bg, eight=False)
+    border = set(bg_lab[0, :].tolist()) | set(bg_lab[-1, :].tolist()) | set(bg_lab[:, 0].tolist()) | set(bg_lab[:, -1].tolist())
     border.discard(0)
+    bg_counts = np.bincount(bg_lab.ravel())
     holes = 0
     small_holes = 0
     for i in range(1, n_bg + 1):
         if i in border:
             continue
         holes += 1
-        sz = int((bg_lab == i).sum())
+        sz = int(bg_counts[i])
         if sz <= largest:
             small_holes += 1
     return n_isl, holes, small_holes, stray
@@ -46,10 +74,11 @@ def analyze_array(rgba: np.ndarray, largest: int = 10):
 def fix_stray_islands(rgba: np.ndarray, max_speck: int = 48):
     """Erase disconnected foreground specks up to max_speck pixels (never touches the main body)."""
     fg = rgba[..., 3] > 0
-    lab, n_isl = nd.label(fg, structure=EIGHT)
+    lab, n_isl = _label_components(fg, eight=True)
     if n_isl <= 1:
         return rgba, 0
-    sizes = [(int((lab == i).sum()), i) for i in range(1, n_isl + 1)]
+    counts = np.bincount(lab.ravel())
+    sizes = [(int(counts[i]), i) for i in range(1, n_isl + 1)]
     sizes.sort(reverse=True)
     out = rgba.copy()
     removed = 0
