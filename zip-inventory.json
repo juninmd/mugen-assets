@@ -1,7 +1,7 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1040383252,
+  "bytes": 1037025620,
   "cats": {
    "audio": 9250,
    "data": 1202,
@@ -27,7 +27,7 @@
   "heavy": 35,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1133300431,
+  "rawBytes": 1129942799,
   "threeD": 4,
   "zips": 158
  },
@@ -1665,7 +1665,7 @@
    "zip": "stages/xmagneto.zip"
   },
   {
-   "bytes": 8673661,
+   "bytes": 8509927,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -1720,7 +1720,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Akio_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 8944163,
+   "rawBytes": 8780429,
    "zip": "umf/Akio_UMF.zip"
   },
   {
@@ -2153,7 +2153,7 @@
    "zip": "umf/BlackWidow_UMF.zip"
   },
   {
-   "bytes": 12990611,
+   "bytes": 12820409,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -2208,7 +2208,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Bruno_UMF.png",
    "ratio": 1.02,
-   "rawBytes": 13238979,
+   "rawBytes": 13068777,
    "zip": "umf/Bruno_UMF.zip"
   },
   {
@@ -3925,7 +3925,7 @@
    "zip": "umf/Cyclops_UMF.zip"
   },
   {
-   "bytes": 10741282,
+   "bytes": 10419270,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -3961,26 +3961,26 @@
      "path": "Daichi_UMF/daichi.json"
     },
     {
-     "bytes": 135013,
+     "bytes": 122157,
      "ext": "png",
-     "path": "Daichi_UMF/sprites/dizzyL.png"
+     "path": "Daichi_UMF/sprites/flyFwd1.png"
     },
     {
-     "bytes": 134920,
+     "bytes": 122157,
      "ext": "png",
-     "path": "Daichi_UMF/sprites/dizzyR.png"
+     "path": "Daichi_UMF/sprites/hop.png"
     },
     {
-     "bytes": 134335,
+     "bytes": 122157,
      "ext": "png",
-     "path": "Daichi_UMF/sprites/dizzy0.png"
+     "path": "Daichi_UMF/sprites/jumpUp.png"
     }
    ],
    "name": "Daichi_UMF",
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Daichi_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 11036678,
+   "rawBytes": 10714666,
    "zip": "umf/Daichi_UMF.zip"
   },
   {
@@ -4476,7 +4476,7 @@
    "zip": "umf/Future_Trunks_UMF.zip"
   },
   {
-   "bytes": 11304981,
+   "bytes": 10939831,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -4522,16 +4522,16 @@
      "path": "Garan_UMF/sprites/intro0.png"
     },
     {
-     "bytes": 137172,
+     "bytes": 116132,
      "ext": "png",
-     "path": "Garan_UMF/sprites/dizzyL.png"
+     "path": "Garan_UMF/sprites/lose_in.png"
     }
    ],
    "name": "Garan_UMF",
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Garan_UMF.png",
    "ratio": 1.02,
-   "rawBytes": 11573818,
+   "rawBytes": 11208668,
    "zip": "umf/Garan_UMF.zip"
   },
   {
@@ -5338,7 +5338,7 @@
    "zip": "umf/GreenArrow_G_UMF.zip"
   },
   {
-   "bytes": 7829863,
+   "bytes": 7651781,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -5393,7 +5393,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Haruki_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 8092322,
+   "rawBytes": 7914240,
    "zip": "umf/Haruki_UMF.zip"
   },
   {
@@ -5828,7 +5828,7 @@
    "zip": "umf/Itachi_UMF.zip"
   },
   {
-   "bytes": 7229282,
+   "bytes": 7032500,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -5864,26 +5864,26 @@
      "path": "Jin_UMF/jin.json"
     },
     {
-     "bytes": 80960,
+     "bytes": 73758,
      "ext": "png",
-     "path": "Jin_UMF/sprites/taunt_b.png"
+     "path": "Jin_UMF/sprites/intro0.png"
     },
     {
-     "bytes": 80925,
+     "bytes": 73629,
      "ext": "png",
-     "path": "Jin_UMF/sprites/tauntPose.png"
+     "path": "Jin_UMF/sprites/intro1.png"
     },
     {
-     "bytes": 78330,
+     "bytes": 73471,
      "ext": "png",
-     "path": "Jin_UMF/sprites/taunt_in.png"
+     "path": "Jin_UMF/sprites/flyFwd1.png"
     }
    ],
    "name": "Jin_UMF",
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Jin_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 7510663,
+   "rawBytes": 7313881,
    "zip": "umf/Jin_UMF.zip"
   },
   {
@@ -6010,7 +6010,7 @@
    "zip": "umf/JohnStewartwil_UMF.zip"
   },
   {
-   "bytes": 10784863,
+   "bytes": 10589300,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -6065,11 +6065,11 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Kaito_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 11088474,
+   "rawBytes": 10892911,
    "zip": "umf/Kaito_UMF.zip"
   },
   {
-   "bytes": 9408415,
+   "bytes": 9277965,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -6124,7 +6124,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Kaname_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 9719763,
+   "rawBytes": 9589313,
    "zip": "umf/Kaname_UMF.zip"
   },
   {
@@ -6252,7 +6252,7 @@
    "zip": "umf/Krilin_UMF.zip"
   },
   {
-   "bytes": 6795215,
+   "bytes": 6626522,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -6298,16 +6298,16 @@
      "path": "Lian_UMF/sprites/flyFwd1.png"
     },
     {
-     "bytes": 60349,
+     "bytes": 57310,
      "ext": "png",
-     "path": "Lian_UMF/sprites/dizzyL.png"
+     "path": "Lian_UMF/sprites/win0.png"
     }
    ],
    "name": "Lian_UMF",
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Lian_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 7065286,
+   "rawBytes": 6896593,
    "zip": "umf/Lian_UMF.zip"
   },
   {
@@ -6434,7 +6434,7 @@
    "zip": "umf/Magneto_UMF.zip"
   },
   {
-   "bytes": 8334877,
+   "bytes": 8070718,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -6470,26 +6470,26 @@
      "path": "Marlow_UMF/marlow.json"
     },
     {
-     "bytes": 93472,
+     "bytes": 83886,
      "ext": "png",
-     "path": "Marlow_UMF/sprites/dizzyL.png"
+     "path": "Marlow_UMF/sprites/intro0.png"
     },
     {
-     "bytes": 93439,
+     "bytes": 83154,
      "ext": "png",
-     "path": "Marlow_UMF/sprites/dizzyR.png"
+     "path": "Marlow_UMF/sprites/intro1.png"
     },
     {
-     "bytes": 92921,
+     "bytes": 82922,
      "ext": "png",
-     "path": "Marlow_UMF/sprites/dizzy0.png"
+     "path": "Marlow_UMF/sprites/win0.png"
     }
    ],
    "name": "Marlow_UMF",
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Marlow_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 8635986,
+   "rawBytes": 8371827,
    "zip": "umf/Marlow_UMF.zip"
   },
   {
@@ -7774,7 +7774,7 @@
    "zip": "umf/Shazam_G_UMF.zip"
   },
   {
-   "bytes": 12237974,
+   "bytes": 11965425,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -7810,26 +7810,26 @@
      "path": "Shion_UMF/shion.json"
     },
     {
-     "bytes": 126919,
+     "bytes": 87084,
      "ext": "png",
-     "path": "Shion_UMF/sprites/dizzyL.png"
+     "path": "Shion_UMF/sprites/flyFwd1.png"
     },
     {
-     "bytes": 126889,
+     "bytes": 85878,
      "ext": "png",
-     "path": "Shion_UMF/sprites/dizzyR.png"
+     "path": "Shion_UMF/sprites/lose_in.png"
     },
     {
-     "bytes": 126022,
+     "bytes": 85542,
      "ext": "png",
-     "path": "Shion_UMF/sprites/dizzy0.png"
+     "path": "Shion_UMF/sprites/lose.png"
     }
    ],
    "name": "Shion_UMF",
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Shion_UMF.png",
    "ratio": 1.02,
-   "rawBytes": 12525694,
+   "rawBytes": 12253145,
    "zip": "umf/Shion_UMF.zip"
   },
   {
@@ -8078,7 +8078,7 @@
    "zip": "umf/Supergirl_UMF.zip"
   },
   {
-   "bytes": 12054086,
+   "bytes": 11831506,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -8119,25 +8119,25 @@
      "path": "Suzume_UMF/sprites/flyFwd1.png"
     },
     {
-     "bytes": 89564,
+     "bytes": 82854,
      "ext": "png",
-     "path": "Suzume_UMF/sprites/dizzyL.png"
+     "path": "Suzume_UMF/sprites/flyFwd0.png"
     },
     {
-     "bytes": 89562,
+     "bytes": 82354,
      "ext": "png",
-     "path": "Suzume_UMF/sprites/dizzyR.png"
+     "path": "Suzume_UMF/sprites/getUp1.png"
     }
    ],
    "name": "Suzume_UMF",
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Suzume_UMF.png",
    "ratio": 1.02,
-   "rawBytes": 12332909,
+   "rawBytes": 12110329,
    "zip": "umf/Suzume_UMF.zip"
   },
   {
-   "bytes": 12787364,
+   "bytes": 12559793,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -8192,7 +8192,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Sylene_UMF.png",
    "ratio": 1.02,
-   "rawBytes": 13028213,
+   "rawBytes": 12800642,
    "zip": "umf/Sylene_UMF.zip"
   },
   {
@@ -8567,7 +8567,7 @@
    "zip": "umf/Tsunade_UMF.zip"
   },
   {
-   "bytes": 11127206,
+   "bytes": 10760703,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -8603,26 +8603,26 @@
      "path": "Valdric_UMF/valdric.json"
     },
     {
-     "bytes": 128845,
+     "bytes": 128745,
      "ext": "png",
-     "path": "Valdric_UMF/sprites/dizzyR.png"
+     "path": "Valdric_UMF/sprites/ajab.png"
     },
     {
-     "bytes": 128807,
+     "bytes": 128745,
      "ext": "png",
-     "path": "Valdric_UMF/sprites/dizzyL.png"
+     "path": "Valdric_UMF/sprites/flyFwd0.png"
     },
     {
-     "bytes": 128783,
+     "bytes": 127457,
      "ext": "png",
-     "path": "Valdric_UMF/sprites/taunt_b.png"
+     "path": "Valdric_UMF/sprites/ajab_hold.png"
     }
    ],
    "name": "Valdric_UMF",
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Valdric_UMF.png",
    "ratio": 1.02,
-   "rawBytes": 11375481,
+   "rawBytes": 11008978,
    "zip": "umf/Valdric_UMF.zip"
   },
   {
@@ -8997,7 +8997,7 @@
    "zip": "umf/Vespera_UMF.zip"
   },
   {
-   "bytes": 7506660,
+   "bytes": 7393058,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -9033,26 +9033,26 @@
      "path": "Volta_UMF/volta.json"
     },
     {
-     "bytes": 72517,
+     "bytes": 71180,
      "ext": "png",
-     "path": "Volta_UMF/sprites/dizzyL.png"
+     "path": "Volta_UMF/sprites/intro1.png"
     },
     {
-     "bytes": 72467,
+     "bytes": 70538,
      "ext": "png",
-     "path": "Volta_UMF/sprites/dizzyR.png"
+     "path": "Volta_UMF/sprites/intro0.png"
     },
     {
-     "bytes": 72015,
+     "bytes": 70365,
      "ext": "png",
-     "path": "Volta_UMF/sprites/dizzy0.png"
+     "path": "Volta_UMF/sprites/win1_c.png"
     }
    ],
    "name": "Volta_UMF",
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Volta_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 7788418,
+   "rawBytes": 7674816,
    "zip": "umf/Volta_UMF.zip"
   },
   {

@@ -40,13 +40,39 @@ FLIP_X = {
 }
 
 
-def snap_oboro_rgba(rgba: np.ndarray, palette: np.ndarray = OBORO_PALETTE) -> np.ndarray:
-    """Correct magenta hue drift and snap opaque pixels to the crisp master palette."""
+def _redmean_snap(rgba: np.ndarray, palette: np.ndarray, rgb_override: np.ndarray | None = None) -> np.ndarray:
+    """Snap opaque pixels (alpha > 128) to palette using redmean perceptual RGB distance."""
     out = rgba.copy()
     fg = rgba[..., 3] > 128
     out[..., 3] = np.where(fg, 255, 0).astype(np.uint8)
     if not fg.any():
         out[..., :3] = 0
+        return out
+
+    rgb2 = rgb_override if rgb_override is not None else rgba[fg, :3].astype(np.float32)
+    idx = np.empty(len(rgb2), dtype=np.int32)
+    step = 8192
+    for i in range(0, len(rgb2), step):
+        c = rgb2[i:i + step, None, :]
+        p = palette[None, :, :]
+        rm = 0.5 * (c[..., 0] + p[..., 0])
+        dr = c[..., 0] - p[..., 0]
+        dg = c[..., 1] - p[..., 1]
+        db = c[..., 2] - p[..., 2]
+        dist = (2.0 + rm / 256.0) * dr * dr + 4.0 * dg * dg + (2.0 + (255.0 - rm) / 256.0) * db * db
+        idx[i:i + step] = np.argmin(dist, axis=1)
+
+    out[fg, :3] = palette[idx].astype(np.uint8)
+    out[~fg, :3] = 0
+    return out
+
+
+def snap_oboro_rgba(rgba: np.ndarray, palette: np.ndarray = OBORO_PALETTE) -> np.ndarray:
+    """Correct magenta hue drift and snap opaque pixels to the crisp master palette."""
+    fg = rgba[..., 3] > 128
+    if not fg.any():
+        out = rgba.copy()
+        out[:] = 0
         return out
 
     rgb = rgba[fg, :3].astype(np.float32)
@@ -68,41 +94,89 @@ def snap_oboro_rgba(rgba: np.ndarray, palette: np.ndarray = OBORO_PALETTE) -> np
     is_pink_cream = (b > g + 4.0) & (g >= 120.0) & (r >= 180.0)
     rgb2[is_pink_cream, 2] = np.minimum(b[is_pink_cream], g[is_pink_cream] * 0.90)
 
-    # Redmean perceptual RGB distance to master palette
-    idx = np.empty(len(rgb2), dtype=np.int32)
-    step = 8192
-    for i in range(0, len(rgb2), step):
-        c = rgb2[i:i + step, None, :]
-        p = palette[None, :, :]
-        rm = 0.5 * (c[..., 0] + p[..., 0])
-        dr = c[..., 0] - p[..., 0]
-        dg = c[..., 1] - p[..., 1]
-        db = c[..., 2] - p[..., 2]
-        dist = (2.0 + rm / 256.0) * dr * dr + 4.0 * dg * dg + (2.0 + (255.0 - rm) / 256.0) * db * db
-        idx[i:i + step] = np.argmin(dist, axis=1)
-
-    out[fg, :3] = palette[idx].astype(np.uint8)
-    out[~fg, :3] = 0
-    return out
+    return _redmean_snap(rgba, palette, rgb_override=rgb2)
 
 
-def main():
-    ap = argparse.ArgumentParser(description="Snap extra sprites to a fighter's original master palette.")
-    ap.add_argument("fighter", choices=["Oboro"], help="Fighter name under tools/originals/extra/")
-    args = ap.parse_args()
+def extract_fighter_palette(zip_path: Path, max_colors: int = 48) -> np.ndarray:
+    """Extract a crisp master palette from a fighter's clean original sprites inside its UMF zip."""
+    import io
+    import zipfile
 
-    folder = Path(__file__).resolve().parent / "extra" / args.fighter
-    flips = FLIP_X.get(args.fighter, set())
+    preferred = ("01_idle", "02_attack1", "03_attack2", "04_special", "05_projectile", "guard", "crouch", "win0", "14_lie", "idle0")
+    samples = []
+    with zipfile.ZipFile(zip_path) as z:
+        by_stem = {
+            Path(n).stem: n
+            for n in z.namelist()
+            if n.endswith(".png") and "portrait" not in n and not n.endswith(("dizzy0.png", "tauntPose.png"))
+        }
+        chosen = [s for s in preferred if s in by_stem]
+        if not chosen:
+            chosen = sorted(by_stem)[:6]
+        for s in chosen:
+            rgba = np.asarray(Image.open(io.BytesIO(z.read(by_stem[s]))).convert("RGBA"))
+            rgb = rgba[rgba[..., 3] > 200, :3]
+            if len(rgb) >= 500:
+                samples.append(rgb)
+    stacked = np.vstack(samples)
+    uniq = np.unique(stacked.reshape(-1, 3), axis=0)
+    if len(uniq) <= max_colors:
+        return uniq.astype(np.float32)
+
+    # Pack into a 2D strip so Pillow's median-cut quantizer builds a clean representative palette.
+    side = int(np.ceil(np.sqrt(len(stacked))))
+    pad = side * side - len(stacked)
+    if pad:
+        stacked = np.vstack([stacked, stacked[:pad]])
+    img = Image.fromarray(stacked.reshape(side, side, 3), mode="RGB")
+    q = img.quantize(colors=max_colors, method=Image.Quantize.MEDIANCUT)
+    pal_raw = q.getpalette()[: max_colors * 3]
+    pal = np.array(pal_raw, dtype=np.float32).reshape(-1, 3)
+    return pal
+
+
+def snap_fighter(fighter: str, root: Path, max_colors: int = 48):
+    folder = root / "tools" / "originals" / "extra" / fighter
+    if not folder.exists():
+        raise SystemExit(f"missing folder: {folder}")
+    if fighter == "Oboro":
+        palette = OBORO_PALETTE
+        snap_fn = lambda arr: snap_oboro_rgba(arr, palette)
+    else:
+        zp = root / "umf" / f"{fighter}_UMF.zip"
+        if not zp.exists():
+            raise SystemExit(f"missing zip: {zp}")
+        palette = extract_fighter_palette(zp, max_colors=max_colors)
+        snap_fn = lambda arr: _redmean_snap(arr, palette)
+
+    flips = FLIP_X.get(fighter, set())
+    print(f"[{fighter}] master palette={len(palette)} colors")
     for p in sorted(folder.glob("*.png")):
         rgba = np.asarray(Image.open(p).convert("RGBA"))
         before_c = len(np.unique(rgba[rgba[..., 3] > 128, :3].reshape(-1, 3), axis=0))
-        fixed = snap_oboro_rgba(rgba)
+        fixed = snap_fn(rgba)
         if p.stem in flips:
             fixed = fixed[:, ::-1, :]
         after_c = len(np.unique(fixed[fixed[..., 3] > 128, :3].reshape(-1, 3), axis=0))
         Image.fromarray(fixed, mode="RGBA").save(p, optimize=True)
         flag = " [flipped]" if p.stem in flips else ""
         print(f"  {p.name:20s}: {before_c:5d} -> {after_c:2d} colors{flag}")
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Snap extra sprites to a fighter's original master palette.")
+    ap.add_argument("fighters", nargs="*", help="Fighter names under tools/originals/extra/ (or --all)")
+    ap.add_argument("--all", action="store_true", help="Snap every fighter under tools/originals/extra/ except Oboro")
+    ap.add_argument("--colors", type=int, default=48, help="Max palette colors for auto-extracted fighters")
+    args = ap.parse_args()
+
+    root = Path(__file__).resolve().parents[2]
+    extra_dir = root / "tools" / "originals" / "extra"
+    names = sorted(d.name for d in extra_dir.iterdir() if d.is_dir() and d.name != "Oboro") if args.all else args.fighters
+    if not names:
+        raise SystemExit("specify fighter name(s) or --all")
+    for name in names:
+        snap_fighter(name, root, max_colors=args.colors)
 
 
 if __name__ == "__main__":
