@@ -1,14 +1,14 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1030315274,
+  "bytes": 1031719596,
   "cats": {
    "audio": 9250,
    "data": 1202,
    "defs": 72,
    "model3d": 6,
    "other": 0,
-   "sprites": 90304
+   "sprites": 90312
   },
   "ext": {
    "act": 628,
@@ -18,16 +18,16 @@
    "md": 102,
    "mp3": 17,
    "ogg": 9009,
-   "png": 90304,
+   "png": 90312,
    "sff": 36,
    "txt": 220,
    "wav": 224
   },
-  "files": 100834,
-  "heavy": 33,
+  "files": 100842,
+  "heavy": 35,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1123116167,
+  "rawBytes": 1124582021,
   "threeD": 4,
   "zips": 158
  },
@@ -6010,26 +6010,26 @@
    "zip": "umf/JohnStewartwil_UMF.zip"
   },
   {
-   "bytes": 9958834,
+   "bytes": 10092481,
    "cats": {
     "audio": 3,
     "data": 3,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 201
+    "sprites": 202
    },
-   "excerpt": "Kaito Arashi (kaito)\nFighter of ultimate-mugen (https://github.com/juninmd/ultimate-mugen), format umf/2: 47 moves, 200 PNG poses.\nPlay it: import this zip in the game, or drop it in the M.U.G.E.N content folder.\nSource of truth: this zip. ",
+   "excerpt": "Kaito Arashi (kaito)\nFighter of ultimate-mugen (https://github.com/juninmd/ultimate-mugen), format umf/2: 47 moves, 201 PNG poses.\nPlay it: import this zip in the game, or drop it in the M.U.G.E.N content folder.\nSource of truth: this zip. ",
    "ext": {
     "json": 2,
-    "png": 201,
+    "png": 202,
     "txt": 1,
     "wav": 3
    },
-   "files": 207,
+   "files": 208,
    "flags": {
     "3d": false,
-    "heavy": false,
+    "heavy": true,
     "light": false,
     "voice": false
    },
@@ -6041,7 +6041,7 @@
      "path": "Kaito_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 328946,
+     "bytes": 337348,
      "ext": "json",
      "path": "Kaito_UMF/kaito.json"
     },
@@ -6065,7 +6065,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Kaito_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 10254610,
+   "rawBytes": 10395767,
    "zip": "umf/Kaito_UMF.zip"
   },
   {
@@ -6252,23 +6252,23 @@
    "zip": "umf/Krilin_UMF.zip"
   },
   {
-   "bytes": 6167233,
+   "bytes": 6270129,
    "cats": {
     "audio": 3,
     "data": 3,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 168
+    "sprites": 169
    },
-   "excerpt": "Lian Feng (lian)\nFighter of ultimate-mugen (https://github.com/juninmd/ultimate-mugen), format umf/2: 45 moves, 167 PNG poses.\nPlay it: import this zip in the game, or drop it in the M.U.G.E.N content folder.\nSource of truth: this zip. The ",
+   "excerpt": "Lian Feng (lian)\nFighter of ultimate-mugen (https://github.com/juninmd/ultimate-mugen), format umf/2: 45 moves, 168 PNG poses.\nPlay it: import this zip in the game, or drop it in the M.U.G.E.N content folder.\nSource of truth: this zip. The ",
    "ext": {
     "json": 2,
-    "png": 168,
+    "png": 169,
     "txt": 1,
     "wav": 3
    },
-   "files": 174,
+   "files": 175,
    "flags": {
     "3d": false,
     "heavy": false,
@@ -6283,7 +6283,7 @@
      "path": "Lian_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 296361,
+     "bytes": 304577,
      "ext": "json",
      "path": "Lian_UMF/lian.json"
     },
@@ -6298,16 +6298,16 @@
      "path": "Lian_UMF/sprites/flyFwd1.png"
     },
     {
-     "bytes": 57310,
+     "bytes": 60356,
      "ext": "png",
-     "path": "Lian_UMF/sprites/win0.png"
+     "path": "Lian_UMF/sprites/dizzyL.png"
     }
    ],
    "name": "Lian_UMF",
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Lian_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 6429765,
+   "rawBytes": 6540272,
    "zip": "umf/Lian_UMF.zip"
   },
   {
@@ -6434,23 +6434,23 @@
    "zip": "umf/Magneto_UMF.zip"
   },
   {
-   "bytes": 7412632,
+   "bytes": 7600805,
    "cats": {
     "audio": 3,
     "data": 3,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 186
+    "sprites": 187
    },
-   "excerpt": "Captain Marlow Reyes (marlow)\nFighter of ultimate-mugen (https://github.com/juninmd/ultimate-mugen), format umf/2: 45 moves, 185 PNG poses.\nPlay it: import this zip in the game, or drop it in the M.U.G.E.N content folder.\nSource of truth: t",
+   "excerpt": "Captain Marlow Reyes (marlow)\nFighter of ultimate-mugen (https://github.com/juninmd/ultimate-mugen), format umf/2: 45 moves, 186 PNG poses.\nPlay it: import this zip in the game, or drop it in the M.U.G.E.N content folder.\nSource of truth: t",
    "ext": {
     "json": 2,
-    "png": 186,
+    "png": 187,
     "txt": 1,
     "wav": 3
    },
-   "files": 192,
+   "files": 193,
    "flags": {
     "3d": false,
     "heavy": false,
@@ -6465,31 +6465,31 @@
      "path": "Marlow_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 331602,
+     "bytes": 339834,
      "ext": "json",
      "path": "Marlow_UMF/marlow.json"
     },
     {
-     "bytes": 88881,
+     "bytes": 93253,
      "ext": "png",
-     "path": "Marlow_UMF/sprites/tauntPose.png"
+     "path": "Marlow_UMF/sprites/dizzyL.png"
     },
     {
-     "bytes": 83678,
+     "bytes": 93210,
      "ext": "png",
-     "path": "Marlow_UMF/sprites/intro0.png"
+     "path": "Marlow_UMF/sprites/dizzyR.png"
     },
     {
-     "bytes": 82972,
+     "bytes": 92691,
      "ext": "png",
-     "path": "Marlow_UMF/sprites/intro1.png"
+     "path": "Marlow_UMF/sprites/dizzy0.png"
     }
    ],
    "name": "Marlow_UMF",
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Marlow_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 7706108,
+   "rawBytes": 7902047,
    "zip": "umf/Marlow_UMF.zip"
   },
   {
@@ -7774,23 +7774,23 @@
    "zip": "umf/Shazam_G_UMF.zip"
   },
   {
-   "bytes": 11194971,
+   "bytes": 11459632,
    "cats": {
     "audio": 3,
     "data": 3,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 223
+    "sprites": 224
    },
-   "excerpt": "Shion Kurogane (shion)\nFighter of ultimate-mugen (https://github.com/juninmd/ultimate-mugen), format umf/2: 43 moves, 222 PNG poses.\nPlay it: import this zip in the game, or drop it in the M.U.G.E.N content folder.\nSource of truth: this zip",
+   "excerpt": "Shion Kurogane (shion)\nFighter of ultimate-mugen (https://github.com/juninmd/ultimate-mugen), format umf/2: 43 moves, 223 PNG poses.\nPlay it: import this zip in the game, or drop it in the M.U.G.E.N content folder.\nSource of truth: this zip",
    "ext": {
     "json": 2,
-    "png": 223,
+    "png": 224,
     "txt": 1,
     "wav": 3
    },
-   "files": 229,
+   "files": 230,
    "flags": {
     "3d": false,
     "heavy": true,
@@ -7805,31 +7805,31 @@
      "path": "Shion_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 322630,
+     "bytes": 330664,
      "ext": "json",
      "path": "Shion_UMF/shion.json"
     },
     {
-     "bytes": 93180,
+     "bytes": 126919,
      "ext": "png",
-     "path": "Shion_UMF/sprites/tauntPose.png"
+     "path": "Shion_UMF/sprites/dizzyR.png"
     },
     {
-     "bytes": 87084,
+     "bytes": 126915,
      "ext": "png",
-     "path": "Shion_UMF/sprites/flyFwd1.png"
+     "path": "Shion_UMF/sprites/dizzyL.png"
     },
     {
-     "bytes": 85542,
+     "bytes": 126022,
      "ext": "png",
-     "path": "Shion_UMF/sprites/lose.png"
+     "path": "Shion_UMF/sprites/dizzy0.png"
     }
    ],
    "name": "Shion_UMF",
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Shion_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 11475385,
+   "rawBytes": 11747503,
    "zip": "umf/Shion_UMF.zip"
   },
   {
@@ -8078,23 +8078,23 @@
    "zip": "umf/Supergirl_UMF.zip"
   },
   {
-   "bytes": 11193055,
+   "bytes": 11354506,
    "cats": {
     "audio": 3,
     "data": 3,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 189
+    "sprites": 190
    },
-   "excerpt": "Suzume Kagerou (suzume)\nFighter of ultimate-mugen (https://github.com/juninmd/ultimate-mugen), format umf/2: 47 moves, 188 PNG poses.\nPlay it: import this zip in the game, or drop it in the M.U.G.E.N content folder.\nSource of truth: this zi",
+   "excerpt": "Suzume Kagerou (suzume)\nFighter of ultimate-mugen (https://github.com/juninmd/ultimate-mugen), format umf/2: 47 moves, 189 PNG poses.\nPlay it: import this zip in the game, or drop it in the M.U.G.E.N content folder.\nSource of truth: this zi",
    "ext": {
     "json": 2,
-    "png": 189,
+    "png": 190,
     "txt": 1,
     "wav": 3
    },
-   "files": 195,
+   "files": 196,
    "flags": {
     "3d": false,
     "heavy": true,
@@ -8109,7 +8109,7 @@
      "path": "Suzume_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 309602,
+     "bytes": 317650,
      "ext": "json",
      "path": "Suzume_UMF/suzume.json"
     },
@@ -8119,41 +8119,41 @@
      "path": "Suzume_UMF/sprites/flyFwd1.png"
     },
     {
-     "bytes": 86568,
+     "bytes": 89564,
      "ext": "png",
-     "path": "Suzume_UMF/sprites/tauntPose.png"
+     "path": "Suzume_UMF/sprites/dizzyL.png"
     },
     {
-     "bytes": 82854,
+     "bytes": 89562,
      "ext": "png",
-     "path": "Suzume_UMF/sprites/flyFwd0.png"
+     "path": "Suzume_UMF/sprites/dizzyR.png"
     }
    ],
    "name": "Suzume_UMF",
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Suzume_UMF.png",
    "ratio": 1.02,
-   "rawBytes": 11463692,
+   "rawBytes": 11633458,
    "zip": "umf/Suzume_UMF.zip"
   },
   {
-   "bytes": 11850355,
+   "bytes": 12006796,
    "cats": {
     "audio": 3,
     "data": 3,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 175
+    "sprites": 176
    },
-   "excerpt": "Sylene Vashti (sylene)\nFighter of ultimate-mugen (https://github.com/juninmd/ultimate-mugen), format umf/2: 41 moves, 174 PNG poses.\nPlay it: import this zip in the game, or drop it in the M.U.G.E.N content folder.\nSource of truth: this zip",
+   "excerpt": "Sylene Vashti (sylene)\nFighter of ultimate-mugen (https://github.com/juninmd/ultimate-mugen), format umf/2: 41 moves, 175 PNG poses.\nPlay it: import this zip in the game, or drop it in the M.U.G.E.N content folder.\nSource of truth: this zip",
    "ext": {
     "json": 2,
-    "png": 175,
+    "png": 176,
     "txt": 1,
     "wav": 3
    },
-   "files": 181,
+   "files": 182,
    "flags": {
     "3d": false,
     "heavy": true,
@@ -8168,7 +8168,7 @@
      "path": "Sylene_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 267078,
+     "bytes": 274752,
      "ext": "json",
      "path": "Sylene_UMF/sylene.json"
     },
@@ -8192,7 +8192,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Sylene_UMF.png",
    "ratio": 1.02,
-   "rawBytes": 12083891,
+   "rawBytes": 12247764,
    "zip": "umf/Sylene_UMF.zip"
   },
   {
@@ -8567,26 +8567,26 @@
    "zip": "umf/Tsunade_UMF.zip"
   },
   {
-   "bytes": 9935518,
+   "bytes": 10211220,
    "cats": {
     "audio": 3,
     "data": 3,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 173
+    "sprites": 174
    },
-   "excerpt": "Valdric Morn (valdric)\nFighter of ultimate-mugen (https://github.com/juninmd/ultimate-mugen), format umf/2: 44 moves, 172 PNG poses.\nPlay it: import this zip in the game, or drop it in the M.U.G.E.N content folder.\nSource of truth: this zip",
+   "excerpt": "Valdric Morn (valdric)\nFighter of ultimate-mugen (https://github.com/juninmd/ultimate-mugen), format umf/2: 44 moves, 173 PNG poses.\nPlay it: import this zip in the game, or drop it in the M.U.G.E.N content folder.\nSource of truth: this zip",
    "ext": {
     "json": 2,
-    "png": 173,
+    "png": 174,
     "txt": 1,
     "wav": 3
    },
-   "files": 179,
+   "files": 180,
    "flags": {
     "3d": false,
-    "heavy": false,
+    "heavy": true,
     "light": false,
     "voice": false
    },
@@ -8598,31 +8598,31 @@
      "path": "Valdric_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 275445,
+     "bytes": 283443,
      "ext": "json",
      "path": "Valdric_UMF/valdric.json"
+    },
+    {
+     "bytes": 128845,
+     "ext": "png",
+     "path": "Valdric_UMF/sprites/dizzyR.png"
+    },
+    {
+     "bytes": 128807,
+     "ext": "png",
+     "path": "Valdric_UMF/sprites/dizzyL.png"
     },
     {
      "bytes": 128745,
      "ext": "png",
      "path": "Valdric_UMF/sprites/ajab.png"
-    },
-    {
-     "bytes": 128745,
-     "ext": "png",
-     "path": "Valdric_UMF/sprites/flyFwd0.png"
-    },
-    {
-     "bytes": 128670,
-     "ext": "png",
-     "path": "Valdric_UMF/sprites/tauntPose.png"
     }
    ],
    "name": "Valdric_UMF",
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Valdric_UMF.png",
    "ratio": 1.02,
-   "rawBytes": 10176332,
+   "rawBytes": 10459646,
    "zip": "umf/Valdric_UMF.zip"
   },
   {
@@ -8997,23 +8997,23 @@
    "zip": "umf/Vespera_UMF.zip"
   },
   {
-   "bytes": 6778983,
+   "bytes": 6900334,
    "cats": {
     "audio": 3,
     "data": 3,
     "defs": 0,
     "model3d": 0,
     "other": 0,
-    "sprites": 174
+    "sprites": 175
    },
-   "excerpt": "VX-9 Volta (volta)\nFighter of ultimate-mugen (https://github.com/juninmd/ultimate-mugen), format umf/2: 46 moves, 173 PNG poses.\nPlay it: import this zip in the game, or drop it in the M.U.G.E.N content folder.\nSource of truth: this zip. Th",
+   "excerpt": "VX-9 Volta (volta)\nFighter of ultimate-mugen (https://github.com/juninmd/ultimate-mugen), format umf/2: 46 moves, 174 PNG poses.\nPlay it: import this zip in the game, or drop it in the M.U.G.E.N content folder.\nSource of truth: this zip. Th",
    "ext": {
     "json": 2,
-    "png": 174,
+    "png": 175,
     "txt": 1,
     "wav": 3
    },
-   "files": 180,
+   "files": 181,
    "flags": {
     "3d": false,
     "heavy": false,
@@ -9028,31 +9028,31 @@
      "path": "Volta_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 309594,
+     "bytes": 317686,
      "ext": "json",
      "path": "Volta_UMF/volta.json"
     },
     {
-     "bytes": 71230,
+     "bytes": 72495,
      "ext": "png",
-     "path": "Volta_UMF/sprites/intro1.png"
+     "path": "Volta_UMF/sprites/dizzyL.png"
     },
     {
-     "bytes": 70589,
+     "bytes": 72482,
      "ext": "png",
-     "path": "Volta_UMF/sprites/intro0.png"
+     "path": "Volta_UMF/sprites/dizzyR.png"
     },
     {
-     "bytes": 70303,
+     "bytes": 72015,
      "ext": "png",
-     "path": "Volta_UMF/sprites/win1.png"
+     "path": "Volta_UMF/sprites/dizzy0.png"
     }
    ],
    "name": "Volta_UMF",
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Volta_UMF.png",
    "ratio": 1.04,
-   "rawBytes": 7053002,
+   "rawBytes": 7182182,
    "zip": "umf/Volta_UMF.zip"
   },
   {
