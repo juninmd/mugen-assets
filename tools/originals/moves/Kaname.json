@@ -267,7 +267,7 @@
               "level": "heavy",
               "priority": 1,
               "removeTime": 70,
-              "element": "dark",
+              "element": "neutral",
               "hitflag": "MAFP",
               "missTime": 3,
               "knockback": [
@@ -297,7 +297,7 @@
               "level": "heavy",
               "priority": 1,
               "removeTime": 70,
-              "element": "dark",
+              "element": "neutral",
               "hitflag": "MAFP",
               "missTime": 3,
               "knockback": [
@@ -397,7 +397,7 @@
               "level": "heavy",
               "priority": 4,
               "removeTime": 120,
-              "element": "dark",
+              "element": "neutral",
               "hitflag": "MAFP",
               "missTime": 3,
               "scale": 1.35
@@ -419,7 +419,7 @@
               "level": "heavy",
               "priority": 4,
               "removeTime": 90,
-              "element": "dark",
+              "element": "neutral",
               "hitflag": "MAFP",
               "missTime": 3,
               "knockback": [
@@ -444,7 +444,7 @@
               "level": "medium",
               "priority": 4,
               "removeTime": 90,
-              "element": "dark",
+              "element": "neutral",
               "hitflag": "MAFP",
               "missTime": 3,
               "knockback": [
@@ -473,7 +473,7 @@
               "level": "medium",
               "priority": 4,
               "removeTime": 90,
-              "element": "dark",
+              "element": "neutral",
               "hitflag": "MAFP",
               "missTime": 3,
               "knockback": [

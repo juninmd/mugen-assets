@@ -1,7 +1,7 @@
 {
  "generated_by": "tools/zip_inventory.py",
  "totals": {
-  "bytes": 1040383245,
+  "bytes": 1040383252,
   "cats": {
    "audio": 9250,
    "data": 1202,
@@ -27,7 +27,7 @@
   "heavy": 35,
   "light": 20,
   "maxRatio": 6.68,
-  "rawBytes": 1133300401,
+  "rawBytes": 1133300431,
   "threeD": 4,
   "zips": 158
  },
@@ -4476,7 +4476,7 @@
    "zip": "umf/Future_Trunks_UMF.zip"
   },
   {
-   "bytes": 11304978,
+   "bytes": 11304981,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -4507,7 +4507,7 @@
      "path": "Garan_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 305580,
+     "bytes": 305592,
      "ext": "json",
      "path": "Garan_UMF/garan.json"
     },
@@ -4531,7 +4531,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Garan_UMF.png",
    "ratio": 1.02,
-   "rawBytes": 11573806,
+   "rawBytes": 11573818,
    "zip": "umf/Garan_UMF.zip"
   },
   {
@@ -6069,7 +6069,7 @@
    "zip": "umf/Kaito_UMF.zip"
   },
   {
-   "bytes": 9408411,
+   "bytes": 9408415,
    "cats": {
     "audio": 3,
     "data": 3,
@@ -6100,7 +6100,7 @@
      "path": "Kaname_UMF/sprites/portrait.png"
     },
     {
-     "bytes": 349504,
+     "bytes": 349522,
      "ext": "json",
      "path": "Kaname_UMF/kaname.json"
     },
@@ -6124,7 +6124,7 @@
    "pack": "Lutadores originais do Ultimate MUGEN",
    "preview": "previews/umf/Kaname_UMF.png",
    "ratio": 1.03,
-   "rawBytes": 9719745,
+   "rawBytes": 9719763,
    "zip": "umf/Kaname_UMF.zip"
   },
   {

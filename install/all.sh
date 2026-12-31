@@ -99,7 +99,7 @@ fetch "umf/DoctorStrange_UMF.zip" "umf/DoctorStrange_UMF.zip" "54cf2db356ed9f44b
 fetch "umf/doomsday_UMF.zip" "umf/doomsday_UMF.zip" "248b5da06eaa91d26b835c4733211dc90a3c292a3aecca700b65680f367252c6" 5928646
 fetch "umf/Freezer_4_Form_UMF.zip" "umf/Freezer_4_Form_UMF.zip" "20dc181fa5a923a723210b0d73f6a920940d457c0baa27a8c0770b9423d521f4" 14147611
 fetch "umf/Future_Trunks_UMF.zip" "umf/Future_Trunks_UMF.zip" "d02bbe3ab16b4d5ec21268a4b143d620f2e47ec8a0d8e49b04ee60da7b98c1ed" 4345998
-fetch "umf/Garan_UMF.zip" "umf/Garan_UMF.zip" "6db43334198b72c4e014a39c47b54acdf195fb33278c9e985313dc900ff89476" 11304978
+fetch "umf/Garan_UMF.zip" "umf/Garan_UMF.zip" "8a5b1533a1d8c9da580e2666e02d01840d9ae23e6ecf870b63bdc4e8cbce7398" 11304981
 fetch "umf/Ghost_Rider_UMF.zip" "umf/Ghost_Rider_UMF.zip" "d304b33c3279a9ce527ff79bfb23b6f4f1df5ae241c861da9b9d44c26257074c" 4608627
 fetch "umf/Gohan_Teen_SS2_UMF.zip" "umf/Gohan_Teen_SS2_UMF.zip" "1cfba4d285ff758aae97abcc7070e2c4f04854ea6839b965da9d78cd5b48004c" 10120209
 fetch "umf/Gohan_Ultimate_UMF.zip" "umf/Gohan_Ultimate_UMF.zip" "dfc613741eed127eb07e7aef75cdf2363ed3de80f096084d5bf8ca8d4995ed70" 11886780
@@ -125,7 +125,7 @@ fetch "umf/Jin_UMF.zip" "umf/Jin_UMF.zip" "fdce2484284da97b66efaf72b28ac54344731
 fetch "umf/Jiraiya_UMF.zip" "umf/Jiraiya_UMF.zip" "2b297aa7dd833f21a960b96e604143aa16515d401d0490c84bd8051da4e295ef" 13204818
 fetch "umf/JohnStewartwil_UMF.zip" "umf/JohnStewartwil_UMF.zip" "86b6ba618dcc5235cb4c39e4b70ce55f533b4f174c5240e7907fe0ba881629a4" 4318192
 fetch "umf/Kaito_UMF.zip" "umf/Kaito_UMF.zip" "82468c51df4315e58e6fc06c4770d270cbaebd4cd0da5e5c8ccbae651d34576c" 10784863
-fetch "umf/Kaname_UMF.zip" "umf/Kaname_UMF.zip" "53c3336531279041f8011fdc852c54bfbaa1caaaee7176aa52f7e85b74c971bc" 9408411
+fetch "umf/Kaname_UMF.zip" "umf/Kaname_UMF.zip" "ac313416b7769b575528549ca3ebb5336280d900aa663a6755fb3c71c6165c13" 9408415
 fetch "umf/Kid_Buu_UMF.zip" "umf/Kid_Buu_UMF.zip" "03780e7911574634e594b5f493927a01ad4b257e140fe56fc4833c0de3f3f2e5" 11383284
 fetch "umf/Krilin_UMF.zip" "umf/Krilin_UMF.zip" "a7a49cc7404195bc4e6ae033b11c98ea7738176aaecdc5936a6603495a430a58" 10801230
 fetch "umf/Lian_UMF.zip" "umf/Lian_UMF.zip" "18e94ef1daf60f4747051410f4aa17233678b85c4b635903a38d45d74d52913e" 6795215

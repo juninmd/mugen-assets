@@ -23,12 +23,12 @@ fetch "umf/Bruno_UMF.zip" "umf/Bruno_UMF.zip" "df421e1d41f170faebf22fe9d35314849
 fetch "umf/Byakuren_UMF.zip" "umf/Byakuren_UMF.zip" "1d809c6e62de62dab2ab4d8a77910f156be2bd2bf625a954c34c9b36b551b56e" 6173958
 fetch "umf/Cabure_UMF.zip" "umf/Cabure_UMF.zip" "6e46afb7f65bdf58199cfeb20e71602a8c006c5cd5df85d684154548d985adc5" 930715
 fetch "umf/Daichi_UMF.zip" "umf/Daichi_UMF.zip" "8ba54023d7025aa32e7d6b7b4e871f9522e40a43adf6af6e52a0db444727eb9b" 10741282
-fetch "umf/Garan_UMF.zip" "umf/Garan_UMF.zip" "6db43334198b72c4e014a39c47b54acdf195fb33278c9e985313dc900ff89476" 11304978
+fetch "umf/Garan_UMF.zip" "umf/Garan_UMF.zip" "8a5b1533a1d8c9da580e2666e02d01840d9ae23e6ecf870b63bdc4e8cbce7398" 11304981
 fetch "umf/Haruki_UMF.zip" "umf/Haruki_UMF.zip" "8420b16217f983b1925c9f5a60b15e644eb0e1825aa25833416bbd18f9f24157" 7829863
 fetch "umf/Ichigo3D_UMF.zip" "umf/Ichigo3D_UMF.zip" "fab5a339391da958bfbf440830ecfc33b425455aee6af52bc880bb9e809e6dd2" 1013425
 fetch "umf/Jin_UMF.zip" "umf/Jin_UMF.zip" "fdce2484284da97b66efaf72b28ac543447311eed94e500330c6ebbff349f13e" 7229282
 fetch "umf/Kaito_UMF.zip" "umf/Kaito_UMF.zip" "82468c51df4315e58e6fc06c4770d270cbaebd4cd0da5e5c8ccbae651d34576c" 10784863
-fetch "umf/Kaname_UMF.zip" "umf/Kaname_UMF.zip" "53c3336531279041f8011fdc852c54bfbaa1caaaee7176aa52f7e85b74c971bc" 9408411
+fetch "umf/Kaname_UMF.zip" "umf/Kaname_UMF.zip" "ac313416b7769b575528549ca3ebb5336280d900aa663a6755fb3c71c6165c13" 9408415
 fetch "umf/Lian_UMF.zip" "umf/Lian_UMF.zip" "18e94ef1daf60f4747051410f4aa17233678b85c4b635903a38d45d74d52913e" 6795215
 fetch "umf/Marlow_UMF.zip" "umf/Marlow_UMF.zip" "b09f4206be6d8f3f4edfddab68917095a61e138bd29a03e7e08681b10f86d997" 8334877
 fetch "umf/NPC_Brute_UMF.zip" "umf/NPC_Brute_UMF.zip" "0215eaf539ae21cf268793b1ce50f722c9538a5b44b0da6b0a53e9bd1fe54400" 2709301

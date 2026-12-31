@@ -1150,8 +1150,8 @@
   "author": "Ultimate MUGEN",
   "title": "Garan the Ashen Oni",
   "parity": null,
-  "bytes": 11304978,
-  "sha256": "6db43334198b72c4e014a39c47b54acdf195fb33278c9e985313dc900ff89476",
+  "bytes": 11304981,
+  "sha256": "8a5b1533a1d8c9da580e2666e02d01840d9ae23e6ecf870b63bdc4e8cbce7398",
   "zip": "umf/Garan_UMF.zip",
   "preview": "previews/umf/Garan_UMF.png"
  },
@@ -1546,8 +1546,8 @@
   "author": "Ultimate MUGEN",
   "title": "Kaname Fuyutsuki",
   "parity": null,
-  "bytes": 9408411,
-  "sha256": "53c3336531279041f8011fdc852c54bfbaa1caaaee7176aa52f7e85b74c971bc",
+  "bytes": 9408415,
+  "sha256": "ac313416b7769b575528549ca3ebb5336280d900aa663a6755fb3c71c6165c13",
   "zip": "umf/Kaname_UMF.zip",
   "preview": "previews/umf/Kaname_UMF.png"
  },

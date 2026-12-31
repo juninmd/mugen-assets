@@ -13,6 +13,7 @@ import extend  # noqa: E402
 from stamp import fingerprint  # noqa: E402
 
 KIT = json.loads((ROOT / "tools" / "originals" / "moves" / "Oboro.json").read_text(encoding="utf-8"))
+HIT_ELEMENTS = {"fire", "ice", "lightning", "water", "earth", "wind", "neutral"}
 SKILL_SOUND = re.compile(r"snd_210_|voice\.")
 STORY_ORIGINALS = ("Akio", "Bruno", "Daichi", "Garan", "Haruki", "Jin", "Kaito", "Kaname", "Lian",
                    "Marlow", "Shion", "Sylene", "Valdric", "Volta")
@@ -128,6 +129,14 @@ class OriginalsTest(unittest.TestCase):
         self.assertEqual(len(super_anims), len(STORY_ORIGINALS))
         self.assertEqual(len(looks), len(STORY_ORIGINALS))
         self.assertEqual(len(names), 2 * len(STORY_ORIGINALS))
+
+    def test_every_projectile_has_an_element_the_game_knows(self):
+        for name in NAMES:
+            with self.subTest(name), pack(name) as z:
+                doc = json.loads(z.read(next(n for n in z.namelist() if n.count("/") == 1 and n.endswith(".json"))))
+                moves = doc["moves"] + [m for f in doc.get("abilities", {}).get("forms", []) for m in f.get("moves", [])]
+                shots = [p for m in moves for p in (m["projectile"] if isinstance(m.get("projectile"), list) else [m.get("projectile") or {}])]
+                self.assertEqual({p["element"] for p in shots if "element" in p} - HIT_ELEMENTS, set())
 
     def test_no_synthetic_voice_or_skill_sound_comes_back(self):
         for name in NAMES:

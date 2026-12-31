@@ -345,7 +345,7 @@
               "removeTime": 30,
               "hitflag": "MAFP",
               "missTime": 3,
-              "element": "dark"
+              "element": "neutral"
             },
             {
               "at": 5,
@@ -371,7 +371,7 @@
               "removeTime": 30,
               "hitflag": "MAFP",
               "missTime": 3,
-              "element": "dark"
+              "element": "neutral"
             },
             {
               "at": 6,
@@ -397,7 +397,7 @@
               "removeTime": 30,
               "hitflag": "MAFP",
               "missTime": 3,
-              "element": "dark"
+              "element": "neutral"
             }
           ],
           "vfx": [
@@ -481,7 +481,7 @@
               "removeTime": 60,
               "hitflag": "MAFP",
               "missTime": 3,
-              "element": "dark"
+              "element": "neutral"
             },
             {
               "at": 5,
